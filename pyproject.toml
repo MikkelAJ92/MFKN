@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mfkn-graph"
+version = "0.1.0"
+description = "Grafdatabase over Miljø- og Fødevareklagenævnets afgørelser"
+requires-python = ">=3.11"
+dependencies = [
+  "httpx>=0.27",
+  "selectolax>=1.0",
+  "neo4j>=5.20",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+mfkn-graph = "mfkn_graph.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mfkn_graph = ["graph/*.cypher"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["neo4j: kræver kørende Neo4j (NEO4J_URI)", "network: kræver netadgang"]
