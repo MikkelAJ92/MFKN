@@ -14,7 +14,7 @@ fra <https://mfkn.naevneneshus.dk> inden for fire lovområder:
 | Miljøvurdering af konkrete projekter     | `36c77223-f646-4aee-823a-095f84e979d6` |   885 |
 | Miljøvurdering af planer og programmer   | `8aff4a0d-edca-4ec5-848a-50b5ca224938` |   233 |
 
-En afgørelse kan have flere lovområder, så der er ca. 3.800 unikke afgørelser (1997 → i dag;
+En afgørelse kan have flere lovområder, så der er ca. 3.800 unikke afgørelser (1994 → i dag;
 de ældste er Naturklagenævnets "orienterer"-resuméer).
 
 Grafen skal kunne besvare spørgsmål som:
