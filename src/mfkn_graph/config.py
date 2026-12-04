@@ -29,3 +29,8 @@ NEO4J_DATABASE = os.environ.get("NEO4J_DATABASE", "neo4j")
 
 METODE = "regex/v1"
 SCHEMA_VERSION = 1
+
+# Semantisk søgning (search/): lokal fastembed-model (ONNX, CPU). Valget er begrundet i docs/EMBEDDING_EVAL.md.
+EMBEDDING_MODEL = os.environ.get("MFKN_EMBEDDING_MODEL", "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2")
+# Maks. antal tokens pr. tekststykke (afkorter ellers modellens default; 0 = modellens eget loft)
+EMBEDDING_MAX_LENGTH = int(os.environ.get("MFKN_EMBEDDING_MAX_LENGTH", "128"))

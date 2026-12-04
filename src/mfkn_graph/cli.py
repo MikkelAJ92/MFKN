@@ -1,4 +1,4 @@
-"""Kommandolinje: mfkn-graph {scrape,extract,load,export-csv,stats,all}."""
+"""Kommandolinje: mfkn-graph {scrape,extract,load,embed,export-csv,stats,all}."""
 from __future__ import annotations
 
 import argparse
@@ -31,10 +31,18 @@ def main(argv: list[str] | None = None) -> int:
     ld = sub.add_parser("load", help="data/extracted → Neo4j")
     _neo4j_args(ld)
 
+    em = sub.add_parser("embed", help="data/raw → Tekstafsnit med embeddings i Neo4j (semantisk søgning)")
+    em.add_argument("--uri", default=config.NEO4J_URI)
+    em.add_argument("--user", default=config.NEO4J_USER)
+    em.add_argument("--password", default=config.NEO4J_PASSWORD)
+    em.add_argument("--database", default=config.NEO4J_DATABASE)
+    em.add_argument("--all", dest="alle", action="store_true", help="embed også afgørelser der allerede har Tekstafsnit")
+    em.add_argument("--limit", type=int, help="kun de første N afgørelser (test)")
+
     ex = sub.add_parser("export-csv", help="data/extracted → data/csv (neo4j-admin import)")
     ex.add_argument("--out", default=str(config.CSV_DIR))
 
-    al = sub.add_parser("all", help="scrape + extract + load")
+    al = sub.add_parser("all", help="scrape + extract + load + embed")
     al.add_argument("--full", action="store_true")
     _neo4j_args(al)
 
@@ -57,6 +65,11 @@ def main(argv: list[str] | None = None) -> int:
         print("Load – noder:", res.get("noder"))
         print("Load – relationer:", res.get("relationer"))
         print(f"Åbn http://localhost:7474 og log ind som {a.user}.")
+    if a.cmd in ("embed", "all"):
+        from .search.embed import embed_all
+        res = embed_all(uri=a.uri, user=a.user, password=a.password, database=a.database,
+                        only_missing=not getattr(a, "alle", False), limit=getattr(a, "limit", None))
+        print("Embed:", res)
     if a.cmd == "export-csv":
         from .graph.export_csv import export_csv
         from .graph.load_neo4j import iter_extracted
