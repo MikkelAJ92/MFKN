@@ -1,0 +1,265 @@
+"""MCP-server (stdio) der lader Claude besvare spørgsmål om Miljø- og Fødevareklagenævnets praksis
+ud fra Neo4j-grafen. Tynd wrapper om `mfkn_graph.tools.queries` (ren Python, testbar uden MCP).
+
+Start:  mfkn-graph-mcp          (Claude Desktop/Code starter den som stdio-proces)
+Log:    kun til stderr — stdout er forbeholdt MCP-protokollen.
+"""
+from __future__ import annotations
+
+import functools
+import inspect
+import json
+import logging
+import sys
+from typing import Any
+
+try:  # mcp 1.x
+    from mcp.server.fastmcp import FastMCP
+except ImportError:  # mcp 2.x omdøbte FastMCP til MCPServer
+    from mcp.server.mcpserver import MCPServer as FastMCP  # type: ignore[no-redef]
+
+try:
+    from mcp.types import ToolAnnotations
+except Exception:  # pragma: no cover
+    ToolAnnotations = None  # type: ignore[assignment,misc]
+
+from .tools import db, queries
+
+logging.basicConfig(stream=sys.stderr, level=logging.WARNING, format="[mfkn-praksis] %(levelname)s %(message)s")
+log = logging.getLogger("mfkn-praksis")
+
+INSTRUCTIONS = """\
+Værktøjer til at slå op i Miljø- og Fødevareklagenævnets (MFKN) praksis — ca. 3.800 afgørelser fra 1994 til i dag
+inden for miljøbeskyttelsesloven, miljøvurdering (VVM/SMV), havmiljøloven m.fl. — lagret i en grafdatabase.
+
+Sådan bruges værktøjerne:
+- Start bredt og indsnævr bagefter: soeg_afgoerelser / lignende_sager -> hent_afgoerelse på de bedste hits.
+- Er du i tvivl om gyldige filterværdier (lovområde, emne, udfald, retsakt), så kald vokabular først. Filtre matches
+  case-insensitivt på delstreng ('havmiljø', 'støj', 'ophævelse'); ukendte værdier giver en besked med forslag.
+- Brug lignende_sager til 'find sager der ligner ...' (semantisk, på beskrivelse af faktum); soeg_afgoerelser til
+  søgeord/frase og filtre; praksis_for_bestemmelse til 'hvordan er § X brugt'; praksis_for_omraade til
+  Natura 2000-/habitat-/vandområder; statistik til 'hvor ofte' og andele; citerede_domme til EU-/højesteretsdomme;
+  relaterede_afgoerelser til citationer og lignende sager ud fra én afgørelse.
+- Læs nævnets begrundelse med hent_afgoerelse(jnr=..., afsnit="naevnets_vurdering") FØR du drager juridiske
+  konklusioner. Resultatlister viser kun metadata og korte uddrag — ikke nok til at fastslå hvad nævnet har udtalt.
+- CITÉR ALTID afgørelser med journalnummer (jnr), dato og url, fx 'MFKN j.nr. 23/04985, 14. nov. 2025
+  (https://mfkn.naevneneshus.dk/afgoerelse/...)'. Opdigt aldrig afgørelser eller jnr.
+- Metadata (udfald, hjemmel, påklaget myndighed, emner, områder, kommuner) er udtrukket automatisk med regex og kan
+  indeholde fejl, især i afgørelser før ca. 2016; verificér vigtige pointer i afgørelsens tekst. Tal i statistik er
+  optællinger i dette korpus, ikke officielle tal. Grafen indeholder kun offentliggjorte afgørelser.
+- Mangler et resultat, så læs 'bemaerkning' i svaret: den forklarer hvorfor og foreslår næste skridt.
+"""
+
+mcp = FastMCP("mfkn-praksis", instructions=INSTRUCTIONS)
+
+
+def _json(obj: Any) -> str:
+    """Kompakt JSON (uden indrykning): spare ca. 25 % tokens i forhold til pretty-print."""
+    return json.dumps(obj, ensure_ascii=False, separators=(",", ":"), default=str)
+
+
+def _tool(fn):
+    """Registrér som read-only MCP-værktøj. Funktionerne i tools.queries returnerer dicts; her serialiseres de til
+    kompakt JSON-tekst, og uventede fejl bliver til en forklarende besked i stedet for en stacktrace."""
+
+    @functools.wraps(fn)
+    def wrapper(*args, **kwargs) -> str:
+        try:
+            return _json(fn(*args, **kwargs))
+        except db.DatabaseError as e:
+            return _json({"fejl": str(e), "resultater": []})
+        except Exception as e:  # pragma: no cover - sikkerhedsnet
+            log.exception("Uventet fejl i %s", fn.__name__)
+            return _json({"fejl": f"Uventet fejl i {fn.__name__}: {type(e).__name__}: {e}", "resultater": []})
+
+    wrapper.__signature__ = inspect.signature(fn).replace(return_annotation=str)  # type: ignore[attr-defined]
+    wrapper.__annotations__ = {**fn.__annotations__, "return": str}
+    kwargs: dict[str, Any] = {}
+    if ToolAnnotations is not None:
+        kwargs["annotations"] = ToolAnnotations(readOnlyHint=True, destructiveHint=False, idempotentHint=True,
+                                                openWorldHint=False)
+    mcp.tool(**kwargs)(wrapper)
+    return fn  # den rå funktion returneres, så den kan kaldes direkte som dict-funktion
+
+
+@_tool
+def soeg_afgoerelser(
+    tekst: str | None = None,
+    lovomraade: str | None = None,
+    emne: str | None = None,
+    udfald: str | None = None,
+    myndighed: str | None = None,
+    kommune: str | None = None,
+    fra_dato: str | None = None,
+    til_dato: str | None = None,
+    limit: int = 10,
+) -> dict[str, Any]:
+    """Søg i MFKN-afgørelser: fuldtekst (dansk stemming) kombineret med filtre. Brug til søgeord, fraser og
+    afgrænsning på lovområde, emne, udfald, påklaget myndighed, kommune og periode. Uden `tekst` returneres nyeste først.
+
+    tekst: søgeord eller "frase i citationstegn"; AND/OR/NOT (store bogstaver) virker. Flere ord kræves alle (AND);
+      giver det ingen hits, søges med OR. Bøjninger rammes, men ikke sammensætninger: skriv 'solcelle*' for
+      solcelleanlæg/solcelleparker. Eksempel: tekst='"opsættende virkning" støj'.
+    lovomraade: fx 'havmiljø', 'miljøbeskyttelsesloven', 'VVM' (= miljøvurdering af konkrete projekter), 'planer'.
+    emne: fx 'støj', 'solcelle', 'klapning', 'screening', 'lugt', 'vindmøller' (se vokabular('emner')).
+    udfald: fx 'ophævelse', 'stadfæstelse', 'hjemvisning', 'afvisning' eller 'medhold for klager' (samler alle
+      udfald hvor klager fik medhold).
+    myndighed: den påklagede myndighed, fx 'Miljøstyrelsen', 'Aarhus Kommune', 'Naturstyrelsen'.
+    kommune: geografisk kommune, fx 'Slagelse'.
+    fra_dato / til_dato: 'ÅÅÅÅ', 'ÅÅÅÅ-MM' eller 'ÅÅÅÅ-MM-DD'.
+    limit: 1-50 (standard 10).
+    Svaret har antal_i_alt, resultater[{id, jnr, dato, titel, udfald, paaklaget_myndighed, lovomraader, url, uddrag}]
+    og evt. bemaerkning. Brug hent_afgoerelse for detaljer og nævnets begrundelse."""
+    return queries.soeg_afgoerelser(tekst, lovomraade, emne, udfald, myndighed, kommune, fra_dato, til_dato, limit)
+
+
+@_tool
+def lignende_sager(
+    beskrivelse: str,
+    lovomraade: str | None = None,
+    fra_dato: str | None = None,
+    kun_naevnets_vurdering: bool = True,
+    limit: int = 10,
+) -> dict[str, Any]:
+    """Find afgørelser der ligner en beskrevet sag (semantisk søgning i afgørelsernes tekstafsnit). Brug når
+    brugeren beskriver et faktum og vil have sammenlignelig praksis, fx 'biogasanlæg, lugtgener, nabo klager over
+    miljøgodkendelse'. Giver bedre resultater end nøgleordssøgning når ordvalget kan afvige.
+
+    beskrivelse: 1-3 sætninger om sagens faktum og retlige spørgsmål, på dansk.
+    lovomraade: valgfrit filter, fx 'miljøbeskyttelsesloven' eller 'VVM'.
+    fra_dato: valgfrit, 'ÅÅÅÅ' eller 'ÅÅÅÅ-MM-DD'.
+    kun_naevnets_vurdering: true (standard) søger kun i nævnets egen begrundelse; false søger alle afsnit
+      (inkl. klagen og sagens oplysninger).
+    limit: 1-50 (standard 10).
+    Returnerer afgørelser (samme felter som soeg_afgoerelser) med score og de bedst matchende afsnit som uddrag.
+    Er semantisk søgning ikke tilgængelig, falder værktøjet tilbage til fuldtekst og siger det i 'bemaerkning'."""
+    return queries.lignende_sager(beskrivelse, lovomraade, fra_dato, kun_naevnets_vurdering, limit)
+
+
+@_tool
+def hent_afgoerelse(
+    id: str | None = None,
+    jnr: str | None = None,
+    med_tekst: bool = False,
+    afsnit: str | None = None,
+    max_tegn: int = 9000,
+) -> dict[str, Any]:
+    """Hent én afgørelse: fuld metadata (hjemmel, påklagede afgørelser, udfald, emner, områder, kommuner, citerede
+    domme, retsakt-udgaver, citationer til/fra andre afgørelser, sektionsoversigt) og — hvis ønsket — selve teksten.
+    Brug efter en søgning, og ALTID før du konkluderer noget juridisk.
+
+    id: afgørelsens UUID (fra et søgeresultat) — ELLER jnr: journalnummer, fx '23/04985'.
+    afsnit: hent kun ét afsnit af teksten: 'naevnets_vurdering' (nævnets bemærkninger og begrundelse — det vigtigste),
+      'klagen', 'sagens_oplysninger', 'retsgrundlag', 'bemaerkninger' (parternes), eller en del af en overskrift.
+    med_tekst: true henter hele teksten (afkortet til max_tegn); afsnit har forrang.
+    max_tegn: maks. tekstlængde (1.000-80.000, standard 9.000 ≈ 2.700 tokens).
+    Eksempel: hent_afgoerelse(jnr='23/04985', afsnit='naevnets_vurdering')."""
+    return queries.hent_afgoerelse(id, jnr, med_tekst, afsnit, max_tegn)
+
+
+@_tool
+def praksis_for_bestemmelse(
+    bestemmelse: str,
+    som_hjemmel: bool = False,
+    fra_dato: str | None = None,
+    limit: int = 10,
+    til_dato: str | None = None,
+    emne: str | None = None,
+    myndighed: str | None = None,
+) -> dict[str, Any]:
+    """Overblik over nævnets praksis for en lovbestemmelse: antal afgørelser pr. år, udfaldsfordeling, andel med
+    medhold til klager samt nyeste og mest citerede afgørelser. Brug til 'hvordan er § X anvendt', 'hvor ofte ...'.
+
+    bestemmelse: fritekst — 'mbl § 24 a', 'miljøbeskyttelseslovens § 24a', '§ 33 i miljøbeskyttelsesloven',
+      'miljøvurderingsloven § 21', 'VVM § 21', 'habitatdirektivet artikel 6', 'havmiljøloven § 26'. Lovnavnet er
+      påkrævet (aliaser: mbl, VVM, hml, nbl). Stk./nr. ignoreres (grafen er på paragrafniveau).
+    som_hjemmel: true = kun afgørelser hvor bestemmelsen er afgørelsens hjemmel; false (standard) = også afgørelser
+      der blot henviser til den i teksten.
+    fra_dato / til_dato: 'ÅÅÅÅ' eller 'ÅÅÅÅ-MM-DD'. emne: afgræns til et emne (fx 'støj'). myndighed: påklaget myndighed.
+    limit: 1-50 antal afgørelser i nyeste-listen (standard 10)."""
+    return queries.praksis_for_bestemmelse(bestemmelse, som_hjemmel, fra_dato, limit, til_dato, emne, myndighed)
+
+
+@_tool
+def relaterede_afgoerelser(id: str | None = None, jnr: str | None = None, limit: int = 6) -> dict[str, Any]:
+    """Find afgørelser der hænger sammen med en given afgørelse: dem den citerer, dem der citerer den, og dem der
+    deler hjemmelsparagraffer, emner, Natura 2000-/vandområder eller EU-domme med den (rangeret efter overlap, hvor
+    sjældne fællestræk vægter tungest). Brug til at følge en retlig linje frem og tilbage i tid.
+
+    id: afgørelsens UUID — ELLER jnr: journalnummer, fx '18/05071'.
+    limit: 1-50 pr. liste (standard 6)."""
+    return queries.relaterede_afgoerelser(id, jnr, limit)
+
+
+@_tool
+def praksis_for_omraade(
+    omraade: str,
+    limit: int = 10,
+    fra_dato: str | None = None,
+    til_dato: str | None = None,
+) -> dict[str, Any]:
+    """Afgørelser der vedrører et konkret beskyttet område: Natura 2000, habitatområde (H), fuglebeskyttelsesområde (F),
+    Ramsar eller vandområde. Brug til 'hvad har nævnet afgjort om Vadehavet / Natura 2000 nr. 162 / vandområde 206'.
+
+    omraade: 'Natura 2000 nr. 162', 'H143', 'F95', 'vandområde 206', 'Ramsar 27' eller (del af) navnet, fx 'Vadehavet'.
+      Et Natura 2000-område består af H- og F-områder med egne numre; søg også på dem for fuld dækning.
+    fra_dato / til_dato: 'ÅÅÅÅ' eller 'ÅÅÅÅ-MM-DD'. limit: 1-50 (standard 10).
+    Nyeste først, med uddrag af det sted i teksten hvor området nævnes."""
+    return queries.praksis_for_omraade(omraade, limit, fra_dato, til_dato)
+
+
+@_tool
+def statistik(
+    dimension: str,
+    tekst: str | None = None,
+    lovomraade: str | None = None,
+    emne: str | None = None,
+    udfald: str | None = None,
+    myndighed: str | None = None,
+    kommune: str | None = None,
+    fra_dato: str | None = None,
+    til_dato: str | None = None,
+    limit: int = 25,
+) -> dict[str, Any]:
+    """Optællinger over afgørelser, opdelt på en dimension, evt. afgrænset med de samme filtre som soeg_afgoerelser.
+    Giver antal og andel hvor klager fik medhold (ophævelse/hjemvisning/ændring) af de afgjorte sager. Brug til 'hvor
+    ofte ophæves ...', 'udvikling over tid', 'hvilke myndigheder får flest ophævelser'.
+
+    dimension: 'udfald' | 'myndighedstype' (kommune, styrelse, amt ...) | 'myndighed' | 'emne' | 'lovomraade' | 'aar'.
+    Filtre: tekst (fuldtekst), lovomraade, emne, udfald, myndighed, kommune, fra_dato, til_dato — som i soeg_afgoerelser.
+    limit: maks. rækker (standard 25; 'aar' viser alle).
+    Eksempel: statistik('udfald', myndighed='Miljøstyrelsen', emne='klapning').
+    Afvisninger tæller ikke med i medhold-andelen. Tallene gælder dette korpus og er regex-udtrukket."""
+    return queries.statistik(dimension, tekst, lovomraade, emne, udfald, myndighed, kommune, fra_dato, til_dato, limit)
+
+
+@_tool
+def vokabular(type: str = "lovomraader", limit: int = 50) -> dict[str, Any]:
+    """List gyldige filterværdier med antal afgørelser, så du ikke gætter. Kald denne når et filter afvises eller du
+    er i tvivl om hvad et lovområde/emne/udfald hedder.
+
+    type: 'lovomraader' | 'emner' | 'udfald' (med medhold_for_klager-flag) | 'myndighedstyper' | 'retsakter'
+      (love/bekendtgørelser/direktiver med antal afgørelser og nøgle til praksis_for_bestemmelse).
+    limit: maks. antal (standard 50)."""
+    return queries.vokabular(type, limit)
+
+
+@_tool
+def citerede_domme(dom: str | None = None, limit: int = 10) -> dict[str, Any]:
+    """EU-Domstolens og danske domstoles domme som nævnet citerer. Uden argument: de mest citerede domme. Med `dom`:
+    afgørelserne der citerer netop den dom, med præmis og uddrag. Brug til 'hvordan bruger nævnet Weser-dommen'.
+
+    dom: sagsnummer ('C-461/13', 'c 461/13'), kaldenavn ('Weser', 'Sweetman', 'Hjertemusling') eller UfR-henvisning.
+    limit: 1-50 (standard 10)."""
+    return queries.citerede_domme(dom, limit)
+
+
+def main() -> None:
+    """Start serveren på stdio."""
+    s = db.settings()
+    log.warning("Starter mfkn-praksis (Neo4j: %s, database: %s)", s["uri"], s["database"])
+    mcp.run(transport="stdio")
+
+
+if __name__ == "__main__":  # pragma: no cover
+    main()
