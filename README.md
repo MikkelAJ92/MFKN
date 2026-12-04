@@ -7,6 +7,9 @@ Grafdatabase (Neo4j) over Miljø- og Fødevareklagenævnets afgørelser fra
 
 Design og datamodel: [docs/DESIGN.md](docs/DESIGN.md).
 
+**Brug grafen fra Claude:** se [docs/MCP_SETUP.md](docs/MCP_SETUP.md) – opsætning af MCP-værktøjet
+`mfkn-praksis` i Claude Desktop / Claude Code (design: [docs/TOOL_DESIGN.md](docs/TOOL_DESIGN.md)).
+
 ## Hurtig start (Windows PowerShell)
 
 Kræver Git, Python ≥ 3.11 og enten Docker Desktop eller Neo4j Desktop.
