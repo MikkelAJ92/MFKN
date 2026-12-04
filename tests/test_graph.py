@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import csv
 import json
+import os
 import re
 from pathlib import Path
 
@@ -179,6 +180,10 @@ def _neo4j_available() -> bool:
 
 @pytest.fixture(scope="module")
 def driver():
+    # Integrationstestene SLETTER hele databasen. Kør dem kun mod en test-instans:
+    #   MFKN_TEST_NEO4J=1 pytest -m neo4j
+    if os.environ.get("MFKN_TEST_NEO4J") != "1":
+        pytest.skip("sæt MFKN_TEST_NEO4J=1 for at køre integrationstests (de sletter databasen)")
     if not _neo4j_available():
         pytest.skip(f"Neo4j svarer ikke på {config.NEO4J_URI}")
     from neo4j import GraphDatabase

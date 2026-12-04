@@ -252,7 +252,7 @@ docs/DESIGN.md
 | 1b | `extract/law_vocab.py`, `extract/laws.py`, `extract/refs.py` (retsakter, §, udgaver, domme, afgørelsesreferencer); `parse.py` leveres af fase 0 | Sonnet-agent B |
 | 1c | `extract/authority.py, outcome.py, topics.py, areas.py, vocab.py` (myndighed, udfald, emner, områder, kommuner, gebyr, afgjort af) | Sonnet-agent C |
 | 1d | `graph/*` (schema, loader, CSV-export), docker-compose, `queries/`, test mod rigtig Neo4j | Sonnet-agent D |
-| 2 | `pipeline.py`, `cli.py`, `report.py`; kør hele kæden på fuldt korpus, dækningsrapport, rettelser | Sonnet-agent E |
+| 2 | `pipeline.py`, `cli.py`, `report.py`; kør hele kæden på fuldt korpus, dækningsrapport, rettelser | hovedagent |
 | 3 | Review, README, commit/push | hovedagent |
 
 Agenterne arbejder i disjunkte filer; kun hovedagenten committer.

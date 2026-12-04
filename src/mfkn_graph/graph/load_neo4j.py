@@ -226,6 +226,17 @@ class GraphData:
                     cur[k] = v
 
 
+def _resolve_kommune(navn: str) -> str | None:
+    """'Københavns Kommune' → 'København'; 'Bornholms Regionskommune' → 'Bornholm'; ukendt/nedlagt → None."""
+    try:
+        from ..extract.authority import resolve_kommune
+    except ImportError:  # pragma: no cover
+        return _strip_kommune(navn)
+    if "regionskommune" in navn.lower():
+        return "Bornholm"
+    return resolve_kommune(_strip_kommune(navn) or "")
+
+
 def build_graph(extractions: Iterable[Extraction]) -> GraphData:
     exs = list(extractions)
     g = GraphData()
@@ -311,7 +322,8 @@ def build_graph(extractions: Iterable[Extraction]) -> GraphData:
                 dato=_iso_date(p.dato), emne=p.emne, metode=m,
             )
             if my.type == "kommune":
-                kn = _strip_kommune(my.navn)
+                # kun nuværende kommuner (98); nedlagte kommuner beholdes som Myndighed uden Kommune-kant
+                kn = _resolve_kommune(my.navn)
                 if kn:
                     g.node("Kommune", kn)
                     g.rel("ER_KOMMUNE", "Myndighed", my.key, "Kommune", kn, metode=m)
@@ -421,7 +433,7 @@ def apply_schema(session) -> None:
 
 
 def reset_db(session) -> None:
-    session.run("MATCH (n) CALL { WITH n DETACH DELETE n } IN TRANSACTIONS OF 5000 ROWS").consume()
+    session.run("MATCH (n) CALL (n) { DETACH DELETE n } IN TRANSACTIONS OF 5000 ROWS").consume()
 
 
 def count_stats(session) -> dict[str, dict[str, int]]:
