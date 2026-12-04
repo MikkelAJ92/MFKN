@@ -236,7 +236,7 @@ pyproject.toml          # pakke + CLI-entrypoint, deps: httpx, selectolax, neo4j
 docker-compose.yml      # neo4j:5-community, porte 7474/7687, auth neo4j/mfknmfkn
 src/mfkn_graph/
   cli.py  config.py  models.py  scrape.py  parse.py  pipeline.py  report.py
-  extract/ __init__.py vocab.py laws.py authority.py outcome.py topics.py areas.py refs.py
+  extract/ __init__.py vocab.py law_vocab.py laws.py refs.py authority.py outcome.py topics.py areas.py
   graph/   schema.cypher load_neo4j.py export_csv.py
 queries/                # eksempel-Cypher (*.cypher) med kommentarer
 tests/                  # pytest; fixtures/sample_rulings.json
@@ -249,7 +249,7 @@ docs/DESIGN.md
 |------|--------|------|
 | 0 | Skelet, `models.py` (kontrakt), pyproject, fixtures, dette dokument | hovedagent |
 | 1a | `scrape.py` + fuld høst af data | Sonnet-agent A |
-| 1b | `parse.py` + `extract/laws.py`, `extract/refs.py` (retsakter, §, udgaver, domme, afgørelsesreferencer) | Sonnet-agent B |
+| 1b | `extract/law_vocab.py`, `extract/laws.py`, `extract/refs.py` (retsakter, §, udgaver, domme, afgørelsesreferencer); `parse.py` leveres af fase 0 | Sonnet-agent B |
 | 1c | `extract/authority.py, outcome.py, topics.py, areas.py, vocab.py` (myndighed, udfald, emner, områder, kommuner, gebyr, afgjort af) | Sonnet-agent C |
 | 1d | `graph/*` (schema, loader, CSV-export), docker-compose, `queries/`, test mod rigtig Neo4j | Sonnet-agent D |
 | 2 | `pipeline.py`, `cli.py`, `report.py`; kør hele kæden på fuldt korpus, dækningsrapport, rettelser | Sonnet-agent E |
