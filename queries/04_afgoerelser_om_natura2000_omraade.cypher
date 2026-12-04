@@ -1,0 +1,8 @@
+// 04 - Afgørelser der vedrører et bestemt Natura 2000-område (via områdenummer)
+// Omraade.key har formen "natura2000:162". Rettes til andre typer: "habitatomraade:H143" osv.
+// @param nr = "162"
+MATCH (a:Afgoerelse)-[v:VEDROERER_OMRAADE]->(o:Omraade {type: 'natura2000', nr: $nr})
+OPTIONAL MATCH (a)-[:HAR_UDFALD]->(u:Udfald)
+RETURN o.navn AS omraade, a.dato AS dato, a.titel AS titel,
+       collect(DISTINCT u.navn) AS udfald, v.uddrag AS uddrag, a.url AS url
+ORDER BY a.dato DESC;
