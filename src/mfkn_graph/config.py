@@ -34,3 +34,24 @@ SCHEMA_VERSION = 1
 EMBEDDING_MODEL = os.environ.get("MFKN_EMBEDDING_MODEL", "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2")
 # Maks. antal tokens pr. tekststykke (afkorter ellers modellens default; 0 = modellens eget loft)
 EMBEDDING_MAX_LENGTH = int(os.environ.get("MFKN_EMBEDDING_MAX_LENGTH", "128"))
+
+# --- Praksistolkning (praksis/): Claude API ---------------------------------------------------------------
+LLM_DIR = DATA_DIR / "llm"
+# base_url sættes ALTID eksplicit, så et fremmed ANTHROPIC_BASE_URL i miljøet aldrig bruges.
+ANTHROPIC_BASE_URL = os.environ.get("MFKN_ANTHROPIC_BASE_URL", "https://api.anthropic.com")
+PRAKSIS_MODEL = os.environ.get("MFKN_PRAKSIS_MODEL", "claude-opus-5-5")
+# USD pr. million tokens (input, output) til standardpris; batch = BATCH_RABAT * pris
+LLM_PRISER: dict[str, tuple[float, float]] = {
+    "claude-opus-5-5": (4.0, 20.0),
+    "claude-sonnet-5-5": (2.0, 10.0),
+    "claude-haiku-5-5": (0.10, 0.50),
+}
+BATCH_RABAT = 0.5
+# Antaget outputforbrug (inkl. thinking) til omkostningsestimater
+OUTPUT_TOKENS_PR_AFGOERELSE = int(os.environ.get("MFKN_OUTPUT_TOKENS_PR_AFGOERELSE", "2500"))
+OUTPUT_TOKENS_PR_PRAKSISGRUPPE = int(os.environ.get("MFKN_OUTPUT_TOKENS_PR_PRAKSISGRUPPE", "6000"))
+# Lokalt skøn når count_tokens ikke kan kaldes (dansk tekst ≈ 3,3 tegn pr. token)
+CHARS_PER_TOKEN = 3.3
+ANALYSE_MAX_TOKENS = int(os.environ.get("MFKN_ANALYSE_MAX_TOKENS", "16000"))
+PRAKSISLINJER_MAX_TOKENS = int(os.environ.get("MFKN_PRAKSISLINJER_MAX_TOKENS", "32000"))
+BATCH_MAX_REQUESTS = 10_000

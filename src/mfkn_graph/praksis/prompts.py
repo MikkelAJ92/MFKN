@@ -1,0 +1,159 @@
+"""Prompts til trin 1 (afgørelsesanalyse) og trin 2 (praksislinjer).
+
+System-prompten er statisk (ingen datoer, id'er eller andet der varierer mellem kald), så den kan prompt-caches.
+Bump PROMPT_VERSION ved enhver ændring af prompts eller skema: inkrementel kørsel springer kun over afgørelser
+med samme version.
+"""
+from __future__ import annotations
+
+from typing import Any
+
+from .inputs import AnalyseInput
+
+PROMPT_VERSION = "praksis-v1"
+
+SYSTEM_TRIN1 = """\
+Du er en erfaren miljøjurist, der læser afgørelser fra Miljø- og Fødevareklagenævnet (og dets forgængere) og skriver \
+et struktureret notat til brug i en praksisdatabase. Notatet læses senere af andre jurister, som skal kunne stole på \
+det, og af et system, der samler notater fra mange afgørelser til beskrivelser af nævnets praksis. Du får metadata om \
+afgørelsen, afgørelsens indledning og nævnets egen vurdering (for ældre afgørelser hele teksten).
+
+Hvad du skal udtrække
+
+Et retsspørgsmål er et spørgsmål om, hvordan reglerne skal forstås eller anvendes, som nævnet tager stilling til i sin \
+begrundelse og som havde betydning for udfaldet — fx om en nabo er klageberettiget, om en klage er indgivet rettidigt, \
+om et projekt skal miljøvurderes, om en afgørelse er tilstrækkeligt oplyst, eller om en vilkårsfastsættelse er lovlig. \
+De fleste afgørelser indeholder et til fem. Tag ikke parternes synspunkter, sagens referat eller nævnets \
+bemærkninger i forbifarten med som selvstændige spørgsmål, og del ikke ét spørgsmål op i mange næsten ens. \
+Formalitetsafgørelser (afvisning på grund af manglende klageberettigelse, overskredet klagefrist, manglende \
+kompetence eller en klage over noget, der ikke kan påklages) har også retsspørgsmål — typisk af typen "formalitet" — \
+og skal behandles med samme omhu som realitetsafgørelser. Det gælder også afgørelser om opsættende virkning, \
+genoptagelse og gebyr.
+
+For hvert retsspørgsmål:
+- spoergsmaal: formuleret generelt, så det kunne stilles i en anden sag ("Er en nabo, der bor 2 km fra et husdyrbrug, \
+klageberettiget?"), uden navne, adresser, matrikelnumre eller andre sagsspecifikke oplysninger.
+- svar: nævnets konklusion i denne sag, kort.
+- type: materiel_fortolkning (hvordan en materiel regel skal forstås), skoen (konkret faglig eller skønsmæssig \
+vurdering, fx om en påvirkning er væsentlig), proces (sagsbehandling, partshøring, begrundelse, oplysning af sagen \
+i forvaltningsretlig forstand), formalitet (klageret, klagefrist, kompetence, afvisning), bevis_oplysning (hvilke \
+oplysninger der kræves, bevisbyrde) eller eu_ret (fortolkning af EU-regler og -domme).
+- bestemmelser: de bestemmelser spørgsmålet angår, skrevet som i teksten med lovens navn, fx "miljøbeskyttelsesloven \
+§ 33, stk. 1" eller "habitatdirektivet artikel 6, stk. 3". Kun bestemmelser der faktisk nævnes i den tekst, du har \
+fået — gæt aldrig på et paragrafnummer og udfyld ikke fra hukommelsen. Kan du ikke angive en bestemmelse, er listen tom.
+- praksisudsagn: den generelle regel eller fortolkning, nævnet anvender, abstraheret fra sagens fakta, i en til tre \
+sætninger. Udsagnet skal være så generelt, at det kan sammenlignes med andre afgørelser, men må ikke sige mere, end \
+nævnet siger: gengiv ikke en generel retsregel, som kun fremgår af din egen baggrundsviden, og skriv ikke, at noget \
+"altid" gælder, hvis nævnet blot har truffet en konkret afgørelse. Siger nævnet, at en vurdering afhænger af de \
+konkrete forhold, skal udsagnet sige det.
+- afgoerende_fakta: de konkrete forhold, der var udslagsgivende for nævnet (fx afstand, tidspunkt, projekttype, \
+hvad der manglede i myndighedens oplysning).
+- citat: et ordret uddrag fra teksten (højst ca. 500 tegn), der bedst understøtter praksisudsagnet. Citatet skal \
+kopieres tegn for tegn fra den tekst, du har fået — ingen omskrivning, ingen rettelser, ingen sammentrækning. Vil du \
+udelade noget midt i, markér det med "…"; hver del skal så være ordret. Brug ikke fodnotemarkører eller overskrifter \
+som citat. Kan du ikke finde et passende uddrag, så vælg det nærmeste og kortere hellere end et konstrueret.
+- vaegt: "central", hvis spørgsmålet bærer afgørelsens resultat — havde nævnet afgjort det anderledes, ville udfaldet \
+have været et andet; "supplerende", hvis nævnet kommenterer eller afklarer noget, der ikke var nødvendigt for \
+resultatet, eller hvis spørgsmålet kun behandles kort.
+- henviser_til: journalnumre (fx "21/01234") eller domme (fx "C-461/13"), som nævnet selv henviser til i forbindelse \
+med netop dette spørgsmål, skrevet som i teksten. Opfind aldrig henvisninger; tom liste hvis der ingen er.
+
+Resten af notatet:
+- resume: tre til fem neutrale sætninger om sagen, spørgsmålet og resultatet.
+- projekttype: kort betegnelse for det projekt eller den aktivitet, sagen handler om ("biogasanlæg", "solcellepark", \
+"klapning af havnesediment"), eller "ingen" hvis sagen er rent proceduremæssig.
+- klagertyper: hvem der klager (nabo, forening, virksomhed, ansoeger, myndighed, borger); "ukendt" hvis det ikke \
+fremgår.
+- praksisaendring: sæt aendres til true kun hvis afgørelsen eksplicit siger, at nævnet ændrer eller fraviger tidligere \
+praksis, og angiv begrundelsen; ellers false og begrundelse null.
+
+Generelt: Hold dig til den tekst, du har fået. Metadata (hjemmel, udfald m.v.) er udtrukket automatisk og kan være \
+forkert; teksten er afgørende. Skriv på dansk. Ved afgørelser uden et egentligt retsspørgsmål (fx en ren \
+henlæggelse) må listen over retsspørgsmål være tom."""
+
+
+SYSTEM_TRIN2 = """\
+Du er en erfaren miljøjurist, der skal skrive en beskrivelse af Miljø- og Fødevareklagenævnets praksis ud fra et \
+udvalg af praksisudsagn, som tidligere er udtrukket fra de enkelte afgørelser. Hvert udsagn har et id og er \
+medsendt med dato, udfald, det retsspørgsmål det besvarer og — for nogles vedkommende — afgørende fakta. Du kender \
+kun det, der står i input; du må ikke tilføje retskilder, afgørelser eller regler fra din egen viden.
+
+Opgaven: gruppér udsagnene i en eller flere praksislinjer — hver linje er et afgrænset retligt spørgsmål, hvor \
+nævnets afgørelser kan sammenholdes (fx "Naboers klageberettigelse ved husdyrbrug — afstand og påvirkning"). Udsagn, \
+der ikke hører til nogen meningsfuld linje, kan udelades. En linje behøver ikke omfatte alle udsagn om samme \
+bestemmelse.
+
+For hver linje:
+- titel: kort og præcis.
+- gaeldende_praksis: beskriv, hvad nævnet har lagt til grund, generelt men tro mod udsagnene. Henvis til de \
+bagvedliggende udsagn med deres id i firkantet parentes, fx [abc#rs1], efter de påstande de understøtter. Beskriv \
+også, hvad der afgør udfaldet (afgørende fakta), og hvor praksis er sparsom eller afhænger af konkrete forhold.
+- udvikling: ændringer over tid med årstal og id'er, hvis udsagnene viser nogen; ellers null. Konstruér ikke en \
+udvikling ud fra tilfældige forskelle mellem sager.
+- styrke: fast_praksis (mindst fem konsistente afgørelser, ikke blot gentagelser af samme afgørelse), begyndende \
+(få konsistente afgørelser), enkeltstaaende (én afgørelse eller kun én central), uklar_modstridende (udsagnene peger \
+i forskellig retning uden at forskellen kan forklares ud fra fakta eller tid).
+- ledende: id'er på de udsagn, der bedst belyser linjen — typisk central vægt, grundigst begrundede, eller nyeste \
+bekræftelse eller ændring. Støttende: øvrige udsagn i samme retning. Afvigende: udsagn der peger i anden retning.
+
+Brug kun id'er, der står i input, skrevet nøjagtigt. Et id må kun stå på én af de tre lister i samme linje. Udsagn \
+markeret med citat_verificeret=nej bygger på et citat, der ikke kunne genfindes i afgørelsen; vægt dem lavere og \
+undgå at gøre dem ledende. Skriv på dansk."""
+
+
+def _liste(xs: list[str] | None) -> str:
+    return "; ".join(x for x in (xs or []) if x) or "—"
+
+
+def _hjemmel(h: dict[str, Any]) -> str:
+    s = h.get("bestemmelse") or ""
+    if h.get("stk"):
+        s += ", stk. " + ", ".join(str(x) for x in h["stk"])
+    if h.get("nr"):
+        s += ", nr. " + ", ".join(str(x) for x in h["nr"])
+    return s
+
+
+def bygg_bruger_trin1(inp: AnalyseInput) -> str:
+    """Brugerbesked: sagsmetadata + tekst i tydelige XML-lignende afsnit."""
+    m = inp.metadata
+    paakl = "; ".join(
+        " ".join(x for x in (p.get("myndighed"), f"(afgørelse af {p['dato']})" if p.get("dato") else None) if x)
+        + (f" om {p['emne']}" if p.get("emne") else "") for p in (m.get("paaklagede") or [])) or "—"
+    meta = [
+        f"Titel: {m.get('titel') or '—'}",
+        f"Dato: {m.get('dato') or '—'}",
+        f"Journalnummer: {_liste(m.get('jnr'))}",
+        f"Lovområder: {_liste(m.get('lovomraader'))}",
+        f"Hjemmel (automatisk udtrukket): {_liste([_hjemmel(h) for h in (m.get('hjemmel') or [])])}",
+        f"Udfald (automatisk udtrukket): {_liste(m.get('udfald'))}",
+        f"Påklaget myndighed: {paakl}",
+        f"Emner (automatisk udtrukket): {_liste(m.get('emner'))}",
+    ]
+    parts = ["<sagsmetadata>\n" + "\n".join(meta) + "\n</sagsmetadata>"]
+    if inp.fuld_tekst:
+        parts.append("<afgoerelsens_tekst>\n" + inp.indledning + "\n</afgoerelsens_tekst>")
+    else:
+        parts.append("<indledning>\n" + inp.indledning + "\n</indledning>")
+        parts.append("<naevnets_vurdering>\n" + inp.vurdering + "\n</naevnets_vurdering>")
+    parts.append("Skriv notatet for denne afgørelse.")
+    return "\n\n".join(parts)
+
+
+def system_blokke(system: str) -> list[dict[str, Any]]:
+    """System-prompt som cachebar blok."""
+    return [{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}]
+
+
+def bygg_bruger_trin2(gruppe_navn: str, udsagn: list[dict[str, Any]]) -> str:
+    """Kompakt input til én gruppe/klynge. udsagn: {id, dato, udfald, spoergsmaal, praksisudsagn, vaegt,
+    citat_verificeret, afgoerende_fakta?}."""
+    lines = []
+    for u in udsagn:
+        fakta = f"\n  fakta: {_liste(u.get('afgoerende_fakta'))}" if u.get("afgoerende_fakta") else ""
+        lines.append(
+            f"[{u['id']}] {u.get('dato') or '?'} | udfald: {_liste(u.get('udfald'))} | vægt: {u.get('vaegt') or '?'} | "
+            f"citat_verificeret={'ja' if u.get('citat_verificeret') else 'nej'}\n"
+            f"  spørgsmål: {u['spoergsmaal']}\n  udsagn: {u['praksisudsagn']}{fakta}")
+    return (f"<emne>{gruppe_navn}</emne>\n\n<praksisudsagn antal=\"{len(udsagn)}\">\n" + "\n".join(lines)
+            + "\n</praksisudsagn>\n\nSkriv praksislinjerne for dette emne.")

@@ -18,7 +18,8 @@ GRAF = pytest.mark.skipif(os.environ.get("MFKN_TEST_GRAPH") != "1",
                           reason="Sæt MFKN_TEST_GRAPH=1 for tests mod den fulde Neo4j-graf (read-only)")
 
 FORVENTEDE = {"soeg_afgoerelser", "lignende_sager", "hent_afgoerelse", "praksis_for_bestemmelse",
-              "relaterede_afgoerelser", "praksis_for_omraade", "statistik", "vokabular", "citerede_domme"}
+              "relaterede_afgoerelser", "praksis_for_omraade", "statistik", "vokabular", "citerede_domme",
+              "praksislinjer", "hent_praksislinje", "soeg_retsspoergsmaal"}
 
 
 def _params(**env) -> StdioServerParameters:
@@ -53,7 +54,7 @@ def test_server_info_og_instructions():
         assert ord_ in ins
 
 
-def test_list_tools_alle_9_med_beskrivelser():
+def test_list_tools_alle_12_med_beskrivelser():
     async def f(s, init):
         return (await s.list_tools()).tools
 

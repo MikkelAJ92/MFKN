@@ -9,6 +9,7 @@ from __future__ import annotations
 import calendar
 import difflib
 import functools
+import logging
 import re
 from collections import Counter, defaultdict
 from typing import Any, Callable
@@ -18,12 +19,16 @@ from ..models import bestemmelse_key
 from . import db
 from .format import AFG_KORT_RETURN, afg_kort, afkort, snippet
 
+# Praksistolkning er valgfri; før den er indlæst giver forespørgsler om ikke-eksisterende labels/properties blot støj
+logging.getLogger("neo4j.notifications").setLevel(logging.ERROR)
+
 MAX_LIMIT = 50
 DEFAULT_LIMIT = 10
 
 __all__ = [
     "soeg_afgoerelser", "lignende_sager", "hent_afgoerelse", "praksis_for_bestemmelse",
     "relaterede_afgoerelser", "praksis_for_omraade", "statistik", "vokabular", "citerede_domme",
+    "praksislinjer", "hent_praksislinje", "soeg_retsspoergsmaal",
     "lucene_escape", "lucene_queries", "parse_bestemmelse", "parse_omraade", "parse_dato",
     "clear_cache",
 ]
@@ -815,6 +820,9 @@ def hent_afgoerelse(id: str | None = None, jnr: str | None = None, med_tekst: bo
                      "RETURN count(x) AS n", id=afg_id)
     if uloest and uloest[0]["n"]:
         out["citerer"]["uloeste_henvisninger"] = uloest[0]["n"]
+    analyse = _analyse_for(afg_id, slim)
+    if analyse:
+        out["analyse"] = analyse
     # sektioner / tekst
     sekt, kilde = _sektioner(afg_id, med_tekst=True)
     out["sektioner"] = [{"overskrift": afkort(s["overskrift"], 90), "sektionstype": s["sektionstype"],
@@ -844,6 +852,44 @@ def hent_afgoerelse(id: str | None = None, jnr: str | None = None, med_tekst: bo
                      "eller med_tekst=true.")
     if noter:
         out["bemaerkning"] = " ".join(noter)
+    return out
+
+
+_ANALYSE = """
+MATCH (a:Afgoerelse {id: $id}) WHERE a.analyse_resume IS NOT NULL
+RETURN a.analyse_resume AS resume, a.projekttype AS projekttype, a.klagertyper AS klagertyper,
+  a.praksisaendring AS praksisaendring, a.praksisaendring_begrundelse AS praksisaendring_begrundelse,
+  a.analyse_model AS model, a.analyse_version AS version,
+  [(r:Retsspoergsmaal)-[:I_AFGOERELSE]->(a) | {id: r.id, spoergsmaal: r.spoergsmaal, svar: r.svar, type: r.type,
+      vaegt: r.vaegt, praksisudsagn: r.praksisudsagn, afgoerende_fakta: r.afgoerende_fakta, citat: r.citat,
+      citat_verificeret: r.citat_verificeret, bestemmelser: [(r)-[:VEDROERER]->(b:Bestemmelse) | b.label],
+      bestemmelser_tekst: r.bestemmelser_tekst}] AS retsspoergsmaal
+"""
+
+ANALYSE_NOTE = ("Analysen er maskinlavet (LLM) og kontrolleret automatisk: citat_verificeret=true betyder blot at "
+                "citatet findes ordret i afgørelsen. Læs afgørelsens tekst (afsnit='naevnets_vurdering') før juridisk brug.")
+
+
+def _analyse_for(afg_id: str, slim: bool) -> dict[str, Any] | None:
+    """Maskinlavet analyse (resumé, retsspørgsmål, citater) hvis `mfkn-graph load-praksis` er kørt for afgørelsen."""
+    rows = db.read(_ANALYSE, id=afg_id)
+    if not rows:
+        return None
+    r = rows[0]
+    rs = sorted(r["retsspoergsmaal"], key=lambda x: int(x["id"].rsplit("rs", 1)[-1]) if "rs" in x["id"] else 0)
+    ud = []
+    for x in rs:
+        d = {"id": x["id"], "spoergsmaal": x["spoergsmaal"], "svar": x["svar"], "type": x["type"], "vaegt": x["vaegt"],
+             "praksisudsagn": x["praksisudsagn"], "bestemmelser": x["bestemmelser"] or x.get("bestemmelser_tekst") or []}
+        if not slim:
+            d["afgoerende_fakta"] = x["afgoerende_fakta"]
+            d["citat"] = x["citat"]
+        d["citat_verificeret"] = x["citat_verificeret"]
+        ud.append(d)
+    out = {"resume": r["resume"], "projekttype": r["projekttype"], "klagertyper": r["klagertyper"],
+           "retsspoergsmaal": ud, "model": r["model"], "bemaerkning": ANALYSE_NOTE}
+    if r["praksisaendring"]:
+        out["praksisaendring"] = r["praksisaendring_begrundelse"] or True
     return out
 
 
@@ -1433,4 +1479,285 @@ def citerede_domme(dom: str | None = None, limit: int = DEFAULT_LIMIT) -> dict[s
            "sorteret_efter": "dato (nyeste først)", "resultater": res}
     if rows[0]["total"] > len(res):
         out["bemaerkning"] = f"{rows[0]['total'] - len(res)} flere afgørelser; hæv limit (max 50)."
+    return out
+
+
+# ---------------------------------------------------------------------------
+# Praksistolkning: praksislinjer, hent_praksislinje, soeg_retsspoergsmaal (maskinlavede synteser)
+# ---------------------------------------------------------------------------
+
+PRAKSIS_NOTE = ("Praksislinjer og praksisudsagn er maskinlavede synteser (LLM) over de enkelte afgørelser. Citér altid "
+                "de underliggende afgørelser (jnr, dato, url) og citater, og læs afgørelsen (hent_afgoerelse med "
+                "afsnit='naevnets_vurdering') før juridisk brug.")
+_INGEN_PRAKSIS = ("Der er endnu ikke indlæst praksistolkning i grafen (ingen {hvad}). Den bygges med "
+                  "'mfkn-graph analyse', 'mfkn-graph praksislinjer' og 'mfkn-graph load-praksis' (se docs/PRAKSIS_KOERSEL.md). "
+                  "Brug i mellemtiden soeg_afgoerelser, lignende_sager eller praksis_for_bestemmelse.")
+_STYRKE_RANK = {"fast_praksis": 0, "begyndende": 1, "uklar_modstridende": 2, "enkeltstaaende": 3}
+STYRKER = list(_STYRKE_RANK)
+RS_TYPER = ["materiel_fortolkning", "skoen", "proces", "formalitet", "bevis_oplysning", "eu_ret"]
+
+
+def _antal_praksis(label: str) -> int:
+    try:
+        return db.read(f"MATCH (n:{label}) RETURN count(n) AS n")[0]["n"]
+    except db.QueryError:
+        return 0
+
+
+_PL_RETURN = """
+  p.id AS id, p.titel AS titel, p.styrke AS styrke, p.antal_afgoerelser AS antal_afgoerelser,
+  p.periode_fra AS periode_fra, p.periode_til AS periode_til, p.gaeldende_praksis AS gaeldende_praksis,
+  p.udvikling AS udvikling, p.model AS model,
+  [(p)-[:VEDROERER]->(x) | coalesce(x.label, x.navn)] AS vedroerer,
+  [(p)-[b:BASERET_PAA {rolle: 'ledende'}]->(r:Retsspoergsmaal)-[:I_AFGOERELSE]->(a:Afgoerelse) |
+     {rs: r.id, jnr: a.jnr, dato: a.dato, url: a.url, praksisudsagn: r.praksisudsagn,
+      citat_verificeret: r.citat_verificeret}] AS ledende
+"""
+
+
+def _pl_kort(r: dict[str, Any], score: float | None = None) -> dict[str, Any]:
+    led = sorted(r["ledende"], key=lambda x: str(x.get("dato") or ""), reverse=True)
+    out = {"id": r["id"], "titel": r["titel"], "styrke": r["styrke"], "antal_afgoerelser": r["antal_afgoerelser"],
+           "periode": f"{str(r['periode_fra'] or '')[:10]} – {str(r['periode_til'] or '')[:10]}",
+           "vedroerer": r["vedroerer"], "gaeldende_praksis": afkort(r["gaeldende_praksis"], 900)}
+    if r.get("udvikling"):
+        out["udvikling"] = afkort(r["udvikling"], 500)
+    out["ledende"] = [{"retsspoergsmaal_id": x["rs"],
+                       "jnr": ", ".join(x["jnr"]) if isinstance(x["jnr"], list) else x["jnr"],
+                       "dato": str(x["dato"])[:10] if x["dato"] else None, "url": x["url"],
+                       "praksisudsagn": afkort(x["praksisudsagn"], 260), "citat_verificeret": x["citat_verificeret"]}
+                      for x in led[:5]]
+    if score is not None:
+        out["score"] = round(score, 3)
+    return out
+
+
+@_safe
+def praksislinjer(bestemmelse: str | None = None, emne: str | None = None, tekst: str | None = None,
+                  styrke: str | None = None, limit: int = DEFAULT_LIMIT) -> dict[str, Any]:
+    """Maskinlavede praksislinjer (synteser af nævnets afgørelser) for en bestemmelse, et emne og/eller en tekst."""
+    if not _antal_praksis("Praksislinje"):
+        return _tom(_INGEN_PRAKSIS.format(hvad="praksislinjer"))
+    limit = _limit(limit)
+    keys = emner = None
+    beskr: dict[str, Any] = {}
+    if bestemmelse:
+        rows, _parsed = _bestemmelse_keys(bestemmelse)
+        keys = [r["key"] for r in rows]
+        beskr["bestemmelse"] = [r["label"] for r in rows]
+    if emne:
+        emner = _match_vaerdi(emne, [r["navn"] for r in _vocab()["emner"]], "emne", "emner", eksakt_foerst=False)
+        beskr["emne"] = emner
+    styrker = None
+    if styrke:
+        styrker = [x for x in STYRKER if _norm(x) == _norm(styrke).replace(" ", "_") or _norm(styrke) in _norm(x)]
+        if not styrker:
+            raise _Hjaelp(f"Ukendt styrke '{styrke}'. Gyldige: {', '.join(STYRKER)}.")
+        beskr["styrke"] = styrker
+    where = """($keys IS NULL OR EXISTS { (p)-[:VEDROERER]->(b:Bestemmelse) WHERE b.key IN $keys })
+      AND ($emner IS NULL OR EXISTS { (p)-[:BASERET_PAA]->(:Retsspoergsmaal)-[:I_AFGOERELSE]->(:Afgoerelse)-[:HAR_EMNE]->(e:Emne)
+                                     WHERE e.navn IN $emner })
+      AND ($styrker IS NULL OR p.styrke IN $styrker)"""
+    par = {"keys": keys, "emner": emner, "styrker": styrker}
+    scores: dict[str, float] = {}
+    note = None
+    if tekst and tekst.strip():
+        rows = _pl_tekstsoeg(tekst, where, par, limit, scores)
+        if rows is None:
+            return _tom("Søgeteksten indeholder ingen søgbare ord.", filtre=beskr)
+        sorteret = "relevans"
+    else:
+        rows = db.read(f"MATCH (p:Praksislinje) WHERE {where} RETURN {_PL_RETURN}", **par)
+        rows.sort(key=lambda r: (_STYRKE_RANK.get(r["styrke"], 9), -(r["antal_afgoerelser"] or 0), r["titel"] or ""))
+        sorteret = "styrke og antal afgørelser"
+    if not rows:
+        return _tom("Ingen praksislinjer matcher. Prøv en bredere bestemmelse/tekst, fjern filtre, eller brug "
+                    "soeg_retsspoergsmaal / praksis_for_bestemmelse. " + PRAKSIS_NOTE, filtre=beskr)
+    total = len(rows)
+    res = [_pl_kort(r, scores.get(r["id"])) for r in rows[:limit]]
+    out: dict[str, Any] = {"antal_i_alt": total, "viser": len(res), "sorteret_efter": sorteret, "resultater": res}
+    if beskr:
+        out["filtre"] = beskr
+    out["bemaerkning"] = PRAKSIS_NOTE + (f" {total - len(res)} flere praksislinjer; indsnævr eller hæv limit." if total > len(res) else "")
+    return out
+
+
+def _pl_tekstsoeg(tekst: str, where: str, par: dict[str, Any], limit: int, scores: dict[str, float]):
+    """Semantisk (vektor) + fuldtekst over praksislinjer, rangeret med reciprocal rank fusion."""
+    from ..search.semantic import _rrf
+
+    n = max(50, limit * 8)
+    vec_rows: list[dict[str, Any]] = []
+    try:
+        from ..search.embed import embed_query
+
+        vec_rows = db.read(f"CALL db.index.vector.queryNodes('praksislinje_embedding', $n, $vec) YIELD node AS p, score "
+                           f"WHERE {where} RETURN {_PL_RETURN}, score", n=n, vec=embed_query(tekst), **par)
+    except db.QueryError:
+        raise
+    except Exception as e:  # embedding-model utilgængelig: kun fuldtekst
+        db.log(f"vektorsøgning i praksislinjer fejlede: {type(e).__name__}: {e}")
+    ft_rows: list[dict[str, Any]] = []
+    fq = lucene_queries(tekst)
+    if not fq and not vec_rows:
+        return None
+    for _tilstand, lq in fq:
+        ft_rows = db.read(f"CALL db.index.fulltext.queryNodes('praksislinje_tekst', $q, {{limit: $n}}) YIELD node AS p, score "
+                          f"WHERE {where} RETURN {_PL_RETURN}, score", q=lq, n=n, **par)
+        if ft_rows:
+            break
+    allrows = {r["id"]: r for r in (*ft_rows, *vec_rows)}
+    for r in allrows.values():
+        pass
+    fused = _rrf([{"id": r["id"], "score": r["score"]} for r in vec_rows], [{"id": r["id"], "score": r["score"]} for r in ft_rows])
+    out = []
+    for f in fused:
+        scores[f["id"]] = f["score"]
+        out.append(allrows[f["id"]])
+    return out
+
+
+@_safe
+def hent_praksislinje(id: str, max_udsagn: int = 15) -> dict[str, Any]:
+    """Én praksislinje med alle underliggende retsspørgsmål, citater og afgørelser (ledende/støttende/afvigende)."""
+    if not _antal_praksis("Praksislinje"):
+        return _tom(_INGEN_PRAKSIS.format(hvad="praksislinjer"))
+    max_udsagn = max(1, min(int(max_udsagn or 15), 60))
+    rows = db.read(f"MATCH (p:Praksislinje {{id: $id}}) RETURN {_PL_RETURN}, p.gruppe_navn AS gruppe", id=(id or "").strip())
+    if not rows:
+        ligner = db.read("MATCH (p:Praksislinje) WHERE p.id STARTS WITH $pre RETURN p.id AS id, p.titel AS titel LIMIT 5",
+                         pre=(id or "").strip()[:12])
+        return _tom(f"Ingen praksislinje med id '{id}'. Find id'er med praksislinjer(...)."
+                    + (" Lignende: " + "; ".join(f"{r['id']} ({r['titel']})" for r in ligner) if ligner else ""))
+    p = rows[0]
+    ud = db.read("""
+        MATCH (p:Praksislinje {id: $id})-[b:BASERET_PAA]->(r:Retsspoergsmaal)-[:I_AFGOERELSE]->(a:Afgoerelse)
+        RETURN b.rolle AS rolle, r.id AS rs_id, r.spoergsmaal AS spoergsmaal, r.svar AS svar, r.type AS type,
+               r.vaegt AS vaegt, r.praksisudsagn AS praksisudsagn, r.citat AS citat,
+               r.citat_verificeret AS citat_verificeret, r.afgoerende_fakta AS afgoerende_fakta,
+               a.id AS id, a.jnr AS jnr, a.dato AS dato, a.titel AS titel, a.url AS url,
+               [(a)-[:HAR_UDFALD]->(u:Udfald) | u.navn] AS udfald
+        ORDER BY a.dato DESC""", id=p["id"])
+    out: dict[str, Any] = {k: p[k] for k in ("id", "titel", "styrke", "antal_afgoerelser", "model")}
+    out["periode"] = f"{str(p['periode_fra'] or '')[:10]} – {str(p['periode_til'] or '')[:10]}"
+    out["vedroerer"] = p["vedroerer"]
+    out["gruppe"] = p["gruppe"]
+    out["gaeldende_praksis"] = p["gaeldende_praksis"]
+    if p.get("udvikling"):
+        out["udvikling"] = p["udvikling"]
+    noter = [PRAKSIS_NOTE]
+    for rolle in ("ledende", "stoettende", "afvigende"):
+        mine = [x for x in ud if x["rolle"] == rolle]
+        liste = []
+        for x in mine[:max_udsagn]:
+            liste.append({
+                "retsspoergsmaal_id": x["rs_id"], "spoergsmaal": x["spoergsmaal"], "svar": x["svar"], "type": x["type"],
+                "vaegt": x["vaegt"], "praksisudsagn": x["praksisudsagn"], "afgoerende_fakta": x["afgoerende_fakta"],
+                "citat": x["citat"], "citat_verificeret": x["citat_verificeret"],
+                "afgoerelse": afg_kort({"id": x["id"], "jnr": x["jnr"], "dato": x["dato"], "titel": x["titel"],
+                                        "udfald": x["udfald"], "url": x["url"]})})
+        out[rolle] = liste
+        if len(mine) > max_udsagn:
+            noter.append(f"{len(mine) - max_udsagn} flere {rolle} udsagn; hæv max_udsagn (max 60).")
+    out["bemaerkning"] = " ".join(noter)
+    return out
+
+
+_RS_COMMON = """
+  r.id AS id, r.spoergsmaal AS spoergsmaal, r.svar AS svar, r.type AS type, r.vaegt AS vaegt,
+  r.praksisudsagn AS praksisudsagn, r.citat AS citat, r.citat_verificeret AS citat_verificeret,
+  [(r)-[:VEDROERER]->(b:Bestemmelse) | b.label] AS bestemmelser,
+  a.id AS afg_id, a.jnr AS jnr, a.dato AS dato, a.titel AS titel, a.url AS url,
+  [(a)-[:HAR_UDFALD]->(u:Udfald) | u.navn] AS udfald, [(a)-[:I_LOVOMRAADE]->(l:Lovomraade) | l.navn] AS lovomraader,
+  [(a)-[:PAAKLAGET_AFGOERELSE_FRA]->(m:Myndighed) | m.navn] AS paaklaget_myndighed"""
+
+
+def _rs_where() -> str:
+    return f"""{FILTER}
+      AND ($typer IS NULL OR r.type IN $typer) AND ($vaegt IS NULL OR r.vaegt = $vaegt)
+      AND ($verif = false OR r.citat_verificeret = true)
+      AND ($keys IS NULL OR EXISTS {{ (r)-[:VEDROERER]->(b:Bestemmelse) WHERE b.key IN $keys }})"""
+
+
+def _rs_kort(r: dict[str, Any], score: float | None = None) -> dict[str, Any]:
+    out = {"id": r["id"], "spoergsmaal": r["spoergsmaal"], "praksisudsagn": r["praksisudsagn"], "svar": afkort(r["svar"], 300),
+           "type": r["type"], "vaegt": r["vaegt"], "bestemmelser": r["bestemmelser"], "citat": afkort(r["citat"], 500),
+           "citat_verificeret": r["citat_verificeret"],
+           "afgoerelse": afg_kort({"id": r["afg_id"], "jnr": r["jnr"], "dato": r["dato"], "titel": r["titel"],
+                                   "udfald": r["udfald"], "lovomraader": r["lovomraader"],
+                                   "paaklaget_myndighed": r["paaklaget_myndighed"], "url": r["url"]})}
+    if score is not None:
+        out["score"] = round(score, 3)
+    return out
+
+
+@_safe
+def soeg_retsspoergsmaal(tekst: str | None = None, bestemmelse: str | None = None, type: str | None = None,
+                         fra_dato: str | None = None, til_dato: str | None = None, udfald: str | None = None,
+                         vaegt: str | None = None, kun_verificerede: bool = False,
+                         limit: int = DEFAULT_LIMIT) -> dict[str, Any]:
+    """Semantisk + fuldtekst over retsspørgsmål og praksisudsagn (maskinlavede), med filtre."""
+    if not _antal_praksis("Retsspoergsmaal"):
+        return _tom(_INGEN_PRAKSIS.format(hvad="retsspørgsmål"))
+    limit = _limit(limit)
+    p, beskr = _filters(None, None, udfald, None, None, fra_dato, til_dato)
+    if bestemmelse:
+        rows_b, _ = _bestemmelse_keys(bestemmelse)
+        p["keys"] = [r["key"] for r in rows_b]
+        beskr["bestemmelse"] = [r["label"] for r in rows_b]
+    else:
+        p["keys"] = None
+    typer = None
+    if type:
+        typer = [t for t in RS_TYPER if _norm(t) == _norm(type).replace(" ", "_") or _norm(type) in _norm(t)]
+        if not typer:
+            raise _Hjaelp(f"Ukendt type '{type}'. Gyldige: {', '.join(RS_TYPER)}.")
+        beskr["type"] = typer
+    if vaegt and vaegt not in ("central", "supplerende"):
+        raise _Hjaelp("vaegt skal være 'central' eller 'supplerende'.")
+    p.update(typer=typer, vaegt=vaegt, verif=bool(kun_verificerede))
+    where = _rs_where()
+    scores: dict[str, float] = {}
+    if tekst and tekst.strip():
+        from ..search.semantic import _rrf
+
+        n = max(60, limit * 10)
+        vec_rows: list[dict[str, Any]] = []
+        try:
+            from ..search.embed import embed_query
+
+            vec_rows = db.read(f"CALL db.index.vector.queryNodes('retsspoergsmaal_embedding', $n, $vec) YIELD node AS r, score "
+                               f"MATCH (r)-[:I_AFGOERELSE]->(a:Afgoerelse) WHERE {where} RETURN {_RS_COMMON}, score",
+                               n=n, vec=embed_query(tekst), **p)
+        except db.QueryError:
+            raise
+        except Exception as e:
+            db.log(f"vektorsøgning i retsspørgsmål fejlede: {type(e).__name__}: {e}")
+            note_v = "Semantisk søgning var ikke tilgængelig; kun fuldtekst brugt."
+        ft_rows: list[dict[str, Any]] = []
+        for _t, lq in lucene_queries(tekst):
+            ft_rows = db.read(f"CALL db.index.fulltext.queryNodes('retsspoergsmaal_tekst', $q, {{limit: $n}}) YIELD node AS r, score "
+                              f"MATCH (r)-[:I_AFGOERELSE]->(a:Afgoerelse) WHERE {where} RETURN {_RS_COMMON}, score",
+                              q=lq, n=n, **p)
+            if ft_rows:
+                break
+        allrows = {r["id"]: r for r in (*ft_rows, *vec_rows)}
+        fused = _rrf([{"id": r["id"], "score": r["score"]} for r in vec_rows],
+                     [{"id": r["id"], "score": r["score"]} for r in ft_rows])
+        rows = []
+        for f in fused:
+            scores[f["id"]] = f["score"]
+            rows.append(allrows[f["id"]])
+        sorteret = "relevans"
+    else:
+        rows = db.read(f"MATCH (r:Retsspoergsmaal)-[:I_AFGOERELSE]->(a:Afgoerelse) WHERE {where} "
+                       f"RETURN {_RS_COMMON} ORDER BY a.dato DESC, r.id LIMIT 500", **p)
+        sorteret = "dato (nyeste først)"
+    if not rows:
+        return _tom("Ingen retsspørgsmål matcher. Prøv færre filtre eller andre ord. " + PRAKSIS_NOTE, filtre=beskr)
+    res = [_rs_kort(r, scores.get(r["id"])) for r in rows[:limit]]
+    out = {"antal_i_alt": len(rows), "viser": len(res), "sorteret_efter": sorteret, "resultater": res}
+    if beskr:
+        out["filtre"] = beskr
+    out["bemaerkning"] = PRAKSIS_NOTE
     return out

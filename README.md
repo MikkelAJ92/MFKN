@@ -80,6 +80,22 @@ påklaget myndighed 95 %, hjemmel 92 %, kommune 93 %, emne 99 %. Ældre
 Kendte begrænsninger: §-henvisninger uden lovnavn arver seneste nævnte lov i afsnittet;
 emner er keyword-baserede; nedlagte (før 2007) kommuner kobles ikke til `Kommune`.
 
+## Praksistolkning (LLM)
+
+Ud over regex-metadata kan grafen udvides med *hvad nævnet siger*: retsspørgsmål, praksisudsagn med ordrette citater og
+syntetiserede praksislinjer (se [docs/PRAKSIS_DESIGN.md](docs/PRAKSIS_DESIGN.md)). Det kræver Claude API-adgang (`ant auth login`,
+`ANTHROPIC_API_KEY` eller `MFKN_ANTHROPIC_API_KEY`) og koster penge; alle kommandoer viser først et estimat og kræver `--yes`.
+
+```
+mfkn-graph analyse --pilot 40 [--yes]     # trin 1 (Message Batches); uden --yes kun estimat
+mfkn-graph gennemgang                      # HTML-ark til fagperson: data/llm/gennemgang.html
+mfkn-graph analyse --alle --yes            # fuld kørsel
+mfkn-graph praksislinjer --yes             # trin 2
+mfkn-graph load-praksis                    # → Neo4j (ingen API-kald); nye MCP-værktøjer: praksislinjer, hent_praksislinje, soeg_retsspoergsmaal
+```
+
+Detaljer, omkostninger og gennemgangsprocessen: [docs/PRAKSIS_KOERSEL.md](docs/PRAKSIS_KOERSEL.md).
+
 ## Udvikling
 
 ```bash

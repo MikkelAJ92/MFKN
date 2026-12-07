@@ -25,6 +25,7 @@ except Exception:  # pragma: no cover
 
 from .tools import db, queries
 
+logging.getLogger("neo4j.notifications").setLevel(logging.ERROR)
 logging.basicConfig(stream=sys.stderr, level=logging.WARNING, format="[mfkn-praksis] %(levelname)s %(message)s")
 log = logging.getLogger("mfkn-praksis")
 
@@ -47,6 +48,13 @@ Sådan bruges værktøjerne:
 - Metadata (udfald, hjemmel, påklaget myndighed, emner, områder, kommuner) er udtrukket automatisk med regex og kan
   indeholde fejl, især i afgørelser før ca. 2016; verificér vigtige pointer i afgørelsens tekst. Tal i statistik er
   optællinger i dette korpus, ikke officielle tal. Grafen indeholder kun offentliggjorte afgørelser.
+- Praksistolkning (maskinlavet): praksislinjer(bestemmelse/emne/tekst) giver syntetiserede beskrivelser af nævnets praksis med
+  styrke (fast_praksis ... uklar_modstridende), ledende afgørelser og kildehenvisninger; hent_praksislinje viser alle underliggende
+  retsspørgsmål, ordrette citater og afgørelser; soeg_retsspoergsmaal søger semantisk/fuldtekst i de enkelte praksisudsagn;
+  hent_afgoerelse indeholder også afgørelsens analyse (resumé, retsspørgsmål, citater) hvis den findes. Praksislinjer og
+  praksisudsagn er SYNTESER lavet af en sprogmodel — CITÉR ALTID de underliggende afgørelser (jnr, dato, url) og citaterne,
+  læs afgørelsen (afsnit='naevnets_vurdering') før juridisk brug, og vær opmærksom på citat_verificeret=false (citatet kunne
+  ikke genfindes ordret i afgørelsen). Er praksistolkning ikke indlæst endnu, siger værktøjerne det i 'bemaerkning'.
 - Mangler et resultat, så læs 'bemaerkning' i svaret: den forklarer hvorfor og foreslår næste skridt.
 """
 
@@ -252,6 +260,60 @@ def citerede_domme(dom: str | None = None, limit: int = 10) -> dict[str, Any]:
     dom: sagsnummer ('C-461/13', 'c 461/13'), kaldenavn ('Weser', 'Sweetman', 'Hjertemusling') eller UfR-henvisning.
     limit: 1-50 (standard 10)."""
     return queries.citerede_domme(dom, limit)
+
+
+@_tool
+def praksislinjer(
+    bestemmelse: str | None = None,
+    emne: str | None = None,
+    tekst: str | None = None,
+    styrke: str | None = None,
+    limit: int = 10,
+) -> dict[str, Any]:
+    """Nævnets PRAKSIS på et retsspørgsmål: maskinlavede praksislinjer (synteser af mange afgørelser) med styrke, ledende
+    afgørelser og kildehenvisninger. Brug til 'hvad er nævnets praksis for naboers klageberettigelse efter mbl § 98',
+    'hvordan vurderes kumulation i screeningssager', 'er praksis ændret'. Giver det mest overblik; gå derefter til
+    hent_praksislinje for citater og afgørelser.
+
+    bestemmelse: fritekst som i praksis_for_bestemmelse ('mbl § 98', 'miljøvurderingsloven § 21').
+    emne: fx 'støj', 'screening' (se vokabular('emner')). tekst: beskrivelse/søgeord (semantisk + fuldtekst).
+    styrke: 'fast_praksis' | 'begyndende' | 'enkeltstaaende' | 'uklar_modstridende'.
+    limit: 1-50 (standard 10).
+    Svaret er SYNTESER lavet af en sprogmodel: citér de underliggende afgørelser og læs dem før juridisk brug."""
+    return queries.praksislinjer(bestemmelse, emne, tekst, styrke, limit)
+
+
+@_tool
+def hent_praksislinje(id: str, max_udsagn: int = 15) -> dict[str, Any]:
+    """Én praksislinje fuldt ud: gældende praksis, udvikling, og alle underliggende retsspørgsmål opdelt i ledende /
+    støttende / afvigende — hver med praksisudsagn, ordret citat (citat_verificeret), afgørende fakta og afgørelsen
+    (jnr, dato, udfald, url). Brug efter praksislinjer for at kunne citere kilderne.
+
+    id: praksislinjens id fra praksislinjer(...). max_udsagn: maks. udsagn pr. rolle (1-60, standard 15)."""
+    return queries.hent_praksislinje(id, max_udsagn)
+
+
+@_tool
+def soeg_retsspoergsmaal(
+    tekst: str | None = None,
+    bestemmelse: str | None = None,
+    type: str | None = None,
+    fra_dato: str | None = None,
+    til_dato: str | None = None,
+    udfald: str | None = None,
+    vaegt: str | None = None,
+    kun_verificerede: bool = False,
+    limit: int = 10,
+) -> dict[str, Any]:
+    """Søg (semantisk + fuldtekst) i de enkelte retsspørgsmål og praksisudsagn udtrukket fra afgørelserne — maskinlavet.
+    Brug til 'find hvor nævnet har taget stilling til X' på tværs af sager, med filtre. Hvert resultat har spørgsmål,
+    praksisudsagn, svar, ordret citat og afgørelsen (jnr, dato, url).
+
+    tekst: spørgsmål eller emne i fritekst. bestemmelse: fx 'mbl § 33'. type: 'materiel_fortolkning' | 'skoen' | 'proces'
+    | 'formalitet' | 'bevis_oplysning' | 'eu_ret'. fra_dato/til_dato: 'ÅÅÅÅ' eller 'ÅÅÅÅ-MM-DD'. udfald: som i
+    soeg_afgoerelser. vaegt: 'central' | 'supplerende'. kun_verificerede: true = kun udsagn hvis citat er genfundet
+    ordret i afgørelsen. limit: 1-50."""
+    return queries.soeg_retsspoergsmaal(tekst, bestemmelse, type, fra_dato, til_dato, udfald, vaegt, kun_verificerede, limit)
 
 
 def main() -> None:
