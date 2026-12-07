@@ -146,16 +146,443 @@
  "input_hash": "cb172a455b975e47",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "batch_id": "msgbatch_016EDRac9R7x28FsdzjTr4jH",
  "usage": {
-  "input_tokens": 72082,
-  "output_tokens": 32000,
+  "input_tokens": 68343,
+  "output_tokens": 15522,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
- "stop_reason": "max_tokens",
- "oprettet": "2026-12-07T17:58:51",
- "status": "fejl",
- "fejltype": "max_tokens",
- "fejl": "svaret blev afkortet; hæv max_tokens"
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T18:13:50",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Støjvejledningen som udgangspunkt – støjvilkår svarende til de vejledende grænser opretholdes\",\"gaeldende_praksis\":\"Nævnet bruger Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder (og de særlige vejledninger for fx forlystelsesparker) som målestok for støjvilkår [U19][U20][U31]. Er grænserne fastsat i overensstemmelse med de vejledende værdier for områdetypen, og er overholdelse sandsynliggjort, opretholder nævnet dem. Nævnet lægger til grund, at overholdte vilkår ikke giver væsentlige støjgener, heller ikke ved en udvidelse, der potentielt øger støjen [U39][U62][U81]. Tilsynet med overholdelsen påhviler derefter kommunen [U81][U124]. Det tillægges vægt, at myndigheden har redegjort for valget af grænser ud fra områdets karakter [U12]. Det tillægges også vægt, om der er driftsbegrænsninger eller dokumentationsvilkår, der sikrer forudsætningerne, fx produktions- og tidsbegrænsning [U13][U51][U70], aktivitetsregneark og egenkontrol [U88] eller driftsvilkår om indlevering og tomgang [U108]. Det samme gælder vilkår om akkrediteret Miljømåling – ekstern støj, som sikrer beregning efter nyeste viden [U19][U20]. Egenkontrol med adgang for kommunen til at kræve akkrediterede målinger er tilstrækkelig [U60]. En enkeltaktivitet eller intern håndtering skal blot holde sig inden for virksomhedens samlede støjvilkår, og der stilles ikke supplerende vilkår [U30][U38]. Er støjdokumentationen udført som Miljømåling – ekstern støj og viser den overholdelse, tilsidesættes myndighedens vurdering ikke [U103][U124]. Skærpelser og lempelser behandles i særskilte linjer. Afgørelserne bygger i høj grad på, at grænserne følger vejledningen, og indeholder sjældent selvstændig begrundelse.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U19\",\"U39\",\"U81\",\"U124\"],\"stoettende\":[\"U9\",\"U12\",\"U13\",\"U18\",\"U20\",\"U30\",\"U31\",\"U38\",\"U51\",\"U56\",\"U60\",\"U61\",\"U62\",\"U67\",\"U70\",\"U88\",\"U103\",\"U108\"],\"afvigende\":[]},{\"titel\":\"Skærpelse af støjgrænser og driftstid i forhold til de vejledende grænser\",\"gaeldende_praksis\":\"Hvor vilkårene svarer til de vejledende grænser, og der ikke er særlige forhold, skærper nævnet dem ikke [U28][U67]. Om myndigheden kan gå under de vejledende værdier, peger afgørelserne i forskellig retning. I 2010 fandt nævnet det rimeligt at fastsætte en skelgrænse under den vejledende værdi for erhvervsområder, når overholdelse var sandsynliggjort. Nævnet afviste dog yderligere skærpelse alene fordi andre anlæg havde strengere vilkår [U21]. I 2013 tiltrådte nævnet som praksis, at den lavere grænseværdi bør anvendes, hvis virksomheden kan overholde den [U72]. I 2017 anså nævnet en driftstidsbegrænsning, der går videre end nødvendigt for at overholde de vejledende grænser, for en skærpelse. En sådan skærpelse kræver særlige miljømæssige grunde og en konkret og særlig begrundelse [U93]. Forskellen kan delvis forklares ved, at virksomheden i 2013-sagen selv kunne overholde de skærpede grænser og alene klagede over præcedensvirkningen [U72].\",\"udvikling\":null,\"styrke\":\"uklar_modstridende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse fra 2017 kræver særlig begrundelse for skærpelse, mens en afgørelse fra 2013 anbefaler lavere grænser, når de kan overholdes, og spændingen er ikke afklaret senere.\",\"ledende\":[\"U93\"],\"stoettende\":[\"U21\",\"U28\",\"U67\"],\"afvigende\":[\"U72\"]},{\"titel\":\"Fastlæggelse af områdetype og målested (by, landzone, åbent land)\",\"gaeldende_praksis\":\"Områdetypen efter støjvejledningen fastlægges ud fra en samlet vurdering af områdets faktiske anvendelse. I en landsby lagde nævnet vægt på antallet af boliger, deres beliggenhed og antallet af virksomheder med landsbyfremmede gener [U6]. Udgangspunktet er den planlagte anvendelse, men en mere støjfølsom faktisk anvendelse er bestemmende. I et ikke-lokalplanlagt erhvervsområde lagde nævnet vægt på kommuneplanens miljøklasse og de øvrige virksomheders karakter [U100]. For en ny aktivitet er det områdets og nabolagets nuværende anvendelse, der er afgørende. En aktivitet er ny, selv om der tidligere sporadisk har været oplag, når der ikke har været permanent anvendelse eller godkendelse [U17]. For boliger i det åbne land er udgangspunktet grænserne for blandet bolig og erhverv (områdetype 3), typisk 55/45/40 dB(A) [U19][U104][U18][U70][U13][U9]. Grænserne gælder ved boligen, dvs. terrasser, plæner mv. inden for 10-15 m. Marker, også med græssende dyr, er ikke støjfølsomme [U104]. I byzone fastsættes grænsen i skel, i landzone ved opholdsarealer ved boliger [U55].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U6\",\"U100\",\"U104\"],\"stoettende\":[\"U9\",\"U13\",\"U17\",\"U18\",\"U19\",\"U55\",\"U70\"],\"afvigende\":[]},{\"titel\":\"Lempelse af vejledende støjgrænser – eksisterende virksomheder og teknisk/økonomisk vurdering\",\"gaeldende_praksis\":\"Vejledningens grænser er udgangspunktet. En afvigelse forudsætter, at driften kræver det [U45]. Den forudsætter også en konkret vurdering af de tekniske og økonomiske muligheder for at reducere støjen. En henvisning til grænser for andre virksomheder kan ikke erstatte denne vurdering [U11]. Bestående listevirksomheder vurderes som udgangspunkt som nyetablerede. Tillæg gives efter konkret vurdering, typisk højst 5 dB(A) og kun undtagelsesvis 5-10 dB(A). Lempelser bør tidsbegrænses eller følges op af revurdering [U58][U68]. Lempelsen begrænses til det dokumenterede behov, og et højt baggrundsniveau begrunder ikke en varig lempelse om natten [U68]. Overskridelser på op til 16 dB(A) kan ikke godkendes for en virksomhed, der ikke er meget stor og samfundsmæssigt betydende [U69]. En lempet grænse kan ikke videreføres ved revurdering uden undersøgelse af det aktuelle støjbidrag og af mulighederne for dæmpning [U96]. Lempelser kræver dokumentation og en proportionalitetsvurdering [U101][U78]. En lempelse mod erhvervsområdet accepteres ikke, hvis den indirekte tillader overskridelse i et nærliggende boligområde [U40]. Nævnet har efter omstændighederne accepteret en lempelse på op til 4 dB(A) mod erhverv ved lejlighedsvis støj fra en eksisterende virksomhed, der havde gennemført dæmpning [U54]. Ved betydelige overskridelser har nævnet tidsbegrænset godkendelsen og krævet en teknisk-økonomisk redegørelse [U16]. En godkendelsespligtig driftsændring, der øger støjen, reguleres ikke efter supplementet for bestående virksomheder, selv om anlægget er fra før 1974 [U114]. For flyvepladser og skydebaner gælder tilsvarende krav om teknisk/økonomisk redegørelse og proportionalitet [U7][U86][U126]. Allerede i 1999 krævede nævnet, at en lempelse efter vejledning nr. 3/1996 bygger på en vurdering af den faktiske støjudsendelse [U1].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U58\",\"U68\",\"U96\",\"U114\",\"U126\"],\"stoettende\":[\"U1\",\"U7\",\"U11\",\"U16\",\"U40\",\"U45\",\"U54\",\"U69\",\"U78\",\"U86\",\"U101\"],\"afvigende\":[]},{\"titel\":\"Udvidelser og tillægsgodkendelser – den samlede støj må ikke øges ud over gældende grænser\",\"gaeldende_praksis\":\"En udvidelse af en bestående, godkendt virksomhed bør ikke øge den samlede støj. Giver udvidelsen flere driftstimer, behandles den som ny virksomhed. Den kan kun godkendes, hvis de hidtidige grænser overholdes samlet, og de vejledende grænser overholdes i de ekstra timer [U73][U90]. Nye støjende anlæg forudsætter, at den samlede støjbelastning efter udvidelsen er lig med eller under grænseværdierne. Mangler myndigheden viden herom, kan nævnet tilføje vilkår om akkrediteret støjkortlægning [U47][U48]. Som sammenligningsgrundlag bruges normale driftsforhold, ikke arrangementer med særskilt dispensation [U8]. Nævnet har godkendt tillæg, hvor de gældende vilkår fastholdes og ikke giver adgang til øget støj [U42][U56][U57][U61]. Det gælder også udvidelser af åbningstid, hvor transporterne blot fordeles over længere tid, og den væsentligste støjkilde er upåvirket [U34][U36]. Det gælder endvidere beskedne ændringer med dokumenteret stor margin [U121] og udvidede køretider med målt overholdelse [U103]. Overskrides de vejledende grænser ved udvidelsen, kan den som udgangspunkt ikke tillades [U101].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U73\",\"U90\",\"U48\",\"U121\"],\"stoettende\":[\"U8\",\"U34\",\"U36\",\"U42\",\"U47\",\"U56\",\"U57\",\"U61\",\"U101\",\"U103\"],\"afvigende\":[]},{\"titel\":\"Krav til støjdokumentation før godkendelse\",\"gaeldende_praksis\":\"Myndigheden skal inden godkendelsen have oplysninger, der med rimelig sikkerhed viser, at virksomheden kan overholde støjvilkårene. Er overholdelse usikker, er grundlaget utilstrækkeligt. Ved en støjende kilde tæt på boliger kræves dokumentation, selv om bekendtgørelsen ikke kræver beregning [U26][U27]. Skal ansøgningen indeholde Miljømåling – ekstern støj, kan en orienterende beregning eller et mangelfuldt støjnotat ikke træde i stedet. Dokumentationen skal omfatte alle betydende kilder, driftstider, natperiode og baggrundsstøj [U85][U113][U10][U49]. At en aktivitet står på bilag 2, fritager ikke for støjberegning, når driftsrammen udvides væsentligt tæt ved grænserne [U83]. Dokumentationen skal dække alle nødvendige aktiviteter i worst case, også kortvarige natlige aktiviteter og til- og frakørsel [U94][U116]. Den skal også svare til den godkendte indretning og drift [U129]. Placeringen af støjkilder skal være den mest belastende eller retvisende [U125]. Dokumentationen skal desuden dække perioden, før en forudsat støjvold er færdig [U130]. En orienterende måling, hvor en væsentlig impulsgivende kilde ikke var i drift, er utilstrækkelig [U77]. Ældre vurderinger, der ikke er repræsentative efter større ændringer, begrunder krav om opdateret kortlægning [U82][U78]. Nævnet lægger den seneste og mest detaljerede beregning under fuld drift til grund [U29] og korrigerer for impulstillæg [U15][U59]. I konkrete tilfælde har nævnet accepteret beregninger baseret på målinger fra en lignende kilde [U32]. Det samme gælder en orienterende måling korrigeret for impuls og driftstid [U59] og en støjrapport, der ikke byggede på det endelige projekt, ved dispensation til byggestart [U33]. Mangler som disse medfører i nyere praksis, at godkendelsen anses for at lide af en væsentlig retlig mangel og hjemvises.\",\"udvikling\":\"Kravet er formuleret konsistent siden 1999 [U1] og 2010 [U26]. Fra 2021-2026 henviser nævnet til godkendelsesbekendtgørelsens § 18/19, § 21/22 og bilag 3/4 og betegner manglerne som væsentlige retlige mangler [U113][U116][U125][U129][U130]. Det er ny bestemmelsesnummerering og ikke en ændring af praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U26\",\"U94\",\"U113\",\"U125\",\"U129\",\"U130\"],\"stoettende\":[\"U1\",\"U10\",\"U15\",\"U27\",\"U29\",\"U32\",\"U33\",\"U49\",\"U59\",\"U77\",\"U78\",\"U82\",\"U83\",\"U85\",\"U116\"],\"afvigende\":[]},{\"titel\":\"Måleubestemthed indregnes ikke i godkendelsessituationen\",\"gaeldende_praksis\":\"Det er et almindeligt princip, at ubestemtheden ikke indregnes, når virksomhedens støjbelastning fastlægges ved godkendelse. Den beregnede belastning skal ligge inden for grænseværdierne. Usikkerheden fratrækkes først i en kontrol- eller indgrebssituation [U74][U123][U52]. Princippet gælder også eksisterende virksomheder, der bliver godkendelsespligtige ved produktionsudvidelse [U109]. Ved bilag 1-virksomheder skal Miljømåling – ekstern støj vise overholdelse uden inddragelse af usikkerheden [U108]. Sandsynliggør dokumentationen kun overholdelse, hvis ubestemtheden inddrages, eller accepterer myndigheden ikke signifikante overskridelser, er der en væsentlig retlig mangel [U123]. I påbuds- og fristsituationer efter § 41 har nævnet derimod vurderet overskridelsen efter fradrag af usikkerheden [U76]. Nævnet har efter omstændighederne heller ikke ophævet en godkendelse for en marginal beregnet overskridelse på under 0,5 dB ved lejlighedsvis aktivitet [U53].\",\"udvikling\":\"Princippet er fastholdt fra 2012 [U52] og 2013 [U74] til 2020 [U108][U109] og 2024 [U123]. I 2024 er det knyttet til godkendelsesbekendtgørelsens § 19 og § 22, hvilket er et nyt bestemmelsesnummer og ikke en ændret praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U74\",\"U109\",\"U123\"],\"stoettende\":[\"U52\",\"U53\",\"U76\",\"U108\"],\"afvigende\":[]},{\"titel\":\"Støjdæmpende forudsætninger og vilkår, der sikrer beregningsforudsætningerne\",\"gaeldende_praksis\":\"Er en støjdæmpende foranstaltning, fx en støjvold, en forudsætning for overholdelse, skal den kunne realiseres. Er der givet endeligt afslag på landzonetilladelse til voldene, kan godkendelse ikke meddeles [U119]. Mangler plangrundlaget endnu, men vil det blive tilvejebragt, kan godkendelsen tiltrædes med vilkår om, at anlægget ikke tages i brug, før plangrundlaget foreligger [U107]. Mangler endelig støjdokumentation for den endelige udformning, kan dette afhjælpes ved vilkår om, at anlægget ikke tages i brug før godkendt beregning [U43]. Skal voldene først være færdige senere, skal der også foreligge beregninger for mellemperioden [U130]. Vilkårene skal svare til beregningsforudsætningerne, fx antal operationer og ingen natflyvning [U132].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U107\",\"U119\",\"U130\"],\"stoettende\":[\"U43\",\"U132\"],\"afvigende\":[]},{\"titel\":\"Godkendelsespligt for ændringer og lempelse af støjvilkår (§ 33 frem for § 41)\",\"gaeldende_praksis\":\"En ændring, der kan medføre større støjbelastning af naboer, er godkendelsespligtig efter § 33, stk. 1, 2. pkt. Godkendelsespligten vurderes uden hensyn til samtidige forureningsbegrænsende tiltag [U80]. Det gælder indførelse af nye støjkilder. Myndigheden kan ikke i stedet blot lempe støjvilkårene [U41]. Det gælder også flytning af anlæg eller nedrivning af bygninger, der har virket som støjskærm [U4][U118]. I 2023 fandt et mindretal dog, at nedrivning af tanke, der ikke var opført som støjdæmpning, ikke er godkendelsespligtig [U118]. Permanente lempelser af støjgrænser og grænser over den hidtil godkendte skal afgøres efter § 33. De kan ikke meddeles som påbud efter § 41 eller som led i en revurdering, som kun kan skærpe eller fastholde [U75][U112][U117]. En ændring, der samlet reducerer aktivitet og støjkonsekvensområder, er derimod ikke godkendelsespligtig. Nye driftsvilkår fastsættes da ved påbud [U5].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U41\",\"U75\",\"U117\",\"U118\"],\"stoettende\":[\"U4\",\"U5\",\"U80\",\"U112\"],\"afvigende\":[]},{\"titel\":\"Støjvolde af affald – nyttiggørelse (K 206) eller deponering\",\"gaeldende_praksis\":\"Godkendelse af en støjvold som nyttiggørelsesanlæg forudsætter, at der er tale om et anlæg, at materialet er affald, og at der sker nyttiggørelse. Flerårig tilførsel fra ukendte lokaliteter, løbende dokumentationskrav, vilkår ud over § 19-hensyn og varig forbliven taler for et anlæg. Jord, der erstatter rene materialer i en vold med dokumenteret støjbehov, nyttiggøres efter R5 [U35][U66]. Kun den del af volden, der er nødvendig for at reducere støjen til grænseværdierne, er nyttiggørelse. Den overskydende del er deponering efter K 207 eller bilag 1, punkt 5.4 [U95][U115][U127]. Myndigheden skal have dokumentation for den nødvendige dimensionering [U115]. Ved lovliggørelse vurderes behovet ud fra virksomhedens støjpåvirkning og de tidligere godkendte volde, ikke de faktisk etablerede [U128]. Da standardvilkår ikke dækker nyttiggørelse i støjvolde, kræves konkrete vilkår på grundlag af en risikovurdering baseret på målinger og data [U102].\",\"udvikling\":\"I 2011 og 2013 fastlagde nævnet kriterierne for anlæg, affald og nyttiggørelse [U35][U66]. Fra 2017 præciserede nævnet, at kun den nødvendige del af volden er nyttiggørelse [U95]. Det er fulgt op i 2021 og 2026 som fast praksis [U115][U127][U128].\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U35\",\"U95\",\"U115\",\"U127\"],\"stoettende\":[\"U66\",\"U102\",\"U128\"],\"afvigende\":[]},{\"titel\":\"Støj fra flyvepladser og lufthavne\",\"gaeldende_praksis\":\"Vejledning nr. 5/1994 om støj fra flyvepladser er udgangspunktet [U133][U126][U64]. Eksisterende pladser skal som udgangspunkt overholde grænserne for nye pladser, fx 50 dB(A) DENL i det åbne land. Lempelser på 5-10 dB bør kun undtagelsesvis forekomme. En ældre godkendelse begrunder ikke fortsat overskridelse, men regional status og tidligere godkendelse kan indgå i vurderingen [U7]. Viser beregningerne overskridelse, kræves en teknisk/økonomisk redegørelse. Mangler den, er godkendelsen ugyldig [U126]. Viser beregningerne overholdelse, tiltrædes godkendelsen [U37][U133]. Myndigheden kan da ikke uden yderligere grundlag begrænse fx faldskærmsoperationer, som allerede vægtes tungt i beregningen [U22]. Helikopterflyvning kan støjmæssigt sidestilles med fastvingede propelfly, når støjtallene ligger i samme interval [U50][U64]. Kompensation ved reduktion af andre operationer, så den samlede TDENL ikke øges, er tilstrækkelig [U65]. Ved helikopterflyvning har støjudsendelse, tidspunkt og flyverute betydning [U89]. Den forenklede beregningsmetode kan bruges trods mindre afvigelser [U71]. Marginale ændringer på ca. 0,1 dB accepteres [U46]. Vilkårene skal svare til støjrapportens forudsætninger [U132].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U7\",\"U64\",\"U126\",\"U133\"],\"stoettende\":[\"U22\",\"U37\",\"U46\",\"U50\",\"U65\",\"U71\",\"U89\",\"U132\"],\"afvigende\":[]},{\"titel\":\"Støjvilkår for skydebaner\",\"gaeldende_praksis\":\"Standardvilkårene for skydebaner omfatter ikke støj. Støj fastsættes derfor konkret med udgangspunkt i skydebanevejledningen, for eksisterende baner efter vejledningens retningslinjer for eksisterende baner [U86][U111]. Manglende støjgrænser er en væsentlig mangel. Nævnet kan selv fastsætte en grænse ved nærmeste bolig svarende til beregningsforudsætningerne [U111][U131]. En højere grænse end den hidtil godkendte kræver § 33-godkendelse med en konkret grænse ved de berørte boliger [U112]. Efter proportionalitetsprincippet kan op til 5 enkeltliggende boliger i specielle tilfælde belastes over grænsen, retningsgivende højst 5 dB. Der lægges vægt på antal boliger og omkostninger [U86]. Skydebanens støj vurderes for sig uden støj fra andre kilder, fx vindmøller [U110]. Nye anbefalinger fra Miljøstyrelsen om beregning (2023) er ny viden, der skal inddrages, og kan føre til hjemvisning [U122]. Ændrede skyderetninger, der øger naboers støjbelastning, er godkendelsespligtige [U80].\",\"udvikling\":\"Miljøstyrelsens skrivelse af 22. marts 2023 med højere udgangsværdier for haglvåben skal inddrages i verserende sager [U122]. Det er en ændring af det faglige grundlag, ikke af nævnets principper.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U86\",\"U111\",\"U122\",\"U131\"],\"stoettende\":[\"U80\",\"U110\",\"U112\"],\"afvigende\":[]},{\"titel\":\"Hvilke støjkilder indgår i virksomhedens støjbidrag\",\"gaeldende_praksis\":\"Støjvilkår omfatter al støj fra virksomhedens drift. For landbrug omfatter de al støj fra driften på bygningsparcellen og ikke kun faste installationer. Nye maskiner skal overholde støjkravene [U14][U44]. Transport på egen ejendom er omfattet, men til- og frakørsel på offentlig vej er det ikke [U18]. Myndigheden skal dog vurdere, om til- og frakørsel kan ske uden væsentlige gener [U94][U116]. Støj fra skibe ved kaj, der betjener virksomheden, indgår, når skibenes aktiviteter er snævert forbundet med virksomhedens. Der lægges vægt på direkte lastning og losning, antal anløb og liggetider. Manglende medregning er en væsentlig retlig mangel [U25][U120]. Kortvarige aktiviteter skal medregnes [U94]. Støj fra andre virksomheder og aktiviteter indgår ikke [U110].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U14\",\"U94\",\"U120\"],\"stoettende\":[\"U18\",\"U25\",\"U44\",\"U110\",\"U116\"],\"afvigende\":[]},{\"titel\":\"Lavfrekvent støj, infralyd og vibrationer\",\"gaeldende_praksis\":\"En miljøgodkendelse regulerer al forurening, herunder vibrationer og lavfrekvent støj. Klagemyndigheden skal tage stilling hertil, selv om tilsynsmyndigheden behandler spørgsmålet særskilt [U24]. Har ansøgeren ikke oplyst om lavfrekvent støj, og regulerer godkendelsen den ikke, går forureningen ud over det godkendte, og der kan gives påbud trods retsbeskyttelsen [U3]. Uden vejledning anvendes Miljøstyrelsens orientering som udtryk for nyeste viden [U23][U98]. Grænser i overensstemmelse med orienteringen accepteres [U81]. En vibrationsgrænse skal klart kunne overholdes. Ligger målinger tæt ved grænsen, og er nye anlægs bidrag usikkert, er overholdelse ikke dokumenteret. Nævnet har da fastsat vilkår om målinger under maksimal drift, dæmpningsforanstaltninger og redegørelse for yderligere tiltag [U97][U98][U99]. Praksis bygger på få afgørelser, og vibrationssagen fra 2018 er én afgørelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U3\",\"U23\",\"U98\"],\"stoettende\":[\"U24\",\"U81\",\"U97\",\"U99\"],\"afvigende\":[]},{\"titel\":\"Krav om relevante og håndhævelige støjvilkår i godkendelsen\",\"gaeldende_praksis\":\"Vilkårene skal i relevant omfang fastsætte støjgrænser. Det er en væsentlig mangel, der kan føre til ugyldighed, at en godkendelse af en anlægstype, hvor støj er et væsentligt miljøforhold, mangler vurdering af støjbelastningen og støjvilkår. At grænserne ikke kan overholdes, eller at en endelig godkendelse kommer senere, ændrer ikke herpå [U91]. Det samme gælder skydebaner, hvor en støjgrænse er ophævet uden ny [U111][U131]. Godkendelsen skal også indeholde støjvilkår for de perioder, hvor der er drift [U94]. Ved en virksomhed med historik for overtrædelser skal vilkårene være entydige og direkte kontrollerbare med løbende opfølgning [U79]. Hvor der ikke er oplysninger om væsentlige gener, fx ved 1,5 km afstand til nærmeste bolig, har nævnet accepteret et generelt vilkår mod væsentlige støjgener [U134].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U91\",\"U111\"],\"stoettende\":[\"U79\",\"U94\",\"U131\",\"U134\"],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Støjvejledningen som udgangspunkt – støjvilkår svarende til de vejledende grænser opretholdes",
+   "gaeldende_praksis": "Nævnet bruger Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder (og de særlige vejledninger for fx forlystelsesparker) som målestok for støjvilkår [9934f54b-54f6-4e6d-859c-dca2a9e0f11e#rs2][ceef7ca2-7072-4703-b26e-764f87037a85#rs1][066f0de6-69d8-45d7-a950-3421e357589f#rs2]. Er grænserne fastsat i overensstemmelse med de vejledende værdier for områdetypen, og er overholdelse sandsynliggjort, opretholder nævnet dem. Nævnet lægger til grund, at overholdte vilkår ikke giver væsentlige støjgener, heller ikke ved en udvidelse, der potentielt øger støjen [026f4a76-b1d7-4bda-baae-6109350dc8b8#rs1][36f8cb92-c838-4e3c-845f-ae3158a11bfd#rs4][b67297d6-2f23-45ba-9fad-d762e41278e2#rs2]. Tilsynet med overholdelsen påhviler derefter kommunen [b67297d6-2f23-45ba-9fad-d762e41278e2#rs2][c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs3]. Det tillægges vægt, at myndigheden har redegjort for valget af grænser ud fra områdets karakter [327a2f09-01dd-413f-bee5-91c0ec6ecfc7#rs4]. Det tillægges også vægt, om der er driftsbegrænsninger eller dokumentationsvilkår, der sikrer forudsætningerne, fx produktions- og tidsbegrænsning [a0f6cc9c-104d-4967-ad26-9e4f8f8ea0e0#rs3][d66ed423-fb21-4f14-a882-a827d01ca11f#rs2][7cb01a58-b10e-4ea9-ada2-669d360831de#rs2], aktivitetsregneark og egenkontrol [abed1af0-025d-4dfd-8ae7-ca1fb4871bf7#rs2] eller driftsvilkår om indlevering og tomgang [1df561fb-23d1-4cde-a57e-c1f132431abe#rs2]. Det samme gælder vilkår om akkrediteret Miljømåling – ekstern støj, som sikrer beregning efter nyeste viden [9934f54b-54f6-4e6d-859c-dca2a9e0f11e#rs2][ceef7ca2-7072-4703-b26e-764f87037a85#rs1]. Egenkontrol med adgang for kommunen til at kræve akkrediterede målinger er tilstrækkelig [8827a69a-d4fc-4882-a64f-fbbd26dc74f0#rs4]. En enkeltaktivitet eller intern håndtering skal blot holde sig inden for virksomhedens samlede støjvilkår, og der stilles ikke supplerende vilkår [7760ae47-226c-4913-9bc2-08b7175c01a5#rs4][b05e402a-1471-436a-989b-f1306a62fbeb#rs4]. Er støjdokumentationen udført som Miljømåling – ekstern støj og viser den overholdelse, tilsidesættes myndighedens vurdering ikke [d1cdf495-beb4-43df-8f06-a617ce1dc5e8#rs2][c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs3]. Skærpelser og lempelser behandles i særskilte linjer. Afgørelserne bygger i høj grad på, at grænserne følger vejledningen, og indeholder sjældent selvstændig begrundelse.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "9934f54b-54f6-4e6d-859c-dca2a9e0f11e#rs2",
+    "026f4a76-b1d7-4bda-baae-6109350dc8b8#rs1",
+    "b67297d6-2f23-45ba-9fad-d762e41278e2#rs2",
+    "c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs3"
+   ],
+   "stoettende": [
+    "8d656d53-a951-46c6-bf5d-f66c5b4d69ca#rs1",
+    "327a2f09-01dd-413f-bee5-91c0ec6ecfc7#rs4",
+    "a0f6cc9c-104d-4967-ad26-9e4f8f8ea0e0#rs3",
+    "b73b20e8-d70c-469b-8fab-17d656fc9b61#rs1",
+    "ceef7ca2-7072-4703-b26e-764f87037a85#rs1",
+    "7760ae47-226c-4913-9bc2-08b7175c01a5#rs4",
+    "066f0de6-69d8-45d7-a950-3421e357589f#rs2",
+    "b05e402a-1471-436a-989b-f1306a62fbeb#rs4",
+    "d66ed423-fb21-4f14-a882-a827d01ca11f#rs2",
+    "9c2ec38e-beaa-4735-81dc-b11421a8ada1#rs2",
+    "8827a69a-d4fc-4882-a64f-fbbd26dc74f0#rs4",
+    "e9bfaddf-e96e-41ed-bb4f-aa0562c423fb#rs3",
+    "36f8cb92-c838-4e3c-845f-ae3158a11bfd#rs4",
+    "a4e4a765-ca85-4543-b2c5-6196e7ed0bc4#rs1",
+    "7cb01a58-b10e-4ea9-ada2-669d360831de#rs2",
+    "abed1af0-025d-4dfd-8ae7-ca1fb4871bf7#rs2",
+    "d1cdf495-beb4-43df-8f06-a617ce1dc5e8#rs2",
+    "1df561fb-23d1-4cde-a57e-c1f132431abe#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-1fd4cb432528a58f1571-1",
+   "periode_fra": "2008-01-18",
+   "periode_til": "2025-12-08",
+   "senest_bekraeftet": "2025-12-08",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Skærpelse af støjgrænser og driftstid i forhold til de vejledende grænser",
+   "gaeldende_praksis": "Hvor vilkårene svarer til de vejledende grænser, og der ikke er særlige forhold, skærper nævnet dem ikke [7760ae47-226c-4913-9bc2-08b7175c01a5#rs2][a4e4a765-ca85-4543-b2c5-6196e7ed0bc4#rs1]. Om myndigheden kan gå under de vejledende værdier, peger afgørelserne i forskellig retning. I 2010 fandt nævnet det rimeligt at fastsætte en skelgrænse under den vejledende værdi for erhvervsområder, når overholdelse var sandsynliggjort. Nævnet afviste dog yderligere skærpelse alene fordi andre anlæg havde strengere vilkår [53685314-1a13-44b8-a576-7657ff21ff84#rs1]. I 2013 tiltrådte nævnet som praksis, at den lavere grænseværdi bør anvendes, hvis virksomheden kan overholde den [544a6ae7-9178-4bc0-be09-3aaa5ad0446d#rs1]. I 2017 anså nævnet en driftstidsbegrænsning, der går videre end nødvendigt for at overholde de vejledende grænser, for en skærpelse. En sådan skærpelse kræver særlige miljømæssige grunde og en konkret og særlig begrundelse [251e23a8-5f6a-4c08-9a37-0c793bb26c47#rs1]. Forskellen kan delvis forklares ved, at virksomheden i 2013-sagen selv kunne overholde de skærpede grænser og alene klagede over præcedensvirkningen [544a6ae7-9178-4bc0-be09-3aaa5ad0446d#rs1].",
+   "udvikling": null,
+   "styrke": "uklar_modstridende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse fra 2017 kræver særlig begrundelse for skærpelse, mens en afgørelse fra 2013 anbefaler lavere grænser, når de kan overholdes, og spændingen er ikke afklaret senere.",
+   "ledende": [
+    "251e23a8-5f6a-4c08-9a37-0c793bb26c47#rs1"
+   ],
+   "stoettende": [
+    "53685314-1a13-44b8-a576-7657ff21ff84#rs1",
+    "7760ae47-226c-4913-9bc2-08b7175c01a5#rs2",
+    "a4e4a765-ca85-4543-b2c5-6196e7ed0bc4#rs1"
+   ],
+   "afvigende": [
+    "544a6ae7-9178-4bc0-be09-3aaa5ad0446d#rs1"
+   ],
+   "id": "pl-1fd4cb432528a58f1571-2",
+   "periode_fra": "2010-01-21",
+   "periode_til": "2017-11-06",
+   "senest_bekraeftet": "2017-11-06",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Fastlæggelse af områdetype og målested (by, landzone, åbent land)",
+   "gaeldende_praksis": "Områdetypen efter støjvejledningen fastlægges ud fra en samlet vurdering af områdets faktiske anvendelse. I en landsby lagde nævnet vægt på antallet af boliger, deres beliggenhed og antallet af virksomheder med landsbyfremmede gener [bb53d2f6-e936-41b6-9b1d-ccb8b6c7ce63#rs1]. Udgangspunktet er den planlagte anvendelse, men en mere støjfølsom faktisk anvendelse er bestemmende. I et ikke-lokalplanlagt erhvervsområde lagde nævnet vægt på kommuneplanens miljøklasse og de øvrige virksomheders karakter [2b06014c-4601-4413-a264-b3533330b8b7#rs11]. For en ny aktivitet er det områdets og nabolagets nuværende anvendelse, der er afgørende. En aktivitet er ny, selv om der tidligere sporadisk har været oplag, når der ikke har været permanent anvendelse eller godkendelse [14472f22-dece-4a13-b9cc-2c7f1143b0ad#rs1]. For boliger i det åbne land er udgangspunktet grænserne for blandet bolig og erhverv (områdetype 3), typisk 55/45/40 dB(A) [9934f54b-54f6-4e6d-859c-dca2a9e0f11e#rs2][623de56d-35e0-41c3-b2a3-c4f431cad724#rs1][b73b20e8-d70c-469b-8fab-17d656fc9b61#rs1][7cb01a58-b10e-4ea9-ada2-669d360831de#rs2][a0f6cc9c-104d-4967-ad26-9e4f8f8ea0e0#rs3][8d656d53-a951-46c6-bf5d-f66c5b4d69ca#rs1]. Grænserne gælder ved boligen, dvs. terrasser, plæner mv. inden for 10-15 m. Marker, også med græssende dyr, er ikke støjfølsomme [623de56d-35e0-41c3-b2a3-c4f431cad724#rs1]. I byzone fastsættes grænsen i skel, i landzone ved opholdsarealer ved boliger [eef38246-58bc-4160-b117-5f196d7d9848#rs5].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "bb53d2f6-e936-41b6-9b1d-ccb8b6c7ce63#rs1",
+    "2b06014c-4601-4413-a264-b3533330b8b7#rs11",
+    "623de56d-35e0-41c3-b2a3-c4f431cad724#rs1"
+   ],
+   "stoettende": [
+    "8d656d53-a951-46c6-bf5d-f66c5b4d69ca#rs1",
+    "a0f6cc9c-104d-4967-ad26-9e4f8f8ea0e0#rs3",
+    "14472f22-dece-4a13-b9cc-2c7f1143b0ad#rs1",
+    "b73b20e8-d70c-469b-8fab-17d656fc9b61#rs1",
+    "9934f54b-54f6-4e6d-859c-dca2a9e0f11e#rs2",
+    "eef38246-58bc-4160-b117-5f196d7d9848#rs5",
+    "7cb01a58-b10e-4ea9-ada2-669d360831de#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-1fd4cb432528a58f1571-3",
+   "periode_fra": "2006-11-10",
+   "periode_til": "2019-07-09",
+   "senest_bekraeftet": "2019-07-09",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Lempelse af vejledende støjgrænser – eksisterende virksomheder og teknisk/økonomisk vurdering",
+   "gaeldende_praksis": "Vejledningens grænser er udgangspunktet. En afvigelse forudsætter, at driften kræver det [cf713f6f-acba-4479-a03c-78cc9c16830f#rs1]. Den forudsætter også en konkret vurdering af de tekniske og økonomiske muligheder for at reducere støjen. En henvisning til grænser for andre virksomheder kan ikke erstatte denne vurdering [d472d7ae-37c1-4f3d-9fda-f9718b3f001a#rs2]. Bestående listevirksomheder vurderes som udgangspunkt som nyetablerede. Tillæg gives efter konkret vurdering, typisk højst 5 dB(A) og kun undtagelsesvis 5-10 dB(A). Lempelser bør tidsbegrænses eller følges op af revurdering [878f4fa6-199f-42af-8144-a1161ece575e#rs2][fac5a084-6fc5-4444-8cc4-908f6b061e6d#rs1]. Lempelsen begrænses til det dokumenterede behov, og et højt baggrundsniveau begrunder ikke en varig lempelse om natten [fac5a084-6fc5-4444-8cc4-908f6b061e6d#rs1]. Overskridelser på op til 16 dB(A) kan ikke godkendes for en virksomhed, der ikke er meget stor og samfundsmæssigt betydende [695796e3-91b4-4d4c-9c56-56b381571b9a#rs1]. En lempet grænse kan ikke videreføres ved revurdering uden undersøgelse af det aktuelle støjbidrag og af mulighederne for dæmpning [4576744c-1784-4ab3-ab7c-d439cde13cea#rs1]. Lempelser kræver dokumentation og en proportionalitetsvurdering [2b06014c-4601-4413-a264-b3533330b8b7#rs12][51ea4d0a-c3c1-456d-b1bd-8a9e3e47a671#rs2]. En lempelse mod erhvervsområdet accepteres ikke, hvis den indirekte tillader overskridelse i et nærliggende boligområde [fc02b456-b8f4-4c1d-82f5-39e8f08a589f#rs1]. Nævnet har efter omstændighederne accepteret en lempelse på op til 4 dB(A) mod erhverv ved lejlighedsvis støj fra en eksisterende virksomhed, der havde gennemført dæmpning [eef38246-58bc-4160-b117-5f196d7d9848#rs4]. Ved betydelige overskridelser har nævnet tidsbegrænset godkendelsen og krævet en teknisk-økonomisk redegørelse [ea5f6c99-47ca-4df4-8da2-0a744512a33c#rs4]. En godkendelsespligtig driftsændring, der øger støjen, reguleres ikke efter supplementet for bestående virksomheder, selv om anlægget er fra før 1974 [78a5c213-c84c-4d35-b3e7-6866a9dbaa9d#rs1]. For flyvepladser og skydebaner gælder tilsvarende krav om teknisk/økonomisk redegørelse og proportionalitet [5a9d0320-e581-4849-a69b-ac58ff97f19b#rs3][62a07f53-9ae0-460d-b8c7-08c71d6f14d8#rs2][af703009-d458-4c16-ad48-6357354856f3#rs1]. Allerede i 1999 krævede nævnet, at en lempelse efter vejledning nr. 3/1996 bygger på en vurdering af den faktiske støjudsendelse [ad566ef7-2603-4b3f-9b14-82971703d1b5#rs1].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "878f4fa6-199f-42af-8144-a1161ece575e#rs2",
+    "fac5a084-6fc5-4444-8cc4-908f6b061e6d#rs1",
+    "4576744c-1784-4ab3-ab7c-d439cde13cea#rs1",
+    "78a5c213-c84c-4d35-b3e7-6866a9dbaa9d#rs1",
+    "af703009-d458-4c16-ad48-6357354856f3#rs1"
+   ],
+   "stoettende": [
+    "ad566ef7-2603-4b3f-9b14-82971703d1b5#rs1",
+    "5a9d0320-e581-4849-a69b-ac58ff97f19b#rs3",
+    "d472d7ae-37c1-4f3d-9fda-f9718b3f001a#rs2",
+    "ea5f6c99-47ca-4df4-8da2-0a744512a33c#rs4",
+    "fc02b456-b8f4-4c1d-82f5-39e8f08a589f#rs1",
+    "cf713f6f-acba-4479-a03c-78cc9c16830f#rs1",
+    "eef38246-58bc-4160-b117-5f196d7d9848#rs4",
+    "695796e3-91b4-4d4c-9c56-56b381571b9a#rs1",
+    "51ea4d0a-c3c1-456d-b1bd-8a9e3e47a671#rs2",
+    "62a07f53-9ae0-460d-b8c7-08c71d6f14d8#rs2",
+    "2b06014c-4601-4413-a264-b3533330b8b7#rs12"
+   ],
+   "afvigende": [],
+   "id": "pl-1fd4cb432528a58f1571-4",
+   "periode_fra": "1999-07-12",
+   "periode_til": "2026-01-30",
+   "senest_bekraeftet": "2026-01-30",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Udvidelser og tillægsgodkendelser – den samlede støj må ikke øges ud over gældende grænser",
+   "gaeldende_praksis": "En udvidelse af en bestående, godkendt virksomhed bør ikke øge den samlede støj. Giver udvidelsen flere driftstimer, behandles den som ny virksomhed. Den kan kun godkendes, hvis de hidtidige grænser overholdes samlet, og de vejledende grænser overholdes i de ekstra timer [c8730cef-372f-42d7-8087-4750b8cfe5ac#rs1][c707a386-9ed9-402f-ab1f-7577b9874e74#rs9]. Nye støjende anlæg forudsætter, at den samlede støjbelastning efter udvidelsen er lig med eller under grænseværdierne. Mangler myndigheden viden herom, kan nævnet tilføje vilkår om akkrediteret støjkortlægning [9d8913f6-f01f-4e51-8a2b-8bceb36e15ff#rs1][dc69de14-98c3-49bc-8a52-c13969e7dbb7#rs3]. Som sammenligningsgrundlag bruges normale driftsforhold, ikke arrangementer med særskilt dispensation [bc3a5db6-d4ec-4e4a-b1af-5c31439b0c24#rs1]. Nævnet har godkendt tillæg, hvor de gældende vilkår fastholdes og ikke giver adgang til øget støj [9508b51f-485f-4654-82fc-e049b9220d52#rs2][9c2ec38e-beaa-4735-81dc-b11421a8ada1#rs2][9c2ec38e-beaa-4735-81dc-b11421a8ada1#rs3][e9bfaddf-e96e-41ed-bb4f-aa0562c423fb#rs3]. Det gælder også udvidelser af åbningstid, hvor transporterne blot fordeles over længere tid, og den væsentligste støjkilde er upåvirket [56583a2d-2d0b-47b1-be5b-ed9f60abcc12#rs2][81ccacea-0aa0-46f9-9141-1e7dab2fd3ed#rs2]. Det gælder endvidere beskedne ændringer med dokumenteret stor margin [a7059ad2-3abf-4322-8867-248edb35523b#rs1] og udvidede køretider med målt overholdelse [d1cdf495-beb4-43df-8f06-a617ce1dc5e8#rs2]. Overskrides de vejledende grænser ved udvidelsen, kan den som udgangspunkt ikke tillades [2b06014c-4601-4413-a264-b3533330b8b7#rs12].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "c8730cef-372f-42d7-8087-4750b8cfe5ac#rs1",
+    "c707a386-9ed9-402f-ab1f-7577b9874e74#rs9",
+    "dc69de14-98c3-49bc-8a52-c13969e7dbb7#rs3",
+    "a7059ad2-3abf-4322-8867-248edb35523b#rs1"
+   ],
+   "stoettende": [
+    "bc3a5db6-d4ec-4e4a-b1af-5c31439b0c24#rs1",
+    "56583a2d-2d0b-47b1-be5b-ed9f60abcc12#rs2",
+    "81ccacea-0aa0-46f9-9141-1e7dab2fd3ed#rs2",
+    "9508b51f-485f-4654-82fc-e049b9220d52#rs2",
+    "9d8913f6-f01f-4e51-8a2b-8bceb36e15ff#rs1",
+    "9c2ec38e-beaa-4735-81dc-b11421a8ada1#rs2",
+    "9c2ec38e-beaa-4735-81dc-b11421a8ada1#rs3",
+    "e9bfaddf-e96e-41ed-bb4f-aa0562c423fb#rs3",
+    "2b06014c-4601-4413-a264-b3533330b8b7#rs12",
+    "d1cdf495-beb4-43df-8f06-a617ce1dc5e8#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-1fd4cb432528a58f1571-5",
+   "periode_fra": "2007-12-17",
+   "periode_til": "2024-05-28",
+   "senest_bekraeftet": "2024-05-28",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Krav til støjdokumentation før godkendelse",
+   "gaeldende_praksis": "Myndigheden skal inden godkendelsen have oplysninger, der med rimelig sikkerhed viser, at virksomheden kan overholde støjvilkårene. Er overholdelse usikker, er grundlaget utilstrækkeligt. Ved en støjende kilde tæt på boliger kræves dokumentation, selv om bekendtgørelsen ikke kræver beregning [1672ba2d-f2d5-4ab3-881a-18af07f33a10#rs1][1672ba2d-f2d5-4ab3-881a-18af07f33a10#rs3]. Skal ansøgningen indeholde Miljømåling – ekstern støj, kan en orienterende beregning eller et mangelfuldt støjnotat ikke træde i stedet. Dokumentationen skal omfatte alle betydende kilder, driftstider, natperiode og baggrundsstøj [a7b85492-268e-4df7-bc53-dc5f926322be#rs1][3bf84dfd-6c24-4808-84e7-ec8a09ddb081#rs1][0821709c-6385-4eef-badb-948b48199787#rs4][be61a277-415b-49e5-9580-a327b05e88b9#rs4]. At en aktivitet står på bilag 2, fritager ikke for støjberegning, når driftsrammen udvides væsentligt tæt ved grænserne [28373758-1f5f-4a71-9022-8627774d5179#rs1]. Dokumentationen skal dække alle nødvendige aktiviteter i worst case, også kortvarige natlige aktiviteter og til- og frakørsel [52d274b3-f80e-4473-9ee1-56f459c0e1bb#rs3][7da6a20d-946e-49a4-8d8c-4e5b209429b6#rs2]. Den skal også svare til den godkendte indretning og drift [7e4673ea-e98a-4321-aa4a-b97d2b48b37e#rs2]. Placeringen af støjkilder skal være den mest belastende eller retvisende [f0dc2feb-a82c-4088-bd90-7382b213b632#rs1]. Dokumentationen skal desuden dække perioden, før en forudsat støjvold er færdig [b16c0a21-b7c7-4a64-9c62-d4271dbac11e#rs1]. En orienterende måling, hvor en væsentlig impulsgivende kilde ikke var i drift, er utilstrækkelig [c7dd53df-f3cc-4ae9-acac-8822801a6c7d#rs3]. Ældre vurderinger, der ikke er repræsentative efter større ændringer, begrunder krav om opdateret kortlægning [b67297d6-2f23-45ba-9fad-d762e41278e2#rs4][51ea4d0a-c3c1-456d-b1bd-8a9e3e47a671#rs2]. Nævnet lægger den seneste og mest detaljerede beregning under fuld drift til grund [7760ae47-226c-4913-9bc2-08b7175c01a5#rs3] og korrigerer for impulstillæg [4a4b42ec-4909-4886-9593-b96e660b24ad#rs1][8827a69a-d4fc-4882-a64f-fbbd26dc74f0#rs1]. I konkrete tilfælde har nævnet accepteret beregninger baseret på målinger fra en lignende kilde [599a05e0-c0c0-4f4e-b5b6-2318d97d7567#rs3]. Det samme gælder en orienterende måling korrigeret for impuls og driftstid [8827a69a-d4fc-4882-a64f-fbbd26dc74f0#rs1] og en støjrapport, der ikke byggede på det endelige projekt, ved dispensation til byggestart [1a8f6308-c768-49b3-9b09-053fc336bc3f#rs3]. Mangler som disse medfører i nyere praksis, at godkendelsen anses for at lide af en væsentlig retlig mangel og hjemvises.",
+   "udvikling": "Kravet er formuleret konsistent siden 1999 [ad566ef7-2603-4b3f-9b14-82971703d1b5#rs1] og 2010 [1672ba2d-f2d5-4ab3-881a-18af07f33a10#rs1]. Fra 2021-2026 henviser nævnet til godkendelsesbekendtgørelsens § 18/19, § 21/22 og bilag 3/4 og betegner manglerne som væsentlige retlige mangler [3bf84dfd-6c24-4808-84e7-ec8a09ddb081#rs1][7da6a20d-946e-49a4-8d8c-4e5b209429b6#rs2][f0dc2feb-a82c-4088-bd90-7382b213b632#rs1][7e4673ea-e98a-4321-aa4a-b97d2b48b37e#rs2][b16c0a21-b7c7-4a64-9c62-d4271dbac11e#rs1]. Det er ny bestemmelsesnummerering og ikke en ændring af praksis.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "1672ba2d-f2d5-4ab3-881a-18af07f33a10#rs1",
+    "52d274b3-f80e-4473-9ee1-56f459c0e1bb#rs3",
+    "3bf84dfd-6c24-4808-84e7-ec8a09ddb081#rs1",
+    "f0dc2feb-a82c-4088-bd90-7382b213b632#rs1",
+    "7e4673ea-e98a-4321-aa4a-b97d2b48b37e#rs2",
+    "b16c0a21-b7c7-4a64-9c62-d4271dbac11e#rs1"
+   ],
+   "stoettende": [
+    "ad566ef7-2603-4b3f-9b14-82971703d1b5#rs1",
+    "0821709c-6385-4eef-badb-948b48199787#rs4",
+    "4a4b42ec-4909-4886-9593-b96e660b24ad#rs1",
+    "1672ba2d-f2d5-4ab3-881a-18af07f33a10#rs3",
+    "7760ae47-226c-4913-9bc2-08b7175c01a5#rs3",
+    "599a05e0-c0c0-4f4e-b5b6-2318d97d7567#rs3",
+    "1a8f6308-c768-49b3-9b09-053fc336bc3f#rs3",
+    "be61a277-415b-49e5-9580-a327b05e88b9#rs4",
+    "8827a69a-d4fc-4882-a64f-fbbd26dc74f0#rs1",
+    "c7dd53df-f3cc-4ae9-acac-8822801a6c7d#rs3",
+    "51ea4d0a-c3c1-456d-b1bd-8a9e3e47a671#rs2",
+    "b67297d6-2f23-45ba-9fad-d762e41278e2#rs4",
+    "28373758-1f5f-4a71-9022-8627774d5179#rs1",
+    "a7b85492-268e-4df7-bc53-dc5f926322be#rs1",
+    "7da6a20d-946e-49a4-8d8c-4e5b209429b6#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-1fd4cb432528a58f1571-6",
+   "periode_fra": "1999-07-12",
+   "periode_til": "2026-05-28",
+   "senest_bekraeftet": "2026-05-28",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Måleubestemthed indregnes ikke i godkendelsessituationen",
+   "gaeldende_praksis": "Det er et almindeligt princip, at ubestemtheden ikke indregnes, når virksomhedens støjbelastning fastlægges ved godkendelse. Den beregnede belastning skal ligge inden for grænseværdierne. Usikkerheden fratrækkes først i en kontrol- eller indgrebssituation [c8730cef-372f-42d7-8087-4750b8cfe5ac#rs2][79df0f49-465d-403d-bee7-289fb5b861ba#rs1][eef38246-58bc-4160-b117-5f196d7d9848#rs2]. Princippet gælder også eksisterende virksomheder, der bliver godkendelsespligtige ved produktionsudvidelse [1ef4b90b-9344-43f2-bfe5-63495b10cbbf#rs2]. Ved bilag 1-virksomheder skal Miljømåling – ekstern støj vise overholdelse uden inddragelse af usikkerheden [1df561fb-23d1-4cde-a57e-c1f132431abe#rs2]. Sandsynliggør dokumentationen kun overholdelse, hvis ubestemtheden inddrages, eller accepterer myndigheden ikke signifikante overskridelser, er der en væsentlig retlig mangel [79df0f49-465d-403d-bee7-289fb5b861ba#rs1]. I påbuds- og fristsituationer efter § 41 har nævnet derimod vurderet overskridelsen efter fradrag af usikkerheden [6b3ffa5a-bfdd-4acd-b753-cef53efb2c13#rs2]. Nævnet har efter omstændighederne heller ikke ophævet en godkendelse for en marginal beregnet overskridelse på under 0,5 dB ved lejlighedsvis aktivitet [eef38246-58bc-4160-b117-5f196d7d9848#rs3].",
+   "udvikling": "Princippet er fastholdt fra 2012 [eef38246-58bc-4160-b117-5f196d7d9848#rs2] og 2013 [c8730cef-372f-42d7-8087-4750b8cfe5ac#rs2] til 2020 [1df561fb-23d1-4cde-a57e-c1f132431abe#rs2][1ef4b90b-9344-43f2-bfe5-63495b10cbbf#rs2] og 2024 [79df0f49-465d-403d-bee7-289fb5b861ba#rs1]. I 2024 er det knyttet til godkendelsesbekendtgørelsens § 19 og § 22, hvilket er et nyt bestemmelsesnummer og ikke en ændret praksis.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "c8730cef-372f-42d7-8087-4750b8cfe5ac#rs2",
+    "1ef4b90b-9344-43f2-bfe5-63495b10cbbf#rs2",
+    "79df0f49-465d-403d-bee7-289fb5b861ba#rs1"
+   ],
+   "stoettende": [
+    "eef38246-58bc-4160-b117-5f196d7d9848#rs2",
+    "eef38246-58bc-4160-b117-5f196d7d9848#rs3",
+    "6b3ffa5a-bfdd-4acd-b753-cef53efb2c13#rs2",
+    "1df561fb-23d1-4cde-a57e-c1f132431abe#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-1fd4cb432528a58f1571-7",
+   "periode_fra": "2012-06-12",
+   "periode_til": "2024-08-30",
+   "senest_bekraeftet": "2024-08-30",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Støjdæmpende forudsætninger og vilkår, der sikrer beregningsforudsætningerne",
+   "gaeldende_praksis": "Er en støjdæmpende foranstaltning, fx en støjvold, en forudsætning for overholdelse, skal den kunne realiseres. Er der givet endeligt afslag på landzonetilladelse til voldene, kan godkendelse ikke meddeles [969a77a6-3fe7-4000-b638-c28213ac2681#rs1]. Mangler plangrundlaget endnu, men vil det blive tilvejebragt, kan godkendelsen tiltrædes med vilkår om, at anlægget ikke tages i brug, før plangrundlaget foreligger [994b12ef-d51d-466c-9142-98ba4d325caf#rs5]. Mangler endelig støjdokumentation for den endelige udformning, kan dette afhjælpes ved vilkår om, at anlægget ikke tages i brug før godkendt beregning [048569dd-f336-481c-a0a0-65205d95e71e#rs4]. Skal voldene først være færdige senere, skal der også foreligge beregninger for mellemperioden [b16c0a21-b7c7-4a64-9c62-d4271dbac11e#rs1]. Vilkårene skal svare til beregningsforudsætningerne, fx antal operationer og ingen natflyvning [b57c14a9-e465-4fee-ae60-05c06b7036ef#rs6].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "994b12ef-d51d-466c-9142-98ba4d325caf#rs5",
+    "969a77a6-3fe7-4000-b638-c28213ac2681#rs1",
+    "b16c0a21-b7c7-4a64-9c62-d4271dbac11e#rs1"
+   ],
+   "stoettende": [
+    "048569dd-f336-481c-a0a0-65205d95e71e#rs4",
+    "b57c14a9-e465-4fee-ae60-05c06b7036ef#rs6"
+   ],
+   "afvigende": [],
+   "id": "pl-1fd4cb432528a58f1571-8",
+   "periode_fra": "2011-06-30",
+   "periode_til": "2026-07-08",
+   "senest_bekraeftet": "2026-07-08",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Godkendelsespligt for ændringer og lempelse af støjvilkår (§ 33 frem for § 41)",
+   "gaeldende_praksis": "En ændring, der kan medføre større støjbelastning af naboer, er godkendelsespligtig efter § 33, stk. 1, 2. pkt. Godkendelsespligten vurderes uden hensyn til samtidige forureningsbegrænsende tiltag [3f60bdad-2abe-48b3-a98f-9691fd0a83d1#rs1]. Det gælder indførelse af nye støjkilder. Myndigheden kan ikke i stedet blot lempe støjvilkårene [fc02b456-b8f4-4c1d-82f5-39e8f08a589f#rs3]. Det gælder også flytning af anlæg eller nedrivning af bygninger, der har virket som støjskærm [bf67ad6c-1dbf-44ea-b70e-fa64000f3f5c#rs3][ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs2]. I 2023 fandt et mindretal dog, at nedrivning af tanke, der ikke var opført som støjdæmpning, ikke er godkendelsespligtig [ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs2]. Permanente lempelser af støjgrænser og grænser over den hidtil godkendte skal afgøres efter § 33. De kan ikke meddeles som påbud efter § 41 eller som led i en revurdering, som kun kan skærpe eller fastholde [6b3ffa5a-bfdd-4acd-b753-cef53efb2c13#rs1][e8bb8bef-adf5-4fce-bb9f-c22a8003b3a7#rs3][ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs1]. En ændring, der samlet reducerer aktivitet og støjkonsekvensområder, er derimod ikke godkendelsespligtig. Nye driftsvilkår fastsættes da ved påbud [35ec3065-35cf-48e8-a90e-91889a195f83#rs7].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "fc02b456-b8f4-4c1d-82f5-39e8f08a589f#rs3",
+    "6b3ffa5a-bfdd-4acd-b753-cef53efb2c13#rs1",
+    "ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs1",
+    "ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs2"
+   ],
+   "stoettende": [
+    "bf67ad6c-1dbf-44ea-b70e-fa64000f3f5c#rs3",
+    "35ec3065-35cf-48e8-a90e-91889a195f83#rs7",
+    "3f60bdad-2abe-48b3-a98f-9691fd0a83d1#rs1",
+    "e8bb8bef-adf5-4fce-bb9f-c22a8003b3a7#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-1fd4cb432528a58f1571-9",
+   "periode_fra": "2003-11-04",
+   "periode_til": "2023-03-27",
+   "senest_bekraeftet": "2023-03-27",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Støjvolde af affald – nyttiggørelse (K 206) eller deponering",
+   "gaeldende_praksis": "Godkendelse af en støjvold som nyttiggørelsesanlæg forudsætter, at der er tale om et anlæg, at materialet er affald, og at der sker nyttiggørelse. Flerårig tilførsel fra ukendte lokaliteter, løbende dokumentationskrav, vilkår ud over § 19-hensyn og varig forbliven taler for et anlæg. Jord, der erstatter rene materialer i en vold med dokumenteret støjbehov, nyttiggøres efter R5 [3879e675-3848-445c-bc52-bc60a27869fb#rs2][278d0301-bbd5-4def-a90a-34c265dc1739#rs3]. Kun den del af volden, der er nødvendig for at reducere støjen til grænseværdierne, er nyttiggørelse. Den overskydende del er deponering efter K 207 eller bilag 1, punkt 5.4 [8a96a572-1874-4222-ac20-09a94b723c1a#rs1][15940718-f654-4162-9095-f1129fa068a4#rs1][666cce8c-b008-4de6-b43f-8f65439c1ade#rs1]. Myndigheden skal have dokumentation for den nødvendige dimensionering [15940718-f654-4162-9095-f1129fa068a4#rs1]. Ved lovliggørelse vurderes behovet ud fra virksomhedens støjpåvirkning og de tidligere godkendte volde, ikke de faktisk etablerede [666cce8c-b008-4de6-b43f-8f65439c1ade#rs2]. Da standardvilkår ikke dækker nyttiggørelse i støjvolde, kræves konkrete vilkår på grundlag af en risikovurdering baseret på målinger og data [2b06014c-4601-4413-a264-b3533330b8b7#rs16].",
+   "udvikling": "I 2011 og 2013 fastlagde nævnet kriterierne for anlæg, affald og nyttiggørelse [3879e675-3848-445c-bc52-bc60a27869fb#rs2][278d0301-bbd5-4def-a90a-34c265dc1739#rs3]. Fra 2017 præciserede nævnet, at kun den nødvendige del af volden er nyttiggørelse [8a96a572-1874-4222-ac20-09a94b723c1a#rs1]. Det er fulgt op i 2021 og 2026 som fast praksis [15940718-f654-4162-9095-f1129fa068a4#rs1][666cce8c-b008-4de6-b43f-8f65439c1ade#rs1][666cce8c-b008-4de6-b43f-8f65439c1ade#rs2].",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "3879e675-3848-445c-bc52-bc60a27869fb#rs2",
+    "8a96a572-1874-4222-ac20-09a94b723c1a#rs1",
+    "15940718-f654-4162-9095-f1129fa068a4#rs1",
+    "666cce8c-b008-4de6-b43f-8f65439c1ade#rs1"
+   ],
+   "stoettende": [
+    "278d0301-bbd5-4def-a90a-34c265dc1739#rs3",
+    "2b06014c-4601-4413-a264-b3533330b8b7#rs16",
+    "666cce8c-b008-4de6-b43f-8f65439c1ade#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-1fd4cb432528a58f1571-10",
+   "periode_fra": "2011-01-25",
+   "periode_til": "2026-04-01",
+   "senest_bekraeftet": "2026-04-01",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Støj fra flyvepladser og lufthavne",
+   "gaeldende_praksis": "Vejledning nr. 5/1994 om støj fra flyvepladser er udgangspunktet [b57c14a9-e465-4fee-ae60-05c06b7036ef#rs7][af703009-d458-4c16-ad48-6357354856f3#rs1][a7492436-c1e7-43f1-889a-04a9ccf4a077#rs1]. Eksisterende pladser skal som udgangspunkt overholde grænserne for nye pladser, fx 50 dB(A) DENL i det åbne land. Lempelser på 5-10 dB bør kun undtagelsesvis forekomme. En ældre godkendelse begrunder ikke fortsat overskridelse, men regional status og tidligere godkendelse kan indgå i vurderingen [5a9d0320-e581-4849-a69b-ac58ff97f19b#rs3]. Viser beregningerne overskridelse, kræves en teknisk/økonomisk redegørelse. Mangler den, er godkendelsen ugyldig [af703009-d458-4c16-ad48-6357354856f3#rs1]. Viser beregningerne overholdelse, tiltrædes godkendelsen [fed182fd-317a-401d-aa8d-8ac68995cabc#rs1][b57c14a9-e465-4fee-ae60-05c06b7036ef#rs7]. Myndigheden kan da ikke uden yderligere grundlag begrænse fx faldskærmsoperationer, som allerede vægtes tungt i beregningen [186355f9-1fa5-496a-ad15-a6c2e6d6c480#rs3]. Helikopterflyvning kan støjmæssigt sidestilles med fastvingede propelfly, når støjtallene ligger i samme interval [bda3c883-2dbb-413d-aded-6b963e4ed837#rs1][a7492436-c1e7-43f1-889a-04a9ccf4a077#rs1]. Kompensation ved reduktion af andre operationer, så den samlede TDENL ikke øges, er tilstrækkelig [a7492436-c1e7-43f1-889a-04a9ccf4a077#rs2]. Ved helikopterflyvning har støjudsendelse, tidspunkt og flyverute betydning [a5413a7d-b229-4521-aa06-fad472533881#rs4]. Den forenklede beregningsmetode kan bruges trods mindre afvigelser [0816a1d3-3454-4b2d-96e2-5d9be9d70ba2#rs3]. Marginale ændringer på ca. 0,1 dB accepteres [0ab88181-e2af-40a2-a95e-0b9edf9893ed#rs1]. Vilkårene skal svare til støjrapportens forudsætninger [b57c14a9-e465-4fee-ae60-05c06b7036ef#rs6].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "5a9d0320-e581-4849-a69b-ac58ff97f19b#rs3",
+    "a7492436-c1e7-43f1-889a-04a9ccf4a077#rs1",
+    "af703009-d458-4c16-ad48-6357354856f3#rs1",
+    "b57c14a9-e465-4fee-ae60-05c06b7036ef#rs7"
+   ],
+   "stoettende": [
+    "186355f9-1fa5-496a-ad15-a6c2e6d6c480#rs3",
+    "fed182fd-317a-401d-aa8d-8ac68995cabc#rs1",
+    "0ab88181-e2af-40a2-a95e-0b9edf9893ed#rs1",
+    "bda3c883-2dbb-413d-aded-6b963e4ed837#rs1",
+    "a7492436-c1e7-43f1-889a-04a9ccf4a077#rs2",
+    "0816a1d3-3454-4b2d-96e2-5d9be9d70ba2#rs3",
+    "a5413a7d-b229-4521-aa06-fad472533881#rs4",
+    "b57c14a9-e465-4fee-ae60-05c06b7036ef#rs6"
+   ],
+   "afvigende": [],
+   "id": "pl-1fd4cb432528a58f1571-11",
+   "periode_fra": "2006-11-15",
+   "periode_til": "2026-07-08",
+   "senest_bekraeftet": "2026-07-08",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Støjvilkår for skydebaner",
+   "gaeldende_praksis": "Standardvilkårene for skydebaner omfatter ikke støj. Støj fastsættes derfor konkret med udgangspunkt i skydebanevejledningen, for eksisterende baner efter vejledningens retningslinjer for eksisterende baner [62a07f53-9ae0-460d-b8c7-08c71d6f14d8#rs2][e8bb8bef-adf5-4fce-bb9f-c22a8003b3a7#rs1]. Manglende støjgrænser er en væsentlig mangel. Nævnet kan selv fastsætte en grænse ved nærmeste bolig svarende til beregningsforudsætningerne [e8bb8bef-adf5-4fce-bb9f-c22a8003b3a7#rs1][fe13231d-410a-4d58-8005-0e4aec762477#rs3]. En højere grænse end den hidtil godkendte kræver § 33-godkendelse med en konkret grænse ved de berørte boliger [e8bb8bef-adf5-4fce-bb9f-c22a8003b3a7#rs3]. Efter proportionalitetsprincippet kan op til 5 enkeltliggende boliger i specielle tilfælde belastes over grænsen, retningsgivende højst 5 dB. Der lægges vægt på antal boliger og omkostninger [62a07f53-9ae0-460d-b8c7-08c71d6f14d8#rs2]. Skydebanens støj vurderes for sig uden støj fra andre kilder, fx vindmøller [caf981ca-c97f-4aa6-a9b0-f94e91e04d51#rs1]. Nye anbefalinger fra Miljøstyrelsen om beregning (2023) er ny viden, der skal inddrages, og kan føre til hjemvisning [a896d9b2-c113-4f4d-802a-2479a4500252#rs1]. Ændrede skyderetninger, der øger naboers støjbelastning, er godkendelsespligtige [3f60bdad-2abe-48b3-a98f-9691fd0a83d1#rs1].",
+   "udvikling": "Miljøstyrelsens skrivelse af 22. marts 2023 med højere udgangsværdier for haglvåben skal inddrages i verserende sager [a896d9b2-c113-4f4d-802a-2479a4500252#rs1]. Det er en ændring af det faglige grundlag, ikke af nævnets principper.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "62a07f53-9ae0-460d-b8c7-08c71d6f14d8#rs2",
+    "e8bb8bef-adf5-4fce-bb9f-c22a8003b3a7#rs1",
+    "a896d9b2-c113-4f4d-802a-2479a4500252#rs1",
+    "fe13231d-410a-4d58-8005-0e4aec762477#rs3"
+   ],
+   "stoettende": [
+    "3f60bdad-2abe-48b3-a98f-9691fd0a83d1#rs1",
+    "caf981ca-c97f-4aa6-a9b0-f94e91e04d51#rs1",
+    "e8bb8bef-adf5-4fce-bb9f-c22a8003b3a7#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-1fd4cb432528a58f1571-12",
+   "periode_fra": "2014-06-27",
+   "periode_til": "2026-06-17",
+   "senest_bekraeftet": "2026-06-17",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Hvilke støjkilder indgår i virksomhedens støjbidrag",
+   "gaeldende_praksis": "Støjvilkår omfatter al støj fra virksomhedens drift. For landbrug omfatter de al støj fra driften på bygningsparcellen og ikke kun faste installationer. Nye maskiner skal overholde støjkravene [b4164999-8ece-4630-a83e-05c0d5890fb2#rs3][c6f8d4cc-0386-4e07-936a-21bba524d32d#rs2]. Transport på egen ejendom er omfattet, men til- og frakørsel på offentlig vej er det ikke [b73b20e8-d70c-469b-8fab-17d656fc9b61#rs1]. Myndigheden skal dog vurdere, om til- og frakørsel kan ske uden væsentlige gener [52d274b3-f80e-4473-9ee1-56f459c0e1bb#rs3][7da6a20d-946e-49a4-8d8c-4e5b209429b6#rs2]. Støj fra skibe ved kaj, der betjener virksomheden, indgår, når skibenes aktiviteter er snævert forbundet med virksomhedens. Der lægges vægt på direkte lastning og losning, antal anløb og liggetider. Manglende medregning er en væsentlig retlig mangel [64dfd85d-7e41-4979-93f9-949be0b1c055#rs2][1d1492be-0230-46be-ad5a-8ac66dc3079f#rs1]. Kortvarige aktiviteter skal medregnes [52d274b3-f80e-4473-9ee1-56f459c0e1bb#rs3]. Støj fra andre virksomheder og aktiviteter indgår ikke [caf981ca-c97f-4aa6-a9b0-f94e91e04d51#rs1].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "b4164999-8ece-4630-a83e-05c0d5890fb2#rs3",
+    "52d274b3-f80e-4473-9ee1-56f459c0e1bb#rs3",
+    "1d1492be-0230-46be-ad5a-8ac66dc3079f#rs1"
+   ],
+   "stoettende": [
+    "b73b20e8-d70c-469b-8fab-17d656fc9b61#rs1",
+    "64dfd85d-7e41-4979-93f9-949be0b1c055#rs2",
+    "c6f8d4cc-0386-4e07-936a-21bba524d32d#rs2",
+    "caf981ca-c97f-4aa6-a9b0-f94e91e04d51#rs1",
+    "7da6a20d-946e-49a4-8d8c-4e5b209429b6#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-1fd4cb432528a58f1571-13",
+   "periode_fra": "2008-08-01",
+   "periode_til": "2023-11-29",
+   "senest_bekraeftet": "2023-11-29",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Lavfrekvent støj, infralyd og vibrationer",
+   "gaeldende_praksis": "En miljøgodkendelse regulerer al forurening, herunder vibrationer og lavfrekvent støj. Klagemyndigheden skal tage stilling hertil, selv om tilsynsmyndigheden behandler spørgsmålet særskilt [0c7bcf91-537b-4acb-a226-f8bf9ea15836#rs1]. Har ansøgeren ikke oplyst om lavfrekvent støj, og regulerer godkendelsen den ikke, går forureningen ud over det godkendte, og der kan gives påbud trods retsbeskyttelsen [a11f8d48-2b17-49c4-baf0-4034887ddf64#rs1]. Uden vejledning anvendes Miljøstyrelsens orientering som udtryk for nyeste viden [11a25960-4802-40e8-b3b7-29635468bb93#rs2][20a4f659-007a-41c1-b92c-3f13e49634a2#rs3]. Grænser i overensstemmelse med orienteringen accepteres [b67297d6-2f23-45ba-9fad-d762e41278e2#rs2]. En vibrationsgrænse skal klart kunne overholdes. Ligger målinger tæt ved grænsen, og er nye anlægs bidrag usikkert, er overholdelse ikke dokumenteret. Nævnet har da fastsat vilkår om målinger under maksimal drift, dæmpningsforanstaltninger og redegørelse for yderligere tiltag [20a4f659-007a-41c1-b92c-3f13e49634a2#rs1][20a4f659-007a-41c1-b92c-3f13e49634a2#rs3][20a4f659-007a-41c1-b92c-3f13e49634a2#rs4]. Praksis bygger på få afgørelser, og vibrationssagen fra 2018 er én afgørelse.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "a11f8d48-2b17-49c4-baf0-4034887ddf64#rs1",
+    "11a25960-4802-40e8-b3b7-29635468bb93#rs2",
+    "20a4f659-007a-41c1-b92c-3f13e49634a2#rs3"
+   ],
+   "stoettende": [
+    "0c7bcf91-537b-4acb-a226-f8bf9ea15836#rs1",
+    "b67297d6-2f23-45ba-9fad-d762e41278e2#rs2",
+    "20a4f659-007a-41c1-b92c-3f13e49634a2#rs1",
+    "20a4f659-007a-41c1-b92c-3f13e49634a2#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-1fd4cb432528a58f1571-14",
+   "periode_fra": "2003-05-13",
+   "periode_til": "2018-05-01",
+   "senest_bekraeftet": "2018-05-01",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Krav om relevante og håndhævelige støjvilkår i godkendelsen",
+   "gaeldende_praksis": "Vilkårene skal i relevant omfang fastsætte støjgrænser. Det er en væsentlig mangel, der kan føre til ugyldighed, at en godkendelse af en anlægstype, hvor støj er et væsentligt miljøforhold, mangler vurdering af støjbelastningen og støjvilkår. At grænserne ikke kan overholdes, eller at en endelig godkendelse kommer senere, ændrer ikke herpå [97235d28-013e-439b-8044-a014ff5fa268#rs1]. Det samme gælder skydebaner, hvor en støjgrænse er ophævet uden ny [e8bb8bef-adf5-4fce-bb9f-c22a8003b3a7#rs1][fe13231d-410a-4d58-8005-0e4aec762477#rs3]. Godkendelsen skal også indeholde støjvilkår for de perioder, hvor der er drift [52d274b3-f80e-4473-9ee1-56f459c0e1bb#rs3]. Ved en virksomhed med historik for overtrædelser skal vilkårene være entydige og direkte kontrollerbare med løbende opfølgning [d73779cd-daf4-4f1f-a97a-c8114277a01d#rs4]. Hvor der ikke er oplysninger om væsentlige gener, fx ved 1,5 km afstand til nærmeste bolig, har nævnet accepteret et generelt vilkår mod væsentlige støjgener [dd81cff6-2460-486c-a229-4f677ff78894#rs1].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "97235d28-013e-439b-8044-a014ff5fa268#rs1",
+    "e8bb8bef-adf5-4fce-bb9f-c22a8003b3a7#rs1"
+   ],
+   "stoettende": [
+    "d73779cd-daf4-4f1f-a97a-c8114277a01d#rs4",
+    "52d274b3-f80e-4473-9ee1-56f459c0e1bb#rs3",
+    "fe13231d-410a-4d58-8005-0e4aec762477#rs3",
+    "dd81cff6-2460-486c-a229-4f677ff78894#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-1fd4cb432528a58f1571-15",
+   "periode_fra": "2014-06-12",
+   "periode_til": "2026-07-08",
+   "senest_bekraeftet": "2026-07-08",
+   "lovskift_efter": []
+  }
+ ]
 }

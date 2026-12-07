@@ -142,16 +142,450 @@
  "input_hash": "1d6a4a9c2c480e3d",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "batch_id": "msgbatch_016EDRac9R7x28FsdzjTr4jH",
  "usage": {
-  "input_tokens": 64643,
-  "output_tokens": 32000,
+  "input_tokens": 60993,
+  "output_tokens": 16090,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
- "stop_reason": "max_tokens",
- "oprettet": "2026-12-07T17:58:51",
- "status": "fejl",
- "fejltype": "max_tokens",
- "fejl": "svaret blev afkortet; hæv max_tokens"
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T18:13:50",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Støjmålinger som afgørelsesgrundlag – Miljømåling, orienterende målinger og beregninger\",\"gaeldende_praksis\":\"Støjmålinger, der danner grundlag for afgørelser efter § 42, skal som udgangspunkt udføres som \\\"Miljømåling – ekstern støj\\\" efter kvalitetsbekendtgørelsen. En orienterende måling opfylder normalt ikke disse krav [U5#] [U89] [U97] [U116] [U121] [U123]. Udgangspunktet er dog ikke absolut. Tilsynsmyndigheden kan i første omgang basere sit skøn over væsentlige støjgener på en orienterende måling eller beregning. Er generne herved overvejende sandsynliggjort, kan den efter § 72 påbyde en egentlig støjundersøgelse for virksomhedens regning [U23] [U50] [U59] [U60].\\n\\nUndtagelsesvist kan der træffes afgørelse alene på et orienterende grundlag i to situationer:\\n- når det er åbenlyst, at generne skal mindskes, fx hvor en meget lille virksomhed i en ukompliceret sag har overskridelser på over 15 dB, så en akkrediteret måling vil være uforholdsmæssig [U2] [U89] [U121];\\n- når det med stor sikkerhed kan konstateres, at der ikke er væsentlige gener [U5] [U89].\\n\\nOrienterende målinger over flere dage, der viser klare overskridelser, er accepteret som grundlag for påbud kombineret med krav om akkrediteret dokumentation [U12]. Det samme gælder klagers beregninger med fyldestgørende kildestyrker [U27], en ældre måling af typiske lastbilkildestyrker fra samme grund [U44] og beregninger bestilt af påbudsadressaten, når de er udført af akkrediterede laboratorier [U39].\\n\\nAfviser myndigheden at gribe ind på et orienterende grundlag, skal ubestemtheden lægges til resultatet. Ubestemtheden er som tommelfingerregel 5-10 dB(A), og der lægges 5 dB(A) ekstra til, hvis toneindholdet er usikkert. Kun hvis summen ligger under grænsen, kan en Miljømåling udelades [U18] [U73] [U97] [U116]. En orienterende måling skal indeholde et minimum af oplysninger. Den kan lægges til grund, hvis den reelt er udført i samme kvalitet som en Miljømåling [U123].\\n\\nBeregning ud fra kildestyrker målt efter vejledning nr. 5/1993 kan være mere retvisende end målinger hos klager [U90]. En overslagsberegning for en enkelt kilde kan bygge på en udført Miljømåling [U93].\\n\\nGrundlaget er derimod utilstrækkeligt i disse tilfælde:\\n- upræcise overslagsberegninger for én ejendom [U11];\\n- målinger ved skærmede målepunkter, hvor en beregning fra skel viser mulig overskridelse [U98];\\n- redegørelser, der ikke dokumenterer kørselsmønstre, kilder til maksimalværdier, impulstillæg og alle driftsrelaterede kilder [U117];\\n- orienterende målinger af blandet støj, hvor den mekaniske støj ikke er målt særskilt [U107].\\n\\nÆldre data kan anvendes, når der ikke er oplysninger om ændret indretning eller drift [U119]. Udfaldet afhænger især af overskridelsens størrelse, målingens dokumenterede kvalitet og om usikkerheden er angivet.\",\"udvikling\":\"Grundsætningen er stabil fra 2009-2010 [U2] [U5]. Fra 2020 er undtagelserne formuleret mere fast: åbenlyst behov for at mindske generne, eller stor sikkerhed for at der ikke er væsentlige gener [U89] [U107] [U121] [U123]. Kravet om at lægge ubestemtheden til ved afvisning på orienterende grundlag er gentaget fra 2012 til 2025 [U18] [U73] [U97] [U116]. De skiftende numre på kvalitetsbekendtgørelsen (2006, 2010, 2011, 2019) er ikke udtryk for en ændring i nævnets praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U2\",\"U5\",\"U23\",\"U89\",\"U97\",\"U116\",\"U123\"],\"stoettende\":[\"U11\",\"U12\",\"U18\",\"U27\",\"U39\",\"U44\",\"U50\",\"U59\",\"U60\",\"U73\",\"U90\",\"U93\",\"U98\",\"U107\",\"U117\",\"U119\",\"U121\"],\"afvigende\":[]},{\"titel\":\"Måle- og beregningsusikkerhed ved konstatering af overskridelse som grundlag for påbud\",\"gaeldende_praksis\":\"Vurderingen af væsentlige støjgener tager udgangspunkt i støjvejledningens vejledende grænseværdier [U61] [U71] [U124]. Der gribes kun ind, hvis det med 95 % sandsynlighed kan dokumenteres, at grænsen er overskredet. Det betyder, at måle- eller beregningsresultatet minus den (udvidede) usikkerhed skal være større end grænsen [U71] [U82] [U93] [U124].\\n\\nEn beregnet overskridelse, der er mindre end usikkerheden, er ikke en signifikant overskridelse og begrunder ikke påbud [U118] [U124]. Eksempler:\\n- 41,9 dB(A) mod 40 dB(A) med 2 dB usikkerhed [U71];\\n- 0,5 dB overskridelse med ca. 3,2 dB usikkerhed [U118];\\n- 45 dB(A) mod 45 dB(A) [U124].\\n\\nViser en miljømåling uden mangler derimod en overskridelse af natgrænsen, er der grundlag for påbud [U61].\\n\\nPrincippet skal ses i sammenhæng med kravet om at lægge ubestemtheden til, når en afvisning bygger på et orienterende grundlag. Nævnet har betegnet denne situation som en kontrolsituation [U116]. Afgørende fakta er, at usikkerheden er dokumenteret og ligger på det forventede niveau [U124].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U124\",\"U118\",\"U82\"],\"stoettende\":[\"U61\",\"U71\",\"U93\"],\"afvigende\":[]},{\"titel\":\"Fastlæggelse af områdetype og referencepunkter efter støjvejledningen\",\"gaeldende_praksis\":\"Støjvejledningens vejledende grænseværdier danner udgangspunkt for, hvilken støjbelastning der er miljømæssigt forsvarlig. Virksomhedens udgifter til afhjælpning ændrer ikke herved [U1] [U10] [U7]. Det gælder ikke kun for virksomheder i snæver forstand, men også fx for husdyrbrug [U104].\\n\\nOmrådetypen fastlægges som udgangspunkt efter den planlagte anvendelse i lokalplan eller kommuneplan [U1] [U17] [U26] [U30]. Er området ikke planlagt, eller begrunder den faktiske anvendelse en mere støjfølsom klassificering, fastsættes typen ud fra en konkret vurdering, hvor bl.a. bebyggelsens karakter og nabområdernes planlægning indgår [U34] [U80] [U88] [U100] [U122] [U129]. Eksempler:\\n- Et område med både erhverv og boliger uden erhvervstilknytning er områdetype 3 [U43].\\n- Et område præget af boliger kan kræve en mere støjfølsom type end 3 [U88].\\n- Et område lokalplanlagt til erhverv kan have grænse svarende til type 2 i skel [U101].\\n\\nEnkeltliggende boliger i det åbne land henføres efter fast praksis som udgangspunkt til områdetype 3 ved boligens udendørs opholdsarealer [U25] [U30] [U62] [U92] [U104]. Ved virksomheder op til områder for åben og lav boligbebyggelse anvendes grænserne for denne type ved nærmeste enkeltbolig [U16] [U17].\\n\\nGrænserne gælder principielt overalt i boligområdet og ved enhver enkeltbolig. Det kan derfor ikke begrunde en afvisning, at der findes stille opholdsarealer på ejendommen [U48] [U49]. Vejarealer er ikke støjfølsomme [U122].\\n\\nSærlige situationer:\\n- I byomdannelsesområder kan grænserne lempes med 5 dB eller mere i en overgangsperiode [U28].\\n- I særlige naturområder bør det overvejes, om der er tale om områdetype 6 [U126].\\n\\nKlassificeringen beror i vidt omfang på et konkret skøn, som nævnet sjældent tilsidesætter. Det sker dog, når kommunen har valgt en mindre støjfølsom type end planlægningen eller den faktiske anvendelse tilsiger [U17] [U26] [U43] [U88].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U34\",\"U80\",\"U88\",\"U129\",\"U25\",\"U92\",\"U17\",\"U10\"],\"stoettende\":[\"U1\",\"U7\",\"U16\",\"U26\",\"U28\",\"U30\",\"U43\",\"U48\",\"U49\",\"U62\",\"U100\",\"U101\",\"U104\",\"U122\",\"U126\"],\"afvigende\":[]},{\"titel\":\"Støj fra børns leg ved daginstitutioner og fritidsklubber (§ 42, stk. 3)\",\"gaeldende_praksis\":\"Støjvejledningen omfatter principielt menneskestemmer. Støj fra børns leg er dog vanskelig at regulere og måle retvisende. Nævnet finder det derfor mere hensigtsmæssigt at foretage en subjektiv vurdering af, om der forekommer væsentlige eller uacceptable gener, og en konkret vurdering af mulige afhjælpende foranstaltninger [U74] [U76] [U83] [U87] [U106] [U128]. Det gælder også i blandede områder [U87] og ved andre arrangementer med menneskestemmer [U110].\\n\\nNævnet anbefaler ikke krav om overholdelse af bestemte støjgrænser, men konkrete støjbegrænsende foranstaltninger [U20].\\n\\nKommunens skøn tilsidesættes sjældent, når det bygger på et repræsentativt grundlag. Det kan være tilsyn, børnegruppens størrelse, driftstid og iværksatte tiltag [U19] [U75] [U77] [U84] [U87] [U128], eller en teknisk belyst afvejning af effekt og omkostninger ved støjskærme [U78]. Nævnet har også accepteret en forventet effekt af ombygninger [U15] [U51]. Enkelte målte overskridelser er ikke ensbetydende med en overskridelse over midlingsperioden [U128].\\n\\nNår kommunen har afvist at gribe ind, prøver nævnet alene, om sagen er tilstrækkeligt oplyst på et teknisk og juridisk korrekt grundlag [U127]. Grundlaget er utilstrækkeligt i disse tilfælde:\\n- når afvisningen alene bygger på en orienterende måling uden angivet ubestemthed og uden tilsyn [U109];\\n- når mekanisk støj, fx fra musikinstrumenter, ikke er målt særskilt, idet denne kan måles objektivt [U107].\\n\\nVurderingen skal inddrage tidspunkt, karakter, hyppighed og styrke og ske under hensyn til proportionalitet [U111]. Tilsyn skal have en varighed, der reelt muliggør vurdering, eventuelt i worst-case-situationer. Natperioden kl. 22-07 skal respekteres, og referencetidsrummet er det mest belastede [U112].\",\"udvikling\":\"I 2012 anbefalede nævnet konkrete foranstaltninger frem for støjgrænser [U20]. Fra 2020 er tilgangen med subjektiv vurdering formuleret ensartet i en række afgørelser [U74] [U76] [U83] [U87]. Fra 2022 er praksis præciseret med krav til oplysningsgrundlaget: mekanisk støj skal måles særskilt [U107], en orienterende måling alene er utilstrækkelig [U109], og der stilles krav til tilsynets varighed og tidsperioder [U111] [U112]. Der er tale om præciseringer, ikke om et brud med praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U20\",\"U74\",\"U107\",\"U109\",\"U111\",\"U128\"],\"stoettende\":[\"U15\",\"U19\",\"U51\",\"U75\",\"U76\",\"U77\",\"U78\",\"U83\",\"U84\",\"U87\",\"U106\",\"U110\",\"U112\",\"U127\"],\"afvigende\":[]},{\"titel\":\"Målestok for væsentlige støjulemper fra idrætsanlæg og kunstgræsbaner\",\"gaeldende_praksis\":\"Støjvejledningen er udgangspunktet for vurderingen af støj fra fritids- og idrætsanlæg. Idrætsstøj anses dog for en anden type støj end virksomhedsstøj [U53]. Efter den nyeste praksis vurderes det med udgangspunkt i støjvejledningens vejledende grænser, om støj fra en kunstgræsbane er en væsentlig ulempe [U121].\\n\\nGrænserne kan fraviges efter en proportionalitetsvurdering, hvor følgende afvejes:\\n- generne og hensynet til de omboende;\\n- omkostningerne ved afhjælpning;\\n- de samfundsmæssige interesser i fritidsaktiviteter og bynær placering.\\n\\nDet indgår i afvejningen, at fritidsstøj ikke kan sammenlignes med vej- eller virksomhedsstøj [U113] [U115].\\n\\nEt flertal har fundet, at en proportionalitetsvurdering, der tager udgangspunkt i Kløvermarksrapportens »acceptable« niveau på 50-55 dB(A), bygger på en forkert forudsætning [U113]. Påbudte driftstider skal reelt indskrænke brugen i de perioder, hvor der er væsentlige ulemper [U113]. Praksis er relativt ny og hviler på en flertalsafgørelse.\",\"udvikling\":\"I 2017 fandt nævnet, at støjvejledningens grænser ikke umiddelbart gjaldt idrætsstøj. Nævnet lagde Kløvermarksrapportens 50-55 dB(A) til grund som acceptabelt niveau, også om aftenen og i weekenden [U62] [U63] [U68]. I 2025 fastslog et flertal, at proportionalitetsvurderingen skal tage udgangspunkt i støjvejledningens grænser, og at Kløvermarksrapportens niveau er en forkert forudsætning [U113]. Dette er fulgt op [U115] [U121], hvor også Miljøstyrelsens kunstgræsbanevejledning fra maj 2018 indgår. Ændringen er ikke knyttet til et lovskift, men til nævnets vurdering og ny vejledning.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Praksis er fastlagt ved afgørelser fra 2025 og fraviger 2017-afgørelserne, men hviler delvis på en flertalsafgørelse fra 2025.\",\"ledende\":[\"U113\",\"U115\",\"U121\"],\"stoettende\":[\"U53\"],\"afvigende\":[\"U62\",\"U63\",\"U68\"]},{\"titel\":\"Idrætsanlæg – krav til undersøgelse af støjdæmpende tiltag og vurdering af påbuddets tilstrækkelighed\",\"gaeldende_praksis\":\"Har myndigheden konstateret væsentlige gener fra et idrætsanlæg, fx støj betydeligt over de vejledende grænser, skal den vurdere mulighederne for støjdæmpning, før påbudssagen afgøres. Det omfatter både driftsmæssige tiltag (brugstid) og anlægsmæssige tiltag (støjværn, afstand) [U37]. Vurderingen kan bygge på kendt viden og eksisterende erfaringer, herunder Kløvermarksrapporten, eventuelt suppleret med målinger i nødvendigt omfang. En akkrediteret måling er ikke altid nødvendig [U46] [U65] [U66] [U102].\\n\\nI de tilfælde, hvor kommunen har vurderet afstand, brugsbegrænsning og støjskærm og begrundet sine til- og fravalg, har nævnet ikke tilsidesat valget, heller ikke et fravalg af kostbare skærme [U64] [U67] [U70] [U85]. Nævnet har også tiltrådt påbud, som erfaringsmæssigt nedbringer generne, når kommunen har forbeholdt sig at stille yderligere krav [U47]. Det er ikke en mangel, at sjældne arrangementer med højttalere er udeladt af beregningen, når højttalerbrugen er reguleret [U69].\\n\\nSagen hjemvises derimod i disse tilfælde:\\n- når kommunen afviser fortsatte klager uden at behandle foreslåede tiltag fra en støjrapport [U54];\\n- når alle muligheder, deres effekt og omkostninger ikke er belyst, før der påbydes fx brugstider, herunder lokal afskærmning ved haverne [U103].\\n\\nNævnet skærper ikke et påbud, før effekten af de påbudte tiltag kendes, da kommunen kan tage sagen op igen [U33].\\n\\nOm aktiviteterne overhovedet er omfattet af § 42, stk. 3, beror på en konkret vurdering af deres organiserede karakter [U52].\",\"udvikling\":\"I 2017 accepterede nævnet i en række sager kommunernes fravalg af støjskærme på grundlag af kendt viden [U64] [U67] [U70]. Fra 2022 kræver nævnet tydeligere, at alle muligheder, deres effekt og omkostninger undersøges, så der kan foretages en egentlig proportionalitetsvurdering [U103]. Dette hænger sammen med ændringen i målestokken i 2025 (se særskilt linje).\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U37\",\"U46\",\"U67\",\"U103\"],\"stoettende\":[\"U33\",\"U47\",\"U52\",\"U54\",\"U64\",\"U65\",\"U66\",\"U69\",\"U70\",\"U85\",\"U102\"],\"afvigende\":[]},{\"titel\":\"Teknisk-økonomisk grundlag før påbud om overholdelse af støjgrænser\",\"gaeldende_praksis\":\"Et påbud om at overholde støjgrænser forudsætter, at myndigheden har sandsynliggjort, at virksomheden kan indrettes og drives, så grænserne kan overholdes. Viser målingen, at grænserne ikke kan overholdes, bør den suppleres af en teknisk og økonomisk redegørelse, herunder for de foreslåede tiltags dæmpende effekt [U49] [U89] [U105].\\n\\nDet er ikke den korrekte fremgangsmåde at påbyde overholdelse af de vejledende grænser på grundlag af en orienterende måling uden først at sikre sig, at det er teknisk og økonomisk muligt. Myndigheden bør i stedet først påbyde en redegørelse efter § 72 [U50].\\n\\nI byomdannelsesområder skal myndigheden vurdere virksomhedens teknisk-økonomiske muligheder, generernes omfang og omkostningerne [U29]. Lempelse af hidtil gældende grænser kræver måling eller beregning og en redegørelse for mulighederne for at overholde de hidtidige grænser. Mangler dette, kan nævnet ændre påbuddet til et undersøgelsespåbud [U55].\\n\\nGør virksomheden gældende, at den forudsatte løsning er urealistisk, skal den dokumentere det [U99]. Virksomhedens udgifter ændrer dog ikke ved, at de vejledende grænser er udgangspunktet [U10].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U50\",\"U105\",\"U29\",\"U55\"],\"stoettende\":[\"U49\",\"U89\",\"U99\",\"U10\"],\"afvigende\":[]},{\"titel\":\"Påbuddets udformning – præcision og valg mellem støjgrænser og driftsvilkår\",\"gaeldende_praksis\":\"Et støjpåbud skal være så præcist, at modtageren kan se, hvordan overholdelse skal dokumenteres. Et påbud, der efterlader tvivl om dokumentationsformen, ophæves [U14]. Mangler en påbudt støjskærms materiale og dimensioner, kan påbuddet suppleres med et funktionskrav om tilfredsstillende støjniveau [U21].\\n\\nVed sæsonbetonede eller hyppige kortvarige forstyrrende aktiviteter kan fremadrettede driftsvilkår om tidspunkter være mere hensigtsmæssige end støjgrænser med bagudrettet dokumentation ved måling [U13] [U35]. Det samme gælder ved børns leg [U20]. Forbud mod brug inden for et område er tiltrådt, når der ikke fandtes alternativer [U9].\\n\\nValget beror på en konkret vurdering af støjens karakter og af, om kontrollen har reel nytteværdi.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"De centrale afgørelser om påbuddets udformning er fra 2010-2013 og er ikke bekræftet nyere.\",\"ledende\":[\"U14\",\"U13\",\"U35\"],\"stoettende\":[\"U21\",\"U20\",\"U9\"],\"afvigende\":[]},{\"titel\":\"Lavfrekvent støj – undersøgelsespligt og vurderingsgrundlag\",\"gaeldende_praksis\":\"Lavfrekvent støj vurderes med udgangspunkt i de vejledende grænseværdier i Miljøstyrelsens orientering nr. 9/1997 [U57] [U120]. Da orienterende målinger ikke er mulige, foretages normalt først en subjektiv vurdering ved besøg og en undersøgelse af, om andre har klaget. Uden støttende oplysninger kan det være tilstrækkeligt [U32].\\n\\nI tre situationer skal myndigheden dog undersøge nærmere:\\n- Viser støjberegninger, at materiel kan give tydeligt hørbare toner i lavfrekvensområdet, skal myndigheden undersøge omfanget og tage stilling til afhjælpning og eventuelle grænseværdier [U38] [U40] [U41] [U42].\\n- Er lavfrekvent støj hørbar ved klagers ejendom under tilsyn, er en subjektiv vurdering ikke nok. Kommunen bør klarlægge kilden, fx ved at tænde og slukke kilder eller ved måling, uanset at andre ikke har klaget [U91].\\n- Et teknisk grundlag, der ikke vurderer den lavfrekvente støj, som er klagens hovedpunkt, er utilstrækkeligt [U56].\\n\\nDokumenteres overholdelse af grænseværdierne med klar margin, er der ikke grundlag for påbud [U57] [U120]. Forskellen mellem [U32] og [U91] kan forklares ved, at støjen i den sidste sag var konstateret hørbar af tilsynsmedarbejderen.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U32\",\"U38\",\"U56\",\"U91\",\"U120\"],\"stoettende\":[\"U40\",\"U41\",\"U42\",\"U57\"],\"afvigende\":[]},{\"titel\":\"Påklagelighed – tilsynsvurderinger, manglende førsteinstansafgørelse og nye ikke-påbud\",\"gaeldende_praksis\":\"En kommunes vurdering som tilsynsmyndighed af, at påbudte støjgrænser eller vilkår er overholdt, er en tilsynsafgørelse efter § 69. Den kan ikke påklages, heller ikke når kommunen formulerer den som et afslag på påbud, eller når anlægget er kommunalt [U8] [U94].\\n\\nNævnet behandler kun klager over afgørelser, der faktisk er truffet. Klagepunkter, som kommunen endnu ikke har afgjort, afvises [U36] [U79].\\n\\nEn meddelelse om ikke at foretage sig yderligere kan dog udgøre en ny påklagelig afgørelse om ikke-påbud, selv uden hjemmelshenvisning og klagevejledning, når støjkilden er ændret siden den tidligere afgørelse [U72].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U8\",\"U94\",\"U72\"],\"stoettende\":[\"U36\",\"U79\"],\"afvigende\":[]},{\"titel\":\"Tidligere nævnsafgørelser og kommunens adgang til at tage støjsagen op igen\",\"gaeldende_praksis\":\"Ophæver nævnet et påbud, alene fordi sagen ikke er tilstrækkeligt oplyst, har nævnet ikke taget stilling til, om støjen er acceptabel. En kommunal afvisning, der bygger på en sådan misforståelse, hjemvises [U4].\\n\\nKommunen kan tage en støjsag op igen, hvis væsentlige gener fortsætter efter påbudte ændringer. Nævnet genoptager derfor ikke sine egne sager efter lang tid, men henviser til en ny kommunal afgørelse [U22]. Uden væsentlige nye oplysninger siden en tidligere nævnsafgørelse tilsidesættes kommunens fortsatte vurdering ikke [U45]. Er der derimod gennemført nye tiltag eller ændringer af kilden, indgår det i den fornyede vurdering [U72] [U85].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U4\",\"U22\",\"U45\"],\"stoettende\":[\"U72\",\"U85\"],\"afvigende\":[]},{\"titel\":\"Uaktualitet – ophørt aktivitet eller opgivet projekt\",\"gaeldende_praksis\":\"Er den støjende aktivitet ophørt efter klagen, og bekræfter klager, at generne er ophørt, afvises en klage over et ikke-påbud som uaktuel [U58]. Oplyser projektejer, at det anlæg, påbuddet vedrører, ikke opføres, ophæves påbuddet som uaktuelt [U108]. Har kommunen frafaldet et påbud under klagesagen på grundlag af en akkrediteret måling, tager nævnet ikke nærmere stilling til støjforholdene [U3].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U58\",\"U108\"],\"stoettende\":[\"U3\"],\"afvigende\":[]},{\"titel\":\"Opsættende virkning af klager over støjpåbud\",\"gaeldende_praksis\":\"Støj medfører som klart udgangspunkt ikke forurening af en karakter, der kan begrunde ophævelse af klagens opsættende virkning efter § 95, stk. 1. Det skyldes, at støj sjældent giver akut sundhedsfare eller uoprettelig eller vanskeligt genoprettelig skade. Det gælder, selv om støjen opleves som en væsentlig gene [U125] [U130].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U130\",\"U125\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Støj fra hundekenneler og erhvervsmæssigt hundehold\",\"gaeldende_praksis\":\"Der er ikke fastsat vejledende grænser for hundehold. Det er efter støjvejledningen uhensigtsmæssigt alene at vurdere støjen ud fra det ækvivalente niveau. Nævnet foretrækker en subjektiv vurdering, eventuelt med inddragelse af målinger, og en konkret vurdering af afhjælpning [U86] [U95].\\n\\nCentrale forhold er afstand til beboelse, indelukning af hundene om aftenen og natten, driftstiltag og repræsentative tilsyn på forskellige tidspunkter. Kommunens vurdering tilsidesættes ikke, når den bygger på et sådant grundlag [U86], eller når der ikke er kommet nye oplysninger siden en tidligere nævnsafgørelse [U45].\\n\\nEt påbud, der bygger på ét tilsyn uden beskrivelse af støjens udløsende faktorer, hyppighed, varighed og væsentlighed, er derimod utilstrækkeligt oplyst [U96].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U86\",\"U96\"],\"stoettende\":[\"U45\",\"U95\"],\"afvigende\":[]},{\"titel\":\"Gaskanoner til fugleskræmning\",\"gaeldende_praksis\":\"Er støjen godtgjort væsentligt over de vejledende grænser, tilsidesætter nævnet ikke kommunens skøn om uacceptabel støj. Et forbud inden for et område kan tiltrædes, når der ikke findes alternativer [U9].\\n\\nEt påbud skal dog bygge på præcise beregninger, der belyser hele det berørte område og flytning af kanonerne. Alternative skræmmemetoder bør vurderes [U11]. Ligger kanonen i et Natura 2000-område med ynglende beskyttede fugle, skal påvirkningen og tidspunktet for anvendelsen vurderes. Myndigheden bør også overveje områdetype 6 [U126]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U11\",\"U126\"],\"stoettende\":[\"U9\"],\"afvigende\":[]},{\"titel\":\"Afgrænsning af den støj, der vurderes samlet\",\"gaeldende_praksis\":\"Grænseværdierne omfatter virksomhedens samlede støj, herunder intern transport, ventilation og udendørs aktiviteter, med konkret vurdering af tone- og impulstillæg [U49] [U117]. Ved fritidsaktiviteter skal også menneskeskabt støj indgå, ikke kun den mekaniske støj [U16].\\n\\nAktiviteter, der indgår i samme kursusvirksomhed på flere naboejendomme, vurderes samlet [U6]. Efter § 42, stk. 3, vurderes hver organiseret aktivitetsudøver for sig, men alle dennes aktiviteter, også på flere baner, skal medregnes [U114].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U49\",\"U114\",\"U16\"],\"stoettende\":[\"U6\",\"U117\"],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Støjmålinger som afgørelsesgrundlag – Miljømåling, orienterende målinger og beregninger",
+   "gaeldende_praksis": "Støjmålinger, der danner grundlag for afgørelser efter § 42, skal som udgangspunkt udføres som \"Miljømåling – ekstern støj\" efter kvalitetsbekendtgørelsen. En orienterende måling opfylder normalt ikke disse krav [27aace73-f586-4130-97fe-d62bb63f0f93#rs3#] [1dc2cb8a-01b5-4390-aae5-79ae5716e1a1#rs2] [bc9ff9ae-843c-4106-824c-dfa77dfd320a#rs3] [e1e0bb32-9384-4c3b-a6be-9db7d456f061#rs2] [3cb7e31b-fbf4-4473-9a33-a9fc403587ee#rs3] [ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs1]. Udgangspunktet er dog ikke absolut. Tilsynsmyndigheden kan i første omgang basere sit skøn over væsentlige støjgener på en orienterende måling eller beregning. Er generne herved overvejende sandsynliggjort, kan den efter § 72 påbyde en egentlig støjundersøgelse for virksomhedens regning [3c28db1b-7a9f-457d-8376-e1111cd68915#rs1] [5b975be3-d2ad-416d-898f-80e25517ea74#rs2] [c9f32a85-6d0f-4f99-83aa-8d41a31e3046#rs2] [a019142b-cdfa-4f30-b7d2-1d8e82ddab50#rs2].\n\nUndtagelsesvist kan der træffes afgørelse alene på et orienterende grundlag i to situationer:\n- når det er åbenlyst, at generne skal mindskes, fx hvor en meget lille virksomhed i en ukompliceret sag har overskridelser på over 15 dB, så en akkrediteret måling vil være uforholdsmæssig [8e44a6fc-9e0e-4122-b449-f127fabe208f#rs1] [1dc2cb8a-01b5-4390-aae5-79ae5716e1a1#rs2] [3cb7e31b-fbf4-4473-9a33-a9fc403587ee#rs3];\n- når det med stor sikkerhed kan konstateres, at der ikke er væsentlige gener [27aace73-f586-4130-97fe-d62bb63f0f93#rs3] [1dc2cb8a-01b5-4390-aae5-79ae5716e1a1#rs2].\n\nOrienterende målinger over flere dage, der viser klare overskridelser, er accepteret som grundlag for påbud kombineret med krav om akkrediteret dokumentation [56b6d87a-8271-4205-a389-2ae6f6606f3c#rs1]. Det samme gælder klagers beregninger med fyldestgørende kildestyrker [d0260b6e-8942-453e-8473-35d499218013#rs1], en ældre måling af typiske lastbilkildestyrker fra samme grund [c4cf69e6-185f-4e20-9c10-b9c3fef2a8c4#rs1] og beregninger bestilt af påbudsadressaten, når de er udført af akkrediterede laboratorier [8bfc8823-71e3-441f-9aeb-0db035eb8299#rs10].\n\nAfviser myndigheden at gribe ind på et orienterende grundlag, skal ubestemtheden lægges til resultatet. Ubestemtheden er som tommelfingerregel 5-10 dB(A), og der lægges 5 dB(A) ekstra til, hvis toneindholdet er usikkert. Kun hvis summen ligger under grænsen, kan en Miljømåling udelades [a467afc1-bd40-4507-b249-21eff5e9a3f2#rs2] [5d5839e3-d9fd-4d37-a2f1-be1c93349333#rs3] [bc9ff9ae-843c-4106-824c-dfa77dfd320a#rs3] [e1e0bb32-9384-4c3b-a6be-9db7d456f061#rs2]. En orienterende måling skal indeholde et minimum af oplysninger. Den kan lægges til grund, hvis den reelt er udført i samme kvalitet som en Miljømåling [ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs1].\n\nBeregning ud fra kildestyrker målt efter vejledning nr. 5/1993 kan være mere retvisende end målinger hos klager [239b6b52-98d8-4764-9fb1-214382c8062e#rs1]. En overslagsberegning for en enkelt kilde kan bygge på en udført Miljømåling [943a0cc5-8ae9-48f6-971c-25c4c498357b#rs3].\n\nGrundlaget er derimod utilstrækkeligt i disse tilfælde:\n- upræcise overslagsberegninger for én ejendom [a096578c-c4d0-4cbe-bcf4-34ca72a5c29b#rs6];\n- målinger ved skærmede målepunkter, hvor en beregning fra skel viser mulig overskridelse [bc9ff9ae-843c-4106-824c-dfa77dfd320a#rs4];\n- redegørelser, der ikke dokumenterer kørselsmønstre, kilder til maksimalværdier, impulstillæg og alle driftsrelaterede kilder [e1e0bb32-9384-4c3b-a6be-9db7d456f061#rs3];\n- orienterende målinger af blandet støj, hvor den mekaniske støj ikke er målt særskilt [d490958f-cf2d-40f5-90d1-814dcbec7ac0#rs4].\n\nÆldre data kan anvendes, når der ikke er oplysninger om ændret indretning eller drift [1b6b6166-cd4f-4e67-a67b-14a33952eac1#rs3]. Udfaldet afhænger især af overskridelsens størrelse, målingens dokumenterede kvalitet og om usikkerheden er angivet.",
+   "udvikling": "Grundsætningen er stabil fra 2009-2010 [8e44a6fc-9e0e-4122-b449-f127fabe208f#rs1] [27aace73-f586-4130-97fe-d62bb63f0f93#rs3]. Fra 2020 er undtagelserne formuleret mere fast: åbenlyst behov for at mindske generne, eller stor sikkerhed for at der ikke er væsentlige gener [1dc2cb8a-01b5-4390-aae5-79ae5716e1a1#rs2] [d490958f-cf2d-40f5-90d1-814dcbec7ac0#rs4] [3cb7e31b-fbf4-4473-9a33-a9fc403587ee#rs3] [ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs1]. Kravet om at lægge ubestemtheden til ved afvisning på orienterende grundlag er gentaget fra 2012 til 2025 [a467afc1-bd40-4507-b249-21eff5e9a3f2#rs2] [5d5839e3-d9fd-4d37-a2f1-be1c93349333#rs3] [bc9ff9ae-843c-4106-824c-dfa77dfd320a#rs3] [e1e0bb32-9384-4c3b-a6be-9db7d456f061#rs2]. De skiftende numre på kvalitetsbekendtgørelsen (2006, 2010, 2011, 2019) er ikke udtryk for en ændring i nævnets praksis.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "8e44a6fc-9e0e-4122-b449-f127fabe208f#rs1",
+    "27aace73-f586-4130-97fe-d62bb63f0f93#rs3",
+    "3c28db1b-7a9f-457d-8376-e1111cd68915#rs1",
+    "1dc2cb8a-01b5-4390-aae5-79ae5716e1a1#rs2",
+    "bc9ff9ae-843c-4106-824c-dfa77dfd320a#rs3",
+    "e1e0bb32-9384-4c3b-a6be-9db7d456f061#rs2",
+    "ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs1"
+   ],
+   "stoettende": [
+    "a096578c-c4d0-4cbe-bcf4-34ca72a5c29b#rs6",
+    "56b6d87a-8271-4205-a389-2ae6f6606f3c#rs1",
+    "a467afc1-bd40-4507-b249-21eff5e9a3f2#rs2",
+    "d0260b6e-8942-453e-8473-35d499218013#rs1",
+    "8bfc8823-71e3-441f-9aeb-0db035eb8299#rs10",
+    "c4cf69e6-185f-4e20-9c10-b9c3fef2a8c4#rs1",
+    "5b975be3-d2ad-416d-898f-80e25517ea74#rs2",
+    "c9f32a85-6d0f-4f99-83aa-8d41a31e3046#rs2",
+    "a019142b-cdfa-4f30-b7d2-1d8e82ddab50#rs2",
+    "5d5839e3-d9fd-4d37-a2f1-be1c93349333#rs3",
+    "239b6b52-98d8-4764-9fb1-214382c8062e#rs1",
+    "943a0cc5-8ae9-48f6-971c-25c4c498357b#rs3",
+    "bc9ff9ae-843c-4106-824c-dfa77dfd320a#rs4",
+    "d490958f-cf2d-40f5-90d1-814dcbec7ac0#rs4",
+    "e1e0bb32-9384-4c3b-a6be-9db7d456f061#rs3",
+    "1b6b6166-cd4f-4e67-a67b-14a33952eac1#rs3",
+    "3cb7e31b-fbf4-4473-9a33-a9fc403587ee#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-9cdde41c697e936858cd-1",
+   "periode_fra": "2009-08-07",
+   "periode_til": "2026-03-20",
+   "senest_bekraeftet": "2026-03-20",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Måle- og beregningsusikkerhed ved konstatering af overskridelse som grundlag for påbud",
+   "gaeldende_praksis": "Vurderingen af væsentlige støjgener tager udgangspunkt i støjvejledningens vejledende grænseværdier [9da764b9-fe31-40f5-951a-860d8e9885b5#rs1] [90f7f1ab-dd7e-428d-ad36-ddcd546868ff#rs3] [ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs3]. Der gribes kun ind, hvis det med 95 % sandsynlighed kan dokumenteres, at grænsen er overskredet. Det betyder, at måle- eller beregningsresultatet minus den (udvidede) usikkerhed skal være større end grænsen [90f7f1ab-dd7e-428d-ad36-ddcd546868ff#rs3] [46daa17f-8dec-439d-95c9-9382a383f4b0#rs2] [943a0cc5-8ae9-48f6-971c-25c4c498357b#rs3] [ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs3].\n\nEn beregnet overskridelse, der er mindre end usikkerheden, er ikke en signifikant overskridelse og begrunder ikke påbud [1b6b6166-cd4f-4e67-a67b-14a33952eac1#rs2] [ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs3]. Eksempler:\n- 41,9 dB(A) mod 40 dB(A) med 2 dB usikkerhed [90f7f1ab-dd7e-428d-ad36-ddcd546868ff#rs3];\n- 0,5 dB overskridelse med ca. 3,2 dB usikkerhed [1b6b6166-cd4f-4e67-a67b-14a33952eac1#rs2];\n- 45 dB(A) mod 45 dB(A) [ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs3].\n\nViser en miljømåling uden mangler derimod en overskridelse af natgrænsen, er der grundlag for påbud [9da764b9-fe31-40f5-951a-860d8e9885b5#rs1].\n\nPrincippet skal ses i sammenhæng med kravet om at lægge ubestemtheden til, når en afvisning bygger på et orienterende grundlag. Nævnet har betegnet denne situation som en kontrolsituation [e1e0bb32-9384-4c3b-a6be-9db7d456f061#rs2]. Afgørende fakta er, at usikkerheden er dokumenteret og ligger på det forventede niveau [ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs3].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs3",
+    "1b6b6166-cd4f-4e67-a67b-14a33952eac1#rs2",
+    "46daa17f-8dec-439d-95c9-9382a383f4b0#rs2"
+   ],
+   "stoettende": [
+    "9da764b9-fe31-40f5-951a-860d8e9885b5#rs1",
+    "90f7f1ab-dd7e-428d-ad36-ddcd546868ff#rs3",
+    "943a0cc5-8ae9-48f6-971c-25c4c498357b#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-9cdde41c697e936858cd-2",
+   "periode_fra": "2017-12-12",
+   "periode_til": "2026-03-20",
+   "senest_bekraeftet": "2026-03-20",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Fastlæggelse af områdetype og referencepunkter efter støjvejledningen",
+   "gaeldende_praksis": "Støjvejledningens vejledende grænseværdier danner udgangspunkt for, hvilken støjbelastning der er miljømæssigt forsvarlig. Virksomhedens udgifter til afhjælpning ændrer ikke herved [14f70d8b-3404-4507-a3f2-efc761ee9f29#rs2] [3cef4bba-341a-4095-b822-62de96d23194#rs2] [5d757240-9110-4200-8f42-16cce9d646f5#rs2]. Det gælder ikke kun for virksomheder i snæver forstand, men også fx for husdyrbrug [3e25af18-22eb-4092-8d55-e7cfaaa9210d#rs1].\n\nOmrådetypen fastlægges som udgangspunkt efter den planlagte anvendelse i lokalplan eller kommuneplan [14f70d8b-3404-4507-a3f2-efc761ee9f29#rs2] [7c174d09-d9c1-43a5-86dd-ad68682e9f0f#rs2] [c4556e2b-52b4-4697-9282-3ba319be7a05#rs3] [712a931a-987e-4497-80b5-ff0b59f1a52f#rs2]. Er området ikke planlagt, eller begrunder den faktiske anvendelse en mere støjfølsom klassificering, fastsættes typen ud fra en konkret vurdering, hvor bl.a. bebyggelsens karakter og nabområdernes planlægning indgår [f2140612-6eb8-44fc-be96-a6c4f3dd25e4#rs2] [ae868ef8-5d07-4017-bbc1-469cc0fce317#rs2] [1dc2cb8a-01b5-4390-aae5-79ae5716e1a1#rs1] [7e200237-117a-42a6-b872-c079e909f7a6#rs2] [a63cf180-3e51-4ada-a79a-5101b6956ae9#rs2] [98ed3365-16ac-40bb-9536-e3d9e5fb83b3#rs1]. Eksempler:\n- Et område med både erhverv og boliger uden erhvervstilknytning er områdetype 3 [3c8651f6-456e-4002-80d7-a04bf0f5704d#rs2].\n- Et område præget af boliger kan kræve en mere støjfølsom type end 3 [1dc2cb8a-01b5-4390-aae5-79ae5716e1a1#rs1].\n- Et område lokalplanlagt til erhverv kan have grænse svarende til type 2 i skel [7e200237-117a-42a6-b872-c079e909f7a6#rs3].\n\nEnkeltliggende boliger i det åbne land henføres efter fast praksis som udgangspunkt til områdetype 3 ved boligens udendørs opholdsarealer [c4556e2b-52b4-4697-9282-3ba319be7a05#rs1] [712a931a-987e-4497-80b5-ff0b59f1a52f#rs2] [0f29365c-0f40-40e7-9d12-0352bd3d349f#rs2] [943a0cc5-8ae9-48f6-971c-25c4c498357b#rs2] [3e25af18-22eb-4092-8d55-e7cfaaa9210d#rs1]. Ved virksomheder op til områder for åben og lav boligbebyggelse anvendes grænserne for denne type ved nærmeste enkeltbolig [3e6ac9a3-7dee-498a-98f9-5c8e2afd46b3#rs3] [7c174d09-d9c1-43a5-86dd-ad68682e9f0f#rs2].\n\nGrænserne gælder principielt overalt i boligområdet og ved enhver enkeltbolig. Det kan derfor ikke begrunde en afvisning, at der findes stille opholdsarealer på ejendommen [776a5189-6161-460f-98e8-96f83947b7ea#rs3] [f37e8a01-9753-48fc-8c41-b7b98603d647#rs3]. Vejarealer er ikke støjfølsomme [a63cf180-3e51-4ada-a79a-5101b6956ae9#rs2].\n\nSærlige situationer:\n- I byomdannelsesområder kan grænserne lempes med 5 dB eller mere i en overgangsperiode [d0260b6e-8942-453e-8473-35d499218013#rs2].\n- I særlige naturområder bør det overvejes, om der er tale om områdetype 6 [05d6947c-61f9-441a-9414-4af86d4aacda#rs5].\n\nKlassificeringen beror i vidt omfang på et konkret skøn, som nævnet sjældent tilsidesætter. Det sker dog, når kommunen har valgt en mindre støjfølsom type end planlægningen eller den faktiske anvendelse tilsiger [7c174d09-d9c1-43a5-86dd-ad68682e9f0f#rs2] [c4556e2b-52b4-4697-9282-3ba319be7a05#rs3] [3c8651f6-456e-4002-80d7-a04bf0f5704d#rs2] [1dc2cb8a-01b5-4390-aae5-79ae5716e1a1#rs1].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "f2140612-6eb8-44fc-be96-a6c4f3dd25e4#rs2",
+    "ae868ef8-5d07-4017-bbc1-469cc0fce317#rs2",
+    "1dc2cb8a-01b5-4390-aae5-79ae5716e1a1#rs1",
+    "98ed3365-16ac-40bb-9536-e3d9e5fb83b3#rs1",
+    "c4556e2b-52b4-4697-9282-3ba319be7a05#rs1",
+    "943a0cc5-8ae9-48f6-971c-25c4c498357b#rs2",
+    "7c174d09-d9c1-43a5-86dd-ad68682e9f0f#rs2",
+    "3cef4bba-341a-4095-b822-62de96d23194#rs2"
+   ],
+   "stoettende": [
+    "14f70d8b-3404-4507-a3f2-efc761ee9f29#rs2",
+    "5d757240-9110-4200-8f42-16cce9d646f5#rs2",
+    "3e6ac9a3-7dee-498a-98f9-5c8e2afd46b3#rs3",
+    "c4556e2b-52b4-4697-9282-3ba319be7a05#rs3",
+    "d0260b6e-8942-453e-8473-35d499218013#rs2",
+    "712a931a-987e-4497-80b5-ff0b59f1a52f#rs2",
+    "3c8651f6-456e-4002-80d7-a04bf0f5704d#rs2",
+    "776a5189-6161-460f-98e8-96f83947b7ea#rs3",
+    "f37e8a01-9753-48fc-8c41-b7b98603d647#rs3",
+    "0f29365c-0f40-40e7-9d12-0352bd3d349f#rs2",
+    "7e200237-117a-42a6-b872-c079e909f7a6#rs2",
+    "7e200237-117a-42a6-b872-c079e909f7a6#rs3",
+    "3e25af18-22eb-4092-8d55-e7cfaaa9210d#rs1",
+    "a63cf180-3e51-4ada-a79a-5101b6956ae9#rs2",
+    "05d6947c-61f9-441a-9414-4af86d4aacda#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-9cdde41c697e936858cd-3",
+   "periode_fra": "2009-07-10",
+   "periode_til": "2026-11-04",
+   "senest_bekraeftet": "2026-11-04",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Støj fra børns leg ved daginstitutioner og fritidsklubber (§ 42, stk. 3)",
+   "gaeldende_praksis": "Støjvejledningen omfatter principielt menneskestemmer. Støj fra børns leg er dog vanskelig at regulere og måle retvisende. Nævnet finder det derfor mere hensigtsmæssigt at foretage en subjektiv vurdering af, om der forekommer væsentlige eller uacceptable gener, og en konkret vurdering af mulige afhjælpende foranstaltninger [cf44ce8b-bd75-4547-8484-72a2b09e8ead#rs3] [fed35864-b1b8-440d-8dea-3b7d31476701#rs3] [08e2d04d-3767-4e13-a173-1725d53c7068#rs3] [7f3f6fd6-e96b-43e0-9456-9bfa4ddfc878#rs3] [d490958f-cf2d-40f5-90d1-814dcbec7ac0#rs3] [5b604f26-e4b4-4892-b779-3a0c66b8c099#rs3]. Det gælder også i blandede områder [7f3f6fd6-e96b-43e0-9456-9bfa4ddfc878#rs3] og ved andre arrangementer med menneskestemmer [06578e43-29ea-46c8-8ea6-aeee8b97df4d#rs3].\n\nNævnet anbefaler ikke krav om overholdelse af bestemte støjgrænser, men konkrete støjbegrænsende foranstaltninger [ad83f415-932b-4d1f-b0c8-319629178fc1#rs3].\n\nKommunens skøn tilsidesættes sjældent, når det bygger på et repræsentativt grundlag. Det kan være tilsyn, børnegruppens størrelse, driftstid og iværksatte tiltag [ad83f415-932b-4d1f-b0c8-319629178fc1#rs2] [cf44ce8b-bd75-4547-8484-72a2b09e8ead#rs4] [fed35864-b1b8-440d-8dea-3b7d31476701#rs4] [08e2d04d-3767-4e13-a173-1725d53c7068#rs4] [7f3f6fd6-e96b-43e0-9456-9bfa4ddfc878#rs3] [5b604f26-e4b4-4892-b779-3a0c66b8c099#rs3], eller en teknisk belyst afvejning af effekt og omkostninger ved støjskærme [fed35864-b1b8-440d-8dea-3b7d31476701#rs5]. Nævnet har også accepteret en forventet effekt af ombygninger [25f285c1-8e74-4561-a542-2e9e83ce2686#rs2] [fa647cd4-07ad-4833-8340-e6d863f0ae8a#rs2]. Enkelte målte overskridelser er ikke ensbetydende med en overskridelse over midlingsperioden [5b604f26-e4b4-4892-b779-3a0c66b8c099#rs3].\n\nNår kommunen har afvist at gribe ind, prøver nævnet alene, om sagen er tilstrækkeligt oplyst på et teknisk og juridisk korrekt grundlag [5b604f26-e4b4-4892-b779-3a0c66b8c099#rs2]. Grundlaget er utilstrækkeligt i disse tilfælde:\n- når afvisningen alene bygger på en orienterende måling uden angivet ubestemthed og uden tilsyn [5ae38dd4-3eea-4a7a-be4a-87c557c67db5#rs4];\n- når mekanisk støj, fx fra musikinstrumenter, ikke er målt særskilt, idet denne kan måles objektivt [d490958f-cf2d-40f5-90d1-814dcbec7ac0#rs4].\n\nVurderingen skal inddrage tidspunkt, karakter, hyppighed og styrke og ske under hensyn til proportionalitet [767f0ab9-7b97-44bc-9c85-b591c6c914de#rs2]. Tilsyn skal have en varighed, der reelt muliggør vurdering, eventuelt i worst-case-situationer. Natperioden kl. 22-07 skal respekteres, og referencetidsrummet er det mest belastede [767f0ab9-7b97-44bc-9c85-b591c6c914de#rs4].",
+   "udvikling": "I 2012 anbefalede nævnet konkrete foranstaltninger frem for støjgrænser [ad83f415-932b-4d1f-b0c8-319629178fc1#rs3]. Fra 2020 er tilgangen med subjektiv vurdering formuleret ensartet i en række afgørelser [cf44ce8b-bd75-4547-8484-72a2b09e8ead#rs3] [fed35864-b1b8-440d-8dea-3b7d31476701#rs3] [08e2d04d-3767-4e13-a173-1725d53c7068#rs3] [7f3f6fd6-e96b-43e0-9456-9bfa4ddfc878#rs3]. Fra 2022 er praksis præciseret med krav til oplysningsgrundlaget: mekanisk støj skal måles særskilt [d490958f-cf2d-40f5-90d1-814dcbec7ac0#rs4], en orienterende måling alene er utilstrækkelig [5ae38dd4-3eea-4a7a-be4a-87c557c67db5#rs4], og der stilles krav til tilsynets varighed og tidsperioder [767f0ab9-7b97-44bc-9c85-b591c6c914de#rs2] [767f0ab9-7b97-44bc-9c85-b591c6c914de#rs4]. Der er tale om præciseringer, ikke om et brud med praksis.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "ad83f415-932b-4d1f-b0c8-319629178fc1#rs3",
+    "cf44ce8b-bd75-4547-8484-72a2b09e8ead#rs3",
+    "d490958f-cf2d-40f5-90d1-814dcbec7ac0#rs4",
+    "5ae38dd4-3eea-4a7a-be4a-87c557c67db5#rs4",
+    "767f0ab9-7b97-44bc-9c85-b591c6c914de#rs2",
+    "5b604f26-e4b4-4892-b779-3a0c66b8c099#rs3"
+   ],
+   "stoettende": [
+    "25f285c1-8e74-4561-a542-2e9e83ce2686#rs2",
+    "ad83f415-932b-4d1f-b0c8-319629178fc1#rs2",
+    "fa647cd4-07ad-4833-8340-e6d863f0ae8a#rs2",
+    "cf44ce8b-bd75-4547-8484-72a2b09e8ead#rs4",
+    "fed35864-b1b8-440d-8dea-3b7d31476701#rs3",
+    "fed35864-b1b8-440d-8dea-3b7d31476701#rs4",
+    "fed35864-b1b8-440d-8dea-3b7d31476701#rs5",
+    "08e2d04d-3767-4e13-a173-1725d53c7068#rs3",
+    "08e2d04d-3767-4e13-a173-1725d53c7068#rs4",
+    "7f3f6fd6-e96b-43e0-9456-9bfa4ddfc878#rs3",
+    "d490958f-cf2d-40f5-90d1-814dcbec7ac0#rs3",
+    "06578e43-29ea-46c8-8ea6-aeee8b97df4d#rs3",
+    "767f0ab9-7b97-44bc-9c85-b591c6c914de#rs4",
+    "5b604f26-e4b4-4892-b779-3a0c66b8c099#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-9cdde41c697e936858cd-4",
+   "periode_fra": "2011-10-05",
+   "periode_til": "2026-08-28",
+   "senest_bekraeftet": "2026-08-28",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Målestok for væsentlige støjulemper fra idrætsanlæg og kunstgræsbaner",
+   "gaeldende_praksis": "Støjvejledningen er udgangspunktet for vurderingen af støj fra fritids- og idrætsanlæg. Idrætsstøj anses dog for en anden type støj end virksomhedsstøj [a101a429-cc40-4087-91e7-9184a41b5a2b#rs4]. Efter den nyeste praksis vurderes det med udgangspunkt i støjvejledningens vejledende grænser, om støj fra en kunstgræsbane er en væsentlig ulempe [3cb7e31b-fbf4-4473-9a33-a9fc403587ee#rs3].\n\nGrænserne kan fraviges efter en proportionalitetsvurdering, hvor følgende afvejes:\n- generne og hensynet til de omboende;\n- omkostningerne ved afhjælpning;\n- de samfundsmæssige interesser i fritidsaktiviteter og bynær placering.\n\nDet indgår i afvejningen, at fritidsstøj ikke kan sammenlignes med vej- eller virksomhedsstøj [fdb193d9-2015-47a0-bcaf-cfcf35c81f00#rs4] [7a55794d-77d5-4d7f-bb3d-16bf99e687ac#rs6].\n\nEt flertal har fundet, at en proportionalitetsvurdering, der tager udgangspunkt i Kløvermarksrapportens »acceptable« niveau på 50-55 dB(A), bygger på en forkert forudsætning [fdb193d9-2015-47a0-bcaf-cfcf35c81f00#rs4]. Påbudte driftstider skal reelt indskrænke brugen i de perioder, hvor der er væsentlige ulemper [fdb193d9-2015-47a0-bcaf-cfcf35c81f00#rs4]. Praksis er relativt ny og hviler på en flertalsafgørelse.",
+   "udvikling": "I 2017 fandt nævnet, at støjvejledningens grænser ikke umiddelbart gjaldt idrætsstøj. Nævnet lagde Kløvermarksrapportens 50-55 dB(A) til grund som acceptabelt niveau, også om aftenen og i weekenden [0f29365c-0f40-40e7-9d12-0352bd3d349f#rs2] [c6b5d32d-c84e-45bf-9fa9-387e913512b4#rs2] [bb5bbe61-6d31-4b89-a398-5355f4cf013c#rs3]. I 2025 fastslog et flertal, at proportionalitetsvurderingen skal tage udgangspunkt i støjvejledningens grænser, og at Kløvermarksrapportens niveau er en forkert forudsætning [fdb193d9-2015-47a0-bcaf-cfcf35c81f00#rs4]. Dette er fulgt op [7a55794d-77d5-4d7f-bb3d-16bf99e687ac#rs6] [3cb7e31b-fbf4-4473-9a33-a9fc403587ee#rs3], hvor også Miljøstyrelsens kunstgræsbanevejledning fra maj 2018 indgår. Ændringen er ikke knyttet til et lovskift, men til nævnets vurdering og ny vejledning.",
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Praksis er fastlagt ved afgørelser fra 2025 og fraviger 2017-afgørelserne, men hviler delvis på en flertalsafgørelse fra 2025.",
+   "ledende": [
+    "fdb193d9-2015-47a0-bcaf-cfcf35c81f00#rs4",
+    "7a55794d-77d5-4d7f-bb3d-16bf99e687ac#rs6",
+    "3cb7e31b-fbf4-4473-9a33-a9fc403587ee#rs3"
+   ],
+   "stoettende": [
+    "a101a429-cc40-4087-91e7-9184a41b5a2b#rs4"
+   ],
+   "afvigende": [
+    "0f29365c-0f40-40e7-9d12-0352bd3d349f#rs2",
+    "c6b5d32d-c84e-45bf-9fa9-387e913512b4#rs2",
+    "bb5bbe61-6d31-4b89-a398-5355f4cf013c#rs3"
+   ],
+   "id": "pl-9cdde41c697e936858cd-5",
+   "periode_fra": "2015-10-21",
+   "periode_til": "2025-10-17",
+   "senest_bekraeftet": "2025-10-17",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Idrætsanlæg – krav til undersøgelse af støjdæmpende tiltag og vurdering af påbuddets tilstrækkelighed",
+   "gaeldende_praksis": "Har myndigheden konstateret væsentlige gener fra et idrætsanlæg, fx støj betydeligt over de vejledende grænser, skal den vurdere mulighederne for støjdæmpning, før påbudssagen afgøres. Det omfatter både driftsmæssige tiltag (brugstid) og anlægsmæssige tiltag (støjværn, afstand) [bc3c0b6b-9890-4d52-b2ce-cd34f528f159#rs2]. Vurderingen kan bygge på kendt viden og eksisterende erfaringer, herunder Kløvermarksrapporten, eventuelt suppleret med målinger i nødvendigt omfang. En akkrediteret måling er ikke altid nødvendig [5896f6b9-4127-466b-9f58-eb50d2956316#rs2] [4fe11f35-a94b-4652-80f5-bbf967a41314#rs4] [8d465e1c-b2ad-43fa-ad7d-086ea06e0324#rs4] [e3bcb3ba-4df4-4bfe-971c-30a4d43f5857#rs4].\n\nI de tilfælde, hvor kommunen har vurderet afstand, brugsbegrænsning og støjskærm og begrundet sine til- og fravalg, har nævnet ikke tilsidesat valget, heller ikke et fravalg af kostbare skærme [c6b5d32d-c84e-45bf-9fa9-387e913512b4#rs4] [8d465e1c-b2ad-43fa-ad7d-086ea06e0324#rs5] [bb5bbe61-6d31-4b89-a398-5355f4cf013c#rs6] [26152dd5-bbae-4191-bcf0-6e9bc9e85ced#rs5]. Nævnet har også tiltrådt påbud, som erfaringsmæssigt nedbringer generne, når kommunen har forbeholdt sig at stille yderligere krav [5896f6b9-4127-466b-9f58-eb50d2956316#rs3]. Det er ikke en mangel, at sjældne arrangementer med højttalere er udeladt af beregningen, når højttalerbrugen er reguleret [bb5bbe61-6d31-4b89-a398-5355f4cf013c#rs5].\n\nSagen hjemvises derimod i disse tilfælde:\n- når kommunen afviser fortsatte klager uden at behandle foreslåede tiltag fra en støjrapport [a101a429-cc40-4087-91e7-9184a41b5a2b#rs5];\n- når alle muligheder, deres effekt og omkostninger ikke er belyst, før der påbydes fx brugstider, herunder lokal afskærmning ved haverne [e3bcb3ba-4df4-4bfe-971c-30a4d43f5857#rs5].\n\nNævnet skærper ikke et påbud, før effekten af de påbudte tiltag kendes, da kommunen kan tage sagen op igen [953d3d3c-eb9c-417c-862c-fe9bc8201424#rs2].\n\nOm aktiviteterne overhovedet er omfattet af § 42, stk. 3, beror på en konkret vurdering af deres organiserede karakter [039f7e55-e243-43cf-981d-32c36ee11989#rs2].",
+   "udvikling": "I 2017 accepterede nævnet i en række sager kommunernes fravalg af støjskærme på grundlag af kendt viden [c6b5d32d-c84e-45bf-9fa9-387e913512b4#rs4] [8d465e1c-b2ad-43fa-ad7d-086ea06e0324#rs5] [bb5bbe61-6d31-4b89-a398-5355f4cf013c#rs6]. Fra 2022 kræver nævnet tydeligere, at alle muligheder, deres effekt og omkostninger undersøges, så der kan foretages en egentlig proportionalitetsvurdering [e3bcb3ba-4df4-4bfe-971c-30a4d43f5857#rs5]. Dette hænger sammen med ændringen i målestokken i 2025 (se særskilt linje).",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "bc3c0b6b-9890-4d52-b2ce-cd34f528f159#rs2",
+    "5896f6b9-4127-466b-9f58-eb50d2956316#rs2",
+    "8d465e1c-b2ad-43fa-ad7d-086ea06e0324#rs5",
+    "e3bcb3ba-4df4-4bfe-971c-30a4d43f5857#rs5"
+   ],
+   "stoettende": [
+    "953d3d3c-eb9c-417c-862c-fe9bc8201424#rs2",
+    "5896f6b9-4127-466b-9f58-eb50d2956316#rs3",
+    "039f7e55-e243-43cf-981d-32c36ee11989#rs2",
+    "a101a429-cc40-4087-91e7-9184a41b5a2b#rs5",
+    "c6b5d32d-c84e-45bf-9fa9-387e913512b4#rs4",
+    "4fe11f35-a94b-4652-80f5-bbf967a41314#rs4",
+    "8d465e1c-b2ad-43fa-ad7d-086ea06e0324#rs4",
+    "bb5bbe61-6d31-4b89-a398-5355f4cf013c#rs5",
+    "bb5bbe61-6d31-4b89-a398-5355f4cf013c#rs6",
+    "26152dd5-bbae-4191-bcf0-6e9bc9e85ced#rs5",
+    "e3bcb3ba-4df4-4bfe-971c-30a4d43f5857#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-9cdde41c697e936858cd-6",
+   "periode_fra": "2013-06-18",
+   "periode_til": "2022-11-14",
+   "senest_bekraeftet": "2022-11-14",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Teknisk-økonomisk grundlag før påbud om overholdelse af støjgrænser",
+   "gaeldende_praksis": "Et påbud om at overholde støjgrænser forudsætter, at myndigheden har sandsynliggjort, at virksomheden kan indrettes og drives, så grænserne kan overholdes. Viser målingen, at grænserne ikke kan overholdes, bør den suppleres af en teknisk og økonomisk redegørelse, herunder for de foreslåede tiltags dæmpende effekt [f37e8a01-9753-48fc-8c41-b7b98603d647#rs3] [1dc2cb8a-01b5-4390-aae5-79ae5716e1a1#rs2] [3e25af18-22eb-4092-8d55-e7cfaaa9210d#rs3].\n\nDet er ikke den korrekte fremgangsmåde at påbyde overholdelse af de vejledende grænser på grundlag af en orienterende måling uden først at sikre sig, at det er teknisk og økonomisk muligt. Myndigheden bør i stedet først påbyde en redegørelse efter § 72 [5b975be3-d2ad-416d-898f-80e25517ea74#rs2].\n\nI byomdannelsesområder skal myndigheden vurdere virksomhedens teknisk-økonomiske muligheder, generernes omfang og omkostningerne [d0260b6e-8942-453e-8473-35d499218013#rs3]. Lempelse af hidtil gældende grænser kræver måling eller beregning og en redegørelse for mulighederne for at overholde de hidtidige grænser. Mangler dette, kan nævnet ændre påbuddet til et undersøgelsespåbud [0ffa9abf-4580-44c5-88ce-c8c620ef393b#rs1].\n\nGør virksomheden gældende, at den forudsatte løsning er urealistisk, skal den dokumentere det [97204509-ecbc-4177-b9cf-86daa183ab4b#rs1]. Virksomhedens udgifter ændrer dog ikke ved, at de vejledende grænser er udgangspunktet [3cef4bba-341a-4095-b822-62de96d23194#rs2].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "5b975be3-d2ad-416d-898f-80e25517ea74#rs2",
+    "3e25af18-22eb-4092-8d55-e7cfaaa9210d#rs3",
+    "d0260b6e-8942-453e-8473-35d499218013#rs3",
+    "0ffa9abf-4580-44c5-88ce-c8c620ef393b#rs1"
+   ],
+   "stoettende": [
+    "f37e8a01-9753-48fc-8c41-b7b98603d647#rs3",
+    "1dc2cb8a-01b5-4390-aae5-79ae5716e1a1#rs2",
+    "97204509-ecbc-4177-b9cf-86daa183ab4b#rs1",
+    "3cef4bba-341a-4095-b822-62de96d23194#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-9cdde41c697e936858cd-7",
+   "periode_fra": "2010-08-27",
+   "periode_til": "2022-12-16",
+   "senest_bekraeftet": "2022-12-16",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Påbuddets udformning – præcision og valg mellem støjgrænser og driftsvilkår",
+   "gaeldende_praksis": "Et støjpåbud skal være så præcist, at modtageren kan se, hvordan overholdelse skal dokumenteres. Et påbud, der efterlader tvivl om dokumentationsformen, ophæves [1c46c61b-4091-422c-884c-bb3bec2ebe61#rs2]. Mangler en påbudt støjskærms materiale og dimensioner, kan påbuddet suppleres med et funktionskrav om tilfredsstillende støjniveau [ad83f415-932b-4d1f-b0c8-319629178fc1#rs4].\n\nVed sæsonbetonede eller hyppige kortvarige forstyrrende aktiviteter kan fremadrettede driftsvilkår om tidspunkter være mere hensigtsmæssige end støjgrænser med bagudrettet dokumentation ved måling [be8940a5-618e-4c71-a3cd-ac1b8a0d619e#rs2] [ba110c8c-d94f-489e-a0da-eb048e432f58#rs2]. Det samme gælder ved børns leg [ad83f415-932b-4d1f-b0c8-319629178fc1#rs3]. Forbud mod brug inden for et område er tiltrådt, når der ikke fandtes alternativer [5a52400c-a67f-450c-b5f3-f97173810333#rs4].\n\nValget beror på en konkret vurdering af støjens karakter og af, om kontrollen har reel nytteværdi.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "De centrale afgørelser om påbuddets udformning er fra 2010-2013 og er ikke bekræftet nyere.",
+   "ledende": [
+    "1c46c61b-4091-422c-884c-bb3bec2ebe61#rs2",
+    "be8940a5-618e-4c71-a3cd-ac1b8a0d619e#rs2",
+    "ba110c8c-d94f-489e-a0da-eb048e432f58#rs2"
+   ],
+   "stoettende": [
+    "ad83f415-932b-4d1f-b0c8-319629178fc1#rs4",
+    "ad83f415-932b-4d1f-b0c8-319629178fc1#rs3",
+    "5a52400c-a67f-450c-b5f3-f97173810333#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-9cdde41c697e936858cd-8",
+   "periode_fra": "2010-07-21",
+   "periode_til": "2013-07-16",
+   "senest_bekraeftet": "2013-07-16",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Lavfrekvent støj – undersøgelsespligt og vurderingsgrundlag",
+   "gaeldende_praksis": "Lavfrekvent støj vurderes med udgangspunkt i de vejledende grænseværdier i Miljøstyrelsens orientering nr. 9/1997 [8cc39ad8-c772-4d24-9828-bc553d5fb8e6#rs4] [1b6b6166-cd4f-4e67-a67b-14a33952eac1#rs4]. Da orienterende målinger ikke er mulige, foretages normalt først en subjektiv vurdering ved besøg og en undersøgelse af, om andre har klaget. Uden støttende oplysninger kan det være tilstrækkeligt [f346b3b9-0ea0-459e-8770-064c66788e79#rs2].\n\nI tre situationer skal myndigheden dog undersøge nærmere:\n- Viser støjberegninger, at materiel kan give tydeligt hørbare toner i lavfrekvensområdet, skal myndigheden undersøge omfanget og tage stilling til afhjælpning og eventuelle grænseværdier [5783e814-11bd-4592-8795-60bd3d1bed2d#rs3] [8bfc8823-71e3-441f-9aeb-0db035eb8299#rs5] [ac1864b1-3335-4ff5-80f6-ec1556271ff7#rs6] [b0955e2f-2f84-4a85-aae4-196b571959ba#rs4].\n- Er lavfrekvent støj hørbar ved klagers ejendom under tilsyn, er en subjektiv vurdering ikke nok. Kommunen bør klarlægge kilden, fx ved at tænde og slukke kilder eller ved måling, uanset at andre ikke har klaget [239b6b52-98d8-4764-9fb1-214382c8062e#rs5].\n- Et teknisk grundlag, der ikke vurderer den lavfrekvente støj, som er klagens hovedpunkt, er utilstrækkeligt [1105b95e-1ed7-4836-8a83-e21baa60e5ae#rs2].\n\nDokumenteres overholdelse af grænseværdierne med klar margin, er der ikke grundlag for påbud [8cc39ad8-c772-4d24-9828-bc553d5fb8e6#rs4] [1b6b6166-cd4f-4e67-a67b-14a33952eac1#rs4]. Forskellen mellem [f346b3b9-0ea0-459e-8770-064c66788e79#rs2] og [239b6b52-98d8-4764-9fb1-214382c8062e#rs5] kan forklares ved, at støjen i den sidste sag var konstateret hørbar af tilsynsmedarbejderen.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "f346b3b9-0ea0-459e-8770-064c66788e79#rs2",
+    "5783e814-11bd-4592-8795-60bd3d1bed2d#rs3",
+    "1105b95e-1ed7-4836-8a83-e21baa60e5ae#rs2",
+    "239b6b52-98d8-4764-9fb1-214382c8062e#rs5",
+    "1b6b6166-cd4f-4e67-a67b-14a33952eac1#rs4"
+   ],
+   "stoettende": [
+    "8bfc8823-71e3-441f-9aeb-0db035eb8299#rs5",
+    "ac1864b1-3335-4ff5-80f6-ec1556271ff7#rs6",
+    "b0955e2f-2f84-4a85-aae4-196b571959ba#rs4",
+    "8cc39ad8-c772-4d24-9828-bc553d5fb8e6#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-9cdde41c697e936858cd-9",
+   "periode_fra": "2013-06-07",
+   "periode_til": "2025-08-13",
+   "senest_bekraeftet": "2025-08-13",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Påklagelighed – tilsynsvurderinger, manglende førsteinstansafgørelse og nye ikke-påbud",
+   "gaeldende_praksis": "En kommunes vurdering som tilsynsmyndighed af, at påbudte støjgrænser eller vilkår er overholdt, er en tilsynsafgørelse efter § 69. Den kan ikke påklages, heller ikke når kommunen formulerer den som et afslag på påbud, eller når anlægget er kommunalt [6b6596bc-c10e-4d3c-9bc3-71010bdef349#rs1] [b7040652-de67-42ac-8c61-4f2293813a73#rs1].\n\nNævnet behandler kun klager over afgørelser, der faktisk er truffet. Klagepunkter, som kommunen endnu ikke har afgjort, afvises [15e86dd2-9d3a-423c-a1dc-c534b7188e47#rs2] [ae868ef8-5d07-4017-bbc1-469cc0fce317#rs1].\n\nEn meddelelse om ikke at foretage sig yderligere kan dog udgøre en ny påklagelig afgørelse om ikke-påbud, selv uden hjemmelshenvisning og klagevejledning, når støjkilden er ændret siden den tidligere afgørelse [5d5839e3-d9fd-4d37-a2f1-be1c93349333#rs1].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "6b6596bc-c10e-4d3c-9bc3-71010bdef349#rs1",
+    "b7040652-de67-42ac-8c61-4f2293813a73#rs1",
+    "5d5839e3-d9fd-4d37-a2f1-be1c93349333#rs1"
+   ],
+   "stoettende": [
+    "15e86dd2-9d3a-423c-a1dc-c534b7188e47#rs2",
+    "ae868ef8-5d07-4017-bbc1-469cc0fce317#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-9cdde41c697e936858cd-10",
+   "periode_fra": "2010-06-29",
+   "periode_til": "2021-06-17",
+   "senest_bekraeftet": "2021-06-17",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Tidligere nævnsafgørelser og kommunens adgang til at tage støjsagen op igen",
+   "gaeldende_praksis": "Ophæver nævnet et påbud, alene fordi sagen ikke er tilstrækkeligt oplyst, har nævnet ikke taget stilling til, om støjen er acceptabel. En kommunal afvisning, der bygger på en sådan misforståelse, hjemvises [bf9ffae3-2455-4577-aec6-aab2e32321d9#rs1].\n\nKommunen kan tage en støjsag op igen, hvis væsentlige gener fortsætter efter påbudte ændringer. Nævnet genoptager derfor ikke sine egne sager efter lang tid, men henviser til en ny kommunal afgørelse [61ea9f63-cc94-42fe-a12c-273e59df1acd#rs1]. Uden væsentlige nye oplysninger siden en tidligere nævnsafgørelse tilsidesættes kommunens fortsatte vurdering ikke [ef612168-0f36-4873-b1d1-607bcb0950e1#rs2]. Er der derimod gennemført nye tiltag eller ændringer af kilden, indgår det i den fornyede vurdering [5d5839e3-d9fd-4d37-a2f1-be1c93349333#rs1] [26152dd5-bbae-4191-bcf0-6e9bc9e85ced#rs5].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "bf9ffae3-2455-4577-aec6-aab2e32321d9#rs1",
+    "61ea9f63-cc94-42fe-a12c-273e59df1acd#rs1",
+    "ef612168-0f36-4873-b1d1-607bcb0950e1#rs2"
+   ],
+   "stoettende": [
+    "5d5839e3-d9fd-4d37-a2f1-be1c93349333#rs1",
+    "26152dd5-bbae-4191-bcf0-6e9bc9e85ced#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-9cdde41c697e936858cd-11",
+   "periode_fra": "2010-05-20",
+   "periode_til": "2020-10-07",
+   "senest_bekraeftet": "2020-10-07",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Uaktualitet – ophørt aktivitet eller opgivet projekt",
+   "gaeldende_praksis": "Er den støjende aktivitet ophørt efter klagen, og bekræfter klager, at generne er ophørt, afvises en klage over et ikke-påbud som uaktuel [e263b0b8-7dda-4ed3-9c7b-99c5f06db74d#rs1]. Oplyser projektejer, at det anlæg, påbuddet vedrører, ikke opføres, ophæves påbuddet som uaktuelt [56ea8586-c61b-4991-9664-abf4e2b2d30c#rs1]. Har kommunen frafaldet et påbud under klagesagen på grundlag af en akkrediteret måling, tager nævnet ikke nærmere stilling til støjforholdene [4d14b9ac-4b94-4a27-ae99-ec1cd44306b7#rs1].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "e263b0b8-7dda-4ed3-9c7b-99c5f06db74d#rs1",
+    "56ea8586-c61b-4991-9664-abf4e2b2d30c#rs1"
+   ],
+   "stoettende": [
+    "4d14b9ac-4b94-4a27-ae99-ec1cd44306b7#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-9cdde41c697e936858cd-12",
+   "periode_fra": "2010-05-19",
+   "periode_til": "2023-11-06",
+   "senest_bekraeftet": "2023-11-06",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Opsættende virkning af klager over støjpåbud",
+   "gaeldende_praksis": "Støj medfører som klart udgangspunkt ikke forurening af en karakter, der kan begrunde ophævelse af klagens opsættende virkning efter § 95, stk. 1. Det skyldes, at støj sjældent giver akut sundhedsfare eller uoprettelig eller vanskeligt genoprettelig skade. Det gælder, selv om støjen opleves som en væsentlig gene [27a13c31-0468-442a-81d8-845f5e8e7496#rs2] [e4aa8320-3155-40fd-a838-190460d5a80a#rs2].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "e4aa8320-3155-40fd-a838-190460d5a80a#rs2",
+    "27a13c31-0468-442a-81d8-845f5e8e7496#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-9cdde41c697e936858cd-13",
+   "periode_fra": "2026-05-18",
+   "periode_til": "2026-11-16",
+   "senest_bekraeftet": "2026-11-16",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Støj fra hundekenneler og erhvervsmæssigt hundehold",
+   "gaeldende_praksis": "Der er ikke fastsat vejledende grænser for hundehold. Det er efter støjvejledningen uhensigtsmæssigt alene at vurdere støjen ud fra det ækvivalente niveau. Nævnet foretrækker en subjektiv vurdering, eventuelt med inddragelse af målinger, og en konkret vurdering af afhjælpning [4774ef46-5596-4300-8c94-72f3b141cbbb#rs3] [de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs2].\n\nCentrale forhold er afstand til beboelse, indelukning af hundene om aftenen og natten, driftstiltag og repræsentative tilsyn på forskellige tidspunkter. Kommunens vurdering tilsidesættes ikke, når den bygger på et sådant grundlag [4774ef46-5596-4300-8c94-72f3b141cbbb#rs3], eller når der ikke er kommet nye oplysninger siden en tidligere nævnsafgørelse [ef612168-0f36-4873-b1d1-607bcb0950e1#rs2].\n\nEt påbud, der bygger på ét tilsyn uden beskrivelse af støjens udløsende faktorer, hyppighed, varighed og væsentlighed, er derimod utilstrækkeligt oplyst [de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs3].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "4774ef46-5596-4300-8c94-72f3b141cbbb#rs3",
+    "de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs3"
+   ],
+   "stoettende": [
+    "ef612168-0f36-4873-b1d1-607bcb0950e1#rs2",
+    "de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-9cdde41c697e936858cd-14",
+   "periode_fra": "2014-12-22",
+   "periode_til": "2021-09-30",
+   "senest_bekraeftet": "2021-09-30",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Gaskanoner til fugleskræmning",
+   "gaeldende_praksis": "Er støjen godtgjort væsentligt over de vejledende grænser, tilsidesætter nævnet ikke kommunens skøn om uacceptabel støj. Et forbud inden for et område kan tiltrædes, når der ikke findes alternativer [5a52400c-a67f-450c-b5f3-f97173810333#rs4].\n\nEt påbud skal dog bygge på præcise beregninger, der belyser hele det berørte område og flytning af kanonerne. Alternative skræmmemetoder bør vurderes [a096578c-c4d0-4cbe-bcf4-34ca72a5c29b#rs6]. Ligger kanonen i et Natura 2000-område med ynglende beskyttede fugle, skal påvirkningen og tidspunktet for anvendelsen vurderes. Myndigheden bør også overveje områdetype 6 [05d6947c-61f9-441a-9414-4af86d4aacda#rs5]. Praksis er sparsom.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "a096578c-c4d0-4cbe-bcf4-34ca72a5c29b#rs6",
+    "05d6947c-61f9-441a-9414-4af86d4aacda#rs5"
+   ],
+   "stoettende": [
+    "5a52400c-a67f-450c-b5f3-f97173810333#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-9cdde41c697e936858cd-15",
+   "periode_fra": "2010-07-21",
+   "periode_til": "2026-06-23",
+   "senest_bekraeftet": "2026-06-23",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Afgrænsning af den støj, der vurderes samlet",
+   "gaeldende_praksis": "Grænseværdierne omfatter virksomhedens samlede støj, herunder intern transport, ventilation og udendørs aktiviteter, med konkret vurdering af tone- og impulstillæg [f37e8a01-9753-48fc-8c41-b7b98603d647#rs3] [e1e0bb32-9384-4c3b-a6be-9db7d456f061#rs3]. Ved fritidsaktiviteter skal også menneskeskabt støj indgå, ikke kun den mekaniske støj [3e6ac9a3-7dee-498a-98f9-5c8e2afd46b3#rs3].\n\nAktiviteter, der indgår i samme kursusvirksomhed på flere naboejendomme, vurderes samlet [4fef7728-718d-4730-b28e-bb4deb940e7f#rs1]. Efter § 42, stk. 3, vurderes hver organiseret aktivitetsudøver for sig, men alle dennes aktiviteter, også på flere baner, skal medregnes [fdb193d9-2015-47a0-bcaf-cfcf35c81f00#rs5].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "f37e8a01-9753-48fc-8c41-b7b98603d647#rs3",
+    "fdb193d9-2015-47a0-bcaf-cfcf35c81f00#rs5",
+    "3e6ac9a3-7dee-498a-98f9-5c8e2afd46b3#rs3"
+   ],
+   "stoettende": [
+    "4fef7728-718d-4730-b28e-bb4deb940e7f#rs1",
+    "e1e0bb32-9384-4c3b-a6be-9db7d456f061#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-9cdde41c697e936858cd-16",
+   "periode_fra": "2010-06-19",
+   "periode_til": "2025-07-09",
+   "senest_bekraeftet": "2025-07-09",
+   "lovskift_efter": []
+  }
+ ]
 }

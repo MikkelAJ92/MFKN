@@ -161,16 +161,633 @@
  "input_hash": "f413a87a50648f55",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "batch_id": "msgbatch_016EDRac9R7x28FsdzjTr4jH",
  "usage": {
-  "input_tokens": 75433,
-  "output_tokens": 32000,
+  "input_tokens": 71270,
+  "output_tokens": 21732,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
- "stop_reason": "max_tokens",
- "oprettet": "2026-12-07T17:58:51",
- "status": "fejl",
- "fejltype": "max_tokens",
- "fejl": "svaret blev afkortet; hæv max_tokens"
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T18:13:50",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"VVM-bekendtgørelsens bilag 1 og 2 er udtømmende – projekter uden for bilagene er ikke VVM-omfattede\",\"gaeldende_praksis\":\"Nævnet lægger fast til grund, at bilag 1 og 2 udtømmende angiver, hvilke anlæg der er eller kan være VVM-pligtige. Et projekt, der ikke falder ind under et bilagspunkt, er ikke omfattet af VVM-reglerne og er ikke VVM-pligtigt [U44][U45][U46][U50][U68]. Det gælder også, når projektet ligger i et Natura 2000-område; en screening af et sådant projekt er unødvendig og ophæves [U44]. Om et anlæg er omfattet, er et retligt spørgsmål, som nævnet prøver [U46][U50]. Et projekt, som først senere optages på bilagene, er ikke omfattet af afgørelser truffet efter de tidligere regler [U27]. Eksempler på projekter uden for bilagene er boldbaner ved en skole [U45], boligprojekter [U46][U50] og skydebaner [U68]. Udfaldet afhænger derfor af, om projektet kan henføres til et konkret bilagspunkt (se linjen om fortolkning af bilagspunkter).\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Udsagnene om bilagenes udtømmende karakter er afgivet efter de dagældende regler (senest 2018), men nyere afgørelser efter miljøvurderingsloven (2023, 2026) forudsætter fortsat, at projektet skal kunne henføres til et bilagspunkt.\",\"ledende\":[\"U44\",\"U46\",\"U68\"],\"stoettende\":[\"U45\",\"U50\",\"U27\"],\"afvigende\":[]},{\"titel\":\"Fortolkning af de enkelte bilagspunkter (forlystelsesparker o.l., anlægsarbejder i byzone, permanente baner, havne, camping)\",\"gaeldende_praksis\":\"Om et projekt falder ind under et bilagspunkt, beror på en konkret vurdering af projektets karakter, omfang og påvirkning af omgivelserne. Bilagspunkterne fortolkes bredt i lyset af VVM-direktivets formål, men fortolkningen skal kunne rummes inden for ordlyden. Kræver punktet en permanent bane, er en midlertidig motorsportsbegivenhed derfor ikke omfattet [U76]. Tilføjelsen \\\"o.l.\\\" i punktet om forlystelsesparker begrænses til projekter, der med hensyn til publikumsaktiviteter og påvirkning i alt væsentligt kan sidestilles med forlystelsesparker; en flugtskydebane med begrænset aktivitet var ikke omfattet [U70]. Den samme flugtskydebane i byzone var derimod omfattet af punktet om anlægsarbejder i byzone. Her lagde nævnet vægt på den ændrede anvendelse af området og støjpåvirkningen, og kategorititlen \\\"infrastrukturanlæg\\\" afgrænser ikke selvstændigt [U71]. Med henvisning til VVM-vejledningen er større institutioner omfattet af byzonepunktet, mens kommuneskoler normalt ikke er. En mindre skole med fem klasseværelser og 14 parkeringspladser var ikke omfattet [U143]. Et maskinværksted på et havneareal er et landanlæg i forbindelse med havne [U78]. Ændret anvendelse af en allerede etableret containerterminal, der alene ændrer indhegningen, var ikke omfattet af havne- eller oplagspunkterne [U95]. Om et projekt er en campingplads, afhænger af omfang og karakter efter vejledningens definition [U149]. Udfaldet er således stærkt faktumbestemt.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U71\",\"U70\",\"U76\",\"U143\"],\"stoettende\":[\"U78\",\"U95\",\"U149\"],\"afvigende\":[]},{\"titel\":\"Overgangsregler ved miljøvurderingslovens ikrafttræden 2017\",\"gaeldende_praksis\":\"Har den kompetente myndighed igangsat scoping før 16. maj 2017, behandles sagen efter planlovens hidtidige VVM-regler (§§ 11 g–11 i) og den tilhørende bekendtgørelse [U60][U62][U63][U103][U123]. En indkaldelse af idéer og forslag fra offentligheden eller udsendelse af et debatoplæg før ikrafttrædelsen anses som igangsat scoping [U60][U63][U123]. Ifølge forarbejderne skal bestemmelsen sikre, at ikke færdigbehandlede ansøgninger kan behandles efter de hidtidige regler [U63]. Klager over afgørelser truffet før 16. maj 2017 behandles efter de dagældende regler [U68], og det samme gælder projekter anmeldt før 1. januar 2017 [U77]. Ved indirekte afgørelser, fx udstedelse af byggetilladelser uden ny screening, er tidspunktet for den indirekte afgørelse afgørende for, hvilke regler sagen behandles efter [U61]. Tilsvarende færdigbehandles klager indbragt før en bekendtgørelsesændring i 2011 efter de tidligere regler [U27].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U63\",\"U123\",\"U60\"],\"stoettende\":[\"U62\",\"U103\",\"U77\",\"U68\",\"U61\",\"U27\"],\"afvigende\":[]},{\"titel\":\"Eksisterende anlæg uden tidligere VVM-vurdering, genoptagelse og ændringer som nyanlæg\",\"gaeldende_praksis\":\"VVM-reglerne fortolkes i lyset af VVM-direktivet og EU-Domstolens praksis. Ændringer af bilag 2-anlæg kan derfor være så omfattende, at de skal behandles som nyanlæg; det afgør en selvstændig vurdering af projektets omfang og karakter [U10]. Et anlæg, som ikke tidligere er VVM-vurderet, skal vurderes, når der indledes en ny godkendelsesprocedure, hvor der kan fastsættes nye vilkår, og hvor godkendelsen er betingelse for fortsat lovlig drift. Det gælder fuldt ud, når godkendelsen omfatter hele anlægget. En rent formel godkendelse uden mulighed for nye vilkår falder uden for kravet, og en tidligere screening af en udvidelse kan ikke erstatte en VVM af hele anlægget [U24][U25]. Også overgang fra midlertidige tilladelser givet med henblik på afvikling til et permanent plangrundlag kan udløse screeningspligt [U11]. Videreførelse uden ændringer kræver som udgangspunkt ikke vurdering. Er et anlæg ændret efter direktivets ikrafttræden uden screening, kan screeningen foretages ved en senere fornyelse af tilladelsen [U91]. Genoptagelse efter mere end 3 års faktisk ophør sidestilles med nyanlæg uanset årsagen til ophøret [U4]. Et vejanlæg, som den kompetente myndighed ikke tidligere har vurderet, screenes som bygning af vej og ikke som ændring [U73][U75]. Forhold, som en miljøgodkendelse, der erstatter VVM-tilladelsen, udtrykkeligt ikke regulerer, er ikke VVM-godkendt, og et senere delprojekt herom er en screeningspligtig udvidelse [U131]. En VVM-redegørelse for en eksisterende virksomheds forbliven skal dog tage udgangspunkt i de faktiske forhold [U28]. Afgørende fakta er, om der er mulighed for nye vilkår, om godkendelsen omfatter hele anlægget, og om anlægget tidligere er vurderet af den kompetente myndighed.\",\"udvikling\":\"Allerede i 1997–1998 fortolkede nævnet de danske regler direktivkonformt [U4][U10]. Fra 2005 inddrog nævnet EU-Domstolens praksis om formelle tilladelser [U11]. I 2010 fastslog nævnet, at domstolens forståelse har virkning for ansøgninger indgivet efter 8. september 2005 [U25]. Linjen er videreført under miljøvurderingsloven i 2019 og 2021 [U75][U131]; det nye paragrafgrundlag er ikke en praksisændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U25\",\"U24\",\"U10\",\"U75\",\"U131\"],\"stoettende\":[\"U4\",\"U11\",\"U91\",\"U73\",\"U28\"],\"afvigende\":[]},{\"titel\":\"Projektændringer undervejs og genbrug af en eksisterende VVM-redegørelse\",\"gaeldende_praksis\":\"Det er anlægget og ikke ansøgningen, der skal miljøvurderes. Et projekt kan derfor ændres under VVM-processen, så længe redegørelsen vurderer det konkrete anlæg [U81]. Virkningerne af det ændrede projekt skal i al væsentlighed kunne identificeres og vurderes på grundlag af den oprindelige redegørelse; ellers kræves en supplerende redegørelse i offentlig høring. Ved mindre væsentlige ændringer, fx en reduktion af antallet af møller, kan myndigheden selv foretage supplerende undersøgelser [U139]. En VVM-tilladelse kan baseres på en tidligere redegørelse, hvis den dækker det aktuelle projekt. Ændres placering og udstrækning, skal redegørelsen beskrive det ændrede anlæg, og det er ikke nok, at oplysningerne fremgår af tilladelsen [U65]. Nævnet har accepteret en screening af senere ændringer i forhold til den eksisterende redegørelse, når ændringerne ikke øger miljøpåvirkningen [U121][U110]. En screeningsafgørelse, der bygger på en tidligere redegørelse, er ikke længere aktuel, når redegørelsens forudsætninger er bortfaldet, fx ophævede fredningsdispensationer og en ændret Natura 2000-afgrænsning [U117]. Et projekt fra en anden bygherre er et nyt selvstændigt projekt og ikke en ændring af et godkendt projekt [U94]. Udfaldet afhænger af ændringens karakter og omfang, og om den øger eller reducerer påvirkningen.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U139\",\"U65\",\"U117\"],\"stoettende\":[\"U81\",\"U121\",\"U110\",\"U94\"],\"afvigende\":[]},{\"titel\":\"Forbud mod opsplitning af projekter\",\"gaeldende_praksis\":\"Det er i strid med VVM-direktivet at opdele et projekt, så VVM-pligten undgås, eller så den samlede påvirkning ikke vurderes [U43][U92][U110][U148]. Screeningen af ændringer af en forlystelsespark skulle derfor omfatte den tilknyttede parkeringsplads i nabokommunen [U92]. Nødvendigt forbundne projekter skal vurderes samlet. Det afgøres ud fra, om projekterne er nødvendige forudsætninger for hinanden, og et vist samspil, fx fælles infrastruktur, er ikke i sig selv nok [U148]. Integrerede tilknyttede projekter, der er en nødvendig forudsætning for hovedprojektet, kræver en samlet VVM-proces [U136]. Faseinddeling er dog lovlig, når første fase er et selvstændigt projekt, der kan gøre næste fase uaktuel, og når næste fase selv skal vurderes [U43]. Det er heller ikke opsplitning, når hele projektet er miljøvurderet, og en senere ændring screenes i forhold til redegørelsen [U110].\",\"udvikling\":\"I 1995 fandt nævnet, at det ikke kunne tillægges betydning, at et vejanlæg indgik i et større infrastrukturprojekt, fordi sådanne projekter ikke var VVM-omfattede efter den daværende danske implementering [U1]. Fra 2014 har nævnet anvendt et direktivbaseret forbud mod opsplitning [U43]. Forskellen kan forklares ved det dagældende retsgrundlag.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U148\",\"U92\",\"U43\"],\"stoettende\":[\"U110\",\"U136\"],\"afvigende\":[\"U1\"]},{\"titel\":\"Den kompetente myndigheds selvstændige pligt – særlove og andre myndigheders vurderinger\",\"gaeldende_praksis\":\"Et kommunalt vejanlæg, der ikke er en nødvendig forudsætning for et statsligt projekt godkendt efter særlov, er ikke omfattet af særlovens VVM-ordning. Kommunen skal derfor selvstændigt træffe VVM-afgørelse. At en anden myndighed har inddraget anlægget i sin miljøredegørelse, fritager ikke kommunen, når der ikke er hjemmel til delegation eller koordinering [U72][U74]. Myndigheden kan ikke lægge andre myndigheders vurderinger til grund, men kan benytte deres materiale [U73][U75]. Allerede i 1996 krævede undtagelsen for anlæg vedtaget i enkeltheder ved særlig lov, at anlægget var direkte beskrevet i loven [U2]. Er kommunen både bygherre og myndighed, kan sagen ikke substitueres uden hjemmel. En organisatorisk adskillelse mellem afdelingerne op til kommunaldirektørniveau blev af flertallet anset for passende [U142].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U74\",\"U72\"],\"stoettende\":[\"U73\",\"U75\",\"U2\",\"U142\"],\"afvigende\":[]},{\"titel\":\"Delt kompetence mellem flere VVM-myndigheder for samme projekt\",\"gaeldende_praksis\":\"VVM-reglerne er principielt ikke til hinder for, at flere myndigheder er kompetente for samme projekt og hver udsteder tilladelse inden for deres kompetence [U136][U147]. Det forudsætter, at kompetenceopdelingen klart fremgår af afgørelsen, at der er en samlet redegørelse/miljøkonsekvensrapport for hele projektet, og at påvirkningerne fra den anden projektdel, herunder interaktionen mellem dem, er inddraget [U136][U147]. Har den anden myndighed endnu ikke truffet afgørelse, fører det ikke til ophævelse, men tilladelsen må ikke udnyttes, før der foreligger afgørelse for hele projektet [U137]. Ligger et samlet anlæg i flere kommuner, bør kommunerne samarbejde også i VVM-fasen [U93].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U136\",\"U147\"],\"stoettende\":[\"U137\",\"U93\"],\"afvigende\":[]},{\"titel\":\"Miljøgodkendelse og andre tilladelser forudsætter afsluttet VVM-screening/-procedure\",\"gaeldende_praksis\":\"En miljøgodkendelse efter miljøbeskyttelseslovens § 33 af et VVM-pligtigt anlæg må tidligst meddeles, når VVM-proceduren er afsluttet. Efter de dagældende regler skulle der desuden foreligge endeligt vedtagne kommuneplan-/regionplanretningslinjer [U19][U20][U21][U22][U23][U31]. Ophæves plantillægget med VVM-redegørelse, eller fastslås VVM-pligt eller manglende screening, ophæves godkendelsen [U19][U21][U22][U23][U31]. Godkendelse og screeningsafgørelse skal så vidt muligt meddeles samtidigt. Mangler en korrekt screening, og kan resultatet få betydning for godkendelsens indhold, er det en væsentlig retlig mangel [U48][U49]. Det gælder også påbud om ændrede vilkår [U48], udledningstilladelser, der helt eller delvist erstatter VVM-tilladelsen [U53], og tillæg til miljøgodkendelse ved ændringer af bilag 2-anlæg [U59]. Ophæves den screening, som en tillægsgodkendelse bygger på, ophæves godkendelsen også [U90]. Har VVM-klagenævnet endeligt fastslået, at der ikke er VVM-pligt, lægges dette til grund ved prøvelsen af godkendelsen [U26].\",\"udvikling\":\"Frem til 2013 knyttede nævnet kravet til vedtagne regionplan-/kommuneplanretningslinjer [U19][U31]. Fra 2016 formulerede nævnet kravet som et krav om forudgående korrekt screening og samtidighed [U48][U49]. Formuleringsskiftet følger regelændringerne om plantillæg og ikke en ændring af praksis. Linjen er bekræftet efter miljøvurderingsloven i 2020 [U90].\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U22\",\"U49\",\"U53\",\"U90\"],\"stoettende\":[\"U19\",\"U20\",\"U21\",\"U23\",\"U31\",\"U48\",\"U59\",\"U26\"],\"afvigende\":[]},{\"titel\":\"VVM-tilladelse forudsætter gældende plangrundlag\",\"gaeldende_praksis\":\"VVM-tilladelse må ikke meddeles, før det nødvendige plangrundlag er gældende [U64][U145]. Ophæves en lokalplan, der er en del af plangrundlaget, ophæves tilladelsen [U64]. Kommuneplanretningslinjerne skal være endeligt vedtaget før tilladelsen, og er de det, kan en klage over manglende forudgående SMV ikke føre til medhold; plan og projekt kan miljøvurderes i en fælles rapport [U134]. En lokalplan for et tilstødende område står ikke i vejen, hvis projektet ikke ændrer de forhold, den regulerer [U145]. Efter de tidligere regler skulle retningslinjerne være forholdsvis præcise. Nævnet undlod dog at hjemvise, da pligten til kommuneplantillæg var ophævet fra 2014, anlægget lå inden for gældende planlægning, og offentligheden var inddraget [U47].\",\"udvikling\":\"Pligten til kommuneplantillæg for VVM-pligtige anlæg blev ophævet med virkning fra 1. januar 2014. Nævnet lagde vægt herpå ved ikke at hjemvise i 2015 [U47].\",\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Alle afgørelser (senest 2024) er truffet efter de dagældende VVM-bekendtgørelser, og kravet er ikke bekræftet efter miljøvurderingsloven fra 2017.\",\"ledende\":[\"U64\",\"U145\"],\"stoettende\":[\"U134\",\"U47\"],\"afvigende\":[]},{\"titel\":\"Krav til VVM-redegørelsens behandling af alternativer og 0-alternativ\",\"gaeldende_praksis\":\"Redegørelsen skal ikke beskrive alle foreslåede alternativer. Den skal give en oversigt over de væsentligste realistiske alternativer, så offentligheden og politikerne kan vurdere projektet. Afgørende er, om der er tilvejebragt det fornødne beslutningsgrundlag [U29][U41][U109][U111][U112]. Det er tilstrækkeligt med et beskrevet 0-alternativ og en begrundelse for, at andre opstillinger ikke er reelle [U109][U111]. Nævnet lægger vægt på, at fravalg er begrundet, og at 0-alternativet er behandlet [U133]. Mangler en begrundelse for valget af løsningen, og fremgår et 0-alternativ ikke af selve redegørelsen, er det en mangel, som kan føre til ophævelse [U8][U9]. En regionplanmyndighed var efter dagældende praksis ikke forpligtet til at vurdere alternativer uden for sit geografiske område [U7].\",\"udvikling\":\"De strenge krav i 1998 [U8] og den senere formel om det fornødne beslutningsgrundlag fra 2013 [U29] er ikke modstridende. Forskellen afspejler, at der i 1998 manglede begrundelse og 0-alternativ, mens disse forelå i de senere sager.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne (senest 2021) er truffet efter de dagældende VVM-regler, og praksis er ikke bekræftet efter miljøvurderingsloven fra 2017.\",\"ledende\":[\"U8\",\"U41\",\"U112\",\"U133\"],\"stoettende\":[\"U9\",\"U7\",\"U29\",\"U109\",\"U111\"],\"afvigende\":[]},{\"titel\":\"Indholdskrav til redegørelsen om støj og trafik – ingen krav om bestemte metoder eller grænseværdier\",\"gaeldende_praksis\":\"VVM- og miljøvurderingsreglerne stiller ikke krav om bestemte beregningsmetoder, data eller overholdelse af grænseværdier; det følger af særlovgivningen [U88][U113][U132][U82][U119]. Redegørelsen skal indeholde et skøn over emissioner, deres virkninger og en metodebeskrivelse [U88]. Støjredegørelsen er tilstrækkelig, når der er gennemført støjberegninger, gerne for anlægs- og driftsfase, og udarbejdet kort, hvor påvirkningens udstrækning kan ses [U83][U101][U120][U132]. Trafikredegørelsen er tilstrækkelig, når den bygger på trafiktal, prognoser eller trafikmodeller, beskriver berørte veje og trafiksikkerhed og angiver afværgeforanstaltninger [U82][U87][U99][U119][U144]. Nævnet tilsidesætter som udgangspunkt ikke kommunens faglige vurdering [U40]. Begrænsninger af påvirkningsniveauet reguleres i miljøgodkendelsen og ikke i redegørelsen [U40]. Kumulativ NOx fra veje behøver ikke medtages, når anlæggets bidrag er minimalt i forhold til grænseværdien [U38].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U88\",\"U113\",\"U132\",\"U82\"],\"stoettende\":[\"U38\",\"U40\",\"U83\",\"U87\",\"U99\",\"U101\",\"U119\",\"U120\",\"U144\"],\"afvigende\":[]},{\"titel\":\"Visualiseringer og beskrivelse af landskabspåvirkning\",\"gaeldende_praksis\":\"VVM-bekendtgørelsen kræver ikke visualiseringer, men en beskrivelse og vurdering af landskabet [U56][U84][U135][U138][U141]. Foretages visualiseringer, skal de være korrekte, gennemarbejdede og så vidt muligt rensede for fejlkilder, og usikkerheder bør oplyses [U56][U84]. Der er ikke krav om visualisering fra alle vinkler eller fra nærmeste nabo, hvis materialet samlet giver et tilstrækkeligt indtryk [U56][U135][U141]. Der er heller ikke krav om en bestemt brændvidde, når møllerne gengives målfast [U138]. Redegørelsen skal beskrive rekreative områder, der kan blive væsentligt berørt [U51]. Nævnet lægger vægt på beskrivelse af landskaber, udpegninger, relevante fotostandpunkter samt friluftsliv og turisme [U127]. Den faglige vurdering af landskab, geologi og natur tilsidesættes ikke uden grundlag [U36].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne (senest 2022) er truffet efter de dagældende VVM-bekendtgørelser, og praksis er ikke bekræftet efter miljøvurderingsloven fra 2017.\",\"ledende\":[\"U56\",\"U135\",\"U138\"],\"stoettende\":[\"U84\",\"U141\",\"U51\",\"U127\",\"U36\"],\"afvigende\":[]},{\"titel\":\"Øvrige indholdskrav til VVM-redegørelsen (anlægsfase, vibrationer, sundhed, scoping, data)\",\"gaeldende_praksis\":\"Nævnet prøver, om redegørelsen i tilstrækkelig grad belyser påvirkningen af de relevante miljøparametre, men der kan ikke stilles krav om bestemte data eller undersøgelser [U124]. Redegørelsen skal udarbejdes på grundlag af scopingen, og nævnet prøver, om de forhold, scopingnotatet angiver, faktisk er behandlet [U125]. Følgende er anset for tilstrækkeligt: en konkret beskrivelse af anlægsfasens aktiviteter uden særskilt luftforureningsafsnit [U126], en faseopdelt tidsplan [U98], en vurdering af kritiske afstande for vibrationer uden angivelse af bygningers bevaringsstatus [U102], en sundhedsvurdering, der behandler støj og skygge [U129], og en beskrivelse af påvirkningens varighed [U106]. Det samme gælder beskrivelse af stisystemer på kortbilag og i flere kapitler [U52] og af eksisterende forhold [U89]. Afværgetiltag kan beskrives sammen med påvirkningerne [U96]. Interne retningslinjer som arbejdsredskab er uden betydning, når alle relevante oplysninger er inddraget [U107]. En Natura 2000-væsentlighedsvurdering kan efter omstændighederne fremgå af tilladelsen ved henvisning til redegørelsen [U130].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne (2017–2021) er truffet efter de dagældende VVM-bekendtgørelser og ikke efter miljøvurderingsloven.\",\"ledende\":[\"U124\",\"U125\",\"U126\"],\"stoettende\":[\"U52\",\"U89\",\"U96\",\"U98\",\"U102\",\"U106\",\"U107\",\"U129\",\"U130\"],\"afvigende\":[]},{\"titel\":\"Mangler i VVM-redegørelsen – hvornår fører de til ugyldighed\",\"gaeldende_praksis\":\"En mangel fører ikke nødvendigvis til ugyldighed; det vurderes konkret, både punkt for punkt og samlet i forhold til reglernes formål [U9][U57]. Ugyldighed er statueret, hvor flere centrale indholdskrav ikke var opfyldt, og det ikke kunne udelukkes, at en fyldestgørende redegørelse og offentlighedsprocedure ville have ført til en anden løsning [U9]. Ikke-ugyldighed er statueret ved uvæsentlige ændringer i forhold til det godkendte anlæg [U6] og ved en skrivefejl, når den korrekte værdi fremgik andre steder [U37]. Det samme gælder forældet kortmateriale, der var korrekt på det afgørende punkt [U55], og en fejlagtig beskrivelse af beregningsforudsætninger, når beregningerne gav et dækkende indtryk, og der var stillet vilkår om miljøstop [U57]. En beregningsfejl rettet før beslutningen kræver ikke ny høring, hvis den ikke har et sådant omfang eller karakter [U82]. Ved projektændringer kan forvaltningsretlige mangler være konkret uvæsentlige, og nævnet kan som rekursinstans inddrage nye oplysninger [U140].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne (senest 2022) er truffet efter de dagældende regler, og væsentlighedsvurderingen er ikke bekræftet efter miljøvurderingsloven fra 2017.\",\"ledende\":[\"U9\",\"U57\",\"U37\"],\"stoettende\":[\"U6\",\"U55\",\"U82\",\"U140\"],\"afvigende\":[]},{\"titel\":\"Kumulative virkninger i screening og redegørelse\",\"gaeldende_praksis\":\"Screeningskriterierne kræver vurdering af projektet i kumulation med andre projekter. Behandles flere ensartede anlæg i samme område samtidig, er det en mangel, at der ikke er foretaget en kumulativ vurdering. Overholdelse af en fælles planramme og en vis fælles behandling er ikke tilstrækkeligt [U14][U16][U18]; disse afgørelser vedrører dog samme sagskompleks om fire havbrug. I redegørelsen skal alene relevante projekter medtages, dvs. projekter, der sammen med projektet kan give en væsentlig forøgelse af påvirkningen [U100]. Fremtidige, ikke-aktuelle naturgenopretningsprojekter behøver ikke indgå [U128]. Kumulative bidrag kan undlades, når projektets eget bidrag er minimalt [U38].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne (2007–2021) er truffet efter de dagældende VVM-regler, og praksis er ikke bekræftet efter miljøvurderingsloven fra 2017.\",\"ledende\":[\"U16\",\"U100\"],\"stoettende\":[\"U14\",\"U18\",\"U128\",\"U38\"],\"afvigende\":[]},{\"titel\":\"Overholdelse af regionplanramme fritager ikke for selvstændig VVM- og habitatvurdering\",\"gaeldende_praksis\":\"At en udledning ligger inden for en ramme fastlagt i regionplanen, og at anlægget er placeret i overensstemmelse med regionplanens retningslinjer, betyder ikke, at VVM- og habitatreglernes krav er opfyldt. Myndigheden skal foretage en selvstændig vurdering [U13][U15][U17]. Nævnet lagde vægt på, at den generelle målsætning for vandområdet ikke var opfyldt. Praksis hviler på ét sagskompleks om havbrug fra samme dag.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2007, før miljøvurderingsloven af 2017 og under det nu ophævede regionplansystem.\",\"ledende\":[\"U15\"],\"stoettende\":[\"U13\",\"U17\"],\"afvigende\":[]},{\"titel\":\"Bygherrens rådgivere og myndighedens ansvar for redegørelsen\",\"gaeldende_praksis\":\"Det er ikke i strid med reglerne, at redegørelsen eller det tekniske materiale udarbejdes af bygherren eller dennes konsulenter, herunder arkitekter eller konsulenter med branchetilknytning [U30][U35][U104][U108]. Myndigheden skal dog selv tage stilling til kvaliteten og rigtigheden af oplysningerne og står til ansvar for miljøvurderingen [U30][U35][U108]. Nævnet lægger vægt på, at der ikke er oplysninger om, at kommunen ikke selvstændigt har forholdt sig til indholdet, fx ved løbende gennemgang eller en erklæring i forordet [U104][U30].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U104\",\"U108\"],\"stoettende\":[\"U30\",\"U35\"],\"afvigende\":[]},{\"titel\":\"Nævnets prøvelse: retlige krav til beslutningsgrundlag, ikke hensigtsmæssighed\",\"gaeldende_praksis\":\"VVM-reglerne stiller alene krav til beslutningsgrundlaget og procedurerne, ikke til beslutningens indhold. De fastsætter ikke grænser for, hvad myndighederne kan beslutte af politiske, økonomiske eller andre grunde [U32][U39][U105][U116][U128]. Ved planvedtagelser prøver nævnet retlige spørgsmål, herunder om indholdskravene er opfyldt, men ikke hensigtsmæssighed eller rimelighed over for omboende [U32][U39][U116]. Om trafikomlægninger er optimale [U87], om kommunen følger borgernes indsigelser [U124], og om en visuel påvirkning er uantagelig [U135], er ikke retlige spørgsmål. Faglige vurderinger tilsidesættes som udgangspunkt ikke uden grundlag [U36][U42]. En VVM-tilladelse kan påklages til fuld prøvelse [U32].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Praksis er fulgt konsekvent 2013–2021, også i sager afgjort efter 2017, selv om de fleste angik dagældende regler.\",\"ledende\":[\"U32\",\"U105\",\"U116\"],\"stoettende\":[\"U39\",\"U128\",\"U87\",\"U124\",\"U135\",\"U36\",\"U42\"],\"afvigende\":[]},{\"titel\":\"Vilkår i VVM-tilladelser\",\"gaeldende_praksis\":\"Hverken direktivet eller de danske regler kræver, at tilladelsen regulerer alle forhold vurderet i redegørelsen, eller at væsentlige påvirkninger fjernes eller reduceres. Der er kun pligt til vilkår, der er en forudsætning for accept af projektet [U54][U85][U97][U121]. Vilkår kan stilles for at mindske væsentlige virkninger. Fastsættelsen beror på en konkret vurdering med krav om proportionalitet, og nævnet tilsidesætter som udgangspunkt ikke kommunens vurdering [U42][U97][U146]. For vage vilkår, fx \\\"i al væsentlighed\\\" eller ubestemte vilkår om skolebusser eller støj, ændres af nævnet [U54][U85][U97]. Et vilkår, som bygherren ikke kan efterleve, kan ophæves, når påvirkningerne uden vilkåret er belyst i redegørelsen [U146]. Grænser for tilladelige påvirkninger reguleres i miljøgodkendelsen, som erstatter VVM-tilladelsen for de forhold, den regulerer [U40].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne (senest 2024) er truffet efter de dagældende VVM-regler, og praksis er ikke bekræftet efter miljøvurderingsloven fra 2017.\",\"ledende\":[\"U85\",\"U54\",\"U146\"],\"stoettende\":[\"U42\",\"U97\",\"U121\",\"U40\"],\"afvigende\":[]},{\"titel\":\"VVM-screeningens karakter og nævnets prøvelse af screeningsafgørelser\",\"gaeldende_praksis\":\"En screening er en foreløbig vurdering, hvor der må accepteres et vist spillerum, og den kan hovedsageligt træffes på grundlag af foreliggende oplysninger [U69][U79]. Nævnet tilsidesætter ikke den faglige vurdering, når myndigheden har screenet de samlede virkninger efter screeningskriterierne og forholdt sig til de centrale forhold, fx støj, belægning, overfladevand og projektets afgrænsning [U69][U79]. Vurderingen af væsentlige forhold som støj og spildevand kan ikke blot udskydes [U80]. Overskridelse af vejledende grænseværdier er som udgangspunkt en væsentlig påvirkning, men vurderes i forhold til screeningens øvrige parametre. En øget faktisk støjemission udløser ikke i sig selv miljøvurderingspligt, når de gældende støjgrænser kan overholdes [U122].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U79\",\"U122\"],\"stoettende\":[\"U69\",\"U80\"],\"afvigende\":[]},{\"titel\":\"Vurdering af bilag IV-arter kan ikke udskydes\",\"gaeldende_praksis\":\"Redegørelsen skal beskrive virkningerne på bilag IV-arter. Vurderingen kan ikke udskydes til en senere gennemførelsesafgørelse, alene fordi dataindsamling ikke er mulig på tidspunktet. Kan forekomsten ikke fastslås, skal myndigheden efter et forsigtighedsprincip lægge til grund, at området er yngle- og rasteområde [U86]. En udskydelse forudsætter, at hensynet kan varetages ved efterfølgende tilladelser. Er det ikke tilfældet, skal vurderingen foretages senest ved § 25-tilladelsen [U114]. Er potentielt egnede lokaliteter ikke undersøgt ved afgørelsen, er oplysningsgrundlaget mangelfuldt [U115].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U86\",\"U114\"],\"stoettende\":[\"U115\"],\"afvigende\":[]},{\"titel\":\"Klageberettigelse efter miljøvurderingsloven – afstand og påvirkning\",\"gaeldende_praksis\":\"Klageret kræver retlig interesse, som normalt forudsætter tilknytning til projektets nærområde; en ideel interesse er ikke nok [U67][U118]. Der gælder intet fast afstandskrav. Afstanden sammenholdt med genevirkningerne tillægges særlig vægt, og klager skal være berørt på en måde, der adskiller sig væsentligt fra en vid kreds af borgere [U67][U118]. Tilknytningen kan også bero på andet end bopæl [U118]. Klager blev afvist ved ca. 170 m i tæt by uden visuel eller trafikal forbindelse [U67] og ved ca. 1 km uden oplysninger om påvirkning [U118].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U118\",\"U67\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Miljøvurdering af planer og programmer (SMV)\",\"gaeldende_praksis\":\"En plan, der med konkrete arealudlæg fastlægger rammer for fremtidige anlægstilladelser, er omfattet af miljøvurderingspligten, selv om rammerne er overordnede, og selv om der senere skal udarbejdes VVM-redegørelse [U12]. Planlægning for et bilag 1-projekt skal miljøvurderes [U34]. En rammebeslutning for kommende støjpåbud kan udgøre en plan eller et program, når påbuddene er en forudsætning for aktiviteterne, også selv om anlægget er godkendt efter særlov med VVM [U33]. SMV og VVM kan samles i én rapport, hvis de processuelle og indholdsmæssige krav er opfyldt [U134].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne bygger på loven om miljøvurdering af planer og programmer fra 2004 (2006–2014) og er ikke bekræftet efter miljøvurderingsloven fra 2017.\",\"ledende\":[\"U12\",\"U33\"],\"stoettende\":[\"U34\",\"U134\"],\"afvigende\":[]},{\"titel\":\"Partshøring af naboer i VVM-sager\",\"gaeldende_praksis\":\"En nabo, hvis ejendom indgår i redegørelsens genberegninger, er part. Har myndigheden fulgt høringsproceduren, og har parten afgivet indsigelse og kendt oplysningerne, kan der efter en konkret vurdering ikke være pligt til særskilt partshøring [U58]. Forvaltningslovens regler gælder for supplerende undersøgelser ved projektændringer. Manglende partshøring kan være konkret uvæsentlig, når parterne har kendt ændringen og udtalt sig under klagesagen, og nye beregninger viser overholdelse af kravene [U140].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U58\",\"U140\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "VVM-bekendtgørelsens bilag 1 og 2 er udtømmende – projekter uden for bilagene er ikke VVM-omfattede",
+   "gaeldende_praksis": "Nævnet lægger fast til grund, at bilag 1 og 2 udtømmende angiver, hvilke anlæg der er eller kan være VVM-pligtige. Et projekt, der ikke falder ind under et bilagspunkt, er ikke omfattet af VVM-reglerne og er ikke VVM-pligtigt [265d10a6-5a18-432f-b370-af2a0bc72922#rs1][c262348b-8c0c-4a21-9f76-84216982274d#rs1][1facd6a4-cfbd-4db1-8f83-1df9dd3fdd34#rs1][3e4c28a4-3ea9-4919-8c89-a670ab965c64#rs3][77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs3]. Det gælder også, når projektet ligger i et Natura 2000-område; en screening af et sådant projekt er unødvendig og ophæves [265d10a6-5a18-432f-b370-af2a0bc72922#rs1]. Om et anlæg er omfattet, er et retligt spørgsmål, som nævnet prøver [1facd6a4-cfbd-4db1-8f83-1df9dd3fdd34#rs1][3e4c28a4-3ea9-4919-8c89-a670ab965c64#rs3]. Et projekt, som først senere optages på bilagene, er ikke omfattet af afgørelser truffet efter de tidligere regler [cb9d3e45-b276-4e6c-9cdf-97c62fd210d2#rs2]. Eksempler på projekter uden for bilagene er boldbaner ved en skole [c262348b-8c0c-4a21-9f76-84216982274d#rs1], boligprojekter [1facd6a4-cfbd-4db1-8f83-1df9dd3fdd34#rs1][3e4c28a4-3ea9-4919-8c89-a670ab965c64#rs3] og skydebaner [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs3]. Udfaldet afhænger derfor af, om projektet kan henføres til et konkret bilagspunkt (se linjen om fortolkning af bilagspunkter).",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Udsagnene om bilagenes udtømmende karakter er afgivet efter de dagældende regler (senest 2018), men nyere afgørelser efter miljøvurderingsloven (2023, 2026) forudsætter fortsat, at projektet skal kunne henføres til et bilagspunkt.",
+   "ledende": [
+    "265d10a6-5a18-432f-b370-af2a0bc72922#rs1",
+    "1facd6a4-cfbd-4db1-8f83-1df9dd3fdd34#rs1",
+    "77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs3"
+   ],
+   "stoettende": [
+    "c262348b-8c0c-4a21-9f76-84216982274d#rs1",
+    "3e4c28a4-3ea9-4919-8c89-a670ab965c64#rs3",
+    "cb9d3e45-b276-4e6c-9cdf-97c62fd210d2#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-1",
+   "periode_fra": "2011-06-29",
+   "periode_til": "2018-06-11",
+   "senest_bekraeftet": "2018-06-11",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Fortolkning af de enkelte bilagspunkter (forlystelsesparker o.l., anlægsarbejder i byzone, permanente baner, havne, camping)",
+   "gaeldende_praksis": "Om et projekt falder ind under et bilagspunkt, beror på en konkret vurdering af projektets karakter, omfang og påvirkning af omgivelserne. Bilagspunkterne fortolkes bredt i lyset af VVM-direktivets formål, men fortolkningen skal kunne rummes inden for ordlyden. Kræver punktet en permanent bane, er en midlertidig motorsportsbegivenhed derfor ikke omfattet [1d234fd0-e5bf-4b67-bd98-bf1c5459cbb4#rs2]. Tilføjelsen \"o.l.\" i punktet om forlystelsesparker begrænses til projekter, der med hensyn til publikumsaktiviteter og påvirkning i alt væsentligt kan sidestilles med forlystelsesparker; en flugtskydebane med begrænset aktivitet var ikke omfattet [8ed9c66c-0cd4-4b38-849d-7b4cc9bf204b#rs2]. Den samme flugtskydebane i byzone var derimod omfattet af punktet om anlægsarbejder i byzone. Her lagde nævnet vægt på den ændrede anvendelse af området og støjpåvirkningen, og kategorititlen \"infrastrukturanlæg\" afgrænser ikke selvstændigt [8ed9c66c-0cd4-4b38-849d-7b4cc9bf204b#rs3]. Med henvisning til VVM-vejledningen er større institutioner omfattet af byzonepunktet, mens kommuneskoler normalt ikke er. En mindre skole med fem klasseværelser og 14 parkeringspladser var ikke omfattet [f938926a-b506-4496-a1d8-67c85725f543#rs3]. Et maskinværksted på et havneareal er et landanlæg i forbindelse med havne [c6522978-ed2f-47b4-b275-558f4d022a45#rs1]. Ændret anvendelse af en allerede etableret containerterminal, der alene ændrer indhegningen, var ikke omfattet af havne- eller oplagspunkterne [0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs4]. Om et projekt er en campingplads, afhænger af omfang og karakter efter vejledningens definition [53c8584c-1dda-453d-a23d-549d74c3917a#rs4]. Udfaldet er således stærkt faktumbestemt.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "8ed9c66c-0cd4-4b38-849d-7b4cc9bf204b#rs3",
+    "8ed9c66c-0cd4-4b38-849d-7b4cc9bf204b#rs2",
+    "1d234fd0-e5bf-4b67-bd98-bf1c5459cbb4#rs2",
+    "f938926a-b506-4496-a1d8-67c85725f543#rs3"
+   ],
+   "stoettende": [
+    "c6522978-ed2f-47b4-b275-558f4d022a45#rs1",
+    "0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs4",
+    "53c8584c-1dda-453d-a23d-549d74c3917a#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-2",
+   "periode_fra": "2019-02-18",
+   "periode_til": "2026-05-12",
+   "senest_bekraeftet": "2026-05-12",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Overgangsregler ved miljøvurderingslovens ikrafttræden 2017",
+   "gaeldende_praksis": "Har den kompetente myndighed igangsat scoping før 16. maj 2017, behandles sagen efter planlovens hidtidige VVM-regler (§§ 11 g–11 i) og den tilhørende bekendtgørelse [26e81313-0f73-485a-991d-4b1ce71b97e5#rs1][81cff1b9-0f0c-4adb-b43f-8e7b523f1260#rs1][36b3d633-05e2-4fb9-9dcf-4d934f3abbbc#rs1][7adbdb34-6963-4ca5-beb7-276918b13ea8#rs3][d31b0e90-5816-46f8-9e4e-e21b75878af7#rs1]. En indkaldelse af idéer og forslag fra offentligheden eller udsendelse af et debatoplæg før ikrafttrædelsen anses som igangsat scoping [26e81313-0f73-485a-991d-4b1ce71b97e5#rs1][36b3d633-05e2-4fb9-9dcf-4d934f3abbbc#rs1][d31b0e90-5816-46f8-9e4e-e21b75878af7#rs1]. Ifølge forarbejderne skal bestemmelsen sikre, at ikke færdigbehandlede ansøgninger kan behandles efter de hidtidige regler [36b3d633-05e2-4fb9-9dcf-4d934f3abbbc#rs1]. Klager over afgørelser truffet før 16. maj 2017 behandles efter de dagældende regler [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs3], og det samme gælder projekter anmeldt før 1. januar 2017 [48544415-b60b-41d4-b17a-8b7b3d8890dd#rs1]. Ved indirekte afgørelser, fx udstedelse af byggetilladelser uden ny screening, er tidspunktet for den indirekte afgørelse afgørende for, hvilke regler sagen behandles efter [4c0d200f-bf8c-45e1-8c35-a8c5297b4981#rs1]. Tilsvarende færdigbehandles klager indbragt før en bekendtgørelsesændring i 2011 efter de tidligere regler [cb9d3e45-b276-4e6c-9cdf-97c62fd210d2#rs2].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "36b3d633-05e2-4fb9-9dcf-4d934f3abbbc#rs1",
+    "d31b0e90-5816-46f8-9e4e-e21b75878af7#rs1",
+    "26e81313-0f73-485a-991d-4b1ce71b97e5#rs1"
+   ],
+   "stoettende": [
+    "81cff1b9-0f0c-4adb-b43f-8e7b523f1260#rs1",
+    "7adbdb34-6963-4ca5-beb7-276918b13ea8#rs3",
+    "48544415-b60b-41d4-b17a-8b7b3d8890dd#rs1",
+    "77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs3",
+    "4c0d200f-bf8c-45e1-8c35-a8c5297b4981#rs1",
+    "cb9d3e45-b276-4e6c-9cdf-97c62fd210d2#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-3",
+   "periode_fra": "2011-06-29",
+   "periode_til": "2021-12-10",
+   "senest_bekraeftet": "2021-12-10",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Eksisterende anlæg uden tidligere VVM-vurdering, genoptagelse og ændringer som nyanlæg",
+   "gaeldende_praksis": "VVM-reglerne fortolkes i lyset af VVM-direktivet og EU-Domstolens praksis. Ændringer af bilag 2-anlæg kan derfor være så omfattende, at de skal behandles som nyanlæg; det afgør en selvstændig vurdering af projektets omfang og karakter [873ff14e-e90f-4150-8204-87ba813ed47e#rs2]. Et anlæg, som ikke tidligere er VVM-vurderet, skal vurderes, når der indledes en ny godkendelsesprocedure, hvor der kan fastsættes nye vilkår, og hvor godkendelsen er betingelse for fortsat lovlig drift. Det gælder fuldt ud, når godkendelsen omfatter hele anlægget. En rent formel godkendelse uden mulighed for nye vilkår falder uden for kravet, og en tidligere screening af en udvidelse kan ikke erstatte en VVM af hele anlægget [1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs1][afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs2]. Også overgang fra midlertidige tilladelser givet med henblik på afvikling til et permanent plangrundlag kan udløse screeningspligt [abe45311-2344-4d4f-8c37-b51655cea898#rs1]. Videreførelse uden ændringer kræver som udgangspunkt ikke vurdering. Er et anlæg ændret efter direktivets ikrafttræden uden screening, kan screeningen foretages ved en senere fornyelse af tilladelsen [eb4b3ad5-99bf-455d-95d9-4e0b029889c2#rs2]. Genoptagelse efter mere end 3 års faktisk ophør sidestilles med nyanlæg uanset årsagen til ophøret [3a907c77-c6c9-439b-8e32-cfd92af7abef#rs1]. Et vejanlæg, som den kompetente myndighed ikke tidligere har vurderet, screenes som bygning af vej og ikke som ændring [8b5d4a20-52ab-4828-aaea-7b90c790b5f5#rs4][fe53fff6-31e8-48bf-88ba-0633492037cb#rs4]. Forhold, som en miljøgodkendelse, der erstatter VVM-tilladelsen, udtrykkeligt ikke regulerer, er ikke VVM-godkendt, og et senere delprojekt herom er en screeningspligtig udvidelse [f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs4]. En VVM-redegørelse for en eksisterende virksomheds forbliven skal dog tage udgangspunkt i de faktiske forhold [c893fb56-e09d-4dbc-a45e-cce057ddaf99#rs3]. Afgørende fakta er, om der er mulighed for nye vilkår, om godkendelsen omfatter hele anlægget, og om anlægget tidligere er vurderet af den kompetente myndighed.",
+   "udvikling": "Allerede i 1997–1998 fortolkede nævnet de danske regler direktivkonformt [3a907c77-c6c9-439b-8e32-cfd92af7abef#rs1][873ff14e-e90f-4150-8204-87ba813ed47e#rs2]. Fra 2005 inddrog nævnet EU-Domstolens praksis om formelle tilladelser [abe45311-2344-4d4f-8c37-b51655cea898#rs1]. I 2010 fastslog nævnet, at domstolens forståelse har virkning for ansøgninger indgivet efter 8. september 2005 [afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs2]. Linjen er videreført under miljøvurderingsloven i 2019 og 2021 [fe53fff6-31e8-48bf-88ba-0633492037cb#rs4][f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs4]; det nye paragrafgrundlag er ikke en praksisændring.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs2",
+    "1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs1",
+    "873ff14e-e90f-4150-8204-87ba813ed47e#rs2",
+    "fe53fff6-31e8-48bf-88ba-0633492037cb#rs4",
+    "f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs4"
+   ],
+   "stoettende": [
+    "3a907c77-c6c9-439b-8e32-cfd92af7abef#rs1",
+    "abe45311-2344-4d4f-8c37-b51655cea898#rs1",
+    "eb4b3ad5-99bf-455d-95d9-4e0b029889c2#rs2",
+    "8b5d4a20-52ab-4828-aaea-7b90c790b5f5#rs4",
+    "c893fb56-e09d-4dbc-a45e-cce057ddaf99#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-4",
+   "periode_fra": "1997-06-27",
+   "periode_til": "2021-12-13",
+   "senest_bekraeftet": "2021-12-13",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Projektændringer undervejs og genbrug af en eksisterende VVM-redegørelse",
+   "gaeldende_praksis": "Det er anlægget og ikke ansøgningen, der skal miljøvurderes. Et projekt kan derfor ændres under VVM-processen, så længe redegørelsen vurderer det konkrete anlæg [bab1a8d9-f503-447e-a81b-657141c1d983#rs3]. Virkningerne af det ændrede projekt skal i al væsentlighed kunne identificeres og vurderes på grundlag af den oprindelige redegørelse; ellers kræves en supplerende redegørelse i offentlig høring. Ved mindre væsentlige ændringer, fx en reduktion af antallet af møller, kan myndigheden selv foretage supplerende undersøgelser [3f8c6883-42e8-4bb1-b7d3-d5576ec332b5#rs2]. En VVM-tilladelse kan baseres på en tidligere redegørelse, hvis den dækker det aktuelle projekt. Ændres placering og udstrækning, skal redegørelsen beskrive det ændrede anlæg, og det er ikke nok, at oplysningerne fremgår af tilladelsen [385297a0-8fa7-46dc-ae48-bb8083f84492#rs4]. Nævnet har accepteret en screening af senere ændringer i forhold til den eksisterende redegørelse, når ændringerne ikke øger miljøpåvirkningen [e2a6ad8a-54bf-4eda-a84b-77bae8b61055#rs7][ea1ce8a9-610d-4ebf-a778-dab1984bb955#rs17]. En screeningsafgørelse, der bygger på en tidligere redegørelse, er ikke længere aktuel, når redegørelsens forudsætninger er bortfaldet, fx ophævede fredningsdispensationer og en ændret Natura 2000-afgrænsning [553c96bd-1a97-4b65-bddc-0382360a0425#rs1]. Et projekt fra en anden bygherre er et nyt selvstændigt projekt og ikke en ændring af et godkendt projekt [0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs3]. Udfaldet afhænger af ændringens karakter og omfang, og om den øger eller reducerer påvirkningen.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "3f8c6883-42e8-4bb1-b7d3-d5576ec332b5#rs2",
+    "385297a0-8fa7-46dc-ae48-bb8083f84492#rs4",
+    "553c96bd-1a97-4b65-bddc-0382360a0425#rs1"
+   ],
+   "stoettende": [
+    "bab1a8d9-f503-447e-a81b-657141c1d983#rs3",
+    "e2a6ad8a-54bf-4eda-a84b-77bae8b61055#rs7",
+    "ea1ce8a9-610d-4ebf-a778-dab1984bb955#rs17",
+    "0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-5",
+   "periode_fra": "2018-05-07",
+   "periode_til": "2022-04-27",
+   "senest_bekraeftet": "2022-04-27",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Forbud mod opsplitning af projekter",
+   "gaeldende_praksis": "Det er i strid med VVM-direktivet at opdele et projekt, så VVM-pligten undgås, eller så den samlede påvirkning ikke vurderes [7eb61587-d273-458c-b321-2df63722a63e#rs6][1413fb0a-54a4-404a-9440-69a110652c13#rs3][ea1ce8a9-610d-4ebf-a778-dab1984bb955#rs17][8a5ac069-ddbb-40f2-9e88-3bb4000fca99#rs6]. Screeningen af ændringer af en forlystelsespark skulle derfor omfatte den tilknyttede parkeringsplads i nabokommunen [1413fb0a-54a4-404a-9440-69a110652c13#rs3]. Nødvendigt forbundne projekter skal vurderes samlet. Det afgøres ud fra, om projekterne er nødvendige forudsætninger for hinanden, og et vist samspil, fx fælles infrastruktur, er ikke i sig selv nok [8a5ac069-ddbb-40f2-9e88-3bb4000fca99#rs6]. Integrerede tilknyttede projekter, der er en nødvendig forudsætning for hovedprojektet, kræver en samlet VVM-proces [86c26b89-73b0-4d76-903e-51c32ef969b9#rs2]. Faseinddeling er dog lovlig, når første fase er et selvstændigt projekt, der kan gøre næste fase uaktuel, og når næste fase selv skal vurderes [7eb61587-d273-458c-b321-2df63722a63e#rs6]. Det er heller ikke opsplitning, når hele projektet er miljøvurderet, og en senere ændring screenes i forhold til redegørelsen [ea1ce8a9-610d-4ebf-a778-dab1984bb955#rs17].",
+   "udvikling": "I 1995 fandt nævnet, at det ikke kunne tillægges betydning, at et vejanlæg indgik i et større infrastrukturprojekt, fordi sådanne projekter ikke var VVM-omfattede efter den daværende danske implementering [02cad051-3192-48f4-ad34-4e681b2f4b8e#rs4]. Fra 2014 har nævnet anvendt et direktivbaseret forbud mod opsplitning [7eb61587-d273-458c-b321-2df63722a63e#rs6]. Forskellen kan forklares ved det dagældende retsgrundlag.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "8a5ac069-ddbb-40f2-9e88-3bb4000fca99#rs6",
+    "1413fb0a-54a4-404a-9440-69a110652c13#rs3",
+    "7eb61587-d273-458c-b321-2df63722a63e#rs6"
+   ],
+   "stoettende": [
+    "ea1ce8a9-610d-4ebf-a778-dab1984bb955#rs17",
+    "86c26b89-73b0-4d76-903e-51c32ef969b9#rs2"
+   ],
+   "afvigende": [
+    "02cad051-3192-48f4-ad34-4e681b2f4b8e#rs4"
+   ],
+   "id": "pl-6658f82a977f0c9ff1dc-6",
+   "periode_fra": "1995-04-24",
+   "periode_til": "2025-12-17",
+   "senest_bekraeftet": "2025-12-17",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Den kompetente myndigheds selvstændige pligt – særlove og andre myndigheders vurderinger",
+   "gaeldende_praksis": "Et kommunalt vejanlæg, der ikke er en nødvendig forudsætning for et statsligt projekt godkendt efter særlov, er ikke omfattet af særlovens VVM-ordning. Kommunen skal derfor selvstændigt træffe VVM-afgørelse. At en anden myndighed har inddraget anlægget i sin miljøredegørelse, fritager ikke kommunen, når der ikke er hjemmel til delegation eller koordinering [8b5d4a20-52ab-4828-aaea-7b90c790b5f5#rs3][fe53fff6-31e8-48bf-88ba-0633492037cb#rs3]. Myndigheden kan ikke lægge andre myndigheders vurderinger til grund, men kan benytte deres materiale [8b5d4a20-52ab-4828-aaea-7b90c790b5f5#rs4][fe53fff6-31e8-48bf-88ba-0633492037cb#rs4]. Allerede i 1996 krævede undtagelsen for anlæg vedtaget i enkeltheder ved særlig lov, at anlægget var direkte beskrevet i loven [c93c3995-fb2c-4ae7-8d2a-692367b4dad1#rs1]. Er kommunen både bygherre og myndighed, kan sagen ikke substitueres uden hjemmel. En organisatorisk adskillelse mellem afdelingerne op til kommunaldirektørniveau blev af flertallet anset for passende [bc4708b3-1fd6-4d50-87a0-0b1d1df3f520#rs5].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "fe53fff6-31e8-48bf-88ba-0633492037cb#rs3",
+    "8b5d4a20-52ab-4828-aaea-7b90c790b5f5#rs3"
+   ],
+   "stoettende": [
+    "8b5d4a20-52ab-4828-aaea-7b90c790b5f5#rs4",
+    "fe53fff6-31e8-48bf-88ba-0633492037cb#rs4",
+    "c93c3995-fb2c-4ae7-8d2a-692367b4dad1#rs1",
+    "bc4708b3-1fd6-4d50-87a0-0b1d1df3f520#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-7",
+   "periode_fra": "1996-06-21",
+   "periode_til": "2023-02-23",
+   "senest_bekraeftet": "2023-02-23",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Delt kompetence mellem flere VVM-myndigheder for samme projekt",
+   "gaeldende_praksis": "VVM-reglerne er principielt ikke til hinder for, at flere myndigheder er kompetente for samme projekt og hver udsteder tilladelse inden for deres kompetence [86c26b89-73b0-4d76-903e-51c32ef969b9#rs2][c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs9]. Det forudsætter, at kompetenceopdelingen klart fremgår af afgørelsen, at der er en samlet redegørelse/miljøkonsekvensrapport for hele projektet, og at påvirkningerne fra den anden projektdel, herunder interaktionen mellem dem, er inddraget [86c26b89-73b0-4d76-903e-51c32ef969b9#rs2][c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs9]. Har den anden myndighed endnu ikke truffet afgørelse, fører det ikke til ophævelse, men tilladelsen må ikke udnyttes, før der foreligger afgørelse for hele projektet [86c26b89-73b0-4d76-903e-51c32ef969b9#rs3]. Ligger et samlet anlæg i flere kommuner, bør kommunerne samarbejde også i VVM-fasen [1413fb0a-54a4-404a-9440-69a110652c13#rs4].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "86c26b89-73b0-4d76-903e-51c32ef969b9#rs2",
+    "c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs9"
+   ],
+   "stoettende": [
+    "86c26b89-73b0-4d76-903e-51c32ef969b9#rs3",
+    "1413fb0a-54a4-404a-9440-69a110652c13#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-8",
+   "periode_fra": "2020-03-25",
+   "periode_til": "2025-11-05",
+   "senest_bekraeftet": "2025-11-05",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Miljøgodkendelse og andre tilladelser forudsætter afsluttet VVM-screening/-procedure",
+   "gaeldende_praksis": "En miljøgodkendelse efter miljøbeskyttelseslovens § 33 af et VVM-pligtigt anlæg må tidligst meddeles, når VVM-proceduren er afsluttet. Efter de dagældende regler skulle der desuden foreligge endeligt vedtagne kommuneplan-/regionplanretningslinjer [a62de9ba-f07a-404f-8d06-5806d966391c#rs1][7b57ed8b-ac5d-4ad7-90a6-22e03af35e53#rs1][a3da0bea-84ad-4145-a495-494a7776bc48#rs1][7f484f0c-59c6-4256-869f-2b404c853259#rs1][48f1fba6-1dfd-41da-a488-12d1afcbbc80#rs1][aa82801d-d5ae-4305-a98a-e6fd70dfdce0#rs1]. Ophæves plantillægget med VVM-redegørelse, eller fastslås VVM-pligt eller manglende screening, ophæves godkendelsen [a62de9ba-f07a-404f-8d06-5806d966391c#rs1][a3da0bea-84ad-4145-a495-494a7776bc48#rs1][7f484f0c-59c6-4256-869f-2b404c853259#rs1][48f1fba6-1dfd-41da-a488-12d1afcbbc80#rs1][aa82801d-d5ae-4305-a98a-e6fd70dfdce0#rs1]. Godkendelse og screeningsafgørelse skal så vidt muligt meddeles samtidigt. Mangler en korrekt screening, og kan resultatet få betydning for godkendelsens indhold, er det en væsentlig retlig mangel [5f6ee583-8876-451f-82e2-b45378c163ea#rs1][0232bd6a-bec7-49d5-93b4-f6469def1d89#rs1]. Det gælder også påbud om ændrede vilkår [5f6ee583-8876-451f-82e2-b45378c163ea#rs1], udledningstilladelser, der helt eller delvist erstatter VVM-tilladelsen [e70f95ac-2bb4-407b-9a2a-fc0539686b06#rs1], og tillæg til miljøgodkendelse ved ændringer af bilag 2-anlæg [52d274b3-f80e-4473-9ee1-56f459c0e1bb#rs2]. Ophæves den screening, som en tillægsgodkendelse bygger på, ophæves godkendelsen også [ca8e26ae-f8ee-49a1-92c6-4c33ad5184c6#rs1]. Har VVM-klagenævnet endeligt fastslået, at der ikke er VVM-pligt, lægges dette til grund ved prøvelsen af godkendelsen [0c6cb829-5a4b-476a-b16f-8254b9557911#rs1].",
+   "udvikling": "Frem til 2013 knyttede nævnet kravet til vedtagne regionplan-/kommuneplanretningslinjer [a62de9ba-f07a-404f-8d06-5806d966391c#rs1][aa82801d-d5ae-4305-a98a-e6fd70dfdce0#rs1]. Fra 2016 formulerede nævnet kravet som et krav om forudgående korrekt screening og samtidighed [5f6ee583-8876-451f-82e2-b45378c163ea#rs1][0232bd6a-bec7-49d5-93b4-f6469def1d89#rs1]. Formuleringsskiftet følger regelændringerne om plantillæg og ikke en ændring af praksis. Linjen er bekræftet efter miljøvurderingsloven i 2020 [ca8e26ae-f8ee-49a1-92c6-4c33ad5184c6#rs1].",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "7f484f0c-59c6-4256-869f-2b404c853259#rs1",
+    "0232bd6a-bec7-49d5-93b4-f6469def1d89#rs1",
+    "e70f95ac-2bb4-407b-9a2a-fc0539686b06#rs1",
+    "ca8e26ae-f8ee-49a1-92c6-4c33ad5184c6#rs1"
+   ],
+   "stoettende": [
+    "a62de9ba-f07a-404f-8d06-5806d966391c#rs1",
+    "7b57ed8b-ac5d-4ad7-90a6-22e03af35e53#rs1",
+    "a3da0bea-84ad-4145-a495-494a7776bc48#rs1",
+    "48f1fba6-1dfd-41da-a488-12d1afcbbc80#rs1",
+    "aa82801d-d5ae-4305-a98a-e6fd70dfdce0#rs1",
+    "5f6ee583-8876-451f-82e2-b45378c163ea#rs1",
+    "52d274b3-f80e-4473-9ee1-56f459c0e1bb#rs2",
+    "0c6cb829-5a4b-476a-b16f-8254b9557911#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-9",
+   "periode_fra": "2008-03-17",
+   "periode_til": "2020-02-18",
+   "senest_bekraeftet": "2020-02-18",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "VVM-tilladelse forudsætter gældende plangrundlag",
+   "gaeldende_praksis": "VVM-tilladelse må ikke meddeles, før det nødvendige plangrundlag er gældende [385297a0-8fa7-46dc-ae48-bb8083f84492#rs2][a62acb75-b66b-40da-a4ae-c6ac7beb890b#rs4]. Ophæves en lokalplan, der er en del af plangrundlaget, ophæves tilladelsen [385297a0-8fa7-46dc-ae48-bb8083f84492#rs2]. Kommuneplanretningslinjerne skal være endeligt vedtaget før tilladelsen, og er de det, kan en klage over manglende forudgående SMV ikke føre til medhold; plan og projekt kan miljøvurderes i en fælles rapport [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs2]. En lokalplan for et tilstødende område står ikke i vejen, hvis projektet ikke ændrer de forhold, den regulerer [a62acb75-b66b-40da-a4ae-c6ac7beb890b#rs4]. Efter de tidligere regler skulle retningslinjerne være forholdsvis præcise. Nævnet undlod dog at hjemvise, da pligten til kommuneplantillæg var ophævet fra 2014, anlægget lå inden for gældende planlægning, og offentligheden var inddraget [7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs3].",
+   "udvikling": "Pligten til kommuneplantillæg for VVM-pligtige anlæg blev ophævet med virkning fra 1. januar 2014. Nævnet lagde vægt herpå ved ikke at hjemvise i 2015 [7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs3].",
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Alle afgørelser (senest 2024) er truffet efter de dagældende VVM-bekendtgørelser, og kravet er ikke bekræftet efter miljøvurderingsloven fra 2017.",
+   "ledende": [
+    "385297a0-8fa7-46dc-ae48-bb8083f84492#rs2",
+    "a62acb75-b66b-40da-a4ae-c6ac7beb890b#rs4"
+   ],
+   "stoettende": [
+    "73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs2",
+    "7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-10",
+   "periode_fra": "2015-12-16",
+   "periode_til": "2024-02-19",
+   "senest_bekraeftet": "2024-02-19",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Krav til VVM-redegørelsens behandling af alternativer og 0-alternativ",
+   "gaeldende_praksis": "Redegørelsen skal ikke beskrive alle foreslåede alternativer. Den skal give en oversigt over de væsentligste realistiske alternativer, så offentligheden og politikerne kan vurdere projektet. Afgørende er, om der er tilvejebragt det fornødne beslutningsgrundlag [a3677c0d-12ca-4387-b87f-38fb511c5f64#rs2][930f40a8-5574-4094-bda8-b17e3743c0b0#rs8][47e775a3-6055-4739-b3e0-a0c322397a39#rs6][ea1ce8a9-610d-4ebf-a778-dab1984bb955#rs6][2695b837-a654-4013-bce3-1c6b23da4057#rs4]. Det er tilstrækkeligt med et beskrevet 0-alternativ og en begrundelse for, at andre opstillinger ikke er reelle [47e775a3-6055-4739-b3e0-a0c322397a39#rs6][ea1ce8a9-610d-4ebf-a778-dab1984bb955#rs6]. Nævnet lægger vægt på, at fravalg er begrundet, og at 0-alternativet er behandlet [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs13]. Mangler en begrundelse for valget af løsningen, og fremgår et 0-alternativ ikke af selve redegørelsen, er det en mangel, som kan føre til ophævelse [506f6c45-b3b3-42d6-9ebe-54994457774e#rs1][506f6c45-b3b3-42d6-9ebe-54994457774e#rs5]. En regionplanmyndighed var efter dagældende praksis ikke forpligtet til at vurdere alternativer uden for sit geografiske område [7a7ee9f2-9b48-44af-9b72-d51ada456492#rs4].",
+   "udvikling": "De strenge krav i 1998 [506f6c45-b3b3-42d6-9ebe-54994457774e#rs1] og den senere formel om det fornødne beslutningsgrundlag fra 2013 [a3677c0d-12ca-4387-b87f-38fb511c5f64#rs2] er ikke modstridende. Forskellen afspejler, at der i 1998 manglede begrundelse og 0-alternativ, mens disse forelå i de senere sager.",
+   "styrke": "fast_praksis",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelserne (senest 2021) er truffet efter de dagældende VVM-regler, og praksis er ikke bekræftet efter miljøvurderingsloven fra 2017.",
+   "ledende": [
+    "506f6c45-b3b3-42d6-9ebe-54994457774e#rs1",
+    "930f40a8-5574-4094-bda8-b17e3743c0b0#rs8",
+    "2695b837-a654-4013-bce3-1c6b23da4057#rs4",
+    "73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs13"
+   ],
+   "stoettende": [
+    "506f6c45-b3b3-42d6-9ebe-54994457774e#rs5",
+    "7a7ee9f2-9b48-44af-9b72-d51ada456492#rs4",
+    "a3677c0d-12ca-4387-b87f-38fb511c5f64#rs2",
+    "47e775a3-6055-4739-b3e0-a0c322397a39#rs6",
+    "ea1ce8a9-610d-4ebf-a778-dab1984bb955#rs6"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-11",
+   "periode_fra": "1997-12-12",
+   "periode_til": "2021-12-21",
+   "senest_bekraeftet": "2021-12-21",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Indholdskrav til redegørelsen om støj og trafik – ingen krav om bestemte metoder eller grænseværdier",
+   "gaeldende_praksis": "VVM- og miljøvurderingsreglerne stiller ikke krav om bestemte beregningsmetoder, data eller overholdelse af grænseværdier; det følger af særlovgivningen [5e6df6ca-59d6-4079-bb65-c5033cccb469#rs6][adbcf5df-36f0-4d0c-a3dc-fe5467eedadb#rs4][73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs10][bab1a8d9-f503-447e-a81b-657141c1d983#rs5][e2a6ad8a-54bf-4eda-a84b-77bae8b61055#rs3]. Redegørelsen skal indeholde et skøn over emissioner, deres virkninger og en metodebeskrivelse [5e6df6ca-59d6-4079-bb65-c5033cccb469#rs6]. Støjredegørelsen er tilstrækkelig, når der er gennemført støjberegninger, gerne for anlægs- og driftsfase, og udarbejdet kort, hvor påvirkningens udstrækning kan ses [bab1a8d9-f503-447e-a81b-657141c1d983#rs6][46aaf011-a416-4f8a-9654-417fb805699a#rs8][e2a6ad8a-54bf-4eda-a84b-77bae8b61055#rs5][73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs10]. Trafikredegørelsen er tilstrækkelig, når den bygger på trafiktal, prognoser eller trafikmodeller, beskriver berørte veje og trafiksikkerhed og angiver afværgeforanstaltninger [bab1a8d9-f503-447e-a81b-657141c1d983#rs5][5e6df6ca-59d6-4079-bb65-c5033cccb469#rs5][46aaf011-a416-4f8a-9654-417fb805699a#rs6][e2a6ad8a-54bf-4eda-a84b-77bae8b61055#rs3][a62acb75-b66b-40da-a4ae-c6ac7beb890b#rs2]. Nævnet tilsidesætter som udgangspunkt ikke kommunens faglige vurdering [930f40a8-5574-4094-bda8-b17e3743c0b0#rs12]. Begrænsninger af påvirkningsniveauet reguleres i miljøgodkendelsen og ikke i redegørelsen [930f40a8-5574-4094-bda8-b17e3743c0b0#rs12]. Kumulativ NOx fra veje behøver ikke medtages, når anlæggets bidrag er minimalt i forhold til grænseværdien [e7377c8c-727b-4885-bac1-52078d050497#rs5].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "5e6df6ca-59d6-4079-bb65-c5033cccb469#rs6",
+    "adbcf5df-36f0-4d0c-a3dc-fe5467eedadb#rs4",
+    "73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs10",
+    "bab1a8d9-f503-447e-a81b-657141c1d983#rs5"
+   ],
+   "stoettende": [
+    "e7377c8c-727b-4885-bac1-52078d050497#rs5",
+    "930f40a8-5574-4094-bda8-b17e3743c0b0#rs12",
+    "bab1a8d9-f503-447e-a81b-657141c1d983#rs6",
+    "5e6df6ca-59d6-4079-bb65-c5033cccb469#rs5",
+    "46aaf011-a416-4f8a-9654-417fb805699a#rs6",
+    "46aaf011-a416-4f8a-9654-417fb805699a#rs8",
+    "e2a6ad8a-54bf-4eda-a84b-77bae8b61055#rs3",
+    "e2a6ad8a-54bf-4eda-a84b-77bae8b61055#rs5",
+    "a62acb75-b66b-40da-a4ae-c6ac7beb890b#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-12",
+   "periode_fra": "2014-06-12",
+   "periode_til": "2024-02-19",
+   "senest_bekraeftet": "2024-02-19",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Visualiseringer og beskrivelse af landskabspåvirkning",
+   "gaeldende_praksis": "VVM-bekendtgørelsen kræver ikke visualiseringer, men en beskrivelse og vurdering af landskabet [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs4][bab1a8d9-f503-447e-a81b-657141c1d983#rs7][73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs9][ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs6][3f8c6883-42e8-4bb1-b7d3-d5576ec332b5#rs9]. Foretages visualiseringer, skal de være korrekte, gennemarbejdede og så vidt muligt rensede for fejlkilder, og usikkerheder bør oplyses [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs4][bab1a8d9-f503-447e-a81b-657141c1d983#rs7]. Der er ikke krav om visualisering fra alle vinkler eller fra nærmeste nabo, hvis materialet samlet giver et tilstrækkeligt indtryk [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs4][73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs9][3f8c6883-42e8-4bb1-b7d3-d5576ec332b5#rs9]. Der er heller ikke krav om en bestemt brændvidde, når møllerne gengives målfast [ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs6]. Redegørelsen skal beskrive rekreative områder, der kan blive væsentligt berørt [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs5]. Nævnet lægger vægt på beskrivelse af landskaber, udpegninger, relevante fotostandpunkter samt friluftsliv og turisme [d31b0e90-5816-46f8-9e4e-e21b75878af7#rs16]. Den faglige vurdering af landskab, geologi og natur tilsidesættes ikke uden grundlag [19b61c46-26f0-431b-84ab-2d684f7da3d3#rs5].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelserne (senest 2022) er truffet efter de dagældende VVM-bekendtgørelser, og praksis er ikke bekræftet efter miljøvurderingsloven fra 2017.",
+   "ledende": [
+    "d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs4",
+    "73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs9",
+    "ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs6"
+   ],
+   "stoettende": [
+    "bab1a8d9-f503-447e-a81b-657141c1d983#rs7",
+    "3f8c6883-42e8-4bb1-b7d3-d5576ec332b5#rs9",
+    "ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs5",
+    "d31b0e90-5816-46f8-9e4e-e21b75878af7#rs16",
+    "19b61c46-26f0-431b-84ab-2d684f7da3d3#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-13",
+   "periode_fra": "2014-05-23",
+   "periode_til": "2022-04-27",
+   "senest_bekraeftet": "2022-04-27",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Øvrige indholdskrav til VVM-redegørelsen (anlægsfase, vibrationer, sundhed, scoping, data)",
+   "gaeldende_praksis": "Nævnet prøver, om redegørelsen i tilstrækkelig grad belyser påvirkningen af de relevante miljøparametre, men der kan ikke stilles krav om bestemte data eller undersøgelser [d31b0e90-5816-46f8-9e4e-e21b75878af7#rs11]. Redegørelsen skal udarbejdes på grundlag af scopingen, og nævnet prøver, om de forhold, scopingnotatet angiver, faktisk er behandlet [d31b0e90-5816-46f8-9e4e-e21b75878af7#rs14]. Følgende er anset for tilstrækkeligt: en konkret beskrivelse af anlægsfasens aktiviteter uden særskilt luftforureningsafsnit [d31b0e90-5816-46f8-9e4e-e21b75878af7#rs15], en faseopdelt tidsplan [46aaf011-a416-4f8a-9654-417fb805699a#rs5], en vurdering af kritiske afstande for vibrationer uden angivelse af bygningers bevaringsstatus [46aaf011-a416-4f8a-9654-417fb805699a#rs9], en sundhedsvurdering, der behandler støj og skygge [d31b0e90-5816-46f8-9e4e-e21b75878af7#rs19], og en beskrivelse af påvirkningens varighed [501af9f1-42c0-4251-b805-f217fadbf278#rs5]. Det samme gælder beskrivelse af stisystemer på kortbilag og i flere kapitler [ddec8b65-9426-486b-94e2-6e90046618b2#rs2] og af eksisterende forhold [5e6df6ca-59d6-4079-bb65-c5033cccb469#rs8]. Afværgetiltag kan beskrives sammen med påvirkningerne [46aaf011-a416-4f8a-9654-417fb805699a#rs10]. Interne retningslinjer som arbejdsredskab er uden betydning, når alle relevante oplysninger er inddraget [21367075-0081-4d1a-b88f-6942f0995ffb#rs5]. En Natura 2000-væsentlighedsvurdering kan efter omstændighederne fremgå af tilladelsen ved henvisning til redegørelsen [d31b0e90-5816-46f8-9e4e-e21b75878af7#rs2].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelserne (2017–2021) er truffet efter de dagældende VVM-bekendtgørelser og ikke efter miljøvurderingsloven.",
+   "ledende": [
+    "d31b0e90-5816-46f8-9e4e-e21b75878af7#rs11",
+    "d31b0e90-5816-46f8-9e4e-e21b75878af7#rs14",
+    "d31b0e90-5816-46f8-9e4e-e21b75878af7#rs15"
+   ],
+   "stoettende": [
+    "ddec8b65-9426-486b-94e2-6e90046618b2#rs2",
+    "5e6df6ca-59d6-4079-bb65-c5033cccb469#rs8",
+    "46aaf011-a416-4f8a-9654-417fb805699a#rs10",
+    "46aaf011-a416-4f8a-9654-417fb805699a#rs5",
+    "46aaf011-a416-4f8a-9654-417fb805699a#rs9",
+    "501af9f1-42c0-4251-b805-f217fadbf278#rs5",
+    "21367075-0081-4d1a-b88f-6942f0995ffb#rs5",
+    "d31b0e90-5816-46f8-9e4e-e21b75878af7#rs19",
+    "d31b0e90-5816-46f8-9e4e-e21b75878af7#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-14",
+   "periode_fra": "2017-06-30",
+   "periode_til": "2021-12-10",
+   "senest_bekraeftet": "2021-12-10",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Mangler i VVM-redegørelsen – hvornår fører de til ugyldighed",
+   "gaeldende_praksis": "En mangel fører ikke nødvendigvis til ugyldighed; det vurderes konkret, både punkt for punkt og samlet i forhold til reglernes formål [506f6c45-b3b3-42d6-9ebe-54994457774e#rs5][d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs5]. Ugyldighed er statueret, hvor flere centrale indholdskrav ikke var opfyldt, og det ikke kunne udelukkes, at en fyldestgørende redegørelse og offentlighedsprocedure ville have ført til en anden løsning [506f6c45-b3b3-42d6-9ebe-54994457774e#rs5]. Ikke-ugyldighed er statueret ved uvæsentlige ændringer i forhold til det godkendte anlæg [7a7ee9f2-9b48-44af-9b72-d51ada456492#rs3] og ved en skrivefejl, når den korrekte værdi fremgik andre steder [e7377c8c-727b-4885-bac1-52078d050497#rs4]. Det samme gælder forældet kortmateriale, der var korrekt på det afgørende punkt [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs13], og en fejlagtig beskrivelse af beregningsforudsætninger, når beregningerne gav et dækkende indtryk, og der var stillet vilkår om miljøstop [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs5]. En beregningsfejl rettet før beslutningen kræver ikke ny høring, hvis den ikke har et sådant omfang eller karakter [bab1a8d9-f503-447e-a81b-657141c1d983#rs5]. Ved projektændringer kan forvaltningsretlige mangler være konkret uvæsentlige, og nævnet kan som rekursinstans inddrage nye oplysninger [3f8c6883-42e8-4bb1-b7d3-d5576ec332b5#rs3].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelserne (senest 2022) er truffet efter de dagældende regler, og væsentlighedsvurderingen er ikke bekræftet efter miljøvurderingsloven fra 2017.",
+   "ledende": [
+    "506f6c45-b3b3-42d6-9ebe-54994457774e#rs5",
+    "d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs5",
+    "e7377c8c-727b-4885-bac1-52078d050497#rs4"
+   ],
+   "stoettende": [
+    "7a7ee9f2-9b48-44af-9b72-d51ada456492#rs3",
+    "d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs13",
+    "bab1a8d9-f503-447e-a81b-657141c1d983#rs5",
+    "3f8c6883-42e8-4bb1-b7d3-d5576ec332b5#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-15",
+   "periode_fra": "1997-12-12",
+   "periode_til": "2022-04-27",
+   "senest_bekraeftet": "2022-04-27",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Kumulative virkninger i screening og redegørelse",
+   "gaeldende_praksis": "Screeningskriterierne kræver vurdering af projektet i kumulation med andre projekter. Behandles flere ensartede anlæg i samme område samtidig, er det en mangel, at der ikke er foretaget en kumulativ vurdering. Overholdelse af en fælles planramme og en vis fælles behandling er ikke tilstrækkeligt [0a357b4e-558b-4a45-8a59-02834a611c32#rs4][1021b8db-3001-4767-82e4-749a75909311#rs4][a5cad008-30c5-4dc4-a3f7-54f63d6064a1#rs4]; disse afgørelser vedrører dog samme sagskompleks om fire havbrug. I redegørelsen skal alene relevante projekter medtages, dvs. projekter, der sammen med projektet kan give en væsentlig forøgelse af påvirkningen [46aaf011-a416-4f8a-9654-417fb805699a#rs7]. Fremtidige, ikke-aktuelle naturgenopretningsprojekter behøver ikke indgå [d31b0e90-5816-46f8-9e4e-e21b75878af7#rs18]. Kumulative bidrag kan undlades, når projektets eget bidrag er minimalt [e7377c8c-727b-4885-bac1-52078d050497#rs5].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelserne (2007–2021) er truffet efter de dagældende VVM-regler, og praksis er ikke bekræftet efter miljøvurderingsloven fra 2017.",
+   "ledende": [
+    "1021b8db-3001-4767-82e4-749a75909311#rs4",
+    "46aaf011-a416-4f8a-9654-417fb805699a#rs7"
+   ],
+   "stoettende": [
+    "0a357b4e-558b-4a45-8a59-02834a611c32#rs4",
+    "a5cad008-30c5-4dc4-a3f7-54f63d6064a1#rs4",
+    "d31b0e90-5816-46f8-9e4e-e21b75878af7#rs18",
+    "e7377c8c-727b-4885-bac1-52078d050497#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-16",
+   "periode_fra": "2007-05-25",
+   "periode_til": "2021-12-10",
+   "senest_bekraeftet": "2021-12-10",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Overholdelse af regionplanramme fritager ikke for selvstændig VVM- og habitatvurdering",
+   "gaeldende_praksis": "At en udledning ligger inden for en ramme fastlagt i regionplanen, og at anlægget er placeret i overensstemmelse med regionplanens retningslinjer, betyder ikke, at VVM- og habitatreglernes krav er opfyldt. Myndigheden skal foretage en selvstændig vurdering [0a357b4e-558b-4a45-8a59-02834a611c32#rs3][1021b8db-3001-4767-82e4-749a75909311#rs3][a5cad008-30c5-4dc4-a3f7-54f63d6064a1#rs3]. Nævnet lagde vægt på, at den generelle målsætning for vandområdet ikke var opfyldt. Praksis hviler på ét sagskompleks om havbrug fra samme dag.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelserne er fra 2007, før miljøvurderingsloven af 2017 og under det nu ophævede regionplansystem.",
+   "ledende": [
+    "1021b8db-3001-4767-82e4-749a75909311#rs3"
+   ],
+   "stoettende": [
+    "0a357b4e-558b-4a45-8a59-02834a611c32#rs3",
+    "a5cad008-30c5-4dc4-a3f7-54f63d6064a1#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-17",
+   "periode_fra": "2007-05-25",
+   "periode_til": "2007-05-25",
+   "senest_bekraeftet": "2007-05-25",
+   "lovskift_efter": [
+    "2017-05-16: Miljøvurderingsloven (lov nr. 425 af 18. maj 2016) træder i kraft og afløser VVM-reglerne i planloven/VVM-bekendtgørelsen og lov om miljøvurdering af planer og programmer; paragrafnumre ændres."
+   ]
+  },
+  {
+   "titel": "Bygherrens rådgivere og myndighedens ansvar for redegørelsen",
+   "gaeldende_praksis": "Det er ikke i strid med reglerne, at redegørelsen eller det tekniske materiale udarbejdes af bygherren eller dennes konsulenter, herunder arkitekter eller konsulenter med branchetilknytning [99bd7872-f5fc-4469-b91a-9418c2a7c37e#rs4][94864768-99b8-4f8a-b145-1d1843825a6a#rs4][3165a258-80d3-4f61-ab90-5cc60bcc217a#rs1][47e775a3-6055-4739-b3e0-a0c322397a39#rs4]. Myndigheden skal dog selv tage stilling til kvaliteten og rigtigheden af oplysningerne og står til ansvar for miljøvurderingen [99bd7872-f5fc-4469-b91a-9418c2a7c37e#rs4][94864768-99b8-4f8a-b145-1d1843825a6a#rs4][47e775a3-6055-4739-b3e0-a0c322397a39#rs4]. Nævnet lægger vægt på, at der ikke er oplysninger om, at kommunen ikke selvstændigt har forholdt sig til indholdet, fx ved løbende gennemgang eller en erklæring i forordet [3165a258-80d3-4f61-ab90-5cc60bcc217a#rs1][99bd7872-f5fc-4469-b91a-9418c2a7c37e#rs4].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "3165a258-80d3-4f61-ab90-5cc60bcc217a#rs1",
+    "47e775a3-6055-4739-b3e0-a0c322397a39#rs4"
+   ],
+   "stoettende": [
+    "99bd7872-f5fc-4469-b91a-9418c2a7c37e#rs4",
+    "94864768-99b8-4f8a-b145-1d1843825a6a#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-18",
+   "periode_fra": "2013-11-15",
+   "periode_til": "2020-12-23",
+   "senest_bekraeftet": "2020-12-23",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Nævnets prøvelse: retlige krav til beslutningsgrundlag, ikke hensigtsmæssighed",
+   "gaeldende_praksis": "VVM-reglerne stiller alene krav til beslutningsgrundlaget og procedurerne, ikke til beslutningens indhold. De fastsætter ikke grænser for, hvad myndighederne kan beslutte af politiske, økonomiske eller andre grunde [0e0f06fe-4ebc-4aec-ae30-efcc517917c6#rs1][e7377c8c-727b-4885-bac1-52078d050497#rs6][3165a258-80d3-4f61-ab90-5cc60bcc217a#rs7][20194771-4475-4095-a139-676bc05b8bb8#rs2][d31b0e90-5816-46f8-9e4e-e21b75878af7#rs18]. Ved planvedtagelser prøver nævnet retlige spørgsmål, herunder om indholdskravene er opfyldt, men ikke hensigtsmæssighed eller rimelighed over for omboende [0e0f06fe-4ebc-4aec-ae30-efcc517917c6#rs1][e7377c8c-727b-4885-bac1-52078d050497#rs6][20194771-4475-4095-a139-676bc05b8bb8#rs2]. Om trafikomlægninger er optimale [5e6df6ca-59d6-4079-bb65-c5033cccb469#rs5], om kommunen følger borgernes indsigelser [d31b0e90-5816-46f8-9e4e-e21b75878af7#rs11], og om en visuel påvirkning er uantagelig [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs9], er ikke retlige spørgsmål. Faglige vurderinger tilsidesættes som udgangspunkt ikke uden grundlag [19b61c46-26f0-431b-84ab-2d684f7da3d3#rs5][7eb61587-d273-458c-b321-2df63722a63e#rs11]. En VVM-tilladelse kan påklages til fuld prøvelse [0e0f06fe-4ebc-4aec-ae30-efcc517917c6#rs1].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Praksis er fulgt konsekvent 2013–2021, også i sager afgjort efter 2017, selv om de fleste angik dagældende regler.",
+   "ledende": [
+    "0e0f06fe-4ebc-4aec-ae30-efcc517917c6#rs1",
+    "3165a258-80d3-4f61-ab90-5cc60bcc217a#rs7",
+    "20194771-4475-4095-a139-676bc05b8bb8#rs2"
+   ],
+   "stoettende": [
+    "e7377c8c-727b-4885-bac1-52078d050497#rs6",
+    "d31b0e90-5816-46f8-9e4e-e21b75878af7#rs18",
+    "5e6df6ca-59d6-4079-bb65-c5033cccb469#rs5",
+    "d31b0e90-5816-46f8-9e4e-e21b75878af7#rs11",
+    "73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs9",
+    "19b61c46-26f0-431b-84ab-2d684f7da3d3#rs5",
+    "7eb61587-d273-458c-b321-2df63722a63e#rs11"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-19",
+   "periode_fra": "2013-12-19",
+   "periode_til": "2021-12-21",
+   "senest_bekraeftet": "2021-12-21",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Vilkår i VVM-tilladelser",
+   "gaeldende_praksis": "Hverken direktivet eller de danske regler kræver, at tilladelsen regulerer alle forhold vurderet i redegørelsen, eller at væsentlige påvirkninger fjernes eller reduceres. Der er kun pligt til vilkår, der er en forudsætning for accept af projektet [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11][bab1a8d9-f503-447e-a81b-657141c1d983#rs8][46aaf011-a416-4f8a-9654-417fb805699a#rs12][e2a6ad8a-54bf-4eda-a84b-77bae8b61055#rs7]. Vilkår kan stilles for at mindske væsentlige virkninger. Fastsættelsen beror på en konkret vurdering med krav om proportionalitet, og nævnet tilsidesætter som udgangspunkt ikke kommunens vurdering [7eb61587-d273-458c-b321-2df63722a63e#rs11][46aaf011-a416-4f8a-9654-417fb805699a#rs12][a62acb75-b66b-40da-a4ae-c6ac7beb890b#rs5]. For vage vilkår, fx \"i al væsentlighed\" eller ubestemte vilkår om skolebusser eller støj, ændres af nævnet [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11][bab1a8d9-f503-447e-a81b-657141c1d983#rs8][46aaf011-a416-4f8a-9654-417fb805699a#rs12]. Et vilkår, som bygherren ikke kan efterleve, kan ophæves, når påvirkningerne uden vilkåret er belyst i redegørelsen [a62acb75-b66b-40da-a4ae-c6ac7beb890b#rs5]. Grænser for tilladelige påvirkninger reguleres i miljøgodkendelsen, som erstatter VVM-tilladelsen for de forhold, den regulerer [930f40a8-5574-4094-bda8-b17e3743c0b0#rs12].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelserne (senest 2024) er truffet efter de dagældende VVM-regler, og praksis er ikke bekræftet efter miljøvurderingsloven fra 2017.",
+   "ledende": [
+    "bab1a8d9-f503-447e-a81b-657141c1d983#rs8",
+    "d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11",
+    "a62acb75-b66b-40da-a4ae-c6ac7beb890b#rs5"
+   ],
+   "stoettende": [
+    "7eb61587-d273-458c-b321-2df63722a63e#rs11",
+    "46aaf011-a416-4f8a-9654-417fb805699a#rs12",
+    "e2a6ad8a-54bf-4eda-a84b-77bae8b61055#rs7",
+    "930f40a8-5574-4094-bda8-b17e3743c0b0#rs12"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-20",
+   "periode_fra": "2014-12-09",
+   "periode_til": "2024-02-19",
+   "senest_bekraeftet": "2024-02-19",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "VVM-screeningens karakter og nævnets prøvelse af screeningsafgørelser",
+   "gaeldende_praksis": "En screening er en foreløbig vurdering, hvor der må accepteres et vist spillerum, og den kan hovedsageligt træffes på grundlag af foreliggende oplysninger [2b06014c-4601-4413-a264-b3533330b8b7#rs1][c6522978-ed2f-47b4-b275-558f4d022a45#rs2]. Nævnet tilsidesætter ikke den faglige vurdering, når myndigheden har screenet de samlede virkninger efter screeningskriterierne og forholdt sig til de centrale forhold, fx støj, belægning, overfladevand og projektets afgrænsning [2b06014c-4601-4413-a264-b3533330b8b7#rs1][c6522978-ed2f-47b4-b275-558f4d022a45#rs2]. Vurderingen af væsentlige forhold som støj og spildevand kan ikke blot udskydes [d463f655-2ab9-45f3-bbee-3cb060734683#rs2]. Overskridelse af vejledende grænseværdier er som udgangspunkt en væsentlig påvirkning, men vurderes i forhold til screeningens øvrige parametre. En øget faktisk støjemission udløser ikke i sig selv miljøvurderingspligt, når de gældende støjgrænser kan overholdes [6c5b4284-a943-440a-ac83-f45abf605c8b#rs1].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "c6522978-ed2f-47b4-b275-558f4d022a45#rs2",
+    "6c5b4284-a943-440a-ac83-f45abf605c8b#rs1"
+   ],
+   "stoettende": [
+    "2b06014c-4601-4413-a264-b3533330b8b7#rs1",
+    "d463f655-2ab9-45f3-bbee-3cb060734683#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-21",
+   "periode_fra": "2018-12-14",
+   "periode_til": "2021-10-29",
+   "senest_bekraeftet": "2021-10-29",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Vurdering af bilag IV-arter kan ikke udskydes",
+   "gaeldende_praksis": "Redegørelsen skal beskrive virkningerne på bilag IV-arter. Vurderingen kan ikke udskydes til en senere gennemførelsesafgørelse, alene fordi dataindsamling ikke er mulig på tidspunktet. Kan forekomsten ikke fastslås, skal myndigheden efter et forsigtighedsprincip lægge til grund, at området er yngle- og rasteområde [5e6df6ca-59d6-4079-bb65-c5033cccb469#rs1]. En udskydelse forudsætter, at hensynet kan varetages ved efterfølgende tilladelser. Er det ikke tilfældet, skal vurderingen foretages senest ved § 25-tilladelsen [233aa491-335e-4606-8509-2a82debbc924#rs4]. Er potentielt egnede lokaliteter ikke undersøgt ved afgørelsen, er oplysningsgrundlaget mangelfuldt [233aa491-335e-4606-8509-2a82debbc924#rs5].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "5e6df6ca-59d6-4079-bb65-c5033cccb469#rs1",
+    "233aa491-335e-4606-8509-2a82debbc924#rs4"
+   ],
+   "stoettende": [
+    "233aa491-335e-4606-8509-2a82debbc924#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-22",
+   "periode_fra": "2019-11-28",
+   "periode_til": "2021-05-31",
+   "senest_bekraeftet": "2021-05-31",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Klageberettigelse efter miljøvurderingsloven – afstand og påvirkning",
+   "gaeldende_praksis": "Klageret kræver retlig interesse, som normalt forudsætter tilknytning til projektets nærområde; en ideel interesse er ikke nok [a3b14d5f-58af-484c-a265-dc7bc7b7a938#rs1][e0ff3638-73c3-478f-a6fa-f09418a482fe#rs1]. Der gælder intet fast afstandskrav. Afstanden sammenholdt med genevirkningerne tillægges særlig vægt, og klager skal være berørt på en måde, der adskiller sig væsentligt fra en vid kreds af borgere [a3b14d5f-58af-484c-a265-dc7bc7b7a938#rs1][e0ff3638-73c3-478f-a6fa-f09418a482fe#rs1]. Tilknytningen kan også bero på andet end bopæl [e0ff3638-73c3-478f-a6fa-f09418a482fe#rs1]. Klager blev afvist ved ca. 170 m i tæt by uden visuel eller trafikal forbindelse [a3b14d5f-58af-484c-a265-dc7bc7b7a938#rs1] og ved ca. 1 km uden oplysninger om påvirkning [e0ff3638-73c3-478f-a6fa-f09418a482fe#rs1].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "e0ff3638-73c3-478f-a6fa-f09418a482fe#rs1",
+    "a3b14d5f-58af-484c-a265-dc7bc7b7a938#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-23",
+   "periode_fra": "2018-06-01",
+   "periode_til": "2021-09-22",
+   "senest_bekraeftet": "2021-09-22",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Miljøvurdering af planer og programmer (SMV)",
+   "gaeldende_praksis": "En plan, der med konkrete arealudlæg fastlægger rammer for fremtidige anlægstilladelser, er omfattet af miljøvurderingspligten, selv om rammerne er overordnede, og selv om der senere skal udarbejdes VVM-redegørelse [6391cf29-4a23-49cc-86fe-19a69b2629a7#rs2]. Planlægning for et bilag 1-projekt skal miljøvurderes [36921f86-0c6e-4509-92a2-caa3c01841a2#rs4]. En rammebeslutning for kommende støjpåbud kan udgøre en plan eller et program, når påbuddene er en forudsætning for aktiviteterne, også selv om anlægget er godkendt efter særlov med VVM [ac7bcb97-cbaa-425e-bcd0-2ea768e20209#rs2]. SMV og VVM kan samles i én rapport, hvis de processuelle og indholdsmæssige krav er opfyldt [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs2].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelserne bygger på loven om miljøvurdering af planer og programmer fra 2004 (2006–2014) og er ikke bekræftet efter miljøvurderingsloven fra 2017.",
+   "ledende": [
+    "6391cf29-4a23-49cc-86fe-19a69b2629a7#rs2",
+    "ac7bcb97-cbaa-425e-bcd0-2ea768e20209#rs2"
+   ],
+   "stoettende": [
+    "36921f86-0c6e-4509-92a2-caa3c01841a2#rs4",
+    "73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-24",
+   "periode_fra": "2006-09-28",
+   "periode_til": "2021-12-21",
+   "senest_bekraeftet": "2021-12-21",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Partshøring af naboer i VVM-sager",
+   "gaeldende_praksis": "En nabo, hvis ejendom indgår i redegørelsens genberegninger, er part. Har myndigheden fulgt høringsproceduren, og har parten afgivet indsigelse og kendt oplysningerne, kan der efter en konkret vurdering ikke være pligt til særskilt partshøring [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs8]. Forvaltningslovens regler gælder for supplerende undersøgelser ved projektændringer. Manglende partshøring kan være konkret uvæsentlig, når parterne har kendt ændringen og udtalt sig under klagesagen, og nye beregninger viser overholdelse af kravene [3f8c6883-42e8-4bb1-b7d3-d5576ec332b5#rs3].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs8",
+    "3f8c6883-42e8-4bb1-b7d3-d5576ec332b5#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-6658f82a977f0c9ff1dc-25",
+   "periode_fra": "2017-11-14",
+   "periode_til": "2022-04-27",
+   "senest_bekraeftet": "2022-04-27",
+   "lovskift_efter": []
+  }
+ ]
 }
