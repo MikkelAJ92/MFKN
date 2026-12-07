@@ -355,6 +355,34 @@ def _gruppe_navn(typ: str, key: str) -> str:
     return f"familie:{key} – {fam.navn}" if fam else f"{typ}:{key}"
 
 
+def _rs_vektorer(tekster: dict[str, str], embed_fn=None) -> dict[str, Any]:
+    """Embed hvert retsspørgsmål én gang (også når det står i flere grupper). Med standardmodellen gemmes vektorerne
+    i data/cache/rs_embeddings.npz, nøglet på tekstens hash, så estimat og kørsel ikke embedder det samme to gange."""
+    import numpy as np
+
+    if embed_fn is not None:
+        ids = list(tekster)
+        return dict(zip(ids, embed_fn([tekster[i] for i in ids])))
+    from ..search.embed import embed_passages
+
+    sti = config.DATA_DIR / "cache" / f"rs_embeddings_{re.sub(r'[^A-Za-z0-9]+', '_', config.EMBEDDING_MODEL)}.npz"
+    h = {i: hashlib.sha1(t.encode("utf-8")).hexdigest() for i, t in tekster.items()}
+    cache: dict[str, Any] = {}
+    if sti.exists():
+        with np.load(sti) as z:
+            cache = dict(zip(z["noegler"].tolist(), z["vektorer"]))
+    mangler = sorted({h[i]: i for i in tekster if h[i] not in cache}.items())
+    if mangler:
+        log.info("trin 2: embedder %d retsspørgsmål (%d fra cache)", len(mangler), len(tekster) - len(mangler))
+        for (k, _), v in zip(mangler, embed_passages([tekster[i] for _, i in mangler])):
+            cache[k] = np.asarray(v, dtype="float32")
+        sti.parent.mkdir(parents=True, exist_ok=True)
+        tmp = sti.with_suffix(".tmp.npz")
+        np.savez(tmp, noegler=np.array(list(cache)), vektorer=np.stack(list(cache.values())))
+        tmp.replace(sti)
+    return {i: cache[h[i]] for i in tekster}
+
+
 def byg_grupper(analyser: dict[str, dict[str, Any]], min_udsagn: int = 3, embed_fn=None,
                 max_gruppe: int = MAX_GRUPPE) -> list[dict[str, Any]]:
     """Gruppér retsspørgsmål efter lovfamilie (lovhistorik: samme regulering på tværs af reformer), ellers efter
@@ -381,16 +409,16 @@ def byg_grupper(analyser: dict[str, dict[str, Any]], min_udsagn: int = 3, embed_
             else:
                 for e in meta.get("emner") or []:
                     grp[("emne", e)].append(rid)
+    store = {i for rids in grp.values() if len(set(rids)) > max_gruppe for i in rids}
+    vektorer = _rs_vektorer({i: f"{rader[i]['spoergsmaal']} {rader[i]['praksisudsagn']}" for i in sorted(store)},
+                            embed_fn) if store else {}
     ud: list[dict[str, Any]] = []
     for (typ, key), rids in sorted(grp.items()):
         rids = sorted(dict.fromkeys(rids), key=lambda i: (str(rader[i]["dato"] or "9999"), i))  # kronologisk
         if len(rids) < min_udsagn:
             continue
         if len(rids) > max_gruppe:
-            if embed_fn is None:
-                from ..search.embed import embed_passages as embed_fn
-            vec = embed_fn([f"{rader[i]['spoergsmaal']} {rader[i]['praksisudsagn']}" for i in rids])
-            kl = klyngedel(vec, max_gruppe)
+            kl = klyngedel([vektorer[i] for i in rids], max_gruppe)
             for j, idxs in enumerate(kl, 1):
                 navn = f"{_gruppe_navn(typ, key)} (klynge {j}/{len(kl)})"
                 ud.append({"id": _gruppe_id(navn), "navn": navn, "type": typ, "key": key, "klynge": j,

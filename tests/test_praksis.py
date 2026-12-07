@@ -795,3 +795,21 @@ class TestTidTrin2:
 
     def test_trin2_har_egen_version(self):
         assert prompts.PROMPT_VERSION_TRIN2 != prompts.PROMPT_VERSION
+
+
+class TestRsVektorer:
+    def test_embedder_hvert_udsagn_en_gang_og_cacher(self, tmp_path, monkeypatch):
+        from mfkn_graph.search import embed as embmod
+        kald = []
+
+        def falsk(texts, **kw):
+            kald.append(list(texts))
+            return [[float(len(t)), 1.0] for t in texts]
+
+        monkeypatch.setattr(run.config, "DATA_DIR", tmp_path)
+        monkeypatch.setattr(embmod, "embed_passages", falsk)
+        v = run._rs_vektorer({"a#rs1": "abc", "b#rs1": "abcd", "c#rs1": "abc"})
+        assert sorted(kald[0]) == ["abc", "abcd"]  # samme tekst embeddes én gang
+        assert list(v["a#rs1"]) == [3.0, 1.0] and list(v["b#rs1"]) == [4.0, 1.0]
+        run._rs_vektorer({"a#rs1": "abc", "d#rs1": "x"})
+        assert kald[1] == ["x"]  # resten kommer fra disk-cachen
