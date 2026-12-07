@@ -126,6 +126,25 @@ class TestPromptsOgInput:
         assert inp.fuld_tekst and inp.kilde_tekst == "Hele afgørelsen her."
         assert "<afgoerelsens_tekst>" in prompts.bygg_bruger_trin1(inp)
 
+    def test_underafsnit_foelger_hovedafsnit(self):
+        H = "3. Nævnets bemærkninger og afgørelse"
+        ch = [{"nr": 0, "sektionstype": "afgoerelse", "overskrift": "", "tekst": "Intro"},
+              {"nr": 1, "sektionstype": "klagen", "overskrift": "1. Klagen", "tekst": "K"},
+              {"nr": 2, "sektionstype": "naevnets_vurdering", "overskrift": f"{H} > 3.1 Klageberettigelse", "tekst": "V1"},
+              {"nr": 3, "sektionstype": "retsgrundlag", "overskrift": f"{H} > 3.2 Den retlige ramme", "tekst": "R"},
+              {"nr": 4, "sektionstype": "bemaerkninger", "overskrift": f"{H} > 3.3 Nævnets bemærkninger", "tekst": "B"},
+              {"nr": 5, "sektionstype": "andet", "overskrift": "4. Klagevejledning", "tekst": "X"}]
+        inp = inputs.byg_input({"id": "x", "tekst": "hele"}, ch)
+        assert not inp.fuld_tekst and inp.indledning == "Intro"
+        assert [s["tekst"] for s in inp.sektioner] == ["V1", "R", "B"]
+
+    def test_aeldre_format_giver_fuld_tekst(self):
+        ch = [{"nr": 0, "sektionstype": "afgoerelse", "overskrift": "", "tekst": "Den 8. maj 2001 har nævnet truffet"},
+              {"nr": 1, "sektionstype": "naevnets_vurdering", "overskrift": "Afgørelse", "tekst": "i henhold til ..."},
+              {"nr": 2, "sektionstype": "klagen", "overskrift": "Klagen", "tekst": "... nævnets begrundelse sidst"}]
+        inp = inputs.byg_input({"id": "x", "tekst": "hele teksten"}, ch)
+        assert inp.fuld_tekst and inp.kilde_tekst == "hele teksten"
+
     def test_overlap_fjernes(self):
         ch = [{"nr": 0, "overskrift": "H", "tekst": "A\n\nB"}, {"nr": 1, "overskrift": "H", "tekst": "B\n\nC"}]
         assert inputs.saml_chunks(ch) == [{"overskrift": "H", "tekst": "A\n\nB\n\nC"}]

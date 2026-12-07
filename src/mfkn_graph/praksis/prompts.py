@@ -11,7 +11,7 @@ from typing import Any
 
 from .inputs import AnalyseInput
 
-PROMPT_VERSION = "praksis-v2"  # v2: rettet efter kvalitetsgennemgang af piloten (data/llm/qa)
+PROMPT_VERSION = "praksis-v3"  # v2: rettet efter QA af piloten; v3: ingen egne prøvelsesbetegnelser, konkrete skøn, fuld vurdering i input
 PROMPT_VERSION_TRIN2 = "praksislinjer-v2"  # v2: kronologi, lovfamilier, lovskift, aktualitet
 
 SYSTEM_TRIN1 = """\
@@ -73,8 +73,12 @@ nævnet siger: gengiv ikke en generel retsregel, som kun fremgår af din egen ba
 "altid" gælder, hvis nævnet blot har truffet en konkret afgørelse. Siger nævnet, at en vurdering afhænger af de \
 konkrete forhold, skal udsagnet sige det. Særligt:
   · Prøvelsesintensitet: Siger nævnet, at der "ikke er grundlag for at tilsidesætte" myndighedens faglige vurdering, \
-er det en tilbageholdende prøvelse — gengiv det som sådan, ikke som en positiv regel om, hvornår betingelsen er \
-opfyldt, og ikke som et "ja".
+så gengiv netop det — at nævnet ikke fandt grundlag for at tilsidesætte vurderingen — med nævnets egne ord, ikke som \
+en positiv regel om, hvornår betingelsen er opfyldt, og ikke som et "ja". Sæt ikke selv betegnelser på prøvelsen \
+(fx "tilbageholdende" eller "begrænset"), medmindre nævnet bruger dem.
+  · Konkrete skøn: Har nævnet foretaget et konkret skøn ud fra sagens samlede omstændigheder, så skriv ikke \
+udsagnet som en regel om, hvornår noget "kan tillades" eller "bør" ske; skriv hvilke hensyn nævnet lagde vægt på.
+  · Gentag ikke bare lovens ordlyd; udsagnet skal sige, hvordan nævnet anvendte eller fortolkede reglen.
   · Antagelser og konkrete tal: Hvad nævnet "går ud fra" eller lægger til grund i den konkrete sag (fx målte værdier \
 eller mængder), er fakta, ikke en generel regel.
   · Tilføj ikke "kun", "altid", "medmindre" eller modsætningsslutninger, som nævnet ikke selv har formuleret, og gør \
