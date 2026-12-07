@@ -1,0 +1,100 @@
+{
+ "id": "pl-2a9dca003054ab5812f3",
+ "gruppe": {
+  "navn": "bestemmelse:affaldsbekendtgørelsen § 3",
+  "type": "bestemmelse",
+  "key": "affaldsbekendtgørelsen § 3",
+  "klynge": null
+ },
+ "antal_udsagn": 10,
+ "input_ids": [
+  "a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2",
+  "57da1501-d1bd-4529-8d48-60030b80abcc#rs4",
+  "c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2",
+  "15940718-f654-4162-9095-f1129fa068a4#rs1",
+  "699c9f60-20e8-4658-a1dd-ec1840f0ae18#rs2",
+  "edeb8c53-23ff-42a2-b471-15f4306a0641#rs5",
+  "5c86bba2-e696-44cc-8679-fa2cb8350a7d#rs12",
+  "8afb3d81-b5da-4a4c-98d7-03064f300093#rs1",
+  "1b421ce8-0023-42b5-8d9b-43332b26f790#rs1",
+  "666cce8c-b008-4de6-b43f-8f65439c1ade#rs1"
+ ],
+ "input_hash": "dab4cf23c05b98d0",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 6376,
+  "output_tokens": 4315,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Nyttiggørelse eller deponering ved anvendelse af affald i anlæg (volde, opfyld, bundsikring) – nødvendighedskriteriet\",\"gaeldende_praksis\":\"Nyttiggørelse foreligger, når affaldet opfylder et nyttigt formål ved at erstatte andre materialer [57da1501-d1bd-4529-8d48-60030b80abcc#rs4]. Det er fast praksis, at der reelt er tale om deponering og ikke nyttiggørelse, hvis der til et anlæg bruges mere affald, end anlæggets formål kræver, fx støjafskærmning, terrænregulering eller havneopfyld [15940718-f654-4162-9095-f1129fa068a4#rs1] [edeb8c53-23ff-42a2-b471-15f4306a0641#rs5] [5c86bba2-e696-44cc-8679-fa2cb8350a7d#rs12] [8afb3d81-b5da-4a4c-98d7-03064f300093#rs1] [1b421ce8-0023-42b5-8d9b-43332b26f790#rs1] [666cce8c-b008-4de6-b43f-8f65439c1ade#rs1]. Et sådant anlæg kan ikke godkendes som nyttiggørelsesanlæg efter listepunkt K 206 (eller K 201/K 212). Det skal godkendes som deponeringsanlæg efter K 207 eller efter bilag 1, listepunkt 5.4, hvis den samlede kapacitet overstiger 25.000 tons [edeb8c53-23ff-42a2-b471-15f4306a0641#rs5] [666cce8c-b008-4de6-b43f-8f65439c1ade#rs1]. De dele, der ikke er nødvendige, må anses som deponering [15940718-f654-4162-9095-f1129fa068a4#rs1].\\n\\nAfgørende er det reelle behov for anlæggets dimensioner, og myndigheden skal have et tilstrækkeligt dokumenteret grundlag for det. Ved støjvolde kræves dokumentation for, at dimensioneringen er nødvendig for at nå ned på støjgrænserne [15940718-f654-4162-9095-f1129fa068a4#rs1] [666cce8c-b008-4de6-b43f-8f65439c1ade#rs1].\\n\\nNævnet har ophævet og hjemvist kommunale godkendelser, når grundlaget ikke viste, at dimensionerne var nødvendige:\\n- Støjberegninger viste betydelig margin til grænserne eller byggede på uafklaret natlig kørsel [15940718-f654-4162-9095-f1129fa068a4#rs1].\\n- Voldene reducerede støjen væsentligt mere end nødvendigt [666cce8c-b008-4de6-b43f-8f65439c1ade#rs1].\\n- Sagens oplysninger var utilstrækkelige; vurderingen blev da overladt til kommunen i en fornyet behandling [57da1501-d1bd-4529-8d48-60030b80abcc#rs4].\\n\\nOmvendt har nævnet ikke tilsidesat kommunens vurdering, når kommunen havde vurderet, at projektet ikke var dimensioneret større end nødvendigt, og at affaldet erstattede primære råstoffer eller andet materiale. Det gjaldt fx havneopfyld begrundet i et dokumenteret arealbehov [edeb8c53-23ff-42a2-b471-15f4306a0641#rs5] og bundsikring af en ensilageplads, hvor restprodukterne ellers skulle bortskaffes [1b421ce8-0023-42b5-8d9b-43332b26f790#rs1]. Nævnet har også stadfæstet en kommunal afvisning af nyttiggørelse, hvor ansøger trods anmodning ikke havde dokumenteret, at voldene opfyldte det angivne læ-formål [8afb3d81-b5da-4a4c-98d7-03064f300093#rs1].\\n\\nVed støj- og sikkerhedsvolde ser nævnet på, om volden samlet set har et afskærmende formål, herunder den kumulative støj fra de anlæg, volden skærmer [5c86bba2-e696-44cc-8679-fa2cb8350a7d#rs12].\\n\\nUdfaldet afhænger således i høj grad af den konkrete dokumentation, og nævnet udviser tilbageholdenhed over for kommunens faglige vurdering, når den er velunderbygget.\",\"udvikling\":\"I 2016 blev kriteriet formuleret forsigtigt: der »kan være tale om« deponering [57da1501-d1bd-4529-8d48-60030b80abcc#rs4]. Fra 2021 omtaler nævnet det udtrykkeligt som fast praksis, at der »reelt er tale om deponering« [15940718-f654-4162-9095-f1129fa068a4#rs1], og det er bekræftet løbende frem til 2026 [666cce8c-b008-4de6-b43f-8f65439c1ade#rs1]. Den skiftende nummerering af definitionen i affaldsbekendtgørelsens § 3 (nr. 40, 35, 34 og 36) afspejler nye bekendtgørelser og er ikke en ændring af praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"15940718-f654-4162-9095-f1129fa068a4#rs1\",\"666cce8c-b008-4de6-b43f-8f65439c1ade#rs1\",\"8afb3d81-b5da-4a4c-98d7-03064f300093#rs1\",\"5c86bba2-e696-44cc-8679-fa2cb8350a7d#rs12\"],\"stoettende\":[\"57da1501-d1bd-4529-8d48-60030b80abcc#rs4\",\"edeb8c53-23ff-42a2-b471-15f4306a0641#rs5\",\"1b421ce8-0023-42b5-8d9b-43332b26f790#rs1\"],\"afvigende\":[]},{\"titel\":\"Affaldsbegrebet og »bortskaffelse af affald« i miljøvurderingslovens bilag 2, punkt 11, litra b\",\"gaeldende_praksis\":\"Om et projekt er omfattet af et bilagspunkt, beror på en konkret vurdering af anlæggets karakter [c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2] [699c9f60-20e8-4658-a1dd-ec1840f0ae18#rs2]. Om noget er affald, afgøres efter indehaverens adfærd, hensigt eller forpligtelse til at skille sig af med det [c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2] [699c9f60-20e8-4658-a1dd-ec1840f0ae18#rs2]. Begrebet »bortskaffelse af affald« i VVM-reglerne er et selvstændigt begreb. I lyset af VVM-direktivets formål forstås det bredt og omfatter både bortskaffelse i streng forstand og nyttiggørelse [c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2] [699c9f60-20e8-4658-a1dd-ec1840f0ae18#rs2].\\n\\nDerfor er et anlæg omfattet af bilag 2, punkt 11, litra b, når der på anlægget forarbejdes husdyrgødning, som er indsamlet fra rideskoler og stutterier og først udspredes eller anvendes efter kompostering [c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2]. Det samme kan gælde et anlæg til midlertidig oplagring og afdrypning af tang fra strandrensning, som efterfølgende anvendes som gødning [699c9f60-20e8-4658-a1dd-ec1840f0ae18#rs2].\\n\\nAt materialet ender med at blive nyttiggjort som gødning, udelukker altså ikke, at anlægget er et affaldsanlæg i VVM-forstand. I begge sager blev kommunens afgørelse ophævet og hjemvist. Praksis bygger på to afgørelser med enslydende begrundelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2\",\"699c9f60-20e8-4658-a1dd-ec1840f0ae18#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klageadgang over kommunale afgørelser om forhold reguleret af affaldsreglerne\",\"gaeldende_praksis\":\"Når et forhold reguleres af affaldsreglerne, kan kommunens afgørelse herom ikke indbringes for Miljøklagenævnet. Det gælder også, når kommunen formelt har henvist til miljøbeskyttelseslovens § 42, og klagen afvises [a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2]. Sagen angik bortskaffelse af affald i form af udtjente køretøjer og bildele. Afgørende var forholdets reelle karakter af affaldshåndtering og ikke den hjemmel, kommunen havde angivet. Praksis bygger på en enkelt afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelsen er fra 2008 og truffet af Miljøklagenævnet efter affaldsbekendtgørelsen fra 2006, og den er ikke bekræftet senere.\",\"ledende\":[\"a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Nyttiggørelse eller deponering ved anvendelse af affald i anlæg (volde, opfyld, bundsikring) – nødvendighedskriteriet",
+   "gaeldende_praksis": "Nyttiggørelse foreligger, når affaldet opfylder et nyttigt formål ved at erstatte andre materialer [57da1501-d1bd-4529-8d48-60030b80abcc#rs4]. Det er fast praksis, at der reelt er tale om deponering og ikke nyttiggørelse, hvis der til et anlæg bruges mere affald, end anlæggets formål kræver, fx støjafskærmning, terrænregulering eller havneopfyld [15940718-f654-4162-9095-f1129fa068a4#rs1] [edeb8c53-23ff-42a2-b471-15f4306a0641#rs5] [5c86bba2-e696-44cc-8679-fa2cb8350a7d#rs12] [8afb3d81-b5da-4a4c-98d7-03064f300093#rs1] [1b421ce8-0023-42b5-8d9b-43332b26f790#rs1] [666cce8c-b008-4de6-b43f-8f65439c1ade#rs1]. Et sådant anlæg kan ikke godkendes som nyttiggørelsesanlæg efter listepunkt K 206 (eller K 201/K 212). Det skal godkendes som deponeringsanlæg efter K 207 eller efter bilag 1, listepunkt 5.4, hvis den samlede kapacitet overstiger 25.000 tons [edeb8c53-23ff-42a2-b471-15f4306a0641#rs5] [666cce8c-b008-4de6-b43f-8f65439c1ade#rs1]. De dele, der ikke er nødvendige, må anses som deponering [15940718-f654-4162-9095-f1129fa068a4#rs1].\n\nAfgørende er det reelle behov for anlæggets dimensioner, og myndigheden skal have et tilstrækkeligt dokumenteret grundlag for det. Ved støjvolde kræves dokumentation for, at dimensioneringen er nødvendig for at nå ned på støjgrænserne [15940718-f654-4162-9095-f1129fa068a4#rs1] [666cce8c-b008-4de6-b43f-8f65439c1ade#rs1].\n\nNævnet har ophævet og hjemvist kommunale godkendelser, når grundlaget ikke viste, at dimensionerne var nødvendige:\n- Støjberegninger viste betydelig margin til grænserne eller byggede på uafklaret natlig kørsel [15940718-f654-4162-9095-f1129fa068a4#rs1].\n- Voldene reducerede støjen væsentligt mere end nødvendigt [666cce8c-b008-4de6-b43f-8f65439c1ade#rs1].\n- Sagens oplysninger var utilstrækkelige; vurderingen blev da overladt til kommunen i en fornyet behandling [57da1501-d1bd-4529-8d48-60030b80abcc#rs4].\n\nOmvendt har nævnet ikke tilsidesat kommunens vurdering, når kommunen havde vurderet, at projektet ikke var dimensioneret større end nødvendigt, og at affaldet erstattede primære råstoffer eller andet materiale. Det gjaldt fx havneopfyld begrundet i et dokumenteret arealbehov [edeb8c53-23ff-42a2-b471-15f4306a0641#rs5] og bundsikring af en ensilageplads, hvor restprodukterne ellers skulle bortskaffes [1b421ce8-0023-42b5-8d9b-43332b26f790#rs1]. Nævnet har også stadfæstet en kommunal afvisning af nyttiggørelse, hvor ansøger trods anmodning ikke havde dokumenteret, at voldene opfyldte det angivne læ-formål [8afb3d81-b5da-4a4c-98d7-03064f300093#rs1].\n\nVed støj- og sikkerhedsvolde ser nævnet på, om volden samlet set har et afskærmende formål, herunder den kumulative støj fra de anlæg, volden skærmer [5c86bba2-e696-44cc-8679-fa2cb8350a7d#rs12].\n\nUdfaldet afhænger således i høj grad af den konkrete dokumentation, og nævnet udviser tilbageholdenhed over for kommunens faglige vurdering, når den er velunderbygget.",
+   "udvikling": "I 2016 blev kriteriet formuleret forsigtigt: der »kan være tale om« deponering [57da1501-d1bd-4529-8d48-60030b80abcc#rs4]. Fra 2021 omtaler nævnet det udtrykkeligt som fast praksis, at der »reelt er tale om deponering« [15940718-f654-4162-9095-f1129fa068a4#rs1], og det er bekræftet løbende frem til 2026 [666cce8c-b008-4de6-b43f-8f65439c1ade#rs1]. Den skiftende nummerering af definitionen i affaldsbekendtgørelsens § 3 (nr. 40, 35, 34 og 36) afspejler nye bekendtgørelser og er ikke en ændring af praksis.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "15940718-f654-4162-9095-f1129fa068a4#rs1",
+    "666cce8c-b008-4de6-b43f-8f65439c1ade#rs1",
+    "8afb3d81-b5da-4a4c-98d7-03064f300093#rs1",
+    "5c86bba2-e696-44cc-8679-fa2cb8350a7d#rs12"
+   ],
+   "stoettende": [
+    "57da1501-d1bd-4529-8d48-60030b80abcc#rs4",
+    "edeb8c53-23ff-42a2-b471-15f4306a0641#rs5",
+    "1b421ce8-0023-42b5-8d9b-43332b26f790#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-2a9dca003054ab5812f3-1",
+   "periode_fra": "2016-08-29",
+   "periode_til": "2026-04-01",
+   "senest_bekraeftet": "2026-04-01",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Affaldsbegrebet og »bortskaffelse af affald« i miljøvurderingslovens bilag 2, punkt 11, litra b",
+   "gaeldende_praksis": "Om et projekt er omfattet af et bilagspunkt, beror på en konkret vurdering af anlæggets karakter [c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2] [699c9f60-20e8-4658-a1dd-ec1840f0ae18#rs2]. Om noget er affald, afgøres efter indehaverens adfærd, hensigt eller forpligtelse til at skille sig af med det [c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2] [699c9f60-20e8-4658-a1dd-ec1840f0ae18#rs2]. Begrebet »bortskaffelse af affald« i VVM-reglerne er et selvstændigt begreb. I lyset af VVM-direktivets formål forstås det bredt og omfatter både bortskaffelse i streng forstand og nyttiggørelse [c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2] [699c9f60-20e8-4658-a1dd-ec1840f0ae18#rs2].\n\nDerfor er et anlæg omfattet af bilag 2, punkt 11, litra b, når der på anlægget forarbejdes husdyrgødning, som er indsamlet fra rideskoler og stutterier og først udspredes eller anvendes efter kompostering [c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2]. Det samme kan gælde et anlæg til midlertidig oplagring og afdrypning af tang fra strandrensning, som efterfølgende anvendes som gødning [699c9f60-20e8-4658-a1dd-ec1840f0ae18#rs2].\n\nAt materialet ender med at blive nyttiggjort som gødning, udelukker altså ikke, at anlægget er et affaldsanlæg i VVM-forstand. I begge sager blev kommunens afgørelse ophævet og hjemvist. Praksis bygger på to afgørelser med enslydende begrundelse.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2",
+    "699c9f60-20e8-4658-a1dd-ec1840f0ae18#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-2a9dca003054ab5812f3-2",
+   "periode_fra": "2021-06-25",
+   "periode_til": "2022-09-29",
+   "senest_bekraeftet": "2022-09-29",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Klageadgang over kommunale afgørelser om forhold reguleret af affaldsreglerne",
+   "gaeldende_praksis": "Når et forhold reguleres af affaldsreglerne, kan kommunens afgørelse herom ikke indbringes for Miljøklagenævnet. Det gælder også, når kommunen formelt har henvist til miljøbeskyttelseslovens § 42, og klagen afvises [a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2]. Sagen angik bortskaffelse af affald i form af udtjente køretøjer og bildele. Afgørende var forholdets reelle karakter af affaldshåndtering og ikke den hjemmel, kommunen havde angivet. Praksis bygger på en enkelt afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelsen er fra 2008 og truffet af Miljøklagenævnet efter affaldsbekendtgørelsen fra 2006, og den er ikke bekræftet senere.",
+   "ledende": [
+    "a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-2a9dca003054ab5812f3-3",
+   "periode_fra": "2008-04-10",
+   "periode_til": "2008-04-10",
+   "senest_bekraeftet": "2008-04-10",
+   "lovskift_efter": []
+  }
+ ]
+}

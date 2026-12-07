@@ -1,0 +1,116 @@
+{
+ "id": "pl-01fdfc4da30aec3b60b3",
+ "gruppe": {
+  "navn": "bestemmelse:miljøgodkendelsesbekendtgørelsen § 7",
+  "type": "bestemmelse",
+  "key": "miljøgodkendelsesbekendtgørelsen § 7",
+  "klynge": null
+ },
+ "antal_udsagn": 9,
+ "input_ids": [
+  "6a8f882c-b606-4d97-97a0-2415ab41da96#rs2",
+  "066f0de6-69d8-45d7-a950-3421e357589f#rs3",
+  "21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs1",
+  "21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs2",
+  "e9a78b05-af6d-407a-9736-05eecbde86b8#rs1",
+  "e9a78b05-af6d-407a-9736-05eecbde86b8#rs2",
+  "54e682b4-85f5-4669-b541-48309f44f6bc#rs4",
+  "b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs2",
+  "53bed281-f070-4214-afdf-7f20c7b43fc9#rs1"
+ ],
+ "input_hash": "b46e4ba85ee16377",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 5448,
+  "output_tokens": 3979,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Krav til ansøgnings- og vurderingsgrundlaget før meddelelse af miljøgodkendelse\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at ansøgningen skal indeholde de oplysninger, der efter godkendelsesbekendtgørelsens § 7 er nødvendige for at vurdere, om betingelserne i § 13 er opfyldt. Er projektet kun beskrevet i skitseform, så de miljømæssige forhold ikke kan bedømmes, ophæves godkendelsen [e9a78b05-af6d-407a-9736-05eecbde86b8#rs2]. Godkendelse må ikke meddeles, før det er godtgjort, at betingelserne i § 13 er opfyldt. Det gælder også effekten af den påtænkte rensning: henvisning til uspecificerede filtre på andre anlæg var ikke tilstrækkelig dokumentation for, at et biofilter med diskontinuert tilførsel kunne overholde lugtgrænseværdien [e9a78b05-af6d-407a-9736-05eecbde86b8#rs1]. Myndigheden skal foretage en tilbundsgående, konkret vurdering af lugt- og støjpåvirkningen. Den kan ikke erstattes af grænseværdivilkår eller af, at afkasthøjder først fastlægges ved målinger efter ibrugtagning, og vurderingen skal omfatte de konkrete forureningsbegrænsende tiltag af hensyn til BAT-bedømmelsen [53bed281-f070-4214-afdf-7f20c7b43fc9#rs1]. En ny virksomhed skal allerede fra idriftsættelsen kunne overholde vilkårene. Et vilkår om, at støjgrænser først skal overholdes 6 måneder efter godkendelsen, er derfor i strid med § 13, stk. 1, nr. 1 og 2. Myndigheden bør i så fald overveje at kræve en støjberegning efter § 7, stk. 8, selv om bilag 4 eller 5 ikke kræver det for virksomhedstypen [54e682b4-85f5-4669-b541-48309f44f6bc#rs4]. Ved udvidelse af køretiden på en motorsportsbane skal der ligeledes foreligge materiale om ændringerne og deres følgevirkninger, især støj, som grundlag for konkrete støjgrænser [6a8f882c-b606-4d97-97a0-2415ab41da96#rs2]. Udfaldet afhænger af, hvor mangelfuldt grundlaget er, og af afgørelsens karakter. Ved væsentlige mangler – fx uafklaret anlægstype, manglende emissionsdata, ubeskrevne støjkilder eller manglende sikring mod udslip – er godkendelsen ophævet [e9a78b05-af6d-407a-9736-05eecbde86b8#rs1] [e9a78b05-af6d-407a-9736-05eecbde86b8#rs2] [53bed281-f070-4214-afdf-7f20c7b43fc9#rs1]. Manglende støjdokumentation førte derimod ikke til ophævelse af et midlertidigt tillæg af kort varighed [6a8f882c-b606-4d97-97a0-2415ab41da96#rs2]. Var forudsætningerne for overholdelse opfyldt på afgørelsestidspunktet, blev afgørelsen stadfæstet med ændring [54e682b4-85f5-4669-b541-48309f44f6bc#rs4].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2010-2013, og den nyeste bekræftelse er fra 2013.\",\"ledende\":[\"e9a78b05-af6d-407a-9736-05eecbde86b8#rs2\",\"53bed281-f070-4214-afdf-7f20c7b43fc9#rs1\"],\"stoettende\":[\"e9a78b05-af6d-407a-9736-05eecbde86b8#rs1\",\"54e682b4-85f5-4669-b541-48309f44f6bc#rs4\",\"6a8f882c-b606-4d97-97a0-2415ab41da96#rs2\"],\"afvigende\":[]},{\"titel\":\"Støjdokumentation efter § 7, stk. 3 — beregningsmetode og brug af data fra tilsvarende anlæg\",\"gaeldende_praksis\":\"Nævnet har accepteret, at støjdokumentationen kan bygge på virksomhedens eksisterende støjforhold og målinger fra et tilsvarende anlæg andetsteds, når data fra det konkrete anlæg mangler, forudsat at dokumentationen sandsynliggør, at støjgrænserne overholdes. I den konkrete sag lagde nævnet vægt på, at publikumsstøj var medregnet, at anlægget var støjdæmpende indrettet (langsomtgående træktov og magnetiske bremser), og at der var stillet vilkår om kildestyrkemåling efter sæsonstart [066f0de6-69d8-45d7-a950-3421e357589f#rs3]. For skydebaner skal vilkår om skydetider fastsættes på grundlag af banens konkrete støjbelastning. Støjbelastningen bestemmes som altovervejende hovedregel efter beregningsmetoden i Miljøstyrelsens vejledning nr. 2/1995, og en beregning efter denne metode, hvor eksisterende og planlagt afskærmning indgik, blev lagt til grund [21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs2]. Det sidstnævnte udsagn bygger på et citat, der ikke kunne verificeres, og bør tillægges mindre vægt. Praksis er sparsom og knytter sig til konkrete anlægstyper.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på to afgørelser fra 2010.\",\"ledende\":[\"066f0de6-69d8-45d7-a950-3421e357589f#rs3\"],\"stoettende\":[\"21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs2\"],\"afvigende\":[]},{\"titel\":\"Overgangsregel for standardvilkår (bekendtgørelse nr. 1097/2009)\",\"gaeldende_praksis\":\"Er ansøgningen om miljøgodkendelse indsendt før den 1. december 2009, og har myndigheden truffet afgørelse før den 1. februar 2010, behandles sagen ikke efter bekendtgørelse nr. 1097 af 25. november 2009. Der skal derfor ikke indsættes standardvilkår i godkendelsen [21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs1]. Afgørende var tidspunktet for ansøgningen og for kommunens afgørelse. Linjen hviler på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Der er tale om en enkelt afgørelse fra 2010 om en overgangsregel, der kun har betydning for sager fra 2009-2010.\",\"ledende\":[\"21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Godkendelseskompetence for anlæg på (s)-mærkede listevirksomheder\",\"gaeldende_praksis\":\"Etableres et godkendelsespligtigt anlæg på en virksomhed, der er (s)-mærket på godkendelsesbekendtgørelsens liste, er Miljøstyrelsen godkendelsesmyndighed også for dette anlæg og skal tage stilling til det rette listepunkt. Det er derimod kommunen, der efter affaldsreglerne afgør, om jorden er farligt affald. Godkendelsen blev ophævet [b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs2]. Linjen hviler på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen hviler på en enkelt afgørelse fra 2012.\",\"ledende\":[\"b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Krav til ansøgnings- og vurderingsgrundlaget før meddelelse af miljøgodkendelse",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at ansøgningen skal indeholde de oplysninger, der efter godkendelsesbekendtgørelsens § 7 er nødvendige for at vurdere, om betingelserne i § 13 er opfyldt. Er projektet kun beskrevet i skitseform, så de miljømæssige forhold ikke kan bedømmes, ophæves godkendelsen [e9a78b05-af6d-407a-9736-05eecbde86b8#rs2]. Godkendelse må ikke meddeles, før det er godtgjort, at betingelserne i § 13 er opfyldt. Det gælder også effekten af den påtænkte rensning: henvisning til uspecificerede filtre på andre anlæg var ikke tilstrækkelig dokumentation for, at et biofilter med diskontinuert tilførsel kunne overholde lugtgrænseværdien [e9a78b05-af6d-407a-9736-05eecbde86b8#rs1]. Myndigheden skal foretage en tilbundsgående, konkret vurdering af lugt- og støjpåvirkningen. Den kan ikke erstattes af grænseværdivilkår eller af, at afkasthøjder først fastlægges ved målinger efter ibrugtagning, og vurderingen skal omfatte de konkrete forureningsbegrænsende tiltag af hensyn til BAT-bedømmelsen [53bed281-f070-4214-afdf-7f20c7b43fc9#rs1]. En ny virksomhed skal allerede fra idriftsættelsen kunne overholde vilkårene. Et vilkår om, at støjgrænser først skal overholdes 6 måneder efter godkendelsen, er derfor i strid med § 13, stk. 1, nr. 1 og 2. Myndigheden bør i så fald overveje at kræve en støjberegning efter § 7, stk. 8, selv om bilag 4 eller 5 ikke kræver det for virksomhedstypen [54e682b4-85f5-4669-b541-48309f44f6bc#rs4]. Ved udvidelse af køretiden på en motorsportsbane skal der ligeledes foreligge materiale om ændringerne og deres følgevirkninger, især støj, som grundlag for konkrete støjgrænser [6a8f882c-b606-4d97-97a0-2415ab41da96#rs2]. Udfaldet afhænger af, hvor mangelfuldt grundlaget er, og af afgørelsens karakter. Ved væsentlige mangler – fx uafklaret anlægstype, manglende emissionsdata, ubeskrevne støjkilder eller manglende sikring mod udslip – er godkendelsen ophævet [e9a78b05-af6d-407a-9736-05eecbde86b8#rs1] [e9a78b05-af6d-407a-9736-05eecbde86b8#rs2] [53bed281-f070-4214-afdf-7f20c7b43fc9#rs1]. Manglende støjdokumentation førte derimod ikke til ophævelse af et midlertidigt tillæg af kort varighed [6a8f882c-b606-4d97-97a0-2415ab41da96#rs2]. Var forudsætningerne for overholdelse opfyldt på afgørelsestidspunktet, blev afgørelsen stadfæstet med ændring [54e682b4-85f5-4669-b541-48309f44f6bc#rs4].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2010-2013, og den nyeste bekræftelse er fra 2013.",
+   "ledende": [
+    "e9a78b05-af6d-407a-9736-05eecbde86b8#rs2",
+    "53bed281-f070-4214-afdf-7f20c7b43fc9#rs1"
+   ],
+   "stoettende": [
+    "e9a78b05-af6d-407a-9736-05eecbde86b8#rs1",
+    "54e682b4-85f5-4669-b541-48309f44f6bc#rs4",
+    "6a8f882c-b606-4d97-97a0-2415ab41da96#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-01fdfc4da30aec3b60b3-1",
+   "periode_fra": "2010-06-19",
+   "periode_til": "2013-05-23",
+   "senest_bekraeftet": "2013-05-23",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Støjdokumentation efter § 7, stk. 3 — beregningsmetode og brug af data fra tilsvarende anlæg",
+   "gaeldende_praksis": "Nævnet har accepteret, at støjdokumentationen kan bygge på virksomhedens eksisterende støjforhold og målinger fra et tilsvarende anlæg andetsteds, når data fra det konkrete anlæg mangler, forudsat at dokumentationen sandsynliggør, at støjgrænserne overholdes. I den konkrete sag lagde nævnet vægt på, at publikumsstøj var medregnet, at anlægget var støjdæmpende indrettet (langsomtgående træktov og magnetiske bremser), og at der var stillet vilkår om kildestyrkemåling efter sæsonstart [066f0de6-69d8-45d7-a950-3421e357589f#rs3]. For skydebaner skal vilkår om skydetider fastsættes på grundlag af banens konkrete støjbelastning. Støjbelastningen bestemmes som altovervejende hovedregel efter beregningsmetoden i Miljøstyrelsens vejledning nr. 2/1995, og en beregning efter denne metode, hvor eksisterende og planlagt afskærmning indgik, blev lagt til grund [21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs2]. Det sidstnævnte udsagn bygger på et citat, der ikke kunne verificeres, og bør tillægges mindre vægt. Praksis er sparsom og knytter sig til konkrete anlægstyper.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Linjen bygger alene på to afgørelser fra 2010.",
+   "ledende": [
+    "066f0de6-69d8-45d7-a950-3421e357589f#rs3"
+   ],
+   "stoettende": [
+    "21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-01fdfc4da30aec3b60b3-2",
+   "periode_fra": "2010-08-17",
+   "periode_til": "2010-08-17",
+   "senest_bekraeftet": "2010-08-17",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Overgangsregel for standardvilkår (bekendtgørelse nr. 1097/2009)",
+   "gaeldende_praksis": "Er ansøgningen om miljøgodkendelse indsendt før den 1. december 2009, og har myndigheden truffet afgørelse før den 1. februar 2010, behandles sagen ikke efter bekendtgørelse nr. 1097 af 25. november 2009. Der skal derfor ikke indsættes standardvilkår i godkendelsen [21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs1]. Afgørende var tidspunktet for ansøgningen og for kommunens afgørelse. Linjen hviler på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Der er tale om en enkelt afgørelse fra 2010 om en overgangsregel, der kun har betydning for sager fra 2009-2010.",
+   "ledende": [
+    "21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-01fdfc4da30aec3b60b3-3",
+   "periode_fra": "2010-08-17",
+   "periode_til": "2010-08-17",
+   "senest_bekraeftet": "2010-08-17",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Godkendelseskompetence for anlæg på (s)-mærkede listevirksomheder",
+   "gaeldende_praksis": "Etableres et godkendelsespligtigt anlæg på en virksomhed, der er (s)-mærket på godkendelsesbekendtgørelsens liste, er Miljøstyrelsen godkendelsesmyndighed også for dette anlæg og skal tage stilling til det rette listepunkt. Det er derimod kommunen, der efter affaldsreglerne afgør, om jorden er farligt affald. Godkendelsen blev ophævet [b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs2]. Linjen hviler på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Linjen hviler på en enkelt afgørelse fra 2012.",
+   "ledende": [
+    "b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-01fdfc4da30aec3b60b3-4",
+   "periode_fra": "2012-10-19",
+   "periode_til": "2012-10-19",
+   "senest_bekraeftet": "2012-10-19",
+   "lovskift_efter": []
+  }
+ ]
+}

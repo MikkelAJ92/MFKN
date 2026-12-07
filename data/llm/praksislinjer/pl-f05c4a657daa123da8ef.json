@@ -1,0 +1,77 @@
+{
+ "id": "pl-f05c4a657daa123da8ef",
+ "gruppe": {
+  "navn": "bestemmelse:vindmøllebekendtgørelsen § 2",
+  "type": "bestemmelse",
+  "key": "vindmøllebekendtgørelsen § 2",
+  "klynge": null
+ },
+ "antal_udsagn": 7,
+ "input_ids": [
+  "c1eaaf5d-0512-48c4-8bf0-c4c4f7b9a92d#rs3",
+  "94864768-99b8-4f8a-b145-1d1843825a6a#rs5",
+  "72f06322-49cf-401f-994d-0893d7889ef3#rs3",
+  "83056cbf-7109-4d47-aeb5-f97f91bd1050#rs1",
+  "d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs1",
+  "2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10",
+  "3d8c0396-122a-4721-9703-8f08a23586af#rs3"
+ ],
+ "input_hash": "ec5f9220841e5c7b",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 3324,
+  "output_tokens": 2856,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Nævnets kompetence til at prøve kommunens klassifikation af områder som støjfølsom arealanvendelse/nabobeboelse efter vindmøllebekendtgørelsen\",\"gaeldende_praksis\":\"Nævnet lægger fast til grund, at kommunalbestyrelsens afgørelser efter vindmøllebekendtgørelsen som udgangspunkt ikke kan påklages. Kommunen er derfor beføjet til endeligt at afgøre, hvordan et område klassificeres i forhold til bekendtgørelsens støjkrav, herunder definitionerne af \\\"nabobeboelse\\\" og \\\"støjfølsom arealanvendelse\\\" i § 2 [94864768-99b8-4f8a-b145-1d1843825a6a#rs5] [83056cbf-7109-4d47-aeb5-f97f91bd1050#rs1] [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs1] [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10] [3d8c0396-122a-4721-9703-8f08a23586af#rs3]. Nævnet kan derfor ikke påse, om et område burde være omfattet af kravene til støjfølsom arealanvendelse, og afviser at realitetsbehandle spørgsmålet, når det rejses i klager over VVM-afgørelser, kommuneplantillæg/plangrundlag eller § 25-tilladelser [94864768-99b8-4f8a-b145-1d1843825a6a#rs5] [83056cbf-7109-4d47-aeb5-f97f91bd1050#rs1] [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs1] [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10] [3d8c0396-122a-4721-9703-8f08a23586af#rs3]. Dette gælder, uanset om klagen angår en landsby, naboejendomme eller udlejede/flexboliger [94864768-99b8-4f8a-b145-1d1843825a6a#rs5] [83056cbf-7109-4d47-aeb5-f97f91bd1050#rs1] [3d8c0396-122a-4721-9703-8f08a23586af#rs3]. Afgørende for udfaldet er, om sagen falder ind under undtagelserne: påbud om støjmåling (i den nyeste afgørelse angivet som afgørelser efter § 12, stk. 1 og 2) og afgørelser om kommunalt ejede eller drevne møller [83056cbf-7109-4d47-aeb5-f97f91bd1050#rs1] [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10]. Når møllerne er kommunalt ejede, kan nævnet efterprøve kategoriseringen, og nævnet har i en sådan sag lagt til grund, at støjgrænserne for støjfølsom arealanvendelse kan gælde for en landsby, selv om den ikke er udlagt til støjfølsom anvendelse i kommuneplanen, idet den faktiske anvendelse til boligformål kan være bestemmende [72f06322-49cf-401f-994d-0893d7889ef3#rs3]. Praksis om den materielle bedømmelse i undtagelsestilfældene er sparsom og bygger på én afgørelse.\",\"udvikling\":\"Afvisningslinjen er fulgt konsekvent fra 2014 til 2021 [94864768-99b8-4f8a-b145-1d1843825a6a#rs5] [3d8c0396-122a-4721-9703-8f08a23586af#rs3]. At undtagelsen for støjmålingspåbud i 2020 henvises til § 12, stk. 1 og 2 [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10], synes at afspejle en ændret paragrafnummerering og ikke en ændring af nævnets praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"83056cbf-7109-4d47-aeb5-f97f91bd1050#rs1\",\"2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10\",\"72f06322-49cf-401f-994d-0893d7889ef3#rs3\"],\"stoettende\":[\"94864768-99b8-4f8a-b145-1d1843825a6a#rs5\",\"d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs1\",\"3d8c0396-122a-4721-9703-8f08a23586af#rs3\"],\"afvigende\":[]},{\"titel\":\"Grundlag for påbud om støjmåling ved tilsynets iagttagelse af mekaniske lyde – vedligeholdelsespligten i § 2\",\"gaeldende_praksis\":\"Nævnet har fastslået, at den tilsynsførendes egen oplevelse af mekaniske lyde fra en vindmølle ikke i sig selv er et tilstrækkeligt grundlag for at påbyde støjmåling, og påbuddet blev ophævet [c1eaaf5d-0512-48c4-8bf0-c4c4f7b9a92d#rs3]. Da mølleejeren efter § 2 skal vedligeholde møllen, kan kommunen i stedet på baggrund af en konkret observation påbyde nødvendige vedligeholdelsesarbejder [c1eaaf5d-0512-48c4-8bf0-c4c4f7b9a92d#rs3]. Praksis bygger på én afgørelse og afhænger af, hvad der konkret er observeret.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på en afgørelse fra 2013 truffet efter bekendtgørelse nr. 1518 af 14. december 2006, og senere afgørelser henviser til en ændret paragrafnummerering for støjmålingspåbud.\",\"ledende\":[\"c1eaaf5d-0512-48c4-8bf0-c4c4f7b9a92d#rs3\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Nævnets kompetence til at prøve kommunens klassifikation af områder som støjfølsom arealanvendelse/nabobeboelse efter vindmøllebekendtgørelsen",
+   "gaeldende_praksis": "Nævnet lægger fast til grund, at kommunalbestyrelsens afgørelser efter vindmøllebekendtgørelsen som udgangspunkt ikke kan påklages. Kommunen er derfor beføjet til endeligt at afgøre, hvordan et område klassificeres i forhold til bekendtgørelsens støjkrav, herunder definitionerne af \"nabobeboelse\" og \"støjfølsom arealanvendelse\" i § 2 [94864768-99b8-4f8a-b145-1d1843825a6a#rs5] [83056cbf-7109-4d47-aeb5-f97f91bd1050#rs1] [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs1] [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10] [3d8c0396-122a-4721-9703-8f08a23586af#rs3]. Nævnet kan derfor ikke påse, om et område burde være omfattet af kravene til støjfølsom arealanvendelse, og afviser at realitetsbehandle spørgsmålet, når det rejses i klager over VVM-afgørelser, kommuneplantillæg/plangrundlag eller § 25-tilladelser [94864768-99b8-4f8a-b145-1d1843825a6a#rs5] [83056cbf-7109-4d47-aeb5-f97f91bd1050#rs1] [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs1] [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10] [3d8c0396-122a-4721-9703-8f08a23586af#rs3]. Dette gælder, uanset om klagen angår en landsby, naboejendomme eller udlejede/flexboliger [94864768-99b8-4f8a-b145-1d1843825a6a#rs5] [83056cbf-7109-4d47-aeb5-f97f91bd1050#rs1] [3d8c0396-122a-4721-9703-8f08a23586af#rs3]. Afgørende for udfaldet er, om sagen falder ind under undtagelserne: påbud om støjmåling (i den nyeste afgørelse angivet som afgørelser efter § 12, stk. 1 og 2) og afgørelser om kommunalt ejede eller drevne møller [83056cbf-7109-4d47-aeb5-f97f91bd1050#rs1] [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10]. Når møllerne er kommunalt ejede, kan nævnet efterprøve kategoriseringen, og nævnet har i en sådan sag lagt til grund, at støjgrænserne for støjfølsom arealanvendelse kan gælde for en landsby, selv om den ikke er udlagt til støjfølsom anvendelse i kommuneplanen, idet den faktiske anvendelse til boligformål kan være bestemmende [72f06322-49cf-401f-994d-0893d7889ef3#rs3]. Praksis om den materielle bedømmelse i undtagelsestilfældene er sparsom og bygger på én afgørelse.",
+   "udvikling": "Afvisningslinjen er fulgt konsekvent fra 2014 til 2021 [94864768-99b8-4f8a-b145-1d1843825a6a#rs5] [3d8c0396-122a-4721-9703-8f08a23586af#rs3]. At undtagelsen for støjmålingspåbud i 2020 henvises til § 12, stk. 1 og 2 [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10], synes at afspejle en ændret paragrafnummerering og ikke en ændring af nævnets praksis.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "83056cbf-7109-4d47-aeb5-f97f91bd1050#rs1",
+    "2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10",
+    "72f06322-49cf-401f-994d-0893d7889ef3#rs3"
+   ],
+   "stoettende": [
+    "94864768-99b8-4f8a-b145-1d1843825a6a#rs5",
+    "d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs1",
+    "3d8c0396-122a-4721-9703-8f08a23586af#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-f05c4a657daa123da8ef-1",
+   "periode_fra": "2014-03-07",
+   "periode_til": "2021-07-07",
+   "senest_bekraeftet": "2021-07-07",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Grundlag for påbud om støjmåling ved tilsynets iagttagelse af mekaniske lyde – vedligeholdelsespligten i § 2",
+   "gaeldende_praksis": "Nævnet har fastslået, at den tilsynsførendes egen oplevelse af mekaniske lyde fra en vindmølle ikke i sig selv er et tilstrækkeligt grundlag for at påbyde støjmåling, og påbuddet blev ophævet [c1eaaf5d-0512-48c4-8bf0-c4c4f7b9a92d#rs3]. Da mølleejeren efter § 2 skal vedligeholde møllen, kan kommunen i stedet på baggrund af en konkret observation påbyde nødvendige vedligeholdelsesarbejder [c1eaaf5d-0512-48c4-8bf0-c4c4f7b9a92d#rs3]. Praksis bygger på én afgørelse og afhænger af, hvad der konkret er observeret.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Linjen bygger alene på en afgørelse fra 2013 truffet efter bekendtgørelse nr. 1518 af 14. december 2006, og senere afgørelser henviser til en ændret paragrafnummerering for støjmålingspåbud.",
+   "ledende": [
+    "c1eaaf5d-0512-48c4-8bf0-c4c4f7b9a92d#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-f05c4a657daa123da8ef-2",
+   "periode_fra": "2013-06-03",
+   "periode_til": "2013-06-03",
+   "senest_bekraeftet": "2013-06-03",
+   "lovskift_efter": []
+  }
+ ]
+}

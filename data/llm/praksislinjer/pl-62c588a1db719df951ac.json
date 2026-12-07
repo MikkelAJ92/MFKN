@@ -1,0 +1,113 @@
+{
+ "id": "pl-62c588a1db719df951ac",
+ "gruppe": {
+  "navn": "bestemmelse:miljøgodkendelsesbekendtgørelsen § 20",
+  "type": "bestemmelse",
+  "key": "miljøgodkendelsesbekendtgørelsen § 20",
+  "klynge": null
+ },
+ "antal_udsagn": 15,
+ "input_ids": [
+  "81371627-d00a-42d4-97cf-4402e2aa6155#rs5",
+  "39852bfc-069f-4f68-959f-1491fb0a1957#rs3",
+  "39852bfc-069f-4f68-959f-1491fb0a1957#rs4",
+  "edeb8c53-23ff-42a2-b471-15f4306a0641#rs8",
+  "f18c2f30-74b5-424f-830d-9bbdd2fece99#rs2",
+  "1b421ce8-0023-42b5-8d9b-43332b26f790#rs2",
+  "978bfe98-0b61-4a30-9522-f6db31005847#rs1",
+  "fe13231d-410a-4d58-8005-0e4aec762477#rs3",
+  "dd81cff6-2460-486c-a229-4f677ff78894#rs2",
+  "f4a50f20-dfa4-4603-90b9-51e46db0274f#rs2",
+  "3b04e6e4-5739-4007-a105-4927fa5613d0#rs3",
+  "2efd8b60-1dd1-437e-9618-462b27520efe#rs6",
+  "bec9f7d7-ea26-4a3e-8678-1f9830c1f715#rs3",
+  "5629fb6b-9df3-460e-9116-37e9134d8578#rs3",
+  "5629fb6b-9df3-460e-9116-37e9134d8578#rs4"
+ ],
+ "input_hash": "a7a5f0bff2bd15ec",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 8780,
+  "output_tokens": 5200,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Krav til myndighedens selvstændige vurdering og begrundelse i miljøgodkendelsen\",\"gaeldende_praksis\":\"Efter nævnets praksis skal godkendelsen indeholde myndighedens egen vurdering, vilkår og begrundelse. Kravet er opfyldt, når afgørelsen redegør for kommunens nærmere vurdering og begrundelse for alle dele af godkendelsen, også når den bygger på ansøgers oplysninger [81371627-d00a-42d4-97cf-4402e2aa6155#rs5]. Ved tillæg for nye eller større anlægsdele, der øger produktionen, skal myndigheden samlet vurdere, om der er behov for ændrede eller supplerende vilkår. Den skal også redegøre for, om produktionsforøgelsen udløser en vurdering efter risikobekendtgørelsen. Mangler det, er godkendelsen meddelt på et utilstrækkeligt grundlag og hjemvises [39852bfc-069f-4f68-959f-1491fb0a1957#rs3]. Det samme gælder behovet for supplerende vilkår til beskyttelse af jord og grundvand ved nye oplagsanlæg. Her lagde nævnet vægt på beliggenheden i OSD og nitratfølsomt indsatsområde [39852bfc-069f-4f68-959f-1491fb0a1957#rs4]. En afgørelse om ændring af en listevirksomhed skal indeholde en vurdering af BAT og af, om virksomheden kan drives uden forurening, der er uforenelig med omgivelsernes sårbarhed. Et afslag, der alene bygger på biproduktforordningen, opfylder ikke kravet og hjemvises [f18c2f30-74b5-424f-830d-9bbdd2fece99#rs2]. Begrundelseskravet gælder også de enkelte vilkår. Et ubegrundet måleinterval på hvert 5. år, der fraviger BAT-konklusionens minimumsinterval på en gang årligt, blev ændret til årlig måling [3b04e6e4-5739-4007-a105-4927fa5613d0#rs3]. Afgørende er, om afgørelsen faktisk indeholder en vurdering af de relevante forhold, dvs. nye anlægsdele, produktionsforøgelse, BAT, sårbare områder og afvigelser fra BAT-konklusioner. Retsfølgen ved manglende vurdering er typisk hjemvisning, mens nævnet ved enkeltvilkår selv har ændret vilkåret.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"39852bfc-069f-4f68-959f-1491fb0a1957#rs3\",\"81371627-d00a-42d4-97cf-4402e2aa6155#rs5\",\"f18c2f30-74b5-424f-830d-9bbdd2fece99#rs2\"],\"stoettende\":[\"39852bfc-069f-4f68-959f-1491fb0a1957#rs4\",\"3b04e6e4-5739-4007-a105-4927fa5613d0#rs3\"],\"afvigende\":[]},{\"titel\":\"Støj, lugt og trafik — sandsynliggørelse af overholdelse og nødvendige vilkår\",\"gaeldende_praksis\":\"Myndigheden skal sikre et retvisende grundlag for vurderingen af støj. Støj fra intern kørsel, udendørs aktiviteter og virksomhedens egne adgangsveje skal medregnes i den samlede støjpåvirkning. Sandsynliggør afgørelsen ikke, at støjgrænserne kan overholdes, lider den af en væsentlig retlig mangel og hjemvises. Det skete i en sag, hvor kun kørsel til og fra pladsen var vurderet, og hvor der var ca. 10 m fra adgangsvejen til en bolig [2efd8b60-1dd1-437e-9618-462b27520efe#rs6]. Støj fra trafik på offentlig vej, som virksomheden ikke har råderet over, skal ikke indgå. Nævnet tilsidesætter ikke vurderingen, når nye støjberegninger omfatter de nye støjkilder og den interne kørsel og sandsynliggør overholdelse [5629fb6b-9df3-460e-9116-37e9134d8578#rs4]. Trafik i nærområdet kan efter § 18, stk. 2, begrunde afslag ved væsentligt øgede gener, men da politiet regulerer færdsel på offentlig vej, kan der kun fastsættes vilkår om adgangsveje eller tidspunkter for til- og frakørsel. En stigning på 90 til- og frakørsler, der var lille i forhold til den samlede trafik og fordelt over døgnet, var ikke væsentlig [dd81cff6-2460-486c-a229-4f677ff78894#rs2]. Regulerer standardvilkår ikke støj, skal godkendelsen suppleres med nødvendige vilkår. Nævnet har selv fastsat et vilkår om maksimalt støjbidrag ved nærmeste bolig ud fra den støjbelastning, som afgørelsen og beregningerne forudsatte [fe13231d-410a-4d58-8005-0e4aec762477#rs3]. For lugt tager vurderingen udgangspunkt i Miljøstyrelsens lugtvejledning. En OML-beregning bygget på konkrete emissionsmålinger og månedlige 99 %-fraktiler tilsidesættes ikke, når usikkerhed om lugtreducerende tiltag er imødegået ved vilkår om evaluering og effektkrav [5629fb6b-9df3-460e-9116-37e9134d8578#rs3]. Udfaldet afhænger af, om beregningsgrundlaget dækker alle virksomhedens egne kilder, og om usikkerheder er håndteret ved vilkår. Praksis stammer udelukkende fra 2026.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"2efd8b60-1dd1-437e-9618-462b27520efe#rs6\",\"5629fb6b-9df3-460e-9116-37e9134d8578#rs4\",\"fe13231d-410a-4d58-8005-0e4aec762477#rs3\"],\"stoettende\":[\"5629fb6b-9df3-460e-9116-37e9134d8578#rs3\",\"dd81cff6-2460-486c-a229-4f677ff78894#rs2\"],\"afvigende\":[]},{\"titel\":\"Tilstrækkelige vilkår til beskyttelse af jord og grundvand ved nyttiggørelse og opfyld med jord og restprodukter\",\"gaeldende_praksis\":\"Vilkårene skal efter proportionalitetsprincippet være nødvendige, tilstrækkelige og egnede. Myndigheden skal efter officialprincippet sikre, at sagen er tilstrækkeligt belyst [bec9f7d7-ea26-4a3e-8678-1f9830c1f715#rs3]. Nævnet vurderer de fastsatte vilkårs indhold sammenholdt med projektets omfang og varighed. Vilkår om egenkontrol, analyser, anmeldelse, kvalitetskriterier og afvisning af uegnede jordpartier var tilstrækkelige ved et meget begrænset projekt af få ugers varighed. Beredskabsplan eller løbende registreringer var ikke nødvendige [f4a50f20-dfa4-4603-90b9-51e46db0274f#rs2]. Kontrol med mængden af restprodukter er tilstrækkeligt sikret ved maksimale mængder, krav om kommunens forudgående accept af partierne og dokumentation efter udførelsen. Nævnet lagde vægt på tilsynsmyndighedens pligt til at sikre overholdelse [1b421ce8-0023-42b5-8d9b-43332b26f790#rs2]. Ved opfyld med forurenet materiale i havneareal tilsidesatte nævnet ikke vurderingen af, at recipienten ikke forringes. Det skyldtes fysiske barrierer, beregnet udvaskning under kvalitetskravene selv uden at medregne barriererne, og vilkår om løbende tilsyn med barrierernes tilstand [edeb8c53-23ff-42a2-b471-15f4306a0641#rs8]. Ved bedømmelsen kan nævnet inddrage vilkår i en tidligere godkendelse, som fortsat skal overholdes, og klare forudsætninger for godkendelserne [978bfe98-0b61-4a30-9522-f6db31005847#rs1]. Omvendt lider godkendelsen af en væsentlig retlig mangel og hjemvises, når der mangler grænseværdier for relevante stoffer, fx PFAS, pesticider og phthalater, eller oplysninger om geologi og grundvand. Et generelt forbud mod stoffer, der ikke analyseres for, er ikke et egnet og administrerbart vilkår [bec9f7d7-ea26-4a3e-8678-1f9830c1f715#rs3]. Myndigheden skal også vurdere behovet for supplerende vilkår ved nye oplagsanlæg i områder med særlige drikkevandsinteresser [39852bfc-069f-4f68-959f-1491fb0a1957#rs4]. Udfaldet afhænger konkret af forureningsrisiko, projektets omfang, de relevante stoffer, områdets sårbarhed og om vilkårene er kontrollerbare.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"bec9f7d7-ea26-4a3e-8678-1f9830c1f715#rs3\",\"f4a50f20-dfa4-4603-90b9-51e46db0274f#rs2\",\"edeb8c53-23ff-42a2-b471-15f4306a0641#rs8\"],\"stoettende\":[\"1b421ce8-0023-42b5-8d9b-43332b26f790#rs2\",\"978bfe98-0b61-4a30-9522-f6db31005847#rs1\",\"39852bfc-069f-4f68-959f-1491fb0a1957#rs4\"],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Krav til myndighedens selvstændige vurdering og begrundelse i miljøgodkendelsen",
+   "gaeldende_praksis": "Efter nævnets praksis skal godkendelsen indeholde myndighedens egen vurdering, vilkår og begrundelse. Kravet er opfyldt, når afgørelsen redegør for kommunens nærmere vurdering og begrundelse for alle dele af godkendelsen, også når den bygger på ansøgers oplysninger [81371627-d00a-42d4-97cf-4402e2aa6155#rs5]. Ved tillæg for nye eller større anlægsdele, der øger produktionen, skal myndigheden samlet vurdere, om der er behov for ændrede eller supplerende vilkår. Den skal også redegøre for, om produktionsforøgelsen udløser en vurdering efter risikobekendtgørelsen. Mangler det, er godkendelsen meddelt på et utilstrækkeligt grundlag og hjemvises [39852bfc-069f-4f68-959f-1491fb0a1957#rs3]. Det samme gælder behovet for supplerende vilkår til beskyttelse af jord og grundvand ved nye oplagsanlæg. Her lagde nævnet vægt på beliggenheden i OSD og nitratfølsomt indsatsområde [39852bfc-069f-4f68-959f-1491fb0a1957#rs4]. En afgørelse om ændring af en listevirksomhed skal indeholde en vurdering af BAT og af, om virksomheden kan drives uden forurening, der er uforenelig med omgivelsernes sårbarhed. Et afslag, der alene bygger på biproduktforordningen, opfylder ikke kravet og hjemvises [f18c2f30-74b5-424f-830d-9bbdd2fece99#rs2]. Begrundelseskravet gælder også de enkelte vilkår. Et ubegrundet måleinterval på hvert 5. år, der fraviger BAT-konklusionens minimumsinterval på en gang årligt, blev ændret til årlig måling [3b04e6e4-5739-4007-a105-4927fa5613d0#rs3]. Afgørende er, om afgørelsen faktisk indeholder en vurdering af de relevante forhold, dvs. nye anlægsdele, produktionsforøgelse, BAT, sårbare områder og afvigelser fra BAT-konklusioner. Retsfølgen ved manglende vurdering er typisk hjemvisning, mens nævnet ved enkeltvilkår selv har ændret vilkåret.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "39852bfc-069f-4f68-959f-1491fb0a1957#rs3",
+    "81371627-d00a-42d4-97cf-4402e2aa6155#rs5",
+    "f18c2f30-74b5-424f-830d-9bbdd2fece99#rs2"
+   ],
+   "stoettende": [
+    "39852bfc-069f-4f68-959f-1491fb0a1957#rs4",
+    "3b04e6e4-5739-4007-a105-4927fa5613d0#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-62c588a1db719df951ac-1",
+   "periode_fra": "2015-11-16",
+   "periode_til": "2026-08-28",
+   "senest_bekraeftet": "2026-08-28",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Støj, lugt og trafik — sandsynliggørelse af overholdelse og nødvendige vilkår",
+   "gaeldende_praksis": "Myndigheden skal sikre et retvisende grundlag for vurderingen af støj. Støj fra intern kørsel, udendørs aktiviteter og virksomhedens egne adgangsveje skal medregnes i den samlede støjpåvirkning. Sandsynliggør afgørelsen ikke, at støjgrænserne kan overholdes, lider den af en væsentlig retlig mangel og hjemvises. Det skete i en sag, hvor kun kørsel til og fra pladsen var vurderet, og hvor der var ca. 10 m fra adgangsvejen til en bolig [2efd8b60-1dd1-437e-9618-462b27520efe#rs6]. Støj fra trafik på offentlig vej, som virksomheden ikke har råderet over, skal ikke indgå. Nævnet tilsidesætter ikke vurderingen, når nye støjberegninger omfatter de nye støjkilder og den interne kørsel og sandsynliggør overholdelse [5629fb6b-9df3-460e-9116-37e9134d8578#rs4]. Trafik i nærområdet kan efter § 18, stk. 2, begrunde afslag ved væsentligt øgede gener, men da politiet regulerer færdsel på offentlig vej, kan der kun fastsættes vilkår om adgangsveje eller tidspunkter for til- og frakørsel. En stigning på 90 til- og frakørsler, der var lille i forhold til den samlede trafik og fordelt over døgnet, var ikke væsentlig [dd81cff6-2460-486c-a229-4f677ff78894#rs2]. Regulerer standardvilkår ikke støj, skal godkendelsen suppleres med nødvendige vilkår. Nævnet har selv fastsat et vilkår om maksimalt støjbidrag ved nærmeste bolig ud fra den støjbelastning, som afgørelsen og beregningerne forudsatte [fe13231d-410a-4d58-8005-0e4aec762477#rs3]. For lugt tager vurderingen udgangspunkt i Miljøstyrelsens lugtvejledning. En OML-beregning bygget på konkrete emissionsmålinger og månedlige 99 %-fraktiler tilsidesættes ikke, når usikkerhed om lugtreducerende tiltag er imødegået ved vilkår om evaluering og effektkrav [5629fb6b-9df3-460e-9116-37e9134d8578#rs3]. Udfaldet afhænger af, om beregningsgrundlaget dækker alle virksomhedens egne kilder, og om usikkerheder er håndteret ved vilkår. Praksis stammer udelukkende fra 2026.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "2efd8b60-1dd1-437e-9618-462b27520efe#rs6",
+    "5629fb6b-9df3-460e-9116-37e9134d8578#rs4",
+    "fe13231d-410a-4d58-8005-0e4aec762477#rs3"
+   ],
+   "stoettende": [
+    "5629fb6b-9df3-460e-9116-37e9134d8578#rs3",
+    "dd81cff6-2460-486c-a229-4f677ff78894#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-62c588a1db719df951ac-2",
+   "periode_fra": "2026-06-17",
+   "periode_til": "2026-10-01",
+   "senest_bekraeftet": "2026-10-01",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Tilstrækkelige vilkår til beskyttelse af jord og grundvand ved nyttiggørelse og opfyld med jord og restprodukter",
+   "gaeldende_praksis": "Vilkårene skal efter proportionalitetsprincippet være nødvendige, tilstrækkelige og egnede. Myndigheden skal efter officialprincippet sikre, at sagen er tilstrækkeligt belyst [bec9f7d7-ea26-4a3e-8678-1f9830c1f715#rs3]. Nævnet vurderer de fastsatte vilkårs indhold sammenholdt med projektets omfang og varighed. Vilkår om egenkontrol, analyser, anmeldelse, kvalitetskriterier og afvisning af uegnede jordpartier var tilstrækkelige ved et meget begrænset projekt af få ugers varighed. Beredskabsplan eller løbende registreringer var ikke nødvendige [f4a50f20-dfa4-4603-90b9-51e46db0274f#rs2]. Kontrol med mængden af restprodukter er tilstrækkeligt sikret ved maksimale mængder, krav om kommunens forudgående accept af partierne og dokumentation efter udførelsen. Nævnet lagde vægt på tilsynsmyndighedens pligt til at sikre overholdelse [1b421ce8-0023-42b5-8d9b-43332b26f790#rs2]. Ved opfyld med forurenet materiale i havneareal tilsidesatte nævnet ikke vurderingen af, at recipienten ikke forringes. Det skyldtes fysiske barrierer, beregnet udvaskning under kvalitetskravene selv uden at medregne barriererne, og vilkår om løbende tilsyn med barrierernes tilstand [edeb8c53-23ff-42a2-b471-15f4306a0641#rs8]. Ved bedømmelsen kan nævnet inddrage vilkår i en tidligere godkendelse, som fortsat skal overholdes, og klare forudsætninger for godkendelserne [978bfe98-0b61-4a30-9522-f6db31005847#rs1]. Omvendt lider godkendelsen af en væsentlig retlig mangel og hjemvises, når der mangler grænseværdier for relevante stoffer, fx PFAS, pesticider og phthalater, eller oplysninger om geologi og grundvand. Et generelt forbud mod stoffer, der ikke analyseres for, er ikke et egnet og administrerbart vilkår [bec9f7d7-ea26-4a3e-8678-1f9830c1f715#rs3]. Myndigheden skal også vurdere behovet for supplerende vilkår ved nye oplagsanlæg i områder med særlige drikkevandsinteresser [39852bfc-069f-4f68-959f-1491fb0a1957#rs4]. Udfaldet afhænger konkret af forureningsrisiko, projektets omfang, de relevante stoffer, områdets sårbarhed og om vilkårene er kontrollerbare.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "bec9f7d7-ea26-4a3e-8678-1f9830c1f715#rs3",
+    "f4a50f20-dfa4-4603-90b9-51e46db0274f#rs2",
+    "edeb8c53-23ff-42a2-b471-15f4306a0641#rs8"
+   ],
+   "stoettende": [
+    "1b421ce8-0023-42b5-8d9b-43332b26f790#rs2",
+    "978bfe98-0b61-4a30-9522-f6db31005847#rs1",
+    "39852bfc-069f-4f68-959f-1491fb0a1957#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-62c588a1db719df951ac-3",
+   "periode_fra": "2017-12-22",
+   "periode_til": "2026-09-04",
+   "senest_bekraeftet": "2026-09-04",
+   "lovskift_efter": []
+  }
+ ]
+}

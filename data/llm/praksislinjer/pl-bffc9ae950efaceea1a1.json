@@ -1,0 +1,71 @@
+{
+ "id": "pl-bffc9ae950efaceea1a1",
+ "gruppe": {
+  "navn": "bestemmelse:vindmøllebekendtgørelsen § 3",
+  "type": "bestemmelse",
+  "key": "vindmøllebekendtgørelsen § 3",
+  "klynge": null
+ },
+ "antal_udsagn": 4,
+ "input_ids": [
+  "c1eaaf5d-0512-48c4-8bf0-c4c4f7b9a92d#rs1",
+  "99bd7872-f5fc-4469-b91a-9418c2a7c37e#rs5",
+  "90de7b5a-f4ea-4146-b2fc-05b506324035#rs4",
+  "5780cd32-22a0-496e-9c52-c2b185f0023c#rs3"
+ ],
+ "input_hash": "2f43f0b981de3b9f",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 1835,
+  "output_tokens": 2099,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Betingelser for påbud om støjmåling af vindmøller\",\"gaeldende_praksis\":\"Nævnet forstår vindmøllebekendtgørelsen sådan, at kommunen kan kræve støjmålinger, hvis der er klaget over møllen og kommunen finder klagen begrundet. Kommunen kan selv foretage orienterende målinger. Først hvis disse sandsynliggør en overskridelse af støjgrænsen, kan ejeren påbydes at foretage en »Miljømåling - ekstern støj« [c1eaaf5d-0512-48c4-8bf0-c4c4f7b9a92d#rs1]. I den sag havde kommunen foretaget orienterende målinger ud for en klagende omboendes bolig i det åbne land, men påbuddet blev ophævet. Konstaterer tilsynsmyndigheden unødig støj, som kan skyldes manglende vedligeholdelse, kan den påbyde ejeren nødvendig vedligeholdelse. Manglende vedligeholdelse kan dog ikke i sig selv begrunde et påbud om støjmålinger og -beregninger [5780cd32-22a0-496e-9c52-c2b185f0023c#rs3]. Afgørende er altså, om der foreligger en begrundet klage og et konkret grundlag, typisk orienterende målinger, der sandsynliggør en grænseoverskridelse. Praksis er sparsom og bygger på to afgørelser, som begge endte med ophævelse af påbuddet.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Linjen er bekræftet i 2022, men kravet om orienterende målinger, der sandsynliggør en overskridelse, hviler alene på en afgørelse fra 2013 efter bekendtgørelse nr. 1518 af 2006.\",\"ledende\":[\"c1eaaf5d-0512-48c4-8bf0-c4c4f7b9a92d#rs1\"],\"stoettende\":[\"5780cd32-22a0-496e-9c52-c2b185f0023c#rs3\"],\"afvigende\":[]},{\"titel\":\"Nævnets prøvelse af støjgrænser og støjberegninger for vindmøller i plan- og VVM-sager\",\"gaeldende_praksis\":\"I klagesager over plan- og VVM-afgørelser for vindmøller efterprøver nævnet ikke de anvendte kildestyrketal og støjberegninger. Disse spørgsmål hører under vindmøllebekendtgørelsen, hvor kommunen fører tilsyn, og kommunalbestyrelsens afgørelser ikke kan påklages. Nævnet lægger til grund, at beregningerne er foretaget efter de gældende regler, og afviser klagepunktet. Overholdelse af støjgrænserne skal dokumenteres ved anmeldelsen af de konkrete møller [99bd7872-f5fc-4469-b91a-9418c2a7c37e#rs5]. Det gjaldt også, selv om klager anførte, at der var brugt en forkert kildestyrke (107,0 dB i stedet for 107,8 dB). Grænseværdierne i vindmøllebekendtgørelsen dækker også lavfrekvent støj. Et vilkår i VVM-tilladelsen om, at de gældende støjgrænser skal overholdes hos alle naboer, tilgodeser derfor også lavfrekvent støj tilstrækkeligt. Kommunen er tilsynsmyndighed for overholdelsen [90de7b5a-f4ea-4146-b2fc-05b506324035#rs4]. Praksis bygger på to konsistente afgørelser fra samme år.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på afgørelser fra 2013 og er ikke bekræftet siden.\",\"ledende\":[\"99bd7872-f5fc-4469-b91a-9418c2a7c37e#rs5\",\"90de7b5a-f4ea-4146-b2fc-05b506324035#rs4\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Betingelser for påbud om støjmåling af vindmøller",
+   "gaeldende_praksis": "Nævnet forstår vindmøllebekendtgørelsen sådan, at kommunen kan kræve støjmålinger, hvis der er klaget over møllen og kommunen finder klagen begrundet. Kommunen kan selv foretage orienterende målinger. Først hvis disse sandsynliggør en overskridelse af støjgrænsen, kan ejeren påbydes at foretage en »Miljømåling - ekstern støj« [c1eaaf5d-0512-48c4-8bf0-c4c4f7b9a92d#rs1]. I den sag havde kommunen foretaget orienterende målinger ud for en klagende omboendes bolig i det åbne land, men påbuddet blev ophævet. Konstaterer tilsynsmyndigheden unødig støj, som kan skyldes manglende vedligeholdelse, kan den påbyde ejeren nødvendig vedligeholdelse. Manglende vedligeholdelse kan dog ikke i sig selv begrunde et påbud om støjmålinger og -beregninger [5780cd32-22a0-496e-9c52-c2b185f0023c#rs3]. Afgørende er altså, om der foreligger en begrundet klage og et konkret grundlag, typisk orienterende målinger, der sandsynliggør en grænseoverskridelse. Praksis er sparsom og bygger på to afgørelser, som begge endte med ophævelse af påbuddet.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Linjen er bekræftet i 2022, men kravet om orienterende målinger, der sandsynliggør en overskridelse, hviler alene på en afgørelse fra 2013 efter bekendtgørelse nr. 1518 af 2006.",
+   "ledende": [
+    "c1eaaf5d-0512-48c4-8bf0-c4c4f7b9a92d#rs1"
+   ],
+   "stoettende": [
+    "5780cd32-22a0-496e-9c52-c2b185f0023c#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-bffc9ae950efaceea1a1-1",
+   "periode_fra": "2013-06-03",
+   "periode_til": "2022-08-16",
+   "senest_bekraeftet": "2022-08-16",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Nævnets prøvelse af støjgrænser og støjberegninger for vindmøller i plan- og VVM-sager",
+   "gaeldende_praksis": "I klagesager over plan- og VVM-afgørelser for vindmøller efterprøver nævnet ikke de anvendte kildestyrketal og støjberegninger. Disse spørgsmål hører under vindmøllebekendtgørelsen, hvor kommunen fører tilsyn, og kommunalbestyrelsens afgørelser ikke kan påklages. Nævnet lægger til grund, at beregningerne er foretaget efter de gældende regler, og afviser klagepunktet. Overholdelse af støjgrænserne skal dokumenteres ved anmeldelsen af de konkrete møller [99bd7872-f5fc-4469-b91a-9418c2a7c37e#rs5]. Det gjaldt også, selv om klager anførte, at der var brugt en forkert kildestyrke (107,0 dB i stedet for 107,8 dB). Grænseværdierne i vindmøllebekendtgørelsen dækker også lavfrekvent støj. Et vilkår i VVM-tilladelsen om, at de gældende støjgrænser skal overholdes hos alle naboer, tilgodeser derfor også lavfrekvent støj tilstrækkeligt. Kommunen er tilsynsmyndighed for overholdelsen [90de7b5a-f4ea-4146-b2fc-05b506324035#rs4]. Praksis bygger på to konsistente afgørelser fra samme år.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Linjen bygger alene på afgørelser fra 2013 og er ikke bekræftet siden.",
+   "ledende": [
+    "99bd7872-f5fc-4469-b91a-9418c2a7c37e#rs5",
+    "90de7b5a-f4ea-4146-b2fc-05b506324035#rs4"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-bffc9ae950efaceea1a1-2",
+   "periode_fra": "2013-11-15",
+   "periode_til": "2013-12-05",
+   "senest_bekraeftet": "2013-12-05",
+   "lovskift_efter": []
+  }
+ ]
+}

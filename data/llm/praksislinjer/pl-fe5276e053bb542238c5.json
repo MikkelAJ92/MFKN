@@ -1,0 +1,76 @@
+{
+ "id": "pl-fe5276e053bb542238c5",
+ "gruppe": {
+  "navn": "bestemmelse:miljøbeskyttelsesloven § 75",
+  "type": "bestemmelse",
+  "key": "miljøbeskyttelsesloven § 75",
+  "klynge": null
+ },
+ "antal_udsagn": 7,
+ "input_ids": [
+  "14b3f230-6ce6-4ce4-8d37-e55c4aac9a12#rs1",
+  "865fe815-680a-4851-811d-a71da15ede0f#rs4",
+  "e75f6050-95f4-4307-996a-ffb21c262f68#rs1",
+  "ec33da10-7985-4539-8959-054da7e8ad32#rs1",
+  "a096578c-c4d0-4cbe-bcf4-34ca72a5c29b#rs1",
+  "695796e3-91b4-4d4c-9c56-56b381571b9a#rs2",
+  "d8a45288-6640-4f48-99d3-2910c3b9f073#rs1"
+ ],
+ "input_hash": "d65ed0b2aaacbf0b",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 4242,
+  "output_tokens": 2711,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Forhåndsvarsling og partshøring af virksomheden før påbud og forbud (miljøbeskyttelseslovens § 75)\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at miljøbeskyttelseslovens § 75 supplerer forvaltningslovens § 19 og giver adressaten væsentlige retssikkerhedsgarantier [14b3f230-6ce6-4ce4-8d37-e55c4aac9a12#rs1]. Kravene gælder også for klageinstansen. Skærper klageinstansen et påbud, skal den selv høre virksomheden, selv om førsteinstansen har forvarslet sit påbud, virksomheden har udtalt sig dér og har fået naboklagen tilsendt. Nævnet lagde vægt på de betydelige omkostninger ved skærpelsen (ca. 17,5 mio. kr. eller ca. 6 mio. kr. årligt), på at virksomhedens oplysninger kunne være indgået i afgørelsesgrundlaget, og på at Miljøstyrelsen som hovedregel var eneste klageinstans [14b3f230-6ce6-4ce4-8d37-e55c4aac9a12#rs1]. Forhåndsvarslingen skal have et bestemt indhold. Den skal oplyse om adgangen til aktindsigt og til at udtale sig og opfordre virksomheden til at bidrage med oplysninger om omkostninger, fordele og ulemper. Materiale om tekniske løsninger, som indgår i begrundelsen, skal partshøres af egen drift. Har parten bedt om aktindsigt, skal afgørelsen udsættes, til parten har haft adgang til dokumenterne. Er der ikke sat frist for en udtalelse efter aktindsigten, skal myndigheden rykke og fastsætte en frist, før den træffer afgørelse. Mangler opfyldelsen heraf, har det ført til ophævelse [865fe815-680a-4851-811d-a71da15ede0f#rs4]. Også grundlaget for et mindre bestemt afhjælpningspåbud, fx et krav om procentvis reduktion af lugtemissionen, skal have været partshørt, for at påbuddet opfylder kravene [e75f6050-95f4-4307-996a-ffb21c262f68#rs1]. Et afslag på godkendelse af en bestående listevirksomhed efter § 33, jf. § 39, er ikke i sig selv et lukningskrav. Et krav om ophør kræver en selvstændig afgørelse efter § 41, stk. 3, med forhåndsvarsel efter § 75. Nævnet lagde her vægt på, at virksomhedens vanskeligheder skyldtes planmæssige hensyn og ikke manglende evne eller vilje [695796e3-91b4-4d4c-9c56-56b381571b9a#rs2]. Udfaldet afhænger især af, om indgrebet er væsentligt og byrdefuldt for virksomheden, og om virksomheden reelt har haft mulighed for at påvirke afgørelsesgrundlaget. Praksis er få, men konsistente afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2013, og praksis er ikke bekræftet siden.\",\"ledende\":[\"14b3f230-6ce6-4ce4-8d37-e55c4aac9a12#rs1\",\"865fe815-680a-4851-811d-a71da15ede0f#rs4\",\"695796e3-91b4-4d4c-9c56-56b381571b9a#rs2\"],\"stoettende\":[\"e75f6050-95f4-4307-996a-ffb21c262f68#rs1\"],\"afvigende\":[]},{\"titel\":\"Partshøring af naboer ved nye oplysninger eller ændringer af et varslet påbud\",\"gaeldende_praksis\":\"Naboer kan have krav på partshøring, når der efter forhåndsvarslingen af et påbud fremkommer nye oplysninger, som kan påvirke afgørelsen til ugunst for dem. Manglende høring er en sagsbehandlingsfejl, men fører ikke automatisk til ugyldighed. Afgørende er, om fejlen konkret er væsentlig, og om klageinstansen har kunnet gennemføre den manglende høring under klagebehandlingen [a096578c-c4d0-4cbe-bcf4-34ca72a5c29b#rs1]. I den sag var der fremkommet nye støjoplysninger på et møde mellem kommunen og virksomheden, hvor klagerne ikke deltog. Klagerne havde derefter haft lejlighed til at udtale sig under klagebehandlingen [a096578c-c4d0-4cbe-bcf4-34ca72a5c29b#rs1]. Er et støjpåbud efter høringen ændret væsentligt til ugunst for naboerne i forhold til det udkast, der var i høring, skal naboerne høres på ny. I den sag blev påbuddet ophævet. Ændringerne var et senere sluttidspunkt, yderligere arrangementer med en støjgrænse på 75 dB(A) og et krav om logsystem i stedet for limiter [d8a45288-6640-4f48-99d3-2910c3b9f073#rs1]. Praksis bygger på to afgørelser og afhænger af en konkret vurdering af, hvor væsentlige ændringerne eller oplysningerne er.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2011 og 2014, og der foreligger ingen nyere bekræftelse.\",\"ledende\":[\"d8a45288-6640-4f48-99d3-2910c3b9f073#rs1\",\"a096578c-c4d0-4cbe-bcf4-34ca72a5c29b#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Forhåndsvarsling og partshøring af virksomheden før påbud og forbud (miljøbeskyttelseslovens § 75)",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at miljøbeskyttelseslovens § 75 supplerer forvaltningslovens § 19 og giver adressaten væsentlige retssikkerhedsgarantier [14b3f230-6ce6-4ce4-8d37-e55c4aac9a12#rs1]. Kravene gælder også for klageinstansen. Skærper klageinstansen et påbud, skal den selv høre virksomheden, selv om førsteinstansen har forvarslet sit påbud, virksomheden har udtalt sig dér og har fået naboklagen tilsendt. Nævnet lagde vægt på de betydelige omkostninger ved skærpelsen (ca. 17,5 mio. kr. eller ca. 6 mio. kr. årligt), på at virksomhedens oplysninger kunne være indgået i afgørelsesgrundlaget, og på at Miljøstyrelsen som hovedregel var eneste klageinstans [14b3f230-6ce6-4ce4-8d37-e55c4aac9a12#rs1]. Forhåndsvarslingen skal have et bestemt indhold. Den skal oplyse om adgangen til aktindsigt og til at udtale sig og opfordre virksomheden til at bidrage med oplysninger om omkostninger, fordele og ulemper. Materiale om tekniske løsninger, som indgår i begrundelsen, skal partshøres af egen drift. Har parten bedt om aktindsigt, skal afgørelsen udsættes, til parten har haft adgang til dokumenterne. Er der ikke sat frist for en udtalelse efter aktindsigten, skal myndigheden rykke og fastsætte en frist, før den træffer afgørelse. Mangler opfyldelsen heraf, har det ført til ophævelse [865fe815-680a-4851-811d-a71da15ede0f#rs4]. Også grundlaget for et mindre bestemt afhjælpningspåbud, fx et krav om procentvis reduktion af lugtemissionen, skal have været partshørt, for at påbuddet opfylder kravene [e75f6050-95f4-4307-996a-ffb21c262f68#rs1]. Et afslag på godkendelse af en bestående listevirksomhed efter § 33, jf. § 39, er ikke i sig selv et lukningskrav. Et krav om ophør kræver en selvstændig afgørelse efter § 41, stk. 3, med forhåndsvarsel efter § 75. Nævnet lagde her vægt på, at virksomhedens vanskeligheder skyldtes planmæssige hensyn og ikke manglende evne eller vilje [695796e3-91b4-4d4c-9c56-56b381571b9a#rs2]. Udfaldet afhænger især af, om indgrebet er væsentligt og byrdefuldt for virksomheden, og om virksomheden reelt har haft mulighed for at påvirke afgørelsesgrundlaget. Praksis er få, men konsistente afgørelser.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2013, og praksis er ikke bekræftet siden.",
+   "ledende": [
+    "14b3f230-6ce6-4ce4-8d37-e55c4aac9a12#rs1",
+    "865fe815-680a-4851-811d-a71da15ede0f#rs4",
+    "695796e3-91b4-4d4c-9c56-56b381571b9a#rs2"
+   ],
+   "stoettende": [
+    "e75f6050-95f4-4307-996a-ffb21c262f68#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-fe5276e053bb542238c5-1",
+   "periode_fra": "2001-04-30",
+   "periode_til": "2013-05-29",
+   "senest_bekraeftet": "2013-05-29",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Partshøring af naboer ved nye oplysninger eller ændringer af et varslet påbud",
+   "gaeldende_praksis": "Naboer kan have krav på partshøring, når der efter forhåndsvarslingen af et påbud fremkommer nye oplysninger, som kan påvirke afgørelsen til ugunst for dem. Manglende høring er en sagsbehandlingsfejl, men fører ikke automatisk til ugyldighed. Afgørende er, om fejlen konkret er væsentlig, og om klageinstansen har kunnet gennemføre den manglende høring under klagebehandlingen [a096578c-c4d0-4cbe-bcf4-34ca72a5c29b#rs1]. I den sag var der fremkommet nye støjoplysninger på et møde mellem kommunen og virksomheden, hvor klagerne ikke deltog. Klagerne havde derefter haft lejlighed til at udtale sig under klagebehandlingen [a096578c-c4d0-4cbe-bcf4-34ca72a5c29b#rs1]. Er et støjpåbud efter høringen ændret væsentligt til ugunst for naboerne i forhold til det udkast, der var i høring, skal naboerne høres på ny. I den sag blev påbuddet ophævet. Ændringerne var et senere sluttidspunkt, yderligere arrangementer med en støjgrænse på 75 dB(A) og et krav om logsystem i stedet for limiter [d8a45288-6640-4f48-99d3-2910c3b9f073#rs1]. Praksis bygger på to afgørelser og afhænger af en konkret vurdering af, hvor væsentlige ændringerne eller oplysningerne er.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2011 og 2014, og der foreligger ingen nyere bekræftelse.",
+   "ledende": [
+    "d8a45288-6640-4f48-99d3-2910c3b9f073#rs1",
+    "a096578c-c4d0-4cbe-bcf4-34ca72a5c29b#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-fe5276e053bb542238c5-2",
+   "periode_fra": "2011-01-21",
+   "periode_til": "2014-04-10",
+   "senest_bekraeftet": "2014-04-10",
+   "lovskift_efter": []
+  }
+ ]
+}

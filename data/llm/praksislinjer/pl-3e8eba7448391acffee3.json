@@ -1,0 +1,78 @@
+{
+ "id": "pl-3e8eba7448391acffee3",
+ "gruppe": {
+  "navn": "bestemmelse:miljøbeskyttelsesloven § 61",
+  "type": "bestemmelse",
+  "key": "miljøbeskyttelsesloven § 61",
+  "klynge": null
+ },
+ "antal_udsagn": 16,
+ "input_ids": [
+  "32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1",
+  "2eb07a2b-d82f-4c84-80a6-dbc5b5736317#rs1",
+  "de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1",
+  "73dcaa33-9846-4865-9af9-104b493177ff#rs1",
+  "4658b553-2d6b-4ea0-bdc3-d81d62d2847a#rs1",
+  "551bb3c7-d8c9-4ee6-a205-dfd0b44d3d97#rs1",
+  "845a2b70-9eb8-4f0f-b161-e86978916c3f#rs1",
+  "a50b6c33-4572-4366-82ca-3962e8affc5a#rs1",
+  "8df56dbc-48cc-48fd-bb38-57ef979a71ec#rs1",
+  "fc0a6104-b87b-4219-b840-30f029c5afab#rs1",
+  "e2befcc9-7ec0-4cec-902a-72aa50d0e622#rs1",
+  "51d6f35f-f032-44b3-9aef-5b0ce3e90838#rs1",
+  "cbdf6b19-0c7e-4614-8c89-bd4910074376#rs1",
+  "76a65729-e7c2-444a-9e6d-7dda78840fbf#rs1",
+  "b7b7968d-b0dd-465c-95ac-6ea04723703b#rs1",
+  "0b60c518-7371-44fc-a249-338319660100#rs2"
+ ],
+ "input_hash": "2d58a295a9bdf1af",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 9228,
+  "output_tokens": 3422,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Nævnets manglende kompetence i erstatningsspørgsmål – klager, der alene angår erstatning, henvises til taksationsmyndighederne\",\"gaeldende_praksis\":\"Nævnet har i alle de foreliggende afgørelser fastholdt, at fastsættelse af erstatning efter miljøbeskyttelsesloven ikke hører under nævnet. Erstatningen fastsættes efter § 61, jf. reglerne i lov om offentlige veje (§§ 105 og 106), og ved uenighed af taksationsmyndighederne. En klage, der alene angår erstatningen, behandles derfor ikke [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1] [2eb07a2b-d82f-4c84-80a6-dbc5b5736317#rs1] [de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1]. Nævnet kan derimod efterprøve, om selve det bebyrdende indgreb er lovligt. Det gælder fx om et pålæg af rådighedsindskrænkninger efter § 26 a er i overensstemmelse med lovens regler [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1], og om en ekspropriation er lovlig [de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1].\\n\\nAfgrænsningen er anvendt på tre typer sager:\\n- Rådighedsindskrænkninger efter § 26 a [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1].\\n- Ekspropriation efter § 58 til spildevandsanlæg. Her gælder det også spørgsmålet om, hvorvidt et bestemt tab (tabt turbinedrift) skal indgå i erstatningen [2eb07a2b-d82f-4c84-80a6-dbc5b5736317#rs1] [de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1].\\n- I særlig grad forbud og påbud efter § 24 og § 24 a om pesticidanvendelse, herunder i BNBO [73dcaa33-9846-4865-9af9-104b493177ff#rs1] [4658b553-2d6b-4ea0-bdc3-d81d62d2847a#rs1] [551bb3c7-d8c9-4ee6-a205-dfd0b44d3d97#rs1] [845a2b70-9eb8-4f0f-b161-e86978916c3f#rs1] [a50b6c33-4572-4366-82ca-3962e8affc5a#rs1] [8df56dbc-48cc-48fd-bb38-57ef979a71ec#rs1] [fc0a6104-b87b-4219-b840-30f029c5afab#rs1] [e2befcc9-7ec0-4cec-902a-72aa50d0e622#rs1] [51d6f35f-f032-44b3-9aef-5b0ce3e90838#rs1] [cbdf6b19-0c7e-4614-8c89-bd4910074376#rs1] [76a65729-e7c2-444a-9e6d-7dda78840fbf#rs1] [b7b7968d-b0dd-465c-95ac-6ea04723703b#rs1].\\n\\nI pesticidsagerne skelner nævnet mellem to spor, som begge fører til taksationsmyndighederne:\\n- Erstatning ved forbud efter § 24 henhører under taksationsmyndighederne efter §§ 61 og 63.\\n- Kommunens afgørelse om erstatningens størrelse ved forbud efter § 24 a, truffet efter § 64 e, stk. 2, kan indbringes for taksationsmyndighederne efter § 64 e, stk. 3 [551bb3c7-d8c9-4ee6-a205-dfd0b44d3d97#rs1] [e2befcc9-7ec0-4cec-902a-72aa50d0e622#rs1] [cbdf6b19-0c7e-4614-8c89-bd4910074376#rs1].\\n\\nAfvisningen omfatter også indsigelser mod erstatningens størrelse og mod vilkår for og betaling af tinglysning [b7b7968d-b0dd-465c-95ac-6ea04723703b#rs1] [76a65729-e7c2-444a-9e6d-7dda78840fbf#rs1]. Den omfatter ligeledes indsigelser mod beregningen af erstatning for et påbud [0b60c518-7371-44fc-a249-338319660100#rs2].\\n\\nAfgørende for udfaldet er klagens faktiske indhold, ikke hvilken afgørelse klagen formelt er rettet mod. Hvis klagen alene vedrører erstatningen og ikke selve forbuddet, påbuddet eller ekspropriationen, kan nævnet ikke realitetsbehandle den. Nævnet har i den forbindelse lagt vægt på, at klager har haft mulighed for inden for en rimelig frist at præcisere eller supplere klagepunkterne om selve indgrebet uden at gøre det [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1] [a50b6c33-4572-4366-82ca-3962e8affc5a#rs1].\\n\\nUdsagnene belyser ikke, hvordan nævnet behandler blandede klager, hvor både indgrebet og erstatningen anfægtes. Det kan kun udledes, at erstatningsdelen ikke realitetsbehandles [73dcaa33-9846-4865-9af9-104b493177ff#rs1].\",\"udvikling\":\"Linjen er uændret fra 2011 til 2026. Ændringerne følger af lov- og organisationsskift og er ikke ændringer i nævnets praksis. Afgørelserne fra 2011 og 2016 er truffet af Natur- og Miljøklagenævnet, de senere af Miljø- og Fødevareklagenævnet med henvisning til lov om Miljø- og Fødevareklagenævnet § 1, stk. 1. Fra 2025 er hovedparten af sagerne pesticidforbud efter § 24 og § 24 a. For § 24 a-forbuddene henviser nævnet til den særlige erstatningsordning i § 64 e, stk. 2 og 3, hvor kommunen træffer afgørelse om erstatning, som kan indbringes for taksationsmyndighederne [73dcaa33-9846-4865-9af9-104b493177ff#rs1] [551bb3c7-d8c9-4ee6-a205-dfd0b44d3d97#rs1]. Resultatet er det samme som i de tidligere ekspropriationssager [2eb07a2b-d82f-4c84-80a6-dbc5b5736317#rs1] [de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1].\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1\",\"de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1\",\"551bb3c7-d8c9-4ee6-a205-dfd0b44d3d97#rs1\",\"cbdf6b19-0c7e-4614-8c89-bd4910074376#rs1\",\"a50b6c33-4572-4366-82ca-3962e8affc5a#rs1\"],\"stoettende\":[\"2eb07a2b-d82f-4c84-80a6-dbc5b5736317#rs1\",\"73dcaa33-9846-4865-9af9-104b493177ff#rs1\",\"4658b553-2d6b-4ea0-bdc3-d81d62d2847a#rs1\",\"845a2b70-9eb8-4f0f-b161-e86978916c3f#rs1\",\"8df56dbc-48cc-48fd-bb38-57ef979a71ec#rs1\",\"fc0a6104-b87b-4219-b840-30f029c5afab#rs1\",\"e2befcc9-7ec0-4cec-902a-72aa50d0e622#rs1\",\"51d6f35f-f032-44b3-9aef-5b0ce3e90838#rs1\",\"76a65729-e7c2-444a-9e6d-7dda78840fbf#rs1\",\"b7b7968d-b0dd-465c-95ac-6ea04723703b#rs1\",\"0b60c518-7371-44fc-a249-338319660100#rs2\"],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Nævnets manglende kompetence i erstatningsspørgsmål – klager, der alene angår erstatning, henvises til taksationsmyndighederne",
+   "gaeldende_praksis": "Nævnet har i alle de foreliggende afgørelser fastholdt, at fastsættelse af erstatning efter miljøbeskyttelsesloven ikke hører under nævnet. Erstatningen fastsættes efter § 61, jf. reglerne i lov om offentlige veje (§§ 105 og 106), og ved uenighed af taksationsmyndighederne. En klage, der alene angår erstatningen, behandles derfor ikke [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1] [2eb07a2b-d82f-4c84-80a6-dbc5b5736317#rs1] [de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1]. Nævnet kan derimod efterprøve, om selve det bebyrdende indgreb er lovligt. Det gælder fx om et pålæg af rådighedsindskrænkninger efter § 26 a er i overensstemmelse med lovens regler [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1], og om en ekspropriation er lovlig [de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1].\n\nAfgrænsningen er anvendt på tre typer sager:\n- Rådighedsindskrænkninger efter § 26 a [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1].\n- Ekspropriation efter § 58 til spildevandsanlæg. Her gælder det også spørgsmålet om, hvorvidt et bestemt tab (tabt turbinedrift) skal indgå i erstatningen [2eb07a2b-d82f-4c84-80a6-dbc5b5736317#rs1] [de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1].\n- I særlig grad forbud og påbud efter § 24 og § 24 a om pesticidanvendelse, herunder i BNBO [73dcaa33-9846-4865-9af9-104b493177ff#rs1] [4658b553-2d6b-4ea0-bdc3-d81d62d2847a#rs1] [551bb3c7-d8c9-4ee6-a205-dfd0b44d3d97#rs1] [845a2b70-9eb8-4f0f-b161-e86978916c3f#rs1] [a50b6c33-4572-4366-82ca-3962e8affc5a#rs1] [8df56dbc-48cc-48fd-bb38-57ef979a71ec#rs1] [fc0a6104-b87b-4219-b840-30f029c5afab#rs1] [e2befcc9-7ec0-4cec-902a-72aa50d0e622#rs1] [51d6f35f-f032-44b3-9aef-5b0ce3e90838#rs1] [cbdf6b19-0c7e-4614-8c89-bd4910074376#rs1] [76a65729-e7c2-444a-9e6d-7dda78840fbf#rs1] [b7b7968d-b0dd-465c-95ac-6ea04723703b#rs1].\n\nI pesticidsagerne skelner nævnet mellem to spor, som begge fører til taksationsmyndighederne:\n- Erstatning ved forbud efter § 24 henhører under taksationsmyndighederne efter §§ 61 og 63.\n- Kommunens afgørelse om erstatningens størrelse ved forbud efter § 24 a, truffet efter § 64 e, stk. 2, kan indbringes for taksationsmyndighederne efter § 64 e, stk. 3 [551bb3c7-d8c9-4ee6-a205-dfd0b44d3d97#rs1] [e2befcc9-7ec0-4cec-902a-72aa50d0e622#rs1] [cbdf6b19-0c7e-4614-8c89-bd4910074376#rs1].\n\nAfvisningen omfatter også indsigelser mod erstatningens størrelse og mod vilkår for og betaling af tinglysning [b7b7968d-b0dd-465c-95ac-6ea04723703b#rs1] [76a65729-e7c2-444a-9e6d-7dda78840fbf#rs1]. Den omfatter ligeledes indsigelser mod beregningen af erstatning for et påbud [0b60c518-7371-44fc-a249-338319660100#rs2].\n\nAfgørende for udfaldet er klagens faktiske indhold, ikke hvilken afgørelse klagen formelt er rettet mod. Hvis klagen alene vedrører erstatningen og ikke selve forbuddet, påbuddet eller ekspropriationen, kan nævnet ikke realitetsbehandle den. Nævnet har i den forbindelse lagt vægt på, at klager har haft mulighed for inden for en rimelig frist at præcisere eller supplere klagepunkterne om selve indgrebet uden at gøre det [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1] [a50b6c33-4572-4366-82ca-3962e8affc5a#rs1].\n\nUdsagnene belyser ikke, hvordan nævnet behandler blandede klager, hvor både indgrebet og erstatningen anfægtes. Det kan kun udledes, at erstatningsdelen ikke realitetsbehandles [73dcaa33-9846-4865-9af9-104b493177ff#rs1].",
+   "udvikling": "Linjen er uændret fra 2011 til 2026. Ændringerne følger af lov- og organisationsskift og er ikke ændringer i nævnets praksis. Afgørelserne fra 2011 og 2016 er truffet af Natur- og Miljøklagenævnet, de senere af Miljø- og Fødevareklagenævnet med henvisning til lov om Miljø- og Fødevareklagenævnet § 1, stk. 1. Fra 2025 er hovedparten af sagerne pesticidforbud efter § 24 og § 24 a. For § 24 a-forbuddene henviser nævnet til den særlige erstatningsordning i § 64 e, stk. 2 og 3, hvor kommunen træffer afgørelse om erstatning, som kan indbringes for taksationsmyndighederne [73dcaa33-9846-4865-9af9-104b493177ff#rs1] [551bb3c7-d8c9-4ee6-a205-dfd0b44d3d97#rs1]. Resultatet er det samme som i de tidligere ekspropriationssager [2eb07a2b-d82f-4c84-80a6-dbc5b5736317#rs1] [de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1].",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1",
+    "de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1",
+    "551bb3c7-d8c9-4ee6-a205-dfd0b44d3d97#rs1",
+    "cbdf6b19-0c7e-4614-8c89-bd4910074376#rs1",
+    "a50b6c33-4572-4366-82ca-3962e8affc5a#rs1"
+   ],
+   "stoettende": [
+    "2eb07a2b-d82f-4c84-80a6-dbc5b5736317#rs1",
+    "73dcaa33-9846-4865-9af9-104b493177ff#rs1",
+    "4658b553-2d6b-4ea0-bdc3-d81d62d2847a#rs1",
+    "845a2b70-9eb8-4f0f-b161-e86978916c3f#rs1",
+    "8df56dbc-48cc-48fd-bb38-57ef979a71ec#rs1",
+    "fc0a6104-b87b-4219-b840-30f029c5afab#rs1",
+    "e2befcc9-7ec0-4cec-902a-72aa50d0e622#rs1",
+    "51d6f35f-f032-44b3-9aef-5b0ce3e90838#rs1",
+    "76a65729-e7c2-444a-9e6d-7dda78840fbf#rs1",
+    "b7b7968d-b0dd-465c-95ac-6ea04723703b#rs1",
+    "0b60c518-7371-44fc-a249-338319660100#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-3e8eba7448391acffee3-1",
+   "periode_fra": "2011-06-01",
+   "periode_til": "2026-08-24",
+   "senest_bekraeftet": "2026-08-24",
+   "lovskift_efter": []
+  }
+ ]
+}

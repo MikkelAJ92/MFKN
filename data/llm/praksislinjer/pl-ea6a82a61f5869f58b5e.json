@@ -1,0 +1,212 @@
+{
+ "id": "pl-ea6a82a61f5869f58b5e",
+ "gruppe": {
+  "navn": "emne:råstofindvinding",
+  "type": "emne",
+  "key": "råstofindvinding",
+  "klynge": null
+ },
+ "antal_udsagn": 23,
+ "input_ids": [
+  "9c264e7c-aa09-4a40-abd9-a647ab259fb3#rs2",
+  "5e25a77a-86e3-4b33-896d-4716a30b5e77#rs1",
+  "5e25a77a-86e3-4b33-896d-4716a30b5e77#rs4",
+  "d635f69c-4d74-494a-8cd3-b4bcd5ea56ee#rs1",
+  "7cb01a58-b10e-4ea9-ada2-669d360831de#rs3",
+  "f90c4281-223c-49d3-93f2-8db9301e855f#rs2",
+  "8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs3",
+  "8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs7",
+  "268d72e5-98ae-48b0-8f25-ad092393a4f2#rs3",
+  "544b7295-4371-44de-a02f-59c64786b6f1#rs4",
+  "41fc95a2-10a9-44dd-bcff-daad14f5900a#rs3",
+  "4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs2",
+  "994b12ef-d51d-466c-9142-98ba4d325caf#rs3",
+  "994b12ef-d51d-466c-9142-98ba4d325caf#rs4",
+  "0c2abdc4-59fd-4b48-86d4-13367d6b26f4#rs3",
+  "980f5e97-2a0f-45a4-a321-e777774205c0#rs2",
+  "28d5b39c-3ec6-40a9-b358-5e252be70ad9#rs4",
+  "86def506-fa74-4b2a-bcc2-84897146b6dc#rs5",
+  "ff0065b9-4467-479a-b1cc-815e6df7601e#rs3",
+  "aa6ad7df-f231-4738-8b53-dc2fcddcfcb7#rs3",
+  "016e6490-8f61-4059-945f-a6b8774c2abd#rs6",
+  "a980c92c-60cf-4317-a8d7-691e18a056d4#rs3",
+  "84290a4c-4a49-469f-bbea-832579afcbed#rs5"
+ ],
+ "input_hash": "c29db7bd288b9cb9",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 9093,
+  "output_tokens": 7597,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Nævnets kompetence – forhold uden for den påklagede afgørelse og privatretlige spørgsmål\",\"gaeldende_praksis\":\"Nævnet prøver kun de forhold, som den påklagede afgørelse omfatter. Andre forhold tager nævnet ikke stilling til, og det gælder især privatretlige spørgsmål. Det gælder uenighed med kommunen om, hvordan en tinglyst deklaration skal forstås. Spørgsmålet må i stedet rejses over for kommunen eller ved domstolene [0c2abdc4-59fd-4b48-86d4-13367d6b26f4#rs3]. Det gælder også fjernelse af en vej, som kommunen behandler i en anden sag, og spørgsmål om hævd [a980c92c-60cf-4317-a8d7-691e18a056d4#rs3]. Endelig gælder det betaling efter en deklaration og fordeling af udgifter til ledningsanlæg, som afgøres efter betalingsloven for spildevandsforsyningsselskaber uden klageadgang [980f5e97-2a0f-45a4-a321-e777774205c0#rs2]. I en sag om miljøgodkendelse af en grusgrav lå et ønske om hegn mod en nabogrund uden for nævnets kompetence. Det skete dog uden nærmere begrundelse [7cb01a58-b10e-4ea9-ada2-669d360831de#rs3]. Ved klager over miljøvurdering af en råstofplan har det ikke selvstændig betydning, hvad der blev vurderet relevant i en tidligere plans miljørapport eller screening. Nævnet kan kun tage stilling til den aktuelle afgørelse [ff0065b9-4467-479a-b1cc-815e6df7601e#rs3]. Allerede i 1998 henviste nævnet spørgsmålet om fornyet godkendelse ved standsning og senere genoptagelse af en aktivitet til godkendelsesmyndigheden [9c264e7c-aa09-4a40-abd9-a647ab259fb3#rs2]. Afgørende er, om klagepunktet ligger inden for den påklagede afgørelses genstand og det retsgrundlag, nævnet prøver efter.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"a980c92c-60cf-4317-a8d7-691e18a056d4#rs3\",\"0c2abdc4-59fd-4b48-86d4-13367d6b26f4#rs3\",\"ff0065b9-4467-479a-b1cc-815e6df7601e#rs3\"],\"stoettende\":[\"980f5e97-2a0f-45a4-a321-e777774205c0#rs2\",\"7cb01a58-b10e-4ea9-ada2-669d360831de#rs3\",\"9c264e7c-aa09-4a40-abd9-a647ab259fb3#rs2\"],\"afvigende\":[]},{\"titel\":\"Råstofplan kontra konkret projekt – VVM-spørgsmål hører til den konkrete indvindingstilladelse\",\"gaeldende_praksis\":\"Nævnet skelner mellem planniveauet og det konkrete projekt. Om der er VVM-pligt for råstofindvinding, afgør kommunen ved det konkrete projekt. Klagepunkter om VVM i en klage over regionens miljøvurdering af råstofplanen kan derfor ikke realitetsbehandles, når der ikke foreligger en kommunal VVM-afgørelse på klagetidspunktet [d635f69c-4d74-494a-8cd3-b4bcd5ea56ee#rs1]. Reglerne om VVM-procedurer for konkrete projekter er ikke relevante, når en råstofplan vedtages. De indgår først, når myndigheden behandler en konkret ansøgning om indvindingstilladelse [268d72e5-98ae-48b0-8f25-ad092393a4f2#rs3]. Det afgørende er, at planen ikke i sig selv meddeler tilladelse til indvinding. Praksis bygger på to afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Seneste bekræftelse er fra 2018, og der er ikke angivet lovskift, der ændrer skellet mellem plan og projekt.\",\"ledende\":[\"d635f69c-4d74-494a-8cd3-b4bcd5ea56ee#rs1\",\"268d72e5-98ae-48b0-8f25-ad092393a4f2#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Miljøvurdering af råstofplaner – prøvelse af regionens faglige vurdering og Natura 2000\",\"gaeldende_praksis\":\"Miljøvurderingsreglerne stiller krav til procedure og beslutningsgrundlag. De fastlægger ikke grænser for, hvad regionen kan beslutte. Nævnet tilsidesætter ikke regionens faglige vurdering af et udlægs miljøpåvirkning uden grundlag i klagen. At indvinding sker i et område med særlige drikkevandsinteresser, er ikke i sig selv til hinder for råstofindvinding [f90c4281-223c-49d3-93f2-8db9301e855f#rs2]. Det gælder især, når regionen har vurderet, at gener og risici kan håndteres med vilkår. Beslutningsgrundlaget skal dog være fyldestgørende for de scenarier, planen åbner for. Bygger væsentlighedsvurderingen for et Natura 2000-område på, at en begrænsende arealreservation opretholdes, skal regionen også vurdere situationen, hvis reservationen ophæves. Det gælder, når planen ikke fastsætter forudsætninger for indvinding under grundvandsspejl i det tilfælde. Ellers skal regionen foretage en konsekvensvurdering eller præcisere indvindingsmulighederne [016e6490-8f61-4059-945f-a6b8774c2abd#rs6]. Praksis er sparsom og afhænger af planens konkrete forudsætninger.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Afgørelsen fra 2013 anvendte den dagældende lov om miljøvurdering af planer og programmer, mens hjemvisningen i 2023 bekræfter kravene til beslutningsgrundlaget under det senere retsgrundlag.\",\"ledende\":[\"016e6490-8f61-4059-945f-a6b8774c2abd#rs6\",\"f90c4281-223c-49d3-93f2-8db9301e855f#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Råstofplaners klarhed – entydig identifikation af interesseområder\",\"gaeldende_praksis\":\"Efter almindelige forvaltningsretlige principper om pligten til at oplyse en sag skal det stå klart for offentligheden, hvilke arealer en råstofplan omfatter. Det gælder både graveområder og interesseområder. Det er en mangel, når interesseområderne kun fremgår af farvesignaturer på et digitalt, ikke-målfast kort uden entydig identifikation i planens tekstdel, fx ved benævnelse og/eller matrikelnummer [4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs2] [41fc95a2-10a9-44dd-bcff-daad14f5900a#rs3]. Afgørende var forskellen til graveområderne, som var gengivet med benævnelse og kort for hvert område. De to afgørelser er truffet samme dag på identiske fakta og angår formentlig samme planproces. Praksis bygger derfor reelt på én stillingtagen.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Bygger på to parallelle afgørelser fra 2019, som ikke er fulgt op af senere afgørelser.\",\"ledende\":[\"4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs2\"],\"stoettende\":[\"41fc95a2-10a9-44dd-bcff-daad14f5900a#rs3\"],\"afvigende\":[]},{\"titel\":\"Støj fra grusgrave og råstofindvinding – vejledende grænseværdier og dokumentation\",\"gaeldende_praksis\":\"Udgangspunktet for støjgrænser er Miljøstyrelsens støjvejledning. For boliger i det åbne land anvendes som udgangspunkt grænserne for områdetype 3. Er grænserne fastsat efter vejledningen, og er overholdelse dokumenteret ved en støjrapport efter kvalitetsbekendtgørelsens bilag 4 med den mest støjbelastende placering af anlæggene, kan virksomheden drives uden væsentlige støjgener [994b12ef-d51d-466c-9142-98ba4d325caf#rs3]. Dokumenterer støjrapporten overholdelse i et tidsrum, er der ikke grundlag for at indskrænke driftstiden. Vilkår om kørsel kan præciseres, hvor grænsen ikke kan overholdes uden inddragelse af usikkerheden [994b12ef-d51d-466c-9142-98ba4d325caf#rs4]. Ved screeningsafgørelser tilsidesætter nævnet ikke regionens vurdering, når regionen har lagt en revideret støjredegørelse til grund. I sagen tog redegørelsen højde for beboelse på 1. sal og støjkildernes placering i de enkelte etaper, og de vejledende grænseværdier kunne overholdes. Det gjaldt, selv om den oprindelige redegørelse var fejlbehæftet, og to ejendomme lå inden for 100 meter [84290a4c-4a49-469f-bbea-832579afcbed#rs5]. Afgørende er kvaliteten af støjdokumentationen og overholdelse af de vejledende grænser. Linjen bygger på to afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"84290a4c-4a49-469f-bbea-832579afcbed#rs5\",\"994b12ef-d51d-466c-9142-98ba4d325caf#rs3\"],\"stoettende\":[\"994b12ef-d51d-466c-9142-98ba4d325caf#rs4\"],\"afvigende\":[]},{\"titel\":\"Partsstatus og partshøring ved udlæg i råstofplan\",\"gaeldende_praksis\":\"Partsbegrebet efter forvaltningsloven omfatter ansøgere og klagere. Det omfatter også andre med en væsentlig og individuel interesse i sagens udfald, som skal angå den pågældendes forhold med en vis styrke og intensitet. Et landsbylaug for tre landsbyer opfyldte ikke disse betingelser ved udlæg af et råstofinteresseområde og skulle derfor ikke partshøres [8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs3]. Nævnet tiltrådte uden nærmere begrundelse, at der først var krav om partshøring ved den offentlige høring, hvor nye graveområder første gang indgik i planforslaget [8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs7]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på én afgørelse fra 2013.\",\"ledende\":[\"8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs3\"],\"stoettende\":[\"8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs7\"],\"afvigende\":[]},{\"titel\":\"Opgørelse af minestedets areal ved tærsklen på 25 ha for obligatorisk VVM-pligt\",\"gaeldende_praksis\":\"Ved opgørelsen af minestedets areal medregnes alle sammenhængende arealer omfattet af en gyldig indvindingstilladelse. Det gælder også arealer, hvor indvinding ikke er påbegyndt, og arealer, der er færdiggravet men ikke efterbehandlet. Desuden medregnes arealer til oplag, transportveje, sorteringsanlæg m.v. med funktionel sammenhæng med indvindingen, fordi de indgår i driften og udgør en væsentlig del af miljøpåvirkningen. Nævnet støttede sig på VVM-direktivet, VVM-vejledningen, EU-Domstolens praksis om formålet og UfR 2000.1103 H [544b7295-4371-44de-a02f-59c64786b6f1#rs4]. Bemærkningerne blev givet med henblik på regionens fornyede behandling.\",\"udvikling\":\"Ifølge sagens fakta havde regionen fulgt en afgørelse fra nævnet fra 2005, hvor driftsarealer blev fratrukket. I 2018 lagde nævnet til grund, at sådanne arealer skal medregnes [544b7295-4371-44de-a02f-59c64786b6f1#rs4]. Det indebærer en ændring i forhold til den tidligere tilgang. 2005-afgørelsen indgår ikke selv i materialet.\",\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på én afgørelse fra 2018 efter den dagældende VVM-bekendtgørelse fra 2016 og er ikke bekræftet senere.\",\"ledende\":[\"544b7295-4371-44de-a02f-59c64786b6f1#rs4\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Tilbagekaldelse af klage og bortfald af klagesag\",\"gaeldende_praksis\":\"En klagemyndigheds meddelelse om bortfald efter tilbagekaldelse af klager kan i almindelighed næppe påklages. Er tilbagekaldelserne gensidigt betingede og ledsaget af tilkendegivelser om sagens videre realitetsbehandling, kræver bortfaldet en formel afgørelse med retsvirkning fra meddelelsen til parterne. Den afgørelse kan påklages [5e25a77a-86e3-4b33-896d-4716a30b5e77#rs1]. Har klagemyndigheden i stedet realitetsbehandlet sagen i strid med tilbagekaldelsens forudsætninger, og er klagerens protest kommet frem før afgørelsen, kan tilbagekaldelsen ikke tillægges retsvirkning. Det gælder, selv om den ubeføjede realitetsafgørelse senere er ophævet [5e25a77a-86e3-4b33-896d-4716a30b5e77#rs4]. Afgørende var tilbagekaldelsernes betingede karakter og tidspunktet for, hvornår protesten og afgørelsen kom frem.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger på én afgørelse fra 2004, hvor Miljøstyrelsen var klagemyndighed.\",\"ledende\":[\"5e25a77a-86e3-4b33-896d-4716a30b5e77#rs4\"],\"stoettende\":[\"5e25a77a-86e3-4b33-896d-4716a30b5e77#rs1\"],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Nævnets kompetence – forhold uden for den påklagede afgørelse og privatretlige spørgsmål",
+   "gaeldende_praksis": "Nævnet prøver kun de forhold, som den påklagede afgørelse omfatter. Andre forhold tager nævnet ikke stilling til, og det gælder især privatretlige spørgsmål. Det gælder uenighed med kommunen om, hvordan en tinglyst deklaration skal forstås. Spørgsmålet må i stedet rejses over for kommunen eller ved domstolene [0c2abdc4-59fd-4b48-86d4-13367d6b26f4#rs3]. Det gælder også fjernelse af en vej, som kommunen behandler i en anden sag, og spørgsmål om hævd [a980c92c-60cf-4317-a8d7-691e18a056d4#rs3]. Endelig gælder det betaling efter en deklaration og fordeling af udgifter til ledningsanlæg, som afgøres efter betalingsloven for spildevandsforsyningsselskaber uden klageadgang [980f5e97-2a0f-45a4-a321-e777774205c0#rs2]. I en sag om miljøgodkendelse af en grusgrav lå et ønske om hegn mod en nabogrund uden for nævnets kompetence. Det skete dog uden nærmere begrundelse [7cb01a58-b10e-4ea9-ada2-669d360831de#rs3]. Ved klager over miljøvurdering af en råstofplan har det ikke selvstændig betydning, hvad der blev vurderet relevant i en tidligere plans miljørapport eller screening. Nævnet kan kun tage stilling til den aktuelle afgørelse [ff0065b9-4467-479a-b1cc-815e6df7601e#rs3]. Allerede i 1998 henviste nævnet spørgsmålet om fornyet godkendelse ved standsning og senere genoptagelse af en aktivitet til godkendelsesmyndigheden [9c264e7c-aa09-4a40-abd9-a647ab259fb3#rs2]. Afgørende er, om klagepunktet ligger inden for den påklagede afgørelses genstand og det retsgrundlag, nævnet prøver efter.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "a980c92c-60cf-4317-a8d7-691e18a056d4#rs3",
+    "0c2abdc4-59fd-4b48-86d4-13367d6b26f4#rs3",
+    "ff0065b9-4467-479a-b1cc-815e6df7601e#rs3"
+   ],
+   "stoettende": [
+    "980f5e97-2a0f-45a4-a321-e777774205c0#rs2",
+    "7cb01a58-b10e-4ea9-ada2-669d360831de#rs3",
+    "9c264e7c-aa09-4a40-abd9-a647ab259fb3#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-ea6a82a61f5869f58b5e-1",
+   "periode_fra": "1998-06-11",
+   "periode_til": "2026-06-04",
+   "senest_bekraeftet": "2026-06-04",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Råstofplan kontra konkret projekt – VVM-spørgsmål hører til den konkrete indvindingstilladelse",
+   "gaeldende_praksis": "Nævnet skelner mellem planniveauet og det konkrete projekt. Om der er VVM-pligt for råstofindvinding, afgør kommunen ved det konkrete projekt. Klagepunkter om VVM i en klage over regionens miljøvurdering af råstofplanen kan derfor ikke realitetsbehandles, når der ikke foreligger en kommunal VVM-afgørelse på klagetidspunktet [d635f69c-4d74-494a-8cd3-b4bcd5ea56ee#rs1]. Reglerne om VVM-procedurer for konkrete projekter er ikke relevante, når en råstofplan vedtages. De indgår først, når myndigheden behandler en konkret ansøgning om indvindingstilladelse [268d72e5-98ae-48b0-8f25-ad092393a4f2#rs3]. Det afgørende er, at planen ikke i sig selv meddeler tilladelse til indvinding. Praksis bygger på to afgørelser.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Seneste bekræftelse er fra 2018, og der er ikke angivet lovskift, der ændrer skellet mellem plan og projekt.",
+   "ledende": [
+    "d635f69c-4d74-494a-8cd3-b4bcd5ea56ee#rs1",
+    "268d72e5-98ae-48b0-8f25-ad092393a4f2#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-ea6a82a61f5869f58b5e-2",
+   "periode_fra": "2009-06-26",
+   "periode_til": "2018-01-30",
+   "senest_bekraeftet": "2018-01-30",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Miljøvurdering af råstofplaner – prøvelse af regionens faglige vurdering og Natura 2000",
+   "gaeldende_praksis": "Miljøvurderingsreglerne stiller krav til procedure og beslutningsgrundlag. De fastlægger ikke grænser for, hvad regionen kan beslutte. Nævnet tilsidesætter ikke regionens faglige vurdering af et udlægs miljøpåvirkning uden grundlag i klagen. At indvinding sker i et område med særlige drikkevandsinteresser, er ikke i sig selv til hinder for råstofindvinding [f90c4281-223c-49d3-93f2-8db9301e855f#rs2]. Det gælder især, når regionen har vurderet, at gener og risici kan håndteres med vilkår. Beslutningsgrundlaget skal dog være fyldestgørende for de scenarier, planen åbner for. Bygger væsentlighedsvurderingen for et Natura 2000-område på, at en begrænsende arealreservation opretholdes, skal regionen også vurdere situationen, hvis reservationen ophæves. Det gælder, når planen ikke fastsætter forudsætninger for indvinding under grundvandsspejl i det tilfælde. Ellers skal regionen foretage en konsekvensvurdering eller præcisere indvindingsmulighederne [016e6490-8f61-4059-945f-a6b8774c2abd#rs6]. Praksis er sparsom og afhænger af planens konkrete forudsætninger.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Afgørelsen fra 2013 anvendte den dagældende lov om miljøvurdering af planer og programmer, mens hjemvisningen i 2023 bekræfter kravene til beslutningsgrundlaget under det senere retsgrundlag.",
+   "ledende": [
+    "016e6490-8f61-4059-945f-a6b8774c2abd#rs6",
+    "f90c4281-223c-49d3-93f2-8db9301e855f#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-ea6a82a61f5869f58b5e-3",
+   "periode_fra": "2013-10-30",
+   "periode_til": "2023-12-20",
+   "senest_bekraeftet": "2023-12-20",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Råstofplaners klarhed – entydig identifikation af interesseområder",
+   "gaeldende_praksis": "Efter almindelige forvaltningsretlige principper om pligten til at oplyse en sag skal det stå klart for offentligheden, hvilke arealer en råstofplan omfatter. Det gælder både graveområder og interesseområder. Det er en mangel, når interesseområderne kun fremgår af farvesignaturer på et digitalt, ikke-målfast kort uden entydig identifikation i planens tekstdel, fx ved benævnelse og/eller matrikelnummer [4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs2] [41fc95a2-10a9-44dd-bcff-daad14f5900a#rs3]. Afgørende var forskellen til graveområderne, som var gengivet med benævnelse og kort for hvert område. De to afgørelser er truffet samme dag på identiske fakta og angår formentlig samme planproces. Praksis bygger derfor reelt på én stillingtagen.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Bygger på to parallelle afgørelser fra 2019, som ikke er fulgt op af senere afgørelser.",
+   "ledende": [
+    "4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs2"
+   ],
+   "stoettende": [
+    "41fc95a2-10a9-44dd-bcff-daad14f5900a#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-ea6a82a61f5869f58b5e-4",
+   "periode_fra": "2019-12-20",
+   "periode_til": "2019-12-20",
+   "senest_bekraeftet": "2019-12-20",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Støj fra grusgrave og råstofindvinding – vejledende grænseværdier og dokumentation",
+   "gaeldende_praksis": "Udgangspunktet for støjgrænser er Miljøstyrelsens støjvejledning. For boliger i det åbne land anvendes som udgangspunkt grænserne for områdetype 3. Er grænserne fastsat efter vejledningen, og er overholdelse dokumenteret ved en støjrapport efter kvalitetsbekendtgørelsens bilag 4 med den mest støjbelastende placering af anlæggene, kan virksomheden drives uden væsentlige støjgener [994b12ef-d51d-466c-9142-98ba4d325caf#rs3]. Dokumenterer støjrapporten overholdelse i et tidsrum, er der ikke grundlag for at indskrænke driftstiden. Vilkår om kørsel kan præciseres, hvor grænsen ikke kan overholdes uden inddragelse af usikkerheden [994b12ef-d51d-466c-9142-98ba4d325caf#rs4]. Ved screeningsafgørelser tilsidesætter nævnet ikke regionens vurdering, når regionen har lagt en revideret støjredegørelse til grund. I sagen tog redegørelsen højde for beboelse på 1. sal og støjkildernes placering i de enkelte etaper, og de vejledende grænseværdier kunne overholdes. Det gjaldt, selv om den oprindelige redegørelse var fejlbehæftet, og to ejendomme lå inden for 100 meter [84290a4c-4a49-469f-bbea-832579afcbed#rs5]. Afgørende er kvaliteten af støjdokumentationen og overholdelse af de vejledende grænser. Linjen bygger på to afgørelser.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "84290a4c-4a49-469f-bbea-832579afcbed#rs5",
+    "994b12ef-d51d-466c-9142-98ba4d325caf#rs3"
+   ],
+   "stoettende": [
+    "994b12ef-d51d-466c-9142-98ba4d325caf#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-ea6a82a61f5869f58b5e-5",
+   "periode_fra": "2020-06-02",
+   "periode_til": "2026-06-09",
+   "senest_bekraeftet": "2026-06-09",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Partsstatus og partshøring ved udlæg i råstofplan",
+   "gaeldende_praksis": "Partsbegrebet efter forvaltningsloven omfatter ansøgere og klagere. Det omfatter også andre med en væsentlig og individuel interesse i sagens udfald, som skal angå den pågældendes forhold med en vis styrke og intensitet. Et landsbylaug for tre landsbyer opfyldte ikke disse betingelser ved udlæg af et råstofinteresseområde og skulle derfor ikke partshøres [8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs3]. Nævnet tiltrådte uden nærmere begrundelse, at der først var krav om partshøring ved den offentlige høring, hvor nye graveområder første gang indgik i planforslaget [8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs7]. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Linjen bygger alene på én afgørelse fra 2013.",
+   "ledende": [
+    "8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs3"
+   ],
+   "stoettende": [
+    "8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs7"
+   ],
+   "afvigende": [],
+   "id": "pl-ea6a82a61f5869f58b5e-6",
+   "periode_fra": "2013-10-31",
+   "periode_til": "2013-10-31",
+   "senest_bekraeftet": "2013-10-31",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Opgørelse af minestedets areal ved tærsklen på 25 ha for obligatorisk VVM-pligt",
+   "gaeldende_praksis": "Ved opgørelsen af minestedets areal medregnes alle sammenhængende arealer omfattet af en gyldig indvindingstilladelse. Det gælder også arealer, hvor indvinding ikke er påbegyndt, og arealer, der er færdiggravet men ikke efterbehandlet. Desuden medregnes arealer til oplag, transportveje, sorteringsanlæg m.v. med funktionel sammenhæng med indvindingen, fordi de indgår i driften og udgør en væsentlig del af miljøpåvirkningen. Nævnet støttede sig på VVM-direktivet, VVM-vejledningen, EU-Domstolens praksis om formålet og UfR 2000.1103 H [544b7295-4371-44de-a02f-59c64786b6f1#rs4]. Bemærkningerne blev givet med henblik på regionens fornyede behandling.",
+   "udvikling": "Ifølge sagens fakta havde regionen fulgt en afgørelse fra nævnet fra 2005, hvor driftsarealer blev fratrukket. I 2018 lagde nævnet til grund, at sådanne arealer skal medregnes [544b7295-4371-44de-a02f-59c64786b6f1#rs4]. Det indebærer en ændring i forhold til den tidligere tilgang. 2005-afgørelsen indgår ikke selv i materialet.",
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Praksis bygger på én afgørelse fra 2018 efter den dagældende VVM-bekendtgørelse fra 2016 og er ikke bekræftet senere.",
+   "ledende": [
+    "544b7295-4371-44de-a02f-59c64786b6f1#rs4"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-ea6a82a61f5869f58b5e-7",
+   "periode_fra": "2018-12-21",
+   "periode_til": "2018-12-21",
+   "senest_bekraeftet": "2018-12-21",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Tilbagekaldelse af klage og bortfald af klagesag",
+   "gaeldende_praksis": "En klagemyndigheds meddelelse om bortfald efter tilbagekaldelse af klager kan i almindelighed næppe påklages. Er tilbagekaldelserne gensidigt betingede og ledsaget af tilkendegivelser om sagens videre realitetsbehandling, kræver bortfaldet en formel afgørelse med retsvirkning fra meddelelsen til parterne. Den afgørelse kan påklages [5e25a77a-86e3-4b33-896d-4716a30b5e77#rs1]. Har klagemyndigheden i stedet realitetsbehandlet sagen i strid med tilbagekaldelsens forudsætninger, og er klagerens protest kommet frem før afgørelsen, kan tilbagekaldelsen ikke tillægges retsvirkning. Det gælder, selv om den ubeføjede realitetsafgørelse senere er ophævet [5e25a77a-86e3-4b33-896d-4716a30b5e77#rs4]. Afgørende var tilbagekaldelsernes betingede karakter og tidspunktet for, hvornår protesten og afgørelsen kom frem.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Linjen bygger på én afgørelse fra 2004, hvor Miljøstyrelsen var klagemyndighed.",
+   "ledende": [
+    "5e25a77a-86e3-4b33-896d-4716a30b5e77#rs4"
+   ],
+   "stoettende": [
+    "5e25a77a-86e3-4b33-896d-4716a30b5e77#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-ea6a82a61f5869f58b5e-8",
+   "periode_fra": "2004-06-02",
+   "periode_til": "2004-06-02",
+   "senest_bekraeftet": "2004-06-02",
+   "lovskift_efter": []
+  }
+ ]
+}

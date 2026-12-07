@@ -1,0 +1,93 @@
+{
+ "id": "pl-06e4cad530816dca97b9",
+ "gruppe": {
+  "navn": "bestemmelse:miljøgodkendelsesbekendtgørelsen § 3",
+  "type": "bestemmelse",
+  "key": "miljøgodkendelsesbekendtgørelsen § 3",
+  "klynge": null
+ },
+ "antal_udsagn": 6,
+ "input_ids": [
+  "803fe6cf-70b6-4a0c-b884-cf2af0bc9acf#rs1",
+  "b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs2",
+  "54161092-a35e-470c-a371-120eaf9575ff#rs3",
+  "6fa9662f-40b4-48fa-9f13-4c64abedf875#rs1",
+  "5c86bba2-e696-44cc-8679-fa2cb8350a7d#rs9",
+  "024d52e5-3013-4fde-a188-1d82b2b4ce77#rs8"
+ ],
+ "input_hash": "be5dfb74bb487200",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 2954,
+  "output_tokens": 2901,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Godkendelsespligtens omfang – hele virksomheden og afgrænsning over for tilgrænsende anlæg\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at godkendelsespligten omfatter alle forurenende aktiviteter på virksomheden. Det gælder også aktiviteter, der er teknisk og forureningsmæssigt forbundet hermed, fx et tilhørende parkeringsareal [6fa9662f-40b4-48fa-9f13-4c64abedf875#rs1] [024d52e5-3013-4fde-a188-1d82b2b4ce77#rs8]. Drives en listevirksomhed hen over en kommunegrænse, skal kommunerne behandle godkendelsessagen i fællesskab. En godkendelse meddelt af kun den ene kommune, som ikke omfatter alle forureningsforhold, lider af en væsentlig mangel og fører til ophævelse og hjemvisning. Nævnet fastholder sin tidligere endelige stillingtagen, når der ikke er kommet nye oplysninger af betydning [6fa9662f-40b4-48fa-9f13-4c64abedf875#rs1]. Omvendt kan anlæg på samme eller tilgrænsende ejendomme godkendes hver for sig, når de drives af forskellige juridiske enheder med hvert sit driftsansvar. Det gælder to motorsportsbaner drevet af henholdsvis en forening og et ApS på grundlag af særskilte ansøgninger [5c86bba2-e696-44cc-8679-fa2cb8350a7d#rs9] og to tilgrænsende biogasanlæg [024d52e5-3013-4fde-a188-1d82b2b4ce77#rs8]. Ved separate godkendelser skal den samlede belastning, fx støj, dog tages i betragtning, og aktiviteterne bør koordineres [5c86bba2-e696-44cc-8679-fa2cb8350a7d#rs9]. Afgørende er derfor, hvem der driver og har ansvaret for aktiviteterne. Er det samme virksomhed, skal alle forurenende dele med i godkendelsen. Er der adskilte juridiske enheder med selvstændigt driftsansvar, kan anlæggene godkendes særskilt. Praksis bygger på få afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"6fa9662f-40b4-48fa-9f13-4c64abedf875#rs1\",\"024d52e5-3013-4fde-a188-1d82b2b4ce77#rs8\"],\"stoettende\":[\"5c86bba2-e696-44cc-8679-fa2cb8350a7d#rs9\"],\"afvigende\":[]},{\"titel\":\"Godkendelsesmyndighed ved (s)-mærkede listevirksomheder\",\"gaeldende_praksis\":\"Udøver en virksomhed en (s)-mærket aktivitet, er den statslige myndighed godkendelsesmyndighed for den samlede virksomhed. Det omfatter både hoved- og biaktiviteter under andre listepunkter, og myndigheden er dermed også tilsynsmyndighed [803fe6cf-70b6-4a0c-b884-cf2af0bc9acf#rs1]. Etableres et godkendelsespligtigt anlæg på en (s)-mærket virksomhed, er Miljøstyrelsen også godkendelsesmyndighed for dette anlæg og skal tage stilling til det rette listepunkt. En kommunal godkendelse blev derfor ophævet. Det er dog kommunen, der efter affaldsreglerne afgør, om jord er farligt affald [b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs2]. Det afgørende er, at virksomheden har en (s)-mærket aktivitet, uanset om det anlæg, sagen angår, i sig selv er (s)-mærket. Praksis bygger på to afgørelser, hvoraf udsagnet fra 2010 bygger på et citat, der ikke kunne genfindes i afgørelsen.\",\"udvikling\":\"Afgørelsen fra 2010 nævner det statslige miljøcenter som myndighed, mens afgørelsen fra 2012 nævner Miljøstyrelsen [803fe6cf-70b6-4a0c-b884-cf2af0bc9acf#rs1] [b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs2]. Det afspejler en ændring i den statslige myndighedsstruktur og ikke en ændring i nævnets praksis.\",\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2012, og praksis er ikke bekræftet siden.\",\"ledende\":[\"b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs2\"],\"stoettende\":[\"803fe6cf-70b6-4a0c-b884-cf2af0bc9acf#rs1\"],\"afvigende\":[]},{\"titel\":\"Tærskler i listepunkter – motorsportsbaner under 5 dage om året\",\"gaeldende_praksis\":\"Udendørs motorsportsbaner er kun godkendelsespligtige efter listepunkt H 201, hvis de anvendes 5 dage om året eller mere. Et motorløb med 3 løbsdage er derfor ikke godkendelsespligtigt. Miljøgener skal i så fald reguleres ved påbud efter miljøbeskyttelseslovens § 42, og myndigheden kan ikke i stedet meddele en tilladelse efter miljøbeskyttelsesloven. En sådan tilladelse blev ophævet og sagen hjemvist [54161092-a35e-470c-a371-120eaf9575ff#rs3]. Afgørende er antallet af anvendelsesdage pr. år. Praksis bygger på en enkelt afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Praksis bygger på en enkelt afgørelse fra 2018, som ikke er fraveget.\",\"ledende\":[\"54161092-a35e-470c-a371-120eaf9575ff#rs3\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Godkendelsespligtens omfang – hele virksomheden og afgrænsning over for tilgrænsende anlæg",
+   "gaeldende_praksis": "Nævnet lægger til grund, at godkendelsespligten omfatter alle forurenende aktiviteter på virksomheden. Det gælder også aktiviteter, der er teknisk og forureningsmæssigt forbundet hermed, fx et tilhørende parkeringsareal [6fa9662f-40b4-48fa-9f13-4c64abedf875#rs1] [024d52e5-3013-4fde-a188-1d82b2b4ce77#rs8]. Drives en listevirksomhed hen over en kommunegrænse, skal kommunerne behandle godkendelsessagen i fællesskab. En godkendelse meddelt af kun den ene kommune, som ikke omfatter alle forureningsforhold, lider af en væsentlig mangel og fører til ophævelse og hjemvisning. Nævnet fastholder sin tidligere endelige stillingtagen, når der ikke er kommet nye oplysninger af betydning [6fa9662f-40b4-48fa-9f13-4c64abedf875#rs1]. Omvendt kan anlæg på samme eller tilgrænsende ejendomme godkendes hver for sig, når de drives af forskellige juridiske enheder med hvert sit driftsansvar. Det gælder to motorsportsbaner drevet af henholdsvis en forening og et ApS på grundlag af særskilte ansøgninger [5c86bba2-e696-44cc-8679-fa2cb8350a7d#rs9] og to tilgrænsende biogasanlæg [024d52e5-3013-4fde-a188-1d82b2b4ce77#rs8]. Ved separate godkendelser skal den samlede belastning, fx støj, dog tages i betragtning, og aktiviteterne bør koordineres [5c86bba2-e696-44cc-8679-fa2cb8350a7d#rs9]. Afgørende er derfor, hvem der driver og har ansvaret for aktiviteterne. Er det samme virksomhed, skal alle forurenende dele med i godkendelsen. Er der adskilte juridiske enheder med selvstændigt driftsansvar, kan anlæggene godkendes særskilt. Praksis bygger på få afgørelser.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "6fa9662f-40b4-48fa-9f13-4c64abedf875#rs1",
+    "024d52e5-3013-4fde-a188-1d82b2b4ce77#rs8"
+   ],
+   "stoettende": [
+    "5c86bba2-e696-44cc-8679-fa2cb8350a7d#rs9"
+   ],
+   "afvigende": [],
+   "id": "pl-06e4cad530816dca97b9-1",
+   "periode_fra": "2019-12-23",
+   "periode_til": "2025-11-07",
+   "senest_bekraeftet": "2025-11-07",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Godkendelsesmyndighed ved (s)-mærkede listevirksomheder",
+   "gaeldende_praksis": "Udøver en virksomhed en (s)-mærket aktivitet, er den statslige myndighed godkendelsesmyndighed for den samlede virksomhed. Det omfatter både hoved- og biaktiviteter under andre listepunkter, og myndigheden er dermed også tilsynsmyndighed [803fe6cf-70b6-4a0c-b884-cf2af0bc9acf#rs1]. Etableres et godkendelsespligtigt anlæg på en (s)-mærket virksomhed, er Miljøstyrelsen også godkendelsesmyndighed for dette anlæg og skal tage stilling til det rette listepunkt. En kommunal godkendelse blev derfor ophævet. Det er dog kommunen, der efter affaldsreglerne afgør, om jord er farligt affald [b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs2]. Det afgørende er, at virksomheden har en (s)-mærket aktivitet, uanset om det anlæg, sagen angår, i sig selv er (s)-mærket. Praksis bygger på to afgørelser, hvoraf udsagnet fra 2010 bygger på et citat, der ikke kunne genfindes i afgørelsen.",
+   "udvikling": "Afgørelsen fra 2010 nævner det statslige miljøcenter som myndighed, mens afgørelsen fra 2012 nævner Miljøstyrelsen [803fe6cf-70b6-4a0c-b884-cf2af0bc9acf#rs1] [b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs2]. Det afspejler en ændring i den statslige myndighedsstruktur og ikke en ændring i nævnets praksis.",
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2012, og praksis er ikke bekræftet siden.",
+   "ledende": [
+    "b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs2"
+   ],
+   "stoettende": [
+    "803fe6cf-70b6-4a0c-b884-cf2af0bc9acf#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-06e4cad530816dca97b9-2",
+   "periode_fra": "2010-05-28",
+   "periode_til": "2012-10-19",
+   "senest_bekraeftet": "2012-10-19",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Tærskler i listepunkter – motorsportsbaner under 5 dage om året",
+   "gaeldende_praksis": "Udendørs motorsportsbaner er kun godkendelsespligtige efter listepunkt H 201, hvis de anvendes 5 dage om året eller mere. Et motorløb med 3 løbsdage er derfor ikke godkendelsespligtigt. Miljøgener skal i så fald reguleres ved påbud efter miljøbeskyttelseslovens § 42, og myndigheden kan ikke i stedet meddele en tilladelse efter miljøbeskyttelsesloven. En sådan tilladelse blev ophævet og sagen hjemvist [54161092-a35e-470c-a371-120eaf9575ff#rs3]. Afgørende er antallet af anvendelsesdage pr. år. Praksis bygger på en enkelt afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Praksis bygger på en enkelt afgørelse fra 2018, som ikke er fraveget.",
+   "ledende": [
+    "54161092-a35e-470c-a371-120eaf9575ff#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-06e4cad530816dca97b9-3",
+   "periode_fra": "2018-01-29",
+   "periode_til": "2018-01-29",
+   "senest_bekraeftet": "2018-01-29",
+   "lovskift_efter": []
+  }
+ ]
+}

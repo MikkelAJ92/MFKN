@@ -1,0 +1,73 @@
+{
+ "id": "pl-af6f9a37c3c9d9d5811c",
+ "gruppe": {
+  "navn": "bestemmelse:restproduktbekendtgørelsen § 7",
+  "type": "bestemmelse",
+  "key": "restproduktbekendtgørelsen § 7",
+  "klynge": null
+ },
+ "antal_udsagn": 5,
+ "input_ids": [
+  "57da1501-d1bd-4529-8d48-60030b80abcc#rs2",
+  "5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2",
+  "79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1",
+  "d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1",
+  "d3b61622-bc6b-456e-ac81-f97169111d87#rs1"
+ ],
+ "input_hash": "884763415ca9ff97",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 3228,
+  "output_tokens": 1956,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Klageadgang over kommunens dispensation efter restproduktbekendtgørelsens § 7\",\"gaeldende_praksis\":\"Nævnet afviser klager over kommunalbestyrelsens dispensationer efter restproduktbekendtgørelsens § 7. Efter bekendtgørelsens § 19 kan kommunalbestyrelsens afgørelser efter bekendtgørelsen alene påklages til nævnet, i det omfang de er truffet efter § 16, stk. 4. Dispensationer efter § 7 er derfor afskåret fra administrativ rekurs, og nævnet har ikke kompetence til at behandle klager over dem [79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1] [d3b61622-bc6b-456e-ac81-f97169111d87#rs1]. Det afgørende er, hvilken hjemmel kommunen faktisk har truffet afgørelsen i medfør af. I begge sager var der tale om dispensation fra kravene i bilag 5 til anvendelse af kategori 3-slagger, i den ene sag om en lagtykkelse over 1 m under fundamenter og gulve i staldbygninger [79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"d3b61622-bc6b-456e-ac81-f97169111d87#rs1\",\"79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Rækkevidden af § 7-dispensation og grænsen til tilladelse efter miljøbeskyttelsesloven ved anvendelse af restprodukter\",\"gaeldende_praksis\":\"Anvendelse af restprodukter kan kun ske efter restproduktbekendtgørelsen, når produktet og anvendelsen falder inden for bekendtgørelsens kategorier og betingelser. Ellers kræver anvendelsen tilladelse efter miljøbeskyttelsesloven. Restprodukter, der overskrider grænseværdierne for kategori 3 i bilag 6, falder helt uden for bekendtgørelsens kategorier [57da1501-d1bd-4529-8d48-60030b80abcc#rs2]. Kategori 3-restprodukter, der ikke opfylder anvendelsesbetingelserne, fx kravet om en lagtykkelse på højst 1 m, kan heller ikke anvendes efter bekendtgørelsen, medmindre der er meddelt dispensation efter § 7. Uden dispensation skal tilladelse gives efter miljøbeskyttelsesloven [57da1501-d1bd-4529-8d48-60030b80abcc#rs2]. Nævnet har præciseret, at der efter § 7 kan dispenseres fra anvendelseskravene i bilagene, men ikke fra typen af bygge- og anlægsarbejde. Anvendelse af kategori 3 til anlægstyper uden for bilag 5 skal derfor reguleres efter miljøbeskyttelsesloven. Plansiloer er således betragtet som 'pladser' under bilag 4 og ikke omfattet af bilag 5. Her lagde nævnet vægt på det tekniske grundlag og beregningsforudsætningerne for pladser med tæt belægning [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2]. Udlægning af kategori 3-slagger i en højde over 1 m falder uden for bilag 5 og kræver tilladelse. Et permanent køreareal med slagger som bundsikring er anset for et anlæg, der nyttiggør ikke-farligt affald (K 206), og kræver dermed godkendelse efter miljøbeskyttelseslovens § 33. Nævnet lagde vægt på, at anlægget var permanent, at slaggen ellers skulle bortskaffes, og at anlægget ellers skulle etableres med andet materiale [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1]. Afgørende fakta er dermed restproduktets kategori, lagtykkelsen, anlægstypen og om der foreligger en § 7-dispensation.\",\"udvikling\":\"Afgørelsen fra 2016 vedrører bekendtgørelse nr. 1662 af 21. december 2010 [57da1501-d1bd-4529-8d48-60030b80abcc#rs2]. De senere afgørelser fra 2019 og 2022 henviser til bilag 5 som det relevante bilag for kategori 3-anvendelser [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2] [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1]. Der ses ikke en ændring i nævnets praksis. Afgørelserne bygger konsekvent på, at anvendelse uden for bekendtgørelsens rammer kræver tilladelse efter miljøbeskyttelsesloven.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2\",\"d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1\"],\"stoettende\":[\"57da1501-d1bd-4529-8d48-60030b80abcc#rs2\"],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Klageadgang over kommunens dispensation efter restproduktbekendtgørelsens § 7",
+   "gaeldende_praksis": "Nævnet afviser klager over kommunalbestyrelsens dispensationer efter restproduktbekendtgørelsens § 7. Efter bekendtgørelsens § 19 kan kommunalbestyrelsens afgørelser efter bekendtgørelsen alene påklages til nævnet, i det omfang de er truffet efter § 16, stk. 4. Dispensationer efter § 7 er derfor afskåret fra administrativ rekurs, og nævnet har ikke kompetence til at behandle klager over dem [79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1] [d3b61622-bc6b-456e-ac81-f97169111d87#rs1]. Det afgørende er, hvilken hjemmel kommunen faktisk har truffet afgørelsen i medfør af. I begge sager var der tale om dispensation fra kravene i bilag 5 til anvendelse af kategori 3-slagger, i den ene sag om en lagtykkelse over 1 m under fundamenter og gulve i staldbygninger [79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "d3b61622-bc6b-456e-ac81-f97169111d87#rs1",
+    "79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-af6f9a37c3c9d9d5811c-1",
+   "periode_fra": "2020-10-06",
+   "periode_til": "2026-04-24",
+   "senest_bekraeftet": "2026-04-24",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Rækkevidden af § 7-dispensation og grænsen til tilladelse efter miljøbeskyttelsesloven ved anvendelse af restprodukter",
+   "gaeldende_praksis": "Anvendelse af restprodukter kan kun ske efter restproduktbekendtgørelsen, når produktet og anvendelsen falder inden for bekendtgørelsens kategorier og betingelser. Ellers kræver anvendelsen tilladelse efter miljøbeskyttelsesloven. Restprodukter, der overskrider grænseværdierne for kategori 3 i bilag 6, falder helt uden for bekendtgørelsens kategorier [57da1501-d1bd-4529-8d48-60030b80abcc#rs2]. Kategori 3-restprodukter, der ikke opfylder anvendelsesbetingelserne, fx kravet om en lagtykkelse på højst 1 m, kan heller ikke anvendes efter bekendtgørelsen, medmindre der er meddelt dispensation efter § 7. Uden dispensation skal tilladelse gives efter miljøbeskyttelsesloven [57da1501-d1bd-4529-8d48-60030b80abcc#rs2]. Nævnet har præciseret, at der efter § 7 kan dispenseres fra anvendelseskravene i bilagene, men ikke fra typen af bygge- og anlægsarbejde. Anvendelse af kategori 3 til anlægstyper uden for bilag 5 skal derfor reguleres efter miljøbeskyttelsesloven. Plansiloer er således betragtet som 'pladser' under bilag 4 og ikke omfattet af bilag 5. Her lagde nævnet vægt på det tekniske grundlag og beregningsforudsætningerne for pladser med tæt belægning [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2]. Udlægning af kategori 3-slagger i en højde over 1 m falder uden for bilag 5 og kræver tilladelse. Et permanent køreareal med slagger som bundsikring er anset for et anlæg, der nyttiggør ikke-farligt affald (K 206), og kræver dermed godkendelse efter miljøbeskyttelseslovens § 33. Nævnet lagde vægt på, at anlægget var permanent, at slaggen ellers skulle bortskaffes, og at anlægget ellers skulle etableres med andet materiale [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1]. Afgørende fakta er dermed restproduktets kategori, lagtykkelsen, anlægstypen og om der foreligger en § 7-dispensation.",
+   "udvikling": "Afgørelsen fra 2016 vedrører bekendtgørelse nr. 1662 af 21. december 2010 [57da1501-d1bd-4529-8d48-60030b80abcc#rs2]. De senere afgørelser fra 2019 og 2022 henviser til bilag 5 som det relevante bilag for kategori 3-anvendelser [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2] [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1]. Der ses ikke en ændring i nævnets praksis. Afgørelserne bygger konsekvent på, at anvendelse uden for bekendtgørelsens rammer kræver tilladelse efter miljøbeskyttelsesloven.",
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2",
+    "d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1"
+   ],
+   "stoettende": [
+    "57da1501-d1bd-4529-8d48-60030b80abcc#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-af6f9a37c3c9d9d5811c-2",
+   "periode_fra": "2016-08-29",
+   "periode_til": "2022-01-31",
+   "senest_bekraeftet": "2022-01-31",
+   "lovskift_efter": []
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "id": "pl-c8a927973d656d9e9d2d",
+ "gruppe": {
+  "navn": "bestemmelse:risikobekendtgørelsen § 3",
+  "type": "bestemmelse",
+  "key": "risikobekendtgørelsen § 3",
+  "klynge": null
+ },
+ "antal_udsagn": 4,
+ "input_ids": [
+  "b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs3",
+  "e97d9a60-bece-4e46-bb98-69b0da359868#rs2",
+  "e97d9a60-bece-4e46-bb98-69b0da359868#rs5",
+  "0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2"
+ ],
+ "input_hash": "40e72565f05a4bcb",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 2652,
+  "output_tokens": 2899,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Miljømyndighedens kompetence til at vurdere sikkerhedsforhold på risikovirksomheder\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at sikkerhedsforholdene på en risikovirksomhed skal vurderes af miljømyndigheden efter risikobekendtgørelsen som led i miljøgodkendelsen. Vilkår om sikkerhedsmæssige forhold, herunder sikring mod oversvømmelse, hører under miljøgodkendelsen. De kan derfor ikke vurderes inden for rammerne af en § 19-tilladelse fra kommunen. Nævnet har forudsat, at godkendelsesmyndigheden konkret vurderer sikringsforanstaltningerne med inddragelse af sagkundskab og vurderer anlæggets indvirkning på naboejendomme [b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs3]. I den sag var virksomheden en kolonne 3-risikovirksomhed, den lå i et udpeget risikoområde for oversvømmelse, og der var ikke foretaget nogen vurdering af sikkerhedsforholdene. Anlæg, der også er omfattet af reglerne om trykbærende udstyr, er ikke undtaget fra risikobekendtgørelsen, fordi undtagelserne er angivet udtømmende i § 1, stk. 6. Miljømyndigheden er derfor kompetent til at vurdere sikkerhedsniveauet og stille vilkår for fx et ammoniakkøleanlæg. Nævnet begrundede dette med, at risikovurderingen har et bredere sigte end trykdirektivet: miljømyndigheden skal varetage hensyn til omgivelserne ud fra anlæggets konkrete beliggenhed. Nævnet henviste desuden til en længerevarende praksis for, at miljømyndigheden træffer afgørelse om sikkerhedsniveauet ved ammoniakanlæg [e97d9a60-bece-4e46-bb98-69b0da359868#rs2]. Det indgik i den sag, at anlægget lå under 200 m fra følsom arealanvendelse, og at hverken beredskabet eller Arbejdstilsynet selv fandt at skulle træffe afgørelse. Praksis bygger på to afgørelser, hvoraf kun den ene har central vægt.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse på linjen er fra 2015, og den senere afgørelse fra 2020 henviser til Seveso III-direktivet, så det er usikkert, om retsgrundlaget er uændret.\",\"ledende\":[\"e97d9a60-bece-4e46-bb98-69b0da359868#rs2\"],\"stoettende\":[\"b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs3\"],\"afvigende\":[]},{\"titel\":\"Dokumentation for acceptabelt sikkerhedsniveau over for omboende — risikoberegninger og acceptkriterier\",\"gaeldende_praksis\":\"Nævnet har lagt virksomhedens eget sikkerhedsdokument og de anvendte risikometoder og -vurderinger til grund. Viser disse en risiko over acceptkriterierne, foreligger der ikke dokumentation for et acceptabelt sikkerhedsniveau for de omboende [e97d9a60-bece-4e46-bb98-69b0da359868#rs5]. Afgørende i sagen var en beregnet individuel dødsrisiko for den mest udsatte nabo på 1,8 x 10-5 pr. år mod kriteriet 1 x 10-6 pr. år i Miljøprojekt 112. Dertil kom, at isorisikokurven for 10-5 rakte uden for skel, og at kurven for 10-6 rakte ind i et boligområde. Praksis beror på én afgørelse om et ammoniakkøleanlæg.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på en afgørelse fra 2015 og er ikke bekræftet senere.\",\"ledende\":[\"e97d9a60-bece-4e46-bb98-69b0da359868#rs5\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Jævnlig midlertidig henstilling af farlige stoffer i forbindelse med transport (§ 3, stk. 1, nr. 3, litra b)\",\"gaeldende_praksis\":\"Myndigheden skal foretage en konkret vurdering af, om en transportvirksomhed er omfattet af bestemmelsen om arealer, der jævnligt anvendes til midlertidig henstilling af farlige stoffer. Vurderingen skal inddrage tidsrummet og regelmæssigheden for henstillingen, risikoen for omgivelserne (herunder dominoeffekt), alle relevante farlige stoffer og omgivelsernes beskaffenhed. Myndigheden skal i nødvendigt omfang rådføre sig med andre risikomyndigheder [0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2]. Gods, der ikke straksind- eller udskibes, anses for henstillet. Henstilling med en vis regelmæssighed, fx som fast tilbagevendende hændelser, er jævnlig. I den konkrete sag fandt nævnet, at den ekstra håndtering ved henstilling betød, at selv meget korte henstillinger burde omfattes af sikkerhedshensyn [0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2]. Nævnet underkendte dermed kommunens skematiske kriterium om, at henstillingen både skulle vare over 4 timer og udgøre over 5 % af tiden i en måned. Afgørende fakta var, at tærskelværdierne blev overskredet 26 gange årligt, at der ikke skete straksind- og udskibning eller aftalt direkte afhentning, og at fyrværkeri blev modtaget som fast tilbagevendende hændelse på forudsigelige tidspunkter. Praksis beror på én afgørelse om en havneterminal.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Afgørelsen er fra 2020 og anvender reglerne i lyset af Seveso III-direktivet, men linjen er ikke bekræftet af senere afgørelser.\",\"ledende\":[\"0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Miljømyndighedens kompetence til at vurdere sikkerhedsforhold på risikovirksomheder",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at sikkerhedsforholdene på en risikovirksomhed skal vurderes af miljømyndigheden efter risikobekendtgørelsen som led i miljøgodkendelsen. Vilkår om sikkerhedsmæssige forhold, herunder sikring mod oversvømmelse, hører under miljøgodkendelsen. De kan derfor ikke vurderes inden for rammerne af en § 19-tilladelse fra kommunen. Nævnet har forudsat, at godkendelsesmyndigheden konkret vurderer sikringsforanstaltningerne med inddragelse af sagkundskab og vurderer anlæggets indvirkning på naboejendomme [b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs3]. I den sag var virksomheden en kolonne 3-risikovirksomhed, den lå i et udpeget risikoområde for oversvømmelse, og der var ikke foretaget nogen vurdering af sikkerhedsforholdene. Anlæg, der også er omfattet af reglerne om trykbærende udstyr, er ikke undtaget fra risikobekendtgørelsen, fordi undtagelserne er angivet udtømmende i § 1, stk. 6. Miljømyndigheden er derfor kompetent til at vurdere sikkerhedsniveauet og stille vilkår for fx et ammoniakkøleanlæg. Nævnet begrundede dette med, at risikovurderingen har et bredere sigte end trykdirektivet: miljømyndigheden skal varetage hensyn til omgivelserne ud fra anlæggets konkrete beliggenhed. Nævnet henviste desuden til en længerevarende praksis for, at miljømyndigheden træffer afgørelse om sikkerhedsniveauet ved ammoniakanlæg [e97d9a60-bece-4e46-bb98-69b0da359868#rs2]. Det indgik i den sag, at anlægget lå under 200 m fra følsom arealanvendelse, og at hverken beredskabet eller Arbejdstilsynet selv fandt at skulle træffe afgørelse. Praksis bygger på to afgørelser, hvoraf kun den ene har central vægt.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse på linjen er fra 2015, og den senere afgørelse fra 2020 henviser til Seveso III-direktivet, så det er usikkert, om retsgrundlaget er uændret.",
+   "ledende": [
+    "e97d9a60-bece-4e46-bb98-69b0da359868#rs2"
+   ],
+   "stoettende": [
+    "b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-c8a927973d656d9e9d2d-1",
+   "periode_fra": "2012-10-19",
+   "periode_til": "2015-01-21",
+   "senest_bekraeftet": "2015-01-21",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Dokumentation for acceptabelt sikkerhedsniveau over for omboende — risikoberegninger og acceptkriterier",
+   "gaeldende_praksis": "Nævnet har lagt virksomhedens eget sikkerhedsdokument og de anvendte risikometoder og -vurderinger til grund. Viser disse en risiko over acceptkriterierne, foreligger der ikke dokumentation for et acceptabelt sikkerhedsniveau for de omboende [e97d9a60-bece-4e46-bb98-69b0da359868#rs5]. Afgørende i sagen var en beregnet individuel dødsrisiko for den mest udsatte nabo på 1,8 x 10-5 pr. år mod kriteriet 1 x 10-6 pr. år i Miljøprojekt 112. Dertil kom, at isorisikokurven for 10-5 rakte uden for skel, og at kurven for 10-6 rakte ind i et boligområde. Praksis beror på én afgørelse om et ammoniakkøleanlæg.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Linjen bygger alene på en afgørelse fra 2015 og er ikke bekræftet senere.",
+   "ledende": [
+    "e97d9a60-bece-4e46-bb98-69b0da359868#rs5"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-c8a927973d656d9e9d2d-2",
+   "periode_fra": "2015-01-21",
+   "periode_til": "2015-01-21",
+   "senest_bekraeftet": "2015-01-21",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Jævnlig midlertidig henstilling af farlige stoffer i forbindelse med transport (§ 3, stk. 1, nr. 3, litra b)",
+   "gaeldende_praksis": "Myndigheden skal foretage en konkret vurdering af, om en transportvirksomhed er omfattet af bestemmelsen om arealer, der jævnligt anvendes til midlertidig henstilling af farlige stoffer. Vurderingen skal inddrage tidsrummet og regelmæssigheden for henstillingen, risikoen for omgivelserne (herunder dominoeffekt), alle relevante farlige stoffer og omgivelsernes beskaffenhed. Myndigheden skal i nødvendigt omfang rådføre sig med andre risikomyndigheder [0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2]. Gods, der ikke straksind- eller udskibes, anses for henstillet. Henstilling med en vis regelmæssighed, fx som fast tilbagevendende hændelser, er jævnlig. I den konkrete sag fandt nævnet, at den ekstra håndtering ved henstilling betød, at selv meget korte henstillinger burde omfattes af sikkerhedshensyn [0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2]. Nævnet underkendte dermed kommunens skematiske kriterium om, at henstillingen både skulle vare over 4 timer og udgøre over 5 % af tiden i en måned. Afgørende fakta var, at tærskelværdierne blev overskredet 26 gange årligt, at der ikke skete straksind- og udskibning eller aftalt direkte afhentning, og at fyrværkeri blev modtaget som fast tilbagevendende hændelse på forudsigelige tidspunkter. Praksis beror på én afgørelse om en havneterminal.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Afgørelsen er fra 2020 og anvender reglerne i lyset af Seveso III-direktivet, men linjen er ikke bekræftet af senere afgørelser.",
+   "ledende": [
+    "0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-c8a927973d656d9e9d2d-3",
+   "periode_fra": "2020-06-12",
+   "periode_til": "2020-06-12",
+   "senest_bekraeftet": "2020-06-12",
+   "lovskift_efter": []
+  }
+ ]
+}

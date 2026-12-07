@@ -1,0 +1,87 @@
+{
+ "id": "pl-1e780d19bce3489a11e6",
+ "gruppe": {
+  "navn": "bestemmelse:miljøbeskyttelsesloven § 40",
+  "type": "bestemmelse",
+  "key": "miljøbeskyttelsesloven § 40",
+  "klynge": null
+ },
+ "antal_udsagn": 4,
+ "input_ids": [
+  "5268fbf2-3137-4d37-acfe-8e97444942c1#rs1",
+  "5268fbf2-3137-4d37-acfe-8e97444942c1#rs2",
+  "a186f980-7ecd-4c4e-b02e-5fdb1480cf32#rs2",
+  "70506e36-aa55-40c9-9fcd-68de17b8edd4#rs1"
+ ],
+ "input_hash": "ecaef8fcbd29f6e5",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 2640,
+  "output_tokens": 2911,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Kompetenceforskydning fra kommunalbestyrelsen ved kommunens særlige interesse i virksomheden (analog anvendelse af § 40, stk. 2)\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at det efter almindelige forvaltningsretlige regler om speciel inhabilitet afgøres, om godkendelseskompetencen skal flyttes fra kommunalbestyrelsen til den myndighed, der godkender kommunalt drevet virksomhed (dengang amtsrådet). Reglen i § 40, stk. 2, kan anvendes analogt på en virksomhed, som ikke drives af kommunen, når kommunen har en sådan interesse i eller tilknytning til virksomheden, at hensynene bag bestemmelsen bedst tilgodeses ved kompetenceforskydning [5268fbf2-3137-4d37-acfe-8e97444942c1#rs1]. Afgørende er konkret, om berørte, fx omboende, kan få berettiget tvivl om, hvorvidt godkendelsen kan være præget af andre hensyn end virksomhedens interesse i godkendelse og hensynet til miljøbeskyttelse [5268fbf2-3137-4d37-acfe-8e97444942c1#rs1]. I sagen om en skydebane drevet af en selvejende institution lagde nævnet ved en samlet vurdering navnlig vægt på, at kommunen havde afholdt ikke ubetydelige udgifter (260.000 kr.) til støjvolde, som var en forudsætning for godkendelsen med de fastsatte støjgrænsevilkår og den tilladte skydeaktivitet. Desuden blev der lagt vægt på kommunens øvrige tilknytning: arealet var stillet vederlagsfrit til rådighed, banen var flyttet efter kommunens ønske, og kommunen ydede driftstilskud. Endelig indgik en ombudsmandsudtalelse i en lignende sag [5268fbf2-3137-4d37-acfe-8e97444942c1#rs2]. Praksis bygger på én afgørelse og beror på en konkret helhedsvurdering af kommunens økonomiske og øvrige engagement.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger alene på en afgørelse fra 2001, som forudsætter amtsrådet som godkendelsesmyndighed for kommunal virksomhed, og den er ikke bekræftet siden.\",\"ledende\":[\"5268fbf2-3137-4d37-acfe-8e97444942c1#rs1\",\"5268fbf2-3137-4d37-acfe-8e97444942c1#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Afgrænsning af virksomheden ved fastlæggelse af godkendelsesmyndighed – geografisk adskilte anlæg med fælles ejer\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at godkendelsesordningen omfatter listevirksomhed tilknyttet fast ejendom. Den enkelte virksomhed skal afgrænses geografisk og konkret under hensyn til bedømmelsen af forureningen, og afgrænsningen vil ofte være forholdsvis snæver [a186f980-7ecd-4c4e-b02e-5fdb1480cf32#rs2]. Fælles ejerskab gør ikke et geografisk adskilt anlæg til en del af samme virksomhed. Et anlæg er ikke teknisk og forureningsmæssigt forbundet med hovedvirksomheden, når hovedvirksomhedens drift ikke er direkte afhængig af anlægget [a186f980-7ecd-4c4e-b02e-5fdb1480cf32#rs2]. Derfor var en udbringningstank, der lå mindst 6,5 km fra en (s)-mærket kartoffelmelsfabrik og var forbundet med den via en trykledning, ikke en del af fabrikken. Miljøstyrelsen var dermed ikke godkendelsesmyndighed for tanken efter godkendelsesbekendtgørelsens § 5, stk. 2, og afgørelsen blev ophævet. Afgørende fakta var, at fabrikkens drift ikke var direkte afhængig af anlægget, og afstanden mellem lokaliteterne. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Afgørelsen er fra 2017 og er ikke bekræftet af senere afgørelser i materialet, men intet angivet lovskift har betydning.\",\"ledende\":[\"a186f980-7ecd-4c4e-b02e-5fdb1480cf32#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klage over kommunens manglende miljøvurderingsafgørelse, når Miljøstyrelsen har godkendelseskompetencen efter § 40\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at kun afgørelser i forvaltningsretlig forstand truffet efter miljøvurderingsloven kan påklages efter lovens § 49, stk. 1. Er godkendelseskompetencen for projektet henlagt til Miljøstyrelsen efter miljøbeskyttelseslovens § 40, er styrelsen VVM-myndighed. En kommunes manglende afgørelse efter miljøvurderingsloven i forbindelse med en landzonetilladelse og lokalplandispensation kan derfor ikke påklages, fordi kommunen ikke er kompetent myndighed, og klagen afvises [70506e36-aa55-40c9-9fcd-68de17b8edd4#rs1]. Afgørende var, at kommunens afgørelse alene angik landzonetilladelse og lokalplandispensation, og at Miljøstyrelsen havde godkendelseskompetencen for anlægget. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Afgørelsen er fra 2020 og er ikke bekræftet af senere afgørelser i materialet, men intet angivet lovskift har betydning.\",\"ledende\":[\"70506e36-aa55-40c9-9fcd-68de17b8edd4#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Kompetenceforskydning fra kommunalbestyrelsen ved kommunens særlige interesse i virksomheden (analog anvendelse af § 40, stk. 2)",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at det efter almindelige forvaltningsretlige regler om speciel inhabilitet afgøres, om godkendelseskompetencen skal flyttes fra kommunalbestyrelsen til den myndighed, der godkender kommunalt drevet virksomhed (dengang amtsrådet). Reglen i § 40, stk. 2, kan anvendes analogt på en virksomhed, som ikke drives af kommunen, når kommunen har en sådan interesse i eller tilknytning til virksomheden, at hensynene bag bestemmelsen bedst tilgodeses ved kompetenceforskydning [5268fbf2-3137-4d37-acfe-8e97444942c1#rs1]. Afgørende er konkret, om berørte, fx omboende, kan få berettiget tvivl om, hvorvidt godkendelsen kan være præget af andre hensyn end virksomhedens interesse i godkendelse og hensynet til miljøbeskyttelse [5268fbf2-3137-4d37-acfe-8e97444942c1#rs1]. I sagen om en skydebane drevet af en selvejende institution lagde nævnet ved en samlet vurdering navnlig vægt på, at kommunen havde afholdt ikke ubetydelige udgifter (260.000 kr.) til støjvolde, som var en forudsætning for godkendelsen med de fastsatte støjgrænsevilkår og den tilladte skydeaktivitet. Desuden blev der lagt vægt på kommunens øvrige tilknytning: arealet var stillet vederlagsfrit til rådighed, banen var flyttet efter kommunens ønske, og kommunen ydede driftstilskud. Endelig indgik en ombudsmandsudtalelse i en lignende sag [5268fbf2-3137-4d37-acfe-8e97444942c1#rs2]. Praksis bygger på én afgørelse og beror på en konkret helhedsvurdering af kommunens økonomiske og øvrige engagement.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Praksis bygger alene på en afgørelse fra 2001, som forudsætter amtsrådet som godkendelsesmyndighed for kommunal virksomhed, og den er ikke bekræftet siden.",
+   "ledende": [
+    "5268fbf2-3137-4d37-acfe-8e97444942c1#rs1",
+    "5268fbf2-3137-4d37-acfe-8e97444942c1#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-1e780d19bce3489a11e6-1",
+   "periode_fra": "2001-06-26",
+   "periode_til": "2001-06-26",
+   "senest_bekraeftet": "2001-06-26",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Afgrænsning af virksomheden ved fastlæggelse af godkendelsesmyndighed – geografisk adskilte anlæg med fælles ejer",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at godkendelsesordningen omfatter listevirksomhed tilknyttet fast ejendom. Den enkelte virksomhed skal afgrænses geografisk og konkret under hensyn til bedømmelsen af forureningen, og afgrænsningen vil ofte være forholdsvis snæver [a186f980-7ecd-4c4e-b02e-5fdb1480cf32#rs2]. Fælles ejerskab gør ikke et geografisk adskilt anlæg til en del af samme virksomhed. Et anlæg er ikke teknisk og forureningsmæssigt forbundet med hovedvirksomheden, når hovedvirksomhedens drift ikke er direkte afhængig af anlægget [a186f980-7ecd-4c4e-b02e-5fdb1480cf32#rs2]. Derfor var en udbringningstank, der lå mindst 6,5 km fra en (s)-mærket kartoffelmelsfabrik og var forbundet med den via en trykledning, ikke en del af fabrikken. Miljøstyrelsen var dermed ikke godkendelsesmyndighed for tanken efter godkendelsesbekendtgørelsens § 5, stk. 2, og afgørelsen blev ophævet. Afgørende fakta var, at fabrikkens drift ikke var direkte afhængig af anlægget, og afstanden mellem lokaliteterne. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Afgørelsen er fra 2017 og er ikke bekræftet af senere afgørelser i materialet, men intet angivet lovskift har betydning.",
+   "ledende": [
+    "a186f980-7ecd-4c4e-b02e-5fdb1480cf32#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-1e780d19bce3489a11e6-2",
+   "periode_fra": "2017-08-10",
+   "periode_til": "2017-08-10",
+   "senest_bekraeftet": "2017-08-10",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Klage over kommunens manglende miljøvurderingsafgørelse, når Miljøstyrelsen har godkendelseskompetencen efter § 40",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at kun afgørelser i forvaltningsretlig forstand truffet efter miljøvurderingsloven kan påklages efter lovens § 49, stk. 1. Er godkendelseskompetencen for projektet henlagt til Miljøstyrelsen efter miljøbeskyttelseslovens § 40, er styrelsen VVM-myndighed. En kommunes manglende afgørelse efter miljøvurderingsloven i forbindelse med en landzonetilladelse og lokalplandispensation kan derfor ikke påklages, fordi kommunen ikke er kompetent myndighed, og klagen afvises [70506e36-aa55-40c9-9fcd-68de17b8edd4#rs1]. Afgørende var, at kommunens afgørelse alene angik landzonetilladelse og lokalplandispensation, og at Miljøstyrelsen havde godkendelseskompetencen for anlægget. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Afgørelsen er fra 2020 og er ikke bekræftet af senere afgørelser i materialet, men intet angivet lovskift har betydning.",
+   "ledende": [
+    "70506e36-aa55-40c9-9fcd-68de17b8edd4#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-1e780d19bce3489a11e6-3",
+   "periode_fra": "2020-06-30",
+   "periode_til": "2020-06-30",
+   "senest_bekraeftet": "2020-06-30",
+   "lovskift_efter": []
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "pl-bc27571aca45d2ccf62a",
+ "gruppe": {
+  "navn": "bestemmelse:vandløbsloven § 1",
+  "type": "bestemmelse",
+  "key": "vandløbsloven § 1",
+  "klynge": null
+ },
+ "antal_udsagn": 5,
+ "input_ids": [
+  "380faa3a-ada9-4181-ba9b-ac370d526930#rs2",
+  "1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4",
+  "8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4",
+  "dbe57fb6-2ee2-4df1-a0b2-36e9a18c6dc9#rs2",
+  "d97769b8-4ba4-4cdb-8e75-46bc8f7f84e7#rs1"
+ ],
+ "input_hash": "8c993560ae58a29b",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 2691,
+  "output_tokens": 2451,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Medbenyttelse efter vandløbslovens § 63 – vandløbsmyndighedens vurdering af afvanding og miljøhensyn efter § 1\",\"gaeldende_praksis\":\"Nævnet læser vandløbslovens § 63 i sammenhæng med formålsbestemmelsen i § 1. Ved en tilladelse til medbenyttelse skal vandløbsmyndigheden sikre vandløbets benyttelse til vandafledning under hensyn til miljøkrav [380faa3a-ada9-4181-ba9b-ac370d526930#rs2]. Myndigheden skal derfor vurdere vandløbets hydrauliske kapacitet og sikre, at målsætningen for vandløbet kan opfyldes [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4].\\n\\nDe afvandingsmæssige konsekvenser vurderes ved at sammenligne med afstrømningen på det tidspunkt, hvor drænet blev etableret og dimensioneret. Nævnet efterprøver selv de kapacitetsberegninger, der ligger bag et udledningsvilkår. Et vilkår om maksimal udledning på 3,0 l/s blev anset for tilstrækkeligt, fordi det svarede til afledningen fra det befæstede areal ved drænets etablering i 1953. Det var desuden ubestridt, at målsætningen ikke blev påvirket negativt [380faa3a-ada9-4181-ba9b-ac370d526930#rs2].\\n\\nKravet om medbenyttertilladelse afhænger ikke af, om foranstaltningen er et offentligt eller privat vandløb. § 63 indeholder ingen sådan afgrænsning, og inddelingen i offentlige og private vandløb har primært betydning for vedligeholdelsespligten. En kommunes opfattelse af, at tilladelse kun skulle søges ved private rørlagte dræn eller vandløb, førte derfor til hjemvisning [8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4].\\n\\nAfledning af oppumpet grundvand, fx fra en prøvepumpning, til et vandløb kræver godkendelse efter § 63. Det kræver ikke udledningstilladelse efter miljøbeskyttelseslovens § 28, fordi grundvand ikke er spildevand [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4].\\n\\nPraksis er sparsom og bygger på få afgørelser. Udfaldet afhænger af konkrete kapacitetsforhold og af drænets historiske dimensionering.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"380faa3a-ada9-4181-ba9b-ac370d526930#rs2\",\"1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4\"],\"stoettende\":[\"8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4\"],\"afvigende\":[]},{\"titel\":\"Vandløbslovens anvendelsesområde – rørlagte dræn over for spildevandsanlæg\",\"gaeldende_praksis\":\"Vandløbsloven omfatter efter § 1, stk. 1, og § 2 bl.a. rørledninger og dræn, hvis tilstedeværelse og vedligeholdelse flere end en enkelt har interesse i. En vandførende rørstrækning, der navnlig transporterer drænvand fra omkringliggende markarealer, er derfor omfattet af vandløbsloven. Regulering af en lovligt eksisterende drænledning skal behandles efter reguleringsbekendtgørelsen [dbe57fb6-2ee2-4df1-a0b2-36e9a18c6dc9#rs2].\\n\\nVandløb skal dog afgrænses over for spildevandsanlæg, og en strækning kan ikke være begge dele på samme tid. En rørledning, der er optaget som spildevandsanlæg (regnvandsledning) i kommunens gældende spildevandsplan, er omfattet af miljøbeskyttelsesloven og ikke af vandløbsloven. Tilledning af drænvand dertil kræver tilslutningstilladelse efter miljøbeskyttelseslovens § 28, stk. 3, og ikke udledningstilladelse efter § 28, stk. 1 [d97769b8-4ba4-4cdb-8e75-46bc8f7f84e7#rs1].\\n\\nDet afgørende er optagelsen i den gældende spildevandsplan. Registrering som rørlagt vandløb i forsyningens ledningsdatabase eller optagelse i et ældre vandløbsregulativ (fra 1999) ændrer ikke på resultatet [d97769b8-4ba4-4cdb-8e75-46bc8f7f84e7#rs1].\\n\\nPraksis bygger på to afgørelser, som begge førte til ophævelse af kommunens afgørelse. Afgrænsningen beror på ledningens funktion og planmæssige status i den konkrete sag.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"d97769b8-4ba4-4cdb-8e75-46bc8f7f84e7#rs1\"],\"stoettende\":[\"dbe57fb6-2ee2-4df1-a0b2-36e9a18c6dc9#rs2\"],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Medbenyttelse efter vandløbslovens § 63 – vandløbsmyndighedens vurdering af afvanding og miljøhensyn efter § 1",
+   "gaeldende_praksis": "Nævnet læser vandløbslovens § 63 i sammenhæng med formålsbestemmelsen i § 1. Ved en tilladelse til medbenyttelse skal vandløbsmyndigheden sikre vandløbets benyttelse til vandafledning under hensyn til miljøkrav [380faa3a-ada9-4181-ba9b-ac370d526930#rs2]. Myndigheden skal derfor vurdere vandløbets hydrauliske kapacitet og sikre, at målsætningen for vandløbet kan opfyldes [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4].\n\nDe afvandingsmæssige konsekvenser vurderes ved at sammenligne med afstrømningen på det tidspunkt, hvor drænet blev etableret og dimensioneret. Nævnet efterprøver selv de kapacitetsberegninger, der ligger bag et udledningsvilkår. Et vilkår om maksimal udledning på 3,0 l/s blev anset for tilstrækkeligt, fordi det svarede til afledningen fra det befæstede areal ved drænets etablering i 1953. Det var desuden ubestridt, at målsætningen ikke blev påvirket negativt [380faa3a-ada9-4181-ba9b-ac370d526930#rs2].\n\nKravet om medbenyttertilladelse afhænger ikke af, om foranstaltningen er et offentligt eller privat vandløb. § 63 indeholder ingen sådan afgrænsning, og inddelingen i offentlige og private vandløb har primært betydning for vedligeholdelsespligten. En kommunes opfattelse af, at tilladelse kun skulle søges ved private rørlagte dræn eller vandløb, førte derfor til hjemvisning [8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4].\n\nAfledning af oppumpet grundvand, fx fra en prøvepumpning, til et vandløb kræver godkendelse efter § 63. Det kræver ikke udledningstilladelse efter miljøbeskyttelseslovens § 28, fordi grundvand ikke er spildevand [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4].\n\nPraksis er sparsom og bygger på få afgørelser. Udfaldet afhænger af konkrete kapacitetsforhold og af drænets historiske dimensionering.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "380faa3a-ada9-4181-ba9b-ac370d526930#rs2",
+    "1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4"
+   ],
+   "stoettende": [
+    "8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-bc27571aca45d2ccf62a-1",
+   "periode_fra": "2014-02-07",
+   "periode_til": "2018-06-12",
+   "senest_bekraeftet": "2018-06-12",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Vandløbslovens anvendelsesområde – rørlagte dræn over for spildevandsanlæg",
+   "gaeldende_praksis": "Vandløbsloven omfatter efter § 1, stk. 1, og § 2 bl.a. rørledninger og dræn, hvis tilstedeværelse og vedligeholdelse flere end en enkelt har interesse i. En vandførende rørstrækning, der navnlig transporterer drænvand fra omkringliggende markarealer, er derfor omfattet af vandløbsloven. Regulering af en lovligt eksisterende drænledning skal behandles efter reguleringsbekendtgørelsen [dbe57fb6-2ee2-4df1-a0b2-36e9a18c6dc9#rs2].\n\nVandløb skal dog afgrænses over for spildevandsanlæg, og en strækning kan ikke være begge dele på samme tid. En rørledning, der er optaget som spildevandsanlæg (regnvandsledning) i kommunens gældende spildevandsplan, er omfattet af miljøbeskyttelsesloven og ikke af vandløbsloven. Tilledning af drænvand dertil kræver tilslutningstilladelse efter miljøbeskyttelseslovens § 28, stk. 3, og ikke udledningstilladelse efter § 28, stk. 1 [d97769b8-4ba4-4cdb-8e75-46bc8f7f84e7#rs1].\n\nDet afgørende er optagelsen i den gældende spildevandsplan. Registrering som rørlagt vandløb i forsyningens ledningsdatabase eller optagelse i et ældre vandløbsregulativ (fra 1999) ændrer ikke på resultatet [d97769b8-4ba4-4cdb-8e75-46bc8f7f84e7#rs1].\n\nPraksis bygger på to afgørelser, som begge førte til ophævelse af kommunens afgørelse. Afgrænsningen beror på ledningens funktion og planmæssige status i den konkrete sag.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "d97769b8-4ba4-4cdb-8e75-46bc8f7f84e7#rs1"
+   ],
+   "stoettende": [
+    "dbe57fb6-2ee2-4df1-a0b2-36e9a18c6dc9#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-bc27571aca45d2ccf62a-2",
+   "periode_fra": "2020-02-21",
+   "periode_til": "2021-06-14",
+   "senest_bekraeftet": "2021-06-14",
+   "lovskift_efter": []
+  }
+ ]
+}

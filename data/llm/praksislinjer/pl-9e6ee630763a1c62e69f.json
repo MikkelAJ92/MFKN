@@ -1,0 +1,90 @@
+{
+ "id": "pl-9e6ee630763a1c62e69f",
+ "gruppe": {
+  "navn": "bestemmelse:ippc-direktivet art. 2",
+  "type": "bestemmelse",
+  "key": "ippc-direktivet art. 2",
+  "klynge": null
+ },
+ "antal_udsagn": 5,
+ "input_ids": [
+  "1ecb594d-aef9-487a-a3bc-f5e8a98c04d2#rs2",
+  "2235c7fb-e7e4-4d00-9bd2-188798ea02e8#rs4",
+  "e2c404c9-0291-455a-9cbf-773330abb285#rs1",
+  "9a21176f-ab15-4fec-9dfc-cc4656b02466#rs1",
+  "47d3c8cf-aa4e-420c-9209-a48f44cc5338#rs6"
+ ],
+ "input_hash": "d39fa971554cdecd",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 2698,
+  "output_tokens": 2900,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"BAT-begrebets indhold: brancheniveau, økonomiske hensyn og teknikkens modenhed\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at bedste tilgængelige teknik (BAT) er en retlig standard. Den fastlægges ud fra, hvad der i almindelighed er opnåeligt i branchen, og ikke ud fra den enkelte virksomheds forhold. Standarden ændrer sig med den teknologiske udvikling [47d3c8cf-aa4e-420c-9209-a48f44cc5338#rs6] [9a21176f-ab15-4fec-9dfc-cc4656b02466#rs1].\\n\\nØkonomi: Den enkelte virksomheds økonomiske forhold indgår ikke i vurderingen. Det afgørende er, hvad der aktuelt er opnåeligt i industrisektoren. Teknikken skal være afprøvet i relevant skala og være teknisk og økonomisk gennemførlig i branchen. Et amt kunne derfor ikke lempe et udledningskrav ud fra proportionalitetsbetragtninger om den konkrete virksomhed, når teknikken (indirekte kondensering) var indført på øvrige danske fabrikker i branchen. Sagen blev ophævet og hjemvist [9a21176f-ab15-4fec-9dfc-cc4656b02466#rs1].\\n\\nBegrundelse: En myndigheds stillingtagen til BAT skal hvile på en begrundet anvendelse af direktivets definition og kriterier. Foreliggende BREF-dokumenter skal inddrages konkret, og der kan skelnes mellem nye og bestående virksomheder. Økonomisk og teknisk gennemførlighed er en del af selve BAT-definitionen. Det er derfor misvisende at beskrive en lempelse som en fravigelse af BAT af økonomiske grunde [2235c7fb-e7e4-4d00-9bd2-188798ea02e8#rs4].\\n\\nTeknikkens modenhed: En teknik, der fortsat er på udviklingsstadiet, og hvis effekt ikke er tilstrækkeligt dokumenteret, kan ikke kræves som BAT-vilkår. I sagen byggede dokumentationen på et enkelt forsøg, og vejledningerne angav selv, at teknologien endnu ikke kunne anbefales generelt [47d3c8cf-aa4e-420c-9209-a48f44cc5338#rs6].\\n\\nAfgørende fakta er dermed, om teknikken er udbredt eller afprøvet i branchen, og hvordan dokumentationen for dens effekt står. Praksis bygger på tre afgørelser, hvoraf den ene kun har supplerende vægt.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2015 og anvender IPPC-direktivets definitioner, så det er ikke bekræftet i input, at praksis er fulgt op i nyere afgørelser.\",\"ledende\":[\"9a21176f-ab15-4fec-9dfc-cc4656b02466#rs1\",\"47d3c8cf-aa4e-420c-9209-a48f44cc5338#rs6\"],\"stoettende\":[\"2235c7fb-e7e4-4d00-9bd2-188798ea02e8#rs4\"],\"afvigende\":[]},{\"titel\":\"Pligt til BAT-vurdering ved godkendelse af husdyrbrug i eksisterende staldanlæg\",\"gaeldende_praksis\":\"Ved miljøgodkendelse af et husdyrbrug efter miljøbeskyttelseslovens § 33 skal kommunen sikre, at ansøgeren har truffet de nødvendige foranstaltninger ved anvendelse af BAT. Det fritager ikke kommunen for at foretage denne vurdering, at udvidelsen sker i eksisterende staldanlæg. BAT-kravet gælder også eksisterende anlægsdele, men der skal fastsættes en rimelig frist for at opfylde kravene [e2c404c9-0291-455a-9cbf-773330abb285#rs1].\\n\\nI sagen havde kommunen ikke foretaget en egentlig BAT-vurdering, og husdyrbruget havde ikke tidligere været miljøgodkendt. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger på én afgørelse fra 2010 efter den dagældende godkendelsesbekendtgørelse og miljøbeskyttelseslovens § 33.\",\"ledende\":[\"e2c404c9-0291-455a-9cbf-773330abb285#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Placering på listen over godkendelsespligtige virksomheder ved aktiviteter under flere listepunkter\",\"gaeldende_praksis\":\"Nævnet har fundet, at Miljøstyrelsens synspunkt om at placere en virksomhed efter dens hovedaktivitet ikke uden videre er holdbart. Godkendelsesbekendtgørelsen fastsætter ikke principper for placeringen, når en virksomhed har aktiviteter under flere listepunkter. Hertil kommer, at IPPC-direktivets anlægsbegreb omfatter én eller flere bilag I-aktiviteter og direkte forbundne aktiviteter. Hovedaktiviteten kan derfor formentlig ikke i alle tilfælde anses for et holdbart kriterium [1ecb594d-aef9-487a-a3bc-f5e8a98c04d2#rs2].\\n\\nSpørgsmålet havde fået reelt indhold med indførelsen af to forskellige godkendelsesordninger (i-mærkning). Udsagnet har kun supplerende vægt, og nævnet udtalte sig forbeholdent, så praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger på én supplerende udtalelse fra 2005 efter den dagældende godkendelsesbekendtgørelse.\",\"ledende\":[\"1ecb594d-aef9-487a-a3bc-f5e8a98c04d2#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "BAT-begrebets indhold: brancheniveau, økonomiske hensyn og teknikkens modenhed",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at bedste tilgængelige teknik (BAT) er en retlig standard. Den fastlægges ud fra, hvad der i almindelighed er opnåeligt i branchen, og ikke ud fra den enkelte virksomheds forhold. Standarden ændrer sig med den teknologiske udvikling [47d3c8cf-aa4e-420c-9209-a48f44cc5338#rs6] [9a21176f-ab15-4fec-9dfc-cc4656b02466#rs1].\n\nØkonomi: Den enkelte virksomheds økonomiske forhold indgår ikke i vurderingen. Det afgørende er, hvad der aktuelt er opnåeligt i industrisektoren. Teknikken skal være afprøvet i relevant skala og være teknisk og økonomisk gennemførlig i branchen. Et amt kunne derfor ikke lempe et udledningskrav ud fra proportionalitetsbetragtninger om den konkrete virksomhed, når teknikken (indirekte kondensering) var indført på øvrige danske fabrikker i branchen. Sagen blev ophævet og hjemvist [9a21176f-ab15-4fec-9dfc-cc4656b02466#rs1].\n\nBegrundelse: En myndigheds stillingtagen til BAT skal hvile på en begrundet anvendelse af direktivets definition og kriterier. Foreliggende BREF-dokumenter skal inddrages konkret, og der kan skelnes mellem nye og bestående virksomheder. Økonomisk og teknisk gennemførlighed er en del af selve BAT-definitionen. Det er derfor misvisende at beskrive en lempelse som en fravigelse af BAT af økonomiske grunde [2235c7fb-e7e4-4d00-9bd2-188798ea02e8#rs4].\n\nTeknikkens modenhed: En teknik, der fortsat er på udviklingsstadiet, og hvis effekt ikke er tilstrækkeligt dokumenteret, kan ikke kræves som BAT-vilkår. I sagen byggede dokumentationen på et enkelt forsøg, og vejledningerne angav selv, at teknologien endnu ikke kunne anbefales generelt [47d3c8cf-aa4e-420c-9209-a48f44cc5338#rs6].\n\nAfgørende fakta er dermed, om teknikken er udbredt eller afprøvet i branchen, og hvordan dokumentationen for dens effekt står. Praksis bygger på tre afgørelser, hvoraf den ene kun har supplerende vægt.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2015 og anvender IPPC-direktivets definitioner, så det er ikke bekræftet i input, at praksis er fulgt op i nyere afgørelser.",
+   "ledende": [
+    "9a21176f-ab15-4fec-9dfc-cc4656b02466#rs1",
+    "47d3c8cf-aa4e-420c-9209-a48f44cc5338#rs6"
+   ],
+   "stoettende": [
+    "2235c7fb-e7e4-4d00-9bd2-188798ea02e8#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-9e6ee630763a1c62e69f-1",
+   "periode_fra": "2009-08-04",
+   "periode_til": "2015-12-16",
+   "senest_bekraeftet": "2015-12-16",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Pligt til BAT-vurdering ved godkendelse af husdyrbrug i eksisterende staldanlæg",
+   "gaeldende_praksis": "Ved miljøgodkendelse af et husdyrbrug efter miljøbeskyttelseslovens § 33 skal kommunen sikre, at ansøgeren har truffet de nødvendige foranstaltninger ved anvendelse af BAT. Det fritager ikke kommunen for at foretage denne vurdering, at udvidelsen sker i eksisterende staldanlæg. BAT-kravet gælder også eksisterende anlægsdele, men der skal fastsættes en rimelig frist for at opfylde kravene [e2c404c9-0291-455a-9cbf-773330abb285#rs1].\n\nI sagen havde kommunen ikke foretaget en egentlig BAT-vurdering, og husdyrbruget havde ikke tidligere været miljøgodkendt. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Linjen bygger på én afgørelse fra 2010 efter den dagældende godkendelsesbekendtgørelse og miljøbeskyttelseslovens § 33.",
+   "ledende": [
+    "e2c404c9-0291-455a-9cbf-773330abb285#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-9e6ee630763a1c62e69f-2",
+   "periode_fra": "2010-02-22",
+   "periode_til": "2010-02-22",
+   "senest_bekraeftet": "2010-02-22",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Placering på listen over godkendelsespligtige virksomheder ved aktiviteter under flere listepunkter",
+   "gaeldende_praksis": "Nævnet har fundet, at Miljøstyrelsens synspunkt om at placere en virksomhed efter dens hovedaktivitet ikke uden videre er holdbart. Godkendelsesbekendtgørelsen fastsætter ikke principper for placeringen, når en virksomhed har aktiviteter under flere listepunkter. Hertil kommer, at IPPC-direktivets anlægsbegreb omfatter én eller flere bilag I-aktiviteter og direkte forbundne aktiviteter. Hovedaktiviteten kan derfor formentlig ikke i alle tilfælde anses for et holdbart kriterium [1ecb594d-aef9-487a-a3bc-f5e8a98c04d2#rs2].\n\nSpørgsmålet havde fået reelt indhold med indførelsen af to forskellige godkendelsesordninger (i-mærkning). Udsagnet har kun supplerende vægt, og nævnet udtalte sig forbeholdent, så praksis er sparsom.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Linjen bygger på én supplerende udtalelse fra 2005 efter den dagældende godkendelsesbekendtgørelse.",
+   "ledende": [
+    "1ecb594d-aef9-487a-a3bc-f5e8a98c04d2#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-9e6ee630763a1c62e69f-3",
+   "periode_fra": "2005-01-24",
+   "periode_til": "2005-01-24",
+   "senest_bekraeftet": "2005-01-24",
+   "lovskift_efter": []
+  }
+ ]
+}

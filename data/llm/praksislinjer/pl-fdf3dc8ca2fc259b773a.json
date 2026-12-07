@@ -1,0 +1,97 @@
+{
+ "id": "pl-fdf3dc8ca2fc259b773a",
+ "gruppe": {
+  "navn": "bestemmelse:miljøgodkendelsesbekendtgørelsen § 5",
+  "type": "bestemmelse",
+  "key": "miljøgodkendelsesbekendtgørelsen § 5",
+  "klynge": null
+ },
+ "antal_udsagn": 8,
+ "input_ids": [
+  "178f62c9-320c-4e4a-9ab2-5f930fea1c0c#rs2",
+  "8e38ad8e-00b1-421a-a9d9-aba85991dc14#rs1",
+  "c1dc7365-538c-453d-9223-bc84c3e373ab#rs1",
+  "910716b3-42b8-4de0-a4df-7928a940d016#rs1",
+  "47cb0f02-9d33-4f30-b158-b9d4605bb0d1#rs3",
+  "32ce0734-7102-43e6-9921-08ff0b821339#rs1",
+  "ddc17f92-7aa9-45e4-8c9e-975eaf7853b4#rs1",
+  "c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs2"
+ ],
+ "input_hash": "0ce907a78fa7297e",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 4323,
+  "output_tokens": 3242,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Rækkevidden af nævnets kompetence efter § 5 til at afgøre tvivl om godkendelsesmyndighed\",\"gaeldende_praksis\":\"Nævnet har opfattet § 5 som en særlig kompetence til at afgøre tvivlsspørgsmål om, hvorvidt en listevirksomhed skal godkendes af kommunalbestyrelsen eller staten (dengang miljøcentret), herunder hvad der er hoved- og bivirksomhed [8e38ad8e-00b1-421a-a9d9-aba85991dc14#rs1] [178f62c9-320c-4e4a-9ab2-5f930fea1c0c#rs2]. Kompetencen omfatter ikke spørgsmålet om, hvem der er tilsynsmyndighed. Foreligger der ikke en afgørelse, der kan påklages efter miljøbeskyttelseslovens § 91, afviser nævnet at behandle en tvist mellem kommune og miljøcenter om rette tilsynsmyndighed [8e38ad8e-00b1-421a-a9d9-aba85991dc14#rs1]. Bestemmelsen er heller ikke blevet anset for at give hjemmel til en selvstændig afgørelse om en aktivitets listeplacering, når der ikke er et aktuelt spørgsmål om godkendelsesmyndighed. I så fald kan listeplaceringen kun prøves under en klage over et konkret påbud eller en godkendelse [178f62c9-320c-4e4a-9ab2-5f930fea1c0c#rs2]. Udsagnet herom bygger dog på et citat, der ikke kunne verificeres. Er et reelt tvivlsspørgsmål om myndighedskompetencen derimod forelagt, har nævnet anset sig for beføjet til i samme sag at afgøre, at virksomheden slet ikke er omfattet af noget listepunkt og derfor ikke er godkendelsespligtig [c1dc7365-538c-453d-9223-bc84c3e373ab#rs1]. Det afgørende er altså, om der foreligger et egentligt spørgsmål om godkendelsesmyndighed. Er det tilfældet, kan nævnet tage stilling til tilknyttede spørgsmål om listeplacering og godkendelsespligt. Er det ikke tilfældet, og foreligger der heller ikke en påklaget afgørelse, afviser nævnet sagen. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2010 og vedrører bekendtgørelse nr. 1640 af 2006 og dengang eksisterende miljøcentre, og praksis er ikke bekræftet siden.\",\"ledende\":[\"8e38ad8e-00b1-421a-a9d9-aba85991dc14#rs1\",\"c1dc7365-538c-453d-9223-bc84c3e373ab#rs1\"],\"stoettende\":[\"178f62c9-320c-4e4a-9ab2-5f930fea1c0c#rs2\"],\"afvigende\":[]},{\"titel\":\"Grænser for nævnets prøvelse i klagesager over miljøgodkendelser — tilsyn, andre godkendelser og meddelelse af godkendelse\",\"gaeldende_praksis\":\"Nævnet kan kun behandle forhold, der er omfattet af den påklagede afgørelse. Klagepunkter om udledning, der er reguleret i en anden og tidligere godkendelse, falder uden for nævnets kompetence [47cb0f02-9d33-4f30-b158-b9d4605bb0d1#rs3]. Tilsyn med, om vilkår overholdes, påhviler godkendelses- eller tilsynsmyndigheden. Påstande om, at virksomheden ikke efterlever vilkår eller aftaler i eksisterende godkendelser, er tilsynsspørgsmål, der ikke kan påklages til nævnet [47cb0f02-9d33-4f30-b158-b9d4605bb0d1#rs3] [c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs2]. Nævnet har heller ikke kompetence til selv at meddele miljøgodkendelse til en listevirksomhed i en klagesag over et afslag. Den kompetence ligger hos den godkendende myndighed efter godkendelsesbekendtgørelsen [910716b3-42b8-4de0-a4df-7928a940d016#rs1]. Afgørelserne har alle haft supplerende vægt i sagerne og er afgjort ud fra, om klagepunktet falder inden for den påklagede afgørelses genstand.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs2\",\"47cb0f02-9d33-4f30-b158-b9d4605bb0d1#rs3\"],\"stoettende\":[\"910716b3-42b8-4de0-a4df-7928a940d016#rs1\"],\"afvigende\":[]},{\"titel\":\"Driftsherreansvar for monitering af lossepladser etableret efter affaldsdepotlovens skæringsdatoer\",\"gaeldende_praksis\":\"Et affaldsdepot, der ikke opfylder betingelserne i den dagældende affaldsdepotlovs § 1, er ikke overgået til offentlig indsats. Den fortsatte monitering påhviler derfor driftsherren, dvs. den, der har modtaget miljøgodkendelsen og haft ansvaret for driften [32ce0734-7102-43e6-9921-08ff0b821339#rs1] [ddc17f92-7aa9-45e4-8c9e-975eaf7853b4#rs1]. En kommune, der ved kommunesammenlægning efter § 36 i lov om revision af den kommunale inddeling er indtrådt i den tidligere kommunes pligter, overtager driftsherreansvaret. Den kan derfor være adressat for et undersøgelsespåbud efter miljøbeskyttelseslovens § 72, og strukturreformen i 2007 har ikke ændret herpå [32ce0734-7102-43e6-9921-08ff0b821339#rs1] [ddc17f92-7aa9-45e4-8c9e-975eaf7853b4#rs1]. Afgørende fakta har været tidspunktet for lossepladsens etablering og godkendelse (1975 og 1980), at depotet ikke indeholder kemikalieaffald fra før 1. april 1976, og at godkendelsen blev meddelt en kommune, der nu indgår i den påbudsramte kommune. Begge afgørelser er truffet samme dag og angår lossepladser i samme kommune, så praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"ddc17f92-7aa9-45e4-8c9e-975eaf7853b4#rs1\",\"32ce0734-7102-43e6-9921-08ff0b821339#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Rækkevidden af nævnets kompetence efter § 5 til at afgøre tvivl om godkendelsesmyndighed",
+   "gaeldende_praksis": "Nævnet har opfattet § 5 som en særlig kompetence til at afgøre tvivlsspørgsmål om, hvorvidt en listevirksomhed skal godkendes af kommunalbestyrelsen eller staten (dengang miljøcentret), herunder hvad der er hoved- og bivirksomhed [8e38ad8e-00b1-421a-a9d9-aba85991dc14#rs1] [178f62c9-320c-4e4a-9ab2-5f930fea1c0c#rs2]. Kompetencen omfatter ikke spørgsmålet om, hvem der er tilsynsmyndighed. Foreligger der ikke en afgørelse, der kan påklages efter miljøbeskyttelseslovens § 91, afviser nævnet at behandle en tvist mellem kommune og miljøcenter om rette tilsynsmyndighed [8e38ad8e-00b1-421a-a9d9-aba85991dc14#rs1]. Bestemmelsen er heller ikke blevet anset for at give hjemmel til en selvstændig afgørelse om en aktivitets listeplacering, når der ikke er et aktuelt spørgsmål om godkendelsesmyndighed. I så fald kan listeplaceringen kun prøves under en klage over et konkret påbud eller en godkendelse [178f62c9-320c-4e4a-9ab2-5f930fea1c0c#rs2]. Udsagnet herom bygger dog på et citat, der ikke kunne verificeres. Er et reelt tvivlsspørgsmål om myndighedskompetencen derimod forelagt, har nævnet anset sig for beføjet til i samme sag at afgøre, at virksomheden slet ikke er omfattet af noget listepunkt og derfor ikke er godkendelsespligtig [c1dc7365-538c-453d-9223-bc84c3e373ab#rs1]. Det afgørende er altså, om der foreligger et egentligt spørgsmål om godkendelsesmyndighed. Er det tilfældet, kan nævnet tage stilling til tilknyttede spørgsmål om listeplacering og godkendelsespligt. Er det ikke tilfældet, og foreligger der heller ikke en påklaget afgørelse, afviser nævnet sagen. Praksis er sparsom.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2010 og vedrører bekendtgørelse nr. 1640 af 2006 og dengang eksisterende miljøcentre, og praksis er ikke bekræftet siden.",
+   "ledende": [
+    "8e38ad8e-00b1-421a-a9d9-aba85991dc14#rs1",
+    "c1dc7365-538c-453d-9223-bc84c3e373ab#rs1"
+   ],
+   "stoettende": [
+    "178f62c9-320c-4e4a-9ab2-5f930fea1c0c#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-fdf3dc8ca2fc259b773a-1",
+   "periode_fra": "2007-06-11",
+   "periode_til": "2010-08-05",
+   "senest_bekraeftet": "2010-08-05",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Grænser for nævnets prøvelse i klagesager over miljøgodkendelser — tilsyn, andre godkendelser og meddelelse af godkendelse",
+   "gaeldende_praksis": "Nævnet kan kun behandle forhold, der er omfattet af den påklagede afgørelse. Klagepunkter om udledning, der er reguleret i en anden og tidligere godkendelse, falder uden for nævnets kompetence [47cb0f02-9d33-4f30-b158-b9d4605bb0d1#rs3]. Tilsyn med, om vilkår overholdes, påhviler godkendelses- eller tilsynsmyndigheden. Påstande om, at virksomheden ikke efterlever vilkår eller aftaler i eksisterende godkendelser, er tilsynsspørgsmål, der ikke kan påklages til nævnet [47cb0f02-9d33-4f30-b158-b9d4605bb0d1#rs3] [c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs2]. Nævnet har heller ikke kompetence til selv at meddele miljøgodkendelse til en listevirksomhed i en klagesag over et afslag. Den kompetence ligger hos den godkendende myndighed efter godkendelsesbekendtgørelsen [910716b3-42b8-4de0-a4df-7928a940d016#rs1]. Afgørelserne har alle haft supplerende vægt i sagerne og er afgjort ud fra, om klagepunktet falder inden for den påklagede afgørelses genstand.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs2",
+    "47cb0f02-9d33-4f30-b158-b9d4605bb0d1#rs3"
+   ],
+   "stoettende": [
+    "910716b3-42b8-4de0-a4df-7928a940d016#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-fdf3dc8ca2fc259b773a-2",
+   "periode_fra": "2018-12-21",
+   "periode_til": "2025-12-08",
+   "senest_bekraeftet": "2025-12-08",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Driftsherreansvar for monitering af lossepladser etableret efter affaldsdepotlovens skæringsdatoer",
+   "gaeldende_praksis": "Et affaldsdepot, der ikke opfylder betingelserne i den dagældende affaldsdepotlovs § 1, er ikke overgået til offentlig indsats. Den fortsatte monitering påhviler derfor driftsherren, dvs. den, der har modtaget miljøgodkendelsen og haft ansvaret for driften [32ce0734-7102-43e6-9921-08ff0b821339#rs1] [ddc17f92-7aa9-45e4-8c9e-975eaf7853b4#rs1]. En kommune, der ved kommunesammenlægning efter § 36 i lov om revision af den kommunale inddeling er indtrådt i den tidligere kommunes pligter, overtager driftsherreansvaret. Den kan derfor være adressat for et undersøgelsespåbud efter miljøbeskyttelseslovens § 72, og strukturreformen i 2007 har ikke ændret herpå [32ce0734-7102-43e6-9921-08ff0b821339#rs1] [ddc17f92-7aa9-45e4-8c9e-975eaf7853b4#rs1]. Afgørende fakta har været tidspunktet for lossepladsens etablering og godkendelse (1975 og 1980), at depotet ikke indeholder kemikalieaffald fra før 1. april 1976, og at godkendelsen blev meddelt en kommune, der nu indgår i den påbudsramte kommune. Begge afgørelser er truffet samme dag og angår lossepladser i samme kommune, så praksis er sparsom.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "ddc17f92-7aa9-45e4-8c9e-975eaf7853b4#rs1",
+    "32ce0734-7102-43e6-9921-08ff0b821339#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-fdf3dc8ca2fc259b773a-3",
+   "periode_fra": "2025-11-07",
+   "periode_til": "2025-11-07",
+   "senest_bekraeftet": "2025-11-07",
+   "lovskift_efter": []
+  }
+ ]
+}

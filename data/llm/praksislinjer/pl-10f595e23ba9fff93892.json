@@ -1,0 +1,203 @@
+{
+ "id": "pl-10f595e23ba9fff93892",
+ "gruppe": {
+  "navn": "emne:miljøgodkendelse (klynge 11/19)",
+  "type": "emne",
+  "key": "miljøgodkendelse",
+  "klynge": 11
+ },
+ "antal_udsagn": 37,
+ "input_ids": [
+  "0010f368-fabb-4639-81c4-f52402f88ec5#rs5",
+  "64c713dd-6b0f-404c-ab53-7b00dcc58c9c#rs3",
+  "e8132f6e-e34a-44fc-a27a-5df078a5a88e#rs5",
+  "5c67af3d-2f73-409b-86fa-9ffb9b19891d#rs1",
+  "2f5e43ef-4137-4efd-88d2-abf94cdbbc5f#rs3",
+  "b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs3",
+  "21d5c9ab-d8ac-4fc3-ba34-95a7aeb5064c#rs4",
+  "7cd4d793-bb8b-45d6-be9b-57f0f70343f9#rs1",
+  "00723df8-175d-4ca0-9695-1631a343cfa0#rs2",
+  "5a9d0320-e581-4849-a69b-ac58ff97f19b#rs7",
+  "767bec55-cbc5-47c9-bb8b-18174ceb3563#rs1",
+  "d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs1",
+  "d472d7ae-37c1-4f3d-9fda-f9718b3f001a#rs1",
+  "cfeb6e21-3c23-4d49-9f6f-77f4042507d4#rs2",
+  "0a46b2f3-cb26-43a9-9c09-f60de74021ea#rs3",
+  "e60f10c6-22d1-40dd-86ed-d11ecb069c2b#rs5",
+  "b3b44068-f0c3-480d-9816-e5bc8daf59ff#rs2",
+  "6c43505e-92ad-4a42-a189-8a7605818241#rs3",
+  "09d73878-695b-4018-af51-bab774c7aa21#rs5",
+  "59faa8a8-4c38-4264-a7f7-7e848ea785d2#rs1",
+  "54e682b4-85f5-4669-b541-48309f44f6bc#rs7",
+  "fc90dc79-b9de-4f1b-9c9b-aeb1a0bd471c#rs3",
+  "4288400e-012e-44a0-8822-521b6fc61dc2#rs2",
+  "4f9d7ba9-3e9f-4572-ab12-e997c1e89deb#rs2",
+  "679897cb-5274-49da-94f0-623cebf38885#rs1",
+  "7f32128b-2456-4f57-bcc3-2b3d2a215196#rs5",
+  "b31f2059-a413-425b-998b-18116b0b20c6#rs4",
+  "c8730cef-372f-42d7-8087-4750b8cfe5ac#rs3",
+  "0313fc9d-f51d-4714-bf43-dade5053b3e6#rs3",
+  "1d381b94-6f3a-4898-bb6a-58cce7c051e1#rs2",
+  "47bc6098-b927-4495-826f-bc0c5a7db872#rs3",
+  "6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs6",
+  "95797614-fb76-498b-9326-ab2860422cff#rs4",
+  "d959837f-1fdc-44ea-ba13-cf76c619424b#rs4",
+  "b67881e8-8b18-4f57-8457-065b5f5069a4#rs1",
+  "bb4b5726-9733-444e-bc36-d2c62a38d321#rs2",
+  "edeb8c53-23ff-42a2-b471-15f4306a0641#rs2"
+ ],
+ "input_hash": "5dc553a9132d9f34",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 13205,
+  "output_tokens": 8835,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Klagefrist – rettidighed afgøres af modtagelses- eller indgivelsestidspunktet\",\"gaeldende_praksis\":\"Klagefristen beregnes efter almindelige forvaltningsretlige principper fra den dag, afgørelsen er offentliggjort eller annonceret. En klage er kun rettidig, hvis den er modtaget af den myndighed, hvor den skal indgives, senest på fristens sidste dag inden for normal kontortid [767bec55-cbc5-47c9-bb8b-18174ceb3563#rs1]. Klagens datering er ikke afgørende. Det afgørende er, hvornår klagen er myndigheden i hænde i forhold til den bekendtgjorte frist [0a46b2f3-cb26-43a9-9c09-f60de74021ea#rs3]. Er klagen modtaget inden fristens udløb, anses den for rettidig [d472d7ae-37c1-4f3d-9fda-f9718b3f001a#rs1]. Ved indgivelse via klageportalen lægger nævnet vægt på den indgivelsesdato, som portalen automatisk genererer, når klager har godkendt klageskemaet. Datoen for klagers godkendelse af en repræsentant er uden betydning [b67881e8-8b18-4f57-8457-065b5f5069a4#rs1]. For sent modtagne klager afvises. Klar overskridelse af fristen er flere gange anført som supplerende afvisningsgrund [00723df8-175d-4ca0-9695-1631a343cfa0#rs2] [47bc6098-b927-4495-826f-bc0c5a7db872#rs3]. Afgørende fakta er således den dokumenterede modtagelses- eller indgivelsesdato, fx myndighedens modtagelsesstempel eller portalens dato, sammenholdt med den bekendtgjorte frist. Indlevering i postkassen efter lukketid på sidste dag er ikke tilstrækkeligt [767bec55-cbc5-47c9-bb8b-18174ceb3563#rs1].\",\"udvikling\":\"Afgørelserne fra 2007-2009 vedrører klager indgivet til den påklagede myndighed. I 2020 anvendes det samme princip på klager indgivet via klageportalen, hvor portalens indgivelsesdato er afgørende [b67881e8-8b18-4f57-8457-065b5f5069a4#rs1]. Der er tale om en ændret indgivelsesmåde, ikke en ændring af nævnets praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"767bec55-cbc5-47c9-bb8b-18174ceb3563#rs1\",\"0a46b2f3-cb26-43a9-9c09-f60de74021ea#rs3\",\"b67881e8-8b18-4f57-8457-065b5f5069a4#rs1\"],\"stoettende\":[\"d472d7ae-37c1-4f3d-9fda-f9718b3f001a#rs1\",\"00723df8-175d-4ca0-9695-1631a343cfa0#rs2\",\"47bc6098-b927-4495-826f-bc0c5a7db872#rs3\"],\"afvigende\":[]},{\"titel\":\"Klagefrist – mangelfuld underretning eller uklar klagevejledning kommer klager til gode\",\"gaeldende_praksis\":\"Hvor myndighedens underretning eller klagevejledning er mangelfuld eller uklar, har nævnet fortolket fristen til fordel for klager. Har myndigheden oplyst forskellige udløbsdatoer, så der er berettiget tvivl om fristens længde, gælder som udgangspunkt den længste frist [d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs1]. En afgørelse bør sendes til den, der må opfattes som klagerens repræsentant i sagen. At adressatvirksomheden er underrettet, betyder ikke, at fristen løber fra et tidligere tidspunkt end repræsentantens underretning. Nævnet støttede sig her på en tilkendegivelse fra Folketingets Ombudsmand og så bort fra selskabsretlige forhold [5c67af3d-2f73-409b-86fa-9ffb9b19891d#rs1]. Mangler klagevejledningen en angivelse af fristens længde, og er klagen indgivet til den påklagede myndighed uden at være videresendt, kan klagen anses for rettidig, selv om nævnet først modtager den senere [7cd4d793-bb8b-45d6-be9b-57f0f70343f9#rs1]. Dette udsagn bygger dog på et ikke-verificeret citat og bør tillægges mindre vægt. Udfaldet afhænger af de konkrete fejl i myndighedens underretning. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2007, så praksis er ikke bekræftet i nyere tid.\",\"ledende\":[\"d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs1\",\"5c67af3d-2f73-409b-86fa-9ffb9b19891d#rs1\"],\"stoettende\":[\"7cd4d793-bb8b-45d6-be9b-57f0f70343f9#rs1\"],\"afvigende\":[]},{\"titel\":\"Udvidelse af klagerkredsen efter klagefristens udløb\",\"gaeldende_praksis\":\"Er det tydeligt, at klagen er indgivet på vegne af en bestemt forening eller organisation, kan klagen ikke efter klagefristens udløb udvides til også at omfatte foreningens medlemmer, privatpersoner eller en sammenslutning af borgere. Nævnet begrunder det med, at det ville føre til omgåelse af de lovbestemte klagefrister, hvis det i almindelighed var muligt at inddrage flere klagere efter fristens udløb. Efterfølgende tilvejebragte fuldmagter fra andre mulige klageberettigede kan derfor ikke danne grundlag for den oprindelige klage [95797614-fb76-498b-9326-ab2860422cff#rs4] [d959837f-1fdc-44ea-ba13-cf76c619424b#rs4]. Det afgørende er, at det af selve klagen klart fremgik, hvem den var indgivet på vegne af, og at oplysningen om yderligere klagere først kom efter fristens udløb. Praksis består af to parallelle afgørelser fra samme dag med enslydende begrundelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"95797614-fb76-498b-9326-ab2860422cff#rs4\"],\"stoettende\":[\"d959837f-1fdc-44ea-ba13-cf76c619424b#rs4\"],\"afvigende\":[]},{\"titel\":\"Udskudt virkning af ophævelse af miljøgodkendelser\",\"gaeldende_praksis\":\"Nævnet fastsætter ved ophævelse, herunder ophævelse og hjemvisning, af en miljøgodkendelse jævnligt, at ophævelsen først får virkning efter en periode. Typisk er perioden 1 år, så den påklagede godkendelse eller de hidtidige vilkår gælder i mellemtiden [cfeb6e21-3c23-4d49-9f6f-77f4042507d4#rs2] [fc90dc79-b9de-4f1b-9c9b-aeb1a0bd471c#rs3] [4288400e-012e-44a0-8822-521b6fc61dc2#rs2]. Formålet er at give virksomheden mulighed for at tilpasse sig det hidtidige retsgrundlag eller ændre projektet med henblik på en ny godkendelse. Det gælder især, når virksomheden allerede har udnyttet godkendelsen [c8730cef-372f-42d7-8087-4750b8cfe5ac#rs3] eller har et eksisterende dyrehold eller anlæg i drift [fc90dc79-b9de-4f1b-9c9b-aeb1a0bd471c#rs3] [4288400e-012e-44a0-8822-521b6fc61dc2#rs2]. Udskudt virkning er også anvendt, når tilladelser og godkendelser til et VVM-pligtigt projekt ophæves, fordi VVM-proceduren ikke er gennemført [0313fc9d-f51d-4714-bf43-dade5053b3e6#rs3]. Det samme gælder, når ophævelsen ville bringe et tidligere vilkår i kraft igen efter en udløbet dispensation; her blev virkningen udskudt i 3 måneder [2f5e43ef-4137-4efd-88d2-abf94cdbbc5f#rs3]. Nævnet har også ladet den ophævede godkendelse gælde midlertidigt med et af nævnet omformuleret, skærpet vilkår om kørselstid [6c43505e-92ad-4a42-a189-8a7605818241#rs3]. Nævnet har lagt vægt på sagens forløb og varighed, på at virksomheden har udnyttet godkendelsen, og på behovet for fornyet behandling i første instans. Flere afgørelser er dog ikke nærmere begrundet [4288400e-012e-44a0-8822-521b6fc61dc2#rs2] [6c43505e-92ad-4a42-a189-8a7605818241#rs3].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Der er intet lovskift angivet, men den seneste afgørelse i udvalget er fra 2013, så praksis er ikke bekræftet i nyere tid.\",\"ledende\":[\"c8730cef-372f-42d7-8087-4750b8cfe5ac#rs3\",\"fc90dc79-b9de-4f1b-9c9b-aeb1a0bd471c#rs3\",\"0313fc9d-f51d-4714-bf43-dade5053b3e6#rs3\"],\"stoettende\":[\"2f5e43ef-4137-4efd-88d2-abf94cdbbc5f#rs3\",\"cfeb6e21-3c23-4d49-9f6f-77f4042507d4#rs2\",\"6c43505e-92ad-4a42-a189-8a7605818241#rs3\",\"4288400e-012e-44a0-8822-521b6fc61dc2#rs2\"],\"afvigende\":[]},{\"titel\":\"Forlængelse af vilkårsfrister som følge af klagesagens behandlingstid\",\"gaeldende_praksis\":\"Er fristerne i påklagede vilkår blevet uaktuelle eller passeret under nævnets behandling, forlænger nævnet fristerne svarende til den tid, sagen har været under behandling i nævnet. Vilkårenes materielle indhold opretholdes [09d73878-695b-4018-af51-bab774c7aa21#rs5] [4f9d7ba9-3e9f-4572-ab12-e997c1e89deb#rs2] [b31f2059-a413-425b-998b-18116b0b20c6#rs4] [1d381b94-6f3a-4898-bb6a-58cce7c051e1#rs2]. Dette gælder særligt, når klagen har haft opsættende virkning [09d73878-695b-4018-af51-bab774c7aa21#rs5]. Allerede i 1998 fastsatte nævnet ved opsættende virkning, at en frist for ophør skulle regnes fra nævnets afgørelse [0010f368-fabb-4639-81c4-f52402f88ec5#rs5]. Forlængelse er også sket uden nærmere begrundelse [21d5c9ab-d8ac-4fc3-ba34-95a7aeb5064c#rs4]. Praksis har en grænse: Nævnet har ikke kompetence til at forlænge en frist, der er fastsat direkte i en bekendtgørelse, fx fristen for udnyttelse af en husdyrgodkendelse. Det er tilsynsmyndigheden, der konkret vurderer, om fristen er overholdt, og om tidspunktet for klagenævnets afgørelse kan indgå [e60f10c6-22d1-40dd-86ed-d11ecb069c2b#rs5]. Afgørende er derfor, om fristen er fastsat i et vilkår af myndigheden eller følger af en bekendtgørelse.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Der er intet lovskift angivet, men den seneste afgørelse i udvalget er fra 2014.\",\"ledende\":[\"09d73878-695b-4018-af51-bab774c7aa21#rs5\",\"b31f2059-a413-425b-998b-18116b0b20c6#rs4\",\"1d381b94-6f3a-4898-bb6a-58cce7c051e1#rs2\"],\"stoettende\":[\"0010f368-fabb-4639-81c4-f52402f88ec5#rs5\",\"21d5c9ab-d8ac-4fc3-ba34-95a7aeb5064c#rs4\",\"4f9d7ba9-3e9f-4572-ab12-e997c1e89deb#rs2\"],\"afvigende\":[\"e60f10c6-22d1-40dd-86ed-d11ecb069c2b#rs5\"]},{\"titel\":\"Overgangsregler – hvilken godkendelsesbekendtgørelse og hvilke standardvilkår nævnet anvender\",\"gaeldende_praksis\":\"Det er overgangsreglerne i den nye godkendelsesbekendtgørelse, der afgør, om nævnet i en klagesag skal anvende ændrede regler og standardvilkår. Er de relevante standardvilkår ændret ved en ny bekendtgørelse, der er trådt i kraft under klagesagen, er nævnet efter overgangsreglerne forpligtet til at anvende de nye standardvilkår. Nævnet supplerer i givet fald godkendelsen med de nye vilkår [679897cb-5274-49da-94f0-623cebf38885#rs1]. Tilsvarende færdigbehandles klagesager indbragt den 1. januar 2016 eller senere efter den nugældende bekendtgørelse, selv om afgørelsen blev truffet efter en tidligere bekendtgørelse [edeb8c53-23ff-42a2-b471-15f4306a0641#rs2]. Undtager en overgangsregel bestemte sager, anvendes de nye standardvilkår dog ikke. Det gjaldt standardvilkårene for skydebaner (listepunkt J 203), der ikke fandt anvendelse, hvor ansøgningen var indgivet før 1. december 2009 og godkendelsen meddelt før 1. februar 2010. Godkendelsen blev i stedet vurderet konkret ud fra Miljøstyrelsens skydebanevejledning [b3b44068-f0c3-480d-9816-e5bc8daf59ff#rs2] [59faa8a8-4c38-4264-a7f7-7e848ea785d2#rs1]. Afgørende fakta er tidspunkterne for ansøgning, førsteinstansens afgørelse og klagens indbringelse, sammenholdt med den konkrete overgangsregel.\",\"udvikling\":\"Afgørelserne knytter sig til skiftende bekendtgørelser: standardvilkår for skydebaner fra 1. december 2009 (2010 og 2011), bekendtgørelse nr. 486 af 25. maj 2012 (2013) og bekendtgørelse nr. 1027 af 2. september 2024 § 64, stk. 4 (2024). Forskellene i udfald følger af indholdet af de enkelte overgangsregler og er ikke en ændring i nævnets praksis.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"679897cb-5274-49da-94f0-623cebf38885#rs1\",\"edeb8c53-23ff-42a2-b471-15f4306a0641#rs2\"],\"stoettende\":[\"b3b44068-f0c3-480d-9816-e5bc8daf59ff#rs2\",\"59faa8a8-4c38-4264-a7f7-7e848ea785d2#rs1\"],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Klagefrist – rettidighed afgøres af modtagelses- eller indgivelsestidspunktet",
+   "gaeldende_praksis": "Klagefristen beregnes efter almindelige forvaltningsretlige principper fra den dag, afgørelsen er offentliggjort eller annonceret. En klage er kun rettidig, hvis den er modtaget af den myndighed, hvor den skal indgives, senest på fristens sidste dag inden for normal kontortid [767bec55-cbc5-47c9-bb8b-18174ceb3563#rs1]. Klagens datering er ikke afgørende. Det afgørende er, hvornår klagen er myndigheden i hænde i forhold til den bekendtgjorte frist [0a46b2f3-cb26-43a9-9c09-f60de74021ea#rs3]. Er klagen modtaget inden fristens udløb, anses den for rettidig [d472d7ae-37c1-4f3d-9fda-f9718b3f001a#rs1]. Ved indgivelse via klageportalen lægger nævnet vægt på den indgivelsesdato, som portalen automatisk genererer, når klager har godkendt klageskemaet. Datoen for klagers godkendelse af en repræsentant er uden betydning [b67881e8-8b18-4f57-8457-065b5f5069a4#rs1]. For sent modtagne klager afvises. Klar overskridelse af fristen er flere gange anført som supplerende afvisningsgrund [00723df8-175d-4ca0-9695-1631a343cfa0#rs2] [47bc6098-b927-4495-826f-bc0c5a7db872#rs3]. Afgørende fakta er således den dokumenterede modtagelses- eller indgivelsesdato, fx myndighedens modtagelsesstempel eller portalens dato, sammenholdt med den bekendtgjorte frist. Indlevering i postkassen efter lukketid på sidste dag er ikke tilstrækkeligt [767bec55-cbc5-47c9-bb8b-18174ceb3563#rs1].",
+   "udvikling": "Afgørelserne fra 2007-2009 vedrører klager indgivet til den påklagede myndighed. I 2020 anvendes det samme princip på klager indgivet via klageportalen, hvor portalens indgivelsesdato er afgørende [b67881e8-8b18-4f57-8457-065b5f5069a4#rs1]. Der er tale om en ændret indgivelsesmåde, ikke en ændring af nævnets praksis.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "767bec55-cbc5-47c9-bb8b-18174ceb3563#rs1",
+    "0a46b2f3-cb26-43a9-9c09-f60de74021ea#rs3",
+    "b67881e8-8b18-4f57-8457-065b5f5069a4#rs1"
+   ],
+   "stoettende": [
+    "d472d7ae-37c1-4f3d-9fda-f9718b3f001a#rs1",
+    "00723df8-175d-4ca0-9695-1631a343cfa0#rs2",
+    "47bc6098-b927-4495-826f-bc0c5a7db872#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-10f595e23ba9fff93892-1",
+   "periode_fra": "2006-11-06",
+   "periode_til": "2020-07-10",
+   "senest_bekraeftet": "2020-07-10",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Klagefrist – mangelfuld underretning eller uklar klagevejledning kommer klager til gode",
+   "gaeldende_praksis": "Hvor myndighedens underretning eller klagevejledning er mangelfuld eller uklar, har nævnet fortolket fristen til fordel for klager. Har myndigheden oplyst forskellige udløbsdatoer, så der er berettiget tvivl om fristens længde, gælder som udgangspunkt den længste frist [d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs1]. En afgørelse bør sendes til den, der må opfattes som klagerens repræsentant i sagen. At adressatvirksomheden er underrettet, betyder ikke, at fristen løber fra et tidligere tidspunkt end repræsentantens underretning. Nævnet støttede sig her på en tilkendegivelse fra Folketingets Ombudsmand og så bort fra selskabsretlige forhold [5c67af3d-2f73-409b-86fa-9ffb9b19891d#rs1]. Mangler klagevejledningen en angivelse af fristens længde, og er klagen indgivet til den påklagede myndighed uden at være videresendt, kan klagen anses for rettidig, selv om nævnet først modtager den senere [7cd4d793-bb8b-45d6-be9b-57f0f70343f9#rs1]. Dette udsagn bygger dog på et ikke-verificeret citat og bør tillægges mindre vægt. Udfaldet afhænger af de konkrete fejl i myndighedens underretning. Praksis er sparsom.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2007, så praksis er ikke bekræftet i nyere tid.",
+   "ledende": [
+    "d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs1",
+    "5c67af3d-2f73-409b-86fa-9ffb9b19891d#rs1"
+   ],
+   "stoettende": [
+    "7cd4d793-bb8b-45d6-be9b-57f0f70343f9#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-10f595e23ba9fff93892-2",
+   "periode_fra": "1999-11-26",
+   "periode_til": "2007-12-13",
+   "senest_bekraeftet": "2007-12-13",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Udvidelse af klagerkredsen efter klagefristens udløb",
+   "gaeldende_praksis": "Er det tydeligt, at klagen er indgivet på vegne af en bestemt forening eller organisation, kan klagen ikke efter klagefristens udløb udvides til også at omfatte foreningens medlemmer, privatpersoner eller en sammenslutning af borgere. Nævnet begrunder det med, at det ville føre til omgåelse af de lovbestemte klagefrister, hvis det i almindelighed var muligt at inddrage flere klagere efter fristens udløb. Efterfølgende tilvejebragte fuldmagter fra andre mulige klageberettigede kan derfor ikke danne grundlag for den oprindelige klage [95797614-fb76-498b-9326-ab2860422cff#rs4] [d959837f-1fdc-44ea-ba13-cf76c619424b#rs4]. Det afgørende er, at det af selve klagen klart fremgik, hvem den var indgivet på vegne af, og at oplysningen om yderligere klagere først kom efter fristens udløb. Praksis består af to parallelle afgørelser fra samme dag med enslydende begrundelse.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "95797614-fb76-498b-9326-ab2860422cff#rs4"
+   ],
+   "stoettende": [
+    "d959837f-1fdc-44ea-ba13-cf76c619424b#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-10f595e23ba9fff93892-3",
+   "periode_fra": "2019-03-14",
+   "periode_til": "2019-03-14",
+   "senest_bekraeftet": "2019-03-14",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Udskudt virkning af ophævelse af miljøgodkendelser",
+   "gaeldende_praksis": "Nævnet fastsætter ved ophævelse, herunder ophævelse og hjemvisning, af en miljøgodkendelse jævnligt, at ophævelsen først får virkning efter en periode. Typisk er perioden 1 år, så den påklagede godkendelse eller de hidtidige vilkår gælder i mellemtiden [cfeb6e21-3c23-4d49-9f6f-77f4042507d4#rs2] [fc90dc79-b9de-4f1b-9c9b-aeb1a0bd471c#rs3] [4288400e-012e-44a0-8822-521b6fc61dc2#rs2]. Formålet er at give virksomheden mulighed for at tilpasse sig det hidtidige retsgrundlag eller ændre projektet med henblik på en ny godkendelse. Det gælder især, når virksomheden allerede har udnyttet godkendelsen [c8730cef-372f-42d7-8087-4750b8cfe5ac#rs3] eller har et eksisterende dyrehold eller anlæg i drift [fc90dc79-b9de-4f1b-9c9b-aeb1a0bd471c#rs3] [4288400e-012e-44a0-8822-521b6fc61dc2#rs2]. Udskudt virkning er også anvendt, når tilladelser og godkendelser til et VVM-pligtigt projekt ophæves, fordi VVM-proceduren ikke er gennemført [0313fc9d-f51d-4714-bf43-dade5053b3e6#rs3]. Det samme gælder, når ophævelsen ville bringe et tidligere vilkår i kraft igen efter en udløbet dispensation; her blev virkningen udskudt i 3 måneder [2f5e43ef-4137-4efd-88d2-abf94cdbbc5f#rs3]. Nævnet har også ladet den ophævede godkendelse gælde midlertidigt med et af nævnet omformuleret, skærpet vilkår om kørselstid [6c43505e-92ad-4a42-a189-8a7605818241#rs3]. Nævnet har lagt vægt på sagens forløb og varighed, på at virksomheden har udnyttet godkendelsen, og på behovet for fornyet behandling i første instans. Flere afgørelser er dog ikke nærmere begrundet [4288400e-012e-44a0-8822-521b6fc61dc2#rs2] [6c43505e-92ad-4a42-a189-8a7605818241#rs3].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Der er intet lovskift angivet, men den seneste afgørelse i udvalget er fra 2013, så praksis er ikke bekræftet i nyere tid.",
+   "ledende": [
+    "c8730cef-372f-42d7-8087-4750b8cfe5ac#rs3",
+    "fc90dc79-b9de-4f1b-9c9b-aeb1a0bd471c#rs3",
+    "0313fc9d-f51d-4714-bf43-dade5053b3e6#rs3"
+   ],
+   "stoettende": [
+    "2f5e43ef-4137-4efd-88d2-abf94cdbbc5f#rs3",
+    "cfeb6e21-3c23-4d49-9f6f-77f4042507d4#rs2",
+    "6c43505e-92ad-4a42-a189-8a7605818241#rs3",
+    "4288400e-012e-44a0-8822-521b6fc61dc2#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-10f595e23ba9fff93892-4",
+   "periode_fra": "2000-01-12",
+   "periode_til": "2013-11-18",
+   "senest_bekraeftet": "2013-11-18",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Forlængelse af vilkårsfrister som følge af klagesagens behandlingstid",
+   "gaeldende_praksis": "Er fristerne i påklagede vilkår blevet uaktuelle eller passeret under nævnets behandling, forlænger nævnet fristerne svarende til den tid, sagen har været under behandling i nævnet. Vilkårenes materielle indhold opretholdes [09d73878-695b-4018-af51-bab774c7aa21#rs5] [4f9d7ba9-3e9f-4572-ab12-e997c1e89deb#rs2] [b31f2059-a413-425b-998b-18116b0b20c6#rs4] [1d381b94-6f3a-4898-bb6a-58cce7c051e1#rs2]. Dette gælder særligt, når klagen har haft opsættende virkning [09d73878-695b-4018-af51-bab774c7aa21#rs5]. Allerede i 1998 fastsatte nævnet ved opsættende virkning, at en frist for ophør skulle regnes fra nævnets afgørelse [0010f368-fabb-4639-81c4-f52402f88ec5#rs5]. Forlængelse er også sket uden nærmere begrundelse [21d5c9ab-d8ac-4fc3-ba34-95a7aeb5064c#rs4]. Praksis har en grænse: Nævnet har ikke kompetence til at forlænge en frist, der er fastsat direkte i en bekendtgørelse, fx fristen for udnyttelse af en husdyrgodkendelse. Det er tilsynsmyndigheden, der konkret vurderer, om fristen er overholdt, og om tidspunktet for klagenævnets afgørelse kan indgå [e60f10c6-22d1-40dd-86ed-d11ecb069c2b#rs5]. Afgørende er derfor, om fristen er fastsat i et vilkår af myndigheden eller følger af en bekendtgørelse.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Der er intet lovskift angivet, men den seneste afgørelse i udvalget er fra 2014.",
+   "ledende": [
+    "09d73878-695b-4018-af51-bab774c7aa21#rs5",
+    "b31f2059-a413-425b-998b-18116b0b20c6#rs4",
+    "1d381b94-6f3a-4898-bb6a-58cce7c051e1#rs2"
+   ],
+   "stoettende": [
+    "0010f368-fabb-4639-81c4-f52402f88ec5#rs5",
+    "21d5c9ab-d8ac-4fc3-ba34-95a7aeb5064c#rs4",
+    "4f9d7ba9-3e9f-4572-ab12-e997c1e89deb#rs2"
+   ],
+   "afvigende": [
+    "e60f10c6-22d1-40dd-86ed-d11ecb069c2b#rs5"
+   ],
+   "id": "pl-10f595e23ba9fff93892-5",
+   "periode_fra": "1998-03-09",
+   "periode_til": "2014-04-28",
+   "senest_bekraeftet": "2014-04-28",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Overgangsregler – hvilken godkendelsesbekendtgørelse og hvilke standardvilkår nævnet anvender",
+   "gaeldende_praksis": "Det er overgangsreglerne i den nye godkendelsesbekendtgørelse, der afgør, om nævnet i en klagesag skal anvende ændrede regler og standardvilkår. Er de relevante standardvilkår ændret ved en ny bekendtgørelse, der er trådt i kraft under klagesagen, er nævnet efter overgangsreglerne forpligtet til at anvende de nye standardvilkår. Nævnet supplerer i givet fald godkendelsen med de nye vilkår [679897cb-5274-49da-94f0-623cebf38885#rs1]. Tilsvarende færdigbehandles klagesager indbragt den 1. januar 2016 eller senere efter den nugældende bekendtgørelse, selv om afgørelsen blev truffet efter en tidligere bekendtgørelse [edeb8c53-23ff-42a2-b471-15f4306a0641#rs2]. Undtager en overgangsregel bestemte sager, anvendes de nye standardvilkår dog ikke. Det gjaldt standardvilkårene for skydebaner (listepunkt J 203), der ikke fandt anvendelse, hvor ansøgningen var indgivet før 1. december 2009 og godkendelsen meddelt før 1. februar 2010. Godkendelsen blev i stedet vurderet konkret ud fra Miljøstyrelsens skydebanevejledning [b3b44068-f0c3-480d-9816-e5bc8daf59ff#rs2] [59faa8a8-4c38-4264-a7f7-7e848ea785d2#rs1]. Afgørende fakta er tidspunkterne for ansøgning, førsteinstansens afgørelse og klagens indbringelse, sammenholdt med den konkrete overgangsregel.",
+   "udvikling": "Afgørelserne knytter sig til skiftende bekendtgørelser: standardvilkår for skydebaner fra 1. december 2009 (2010 og 2011), bekendtgørelse nr. 486 af 25. maj 2012 (2013) og bekendtgørelse nr. 1027 af 2. september 2024 § 64, stk. 4 (2024). Forskellene i udfald følger af indholdet af de enkelte overgangsregler og er ikke en ændring i nævnets praksis.",
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "679897cb-5274-49da-94f0-623cebf38885#rs1",
+    "edeb8c53-23ff-42a2-b471-15f4306a0641#rs2"
+   ],
+   "stoettende": [
+    "b3b44068-f0c3-480d-9816-e5bc8daf59ff#rs2",
+    "59faa8a8-4c38-4264-a7f7-7e848ea785d2#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-10f595e23ba9fff93892-6",
+   "periode_fra": "2010-02-02",
+   "periode_til": "2024-12-17",
+   "senest_bekraeftet": "2024-12-17",
+   "lovskift_efter": []
+  }
+ ]
+}

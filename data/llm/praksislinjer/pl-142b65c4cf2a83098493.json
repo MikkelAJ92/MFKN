@@ -1,0 +1,82 @@
+{
+ "id": "pl-142b65c4cf2a83098493",
+ "gruppe": {
+  "navn": "bestemmelse:miljøbeskyttelsesloven § 92",
+  "type": "bestemmelse",
+  "key": "miljøbeskyttelsesloven § 92",
+  "klynge": null
+ },
+ "antal_udsagn": 9,
+ "input_ids": [
+  "bc3c0b6b-9890-4d52-b2ce-cd34f528f159#rs3",
+  "b5cec0de-6717-4a82-9f0f-1d855cb3b326#rs1",
+  "9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1",
+  "696e085f-6dd2-4b54-9204-ec4424dc9a75#rs2",
+  "c9fd8dc9-7475-4ecc-819a-36e47691bd10#rs1",
+  "0815cfce-8b44-4d28-bd20-ade143d6f968#rs1",
+  "2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1",
+  "ae32c41a-481a-459c-bc64-e003a61049ab#rs1",
+  "d25f1bef-0ada-4645-9618-0615f1afa255#rs1"
+ ],
+ "input_hash": "326a1230f0c8b5c2",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 4860,
+  "output_tokens": 3214,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Afskåret klageadgang i bekendtgørelser udstedt efter § 92 (affald, rotter, brændeovne, godkendelsespligt)\",\"gaeldende_praksis\":\"Kommunale afgørelser efter miljøbeskyttelsesloven og regler udstedt efter loven kan som udgangspunkt påklages efter § 91, stk. 1. Det gælder dog ikke, hvis ministeren med hjemmel i § 92 har fastsat i en bekendtgørelse, at afgørelserne ikke kan indbringes for anden administrativ myndighed. I så fald afviser nævnet at realitetsbehandle klagen [c9fd8dc9-7475-4ecc-819a-36e47691bd10#rs1] [2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1]. Nævnet har anvendt dette på flere områder: afgørelser efter affaldsbekendtgørelsen om afhentning af dagrenovation og krav til beholdere og adgangsveje [c9fd8dc9-7475-4ecc-819a-36e47691bd10#rs1] og om klassificering af stoffer som affald efter bekendtgørelsens § 4 [2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1]. Det gælder også påbud om rottebekæmpelse efter rottebekendtgørelsen [0815cfce-8b44-4d28-bd20-ade143d6f968#rs1]. Endvidere omfattes påbud vedrørende fyringsanlæg til fast brændsel under 1 MW efter brændeovnsbekendtgørelsen, også når påbuddet formelt er meddelt efter § 42 [b5cec0de-6717-4a82-9f0f-1d855cb3b326#rs1]. Endelig omfattes afgørelser om, hvorvidt en virksomhed er godkendelsespligtig, efter godkendelsesbekendtgørelsens § 56; her er der dog en undtagelse for kommunalbestyrelsens egne virksomheder [696e085f-6dd2-4b54-9204-ec4424dc9a75#rs2]. Afgørende er afgørelsens reelle hjemmel, ikke den hjemmel kommunen har angivet. Et rottepåbud, som kommunen fejlagtigt havde støttet på § 17, stk. 2, blev derfor bedømt som en afgørelse efter rottebekendtgørelsen og afvist [0815cfce-8b44-4d28-bd20-ade143d6f968#rs1]. Tilsvarende blev et § 42-påbud om røggener fra et halmfyr på 63 kW afvist på grund af brændeovnsbekendtgørelsens afskæring [b5cec0de-6717-4a82-9f0f-1d855cb3b326#rs1]. Nævnet kan afvise uden at tage stilling til, om der overhovedet foreligger en konkret afgørelse [c9fd8dc9-7475-4ecc-819a-36e47691bd10#rs1]. Samme mønster ses, når klageadgangen er afskåret direkte i loven. Vedtagelse af en spildevandsplan eller et tillæg hertil er således undtaget fra klage efter § 32, stk. 3, og klagen afvises [ae32c41a-481a-459c-bc64-e003a61049ab#rs1].\",\"udvikling\":\"Klageafskæringen i affaldsbekendtgørelsen er i 2020 henført til § 65 [c9fd8dc9-7475-4ecc-819a-36e47691bd10#rs1] og i 2023 til § 78 [2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1]. Det afspejler en ny bekendtgørelse eller ny nummerering og ikke en ændring i nævnets praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"0815cfce-8b44-4d28-bd20-ade143d6f968#rs1\",\"2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1\",\"b5cec0de-6717-4a82-9f0f-1d855cb3b326#rs1\"],\"stoettende\":[\"c9fd8dc9-7475-4ecc-819a-36e47691bd10#rs1\",\"696e085f-6dd2-4b54-9204-ec4424dc9a75#rs2\",\"ae32c41a-481a-459c-bc64-e003a61049ab#rs1\"],\"afvigende\":[]},{\"titel\":\"Klageafskæring for ikke-listevirksomheder efter miljøaktivitetsbekendtgørelsen og undtagelsen for kommunalt ejede anlæg\",\"gaeldende_praksis\":\"Kommunale afgørelser efter lokale forskrifter udstedt efter miljøaktivitetsbekendtgørelsen kan ikke påklages til nævnet. Det gælder også dispensationer, fx fra støjvilkår i en restaurationsforskrift. Undtaget er afgørelser, der vedrører kommunalt ejede eller drevne anlæg [9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1]. En kommunes afgørelse efter § 42, stk. 3, om støj fra et kommunalt ejet idrætsanlæg kan derfor påklages efter § 92-reguleringen [bc3c0b6b-9890-4d52-b2ce-cd34f528f159#rs3]. Det afgørende faktum er, om anlægget er kommunalt ejet eller drevet. Klageafskæringen for restauranter, diskoteker, grillbarer og lignende erhvervsmæssigt drevne virksomheder i miljøaktivitetsbekendtgørelsens § 22 fortolkes bredt. Den omfatter enhver aktivitet med fastere organiseret form, hvis karakter og forureningsforhold svarer til en erhvervsvirksomheds. Nævnet har således sidestillet en biograf med virksomhedstyperne i § 22, nr. 1, og afvist en klage over et § 42-påbud om støj. Nævnet lagde vægt på sammenlignelige åbningstider og tilsvarende støjforhold [d25f1bef-0ada-4645-9618-0615f1afa255#rs1]. Praksis bygger på få afgørelser, og afgrænsningen af lignende virksomheder beror på en konkret vurdering af åbningstider og forureningsforhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1\",\"d25f1bef-0ada-4645-9618-0615f1afa255#rs1\"],\"stoettende\":[\"bc3c0b6b-9890-4d52-b2ce-cd34f528f159#rs3\"],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Afskåret klageadgang i bekendtgørelser udstedt efter § 92 (affald, rotter, brændeovne, godkendelsespligt)",
+   "gaeldende_praksis": "Kommunale afgørelser efter miljøbeskyttelsesloven og regler udstedt efter loven kan som udgangspunkt påklages efter § 91, stk. 1. Det gælder dog ikke, hvis ministeren med hjemmel i § 92 har fastsat i en bekendtgørelse, at afgørelserne ikke kan indbringes for anden administrativ myndighed. I så fald afviser nævnet at realitetsbehandle klagen [c9fd8dc9-7475-4ecc-819a-36e47691bd10#rs1] [2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1]. Nævnet har anvendt dette på flere områder: afgørelser efter affaldsbekendtgørelsen om afhentning af dagrenovation og krav til beholdere og adgangsveje [c9fd8dc9-7475-4ecc-819a-36e47691bd10#rs1] og om klassificering af stoffer som affald efter bekendtgørelsens § 4 [2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1]. Det gælder også påbud om rottebekæmpelse efter rottebekendtgørelsen [0815cfce-8b44-4d28-bd20-ade143d6f968#rs1]. Endvidere omfattes påbud vedrørende fyringsanlæg til fast brændsel under 1 MW efter brændeovnsbekendtgørelsen, også når påbuddet formelt er meddelt efter § 42 [b5cec0de-6717-4a82-9f0f-1d855cb3b326#rs1]. Endelig omfattes afgørelser om, hvorvidt en virksomhed er godkendelsespligtig, efter godkendelsesbekendtgørelsens § 56; her er der dog en undtagelse for kommunalbestyrelsens egne virksomheder [696e085f-6dd2-4b54-9204-ec4424dc9a75#rs2]. Afgørende er afgørelsens reelle hjemmel, ikke den hjemmel kommunen har angivet. Et rottepåbud, som kommunen fejlagtigt havde støttet på § 17, stk. 2, blev derfor bedømt som en afgørelse efter rottebekendtgørelsen og afvist [0815cfce-8b44-4d28-bd20-ade143d6f968#rs1]. Tilsvarende blev et § 42-påbud om røggener fra et halmfyr på 63 kW afvist på grund af brændeovnsbekendtgørelsens afskæring [b5cec0de-6717-4a82-9f0f-1d855cb3b326#rs1]. Nævnet kan afvise uden at tage stilling til, om der overhovedet foreligger en konkret afgørelse [c9fd8dc9-7475-4ecc-819a-36e47691bd10#rs1]. Samme mønster ses, når klageadgangen er afskåret direkte i loven. Vedtagelse af en spildevandsplan eller et tillæg hertil er således undtaget fra klage efter § 32, stk. 3, og klagen afvises [ae32c41a-481a-459c-bc64-e003a61049ab#rs1].",
+   "udvikling": "Klageafskæringen i affaldsbekendtgørelsen er i 2020 henført til § 65 [c9fd8dc9-7475-4ecc-819a-36e47691bd10#rs1] og i 2023 til § 78 [2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1]. Det afspejler en ny bekendtgørelse eller ny nummerering og ikke en ændring i nævnets praksis.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "0815cfce-8b44-4d28-bd20-ade143d6f968#rs1",
+    "2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1",
+    "b5cec0de-6717-4a82-9f0f-1d855cb3b326#rs1"
+   ],
+   "stoettende": [
+    "c9fd8dc9-7475-4ecc-819a-36e47691bd10#rs1",
+    "696e085f-6dd2-4b54-9204-ec4424dc9a75#rs2",
+    "ae32c41a-481a-459c-bc64-e003a61049ab#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-142b65c4cf2a83098493-1",
+   "periode_fra": "2017-12-18",
+   "periode_til": "2023-10-25",
+   "senest_bekraeftet": "2023-10-25",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Klageafskæring for ikke-listevirksomheder efter miljøaktivitetsbekendtgørelsen og undtagelsen for kommunalt ejede anlæg",
+   "gaeldende_praksis": "Kommunale afgørelser efter lokale forskrifter udstedt efter miljøaktivitetsbekendtgørelsen kan ikke påklages til nævnet. Det gælder også dispensationer, fx fra støjvilkår i en restaurationsforskrift. Undtaget er afgørelser, der vedrører kommunalt ejede eller drevne anlæg [9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1]. En kommunes afgørelse efter § 42, stk. 3, om støj fra et kommunalt ejet idrætsanlæg kan derfor påklages efter § 92-reguleringen [bc3c0b6b-9890-4d52-b2ce-cd34f528f159#rs3]. Det afgørende faktum er, om anlægget er kommunalt ejet eller drevet. Klageafskæringen for restauranter, diskoteker, grillbarer og lignende erhvervsmæssigt drevne virksomheder i miljøaktivitetsbekendtgørelsens § 22 fortolkes bredt. Den omfatter enhver aktivitet med fastere organiseret form, hvis karakter og forureningsforhold svarer til en erhvervsvirksomheds. Nævnet har således sidestillet en biograf med virksomhedstyperne i § 22, nr. 1, og afvist en klage over et § 42-påbud om støj. Nævnet lagde vægt på sammenlignelige åbningstider og tilsvarende støjforhold [d25f1bef-0ada-4645-9618-0615f1afa255#rs1]. Praksis bygger på få afgørelser, og afgrænsningen af lignende virksomheder beror på en konkret vurdering af åbningstider og forureningsforhold.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1",
+    "d25f1bef-0ada-4645-9618-0615f1afa255#rs1"
+   ],
+   "stoettende": [
+    "bc3c0b6b-9890-4d52-b2ce-cd34f528f159#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-142b65c4cf2a83098493-2",
+   "periode_fra": "2013-12-19",
+   "periode_til": "2024-01-09",
+   "senest_bekraeftet": "2024-01-09",
+   "lovskift_efter": []
+  }
+ ]
+}

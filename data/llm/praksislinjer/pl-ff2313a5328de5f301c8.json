@@ -1,0 +1,109 @@
+{
+ "id": "pl-ff2313a5328de5f301c8",
+ "gruppe": {
+  "navn": "bestemmelse:spildevandsbekendtgørelsen § 17",
+  "type": "bestemmelse",
+  "key": "spildevandsbekendtgørelsen § 17",
+  "klynge": null
+ },
+ "antal_udsagn": 6,
+ "input_ids": [
+  "bffe63e2-25f8-4e5e-8089-a7aa3a8764eb#rs1",
+  "c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs2",
+  "766b7049-5c6f-4859-895d-86d042644828#rs1",
+  "3eb0f2ef-00a1-4f41-be83-8425aee09bec#rs5",
+  "543190a2-08cc-4c93-9e51-8e3e55884ec6#rs4",
+  "33f1e738-d466-4748-9dfb-c7f401908b8f#rs1"
+ ],
+ "input_hash": "853541742373c7c1",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 3907,
+  "output_tokens": 3388,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Udledning af overfladevand til vandløb – vurdering af naturlig afstrømning og hydraulisk kapacitet\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at når en tilladelse til udledning af overfladevand tillader en udledning, der overstiger den naturlige afstrømning til recipienten, skal tilladelsen indeholde en vurdering af udledningens indflydelse på vandløbets hydrauliske kapacitet [543190a2-08cc-4c93-9e51-8e3e55884ec6#rs4] [33f1e738-d466-4748-9dfb-c7f401908b8f#rs1]. Som udgangspunkt lægges medianmaksimumafstrømningen (den målte) til grund for oplandets naturlige afstrømning [543190a2-08cc-4c93-9e51-8e3e55884ec6#rs4] [33f1e738-d466-4748-9dfb-c7f401908b8f#rs1]. En afstrømning på 1-2 l/s/ha er kun et udgangspunkt, der skal ses i forhold til vandløbets konkrete hydrauliske kapacitet [33f1e738-d466-4748-9dfb-c7f401908b8f#rs1]. Kommunen skal herunder vurdere behovet for forsinkelse eller udjævning eller for en afgørelse efter vandløbsloven [543190a2-08cc-4c93-9e51-8e3e55884ec6#rs4]. Mangler den konkrete vurdering af naturlig afstrømning og hydraulisk kapacitet, er det en væsentlig retlig mangel, der har ført til ophævelse og hjemvisning [33f1e738-d466-4748-9dfb-c7f401908b8f#rs1]. Afgørende i sagerne var, at vandløbet var dokumenteret hydraulisk belastet eller overbelastet (oversvømmelse, erosion, opstuvning, overskridelse af brinkkoter), at den tilladte udledning lå markant over den naturlige afstrømning (fx det dobbelte af 0,34 l/s/ha, eller 1-5 l/s pr. reduceret ha mod en medianmaksimumafstrømning på ca. 0,6 l/s/ha), og at kommunen enten ikke havde vurderet konsekvenserne eller havde fastsat den naturlige afstrømning uden angivet grundlag [543190a2-08cc-4c93-9e51-8e3e55884ec6#rs4] [33f1e738-d466-4748-9dfb-c7f401908b8f#rs1]. Praksis bygger på to afgørelser, men begge henviser til nævnets faste praksis om medianmaksimumafstrømningen.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"33f1e738-d466-4748-9dfb-c7f401908b8f#rs1\",\"543190a2-08cc-4c93-9e51-8e3e55884ec6#rs4\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Vilkår i udledningstilladelser – saglighed og tilstrækkelig klarhed\",\"gaeldende_praksis\":\"Vilkår i en udledningstilladelse efter miljøbeskyttelseslovens § 28, stk. 1, skal være begrundet i hensyn, der lovligt kan varetages efter miljøbeskyttelsesloven, og have indholdsmæssig sammenhæng med det, der tillades. Hensynet til at beskytte recipienten mod forurening er lovligt, og vilkår om prøvetagning og analyse (her for pesticider i overfladevand fra sporarealer) kan sagligt fastsættes, i det omfang de er tilstrækkeligt begrundede [c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs2]. Hvad angår vilkårenes klarhed, er det ikke en væsentlig mangel, at krav til regnvandsbassiners indretning og placering kunne være formuleret tydeligere, når de for etablering og drift nødvendige oplysninger fremgår af tilladelsen med bilag (vådvolumen, vanddybde, opland, afløbstal, placering mv.); dimensionering efter Spildevandskomiteens skrift 30 og faktablad fra Aalborg Universitet blev anset for i overensstemmelse med BAT [3eb0f2ef-00a1-4f41-be83-8425aee09bec#rs5]. Praksis er sparsom og angår to forskellige delspørgsmål, som hver kun er belyst ved én afgørelse; udfaldet afhænger af den konkrete begrundelse for vilkårene og af, om tilladelsen samlet set giver tilstrækkelige oplysninger.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"3eb0f2ef-00a1-4f41-be83-8425aee09bec#rs5\"],\"stoettende\":[\"c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs2\"],\"afvigende\":[]},{\"titel\":\"Spildevandsplanens bindende virkning ved tilladelse til fælles spildevandsanlæg\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at spildevandsplanen er det retligt bindende grundlag for kommunens administration på spildevandsområdet, og at et fælles spildevandsanlæg, der ikke ejes af et spildevandsforsyningsselskab, kun kan tillades efter miljøbeskyttelseslovens § 28, stk. 1, hvis projektet er i overensstemmelse med spildevandsplanen. Et projekt, der strider mod planens fastsættelse af, at ejendommen skal tilsluttes offentlig kloak, kan derfor ikke tillades, og kommunens afslag blev stadfæstet [766b7049-5c6f-4859-895d-86d042644828#rs1]. Afgørende var, at den vedtagne spildevandsplan på afgørelsestidspunktet udtrykkeligt forudsatte tilslutning af ejendommen til offentlig kloak. Praksis hviler på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"766b7049-5c6f-4859-895d-86d042644828#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klagekompetence ved fastlæggelse af kommunale spildevandsanlægs kapacitet (PE)\",\"gaeldende_praksis\":\"Nævnet har anset spørgsmål om fastlæggelse af kommunale spildevandsanlægs kapacitet i PE for at have snæver sammenhæng med spildevandsplanlægningen og fastlæggelsen af oplandsgrænser og har derfor ikke anset sig for beføjet til at behandle klager herover efter miljøbeskyttelseslovens § 103, stk. 1; klagen blev afvist [bffe63e2-25f8-4e5e-8089-a7aa3a8764eb#rs1]. Det gjaldt også, selvom kapacitetsfastsættelsen var afgørende for, om anlægget blev omfattet af krav om kvælstoffjernelse for anlæg på 5000 PE og derover. Nævnet fastholdt herved sin hidtidige praksis med den begrundelse, at de daværende regler om kapacitetsfastsættelse i spildevandsbekendtgørelsen ikke havde ændret kompetenceafgrænsningen [bffe63e2-25f8-4e5e-8089-a7aa3a8764eb#rs1]. Praksis er kun belyst ved én afgørelse i materialet.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger alene på en afgørelse fra 2001 efter Miljøklagenævnets regler og spildevandsbekendtgørelsen fra 1999, og den er ikke bekræftet efter senere ændringer af bekendtgørelsen og nævnsstrukturen.\",\"ledende\":[\"bffe63e2-25f8-4e5e-8089-a7aa3a8764eb#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Udledning af overfladevand til vandløb – vurdering af naturlig afstrømning og hydraulisk kapacitet",
+   "gaeldende_praksis": "Nævnet lægger til grund, at når en tilladelse til udledning af overfladevand tillader en udledning, der overstiger den naturlige afstrømning til recipienten, skal tilladelsen indeholde en vurdering af udledningens indflydelse på vandløbets hydrauliske kapacitet [543190a2-08cc-4c93-9e51-8e3e55884ec6#rs4] [33f1e738-d466-4748-9dfb-c7f401908b8f#rs1]. Som udgangspunkt lægges medianmaksimumafstrømningen (den målte) til grund for oplandets naturlige afstrømning [543190a2-08cc-4c93-9e51-8e3e55884ec6#rs4] [33f1e738-d466-4748-9dfb-c7f401908b8f#rs1]. En afstrømning på 1-2 l/s/ha er kun et udgangspunkt, der skal ses i forhold til vandløbets konkrete hydrauliske kapacitet [33f1e738-d466-4748-9dfb-c7f401908b8f#rs1]. Kommunen skal herunder vurdere behovet for forsinkelse eller udjævning eller for en afgørelse efter vandløbsloven [543190a2-08cc-4c93-9e51-8e3e55884ec6#rs4]. Mangler den konkrete vurdering af naturlig afstrømning og hydraulisk kapacitet, er det en væsentlig retlig mangel, der har ført til ophævelse og hjemvisning [33f1e738-d466-4748-9dfb-c7f401908b8f#rs1]. Afgørende i sagerne var, at vandløbet var dokumenteret hydraulisk belastet eller overbelastet (oversvømmelse, erosion, opstuvning, overskridelse af brinkkoter), at den tilladte udledning lå markant over den naturlige afstrømning (fx det dobbelte af 0,34 l/s/ha, eller 1-5 l/s pr. reduceret ha mod en medianmaksimumafstrømning på ca. 0,6 l/s/ha), og at kommunen enten ikke havde vurderet konsekvenserne eller havde fastsat den naturlige afstrømning uden angivet grundlag [543190a2-08cc-4c93-9e51-8e3e55884ec6#rs4] [33f1e738-d466-4748-9dfb-c7f401908b8f#rs1]. Praksis bygger på to afgørelser, men begge henviser til nævnets faste praksis om medianmaksimumafstrømningen.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "33f1e738-d466-4748-9dfb-c7f401908b8f#rs1",
+    "543190a2-08cc-4c93-9e51-8e3e55884ec6#rs4"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-ff2313a5328de5f301c8-1",
+   "periode_fra": "2019-01-17",
+   "periode_til": "2021-04-15",
+   "senest_bekraeftet": "2021-04-15",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Vilkår i udledningstilladelser – saglighed og tilstrækkelig klarhed",
+   "gaeldende_praksis": "Vilkår i en udledningstilladelse efter miljøbeskyttelseslovens § 28, stk. 1, skal være begrundet i hensyn, der lovligt kan varetages efter miljøbeskyttelsesloven, og have indholdsmæssig sammenhæng med det, der tillades. Hensynet til at beskytte recipienten mod forurening er lovligt, og vilkår om prøvetagning og analyse (her for pesticider i overfladevand fra sporarealer) kan sagligt fastsættes, i det omfang de er tilstrækkeligt begrundede [c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs2]. Hvad angår vilkårenes klarhed, er det ikke en væsentlig mangel, at krav til regnvandsbassiners indretning og placering kunne være formuleret tydeligere, når de for etablering og drift nødvendige oplysninger fremgår af tilladelsen med bilag (vådvolumen, vanddybde, opland, afløbstal, placering mv.); dimensionering efter Spildevandskomiteens skrift 30 og faktablad fra Aalborg Universitet blev anset for i overensstemmelse med BAT [3eb0f2ef-00a1-4f41-be83-8425aee09bec#rs5]. Praksis er sparsom og angår to forskellige delspørgsmål, som hver kun er belyst ved én afgørelse; udfaldet afhænger af den konkrete begrundelse for vilkårene og af, om tilladelsen samlet set giver tilstrækkelige oplysninger.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "3eb0f2ef-00a1-4f41-be83-8425aee09bec#rs5"
+   ],
+   "stoettende": [
+    "c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-ff2313a5328de5f301c8-2",
+   "periode_fra": "2018-07-10",
+   "periode_til": "2018-12-20",
+   "senest_bekraeftet": "2018-12-20",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Spildevandsplanens bindende virkning ved tilladelse til fælles spildevandsanlæg",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at spildevandsplanen er det retligt bindende grundlag for kommunens administration på spildevandsområdet, og at et fælles spildevandsanlæg, der ikke ejes af et spildevandsforsyningsselskab, kun kan tillades efter miljøbeskyttelseslovens § 28, stk. 1, hvis projektet er i overensstemmelse med spildevandsplanen. Et projekt, der strider mod planens fastsættelse af, at ejendommen skal tilsluttes offentlig kloak, kan derfor ikke tillades, og kommunens afslag blev stadfæstet [766b7049-5c6f-4859-895d-86d042644828#rs1]. Afgørende var, at den vedtagne spildevandsplan på afgørelsestidspunktet udtrykkeligt forudsatte tilslutning af ejendommen til offentlig kloak. Praksis hviler på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "766b7049-5c6f-4859-895d-86d042644828#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-ff2313a5328de5f301c8-3",
+   "periode_fra": "2018-10-10",
+   "periode_til": "2018-10-10",
+   "senest_bekraeftet": "2018-10-10",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Klagekompetence ved fastlæggelse af kommunale spildevandsanlægs kapacitet (PE)",
+   "gaeldende_praksis": "Nævnet har anset spørgsmål om fastlæggelse af kommunale spildevandsanlægs kapacitet i PE for at have snæver sammenhæng med spildevandsplanlægningen og fastlæggelsen af oplandsgrænser og har derfor ikke anset sig for beføjet til at behandle klager herover efter miljøbeskyttelseslovens § 103, stk. 1; klagen blev afvist [bffe63e2-25f8-4e5e-8089-a7aa3a8764eb#rs1]. Det gjaldt også, selvom kapacitetsfastsættelsen var afgørende for, om anlægget blev omfattet af krav om kvælstoffjernelse for anlæg på 5000 PE og derover. Nævnet fastholdt herved sin hidtidige praksis med den begrundelse, at de daværende regler om kapacitetsfastsættelse i spildevandsbekendtgørelsen ikke havde ændret kompetenceafgrænsningen [bffe63e2-25f8-4e5e-8089-a7aa3a8764eb#rs1]. Praksis er kun belyst ved én afgørelse i materialet.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Praksis bygger alene på en afgørelse fra 2001 efter Miljøklagenævnets regler og spildevandsbekendtgørelsen fra 1999, og den er ikke bekræftet efter senere ændringer af bekendtgørelsen og nævnsstrukturen.",
+   "ledende": [
+    "bffe63e2-25f8-4e5e-8089-a7aa3a8764eb#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-ff2313a5328de5f301c8-4",
+   "periode_fra": "2001-06-08",
+   "periode_til": "2001-06-08",
+   "senest_bekraeftet": "2001-06-08",
+   "lovskift_efter": []
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "id": "pl-915e26f128ba767112f2",
+ "gruppe": {
+  "navn": "bestemmelse:planloven § 11",
+  "type": "bestemmelse",
+  "key": "planloven § 11",
+  "klynge": null
+ },
+ "antal_udsagn": 8,
+ "input_ids": [
+  "36921f86-0c6e-4509-92a2-caa3c01841a2#rs1",
+  "94864768-99b8-4f8a-b145-1d1843825a6a#rs8",
+  "fd3c5156-d176-496c-9294-330b8e07c98e#rs6",
+  "930f40a8-5574-4094-bda8-b17e3743c0b0#rs1",
+  "930f40a8-5574-4094-bda8-b17e3743c0b0#rs3",
+  "2d9a98fa-c786-4513-af53-d3a3b365fde6#rs3",
+  "0de94d23-8cb6-4c4f-afdb-ce5e2da7710c#rs8",
+  "4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9"
+ ],
+ "input_hash": "1e7c1452b7044cd8",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 3729,
+  "output_tokens": 3181,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Nævnets prøvelse af kommuneplanlægning — retlige spørgsmål over for planlægningsmæssigt skøn\",\"gaeldende_praksis\":\"Nævnet prøver kun retlige spørgsmål ved kommuneplanlægning. Kommunen kan til enhver tid udarbejde et kommuneplantillæg. Tillægget skal være begrundet i planlægningsmæssige hensyn, men vedtagelsen er et politisk skøn inden for en retlig ramme. Nævnet kan derfor ikke efterprøve kommunens valg af ét område frem for et andet, fx et tidligere opgivet område til vindmøller [94864768-99b8-4f8a-b145-1d1843825a6a#rs8]. Nævnet kan heller ikke tage stilling til, om planlægningen er hensigtsmæssig eller rimelig i forhold til omboendes interesser, fx med henvisning til dårlige vindressourcer, eller påbyde en plan med andet indhold [fd3c5156-d176-496c-9294-330b8e07c98e#rs6]. Et rammeudlæg er lovligt, når det er begrundet i planlægningsmæssigt relevante hensyn. Det kan bl.a. være at sikre en hensigtsmæssig arealrelateret udvikling, fx ved at fastholde et reserveareal til universitetsformål [2d9a98fa-c786-4513-af53-d3a3b365fde6#rs3]. Samme afgrænsning er anvendt ved en regions råstofplan, hvor § 11, stk. 4, nr. 8, indgik blandt de anvendte bestemmelser. Nævnet prøvede, om de relevante hensyn var inddraget, men ikke selve afvejningen eller dens rimelighed [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9]. Afgørende er altså, om der foreligger planlægningsmæssigt relevante hensyn, og om de relevante hensyn er inddraget. I alle sager fik klager ikke medhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Princippet er senest bekræftet i 2026 for en råstofplan, mens de kommuneplanspecifikke afgørelser er fra 2014–2015.\",\"ledende\":[\"94864768-99b8-4f8a-b145-1d1843825a6a#rs8\",\"2d9a98fa-c786-4513-af53-d3a3b365fde6#rs3\",\"4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9\"],\"stoettende\":[\"fd3c5156-d176-496c-9294-330b8e07c98e#rs6\"],\"afvigende\":[]},{\"titel\":\"Kommuneplanens forhold til overordnet planlægning og regler (§ 11, stk. 4)\",\"gaeldende_praksis\":\"En kommuneplan må ikke stride mod overordnede planer og regler udstedt efter planlovgivningen. En kommuneplan må således ikke stride mod et landsplandirektiv. Kommunen havde hjemmel efter Fingerplan 2013 til at udlægge et område nær besluttede, kommende letbanestationer som stationsnært område. Et område, der efter kortbilaget ikke indgår i de grønne kiler, strider ikke mod kilebestemmelserne [0de94d23-8cb6-4c4f-afdb-ce5e2da7710c#rs8]. Kravet om overensstemmelse med vandplaner forudsætter, at vandplanerne gælder på vedtagelsestidspunktet. Var de ophævet forinden, kan planen ikke anses for vedtaget i strid med dem [930f40a8-5574-4094-bda8-b17e3743c0b0#rs1]. Drikkevandsbekendtgørelsens § 3, stk. 1, er udstedt i medfør af planlovgivningen og er derfor omfattet af § 11, stk. 4, nr. 2. Nævnet prøvede, om planmaterialet tog hensyn til grundvandsbeskyttelsen ved et potentielt grundvandstruende biogasanlæg, og fandt det opfyldt, fordi lokalplanen og VVM-redegørelsen beskrev grundvandsforholdene [930f40a8-5574-4094-bda8-b17e3743c0b0#rs3]. Nævnet har desuden bemærket, at råstofplanen rangerer over kommuneplaner i planhierarkiet [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9]. Udfaldet afhænger af det konkrete indhold af den overordnede plan, herunder kortbilag, og af om planmaterialet dokumenterer, at hensynet er varetaget. Praksis er sparsom og knytter sig til konkrete planer.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"De kommuneplanspecifikke afgørelser er fra 2014–2016 og knytter sig til konkrete overordnede planer som Fingerplan 2013 og de ophævede vandplaner.\",\"ledende\":[\"0de94d23-8cb6-4c4f-afdb-ce5e2da7710c#rs8\",\"930f40a8-5574-4094-bda8-b17e3743c0b0#rs3\"],\"stoettende\":[\"930f40a8-5574-4094-bda8-b17e3743c0b0#rs1\",\"4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9\"],\"afvigende\":[]},{\"titel\":\"Krav til klarhed og præcision i kommuneplanens retningslinjer og rammer\",\"gaeldende_praksis\":\"Selv overordnede retningslinjer og rammer i kommuneplanlægningen skal opfylde minimumskrav til klarhed og præcision. Et kommuneplantillæg for biogasanlæg i hele kommunen blev ophævet og hjemvist. Nævnet lagde vægt på tre forhold: de afgrænsede områder var ikke vist på målfaste kortbilag, retningslinjerne for anlæggenes beliggenhed var ikke tilstrækkeligt præcise, og der manglede rammer for lokalplanernes indhold med hensyn til bebyggelsens art og anvendelse [36921f86-0c6e-4509-92a2-caa3c01841a2#rs1]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen hviler på en enkelt afgørelse fra 2014 og er ikke senere bekræftet.\",\"ledende\":[\"36921f86-0c6e-4509-92a2-caa3c01841a2#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Nævnets prøvelse af kommuneplanlægning — retlige spørgsmål over for planlægningsmæssigt skøn",
+   "gaeldende_praksis": "Nævnet prøver kun retlige spørgsmål ved kommuneplanlægning. Kommunen kan til enhver tid udarbejde et kommuneplantillæg. Tillægget skal være begrundet i planlægningsmæssige hensyn, men vedtagelsen er et politisk skøn inden for en retlig ramme. Nævnet kan derfor ikke efterprøve kommunens valg af ét område frem for et andet, fx et tidligere opgivet område til vindmøller [94864768-99b8-4f8a-b145-1d1843825a6a#rs8]. Nævnet kan heller ikke tage stilling til, om planlægningen er hensigtsmæssig eller rimelig i forhold til omboendes interesser, fx med henvisning til dårlige vindressourcer, eller påbyde en plan med andet indhold [fd3c5156-d176-496c-9294-330b8e07c98e#rs6]. Et rammeudlæg er lovligt, når det er begrundet i planlægningsmæssigt relevante hensyn. Det kan bl.a. være at sikre en hensigtsmæssig arealrelateret udvikling, fx ved at fastholde et reserveareal til universitetsformål [2d9a98fa-c786-4513-af53-d3a3b365fde6#rs3]. Samme afgrænsning er anvendt ved en regions råstofplan, hvor § 11, stk. 4, nr. 8, indgik blandt de anvendte bestemmelser. Nævnet prøvede, om de relevante hensyn var inddraget, men ikke selve afvejningen eller dens rimelighed [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9]. Afgørende er altså, om der foreligger planlægningsmæssigt relevante hensyn, og om de relevante hensyn er inddraget. I alle sager fik klager ikke medhold.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Princippet er senest bekræftet i 2026 for en råstofplan, mens de kommuneplanspecifikke afgørelser er fra 2014–2015.",
+   "ledende": [
+    "94864768-99b8-4f8a-b145-1d1843825a6a#rs8",
+    "2d9a98fa-c786-4513-af53-d3a3b365fde6#rs3",
+    "4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9"
+   ],
+   "stoettende": [
+    "fd3c5156-d176-496c-9294-330b8e07c98e#rs6"
+   ],
+   "afvigende": [],
+   "id": "pl-915e26f128ba767112f2-1",
+   "periode_fra": "2014-03-07",
+   "periode_til": "2026-02-27",
+   "senest_bekraeftet": "2026-02-27",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Kommuneplanens forhold til overordnet planlægning og regler (§ 11, stk. 4)",
+   "gaeldende_praksis": "En kommuneplan må ikke stride mod overordnede planer og regler udstedt efter planlovgivningen. En kommuneplan må således ikke stride mod et landsplandirektiv. Kommunen havde hjemmel efter Fingerplan 2013 til at udlægge et område nær besluttede, kommende letbanestationer som stationsnært område. Et område, der efter kortbilaget ikke indgår i de grønne kiler, strider ikke mod kilebestemmelserne [0de94d23-8cb6-4c4f-afdb-ce5e2da7710c#rs8]. Kravet om overensstemmelse med vandplaner forudsætter, at vandplanerne gælder på vedtagelsestidspunktet. Var de ophævet forinden, kan planen ikke anses for vedtaget i strid med dem [930f40a8-5574-4094-bda8-b17e3743c0b0#rs1]. Drikkevandsbekendtgørelsens § 3, stk. 1, er udstedt i medfør af planlovgivningen og er derfor omfattet af § 11, stk. 4, nr. 2. Nævnet prøvede, om planmaterialet tog hensyn til grundvandsbeskyttelsen ved et potentielt grundvandstruende biogasanlæg, og fandt det opfyldt, fordi lokalplanen og VVM-redegørelsen beskrev grundvandsforholdene [930f40a8-5574-4094-bda8-b17e3743c0b0#rs3]. Nævnet har desuden bemærket, at råstofplanen rangerer over kommuneplaner i planhierarkiet [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9]. Udfaldet afhænger af det konkrete indhold af den overordnede plan, herunder kortbilag, og af om planmaterialet dokumenterer, at hensynet er varetaget. Praksis er sparsom og knytter sig til konkrete planer.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "De kommuneplanspecifikke afgørelser er fra 2014–2016 og knytter sig til konkrete overordnede planer som Fingerplan 2013 og de ophævede vandplaner.",
+   "ledende": [
+    "0de94d23-8cb6-4c4f-afdb-ce5e2da7710c#rs8",
+    "930f40a8-5574-4094-bda8-b17e3743c0b0#rs3"
+   ],
+   "stoettende": [
+    "930f40a8-5574-4094-bda8-b17e3743c0b0#rs1",
+    "4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9"
+   ],
+   "afvigende": [],
+   "id": "pl-915e26f128ba767112f2-2",
+   "periode_fra": "2014-12-09",
+   "periode_til": "2026-02-27",
+   "senest_bekraeftet": "2026-02-27",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Krav til klarhed og præcision i kommuneplanens retningslinjer og rammer",
+   "gaeldende_praksis": "Selv overordnede retningslinjer og rammer i kommuneplanlægningen skal opfylde minimumskrav til klarhed og præcision. Et kommuneplantillæg for biogasanlæg i hele kommunen blev ophævet og hjemvist. Nævnet lagde vægt på tre forhold: de afgrænsede områder var ikke vist på målfaste kortbilag, retningslinjerne for anlæggenes beliggenhed var ikke tilstrækkeligt præcise, og der manglede rammer for lokalplanernes indhold med hensyn til bebyggelsens art og anvendelse [36921f86-0c6e-4509-92a2-caa3c01841a2#rs1]. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Linjen hviler på en enkelt afgørelse fra 2014 og er ikke senere bekræftet.",
+   "ledende": [
+    "36921f86-0c6e-4509-92a2-caa3c01841a2#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-915e26f128ba767112f2-3",
+   "periode_fra": "2014-02-14",
+   "periode_til": "2014-02-14",
+   "senest_bekraeftet": "2014-02-14",
+   "lovskift_efter": []
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "pl-9a84cd1fe83ee58882db",
+ "gruppe": {
+  "navn": "bestemmelse:risikobekendtgørelsen § 4",
+  "type": "bestemmelse",
+  "key": "risikobekendtgørelsen § 4",
+  "klynge": null
+ },
+ "antal_udsagn": 16,
+ "input_ids": [
+  "e39c0670-e423-4b64-886c-bf959803e676#rs1",
+  "031f1a03-8900-4b68-b922-72b0103927c3#rs1",
+  "32619ba9-24a7-4e31-9b85-5cccb6a6fdab#rs2",
+  "eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2",
+  "39f30685-e4d1-4d60-a2e3-5d9ef981ab69#rs2",
+  "5ee1c673-b32f-4d03-aa1d-f7788c4ace35#rs3",
+  "597e9f30-ec89-4ebd-b1a8-4521342aa179#rs2",
+  "e97d9a60-bece-4e46-bb98-69b0da359868#rs2",
+  "e97d9a60-bece-4e46-bb98-69b0da359868#rs4",
+  "0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2",
+  "7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1",
+  "b711cd3e-6413-4963-bedf-269a1361a58b#rs1",
+  "b711cd3e-6413-4963-bedf-269a1361a58b#rs2",
+  "b711cd3e-6413-4963-bedf-269a1361a58b#rs3",
+  "b711cd3e-6413-4963-bedf-269a1361a58b#rs4",
+  "024d52e5-3013-4fde-a188-1d82b2b4ce77#rs9"
+ ],
+ "input_hash": "ee7be28e606033fc",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 10076,
+  "output_tokens": 7807,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Anvendelsesområde og indplacering som kolonne 2- eller kolonne 3-virksomhed efter tærskelmængderne\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at det afgørende for, om en virksomhed er omfattet af risikobekendtgørelsen, er den mængde farlige stoffer, der kan være til stede, målt mod tærskelmængderne i bilag 1 og særreglen for ammoniak. Bekendtgørelsen angiver sit anvendelsesområde udtømmende, og myndigheden kan ikke udvide det til virksomheder under tærskelmængderne. I sagen havde virksomheden under 5 tons ammoniak, så hverken tærsklerne på 50 og 200 tons eller særreglen (over 5 tons inden for 200 m fra boligområder) var opfyldt [e39c0670-e423-4b64-886c-bf959803e676#rs1]. Indplaceringen som kolonne 2- eller kolonne 3-virksomhed afgøres på samme måde af den mængde, der kan forekomme, sammenholdt med tærskelværdierne i bilag 1, del 1. Ved et oplyst maksimalt oplag på 4.900 tons ammoniumnitratbaseret gødning (tærskler på 1.250 og 5.000 tons) var virksomheden en kolonne 2-virksomhed [5ee1c673-b32f-4d03-aa1d-f7788c4ace35#rs3]. Gødningsblandinger, hvor summen af ammonium N, nitrat N og svovl (som sulfat) overstiger 15,75 vægtprocent, behandles som blandinger af ammoniumnitrat og ammoniumsulfat. Har virksomheden kapacitet til oplag over kolonne 2-tærsklen, kan nævnet i miljøgodkendelsen fastsætte et vilkår om mængdebegrænsning under tærsklen, da virksomheden ellers er omfattet [031f1a03-8900-4b68-b922-72b0103927c3#rs1]. Afgørende er dermed den mulige maksimale mængde – kapacitet eller oplyst/fastsat maksimum – og ikke den normale driftsmængde. Under de nyere regler har nævnet bekræftet, at de maksimale mængder, der er eller kan være til stede på et hvilket som helst tidspunkt, lægges til grund [7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1].\",\"udvikling\":\"Afgørelserne fra 2009-2014 anvender bekendtgørelse nr. 1666 af 14. december 2006, hvor særreglen stod i § 1, stk. 2 b. I afgørelserne fra 2020 og frem henvises til § 4, nr. 1-3 og § 4, nr. 3, litra b, dvs. en ny nummerering. Det er et lovskift og ikke en praksisændring. Mængdeprincippet er fastholdt under de nye regler i 2022 [7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1].\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Princippet om at lægge den maksimalt mulige mængde til grund er bekræftet under den nye nummerering i 2022.\",\"ledende\":[\"e39c0670-e423-4b64-886c-bf959803e676#rs1\",\"031f1a03-8900-4b68-b922-72b0103927c3#rs1\"],\"stoettende\":[\"5ee1c673-b32f-4d03-aa1d-f7788c4ace35#rs3\",\"7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1\"],\"afvigende\":[]},{\"titel\":\"Opgørelse af oplagsmængde i tanke – fyldevolumen og fysiske kontra tekniske barrierer\",\"gaeldende_praksis\":\"Ved vurderingen af, om et oplag overskrider tærskelværdien, regner nævnet med tankens mulige fyldevolumen. Det gælder ikke kun den mængde, der normalt fyldes op til eller som udløser alarm eller påfyldningsstop. Nævnet har her lagt At-vejledning C.0.3 til grund [32619ba9-24a7-4e31-9b85-5cccb6a6fdab#rs2] [eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2]. Kun en fysisk barriere, der forhindrer yderligere fyldning, kan begrænse den medregnede mængde. Tekniske barrierer slår ikke til, når de ikke udelukker overfyldning. Det gælder fx alarmer, nødstop, målere, driftsinstrukser om maksimal fyldningsgrad, returnering via indstiksrør [32619ba9-24a7-4e31-9b85-5cccb6a6fdab#rs2] og en magnetventil, der stopper påfyldningen ved et indstillet niveau [eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2]. Retningslinjen gælder efter nævnets opfattelse alle stoffer omfattet af bekendtgørelsen, uanset om de er giftige, brandfarlige eller eksplosionsfarlige [eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2]. Omvendt fandt nævnet det sandsynliggjort, at tærskelmængden for biogas ikke kunne nås, selv om tankenes samlede volumen oversteg den. Tankene var nemlig indrettet med gastætte membraner, der fysisk begrænser den mængde, der kan oplagres [7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1]. Afgørende er altså, om begrænsningen er fysisk og udelukker en større mængde. Nævnet har i flere sager lagt vægt på, at myndighedens vurdering stemte med høringssvar fra Arbejdstilsynet, politiet og beredskabet.\",\"udvikling\":\"De to første afgørelser (2012 og 2014) er truffet efter bekendtgørelse nr. 1666 af 2006. Afgørelsen fra 2022 er truffet efter den nyere bekendtgørelse (§ 4, nr. 1-3) og anvender samme skelnen mellem fysiske og andre begrænsninger. Her blev en fysisk membran anerkendt. Det er en konsekvent anvendelse af princippet og ikke en ændring.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2\",\"7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1\"],\"stoettende\":[\"32619ba9-24a7-4e31-9b85-5cccb6a6fdab#rs2\"],\"afvigende\":[]},{\"titel\":\"Sikkerhedsdokumentets indhold og miljømyndighedens prøvelse for kolonne 2-virksomheder\",\"gaeldende_praksis\":\"Miljømyndigheden skal vurdere, om risikodokumentationen er fyldestgørende og afspejler forholdene på virksomheden, og om sikkerhedsniveauet er acceptabelt. Nævnet vurderer sikkerhedsdokumentet ud fra bilag 3 og risikovejledningen. Det ser bl.a. på, om dokumentet indeholder fyldestgørende oplysninger om organisation og kontrolprocedurer, relevante uheldsscenarier, beskyttelsesforanstaltninger og konsekvensernes omfang og alvor [597e9f30-ec89-4ebd-b1a8-4521342aa179#rs2] [39f30685-e4d1-4d60-a2e3-5d9ef981ab69#rs2]. Kolonne 2-virksomheder er ikke pålagt at udarbejde en særskilt intern beredskabsplan [597e9f30-ec89-4ebd-b1a8-4521342aa179#rs2]. Dokumentet skal give en tilstrækkeligt præcis beskrivelse af anlæggets tekniske specifikationer og sikkerhedsudstyr, herunder etableringstidspunkter, anvendte standarder, normer for drift, vedligehold og eftersyn, trykrelateret godkendelse og komponenternes placering. Designgrundlaget bør udredes uanset anlægstype [e97d9a60-bece-4e46-bb98-69b0da359868#rs4]. Har dokumentet væsentlige mangler, er godkendelsen truffet på et utilstrækkeligt oplyst grundlag og ophæves. Det gælder fx forudsætninger, der ikke svarer til de faktiske forhold (udendørs anlægsdele forudsat 'beskyttet placering'), manglende vurdering af nabovirksomheder og eksterne farer, og risikoindeks over acceptkriteriet uden yderligere foranstaltninger [39f30685-e4d1-4d60-a2e3-5d9ef981ab69#rs2]. Udfaldet afhænger konkret af dokumentets kvalitet. Et ajourført dokument udarbejdet med rådgiverbistand, som identificerede de største risikoscenarier, blev godtaget [597e9f30-ec89-4ebd-b1a8-4521342aa179#rs2].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2014-2015 og truffet efter den dagældende bekendtgørelse med bilag 3 og § 10, og linjen er ikke bekræftet efter den senere bekendtgørelse med ny nummerering.\",\"ledende\":[\"39f30685-e4d1-4d60-a2e3-5d9ef981ab69#rs2\",\"e97d9a60-bece-4e46-bb98-69b0da359868#rs4\"],\"stoettende\":[\"597e9f30-ec89-4ebd-b1a8-4521342aa179#rs2\"],\"afvigende\":[]},{\"titel\":\"Miljømyndighedens kompetence efter risikobekendtgørelsen ved anlæg omfattet af reglerne om trykbærende udstyr\",\"gaeldende_praksis\":\"Anlæg omfattet af reglerne om trykbærende udstyr er ikke undtaget fra risikobekendtgørelsen, fordi undtagelserne er angivet specifikt i bekendtgørelsens § 1, stk. 6. Risikovurderingen har et bredere sigte end trykdirektivet, da miljømyndigheden skal varetage hensynet til omgivelserne ud fra anlæggets konkrete beliggenhed. Nævnet henviste også til en længerevarende praksis for, at miljømyndigheden træffer afgørelse om sikkerhedsniveauet ved ammoniakanlæg [e97d9a60-bece-4e46-bb98-69b0da359868#rs2]. Sagen angik et køleanlæg med 25 tons ammoniak under 200 m fra følsom arealanvendelse, hvor hverken beredskabet eller Arbejdstilsynet fandt selv at skulle træffe afgørelse. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den eneste afgørelse er fra 2015 og bygger på undtagelsesbestemmelsen i den dagældende bekendtgørelses § 1, stk. 6.\",\"ledende\":[\"e97d9a60-bece-4e46-bb98-69b0da359868#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Særreglen for ammoniak – opgørelse af 150 personer i boligområde inden for 200 m\",\"gaeldende_praksis\":\"Miljøstyrelsen har ikke angivet en metode til at fastslå risikofølsom arealanvendelse. Derfor er det op til miljømyndigheden at vurdere, hvilke oplysninger og undersøgelser der er nødvendige og tilstrækkelige. Nævnets flertal fandt, at særreglens formål bedst tilgodeses ved en generel statistisk beregningsmetode, som giver et robust og langsigtet estimat [b711cd3e-6413-4963-bedf-269a1361a58b#rs1]. Flertallet anså Danmarks Statistiks gennemsnitlige husstandsstørrelser fordelt på boligform og kommune (BOL106) for mere retvisende end kommunens gennemsnit. En genberegning gav 161 personer, og der var derfor ikke grundlag for at tilsidesætte vurderingen af virksomheden som kolonne 2-virksomhed [b711cd3e-6413-4963-bedf-269a1361a58b#rs4]. Ubebyggede arealer, der i kommune- eller lokalplan er udlagt til boligformål, kan indgå i opgørelsen med deres mulige fremtidige boliganvendelse [b711cd3e-6413-4963-bedf-269a1361a58b#rs2]. Det er uden betydning, om boliger eller grunde ejes af virksomheden selv, når de ligger i et område udlagt til eller faktisk anvendt til boligformål [b711cd3e-6413-4963-bedf-269a1361a58b#rs3]. Praksis bygger på én afgørelse med dissens, hvor mindretallet ville anvende CPR-registrerede personer og evakueringsbehov.\",\"udvikling\":\"Særreglen stod tidligere i § 1, stk. 2 (jf. 2009-afgørelsen [e39c0670-e423-4b64-886c-bf959803e676#rs1]) og findes nu i § 4, nr. 3, litra b. Det er en ændret nummerering, ikke en praksisændring.\",\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Afgørelsen er fra 2023 og truffet efter den gældende nummerering, men er afsagt med dissens og ikke bekræftet senere.\",\"ledende\":[\"b711cd3e-6413-4963-bedf-269a1361a58b#rs1\",\"b711cd3e-6413-4963-bedf-269a1361a58b#rs4\"],\"stoettende\":[\"b711cd3e-6413-4963-bedf-269a1361a58b#rs2\",\"b711cd3e-6413-4963-bedf-269a1361a58b#rs3\"],\"afvigende\":[]},{\"titel\":\"Jævnlig midlertidig henstilling af farligt gods på transportarealer (havneterminaler)\",\"gaeldende_praksis\":\"Ved vurderingen af, om en transportvirksomhed er omfattet af bestemmelsen om jævnlig midlertidig henstilling, skal myndigheden konkret inddrage tidsrummet og regelmæssigheden for henstillingen. Den skal også inddrage risikoen for omgivelserne, herunder dominoeffekt, alle relevante farlige stoffer og omgivelsernes beskaffenhed. I nødvendigt omfang skal den rådføre sig med andre risikomyndigheder [0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2]. Gods, der ikke straksind- eller udskibes, anses for henstillet, og henstilling med en vis regelmæssighed, fx fast tilbagevendende hændelser, er jævnlig. Kommunen havde lagt vægt på, at henstillingen ikke både varede over 4 timer og udgjorde over 5 % af tiden i en måned. Nævnet fandt derimod, at den ekstra håndtering ved henstilling betød, at selv meget korte henstillinger burde omfattes. I sagen blev tærskelværdierne overskredet 26 gange årligt, og fyrværkeri blev modtaget på forudsigelige tidspunkter [0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2]. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Afgørelsen er fra 2020 og truffet efter den gældende bekendtgørelse, men er ikke bekræftet senere.\",\"ledende\":[\"0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Flere tilgrænsende anlæg som én samlet risikovirksomhed\",\"gaeldende_praksis\":\"Ved vurderingen af, om flere anlæg udgør én risikovirksomhed, lægger nævnet vægt på to forhold. Det ene er, om der er tale om selvstændige virksomheder med hver sin miljøgodkendelse. Det andet er, om der er en sådan driftsmæssig sammenhæng, at anlæggene må anses for ét integreret anlæg. Gasleverancer fra et biogasanlæg til et tilgrænsende anlæg var ikke tilstrækkeligt, når leverandøren havde flere aftagere. Det gjaldt også, selv om samme koncern ejede det ene anlæg og drev det andet efter en koncessionsaftale [024d52e5-3013-4fde-a188-1d82b2b4ce77#rs9]. Det nye anlægs eget oplag lå under tærskelværdien. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Afgørelsen er fra 2025 og truffet efter den gældende bekendtgørelse, men er den eneste om spørgsmålet.\",\"ledende\":[\"024d52e5-3013-4fde-a188-1d82b2b4ce77#rs9\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Anvendelsesområde og indplacering som kolonne 2- eller kolonne 3-virksomhed efter tærskelmængderne",
+   "gaeldende_praksis": "Nævnet lægger til grund, at det afgørende for, om en virksomhed er omfattet af risikobekendtgørelsen, er den mængde farlige stoffer, der kan være til stede, målt mod tærskelmængderne i bilag 1 og særreglen for ammoniak. Bekendtgørelsen angiver sit anvendelsesområde udtømmende, og myndigheden kan ikke udvide det til virksomheder under tærskelmængderne. I sagen havde virksomheden under 5 tons ammoniak, så hverken tærsklerne på 50 og 200 tons eller særreglen (over 5 tons inden for 200 m fra boligområder) var opfyldt [e39c0670-e423-4b64-886c-bf959803e676#rs1]. Indplaceringen som kolonne 2- eller kolonne 3-virksomhed afgøres på samme måde af den mængde, der kan forekomme, sammenholdt med tærskelværdierne i bilag 1, del 1. Ved et oplyst maksimalt oplag på 4.900 tons ammoniumnitratbaseret gødning (tærskler på 1.250 og 5.000 tons) var virksomheden en kolonne 2-virksomhed [5ee1c673-b32f-4d03-aa1d-f7788c4ace35#rs3]. Gødningsblandinger, hvor summen af ammonium N, nitrat N og svovl (som sulfat) overstiger 15,75 vægtprocent, behandles som blandinger af ammoniumnitrat og ammoniumsulfat. Har virksomheden kapacitet til oplag over kolonne 2-tærsklen, kan nævnet i miljøgodkendelsen fastsætte et vilkår om mængdebegrænsning under tærsklen, da virksomheden ellers er omfattet [031f1a03-8900-4b68-b922-72b0103927c3#rs1]. Afgørende er dermed den mulige maksimale mængde – kapacitet eller oplyst/fastsat maksimum – og ikke den normale driftsmængde. Under de nyere regler har nævnet bekræftet, at de maksimale mængder, der er eller kan være til stede på et hvilket som helst tidspunkt, lægges til grund [7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1].",
+   "udvikling": "Afgørelserne fra 2009-2014 anvender bekendtgørelse nr. 1666 af 14. december 2006, hvor særreglen stod i § 1, stk. 2 b. I afgørelserne fra 2020 og frem henvises til § 4, nr. 1-3 og § 4, nr. 3, litra b, dvs. en ny nummerering. Det er et lovskift og ikke en praksisændring. Mængdeprincippet er fastholdt under de nye regler i 2022 [7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1].",
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Princippet om at lægge den maksimalt mulige mængde til grund er bekræftet under den nye nummerering i 2022.",
+   "ledende": [
+    "e39c0670-e423-4b64-886c-bf959803e676#rs1",
+    "031f1a03-8900-4b68-b922-72b0103927c3#rs1"
+   ],
+   "stoettende": [
+    "5ee1c673-b32f-4d03-aa1d-f7788c4ace35#rs3",
+    "7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-9a84cd1fe83ee58882db-1",
+   "periode_fra": "2009-01-15",
+   "periode_til": "2022-11-13",
+   "senest_bekraeftet": "2022-11-13",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Opgørelse af oplagsmængde i tanke – fyldevolumen og fysiske kontra tekniske barrierer",
+   "gaeldende_praksis": "Ved vurderingen af, om et oplag overskrider tærskelværdien, regner nævnet med tankens mulige fyldevolumen. Det gælder ikke kun den mængde, der normalt fyldes op til eller som udløser alarm eller påfyldningsstop. Nævnet har her lagt At-vejledning C.0.3 til grund [32619ba9-24a7-4e31-9b85-5cccb6a6fdab#rs2] [eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2]. Kun en fysisk barriere, der forhindrer yderligere fyldning, kan begrænse den medregnede mængde. Tekniske barrierer slår ikke til, når de ikke udelukker overfyldning. Det gælder fx alarmer, nødstop, målere, driftsinstrukser om maksimal fyldningsgrad, returnering via indstiksrør [32619ba9-24a7-4e31-9b85-5cccb6a6fdab#rs2] og en magnetventil, der stopper påfyldningen ved et indstillet niveau [eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2]. Retningslinjen gælder efter nævnets opfattelse alle stoffer omfattet af bekendtgørelsen, uanset om de er giftige, brandfarlige eller eksplosionsfarlige [eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2]. Omvendt fandt nævnet det sandsynliggjort, at tærskelmængden for biogas ikke kunne nås, selv om tankenes samlede volumen oversteg den. Tankene var nemlig indrettet med gastætte membraner, der fysisk begrænser den mængde, der kan oplagres [7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1]. Afgørende er altså, om begrænsningen er fysisk og udelukker en større mængde. Nævnet har i flere sager lagt vægt på, at myndighedens vurdering stemte med høringssvar fra Arbejdstilsynet, politiet og beredskabet.",
+   "udvikling": "De to første afgørelser (2012 og 2014) er truffet efter bekendtgørelse nr. 1666 af 2006. Afgørelsen fra 2022 er truffet efter den nyere bekendtgørelse (§ 4, nr. 1-3) og anvender samme skelnen mellem fysiske og andre begrænsninger. Her blev en fysisk membran anerkendt. Det er en konsekvent anvendelse af princippet og ikke en ændring.",
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2",
+    "7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1"
+   ],
+   "stoettende": [
+    "32619ba9-24a7-4e31-9b85-5cccb6a6fdab#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-9a84cd1fe83ee58882db-2",
+   "periode_fra": "2012-12-05",
+   "periode_til": "2022-11-13",
+   "senest_bekraeftet": "2022-11-13",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Sikkerhedsdokumentets indhold og miljømyndighedens prøvelse for kolonne 2-virksomheder",
+   "gaeldende_praksis": "Miljømyndigheden skal vurdere, om risikodokumentationen er fyldestgørende og afspejler forholdene på virksomheden, og om sikkerhedsniveauet er acceptabelt. Nævnet vurderer sikkerhedsdokumentet ud fra bilag 3 og risikovejledningen. Det ser bl.a. på, om dokumentet indeholder fyldestgørende oplysninger om organisation og kontrolprocedurer, relevante uheldsscenarier, beskyttelsesforanstaltninger og konsekvensernes omfang og alvor [597e9f30-ec89-4ebd-b1a8-4521342aa179#rs2] [39f30685-e4d1-4d60-a2e3-5d9ef981ab69#rs2]. Kolonne 2-virksomheder er ikke pålagt at udarbejde en særskilt intern beredskabsplan [597e9f30-ec89-4ebd-b1a8-4521342aa179#rs2]. Dokumentet skal give en tilstrækkeligt præcis beskrivelse af anlæggets tekniske specifikationer og sikkerhedsudstyr, herunder etableringstidspunkter, anvendte standarder, normer for drift, vedligehold og eftersyn, trykrelateret godkendelse og komponenternes placering. Designgrundlaget bør udredes uanset anlægstype [e97d9a60-bece-4e46-bb98-69b0da359868#rs4]. Har dokumentet væsentlige mangler, er godkendelsen truffet på et utilstrækkeligt oplyst grundlag og ophæves. Det gælder fx forudsætninger, der ikke svarer til de faktiske forhold (udendørs anlægsdele forudsat 'beskyttet placering'), manglende vurdering af nabovirksomheder og eksterne farer, og risikoindeks over acceptkriteriet uden yderligere foranstaltninger [39f30685-e4d1-4d60-a2e3-5d9ef981ab69#rs2]. Udfaldet afhænger konkret af dokumentets kvalitet. Et ajourført dokument udarbejdet med rådgiverbistand, som identificerede de største risikoscenarier, blev godtaget [597e9f30-ec89-4ebd-b1a8-4521342aa179#rs2].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelserne er fra 2014-2015 og truffet efter den dagældende bekendtgørelse med bilag 3 og § 10, og linjen er ikke bekræftet efter den senere bekendtgørelse med ny nummerering.",
+   "ledende": [
+    "39f30685-e4d1-4d60-a2e3-5d9ef981ab69#rs2",
+    "e97d9a60-bece-4e46-bb98-69b0da359868#rs4"
+   ],
+   "stoettende": [
+    "597e9f30-ec89-4ebd-b1a8-4521342aa179#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-9a84cd1fe83ee58882db-3",
+   "periode_fra": "2014-04-10",
+   "periode_til": "2015-01-21",
+   "senest_bekraeftet": "2015-01-21",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Miljømyndighedens kompetence efter risikobekendtgørelsen ved anlæg omfattet af reglerne om trykbærende udstyr",
+   "gaeldende_praksis": "Anlæg omfattet af reglerne om trykbærende udstyr er ikke undtaget fra risikobekendtgørelsen, fordi undtagelserne er angivet specifikt i bekendtgørelsens § 1, stk. 6. Risikovurderingen har et bredere sigte end trykdirektivet, da miljømyndigheden skal varetage hensynet til omgivelserne ud fra anlæggets konkrete beliggenhed. Nævnet henviste også til en længerevarende praksis for, at miljømyndigheden træffer afgørelse om sikkerhedsniveauet ved ammoniakanlæg [e97d9a60-bece-4e46-bb98-69b0da359868#rs2]. Sagen angik et køleanlæg med 25 tons ammoniak under 200 m fra følsom arealanvendelse, hvor hverken beredskabet eller Arbejdstilsynet fandt selv at skulle træffe afgørelse. Linjen bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den eneste afgørelse er fra 2015 og bygger på undtagelsesbestemmelsen i den dagældende bekendtgørelses § 1, stk. 6.",
+   "ledende": [
+    "e97d9a60-bece-4e46-bb98-69b0da359868#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-9a84cd1fe83ee58882db-4",
+   "periode_fra": "2015-01-21",
+   "periode_til": "2015-01-21",
+   "senest_bekraeftet": "2015-01-21",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Særreglen for ammoniak – opgørelse af 150 personer i boligområde inden for 200 m",
+   "gaeldende_praksis": "Miljøstyrelsen har ikke angivet en metode til at fastslå risikofølsom arealanvendelse. Derfor er det op til miljømyndigheden at vurdere, hvilke oplysninger og undersøgelser der er nødvendige og tilstrækkelige. Nævnets flertal fandt, at særreglens formål bedst tilgodeses ved en generel statistisk beregningsmetode, som giver et robust og langsigtet estimat [b711cd3e-6413-4963-bedf-269a1361a58b#rs1]. Flertallet anså Danmarks Statistiks gennemsnitlige husstandsstørrelser fordelt på boligform og kommune (BOL106) for mere retvisende end kommunens gennemsnit. En genberegning gav 161 personer, og der var derfor ikke grundlag for at tilsidesætte vurderingen af virksomheden som kolonne 2-virksomhed [b711cd3e-6413-4963-bedf-269a1361a58b#rs4]. Ubebyggede arealer, der i kommune- eller lokalplan er udlagt til boligformål, kan indgå i opgørelsen med deres mulige fremtidige boliganvendelse [b711cd3e-6413-4963-bedf-269a1361a58b#rs2]. Det er uden betydning, om boliger eller grunde ejes af virksomheden selv, når de ligger i et område udlagt til eller faktisk anvendt til boligformål [b711cd3e-6413-4963-bedf-269a1361a58b#rs3]. Praksis bygger på én afgørelse med dissens, hvor mindretallet ville anvende CPR-registrerede personer og evakueringsbehov.",
+   "udvikling": "Særreglen stod tidligere i § 1, stk. 2 (jf. 2009-afgørelsen [e39c0670-e423-4b64-886c-bf959803e676#rs1]) og findes nu i § 4, nr. 3, litra b. Det er en ændret nummerering, ikke en praksisændring.",
+   "styrke": "enkeltstaaende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Afgørelsen er fra 2023 og truffet efter den gældende nummerering, men er afsagt med dissens og ikke bekræftet senere.",
+   "ledende": [
+    "b711cd3e-6413-4963-bedf-269a1361a58b#rs1",
+    "b711cd3e-6413-4963-bedf-269a1361a58b#rs4"
+   ],
+   "stoettende": [
+    "b711cd3e-6413-4963-bedf-269a1361a58b#rs2",
+    "b711cd3e-6413-4963-bedf-269a1361a58b#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-9a84cd1fe83ee58882db-5",
+   "periode_fra": "2023-05-24",
+   "periode_til": "2023-05-24",
+   "senest_bekraeftet": "2023-05-24",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Jævnlig midlertidig henstilling af farligt gods på transportarealer (havneterminaler)",
+   "gaeldende_praksis": "Ved vurderingen af, om en transportvirksomhed er omfattet af bestemmelsen om jævnlig midlertidig henstilling, skal myndigheden konkret inddrage tidsrummet og regelmæssigheden for henstillingen. Den skal også inddrage risikoen for omgivelserne, herunder dominoeffekt, alle relevante farlige stoffer og omgivelsernes beskaffenhed. I nødvendigt omfang skal den rådføre sig med andre risikomyndigheder [0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2]. Gods, der ikke straksind- eller udskibes, anses for henstillet, og henstilling med en vis regelmæssighed, fx fast tilbagevendende hændelser, er jævnlig. Kommunen havde lagt vægt på, at henstillingen ikke både varede over 4 timer og udgjorde over 5 % af tiden i en måned. Nævnet fandt derimod, at den ekstra håndtering ved henstilling betød, at selv meget korte henstillinger burde omfattes. I sagen blev tærskelværdierne overskredet 26 gange årligt, og fyrværkeri blev modtaget på forudsigelige tidspunkter [0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2]. Linjen bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Afgørelsen er fra 2020 og truffet efter den gældende bekendtgørelse, men er ikke bekræftet senere.",
+   "ledende": [
+    "0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-9a84cd1fe83ee58882db-6",
+   "periode_fra": "2020-06-12",
+   "periode_til": "2020-06-12",
+   "senest_bekraeftet": "2020-06-12",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Flere tilgrænsende anlæg som én samlet risikovirksomhed",
+   "gaeldende_praksis": "Ved vurderingen af, om flere anlæg udgør én risikovirksomhed, lægger nævnet vægt på to forhold. Det ene er, om der er tale om selvstændige virksomheder med hver sin miljøgodkendelse. Det andet er, om der er en sådan driftsmæssig sammenhæng, at anlæggene må anses for ét integreret anlæg. Gasleverancer fra et biogasanlæg til et tilgrænsende anlæg var ikke tilstrækkeligt, når leverandøren havde flere aftagere. Det gjaldt også, selv om samme koncern ejede det ene anlæg og drev det andet efter en koncessionsaftale [024d52e5-3013-4fde-a188-1d82b2b4ce77#rs9]. Det nye anlægs eget oplag lå under tærskelværdien. Linjen bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Afgørelsen er fra 2025 og truffet efter den gældende bekendtgørelse, men er den eneste om spørgsmålet.",
+   "ledende": [
+    "024d52e5-3013-4fde-a188-1d82b2b4ce77#rs9"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-9a84cd1fe83ee58882db-7",
+   "periode_fra": "2025-11-07",
+   "periode_til": "2025-11-07",
+   "senest_bekraeftet": "2025-11-07",
+   "lovskift_efter": []
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "pl-368b0c15e9bb05392d43",
+ "gruppe": {
+  "navn": "bestemmelse:miljøgodkendelsesbekendtgørelsen § 27",
+  "type": "bestemmelse",
+  "key": "miljøgodkendelsesbekendtgørelsen § 27",
+  "klynge": null
+ },
+ "antal_udsagn": 3,
+ "input_ids": [
+  "1fa0948b-a535-4d36-9371-32b1fa8b5806#rs2",
+  "e37160d9-cd5c-41f6-a5e7-840e295a0d0f#rs1",
+  "e37160d9-cd5c-41f6-a5e7-840e295a0d0f#rs2"
+ ],
+ "input_hash": "32d659cc07b97324",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 1983,
+  "output_tokens": 1637,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Dispensation efter godkendelsesbekendtgørelsens § 27: anvendelsesområde og forudsætninger\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at dispensationsadgangen i godkendelsesbekendtgørelsens § 27 alene angår lempelse af grænseværdier, der svarer til emissionsniveauerne i BAT-konklusionerne. Er emissionsgrænseværdierne fastsat på baggrund af store fyrbekendtgørelsen og ikke på baggrund af BAT-konklusioner, kan § 27 ikke anvendes. I sagen ønskede virksomheden en længere frist for at overholde grænseværdierne for støv, SO2 og NOx for et anlæg (blok 5), hvis grænseværdier var fastsat efter store fyrbekendtgørelsen [e37160d9-cd5c-41f6-a5e7-840e295a0d0f#rs1]. Gælder BAT-baserede grænseværdier, er det en forudsætning for dispensation, at virksomheden som minimum kan overholde emissionsgrænseværdierne i bilagene til IE-direktivet. Kan bilagsværdierne ikke overholdes, er der ikke hjemmel til at lempe de BAT-baserede grænseværdier ved at give en længere tidsfrist i en afgørelse efter miljøbeskyttelseslovens § 41. Det gælder også, når virksomheden tidligere har haft dispensation efter den dagældende store fyrbekendtgørelse [e37160d9-cd5c-41f6-a5e7-840e295a0d0f#rs2]. Udfaldet afhænger dermed af to forhold: hvilket grundlag grænseværdierne er fastsat på (BAT-konklusioner eller store fyrbekendtgørelsen), og om IE-direktivets bilagsværdier kan overholdes. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"e37160d9-cd5c-41f6-a5e7-840e295a0d0f#rs1\",\"e37160d9-cd5c-41f6-a5e7-840e295a0d0f#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Afslag på lempelse af emissionsgrænseværdier, der ligger inden for BAT-AEL-intervallerne\",\"gaeldende_praksis\":\"Nævnet har ikke fundet grundlag for at tilsidesætte myndighedens afslag på at lempe emissionsgrænseværdier for udledning af spildevand, når de gældende værdier ligger inden for BAT-AEL-intervallerne i de relevante BAT-konklusioner [1fa0948b-a535-4d36-9371-32b1fa8b5806#rs2]. Ansøgningen gik ud på to ting: at ophæve koncentrationskravene for total kvælstof og total fosfor, så der kun gjaldt transportkrav (kg/døgn), og at hæve kravværdien for suspenderet stof fra 10 mg/l til 20 mg/l. Nævnet lagde vægt på, at de gældende værdier lå inden for BAT-AEL-intervallerne, og på, at det er BAT at fastsætte koncentrationskrav for total N og total P [1fa0948b-a535-4d36-9371-32b1fa8b5806#rs2]. Det afgørende var altså, at de eksisterende vilkår allerede lå inden for BAT-AEL-intervallerne, og at koncentrationskrav i sig selv anses for BAT. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"1fa0948b-a535-4d36-9371-32b1fa8b5806#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Dispensation efter godkendelsesbekendtgørelsens § 27: anvendelsesområde og forudsætninger",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at dispensationsadgangen i godkendelsesbekendtgørelsens § 27 alene angår lempelse af grænseværdier, der svarer til emissionsniveauerne i BAT-konklusionerne. Er emissionsgrænseværdierne fastsat på baggrund af store fyrbekendtgørelsen og ikke på baggrund af BAT-konklusioner, kan § 27 ikke anvendes. I sagen ønskede virksomheden en længere frist for at overholde grænseværdierne for støv, SO2 og NOx for et anlæg (blok 5), hvis grænseværdier var fastsat efter store fyrbekendtgørelsen [e37160d9-cd5c-41f6-a5e7-840e295a0d0f#rs1]. Gælder BAT-baserede grænseværdier, er det en forudsætning for dispensation, at virksomheden som minimum kan overholde emissionsgrænseværdierne i bilagene til IE-direktivet. Kan bilagsværdierne ikke overholdes, er der ikke hjemmel til at lempe de BAT-baserede grænseværdier ved at give en længere tidsfrist i en afgørelse efter miljøbeskyttelseslovens § 41. Det gælder også, når virksomheden tidligere har haft dispensation efter den dagældende store fyrbekendtgørelse [e37160d9-cd5c-41f6-a5e7-840e295a0d0f#rs2]. Udfaldet afhænger dermed af to forhold: hvilket grundlag grænseværdierne er fastsat på (BAT-konklusioner eller store fyrbekendtgørelsen), og om IE-direktivets bilagsværdier kan overholdes. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "e37160d9-cd5c-41f6-a5e7-840e295a0d0f#rs1",
+    "e37160d9-cd5c-41f6-a5e7-840e295a0d0f#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-368b0c15e9bb05392d43-1",
+   "periode_fra": "2025-02-21",
+   "periode_til": "2025-02-21",
+   "senest_bekraeftet": "2025-02-21",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Afslag på lempelse af emissionsgrænseværdier, der ligger inden for BAT-AEL-intervallerne",
+   "gaeldende_praksis": "Nævnet har ikke fundet grundlag for at tilsidesætte myndighedens afslag på at lempe emissionsgrænseværdier for udledning af spildevand, når de gældende værdier ligger inden for BAT-AEL-intervallerne i de relevante BAT-konklusioner [1fa0948b-a535-4d36-9371-32b1fa8b5806#rs2]. Ansøgningen gik ud på to ting: at ophæve koncentrationskravene for total kvælstof og total fosfor, så der kun gjaldt transportkrav (kg/døgn), og at hæve kravværdien for suspenderet stof fra 10 mg/l til 20 mg/l. Nævnet lagde vægt på, at de gældende værdier lå inden for BAT-AEL-intervallerne, og på, at det er BAT at fastsætte koncentrationskrav for total N og total P [1fa0948b-a535-4d36-9371-32b1fa8b5806#rs2]. Det afgørende var altså, at de eksisterende vilkår allerede lå inden for BAT-AEL-intervallerne, og at koncentrationskrav i sig selv anses for BAT. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "1fa0948b-a535-4d36-9371-32b1fa8b5806#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-368b0c15e9bb05392d43-2",
+   "periode_fra": "2024-05-16",
+   "periode_til": "2024-05-16",
+   "senest_bekraeftet": "2024-05-16",
+   "lovskift_efter": []
+  }
+ ]
+}

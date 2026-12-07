@@ -1,0 +1,96 @@
+{
+ "id": "pl-b5f0ad684bdc4bd6c537",
+ "gruppe": {
+  "navn": "bestemmelse:dagældende miljøgodkendelsesbekendtgørelsen § 18",
+  "type": "bestemmelse",
+  "key": "dagældende miljøgodkendelsesbekendtgørelsen § 18",
+  "klynge": null
+ },
+ "antal_udsagn": 8,
+ "input_ids": [
+  "38d14b21-0765-4200-933e-ba766744a10f#rs1",
+  "60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs1",
+  "60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs2",
+  "e86c6ebb-7fce-4ff9-8e83-671357227e24#rs1",
+  "117ce180-6d53-4ea3-9620-0007bc7ff627#rs1",
+  "7f32128b-2456-4f57-bcc3-2b3d2a215196#rs1",
+  "07b36948-7a04-47f2-94c3-b89fbf40edec#rs1",
+  "b5204f5e-c4d6-409f-8b49-c218fd205b60#rs1"
+ ],
+ "input_hash": "c1fd6550930fd2f0",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 4556,
+  "output_tokens": 4166,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"BAT-vurdering ved revurdering af miljøgodkendelse – pligt, målestok og forholdet til vilkår\",\"gaeldende_praksis\":\"Ved revurdering af en miljøgodkendelse skal myndigheden selv vurdere, om virksomhedens indretning og drift er baseret på bedste tilgængelige teknik (BAT). Det er revurderingens hovedformål, og vurderingen skal ske i lyset af de teknologiske muligheder, herunder vejledninger, BAT-byggeblade og de relevante BREF-dokumenter [38d14b21-0765-4200-933e-ba766744a10f#rs1] [07b36948-7a04-47f2-94c3-b89fbf40edec#rs1]. Vurderingen kan ikke erstattes af et vilkår om journalføring og årlig vurdering af vand-, el- og olieforbrug. Et sådant vilkår er desuden uegnet til at fastsætte præcise rammer for driften. Mangler BAT-vurderingen, er det sket ophævelse og hjemvisning [38d14b21-0765-4200-933e-ba766744a10f#rs1]. BAT-vurderingen kan heller ikke udskydes til efter revurderingen gennem vilkår om, at virksomheden senere skal indsende en BAT-redegørelse og en handlingsplan. Er revurderingen utilstrækkelig, skal en efterfølgende BAT-vurdering munde ud i en afgørelse, også selv om den ikke fører til vilkårsændringer [07b36948-7a04-47f2-94c3-b89fbf40edec#rs1]. Har myndigheden foretaget en BAT-vurdering, prøver nævnet den med BREF-dokumentet som målestok. Bygger indretning og drift på teknologier, der er beskrevet som BAT i BREF-dokumentet, har nævnet ikke fundet grundlag for at anfægte kommunens vurdering. Det gælder også fravalg af teknologier, som endnu ikke er anset for BAT og er på pilotstadiet, fx gulvvarme og luftrensning [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs1] [e86c6ebb-7fce-4ff9-8e83-671357227e24#rs1]. Udfaldet afhænger derfor af to forhold: om der overhovedet er foretaget en reel BAT-vurdering ved revurderingen, og om den valgte teknologi svarer til BAT-beskrivelserne i BREF-dokumentet. De to stadfæstende afgørelser fra 2009 om kyllingefarme har stort set identiske fakta, og den ene er også registreret som genoptagelse. De kan derfor vedrøre samme anlæg og bør ikke tælles som fuldt selvstændige bekræftelser.\",\"udvikling\":\"Afgørelserne fra 2009 vedrører husdyrbrug [38d14b21-0765-4200-933e-ba766744a10f#rs1] [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs1] [e86c6ebb-7fce-4ff9-8e83-671357227e24#rs1]. Afgørelsen fra 2013 vedrører en virksomhed i fødevareindustrien og henviser ud over den dagældende § 18, stk. 3, også til § 21, stk. 3, i bekendtgørelse nr. 486/2012 [07b36948-7a04-47f2-94c3-b89fbf40edec#rs1]. Det nye paragrafnummer afspejler en ændring af bekendtgørelsen og ikke en ændring af nævnets praksis, som er videreført i samme retning.\",\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2013, og bestemmelsen er dagældende og afløst af bekendtgørelse nr. 486/2012, så praksis er ikke bekræftet i nyere tid.\",\"ledende\":[\"07b36948-7a04-47f2-94c3-b89fbf40edec#rs1\",\"38d14b21-0765-4200-933e-ba766744a10f#rs1\",\"60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs1\"],\"stoettende\":[\"e86c6ebb-7fce-4ff9-8e83-671357227e24#rs1\"],\"afvigende\":[]},{\"titel\":\"Revurderingens retlige karakter – påbud efter miljøbeskyttelseslovens § 41 uden ny retsbeskyttelse\",\"gaeldende_praksis\":\"En revurdering af en (i)-mærket listevirksomheds miljøgodkendelse skal ajourføre godkendelsen i takt med den teknologiske udvikling. Den er ikke en ny, selvstændig godkendelsesbehandling [117ce180-6d53-4ea3-9620-0007bc7ff627#rs1] [7f32128b-2456-4f57-bcc3-2b3d2a215196#rs1]. Afgørelser om revurdering træffes som påbud med hjemmel i miljøbeskyttelseslovens § 41, og der knyttes ikke en ny retsbeskyttelsesperiode til dem [117ce180-6d53-4ea3-9620-0007bc7ff627#rs1] [7f32128b-2456-4f57-bcc3-2b3d2a215196#rs1]. Revurderingen skal munde ud i en afgørelse om enten skærpelse eller om, at der ikke er anledning til skærpelse. Samtidig fastsættes tidspunktet for næste revurdering, højst 10 år fra revurderingsafgørelsen [7f32128b-2456-4f57-bcc3-2b3d2a215196#rs1] [117ce180-6d53-4ea3-9620-0007bc7ff627#rs1]. I begge sager blev afgørelsen stadfæstet. Udsagnene har supplerende vægt, men er klart formulerede og konsistente.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2011 og 2013 om den dagældende bekendtgørelse og er ikke bekræftet senere.\",\"ledende\":[\"7f32128b-2456-4f57-bcc3-2b3d2a215196#rs1\",\"117ce180-6d53-4ea3-9620-0007bc7ff627#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Skærpelse af vilkår om lugt og ammoniak ved revurdering\",\"gaeldende_praksis\":\"Ved revurdering kan myndigheden skærpe kravene til virksomheder, der på grund af deres placering belaster natur og naboer. Nævnet har fundet det rigtigt at pålægge en (i)-mærket husdyrvirksomhed at udarbejde en handlingsplan for nedbringelse af lugt og ammoniak som optakt til næste regelmæssige revurdering [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs2]. Nævnet lagde vægt på tre forhold. For det første lå naboboliger inden for lugtgeneafstanden efter FMK-metoden, og sagens omstændigheder gav ikke fuldt tilstrækkeligt grundlag for at fravige metodens genekriterier. For det andet var tålegrænserne for staldnære naturarealer væsentligt overskredet. For det tredje forventede nævnet, at gulvvarme og luftrensning på sigt bliver teknisk og økonomisk tilgængelige [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs2]. En skærpelse forudsætter dog, at myndigheden har vurderet, om virksomheden har en realistisk mulighed for at overholde det skærpede krav. Et påbud om at skærpe en lugtgrænseværdi fra 20 til 10 LE/m³ uden for virksomhedens grund blev derfor ophævet og hjemvist, fordi en sådan vurdering manglede [b5204f5e-c4d6-409f-8b49-c218fd205b60#rs1]. Hvert af de to aspekter hviler på én afgørelse og er tæt knyttet til de konkrete forhold. Det gælder omfanget af gener og naturbelastning og den teknologiske udvikling, og ved den skærpede lugtgrænse de konkrete muligheder for at nedbringe lugten, fx ombygning af et scrubberanlæg.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2009 og 2013 og vedrører den dagældende bekendtgørelse uden senere bekræftelse.\",\"ledende\":[\"b5204f5e-c4d6-409f-8b49-c218fd205b60#rs1\",\"60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "BAT-vurdering ved revurdering af miljøgodkendelse – pligt, målestok og forholdet til vilkår",
+   "gaeldende_praksis": "Ved revurdering af en miljøgodkendelse skal myndigheden selv vurdere, om virksomhedens indretning og drift er baseret på bedste tilgængelige teknik (BAT). Det er revurderingens hovedformål, og vurderingen skal ske i lyset af de teknologiske muligheder, herunder vejledninger, BAT-byggeblade og de relevante BREF-dokumenter [38d14b21-0765-4200-933e-ba766744a10f#rs1] [07b36948-7a04-47f2-94c3-b89fbf40edec#rs1]. Vurderingen kan ikke erstattes af et vilkår om journalføring og årlig vurdering af vand-, el- og olieforbrug. Et sådant vilkår er desuden uegnet til at fastsætte præcise rammer for driften. Mangler BAT-vurderingen, er det sket ophævelse og hjemvisning [38d14b21-0765-4200-933e-ba766744a10f#rs1]. BAT-vurderingen kan heller ikke udskydes til efter revurderingen gennem vilkår om, at virksomheden senere skal indsende en BAT-redegørelse og en handlingsplan. Er revurderingen utilstrækkelig, skal en efterfølgende BAT-vurdering munde ud i en afgørelse, også selv om den ikke fører til vilkårsændringer [07b36948-7a04-47f2-94c3-b89fbf40edec#rs1]. Har myndigheden foretaget en BAT-vurdering, prøver nævnet den med BREF-dokumentet som målestok. Bygger indretning og drift på teknologier, der er beskrevet som BAT i BREF-dokumentet, har nævnet ikke fundet grundlag for at anfægte kommunens vurdering. Det gælder også fravalg af teknologier, som endnu ikke er anset for BAT og er på pilotstadiet, fx gulvvarme og luftrensning [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs1] [e86c6ebb-7fce-4ff9-8e83-671357227e24#rs1]. Udfaldet afhænger derfor af to forhold: om der overhovedet er foretaget en reel BAT-vurdering ved revurderingen, og om den valgte teknologi svarer til BAT-beskrivelserne i BREF-dokumentet. De to stadfæstende afgørelser fra 2009 om kyllingefarme har stort set identiske fakta, og den ene er også registreret som genoptagelse. De kan derfor vedrøre samme anlæg og bør ikke tælles som fuldt selvstændige bekræftelser.",
+   "udvikling": "Afgørelserne fra 2009 vedrører husdyrbrug [38d14b21-0765-4200-933e-ba766744a10f#rs1] [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs1] [e86c6ebb-7fce-4ff9-8e83-671357227e24#rs1]. Afgørelsen fra 2013 vedrører en virksomhed i fødevareindustrien og henviser ud over den dagældende § 18, stk. 3, også til § 21, stk. 3, i bekendtgørelse nr. 486/2012 [07b36948-7a04-47f2-94c3-b89fbf40edec#rs1]. Det nye paragrafnummer afspejler en ændring af bekendtgørelsen og ikke en ændring af nævnets praksis, som er videreført i samme retning.",
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2013, og bestemmelsen er dagældende og afløst af bekendtgørelse nr. 486/2012, så praksis er ikke bekræftet i nyere tid.",
+   "ledende": [
+    "07b36948-7a04-47f2-94c3-b89fbf40edec#rs1",
+    "38d14b21-0765-4200-933e-ba766744a10f#rs1",
+    "60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs1"
+   ],
+   "stoettende": [
+    "e86c6ebb-7fce-4ff9-8e83-671357227e24#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-b5f0ad684bdc4bd6c537-1",
+   "periode_fra": "2009-03-09",
+   "periode_til": "2013-10-28",
+   "senest_bekraeftet": "2013-10-28",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Revurderingens retlige karakter – påbud efter miljøbeskyttelseslovens § 41 uden ny retsbeskyttelse",
+   "gaeldende_praksis": "En revurdering af en (i)-mærket listevirksomheds miljøgodkendelse skal ajourføre godkendelsen i takt med den teknologiske udvikling. Den er ikke en ny, selvstændig godkendelsesbehandling [117ce180-6d53-4ea3-9620-0007bc7ff627#rs1] [7f32128b-2456-4f57-bcc3-2b3d2a215196#rs1]. Afgørelser om revurdering træffes som påbud med hjemmel i miljøbeskyttelseslovens § 41, og der knyttes ikke en ny retsbeskyttelsesperiode til dem [117ce180-6d53-4ea3-9620-0007bc7ff627#rs1] [7f32128b-2456-4f57-bcc3-2b3d2a215196#rs1]. Revurderingen skal munde ud i en afgørelse om enten skærpelse eller om, at der ikke er anledning til skærpelse. Samtidig fastsættes tidspunktet for næste revurdering, højst 10 år fra revurderingsafgørelsen [7f32128b-2456-4f57-bcc3-2b3d2a215196#rs1] [117ce180-6d53-4ea3-9620-0007bc7ff627#rs1]. I begge sager blev afgørelsen stadfæstet. Udsagnene har supplerende vægt, men er klart formulerede og konsistente.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2011 og 2013 om den dagældende bekendtgørelse og er ikke bekræftet senere.",
+   "ledende": [
+    "7f32128b-2456-4f57-bcc3-2b3d2a215196#rs1",
+    "117ce180-6d53-4ea3-9620-0007bc7ff627#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-b5f0ad684bdc4bd6c537-2",
+   "periode_fra": "2011-05-27",
+   "periode_til": "2013-07-18",
+   "senest_bekraeftet": "2013-07-18",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Skærpelse af vilkår om lugt og ammoniak ved revurdering",
+   "gaeldende_praksis": "Ved revurdering kan myndigheden skærpe kravene til virksomheder, der på grund af deres placering belaster natur og naboer. Nævnet har fundet det rigtigt at pålægge en (i)-mærket husdyrvirksomhed at udarbejde en handlingsplan for nedbringelse af lugt og ammoniak som optakt til næste regelmæssige revurdering [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs2]. Nævnet lagde vægt på tre forhold. For det første lå naboboliger inden for lugtgeneafstanden efter FMK-metoden, og sagens omstændigheder gav ikke fuldt tilstrækkeligt grundlag for at fravige metodens genekriterier. For det andet var tålegrænserne for staldnære naturarealer væsentligt overskredet. For det tredje forventede nævnet, at gulvvarme og luftrensning på sigt bliver teknisk og økonomisk tilgængelige [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs2]. En skærpelse forudsætter dog, at myndigheden har vurderet, om virksomheden har en realistisk mulighed for at overholde det skærpede krav. Et påbud om at skærpe en lugtgrænseværdi fra 20 til 10 LE/m³ uden for virksomhedens grund blev derfor ophævet og hjemvist, fordi en sådan vurdering manglede [b5204f5e-c4d6-409f-8b49-c218fd205b60#rs1]. Hvert af de to aspekter hviler på én afgørelse og er tæt knyttet til de konkrete forhold. Det gælder omfanget af gener og naturbelastning og den teknologiske udvikling, og ved den skærpede lugtgrænse de konkrete muligheder for at nedbringe lugten, fx ombygning af et scrubberanlæg.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelserne er fra 2009 og 2013 og vedrører den dagældende bekendtgørelse uden senere bekræftelse.",
+   "ledende": [
+    "b5204f5e-c4d6-409f-8b49-c218fd205b60#rs1",
+    "60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-b5f0ad684bdc4bd6c537-3",
+   "periode_fra": "2009-07-02",
+   "periode_til": "2013-12-09",
+   "senest_bekraeftet": "2013-12-09",
+   "lovskift_efter": []
+  }
+ ]
+}

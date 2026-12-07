@@ -1,0 +1,111 @@
+{
+ "id": "pl-00b58d7fdd20213444c6",
+ "gruppe": {
+  "navn": "bestemmelse:dagældende planloven § 59",
+  "type": "bestemmelse",
+  "key": "dagældende planloven § 59",
+  "klynge": null
+ },
+ "antal_udsagn": 7,
+ "input_ids": [
+  "c6bead28-ccae-4602-925a-c82916ffd886#rs2",
+  "c6bead28-ccae-4602-925a-c82916ffd886#rs3",
+  "50ff3951-dd3e-4318-8bfa-dafb3ea946c8#rs2",
+  "50ff3951-dd3e-4318-8bfa-dafb3ea946c8#rs3",
+  "90bc9208-3a05-45b1-acc5-e39bc485707a#rs3",
+  "90bc9208-3a05-45b1-acc5-e39bc485707a#rs4",
+  "8ed9c66c-0cd4-4b38-849d-7b4cc9bf204b#rs1"
+ ],
+ "input_hash": "bedff80613f72bba",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 2895,
+  "output_tokens": 3332,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Borgeres og naboers klageberettigelse over VVM-afgørelser — tilknytning, afstand og påvirkning\",\"gaeldende_praksis\":\"Klageberettigelse efter den dagældende planlovs § 59, stk. 1, kræver retlig interesse. Den vurderes konkret, og dens betydning afhænger af, hvad der klages over. Retlig interesse foreligger normalt hos personer med tilknytning til lokalområdet eller det område, hvor projektet etableres, mens en ideel interesse i natur og miljø ikke er tilstrækkelig [c6bead28-ccae-4602-925a-c82916ffd886#rs2] [50ff3951-dd3e-4318-8bfa-dafb3ea946c8#rs2] [90bc9208-3a05-45b1-acc5-e39bc485707a#rs4] [8ed9c66c-0cd4-4b38-849d-7b4cc9bf204b#rs1]. Nævnet foretager en samlet vurdering af, om klagerens forhold berøres på en måde, der adskiller sig fra påvirkningen af en meget vid kreds af borgere [c6bead28-ccae-4602-925a-c82916ffd886#rs2] [50ff3951-dd3e-4318-8bfa-dafb3ea946c8#rs2]. Bor klager uden for lokalplanområdet, er afstanden afgørende ud fra en konkret vurdering. Kredsen af klageberettigede er snævrere ved VVM-tilladelser end ved planer med VVM-redegørelse [90bc9208-3a05-45b1-acc5-e39bc485707a#rs4]. Afgørende fakta er afstanden og den konkrete påvirkning, især støj. Nævnet afviste følgende klagere: en borger i bymæssig bebyggelse over 5 km fra en landingsbane og uden for lufthavnens støjkonsekvenszone [c6bead28-ccae-4602-925a-c82916ffd886#rs2], naboer 2,1–2,4 km fra nærmeste vindmølle [50ff3951-dd3e-4318-8bfa-dafb3ea946c8#rs2] og ejere af eksisterende vindmøller i området, der boede 15–61 km fra lokalplanområdet. For de sidste var ejerskabet af vindmøller alene ikke tilstrækkelig tilknytning [90bc9208-3a05-45b1-acc5-e39bc485707a#rs4]. Naboer 1,1–1,4 km fra en planlagt flugtskydebane blev derimod anset for klageberettigede over en indirekte afgørelse om, at projektet ikke var VVM-omfattet. Nævnet lagde her vægt på en beregnet støjpåvirkning på op til 58 dB(A) i klagernes boligområde [8ed9c66c-0cd4-4b38-849d-7b4cc9bf204b#rs1]. Praksis er sparsom og meget konkret. Der kan ikke udledes faste afstandsgrænser, men dokumenteret støjpåvirkning af boligen synes at være et centralt moment.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne fra 2017–2019 anvender den dagældende planlovs § 59, og det fremgår ikke af input, om praksis er videreført under det senere retsgrundlag.\",\"ledende\":[\"8ed9c66c-0cd4-4b38-849d-7b4cc9bf204b#rs1\",\"50ff3951-dd3e-4318-8bfa-dafb3ea946c8#rs2\",\"90bc9208-3a05-45b1-acc5-e39bc485707a#rs4\"],\"stoettende\":[\"c6bead28-ccae-4602-925a-c82916ffd886#rs2\"],\"afvigende\":[]},{\"titel\":\"Nabokommuners klageberettigelse over andre myndigheders VVM-afgørelser\",\"gaeldende_praksis\":\"Offentlige myndigheder er klageberettigede over andre myndigheders afgørelser, hvis de har en retlig interesse. Deres offentligretlige beføjelser giver ikke i sig selv klageret, medmindre der er særskilt hjemmel. En nabokommune, der klagede over støjpåvirkning af boliger i kommunen ca. 3–4 km fra en lufthavn uden selv at være berørt, havde ikke retlig interesse. Det ændrede ikke vurderingen, at kommunegrænsen støder op til landingsbanen [c6bead28-ccae-4602-925a-c82916ffd886#rs3]. Praksis bygger på en enkelt afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger på én afgørelse fra 2017 efter den dagældende planlovs § 59.\",\"ledende\":[\"c6bead28-ccae-4602-925a-c82916ffd886#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Interessens art — konkurrencemæssige interesser giver ikke klageret\",\"gaeldende_praksis\":\"Klageberettigelse forudsætter, at klagerens interesse angår hensyn, som planloven varetager efter formålsbestemmelsen. Konkurrencemæssige interesser er ikke værnet af planloven og giver ikke retlig interesse. Det gælder fx produktions- og udbyttetab for ejere af eksisterende vindmøller som følge af nye nærliggende konkurrerende vindmøller [90bc9208-3a05-45b1-acc5-e39bc485707a#rs3]. Praksis bygger på en enkelt afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger på én afgørelse fra 2017 efter den dagældende planlovs §§ 1, 58 og 59.\",\"ledende\":[\"90bc9208-3a05-45b1-acc5-e39bc485707a#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Anonyme klagere\",\"gaeldende_praksis\":\"Klager fra anonyme, unavngivne klagere kan ikke behandles. Klageberettigelse forudsætter en vurdering af klagerens retlige interesse i afgørelsen, og den kan ikke foretages, når klageren ikke er kendt [50ff3951-dd3e-4318-8bfa-dafb3ea946c8#rs3]. Udsagnet er af supplerende karakter og står alene.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger på én afgørelse fra 2017 efter den dagældende planlovs § 59.\",\"ledende\":[\"50ff3951-dd3e-4318-8bfa-dafb3ea946c8#rs3\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Borgeres og naboers klageberettigelse over VVM-afgørelser — tilknytning, afstand og påvirkning",
+   "gaeldende_praksis": "Klageberettigelse efter den dagældende planlovs § 59, stk. 1, kræver retlig interesse. Den vurderes konkret, og dens betydning afhænger af, hvad der klages over. Retlig interesse foreligger normalt hos personer med tilknytning til lokalområdet eller det område, hvor projektet etableres, mens en ideel interesse i natur og miljø ikke er tilstrækkelig [c6bead28-ccae-4602-925a-c82916ffd886#rs2] [50ff3951-dd3e-4318-8bfa-dafb3ea946c8#rs2] [90bc9208-3a05-45b1-acc5-e39bc485707a#rs4] [8ed9c66c-0cd4-4b38-849d-7b4cc9bf204b#rs1]. Nævnet foretager en samlet vurdering af, om klagerens forhold berøres på en måde, der adskiller sig fra påvirkningen af en meget vid kreds af borgere [c6bead28-ccae-4602-925a-c82916ffd886#rs2] [50ff3951-dd3e-4318-8bfa-dafb3ea946c8#rs2]. Bor klager uden for lokalplanområdet, er afstanden afgørende ud fra en konkret vurdering. Kredsen af klageberettigede er snævrere ved VVM-tilladelser end ved planer med VVM-redegørelse [90bc9208-3a05-45b1-acc5-e39bc485707a#rs4]. Afgørende fakta er afstanden og den konkrete påvirkning, især støj. Nævnet afviste følgende klagere: en borger i bymæssig bebyggelse over 5 km fra en landingsbane og uden for lufthavnens støjkonsekvenszone [c6bead28-ccae-4602-925a-c82916ffd886#rs2], naboer 2,1–2,4 km fra nærmeste vindmølle [50ff3951-dd3e-4318-8bfa-dafb3ea946c8#rs2] og ejere af eksisterende vindmøller i området, der boede 15–61 km fra lokalplanområdet. For de sidste var ejerskabet af vindmøller alene ikke tilstrækkelig tilknytning [90bc9208-3a05-45b1-acc5-e39bc485707a#rs4]. Naboer 1,1–1,4 km fra en planlagt flugtskydebane blev derimod anset for klageberettigede over en indirekte afgørelse om, at projektet ikke var VVM-omfattet. Nævnet lagde her vægt på en beregnet støjpåvirkning på op til 58 dB(A) i klagernes boligområde [8ed9c66c-0cd4-4b38-849d-7b4cc9bf204b#rs1]. Praksis er sparsom og meget konkret. Der kan ikke udledes faste afstandsgrænser, men dokumenteret støjpåvirkning af boligen synes at være et centralt moment.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelserne fra 2017–2019 anvender den dagældende planlovs § 59, og det fremgår ikke af input, om praksis er videreført under det senere retsgrundlag.",
+   "ledende": [
+    "8ed9c66c-0cd4-4b38-849d-7b4cc9bf204b#rs1",
+    "50ff3951-dd3e-4318-8bfa-dafb3ea946c8#rs2",
+    "90bc9208-3a05-45b1-acc5-e39bc485707a#rs4"
+   ],
+   "stoettende": [
+    "c6bead28-ccae-4602-925a-c82916ffd886#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-00b58d7fdd20213444c6-1",
+   "periode_fra": "2017-10-03",
+   "periode_til": "2019-02-18",
+   "senest_bekraeftet": "2019-02-18",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Nabokommuners klageberettigelse over andre myndigheders VVM-afgørelser",
+   "gaeldende_praksis": "Offentlige myndigheder er klageberettigede over andre myndigheders afgørelser, hvis de har en retlig interesse. Deres offentligretlige beføjelser giver ikke i sig selv klageret, medmindre der er særskilt hjemmel. En nabokommune, der klagede over støjpåvirkning af boliger i kommunen ca. 3–4 km fra en lufthavn uden selv at være berørt, havde ikke retlig interesse. Det ændrede ikke vurderingen, at kommunegrænsen støder op til landingsbanen [c6bead28-ccae-4602-925a-c82916ffd886#rs3]. Praksis bygger på en enkelt afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Linjen bygger på én afgørelse fra 2017 efter den dagældende planlovs § 59.",
+   "ledende": [
+    "c6bead28-ccae-4602-925a-c82916ffd886#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-00b58d7fdd20213444c6-2",
+   "periode_fra": "2017-10-03",
+   "periode_til": "2017-10-03",
+   "senest_bekraeftet": "2017-10-03",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Interessens art — konkurrencemæssige interesser giver ikke klageret",
+   "gaeldende_praksis": "Klageberettigelse forudsætter, at klagerens interesse angår hensyn, som planloven varetager efter formålsbestemmelsen. Konkurrencemæssige interesser er ikke værnet af planloven og giver ikke retlig interesse. Det gælder fx produktions- og udbyttetab for ejere af eksisterende vindmøller som følge af nye nærliggende konkurrerende vindmøller [90bc9208-3a05-45b1-acc5-e39bc485707a#rs3]. Praksis bygger på en enkelt afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Linjen bygger på én afgørelse fra 2017 efter den dagældende planlovs §§ 1, 58 og 59.",
+   "ledende": [
+    "90bc9208-3a05-45b1-acc5-e39bc485707a#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-00b58d7fdd20213444c6-3",
+   "periode_fra": "2017-11-10",
+   "periode_til": "2017-11-10",
+   "senest_bekraeftet": "2017-11-10",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Anonyme klagere",
+   "gaeldende_praksis": "Klager fra anonyme, unavngivne klagere kan ikke behandles. Klageberettigelse forudsætter en vurdering af klagerens retlige interesse i afgørelsen, og den kan ikke foretages, når klageren ikke er kendt [50ff3951-dd3e-4318-8bfa-dafb3ea946c8#rs3]. Udsagnet er af supplerende karakter og står alene.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Linjen bygger på én afgørelse fra 2017 efter den dagældende planlovs § 59.",
+   "ledende": [
+    "50ff3951-dd3e-4318-8bfa-dafb3ea946c8#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-00b58d7fdd20213444c6-4",
+   "periode_fra": "2017-10-18",
+   "periode_til": "2017-10-18",
+   "senest_bekraeftet": "2017-10-18",
+   "lovskift_efter": []
+  }
+ ]
+}

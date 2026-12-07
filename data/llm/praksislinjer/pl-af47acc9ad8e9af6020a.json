@@ -1,0 +1,90 @@
+{
+ "id": "pl-af47acc9ad8e9af6020a",
+ "gruppe": {
+  "navn": "bestemmelse:miljøbeskyttelsesloven § 38",
+  "type": "bestemmelse",
+  "key": "miljøbeskyttelsesloven § 38",
+  "klynge": null
+ },
+ "antal_udsagn": 5,
+ "input_ids": [
+  "a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs1",
+  "a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs2",
+  "65749cec-06f3-4549-a5da-0393b015ac7b#rs2",
+  "64c713dd-6b0f-404c-ab53-7b00dcc58c9c#rs4",
+  "e8132f6e-e34a-44fc-a27a-5df078a5a88e#rs1"
+ ],
+ "input_hash": "f6c5eab5613b5dd7",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksislinjer-v2",
+ "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "usage": {
+  "input_tokens": 3258,
+  "output_tokens": 2704,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2195
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-07T17:58:51",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Frivillig godkendelse af bestående virksomhed efter § 38 – standard for forureningsbegrænsning og grænser for vilkår\",\"gaeldende_praksis\":\"Ved frivillig godkendelse af en eksisterende virksomhed efter § 38 bør de retningslinjer for forureningsbegrænsning, der gælder for nye virksomheder, efter nævnets opfattelse som udgangspunkt også anvendes. En fortsat fravigelse af de vejledende grænseværdier for fx lugt og støj kræver derfor oplysninger om mulighederne for og omkostningerne ved at nedbringe forureningen til grænseværdierne. I den konkrete sag manglede sådanne oplysninger. Det gjorde ikke en forskel, at virksomheden allerede havde reduceret forureningen væsentligt med betydelige omkostninger og reelt havde fået 8 års frist [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs2]. Omvendt kan myndigheden ikke bruge den frivillige godkendelse til at fastsætte vilkår, der reelt svarer til et driftsforbud for en lovligt bestående listevirksomhed. Et afslag på frivillig godkendelse betyder ikke, at driften skal ophøre, for virksomheden er i stedet omfattet af indgrebsbestemmelserne i § 41. Vilkår med samme virkning som et forbud forudsætter derfor, at betingelserne i § 41, stk. 1-3, er opfyldt [65749cec-06f3-4549-a5da-0393b015ac7b#rs2]. Afgørende i den sag var, at begrænsningen til inert affald fjernede virksomhedens væsentligste indtægtsgrundlag, og at der ikke var konstateret forurening fra anlægget. Praksis bygger på to afgørelser fra 1998, som belyser hver sin side af spørgsmålet: kravet om samme standard som for nye virksomheder og grænsen for indgribende vilkår. Udfaldet afhænger af det konkrete oplysningsgrundlag og af, hvor indgribende vilkårene er.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger alene på afgørelser fra 1998 og er ikke bekræftet siden.\",\"ledende\":[\"a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs2\",\"65749cec-06f3-4549-a5da-0393b015ac7b#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Godkendelsens fuldstændighed og klarhed – rammegodkendelser og henvisning til påbud\",\"gaeldende_praksis\":\"En godkendelse efter kapitel 5, herunder en frivillig godkendelse efter § 38, bør omfatte alle relevante forhold vedrørende virksomhedens forurening. Krav i et fortsat gældende påbud, som godkendelsen henviser til, skal derfor betragtes som vilkår i godkendelsen med de retsvirkninger, der følger heraf. Det gælder i hvert fald, når godkendelsen ikke selv indeholder grænseværdier for de pågældende forhold [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs1]. En frivillig rammegodkendelse, der samler og erstatter tidligere godkendelser, skal kunne stå alene i rimeligt omfang og indeholde præcise referencer til det primære dokumentationsmateriale. Nævnet begrundede kravet med godkendelsens betydning for klageadgang, tilsyn og retshåndhævelse. Det lagde også vægt på, at myndigheden uden klageadgang kan afgøre, om senere ændringer ligger inden for rammen [64c713dd-6b0f-404c-ab53-7b00dcc58c9c#rs4]. Rammegodkendelsen blev ophævet. Afgørende var, at den erstattede 25 tidligere godkendelser og kun generelt henviste til de oprindelige ansøgninger. Det fremgik heller ikke, i hvilket omfang der var tale om ændringer, og indholdet af en ophævet godkendelse forelå ikke. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"De to afgørelser er fra 1998 og er ikke bekræftet af nyere afgørelser.\",\"ledende\":[\"64c713dd-6b0f-404c-ab53-7b00dcc58c9c#rs4\"],\"stoettende\":[\"a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs1\"],\"afvigende\":[]},{\"titel\":\"Betydningen af særlov, ministerielle retningslinjer og landsplandirektiv for godkendelsesafvejningen\",\"gaeldende_praksis\":\"Særlov, forarbejder, ministerielle retningslinjer og landsplandirektiv kan fastlægge rammerne for et anlægs virke og udbygning. I så fald skal godkendelsesbehandlingen efter kapitel 5 tage afgørende udgangspunkt i disse beslutninger. Nævnet veg tilbage fra at fortolke særloven anderledes end de ansvarlige ministerier. Det fandt sig heller ikke beføjet til at forudsætte en anden trafikudvikling end den, der var lagt til grund i VVM-redegørelsen og godkendelsen [e8132f6e-e34a-44fc-a27a-5df078a5a88e#rs1]. Nævnet lagde vægt på flere forhold: udbygningsloven fastholdt lufthavnens placering, Trafikministeriet havde vurderet udbygningen som værende inden for lovens rammer, landsplandirektivet fastsatte samme støjrammer som godkendelsen, og Folketinget var orienteret. Det gjaldt, selv om loven ikke entydigt angav det tilsigtede aktivitetsniveau. Praksis beror på én afgørelse om Københavns Lufthavn.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen hviler på en enkelt afgørelse fra 1999.\",\"ledende\":[\"e8132f6e-e34a-44fc-a27a-5df078a5a88e#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Frivillig godkendelse af bestående virksomhed efter § 38 – standard for forureningsbegrænsning og grænser for vilkår",
+   "gaeldende_praksis": "Ved frivillig godkendelse af en eksisterende virksomhed efter § 38 bør de retningslinjer for forureningsbegrænsning, der gælder for nye virksomheder, efter nævnets opfattelse som udgangspunkt også anvendes. En fortsat fravigelse af de vejledende grænseværdier for fx lugt og støj kræver derfor oplysninger om mulighederne for og omkostningerne ved at nedbringe forureningen til grænseværdierne. I den konkrete sag manglede sådanne oplysninger. Det gjorde ikke en forskel, at virksomheden allerede havde reduceret forureningen væsentligt med betydelige omkostninger og reelt havde fået 8 års frist [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs2]. Omvendt kan myndigheden ikke bruge den frivillige godkendelse til at fastsætte vilkår, der reelt svarer til et driftsforbud for en lovligt bestående listevirksomhed. Et afslag på frivillig godkendelse betyder ikke, at driften skal ophøre, for virksomheden er i stedet omfattet af indgrebsbestemmelserne i § 41. Vilkår med samme virkning som et forbud forudsætter derfor, at betingelserne i § 41, stk. 1-3, er opfyldt [65749cec-06f3-4549-a5da-0393b015ac7b#rs2]. Afgørende i den sag var, at begrænsningen til inert affald fjernede virksomhedens væsentligste indtægtsgrundlag, og at der ikke var konstateret forurening fra anlægget. Praksis bygger på to afgørelser fra 1998, som belyser hver sin side af spørgsmålet: kravet om samme standard som for nye virksomheder og grænsen for indgribende vilkår. Udfaldet afhænger af det konkrete oplysningsgrundlag og af, hvor indgribende vilkårene er.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Praksis bygger alene på afgørelser fra 1998 og er ikke bekræftet siden.",
+   "ledende": [
+    "a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs2",
+    "65749cec-06f3-4549-a5da-0393b015ac7b#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-af47acc9ad8e9af6020a-1",
+   "periode_fra": "1998-01-08",
+   "periode_til": "1998-05-27",
+   "senest_bekraeftet": "1998-05-27",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Godkendelsens fuldstændighed og klarhed – rammegodkendelser og henvisning til påbud",
+   "gaeldende_praksis": "En godkendelse efter kapitel 5, herunder en frivillig godkendelse efter § 38, bør omfatte alle relevante forhold vedrørende virksomhedens forurening. Krav i et fortsat gældende påbud, som godkendelsen henviser til, skal derfor betragtes som vilkår i godkendelsen med de retsvirkninger, der følger heraf. Det gælder i hvert fald, når godkendelsen ikke selv indeholder grænseværdier for de pågældende forhold [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs1]. En frivillig rammegodkendelse, der samler og erstatter tidligere godkendelser, skal kunne stå alene i rimeligt omfang og indeholde præcise referencer til det primære dokumentationsmateriale. Nævnet begrundede kravet med godkendelsens betydning for klageadgang, tilsyn og retshåndhævelse. Det lagde også vægt på, at myndigheden uden klageadgang kan afgøre, om senere ændringer ligger inden for rammen [64c713dd-6b0f-404c-ab53-7b00dcc58c9c#rs4]. Rammegodkendelsen blev ophævet. Afgørende var, at den erstattede 25 tidligere godkendelser og kun generelt henviste til de oprindelige ansøgninger. Det fremgik heller ikke, i hvilket omfang der var tale om ændringer, og indholdet af en ophævet godkendelse forelå ikke. Praksis er sparsom.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "De to afgørelser er fra 1998 og er ikke bekræftet af nyere afgørelser.",
+   "ledende": [
+    "64c713dd-6b0f-404c-ab53-7b00dcc58c9c#rs4"
+   ],
+   "stoettende": [
+    "a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-af47acc9ad8e9af6020a-2",
+   "periode_fra": "1998-01-08",
+   "periode_til": "1998-10-23",
+   "senest_bekraeftet": "1998-10-23",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Betydningen af særlov, ministerielle retningslinjer og landsplandirektiv for godkendelsesafvejningen",
+   "gaeldende_praksis": "Særlov, forarbejder, ministerielle retningslinjer og landsplandirektiv kan fastlægge rammerne for et anlægs virke og udbygning. I så fald skal godkendelsesbehandlingen efter kapitel 5 tage afgørende udgangspunkt i disse beslutninger. Nævnet veg tilbage fra at fortolke særloven anderledes end de ansvarlige ministerier. Det fandt sig heller ikke beføjet til at forudsætte en anden trafikudvikling end den, der var lagt til grund i VVM-redegørelsen og godkendelsen [e8132f6e-e34a-44fc-a27a-5df078a5a88e#rs1]. Nævnet lagde vægt på flere forhold: udbygningsloven fastholdt lufthavnens placering, Trafikministeriet havde vurderet udbygningen som værende inden for lovens rammer, landsplandirektivet fastsatte samme støjrammer som godkendelsen, og Folketinget var orienteret. Det gjaldt, selv om loven ikke entydigt angav det tilsigtede aktivitetsniveau. Praksis beror på én afgørelse om Københavns Lufthavn.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Linjen hviler på en enkelt afgørelse fra 1999.",
+   "ledende": [
+    "e8132f6e-e34a-44fc-a27a-5df078a5a88e#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-af47acc9ad8e9af6020a-3",
+   "periode_fra": "1999-05-11",
+   "periode_til": "1999-05-11",
+   "senest_bekraeftet": "1999-05-11",
+   "lovskift_efter": []
+  }
+ ]
+}
