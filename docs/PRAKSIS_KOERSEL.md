@@ -90,11 +90,12 @@ En cloud-session er midlertidig; `data/` og Neo4j forsvinder, når den lukker. D
 
 ```
 bash scripts/gem_data.sh            # commit + push data/llm (analyser, praksislinjer, gennemgang) – kør efter hvert API-trin
-bash scripts/gem_data.sh --dump     # + Neo4j-dump (graf, Tekstafsnit, embeddings, praksis) og data/raw → GitHub Release data-latest
-bash scripts/hent_data.sh           # gendan dump + data/raw (cloud_setup.sh gør det automatisk, hvis releasen findes)
+bash scripts/gem_data.sh --dump     # + Neo4j-dump (graf, Tekstafsnit, embeddings, praksis) og data/raw → branchen data-dump
+bash scripts/hent_data.sh           # gendan dump + data/raw (cloud_setup.sh gør det automatisk, hvis branchen findes)
 ```
 
-`data/llm` er undtaget fra `.gitignore` og ligger på branchen `praksis-data`. Analyser, der allerede findes i
+`data/llm` er undtaget fra `.gitignore` og ligger på branchen `praksis-data`. Dumpet deles i stykker á 45 MB (GitHub
+afviser filer over 100 MB), og `data-dump` erstattes hver gang af én commit uden historik. Analyser, der allerede findes i
 `data/llm/analyse` med samme prompt-version og model, springes over ved næste kørsel – de betales kun én gang.
 
 ## Kendte begrænsninger

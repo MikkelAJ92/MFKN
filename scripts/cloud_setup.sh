@@ -3,7 +3,7 @@
 #   Neo4j 5.26 (tarball) → pip install → scrape/extract/load → embed (Tekstafsnit).
 # Idempotent: springer trin over der allerede er gjort. Kør fra repo-roden:
 #   bash scripts/cloud_setup.sh
-# Tager ca. 30-45 min (mest embed) – eller få minutter, hvis scripts/hent_data.sh finder en gemt data-release.
+# Tager ca. 30-45 min (mest embed) – eller få minutter, hvis scripts/hent_data.sh finder et gemt dump (branchen data-dump).
 # Log: neo4j-community-*/logs/, data/.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -56,14 +56,14 @@ d.close()
 EOF
 )
 if [ "$n" -lt 3000 ] && [ -z "${MFKN_SPRING_HENT_OVER:-}" ] && bash scripts/hent_data.sh; then
-  # Gemt graf (inkl. embeddings og praksis) fra scripts/gem_data.sh --dump: spar scrape/load/embed
+  # Gemt graf (inkl. embeddings og praksis) fra scripts/gem_data.sh --dump (branchen data-dump): spar load/embed
   for i in $(seq 1 60); do
     (exec 3<>/dev/tcp/127.0.0.1/7687) 2>/dev/null && break
     sleep 2
   done
   mfkn-graph scrape   # inkrementelt: kun afgørelser nyere end dumpet
   mfkn-graph extract
-  echo "== Gendannet fra data-release. Nye afgørelser loades med: mfkn-graph load --keep"
+  echo "== Gendannet fra data-dump. Nye afgørelser loades med: mfkn-graph load --keep"
 elif [ "$n" -lt 3000 ]; then
   echo "== scrape → extract → load (grafen har $n afgørelser)"
   mfkn-graph scrape
