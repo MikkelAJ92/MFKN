@@ -1,0 +1,397 @@
+{
+ "id": "b024e383-5df5-4abd-a0c6-8ef4ba085a3b",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 9329,
+  "output_tokens": 6007,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00805"
+  ],
+  "dato": "2014-12-09",
+  "titel": "Afgørelse i sag om klage over miljøgodkendelse af [virksomhed1]",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/b024e383-5df5-4abd-a0c6-8ef4ba085a3b",
+  "udfald": [
+   "Stadfæstelse med ændring"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "miljøgodkendelse",
+   "industri/virksomhed (listevirksomhed)",
+   "husdyrbrug/biogas"
+  ]
+ },
+ "kilde_tegn": 19879,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:18:28",
+ "svar_tekst": "{\"resume\":\"Sagen angår klager fra omboende og nærliggende virksomheder over Hjørring Kommunes miljøgodkendelse af et biogasanlæg ved Vrå. Klagerne angik lugt, beskyttelse af jord og grundvand, støj og trafik, risiko i forhold til risikobekendtgørelsens tærskel for gasoplag, kedelanlæggets størrelse samt udledning af overfladevand til et vandløb. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurderinger. Nævnet stadfæstede derfor godkendelsen, men ændrede vilkåret om gasoplag til \\\"mindre end 10 tons\\\" og supplerede vilkåret om opstartsperiode, så kommunen kan pålægge en kortere opstartsperiode. Nævnet fastslog desuden, at overfladevandet ikke er almindeligt tag- og overfladevand, så udledningstilladelsen hører under miljøbeskyttelseslovens § 33 og er en integreret del af godkendelsen.\",\"udfald\":\"Stadfæstelse med ændring\",\"projekttype\":\"biogasanlæg\",\"klagertyper\":[\"nabo\",\"virksomhed\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Skal nævnet tage stilling til alle klageres klageberettigelse, når der i sagen er klager, som med sikkerhed er klageberettigede?\",\"svar\":\"Nej. Da der forelå klager fra omboende, som med sikkerhed havde klageret, tog nævnet ikke stilling til, om alle øvrige klagere var klageberettigede.\",\"type\":\"formalitet\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 98\"],\"praksisudsagn\":\"Foreligger der klager fra omboende, som med sikkerhed er klageberettigede efter miljøbeskyttelseslovens § 98, behandler nævnet sagen uden at tage stilling til de øvrige klageres klageberettigelse.\",\"afgoerende_fakta\":[\"Klager fra omboende med sikker klageret forelå i sagen\"],\"citat\":\"Der foreligger i sagen klager fra omboende, som med sikkerhed har klageret efter reglerne i miljøbeskyttelseslovens § 98. Natur- og Miljøklagenævnet har derfor ikke taget stilling til, om alle de klagere, der er repræsenteret i sagen, er klageberettigede i forhold til den meddelte afgørelse.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er der grundlag for at tilsidesætte kommunens vurdering af lugtemissioner og lugtpåvirkning fra et biogasanlæg, når vilkårene følger standardvilkårene, og beregningerne er foretaget med OML-modellen?\",\"svar\":\"Nej. Nævnet fandt ikke anledning til at tilsidesætte kommunens vurderinger af lugt. Opstartsvilkåret blev dog suppleret, så opstartsperioden kan gøres kortere.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 33\",\"Miljøstyrelsens Vejledning nr. 4/1985 om Begrænsning af lugtgener fra virksomheder\",\"bekendtgørelse nr. 486 af 31. maj 2012, bilag 5\"],\"praksisudsagn\":\"Nævnet lagde vægt på, at lugtvilkårene fulgte standardvilkårene og vejledningens grænseværdier, at alle væsentlige lugtkilder var identificeret, og at OML-beregningerne byggede på konservative emissionsdata med korrektion for bygninger og terræn. Nævnet fandt herefter ikke anledning til at tilsidesætte kommunens vurdering, men fandt, at en opstartsperiode med forhøjede emissioner bør være så kort som mulig.\",\"afgoerende_fakta\":[\"Afstand fra 40 m høj skorsten til nærmeste virksomheder og boliger i Vrå min. 1,5 km\",\"Lugtkrav overholdes med god margen\",\"Selv ved totalt svigt af skrubberen overholdes 10 LE/m3 ved virksomhederne, og ved 80 % renseeffekt overholdes kravet hos nærmeste nabo\",\"Stand-by gasfyr ved driftsforstyrrelser\",\"Opstartsperiode på maksimalt 3 måneder\"],\"citat\":\"Nævnet er enig med kommunen i, at opstartsperioden skal begrænses, men finder, at den bør være så kort som mulig, og at kommunen på baggrund af planen skal kunne beslutte, at opstartsperioden skal være kortere.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan grænseværdierne for støj lempes for sæsonbetonede aktiviteter på et biogasanlæg i en kort kampagneperiode?\",\"svar\":\"Ja. Nævnet havde ikke bemærkninger til lempelsen af støjkravene i en 14-dages kampagneperiode om efteråret.\",\"type\":\"skoen\",\"bestemmelser\":[\"Miljøstyrelsens Vejledning nr. 5/1984 om Ekstern støj fra virksomheder, afsnit 2.2.6\"],\"praksisudsagn\":\"Støjvejledningen åbner for at lempe grænseværdierne for sæsonbetonede aktiviteter under forsvarlige forhold. Nævnet lagde vægt på, at perioden var meget kort og lå om efteråret, hvor udendørs ophold er begrænset, og at de berørte ejendomme var landbrugsejendomme i en høstperiode med generelt høj aktivitet.\",\"afgoerende_fakta\":[\"Kampagneperioden er i alt 14 dage om efteråret\",\"De berørte ejendomme er landbrugsejendomme\",\"Perioden falder i høstperioden\",\"Under normal drift overholdes støjkravene\"],\"citat\":\"Lempelsen i den aktuelle sag omhandler en meget kort periode om efteråret, hvor udendørs ophold ikke længere er udbredt. De berørte ejendomme er selv landbrugsejendomme, og tidspunktet er inden for høstperioden og derfor sammenfaldende med det tidspunkt, der generelt er præget af høj aktivitet på landbrugsarealerne.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvilke krav kan en miljøgodkendelse stille til trafik til og fra en virksomhed?\",\"svar\":\"Til- og frakørsel skal indgå i vurderingen, men færdsel på offentlig vej reguleres af politiet. Godkendelsen kan kun stille vilkår om bestemte adgangsveje eller tidspunkter. I sagen gav trafikken ikke væsentlige gener.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"godkendelsesbekendtgørelsen § 13, stk. 2\"],\"praksisudsagn\":\"Godkendelsesmyndigheden skal vurdere, om til- og frakørsel giver væsentlige miljømæssige gener for de omboende, og godkendelse kan nægtes, hvis væsentligt øgede gener ikke kan afhjælpes ved alternative til- og frakørselsforhold. Da færdsel på offentlig vej reguleres af politiet efter færdselsloven, kan der kun stilles vilkår om bestemte adgangsveje eller tidspunkter for til- og frakørsel.\",\"afgoerende_fakta\":[\"Adgang til anlægget sker via en større rundkørsel i krydset mellem flere hovedfærdselsårer\"],\"citat\":\"Uanset, at til- og frakørselsforhold skal indgå i vurderingen, er udgangspunktet, at færdsel på offentlig vej alene reguleres af politiet efter færdselslovens regler. I en godkendelse kan der derfor kun stilles vilkår om anvendelse af bestemte adgangsveje til virksomheden, eller at til- eller frakørsel kun må ske på bestemte tidspunkter.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvordan skal et vilkår om maksimalt gasoplag formuleres, når virksomheden ikke skal være omfattet af risikobekendtgørelsen med en tærskel på 10 tons?\",\"svar\":\"Oplaget skal være mindre end 10 tons, ikke \\\"maksimalt 10 tons\\\". Vilkåret blev ændret tilsvarende. Nævnet tilsidesatte i øvrigt ikke kommunens vurdering af, at oplaget ikke kan overskride tærsklen.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"risikobekendtgørelsen\"],\"praksisudsagn\":\"Da tærsklen for at være omfattet af risikobekendtgørelsen er 10 tons gasoplag, skal et vilkår, der skal holde virksomheden uden for bekendtgørelsen, kræve et oplag på mindre end 10 tons. Nævnet fandt ikke anledning til at tilsidesætte kommunens vurdering af de maksimale oplagsmængder. Det påhviler tilsynsmyndigheden at påse, at forudsætningerne svarer til de faktiske forhold.\",\"afgoerende_fakta\":[\"Gassen opgraderes kontinuerligt og sendes på naturgasnettet\",\"Ophobning er kun aktuel ved driftsstop på opgraderingsanlægget\",\"Den indre dug i tankene er gastæt og kan ikke udvides ud over den konstruerede kapacitet\",\"Kommunens vilkår fastsatte, at oplaget \\\"maksimalt må udgøre 10 tons\\\"\"],\"citat\":\"Tærsklen for, at gasoplag bliver omfattet af risikobekendtgørelsen, er netop 10 tons. For at virksomheden ikke skal være omfattet af bekendtgørelsen, skal oplagsstørrelsen være mindre end 10 tons. Nævnet ændrer derfor vilkår 23 i overensstemmelse hermed.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan en miljøgodkendelse nægtes med henvisning til, at der ikke er behov for anlægget eller den ansøgte anlægsstørrelse?\",\"svar\":\"Nej. Godkendelsesmyndigheden skal vurdere BAT og væsentlig forurening, men kan ikke nægte godkendelse med henvisning til manglende behov for anlægget eller dets størrelse.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"godkendelsesbekendtgørelsen § 19, stk. 1\",\"biomassebekendtgørelsen § 3\"],\"praksisudsagn\":\"Ved godkendelse skal myndigheden tage stilling til, om forureningen forebygges og begrænses ved bedst tilgængelig teknik, og om anlægget kan etableres uden væsentlig forurening af omgivelserne. Godkendelse kan ikke nægtes med henvisning til, at der ikke er behov for anlægget eller den ansøgte størrelse.\",\"afgoerende_fakta\":[\"Den godkendte anlægsstørrelse (10 MW kedel og afbrænding af 15.000 tons halm) svarer til det ansøgte\",\"Halm er optaget på bilaget til biomassebekendtgørelsen\",\"Relevante standardvilkår er anvendt\"],\"citat\":\"Hvis disse betingelser ikke er opfyldt, kan godkendelsesmyndigheden nægte at meddele en godkendelse. Godkendelsesmyndigheden kan derimod ikke nægte en godkendelse med henvisning til, at der ikke er behov for selve anlægget eller den størrelse, der er ansøgt om.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er vilkår om beskyttelse af jord og grundvand tilstrækkelige for et biogasanlæg i udkanten af et område med særlige drikkevandsinteresser, når vilkårene følger standardvilkårene?\",\"svar\":\"Ja. Nævnet havde ingen bemærkninger og henviste for placeringsspørgsmålet til sin samtidige afgørelse om plangrundlag og VVM-tilladelse.\",\"type\":\"skoen\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet lagde vægt på, at der var fastsat forebyggende vilkår og vilkår om opsamling af spild i overensstemmelse med standardvilkårene for biogasanlæg. Nævnet fandt, at der under normale omstændigheder ikke vil være risiko for forurening af jord eller grundvand. Placeringsspørgsmålet i forhold til grundvandsinteresser henvises til VVM-behandlingen.\",\"afgoerende_fakta\":[\"Anlægget ligger i udkanten af OSD- og NFI-område\",\"Overfladevandssystemet har et reservoir uden afløb til omgivelserne\",\"Placeringen er behandlet i VVM-redegørelsen\"],\"citat\":\"Under normale omstændigheder vil der efter nævnets opfattelse ikke være nogen risiko for, at udslip af biomasse fra anlægget kan forurene jord eller grundvand. Nævnet har dermed ingen bemærkninger hertil.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er overfladevand fra et biogasanlæg almindeligt tag- og overfladevand omfattet af klageafskæringen i spildevandsbekendtgørelsen, og hvad er hjemlen for udledningstilladelsen?\",\"svar\":\"Nej. Overfladevandet kan ikke umiddelbart sidestilles med almindeligt tag- og overfladevand, så klageafskæringen gælder ikke. Hjemlen er miljøbeskyttelseslovens § 33, jf. § 34, stk. 5, og udledningsvilkårene er en integreret del af miljøgodkendelsen.\",\"type\":\"formalitet\",\"bestemmelser\":[\"spildevandsbekendtgørelsen § 13\",\"miljøbeskyttelsesloven § 33\",\"miljøbeskyttelsesloven § 34, stk. 5\"],\"praksisudsagn\":\"Overfladevand fra en godkendelsespligtig virksomhed som et biogasanlæg kan ikke umiddelbart sidestilles med almindeligt tag- og overfladevand. Klageafskæringen i spildevandsbekendtgørelsen gælder derfor ikke, og tilladelse til særskilt udledning meddeles efter miljøbeskyttelseslovens § 33, jf. § 34, stk. 5, som en integreret del af miljøgodkendelsen.\",\"afgoerende_fakta\":[\"Særskilt udledning af overfladevand fra virksomheden til et vandløb via forsinkelsesbassin\",\"Spildevandstilladelse meddelt samme dag som miljøgodkendelsen\"],\"citat\":\"Nævner finder afslutningsvis, at overfladevandet fra denne virksomhed ikke umiddelbart kan sidestilles med almindeligt tag- og overfladevand, som defineret i spildevandsbekendtgørelsen10, og at klageafskæringen efter bekendtgørelsens § 13 derfor ikke gælder for udledningen heraf.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er der grundlag for at ændre vilkårene for udledning af overfladevand fra et biogasanlæg til et vandløb af hensyn til risiko for uheld og skybrud?\",\"svar\":\"Nej. Nævnet fandt ikke anledning til at ændre vilkårene eller stille yderligere krav. Nævnet forudsatte dog, at kommunen allerede i projekteringsfasen sikrer korrekt adskillelse af rent og urent vand og en hurtigt virkende afspærringsventil.\",\"type\":\"skoen\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet lagde vægt på separat afledning af vand fra belastede arealer til gylletanke, et forsinkelsesbassin med sandfang og afspærringsventil samt volde omkring bassin og anlæg. Det tilkommer tilsynsmyndigheden at påse, at afvandingssystemet etableres som forudsat.\",\"afgoerende_fakta\":[\"Vand fra vaskeplads og belastede arealer ledes til gylletanke\",\"Forsinkelsesbassinet er dimensioneret efter gældende praksis og har sandfang og afspærringsventil\",\"En vold omkring hele anlægget sikrer mod overløb til åen selv ved haveri af den største tank\"],\"citat\":\"Nævnet har på det grundlag derfor ikke anledning til at ændre i vilkårene for udledningen eller stille yderligere krav. Det tilkommer Hjørring Kommune som tilsynsmyndighed at påse, at afvandingssystemet indrettes og drives i overensstemmelse med oplysningerne, der er lagt til grund for godkendelsen.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Sagen angår klager fra omboende og nærliggende virksomheder over Hjørring Kommunes miljøgodkendelse af et biogasanlæg ved Vrå. Klagerne angik lugt, beskyttelse af jord og grundvand, støj og trafik, risiko i forhold til risikobekendtgørelsens tærskel for gasoplag, kedelanlæggets størrelse samt udledning af overfladevand til et vandløb. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurderinger. Nævnet stadfæstede derfor godkendelsen, men ændrede vilkåret om gasoplag til \"mindre end 10 tons\" og supplerede vilkåret om opstartsperiode, så kommunen kan pålægge en kortere opstartsperiode. Nævnet fastslog desuden, at overfladevandet ikke er almindeligt tag- og overfladevand, så udledningstilladelsen hører under miljøbeskyttelseslovens § 33 og er en integreret del af godkendelsen.",
+  "udfald": "Stadfæstelse med ændring",
+  "projekttype": "biogasanlæg",
+  "klagertyper": [
+   "nabo",
+   "virksomhed"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Skal nævnet tage stilling til alle klageres klageberettigelse, når der i sagen er klager, som med sikkerhed er klageberettigede?",
+    "svar": "Nej. Da der forelå klager fra omboende, som med sikkerhed havde klageret, tog nævnet ikke stilling til, om alle øvrige klagere var klageberettigede.",
+    "type": "formalitet",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 98"
+    ],
+    "praksisudsagn": "Foreligger der klager fra omboende, som med sikkerhed er klageberettigede efter miljøbeskyttelseslovens § 98, behandler nævnet sagen uden at tage stilling til de øvrige klageres klageberettigelse.",
+    "afgoerende_fakta": [
+     "Klager fra omboende med sikker klageret forelå i sagen"
+    ],
+    "citat": "Der foreligger i sagen klager fra omboende, som med sikkerhed har klageret efter reglerne i miljøbeskyttelseslovens § 98. Natur- og Miljøklagenævnet har derfor ikke taget stilling til, om alle de klagere, der er repræsenteret i sagen, er klageberettigede i forhold til den meddelte afgørelse.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er der grundlag for at tilsidesætte kommunens vurdering af lugtemissioner og lugtpåvirkning fra et biogasanlæg, når vilkårene følger standardvilkårene, og beregningerne er foretaget med OML-modellen?",
+    "svar": "Nej. Nævnet fandt ikke anledning til at tilsidesætte kommunens vurderinger af lugt. Opstartsvilkåret blev dog suppleret, så opstartsperioden kan gøres kortere.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 33",
+     "Miljøstyrelsens Vejledning nr. 4/1985 om Begrænsning af lugtgener fra virksomheder",
+     "bekendtgørelse nr. 486 af 31. maj 2012, bilag 5"
+    ],
+    "praksisudsagn": "Nævnet lagde vægt på, at lugtvilkårene fulgte standardvilkårene og vejledningens grænseværdier, at alle væsentlige lugtkilder var identificeret, og at OML-beregningerne byggede på konservative emissionsdata med korrektion for bygninger og terræn. Nævnet fandt herefter ikke anledning til at tilsidesætte kommunens vurdering, men fandt, at en opstartsperiode med forhøjede emissioner bør være så kort som mulig.",
+    "afgoerende_fakta": [
+     "Afstand fra 40 m høj skorsten til nærmeste virksomheder og boliger i Vrå min. 1,5 km",
+     "Lugtkrav overholdes med god margen",
+     "Selv ved totalt svigt af skrubberen overholdes 10 LE/m3 ved virksomhederne, og ved 80 % renseeffekt overholdes kravet hos nærmeste nabo",
+     "Stand-by gasfyr ved driftsforstyrrelser",
+     "Opstartsperiode på maksimalt 3 måneder"
+    ],
+    "citat": "Nævnet er enig med kommunen i, at opstartsperioden skal begrænses, men finder, at den bør være så kort som mulig, og at kommunen på baggrund af planen skal kunne beslutte, at opstartsperioden skal være kortere.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan grænseværdierne for støj lempes for sæsonbetonede aktiviteter på et biogasanlæg i en kort kampagneperiode?",
+    "svar": "Ja. Nævnet havde ikke bemærkninger til lempelsen af støjkravene i en 14-dages kampagneperiode om efteråret.",
+    "type": "skoen",
+    "bestemmelser": [
+     "Miljøstyrelsens Vejledning nr. 5/1984 om Ekstern støj fra virksomheder, afsnit 2.2.6"
+    ],
+    "praksisudsagn": "Støjvejledningen åbner for at lempe grænseværdierne for sæsonbetonede aktiviteter under forsvarlige forhold. Nævnet lagde vægt på, at perioden var meget kort og lå om efteråret, hvor udendørs ophold er begrænset, og at de berørte ejendomme var landbrugsejendomme i en høstperiode med generelt høj aktivitet.",
+    "afgoerende_fakta": [
+     "Kampagneperioden er i alt 14 dage om efteråret",
+     "De berørte ejendomme er landbrugsejendomme",
+     "Perioden falder i høstperioden",
+     "Under normal drift overholdes støjkravene"
+    ],
+    "citat": "Lempelsen i den aktuelle sag omhandler en meget kort periode om efteråret, hvor udendørs ophold ikke længere er udbredt. De berørte ejendomme er selv landbrugsejendomme, og tidspunktet er inden for høstperioden og derfor sammenfaldende med det tidspunkt, der generelt er præget af høj aktivitet på landbrugsarealerne.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvilke krav kan en miljøgodkendelse stille til trafik til og fra en virksomhed?",
+    "svar": "Til- og frakørsel skal indgå i vurderingen, men færdsel på offentlig vej reguleres af politiet. Godkendelsen kan kun stille vilkår om bestemte adgangsveje eller tidspunkter. I sagen gav trafikken ikke væsentlige gener.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "godkendelsesbekendtgørelsen § 13, stk. 2"
+    ],
+    "praksisudsagn": "Godkendelsesmyndigheden skal vurdere, om til- og frakørsel giver væsentlige miljømæssige gener for de omboende, og godkendelse kan nægtes, hvis væsentligt øgede gener ikke kan afhjælpes ved alternative til- og frakørselsforhold. Da færdsel på offentlig vej reguleres af politiet efter færdselsloven, kan der kun stilles vilkår om bestemte adgangsveje eller tidspunkter for til- og frakørsel.",
+    "afgoerende_fakta": [
+     "Adgang til anlægget sker via en større rundkørsel i krydset mellem flere hovedfærdselsårer"
+    ],
+    "citat": "Uanset, at til- og frakørselsforhold skal indgå i vurderingen, er udgangspunktet, at færdsel på offentlig vej alene reguleres af politiet efter færdselslovens regler. I en godkendelse kan der derfor kun stilles vilkår om anvendelse af bestemte adgangsveje til virksomheden, eller at til- eller frakørsel kun må ske på bestemte tidspunkter.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvordan skal et vilkår om maksimalt gasoplag formuleres, når virksomheden ikke skal være omfattet af risikobekendtgørelsen med en tærskel på 10 tons?",
+    "svar": "Oplaget skal være mindre end 10 tons, ikke \"maksimalt 10 tons\". Vilkåret blev ændret tilsvarende. Nævnet tilsidesatte i øvrigt ikke kommunens vurdering af, at oplaget ikke kan overskride tærsklen.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "risikobekendtgørelsen"
+    ],
+    "praksisudsagn": "Da tærsklen for at være omfattet af risikobekendtgørelsen er 10 tons gasoplag, skal et vilkår, der skal holde virksomheden uden for bekendtgørelsen, kræve et oplag på mindre end 10 tons. Nævnet fandt ikke anledning til at tilsidesætte kommunens vurdering af de maksimale oplagsmængder. Det påhviler tilsynsmyndigheden at påse, at forudsætningerne svarer til de faktiske forhold.",
+    "afgoerende_fakta": [
+     "Gassen opgraderes kontinuerligt og sendes på naturgasnettet",
+     "Ophobning er kun aktuel ved driftsstop på opgraderingsanlægget",
+     "Den indre dug i tankene er gastæt og kan ikke udvides ud over den konstruerede kapacitet",
+     "Kommunens vilkår fastsatte, at oplaget \"maksimalt må udgøre 10 tons\""
+    ],
+    "citat": "Tærsklen for, at gasoplag bliver omfattet af risikobekendtgørelsen, er netop 10 tons. For at virksomheden ikke skal være omfattet af bekendtgørelsen, skal oplagsstørrelsen være mindre end 10 tons. Nævnet ændrer derfor vilkår 23 i overensstemmelse hermed.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan en miljøgodkendelse nægtes med henvisning til, at der ikke er behov for anlægget eller den ansøgte anlægsstørrelse?",
+    "svar": "Nej. Godkendelsesmyndigheden skal vurdere BAT og væsentlig forurening, men kan ikke nægte godkendelse med henvisning til manglende behov for anlægget eller dets størrelse.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "godkendelsesbekendtgørelsen § 19, stk. 1",
+     "biomassebekendtgørelsen § 3"
+    ],
+    "praksisudsagn": "Ved godkendelse skal myndigheden tage stilling til, om forureningen forebygges og begrænses ved bedst tilgængelig teknik, og om anlægget kan etableres uden væsentlig forurening af omgivelserne. Godkendelse kan ikke nægtes med henvisning til, at der ikke er behov for anlægget eller den ansøgte størrelse.",
+    "afgoerende_fakta": [
+     "Den godkendte anlægsstørrelse (10 MW kedel og afbrænding af 15.000 tons halm) svarer til det ansøgte",
+     "Halm er optaget på bilaget til biomassebekendtgørelsen",
+     "Relevante standardvilkår er anvendt"
+    ],
+    "citat": "Hvis disse betingelser ikke er opfyldt, kan godkendelsesmyndigheden nægte at meddele en godkendelse. Godkendelsesmyndigheden kan derimod ikke nægte en godkendelse med henvisning til, at der ikke er behov for selve anlægget eller den størrelse, der er ansøgt om.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er vilkår om beskyttelse af jord og grundvand tilstrækkelige for et biogasanlæg i udkanten af et område med særlige drikkevandsinteresser, når vilkårene følger standardvilkårene?",
+    "svar": "Ja. Nævnet havde ingen bemærkninger og henviste for placeringsspørgsmålet til sin samtidige afgørelse om plangrundlag og VVM-tilladelse.",
+    "type": "skoen",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet lagde vægt på, at der var fastsat forebyggende vilkår og vilkår om opsamling af spild i overensstemmelse med standardvilkårene for biogasanlæg. Nævnet fandt, at der under normale omstændigheder ikke vil være risiko for forurening af jord eller grundvand. Placeringsspørgsmålet i forhold til grundvandsinteresser henvises til VVM-behandlingen.",
+    "afgoerende_fakta": [
+     "Anlægget ligger i udkanten af OSD- og NFI-område",
+     "Overfladevandssystemet har et reservoir uden afløb til omgivelserne",
+     "Placeringen er behandlet i VVM-redegørelsen"
+    ],
+    "citat": "Under normale omstændigheder vil der efter nævnets opfattelse ikke være nogen risiko for, at udslip af biomasse fra anlægget kan forurene jord eller grundvand. Nævnet har dermed ingen bemærkninger hertil.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er overfladevand fra et biogasanlæg almindeligt tag- og overfladevand omfattet af klageafskæringen i spildevandsbekendtgørelsen, og hvad er hjemlen for udledningstilladelsen?",
+    "svar": "Nej. Overfladevandet kan ikke umiddelbart sidestilles med almindeligt tag- og overfladevand, så klageafskæringen gælder ikke. Hjemlen er miljøbeskyttelseslovens § 33, jf. § 34, stk. 5, og udledningsvilkårene er en integreret del af miljøgodkendelsen.",
+    "type": "formalitet",
+    "bestemmelser": [
+     "spildevandsbekendtgørelsen § 13",
+     "miljøbeskyttelsesloven § 33",
+     "miljøbeskyttelsesloven § 34, stk. 5"
+    ],
+    "praksisudsagn": "Overfladevand fra en godkendelsespligtig virksomhed som et biogasanlæg kan ikke umiddelbart sidestilles med almindeligt tag- og overfladevand. Klageafskæringen i spildevandsbekendtgørelsen gælder derfor ikke, og tilladelse til særskilt udledning meddeles efter miljøbeskyttelseslovens § 33, jf. § 34, stk. 5, som en integreret del af miljøgodkendelsen.",
+    "afgoerende_fakta": [
+     "Særskilt udledning af overfladevand fra virksomheden til et vandløb via forsinkelsesbassin",
+     "Spildevandstilladelse meddelt samme dag som miljøgodkendelsen"
+    ],
+    "citat": "Nævner finder afslutningsvis, at overfladevandet fra denne virksomhed ikke umiddelbart kan sidestilles med almindeligt tag- og overfladevand, som defineret i spildevandsbekendtgørelsen10, og at klageafskæringen efter bekendtgørelsens § 13 derfor ikke gælder for udledningen heraf.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er der grundlag for at ændre vilkårene for udledning af overfladevand fra et biogasanlæg til et vandløb af hensyn til risiko for uheld og skybrud?",
+    "svar": "Nej. Nævnet fandt ikke anledning til at ændre vilkårene eller stille yderligere krav. Nævnet forudsatte dog, at kommunen allerede i projekteringsfasen sikrer korrekt adskillelse af rent og urent vand og en hurtigt virkende afspærringsventil.",
+    "type": "skoen",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet lagde vægt på separat afledning af vand fra belastede arealer til gylletanke, et forsinkelsesbassin med sandfang og afspærringsventil samt volde omkring bassin og anlæg. Det tilkommer tilsynsmyndigheden at påse, at afvandingssystemet etableres som forudsat.",
+    "afgoerende_fakta": [
+     "Vand fra vaskeplads og belastede arealer ledes til gylletanke",
+     "Forsinkelsesbassinet er dimensioneret efter gældende praksis og har sandfang og afspærringsventil",
+     "En vold omkring hele anlægget sikrer mod overløb til åen selv ved haveri af den største tank"
+    ],
+    "citat": "Nævnet har på det grundlag derfor ikke anledning til at ændre i vilkårene for udledningen eller stille yderligere krav. Det tilkommer Hjørring Kommune som tilsynsmyndighed at påse, at afvandingssystemet indrettes og drives i overensstemmelse med oplysningerne, der er lagt til grund for godkendelsen.",
+    "vaegt": "central",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 98",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "98",
+     "key": "miljøbeskyttelsesloven § 98",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    },
+    {
+     "raw": "Miljøstyrelsens Vejledning nr. 4/1985 om Begrænsning af lugtgener fra virksomheder",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "bekendtgørelse nr. 486 af 31. maj 2012, bilag 5",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Miljøstyrelsens Vejledning nr. 5/1984 om Ekstern støj fra virksomheder, afsnit 2.2.6",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "godkendelsesbekendtgørelsen § 13, stk. 2",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": "13",
+     "key": "miljøgodkendelsesbekendtgørelsen § 13",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "risikobekendtgørelsen",
+     "retsakt_key": "risikobekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "godkendelsesbekendtgørelsen § 19, stk. 1",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": "19",
+     "key": "miljøgodkendelsesbekendtgørelsen § 19",
+     "i_graf": true
+    },
+    {
+     "raw": "biomassebekendtgørelsen § 3",
+     "retsakt_key": "biomassebekendtgørelsen",
+     "paragraf": "3",
+     "key": "biomassebekendtgørelsen § 3",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "spildevandsbekendtgørelsen § 13",
+     "retsakt_key": "spildevandsbekendtgørelsen",
+     "paragraf": "13",
+     "key": "spildevandsbekendtgørelsen § 13",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 34, stk. 5",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "34",
+     "key": "miljøbeskyttelsesloven § 34",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "6396cd70-afc1-484d-ae97-c3fad9a8e231",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 1005,
+  "output_tokens": 896,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "MKN-104-00041"
+  ],
+  "dato": "2009-10-27",
+  "titel": "Miljøgodkendelse af husdyrbrug, Egensøvej 285, Martofte.",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/6396cd70-afc1-484d-ae97-c3fad9a8e231",
+  "udfald": [
+   "Ophævelse"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "husdyrbrug/biogas",
+   "fredning",
+   "miljøgodkendelse"
+  ]
+ },
+ "kilde_tegn": 1515,
+ "fuld_tekst": true,
+ "oprettet": "2026-12-07T16:19:18",
+ "svar_tekst": "{\"resume\":\"Fyns Amt og Danmarks Naturfredningsforening påklagede Kerteminde Kommunes miljøgodkendelse fra 2006 af en husdyrproduktion. Under klagesagens behandling meddelte kommunen i 2009 en fornyet miljøgodkendelse til ejendommen i forbindelse med en udvidelse, og den nye godkendelse blev ikke påklaget inden for klagefristen. Miljøklagenævnet fandt, at den nye godkendelse erstattede den påklagede i sin helhed, og at klagesagen derfor var uaktuel. Nævnet ophævede for en ordens skyld den påklagede godkendelse.\",\"udfald\":\"Ophævelse\",\"projekttype\":\"husdyrbrug\",\"klagertyper\":[\"myndighed\",\"forening\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Hvordan behandler nævnet en klagesag over en miljøgodkendelse af et husdyrbrug, når myndigheden under klagesagen har meddelt en ny, upåklaget miljøgodkendelse, der erstatter den påklagede godkendelse i sin helhed?\",\"svar\":\"Nævnet betragtede klagesagen som uaktuel og ophævede for en ordens skyld den påklagede godkendelse uden at tage stilling til klagens indhold.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"Når en ny miljøgodkendelse, som ikke er påklaget inden for klagefristen, erstatter den påklagede godkendelse i sin helhed, betragtede nævnet klagesagen som uaktuel og ophævede den påklagede godkendelse for en ordens skyld.\",\"afgoerende_fakta\":[\"Kommunen meddelte under klagesagen en fornyet miljøgodkendelse i forbindelse med en ansøgt produktionsudvidelse\",\"Den nye godkendelse blev sendt til bl.a. den klagende forening og blev ikke påklaget inden for klagefristen\",\"Den nye godkendelse erstattede den påklagede godkendelse i sin helhed\"],\"citat\":\"Da denne miljøgodkendelse erstatter den påklagede godkendelse i sin helhed, betragter Miljøklagenævnet herefter klagesagen som uaktuel. Nævnet ophæver på den baggrund for en ordens skyld Kerteminde Kommunes miljøgodkendelse dateret 4. maj 2006\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Fyns Amt og Danmarks Naturfredningsforening påklagede Kerteminde Kommunes miljøgodkendelse fra 2006 af en husdyrproduktion. Under klagesagens behandling meddelte kommunen i 2009 en fornyet miljøgodkendelse til ejendommen i forbindelse med en udvidelse, og den nye godkendelse blev ikke påklaget inden for klagefristen. Miljøklagenævnet fandt, at den nye godkendelse erstattede den påklagede i sin helhed, og at klagesagen derfor var uaktuel. Nævnet ophævede for en ordens skyld den påklagede godkendelse.",
+  "udfald": "Ophævelse",
+  "projekttype": "husdyrbrug",
+  "klagertyper": [
+   "myndighed",
+   "forening"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Hvordan behandler nævnet en klagesag over en miljøgodkendelse af et husdyrbrug, når myndigheden under klagesagen har meddelt en ny, upåklaget miljøgodkendelse, der erstatter den påklagede godkendelse i sin helhed?",
+    "svar": "Nævnet betragtede klagesagen som uaktuel og ophævede for en ordens skyld den påklagede godkendelse uden at tage stilling til klagens indhold.",
+    "type": "formalitet",
+    "bestemmelser": [],
+    "praksisudsagn": "Når en ny miljøgodkendelse, som ikke er påklaget inden for klagefristen, erstatter den påklagede godkendelse i sin helhed, betragtede nævnet klagesagen som uaktuel og ophævede den påklagede godkendelse for en ordens skyld.",
+    "afgoerende_fakta": [
+     "Kommunen meddelte under klagesagen en fornyet miljøgodkendelse i forbindelse med en ansøgt produktionsudvidelse",
+     "Den nye godkendelse blev sendt til bl.a. den klagende forening og blev ikke påklaget inden for klagefristen",
+     "Den nye godkendelse erstattede den påklagede godkendelse i sin helhed"
+    ],
+    "citat": "Da denne miljøgodkendelse erstatter den påklagede godkendelse i sin helhed, betragter Miljøklagenævnet herefter klagesagen som uaktuel. Nævnet ophæver på den baggrund for en ordens skyld Kerteminde Kommunes miljøgodkendelse dateret 4. maj 2006",
+    "vaegt": "central",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

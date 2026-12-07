@@ -1,0 +1,230 @@
+{
+ "id": "547512ea-d7e4-48ef-ac18-46f344ceece3",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 3948,
+  "output_tokens": 3423,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00190"
+  ],
+  "dato": "2013-09-27",
+  "titel": "Afgørelse i sag om miljøgodkendelse af tankanlæg på [virksomhed1], [adresse1], 7000 Fredericia",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/547512ea-d7e4-48ef-ac18-46f344ceece3",
+  "udfald": [
+   "Stadfæstelse"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "tankanlæg/olie",
+   "industri/virksomhed (listevirksomhed)",
+   "miljøgodkendelse"
+  ]
+ },
+ "kilde_tegn": 8029,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:19:27",
+ "svar_tekst": "{\"resume\":\"Et olieraffinaderi i Fredericia påklagede vilkår om egenkontrol i en tillægsgodkendelse efter miljøbeskyttelsesloven § 33 til etablering af et anlæg til blanding af bioethanol i benzin med en 770 m3 tank. Klagen vedrørte vilkår om årlig kontrol af belægning i tankgård og befæstede arealer samt krav om fremsendelse af inspektionsrapporter, herunder oplysning om inspektørernes kvalifikationer. Nævnet fandt, at Miljøstyrelsens Orientering nr. 6/2008 var relevant for tankanlægget, og at vilkårene var begrundet i BAT ifølge BREF-dokumentet. Nævnet stadfæstede afgørelsen.\",\"udfald\":\"Stadfæstelse\",\"projekttype\":\"tankanlæg til blanding af bioethanol i benzin på olieraffinaderi\",\"klagertyper\":[\"ansoeger\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan Miljøstyrelsens Orientering nr. 6/2008 om forebyggelse af jord- og grundvandsforurening anvendes som grundlag for egenkontrolvilkår for en kemikalietank på et olieraffinaderi?\",\"svar\":\"Ja. Orienteringen henvender sig ikke til en bestemt virksomhedstype, men bredt til bl.a. tankoplag af kemikalier og belægninger, uanset hvor anlæggene forekommer. En metaltank til oplag af bioethanol er et kemikalieoplag, og orienteringens anbefalinger er derfor relevante, selv om orienteringen ikke omfatter tanke til benzin og olie.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 33\"],\"praksisudsagn\":\"Orientering nr. 6/2008 retter sig bredt mod tankanlæg i metal til oplag af kemikalier og belægninger til forebyggelse af forurening, uanset virksomhedstype. Nævnet anså orienteringen for relevant for en tank med bioethanol på et raffinaderi, selv om orienteringen ikke omfatter tanke til opbevaring af benzin og olie.\",\"afgoerende_fakta\":[\"Tanken anvendes til opbevaring af bioethanol, der består af 99-100 % ethanol\",\"Tanken er et tankanlæg i metal til oplag af kemikalie\",\"Virksomheden er et olieraffinaderi\"],\"citat\":\"Natur- og Miljøklagenævnet skal hertil bemærke, at orienteringen ikke henvender sig til nogen specifik virksomhedstype, men retter sig bredt til bl.a. tankoplag af kemikalier og til belægninger til forebyggelse af forurening, uanset hvor disse anlæg forekommer.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan der i en miljøgodkendelse fastsættes vilkår om kontrol af belægningen i tankgård og befæstede arealer mindst én gang årligt med rapportering til tilsynsmyndigheden?\",\"svar\":\"Ja. Tankgård og tæt befæstelse er BAT ifølge BREF-dokumentet, og kontrol og vedligehold er en forudsætning for belægningernes beskyttelsesfunktion. Orientering nr. 6/2008 anbefaler årlig kontrol. Der var derfor ikke grundlag for at ændre vilkåret.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 33\"],\"praksisudsagn\":\"Nævnet lagde vægt på, at tankgård og tæt befæstelse er BAT ifølge det relevante BREF-dokument, at kontrol og vedligehold er en forudsætning for belægningernes beskyttelsesfunktion, og at Miljøstyrelsens Orientering nr. 6/2008 anbefaler årlig kontrol. Nævnet fandt herefter ikke grundlag for at ændre et vilkår om årlig kontrol.\",\"afgoerende_fakta\":[\"Vilkåret angår kun kontrol af belægningen for revner og skader, ikke inspektion af selve tankene\",\"Vejrlig og sætninger kan reducere belægningernes effektivitet\",\"Orientering nr. 6/2008 anbefaler kontrol én gang om året\"],\"citat\":\"Etablering af tankgård og tæt befæstelse, der forhindrer forurening af undergrunden, er BAT ifølge ovennævnte BREF-dokument. … Nævnet kan endvidere konstatere, at Orientering nr. 6/2008 fra Miljøstyrelsen anbefaler kontrollen foretaget en gang om året. Nævnet finder derfor ikke grundlag for at ændre vilkåret.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan tilsynsmyndigheden i en miljøgodkendelse kræve, at rapporter om tankinspektioner indsendes skriftligt, når virksomheden har et elektronisk registreringssystem?\",\"svar\":\"Ja. Kravene til egenkontrol og indberetning fastsættes individuelt efter myndighedens konkrete vurdering, herunder dens behov for et effektivt tilsyn. Inspektionsrapporter er et vigtigt instrument for tilsynet, og virksomhedens system kunne lave rapporter. Nævnet fandt ikke anledning til at tilsidesætte Miljøstyrelsens vurdering.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 33\"],\"praksisudsagn\":\"Krav til egenkontrol og indberetning fastsættes individuelt og beror på tilsynsmyndighedens konkrete vurdering, herunder behovet for et effektivt og smidigt tilsyn. Om dokumentation skal foreligge før et tilsynsbesøg eller forevises under besøget, beror på tilsynsmyndighedens konkrete vurdering. Nævnet fandt på foreliggende grundlag ikke anledning til at tilsidesætte myndighedens vurdering af behovet for skriftlig indsendelse af inspektionsrapporter.\",\"afgoerende_fakta\":[\"Forebyggende kontrol og vedligehold af tanke er BAT ifølge BREF-dokumentet\",\"Inspektionsrapporter dokumenterer tankanlæggets tilstand og at reparationer er udført\",\"Virksomhedens IDMS-system kan omdanne data til lettilgængelige rapporter\",\"Tillægsgodkendelsen angår kun blandeanlægget, ikke virksomhedens øvrige over 100 tanke\"],\"citat\":\"Kravene er individuelt fastsat og beror på en konkret vurdering fra tilsynsmyndighedens side, herunder myndighedens behov for at kunne tilrettelægge tilsynet så effektivt og smidigt som muligt. Hvorvidt dokumentation for overholdelse af vilkår skal foreligge forud for et fysisk besøg på virksomheden eller forevises under besøget, må bero på tilsynsmyndighedens konkrete vurdering i den enkelte sag.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan der stilles krav om, at inspektionsrapporter oplyser om inspektørernes kvalifikationer til at gennemføre inspektionen efter den valgte standard?\",\"svar\":\"Ja. Kravet er nødvendigt for at dokumentere, at vilkåret om inspektionernes udførelse (vilkår I3) er overholdt.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 33\"],\"praksisudsagn\":\"Nævnet fandt, at krav om oplysning om inspektørernes kvalifikationer i inspektionsrapporter er nødvendigt for at kunne dokumentere, at vilkår om inspektionernes udførelse efter en valgt standard er overholdt.\",\"afgoerende_fakta\":[\"Et andet vilkår (I3) stiller krav til inspektionens udførelse efter en valgt standard\"],\"citat\":\"Med hensyn til inspektørernes kvalifikationer finder nævnet, at kravet om oplysning om \\\"inspektørens/ernes kvalifikationer for at gennemføre inspektionen i henhold til den valgte standard\\\" er nødvendigt for at kunne dokumentere, at vilkår I3 er overholdt.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Prøver nævnet en miljøgodkendelse i sin helhed, når klagen kun angår bestemte vilkår?\",\"svar\":\"Nej. Nævnet begrænsede sin prøvelse til de spørgsmål, der var rejst i klagen.\",\"type\":\"proces\",\"bestemmelser\":[\"lov om Natur- og Miljøklagenævnet § 12a\"],\"praksisudsagn\":\"Nævnet kan begrænse sin prøvelse til de spørgsmål, der er rejst i klagen, når klagen kun angår bestemte vilkår.\",\"afgoerende_fakta\":[\"Virksomhedens klage angik alene vilkårene I2 og I4 om egenkontrol\"],\"citat\":\"Virksomhedens klage er alene rettet mod bestemmelserne om egenkontrol i vilkårene I2 og I4. Nævnet har begrænset sin prøvelse til de spørgsmål, der er rejst i klagen, jf. § 12a i lovbekendtgørelse nr. 736/2013 om lov om Natur- og Miljøklagenævnet.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Et olieraffinaderi i Fredericia påklagede vilkår om egenkontrol i en tillægsgodkendelse efter miljøbeskyttelsesloven § 33 til etablering af et anlæg til blanding af bioethanol i benzin med en 770 m3 tank. Klagen vedrørte vilkår om årlig kontrol af belægning i tankgård og befæstede arealer samt krav om fremsendelse af inspektionsrapporter, herunder oplysning om inspektørernes kvalifikationer. Nævnet fandt, at Miljøstyrelsens Orientering nr. 6/2008 var relevant for tankanlægget, og at vilkårene var begrundet i BAT ifølge BREF-dokumentet. Nævnet stadfæstede afgørelsen.",
+  "udfald": "Stadfæstelse",
+  "projekttype": "tankanlæg til blanding af bioethanol i benzin på olieraffinaderi",
+  "klagertyper": [
+   "ansoeger"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Kan Miljøstyrelsens Orientering nr. 6/2008 om forebyggelse af jord- og grundvandsforurening anvendes som grundlag for egenkontrolvilkår for en kemikalietank på et olieraffinaderi?",
+    "svar": "Ja. Orienteringen henvender sig ikke til en bestemt virksomhedstype, men bredt til bl.a. tankoplag af kemikalier og belægninger, uanset hvor anlæggene forekommer. En metaltank til oplag af bioethanol er et kemikalieoplag, og orienteringens anbefalinger er derfor relevante, selv om orienteringen ikke omfatter tanke til benzin og olie.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 33"
+    ],
+    "praksisudsagn": "Orientering nr. 6/2008 retter sig bredt mod tankanlæg i metal til oplag af kemikalier og belægninger til forebyggelse af forurening, uanset virksomhedstype. Nævnet anså orienteringen for relevant for en tank med bioethanol på et raffinaderi, selv om orienteringen ikke omfatter tanke til opbevaring af benzin og olie.",
+    "afgoerende_fakta": [
+     "Tanken anvendes til opbevaring af bioethanol, der består af 99-100 % ethanol",
+     "Tanken er et tankanlæg i metal til oplag af kemikalie",
+     "Virksomheden er et olieraffinaderi"
+    ],
+    "citat": "Natur- og Miljøklagenævnet skal hertil bemærke, at orienteringen ikke henvender sig til nogen specifik virksomhedstype, men retter sig bredt til bl.a. tankoplag af kemikalier og til belægninger til forebyggelse af forurening, uanset hvor disse anlæg forekommer.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan der i en miljøgodkendelse fastsættes vilkår om kontrol af belægningen i tankgård og befæstede arealer mindst én gang årligt med rapportering til tilsynsmyndigheden?",
+    "svar": "Ja. Tankgård og tæt befæstelse er BAT ifølge BREF-dokumentet, og kontrol og vedligehold er en forudsætning for belægningernes beskyttelsesfunktion. Orientering nr. 6/2008 anbefaler årlig kontrol. Der var derfor ikke grundlag for at ændre vilkåret.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 33"
+    ],
+    "praksisudsagn": "Nævnet lagde vægt på, at tankgård og tæt befæstelse er BAT ifølge det relevante BREF-dokument, at kontrol og vedligehold er en forudsætning for belægningernes beskyttelsesfunktion, og at Miljøstyrelsens Orientering nr. 6/2008 anbefaler årlig kontrol. Nævnet fandt herefter ikke grundlag for at ændre et vilkår om årlig kontrol.",
+    "afgoerende_fakta": [
+     "Vilkåret angår kun kontrol af belægningen for revner og skader, ikke inspektion af selve tankene",
+     "Vejrlig og sætninger kan reducere belægningernes effektivitet",
+     "Orientering nr. 6/2008 anbefaler kontrol én gang om året"
+    ],
+    "citat": "Etablering af tankgård og tæt befæstelse, der forhindrer forurening af undergrunden, er BAT ifølge ovennævnte BREF-dokument. … Nævnet kan endvidere konstatere, at Orientering nr. 6/2008 fra Miljøstyrelsen anbefaler kontrollen foretaget en gang om året. Nævnet finder derfor ikke grundlag for at ændre vilkåret.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan tilsynsmyndigheden i en miljøgodkendelse kræve, at rapporter om tankinspektioner indsendes skriftligt, når virksomheden har et elektronisk registreringssystem?",
+    "svar": "Ja. Kravene til egenkontrol og indberetning fastsættes individuelt efter myndighedens konkrete vurdering, herunder dens behov for et effektivt tilsyn. Inspektionsrapporter er et vigtigt instrument for tilsynet, og virksomhedens system kunne lave rapporter. Nævnet fandt ikke anledning til at tilsidesætte Miljøstyrelsens vurdering.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 33"
+    ],
+    "praksisudsagn": "Krav til egenkontrol og indberetning fastsættes individuelt og beror på tilsynsmyndighedens konkrete vurdering, herunder behovet for et effektivt og smidigt tilsyn. Om dokumentation skal foreligge før et tilsynsbesøg eller forevises under besøget, beror på tilsynsmyndighedens konkrete vurdering. Nævnet fandt på foreliggende grundlag ikke anledning til at tilsidesætte myndighedens vurdering af behovet for skriftlig indsendelse af inspektionsrapporter.",
+    "afgoerende_fakta": [
+     "Forebyggende kontrol og vedligehold af tanke er BAT ifølge BREF-dokumentet",
+     "Inspektionsrapporter dokumenterer tankanlæggets tilstand og at reparationer er udført",
+     "Virksomhedens IDMS-system kan omdanne data til lettilgængelige rapporter",
+     "Tillægsgodkendelsen angår kun blandeanlægget, ikke virksomhedens øvrige over 100 tanke"
+    ],
+    "citat": "Kravene er individuelt fastsat og beror på en konkret vurdering fra tilsynsmyndighedens side, herunder myndighedens behov for at kunne tilrettelægge tilsynet så effektivt og smidigt som muligt. Hvorvidt dokumentation for overholdelse af vilkår skal foreligge forud for et fysisk besøg på virksomheden eller forevises under besøget, må bero på tilsynsmyndighedens konkrete vurdering i den enkelte sag.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan der stilles krav om, at inspektionsrapporter oplyser om inspektørernes kvalifikationer til at gennemføre inspektionen efter den valgte standard?",
+    "svar": "Ja. Kravet er nødvendigt for at dokumentere, at vilkåret om inspektionernes udførelse (vilkår I3) er overholdt.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 33"
+    ],
+    "praksisudsagn": "Nævnet fandt, at krav om oplysning om inspektørernes kvalifikationer i inspektionsrapporter er nødvendigt for at kunne dokumentere, at vilkår om inspektionernes udførelse efter en valgt standard er overholdt.",
+    "afgoerende_fakta": [
+     "Et andet vilkår (I3) stiller krav til inspektionens udførelse efter en valgt standard"
+    ],
+    "citat": "Med hensyn til inspektørernes kvalifikationer finder nævnet, at kravet om oplysning om \"inspektørens/ernes kvalifikationer for at gennemføre inspektionen i henhold til den valgte standard\" er nødvendigt for at kunne dokumentere, at vilkår I3 er overholdt.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Prøver nævnet en miljøgodkendelse i sin helhed, når klagen kun angår bestemte vilkår?",
+    "svar": "Nej. Nævnet begrænsede sin prøvelse til de spørgsmål, der var rejst i klagen.",
+    "type": "proces",
+    "bestemmelser": [
+     "lov om Natur- og Miljøklagenævnet § 12a"
+    ],
+    "praksisudsagn": "Nævnet kan begrænse sin prøvelse til de spørgsmål, der er rejst i klagen, når klagen kun angår bestemte vilkår.",
+    "afgoerende_fakta": [
+     "Virksomhedens klage angik alene vilkårene I2 og I4 om egenkontrol"
+    ],
+    "citat": "Virksomhedens klage er alene rettet mod bestemmelserne om egenkontrol i vilkårene I2 og I4. Nævnet har begrænset sin prøvelse til de spørgsmål, der er rejst i klagen, jf. § 12a i lovbekendtgørelse nr. 736/2013 om lov om Natur- og Miljøklagenævnet.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "med_udeladelser",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "lov om Natur- og Miljøklagenævnet § 12a",
+     "retsakt_key": "nmkn-loven",
+     "paragraf": "12 a",
+     "key": "nmkn-loven § 12 a",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

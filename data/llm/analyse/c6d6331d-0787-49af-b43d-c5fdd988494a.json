@@ -1,0 +1,264 @@
+{
+ "id": "c6d6331d-0787-49af-b43d-c5fdd988494a",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 6570,
+  "output_tokens": 4143,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00218"
+  ],
+  "dato": "2013-09-02",
+  "titel": "Afgørelse i sag om [virksomhed1], [adresse1], 7500 Holstebro - revurdering",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/c6d6331d-0787-49af-b43d-c5fdd988494a",
+  "udfald": [
+   "Stadfæstelse med ændring"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "industri/virksomhed (listevirksomhed)"
+  ]
+ },
+ "kilde_tegn": 13076,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:19:15",
+ "svar_tekst": "{\"resume\":\"Sagen angår Miljøcenter Århus' revurdering af miljøgodkendelsen for en varmforzinkningsvirksomhed i Holstebro, påklaget af virksomheden med ønske om lempelse af kravene. Nævnet fandt, at revurderingen for forbehandling og forzinkning skulle ske ud fra BREF-dokumentet og for sandblæsning og maling ud fra standardvilkårene i godkendelsesbekendtgørelsen, og at de fastsatte krav i det væsentlige svarede til BAT. Nævnet fandt dog, at de skærpede emissionskrav i vilkår C5 ikke kunne fastsættes, uden at det forinden var vurderet, hvilke løsninger der var teknisk og økonomisk mulige. Vilkåret blev derfor ændret til et krav om en teknisk-økonomisk redegørelse og handlingsplan, hvorefter Miljøstyrelsen skal fastsætte de endelige krav. Desuden udgik visse stofspecifikke krav, der blev tilføjet krav til støv fra malerkabiner, og virksomheden blev pålagt at redegøre for stoffer omfattet af VOC-bekendtgørelsens kapitel 6.\",\"udfald\":\"Stadfæstelse med ændringer\",\"projekttype\":\"varmforzinkningsvirksomhed (listevirksomhed) – revurdering af miljøgodkendelse\",\"klagertyper\":[\"ansoeger\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Hvilket grundlag skal anvendes ved vurdering af BAT ved revurdering af miljøgodkendelsen for en IPPC-virksomhed, og hvilken rolle har Luftvejledningen?\",\"svar\":\"For aktiviteter omfattet af BREF-dokumentet skal revurderingen ske med udgangspunkt i emissionsniveauerne i BREF-dokumentet. Luftvejledningen finder kun anvendelse for afkasthøjder og egenkontrol. For aktiviteter, der ikke er omfattet af BREF-dokumentet (sandblæsning og maling), lægges standardvilkårene i godkendelsesbekendtgørelsen til grund som udtryk for BAT.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 41\",\"miljøbeskyttelsesloven § 41 b\",\"bekendtgørelse nr. 486 (godkendelsesbekendtgørelsen) bilag 5, afsnit 1\"],\"praksisudsagn\":\"For virksomheder omfattet af IPPC/IE-direktivet skal BAT ved revurdering vurderes ud fra det relevante BREF-dokument, og Luftvejledningen anvendes kun for afkasthøjder og egenkontrol. For aktiviteter, som BREF-dokumentet ikke dækker, er standardvilkårene i godkendelsesbekendtgørelsen efter nævnets opfattelse udtryk for BAT og skal lægges til grund.\",\"afgoerende_fakta\":[\"Virksomheden er en varmforzinkningsvirksomhed omfattet af IPPC-direktivet og BREF-dokumentet for Ferrous Metals Processing Industry fra 2001\",\"Efterbehandlingen (sandblæsning og maling) er ikke omfattet af BREF-dokumentet\"],\"citat\":\"For virksomhedstyper omfattet af EU direktivet finder Luftvejledningen derfor kun anvendelse for så vidt angår afkasthøjder og egenkontrol, jf. afsnit 1.3 og 2.1 i Luftvejledningen. Revurdering af den del af miljøgodkendelsen, der omhandler forbehandling og forzinkning af emnerne skal således ske med udgangspunkt i emissionsniveauerne anført i ovennævnte BREF-dokument.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan en emissionsgrænseværdi for støv fra et sandblæsningsanlæg, der svarer til standardvilkåret i godkendelsesbekendtgørelsen, fastholdes over for virksomhedens ønske om lempelse?\",\"svar\":\"Ja. Grænseværdien på 5 mg/Nm3 svarer til BAT-niveauet i standardvilkår 11 og blev fastholdt.\",\"type\":\"skoen\",\"bestemmelser\":[\"bekendtgørelse nr. 486 (godkendelsesbekendtgørelsen) bilag 5, afsnit 1.4.3, standardvilkår 11\"],\"praksisudsagn\":\"En emissionsgrænseværdi, der afspejler BAT-niveauet i et standardvilkår i godkendelsesbekendtgørelsen, blev fastholdt ved revurdering trods virksomhedens klage.\",\"afgoerende_fakta\":[\"Grænseværdien for støv fra sandblæsningsmaskinen var 5 mg/Nm3, svarende til standardvilkår 11\"],\"citat\":\"Den påklagede emissionsgrænseværdi for støv i afkast fra sandblæsningsmaskinen (afkast 7) på 5 mg/Nm3, jf. vilkår C5, afspejler BAT-niveauet udmeldt ved standardvilkår 11 i bekendtgørelse 486 bilag 5, afsnit 1.4.3, og skal derfor fastholdes.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan der ved revurdering fastsættes væsentligt skærpede emissionskrav svarende til BAT, uden at det forinden er vurderet, hvilke løsninger der er teknisk og økonomisk mulige for virksomheden?\",\"svar\":\"Nej. Virksomheden bør have realistiske frister, og fristerne samt ændringernes omfang, omkostninger og udfald bør være kendt, før kravene meddeles. Nævnet ændrede derfor vilkåret til et krav om en teknisk-økonomisk redegørelse og handlingsplan. På baggrund heraf skal førsteinstansen fastsætte de endelige krav og frister.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 41\",\"miljøbeskyttelsesloven § 41 b\",\"Luftvejledningen afsnit 1.4.1\"],\"praksisudsagn\":\"Ved revurdering skal det tilstræbes, at driften på sigt bygger på BAT. Virksomheden bør dog have realistiske frister til de nødvendige investeringer, og fristerne samt ændringernes omfang, omkostninger og udfald bør være kendt, før kravene meddeles. Er det ikke vurderet og drøftet med virksomheden, hvilke løsninger der er teknisk og økonomisk mulige og samtidig BAT, må de endelige krav fastsættes på grundlag af en teknisk-økonomisk redegørelse.\",\"afgoerende_fakta\":[\"Vilkår C5 indebar en væsentlig skærpelse af en række emissionsvilkår i forhold til de hidtil gældende\",\"Det var ikke vurderet og drøftet med virksomheden, hvilke løsninger der var teknisk og økonomisk mulige, eller om kravene kunne overholdes\"],\"citat\":\"Disse frister bør efter nævnets opfattelse være kendte for såvel virksomheden som for offentligheden, og ændringernes omfang, omkostninger og udfald bør ligeledes være kendt forud for meddelelse af kravene. Det er forud for meddelelse af det påklagede vilkår ikke vurderet og drøftet med virksomheden, hvilke konkrete løsninger, der er teknisk og økonomisk mulige for denne og samtidigt er BAT, eller hvorvidt de stillede krav overhovedet vil kunne overholdes af virksomheden.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Bør der fastsættes særskilte stofspecifikke emissionskrav for stoffer, hvis emission allerede er fuldt dækket af et krav til total støv eller af andre vilkår?\",\"svar\":\"Nej. Kravene til zink, zinkforbindelser og ammoniumklorid udgik, fordi de var fuldt dækket af kravet til total støv. VOC og organiske stoffer i Klasse I udgik af C5, fordi de allerede er reguleret i vilkår C3.\",\"type\":\"skoen\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet fandt ikke belæg for at fastholde stofspecifikke krav, når emissionen af stofferne i fuldt omfang er dækket af et emissionskrav for total støv. Krav, der allerede gælder efter et andet vilkår, bør udgå af et vilkår om fremtidig nedbringelse.\",\"afgoerende_fakta\":[\"Stofspecifikke krav på 5 mg/Nm3 for zink, zinkforbindelser og ammoniumklorid svarede til kravet på 5 mg/Nm3 for total støv\",\"Ammoniumklorid sublimerer i zinkgryden og udledes hovedsageligt som ammoniak og saltsyre, som allerede er reguleret\",\"VOC og Klasse I-stoffer var allerede reguleret i vilkår C3\"],\"citat\":\"Nævnet finder imidlertid ikke belæg for at fastholde de stofspecifikke krav for zink, zinkforbindelser samt ammoniumklorid i afkastet fra forzinkningsanlægget på 5 mg/Nm3 i vilkår C5, da disse stofemissioner i fuldt omfang er dækket af emissionskravet på 5 mg/Nm3 for total støv.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan klagenævnet supplere en revurdering med krav, når afgørelsen ikke svarer til standardvilkårene, eller når grundlaget for strengere VOC-krav ikke er oplyst?\",\"svar\":\"Ja. Nævnet supplerede vilkår C5 med krav til total støv, zinkstøv og epoxystøv fra malerkabinerne i overensstemmelse med standardvilkårene. Det tilføjede også et krav om en opgørelse over eventuelle stoffer omfattet af VOC-bekendtgørelsens kapitel 6.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"VOC-bekendtgørelsen kapitel 6\",\"VOC-bekendtgørelsen § 33\",\"bekendtgørelse nr. 486 (godkendelsesbekendtgørelsen) bilag 5, afsnit 1\"],\"praksisudsagn\":\"Når en revurdering afviger fra standardvilkårene, eller når der mangler oplysninger om stoffer, der kan udløse strengere krav efter VOC-bekendtgørelsens kapitel 6, kan nævnet supplere afgørelsen med de manglende emissionsparametre og med et krav om oplysning fra virksomheden. Verserende sager færdiggøres efter den nye VOC-bekendtgørelse.\",\"afgoerende_fakta\":[\"Afgørelsen fulgte ikke standardvilkårene for støv fra maleanlæggene\",\"Der forelå ingen oplysninger om eventuel forekomst af stoffer omfattet af VOC-bekendtgørelsens kapitel 6\"],\"citat\":\"Der foreligger på nuværende tidspunkt ikke oplysninger om, hvorvidt der kan forekomme stoffer på virksomheden, som er omfattede af reglerne i VOC-bekendtgørelsens kapitel 611, og som derfor burde være stillet strengere krav til, end det, der er lagt op til i revurderingen.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Sagen angår Miljøcenter Århus' revurdering af miljøgodkendelsen for en varmforzinkningsvirksomhed i Holstebro, påklaget af virksomheden med ønske om lempelse af kravene. Nævnet fandt, at revurderingen for forbehandling og forzinkning skulle ske ud fra BREF-dokumentet og for sandblæsning og maling ud fra standardvilkårene i godkendelsesbekendtgørelsen, og at de fastsatte krav i det væsentlige svarede til BAT. Nævnet fandt dog, at de skærpede emissionskrav i vilkår C5 ikke kunne fastsættes, uden at det forinden var vurderet, hvilke løsninger der var teknisk og økonomisk mulige. Vilkåret blev derfor ændret til et krav om en teknisk-økonomisk redegørelse og handlingsplan, hvorefter Miljøstyrelsen skal fastsætte de endelige krav. Desuden udgik visse stofspecifikke krav, der blev tilføjet krav til støv fra malerkabiner, og virksomheden blev pålagt at redegøre for stoffer omfattet af VOC-bekendtgørelsens kapitel 6.",
+  "udfald": "Stadfæstelse med ændringer",
+  "projekttype": "varmforzinkningsvirksomhed (listevirksomhed) – revurdering af miljøgodkendelse",
+  "klagertyper": [
+   "ansoeger"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Hvilket grundlag skal anvendes ved vurdering af BAT ved revurdering af miljøgodkendelsen for en IPPC-virksomhed, og hvilken rolle har Luftvejledningen?",
+    "svar": "For aktiviteter omfattet af BREF-dokumentet skal revurderingen ske med udgangspunkt i emissionsniveauerne i BREF-dokumentet. Luftvejledningen finder kun anvendelse for afkasthøjder og egenkontrol. For aktiviteter, der ikke er omfattet af BREF-dokumentet (sandblæsning og maling), lægges standardvilkårene i godkendelsesbekendtgørelsen til grund som udtryk for BAT.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 41",
+     "miljøbeskyttelsesloven § 41 b",
+     "bekendtgørelse nr. 486 (godkendelsesbekendtgørelsen) bilag 5, afsnit 1"
+    ],
+    "praksisudsagn": "For virksomheder omfattet af IPPC/IE-direktivet skal BAT ved revurdering vurderes ud fra det relevante BREF-dokument, og Luftvejledningen anvendes kun for afkasthøjder og egenkontrol. For aktiviteter, som BREF-dokumentet ikke dækker, er standardvilkårene i godkendelsesbekendtgørelsen efter nævnets opfattelse udtryk for BAT og skal lægges til grund.",
+    "afgoerende_fakta": [
+     "Virksomheden er en varmforzinkningsvirksomhed omfattet af IPPC-direktivet og BREF-dokumentet for Ferrous Metals Processing Industry fra 2001",
+     "Efterbehandlingen (sandblæsning og maling) er ikke omfattet af BREF-dokumentet"
+    ],
+    "citat": "For virksomhedstyper omfattet af EU direktivet finder Luftvejledningen derfor kun anvendelse for så vidt angår afkasthøjder og egenkontrol, jf. afsnit 1.3 og 2.1 i Luftvejledningen. Revurdering af den del af miljøgodkendelsen, der omhandler forbehandling og forzinkning af emnerne skal således ske med udgangspunkt i emissionsniveauerne anført i ovennævnte BREF-dokument.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan en emissionsgrænseværdi for støv fra et sandblæsningsanlæg, der svarer til standardvilkåret i godkendelsesbekendtgørelsen, fastholdes over for virksomhedens ønske om lempelse?",
+    "svar": "Ja. Grænseværdien på 5 mg/Nm3 svarer til BAT-niveauet i standardvilkår 11 og blev fastholdt.",
+    "type": "skoen",
+    "bestemmelser": [
+     "bekendtgørelse nr. 486 (godkendelsesbekendtgørelsen) bilag 5, afsnit 1.4.3, standardvilkår 11"
+    ],
+    "praksisudsagn": "En emissionsgrænseværdi, der afspejler BAT-niveauet i et standardvilkår i godkendelsesbekendtgørelsen, blev fastholdt ved revurdering trods virksomhedens klage.",
+    "afgoerende_fakta": [
+     "Grænseværdien for støv fra sandblæsningsmaskinen var 5 mg/Nm3, svarende til standardvilkår 11"
+    ],
+    "citat": "Den påklagede emissionsgrænseværdi for støv i afkast fra sandblæsningsmaskinen (afkast 7) på 5 mg/Nm3, jf. vilkår C5, afspejler BAT-niveauet udmeldt ved standardvilkår 11 i bekendtgørelse 486 bilag 5, afsnit 1.4.3, og skal derfor fastholdes.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan der ved revurdering fastsættes væsentligt skærpede emissionskrav svarende til BAT, uden at det forinden er vurderet, hvilke løsninger der er teknisk og økonomisk mulige for virksomheden?",
+    "svar": "Nej. Virksomheden bør have realistiske frister, og fristerne samt ændringernes omfang, omkostninger og udfald bør være kendt, før kravene meddeles. Nævnet ændrede derfor vilkåret til et krav om en teknisk-økonomisk redegørelse og handlingsplan. På baggrund heraf skal førsteinstansen fastsætte de endelige krav og frister.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 41",
+     "miljøbeskyttelsesloven § 41 b",
+     "Luftvejledningen afsnit 1.4.1"
+    ],
+    "praksisudsagn": "Ved revurdering skal det tilstræbes, at driften på sigt bygger på BAT. Virksomheden bør dog have realistiske frister til de nødvendige investeringer, og fristerne samt ændringernes omfang, omkostninger og udfald bør være kendt, før kravene meddeles. Er det ikke vurderet og drøftet med virksomheden, hvilke løsninger der er teknisk og økonomisk mulige og samtidig BAT, må de endelige krav fastsættes på grundlag af en teknisk-økonomisk redegørelse.",
+    "afgoerende_fakta": [
+     "Vilkår C5 indebar en væsentlig skærpelse af en række emissionsvilkår i forhold til de hidtil gældende",
+     "Det var ikke vurderet og drøftet med virksomheden, hvilke løsninger der var teknisk og økonomisk mulige, eller om kravene kunne overholdes"
+    ],
+    "citat": "Disse frister bør efter nævnets opfattelse være kendte for såvel virksomheden som for offentligheden, og ændringernes omfang, omkostninger og udfald bør ligeledes være kendt forud for meddelelse af kravene. Det er forud for meddelelse af det påklagede vilkår ikke vurderet og drøftet med virksomheden, hvilke konkrete løsninger, der er teknisk og økonomisk mulige for denne og samtidigt er BAT, eller hvorvidt de stillede krav overhovedet vil kunne overholdes af virksomheden.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Bør der fastsættes særskilte stofspecifikke emissionskrav for stoffer, hvis emission allerede er fuldt dækket af et krav til total støv eller af andre vilkår?",
+    "svar": "Nej. Kravene til zink, zinkforbindelser og ammoniumklorid udgik, fordi de var fuldt dækket af kravet til total støv. VOC og organiske stoffer i Klasse I udgik af C5, fordi de allerede er reguleret i vilkår C3.",
+    "type": "skoen",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet fandt ikke belæg for at fastholde stofspecifikke krav, når emissionen af stofferne i fuldt omfang er dækket af et emissionskrav for total støv. Krav, der allerede gælder efter et andet vilkår, bør udgå af et vilkår om fremtidig nedbringelse.",
+    "afgoerende_fakta": [
+     "Stofspecifikke krav på 5 mg/Nm3 for zink, zinkforbindelser og ammoniumklorid svarede til kravet på 5 mg/Nm3 for total støv",
+     "Ammoniumklorid sublimerer i zinkgryden og udledes hovedsageligt som ammoniak og saltsyre, som allerede er reguleret",
+     "VOC og Klasse I-stoffer var allerede reguleret i vilkår C3"
+    ],
+    "citat": "Nævnet finder imidlertid ikke belæg for at fastholde de stofspecifikke krav for zink, zinkforbindelser samt ammoniumklorid i afkastet fra forzinkningsanlægget på 5 mg/Nm3 i vilkår C5, da disse stofemissioner i fuldt omfang er dækket af emissionskravet på 5 mg/Nm3 for total støv.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan klagenævnet supplere en revurdering med krav, når afgørelsen ikke svarer til standardvilkårene, eller når grundlaget for strengere VOC-krav ikke er oplyst?",
+    "svar": "Ja. Nævnet supplerede vilkår C5 med krav til total støv, zinkstøv og epoxystøv fra malerkabinerne i overensstemmelse med standardvilkårene. Det tilføjede også et krav om en opgørelse over eventuelle stoffer omfattet af VOC-bekendtgørelsens kapitel 6.",
+    "type": "bevis_oplysning",
+    "bestemmelser": [
+     "VOC-bekendtgørelsen kapitel 6",
+     "VOC-bekendtgørelsen § 33",
+     "bekendtgørelse nr. 486 (godkendelsesbekendtgørelsen) bilag 5, afsnit 1"
+    ],
+    "praksisudsagn": "Når en revurdering afviger fra standardvilkårene, eller når der mangler oplysninger om stoffer, der kan udløse strengere krav efter VOC-bekendtgørelsens kapitel 6, kan nævnet supplere afgørelsen med de manglende emissionsparametre og med et krav om oplysning fra virksomheden. Verserende sager færdiggøres efter den nye VOC-bekendtgørelse.",
+    "afgoerende_fakta": [
+     "Afgørelsen fulgte ikke standardvilkårene for støv fra maleanlæggene",
+     "Der forelå ingen oplysninger om eventuel forekomst af stoffer omfattet af VOC-bekendtgørelsens kapitel 6"
+    ],
+    "citat": "Der foreligger på nuværende tidspunkt ikke oplysninger om, hvorvidt der kan forekomme stoffer på virksomheden, som er omfattede af reglerne i VOC-bekendtgørelsens kapitel 611, og som derfor burde være stillet strengere krav til, end det, der er lagt op til i revurderingen.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 41",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "41",
+     "key": "miljøbeskyttelsesloven § 41",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 41 b",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "41 b",
+     "key": "miljøbeskyttelsesloven § 41 b",
+     "i_graf": true
+    },
+    {
+     "raw": "bekendtgørelse nr. 486 (godkendelsesbekendtgørelsen) bilag 5, afsnit 1",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "bekendtgørelse nr. 486 (godkendelsesbekendtgørelsen) bilag 5, afsnit 1.4.3, standardvilkår 11",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 41",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "41",
+     "key": "miljøbeskyttelsesloven § 41",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 41 b",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "41 b",
+     "key": "miljøbeskyttelsesloven § 41 b",
+     "i_graf": true
+    },
+    {
+     "raw": "Luftvejledningen afsnit 1.4.1",
+     "retsakt_key": "luftvejledningen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "VOC-bekendtgørelsen kapitel 6",
+     "retsakt_key": "voc-bekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "VOC-bekendtgørelsen § 33",
+     "retsakt_key": "voc-bekendtgørelsen",
+     "paragraf": "33",
+     "key": "voc-bekendtgørelsen § 33",
+     "i_graf": true
+    },
+    {
+     "raw": "bekendtgørelse nr. 486 (godkendelsesbekendtgørelsen) bilag 5, afsnit 1",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

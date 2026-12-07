@@ -1,0 +1,165 @@
+{
+ "id": "ea5c594d-3fca-450a-9b3c-f91328550521",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 3267,
+  "output_tokens": 2149,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00593"
+  ],
+  "dato": "2014-05-01",
+  "titel": "Afgørelse i sag om klassificering af [virksomhed1], [adresse1], 7700 Thisted",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/ea5c594d-3fca-450a-9b3c-f91328550521",
+  "udfald": [
+   "Stadfæstelse"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "havn/kyst",
+   "industri/virksomhed (listevirksomhed)"
+  ]
+ },
+ "kilde_tegn": 6389,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:19:40",
+ "svar_tekst": "{\"resume\":\"Sagen angik Miljøstyrelsens klassificering af en deponeringsenhed ved et deponeringsanlæg som ikke-kystnær efter deponeringsbekendtgørelsens definition af kystnærhed. Nævnet lagde til grund, at grundvandet strømmer entydigt mod havet, men fandt, at det ikke var godtgjort, at grundvandsstrømningen er ubrudt, da det ikke kunne afvises, at grundvand fra anlægget strømmer til ferske vandløb mellem anlægget og kysten. Nævnet afviste, at samfundsmæssige hensyn eller en risikovurdering af forureningens omfang kunne indgå i klassificeringen. Miljøstyrelsens afgørelse blev stadfæstet.\",\"udfald\":\"Stadfæstelse\",\"projekttype\":\"deponeringsanlæg for affald\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Er der tale om en 'ubrudt grundvandsstrømning' i deponeringsbekendtgørelsens kystnærhedsdefinition, hvis det ikke kan afvises, at grundvand fra deponeringsanlægget strømmer til ferske vandløb, før det når et marint vandområde?\",\"svar\":\"Nej. Grundvand, der kan blive forurenet af anlægget, må ikke kunne strømme til et ferskt overfladevandsområde, før et marint vandområde nås, uanset om det er primære eller sekundære magasiner. Da det ikke var godtgjort, at grundvandet ikke kan strømme til vandløbene, kunne ubrudt strømning ikke lægges til grund.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"deponeringsbekendtgørelsen § 3, nr. 25\",\"deponeringsbekendtgørelsen (2009) § 6\"],\"praksisudsagn\":\"Nævnet tilsluttede sig Miljøstyrelsens fortolkning, hvorefter grundvand, som kan blive berørt af forurening fra deponeringsanlægget, ikke må kunne strømme til et ferskt overfladevandsområde, inden et marint vandområde nås, og der skelnes ikke mellem primære og sekundære magasiner, da ferske vandområder er mere sårbare end marine. Når det ikke er godtgjort, at forurenet grundvand ikke kan strømme til nærliggende vandløb, kan ubrudt grundvandsstrømning ikke lægges til grund.\",\"afgoerende_fakta\":[\"To vandløb (grøfter), der er overfladevand, ligger mellem deponeringsanlægget og kysten\",\"Overfladevand og terrænnært grundvand forventes at strømme med terrængradienten mod et af vandløbene, som udleder til en fjord\",\"Det var ikke muligt at afgøre, om der er hydraulisk kontakt mellem det primære magasin og drænkanalerne\"],\"citat\":\"Der skelnes ikke imellem primære eller sekundære grundvandsmagasiner. Nævnet kan tilslutte sig denne tolkning, som i øvrigt beror på, at ferske vandområder er mere sårbare for en sådan forurening end marine.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan samfundsmæssige hensyn som adgang til kystnære deponeringsarealer, kommunale udgifter og CO2 fra affaldstransport indgå i klassificeringen af et deponeringsanlæg som kystnært eller ikke-kystnært?\",\"svar\":\"Nej. Klassificeringsbestemmelsen giver ikke mulighed for en vurdering af denne karakter.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"deponeringsbekendtgørelsen § 3, nr. 25\"],\"praksisudsagn\":\"Klassificeringen som kystnær eller ikke-kystnær sker ud fra bekendtgørelsens bestemmelse, som efter nævnets opfattelse ikke giver mulighed for at inddrage samfundsmæssige hensyn som adgang til deponeringsarealer, udgifter og CO2-udledning fra transport.\",\"afgoerende_fakta\":[\"Klager påberåbte sig begrænset adgang til kystnære deponeringsarealer, kommunale udgifter og CO2 fra transport\"],\"citat\":\"Sagen vedrører alene spørgsmålet om, hvorvidt den aktuelle deponeringsenhed skal klassificeres som kystnær eller ikke-kystnær ud fra en bestemmelse i en gældende bekendtgørelse. Denne bestemmelse giver efter nævnets opfattelse ikke mulighed for en vurdering af denne karakter.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan klassificeringen af et deponeringsanlæg som kystnært eller ikke-kystnært bero på en risikovurdering af det mulige omfang og konsekvenserne af forurening fra anlægget?\",\"svar\":\"Nej. Det er uden betydning, at der ikke er konstateret forurening, at risikoen er ringe, eller at vandløbene har lempet målsætning.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"deponeringsbekendtgørelsen § 3, nr. 25\"],\"praksisudsagn\":\"Nævnet fandt ikke, at afgørelsen om kystnær eller ikke-kystnær klassificering kan bero på en risikovurdering af det mulige omfang og konsekvenserne af forurening fra depotet.\",\"afgoerende_fakta\":[\"Der var ikke konstateret forurening af grund- eller overfladevand fra depotet\",\"Klager anførte meget ringe risiko for forurening og at vandløbene havde lempet målsætning\"],\"citat\":\"Nævnet finder ikke, at afgørelsen om kystnær eller ikke-kystnær kan bero på en risikovurdering for det mulige omfang og konsekvenser af forurening fra depotet.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Sagen angik Miljøstyrelsens klassificering af en deponeringsenhed ved et deponeringsanlæg som ikke-kystnær efter deponeringsbekendtgørelsens definition af kystnærhed. Nævnet lagde til grund, at grundvandet strømmer entydigt mod havet, men fandt, at det ikke var godtgjort, at grundvandsstrømningen er ubrudt, da det ikke kunne afvises, at grundvand fra anlægget strømmer til ferske vandløb mellem anlægget og kysten. Nævnet afviste, at samfundsmæssige hensyn eller en risikovurdering af forureningens omfang kunne indgå i klassificeringen. Miljøstyrelsens afgørelse blev stadfæstet.",
+  "udfald": "Stadfæstelse",
+  "projekttype": "deponeringsanlæg for affald",
+  "klagertyper": [
+   "ukendt"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Er der tale om en 'ubrudt grundvandsstrømning' i deponeringsbekendtgørelsens kystnærhedsdefinition, hvis det ikke kan afvises, at grundvand fra deponeringsanlægget strømmer til ferske vandløb, før det når et marint vandområde?",
+    "svar": "Nej. Grundvand, der kan blive forurenet af anlægget, må ikke kunne strømme til et ferskt overfladevandsområde, før et marint vandområde nås, uanset om det er primære eller sekundære magasiner. Da det ikke var godtgjort, at grundvandet ikke kan strømme til vandløbene, kunne ubrudt strømning ikke lægges til grund.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "deponeringsbekendtgørelsen § 3, nr. 25",
+     "deponeringsbekendtgørelsen (2009) § 6"
+    ],
+    "praksisudsagn": "Nævnet tilsluttede sig Miljøstyrelsens fortolkning, hvorefter grundvand, som kan blive berørt af forurening fra deponeringsanlægget, ikke må kunne strømme til et ferskt overfladevandsområde, inden et marint vandområde nås, og der skelnes ikke mellem primære og sekundære magasiner, da ferske vandområder er mere sårbare end marine. Når det ikke er godtgjort, at forurenet grundvand ikke kan strømme til nærliggende vandløb, kan ubrudt grundvandsstrømning ikke lægges til grund.",
+    "afgoerende_fakta": [
+     "To vandløb (grøfter), der er overfladevand, ligger mellem deponeringsanlægget og kysten",
+     "Overfladevand og terrænnært grundvand forventes at strømme med terrængradienten mod et af vandløbene, som udleder til en fjord",
+     "Det var ikke muligt at afgøre, om der er hydraulisk kontakt mellem det primære magasin og drænkanalerne"
+    ],
+    "citat": "Der skelnes ikke imellem primære eller sekundære grundvandsmagasiner. Nævnet kan tilslutte sig denne tolkning, som i øvrigt beror på, at ferske vandområder er mere sårbare for en sådan forurening end marine.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan samfundsmæssige hensyn som adgang til kystnære deponeringsarealer, kommunale udgifter og CO2 fra affaldstransport indgå i klassificeringen af et deponeringsanlæg som kystnært eller ikke-kystnært?",
+    "svar": "Nej. Klassificeringsbestemmelsen giver ikke mulighed for en vurdering af denne karakter.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "deponeringsbekendtgørelsen § 3, nr. 25"
+    ],
+    "praksisudsagn": "Klassificeringen som kystnær eller ikke-kystnær sker ud fra bekendtgørelsens bestemmelse, som efter nævnets opfattelse ikke giver mulighed for at inddrage samfundsmæssige hensyn som adgang til deponeringsarealer, udgifter og CO2-udledning fra transport.",
+    "afgoerende_fakta": [
+     "Klager påberåbte sig begrænset adgang til kystnære deponeringsarealer, kommunale udgifter og CO2 fra transport"
+    ],
+    "citat": "Sagen vedrører alene spørgsmålet om, hvorvidt den aktuelle deponeringsenhed skal klassificeres som kystnær eller ikke-kystnær ud fra en bestemmelse i en gældende bekendtgørelse. Denne bestemmelse giver efter nævnets opfattelse ikke mulighed for en vurdering af denne karakter.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan klassificeringen af et deponeringsanlæg som kystnært eller ikke-kystnært bero på en risikovurdering af det mulige omfang og konsekvenserne af forurening fra anlægget?",
+    "svar": "Nej. Det er uden betydning, at der ikke er konstateret forurening, at risikoen er ringe, eller at vandløbene har lempet målsætning.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "deponeringsbekendtgørelsen § 3, nr. 25"
+    ],
+    "praksisudsagn": "Nævnet fandt ikke, at afgørelsen om kystnær eller ikke-kystnær klassificering kan bero på en risikovurdering af det mulige omfang og konsekvenserne af forurening fra depotet.",
+    "afgoerende_fakta": [
+     "Der var ikke konstateret forurening af grund- eller overfladevand fra depotet",
+     "Klager anførte meget ringe risiko for forurening og at vandløbene havde lempet målsætning"
+    ],
+    "citat": "Nævnet finder ikke, at afgørelsen om kystnær eller ikke-kystnær kan bero på en risikovurdering for det mulige omfang og konsekvenser af forurening fra depotet.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "deponeringsbekendtgørelsen § 3, nr. 25",
+     "retsakt_key": "deponeringsbekendtgørelsen",
+     "paragraf": "3",
+     "key": "deponeringsbekendtgørelsen § 3",
+     "i_graf": true
+    },
+    {
+     "raw": "deponeringsbekendtgørelsen (2009) § 6",
+     "retsakt_key": "deponeringsbekendtgørelsen",
+     "paragraf": "6",
+     "key": "deponeringsbekendtgørelsen § 6",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "deponeringsbekendtgørelsen § 3, nr. 25",
+     "retsakt_key": "deponeringsbekendtgørelsen",
+     "paragraf": "3",
+     "key": "deponeringsbekendtgørelsen § 3",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "deponeringsbekendtgørelsen § 3, nr. 25",
+     "retsakt_key": "deponeringsbekendtgørelsen",
+     "paragraf": "3",
+     "key": "deponeringsbekendtgørelsen § 3",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

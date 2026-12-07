@@ -1,0 +1,309 @@
+{
+ "id": "d2ae71e4-1b48-45de-b93a-30acddebde01",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 8006,
+  "output_tokens": 5381,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00558"
+  ],
+  "dato": "2013-01-10",
+  "titel": "Afgørelse i sag om genoptaget sag om påbud om ny tilslutningstilladelse til vaskehal, [virksomhed1] [adresse1], 2650 Hvidovre",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/d2ae71e4-1b48-45de-b93a-30acddebde01",
+  "udfald": [
+   "Stadfæstelse med ændring"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "tilladelse",
+   "spildevand/udledning",
+   "industri/virksomhed (listevirksomhed)",
+   "påbud"
+  ]
+ },
+ "kilde_tegn": 16298,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:19:13",
+ "svar_tekst": "{\"resume\":\"Sagen angår en genoptaget klage fra en servicestationsvirksomhed over en kommunes påbud om ny tilslutningstilladelse for spildevand fra en bilvaskehal med renseanlæg. Miljøstyrelsen havde stadfæstet påbuddet med ændringer. Natur- og Miljøklagenævnet tog stilling til virksomhedens klagepunkter om COD/BOD-krav og indberetning af oplysninger, og ændrede også af egen drift vilkår om vandmængder, prøvetagning, grænseværdier, konstatering af overskridelser, flowproportional prøvetagning samt ubestemte vilkår. Nævnet stadfæstede afgørelsen med ændring af en række vilkår og slettede andre, bl.a. et vilkår om kommunens ret til at kræve målinger af andre parametre, som nævnet fandt uden hjemmel i miljøbeskyttelseslovens § 30.\",\"udfald\":\"Stadfæstelse med ændringer\",\"projekttype\":\"tilslutning af spildevand fra bilvaskehal på servicestation\",\"klagertyper\":[\"virksomhed\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan der i en tilslutningstilladelse for en bilvaskehal stilles krav om analyse af COD/BOD i stedet for nitrifikationshæmningstest, og hvordan skal kravet udformes?\",\"svar\":\"Ja. COD/BOD giver samme identifikation som nitrifikationshæmningstest og en mere specifik karakteristik. Kun COD skal bestemmes; overskrider COD 600 mg/l, skal BOD også bestemmes, og COD/BOD-forholdet skal være mindre end 3.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 30\"],\"praksisudsagn\":\"Nævnet fandt, at COD/BOD kan give samme identifikation som analyse for nitrifikationshæmning og giver en mere specifik karakteristik af spildevandet. Da spildevand fra vaskehaller på baggrund af foreliggende analyser vurderes tilstrækkeligt biologisk nedbrydeligt, og BOD ofte vil være lav, fastsatte nævnet et vilkår om, at kun COD bestemmes, og at BOD og COD/BOD-forholdet først skal bestemmes, hvis COD overskrider 600 mg/l.\",\"afgoerende_fakta\":[\"Analyseresultater fra andre vaskehalsager viste tilstrækkelig biologisk nedbrydelighed\",\"BOD vil i vaskehaller ofte være lav\",\"Vaskehallen havde renseanlæg med delvis biologisk nedbrydning\"],\"citat\":\"Natur- og Miljøklagenævnet er af den opfattelse, at COD/BOD kan give samme identifikation af de forhold, der fremkommer ved analysering for nitrifikationshæmning. Imidlertid finder nævnet, at COD/BOD parametrene giver en mere specifik karakteristik af spildevandet.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er et vilkår om indberetning af oplysninger om renere teknologi og driftsforstyrrelser i en tilslutningstilladelse for en vaskehal rimeligt?\",\"svar\":\"Delvist. Oplysninger om driftsforstyrrelser, der påvirker spildevandsudledningen, bør snarest muligt tilgå tilsynsmyndigheden; de øvrige dele af vilkåret er relevante og ikke urimeligt byrdefulde.\",\"type\":\"skoen\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet fandt, at oplysning om driftsforstyrrelser, der påvirker spildevandsudledningen, bør tilgå tilsynsmyndigheden snarest muligt, og at de øvrige oplysningskrav var relevante og ikke pålagde virksomheden en urimeligt stor belastning.\",\"afgoerende_fakta\":[\"Vilkåret omfattede bl.a. oplysninger om driftsforstyrrelser, der påvirker spildevandsudledningen\"],\"citat\":\"Oplysning af sådanne forstyrrelser finder nævnet, som også anført af klager, bør snarest muligt tilgå tilsynsmyndigheden. I øvrigt finder nævnet, at de øvrige dele af vilkåret er relevante og ikke vil pålægge virksomheden en urimeligt stor belastning at leve op til.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal vandforbruget fra en bilvaskehal reguleres ved en maksimal vandmængde eller ved registrering af vandforbrug og antal vaske?\",\"svar\":\"Der fastsættes ikke en maksimal vandmængde; i stedet stilles vilkår om årlig aflæsning af vandmåler og registrering af antal vaskede biler og gennemsnitligt vandforbrug pr. vask, som indsendes årligt til kommunen.\",\"type\":\"skoen\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet fandt, at en maksimal vandmængde fastsat ud fra et estimeret antal vaske ikke vil animere til at spare på vandet, og at en årlig aflæsning af vandmåleren kombineret med registrering af antal vaskede biler er tilstrækkelig simpel kontrol. Nævnet anførte supplerende, at vandmængden ikke bør overstige 150 l pr. bilvask for en traditionel vaskehal og bør være mindre for en vaskehal med renseanlæg.\",\"afgoerende_fakta\":[\"Kommunen har interesse i at kende vandmængden til kloak og renseanlæg\",\"Branchen har gennemført tiltag for at minimere vandforbruget\"],\"citat\":\"Natur- og Miljøklagenævnet finder, at der i stedet skal stilles vilkår om en årlig aflæsning af vandmåleren, hvilket, nævnet finder, er tilstrækkeligt som simpel kontrol af vandforbruget\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvordan skal prøvetagningshyppighed og grænseværdier fastsættes i en tilslutningstilladelse for en bilvaskehal med renseanlæg?\",\"svar\":\"Som udgangspunkt 2 prøver årligt (én vinter, én sommer). Grænseværdier fastsættes som koncentrationsgrænser, ikke pr. bil, med udgangspunkt i Miljøstyrelsens vejledning 2/2006, i denne sag multipliceret med 1,5 af hensyn til renseanlægget (dog ikke for kobber, DEHP og mineralolie).\",\"type\":\"skoen\",\"bestemmelser\":[\"Miljøstyrelsens vejledning nr. 2/2006 om tilslutning af industrispildevand til offentlige spildevandsanlæg\",\"bekendtgørelsen om kvalitetskrav til miljømålinger\"],\"praksisudsagn\":\"Nævnet fandt, at to årlige prøver er i overensstemmelse med Miljøstyrelsens vejledning 2/2006, og at grænseværdier udtrykt som mg/bil er meget vanskelige at eftervise, hvorfor der skal fastsættes koncentrationsgrænser. Vejledningens grænseværdier kan anvendes som udgangspunkt, men kan tilpasses de konkrete forhold, her ved multiplikation med 1,5 for at tage hensyn til renseanlæggets effekt.\",\"afgoerende_fakta\":[\"Vaskehallen havde renseanlæg og øget genbrug af vand\",\"Vejledningens værdier er tænkt for vaskehaller uden renseanlæg\",\"Manglende dokumentation for at virksomheden kunne overholde 2006-værdierne for kobber og DEHP\",\"Mineralolie nedbrydes i renseanlægget\"],\"citat\":\"Generelt finder Natur- og Miljøklagenævnet, at grænseværdier, der er fastsat som \\\"mg/bil\\\" (el. lign), vil være meget vanskelige at eftervise overholdt. Nævnet er derfor af den opfattelse, at grænseværdierne i vilkår 6.5.1 skal fastsættes som koncentrationsgrænser.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvordan skal en overskridelse af grænseværdier i en tilslutningstilladelse konstateres?\",\"svar\":\"Ved overskridelse i en enkelt prøve udtages en verifikationsprøve inden for en måned; bekræftes overskridelsen, udtages seks prøver inden for 12 måneder, som vurderes statistisk efter DS 2399.\",\"type\":\"skoen\",\"bestemmelser\":[\"DS 2399\"],\"praksisudsagn\":\"Nævnet fandt det formålstjenligt at indsætte et vilkår om, hvordan overskridelse konstateres, idet en endelig afklaring kræver et større antal analyseresultater for at sikre statistisk sikkerhed.\",\"afgoerende_fakta\":[\"Tilladelsen indeholdt ikke en procedure for konstatering af overskridelser\"],\"citat\":\"Det er således nævnets vurdering, at en endelig afklaring af et sådant forhold kræver et større antal analyseresultater, for at sikre en statistisk sikkerhed.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal kontrolprøver udtages flowproportionalt, når krav om flowmåling er udgået ved en tidligere afgørelse?\",\"svar\":\"Nej. Da Miljøstyrelsen havde fundet krav om flowmåling uproportionalt og ladet vilkåret udgå, rettede nævnet vilkåret, så prøver ikke skal udtages flowproportionalt.\",\"type\":\"proces\",\"bestemmelser\":[],\"praksisudsagn\":\"Ved genoptagelsen rettede nævnet sin formulering af prøvetagningsvilkåret, så den stemte overens med Miljøstyrelsens afgørelse om, at flowmåling ikke skulle kræves.\",\"afgoerende_fakta\":[\"Miljøstyrelsen havde ladet vilkåret om flowmåling udgå som uproportionalt\",\"Nævnets tidligere formulering krævede flowproportionale prøver\"],\"citat\":\"På denne baggrund finder Natur- og Miljøklagenævnet, at vilkår 6.6.1 udformes i overensstemmelse hermed.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan en tilslutningstilladelse indeholde et generelt vilkår om, at miljøfremmede stoffer ikke ved spild eller uheld må tilledes det offentlige spildevandssystem?\",\"svar\":\"Nej. En afgørelse skal entydigt angive vilkårene for afledning med specifikke krav til de stoffer, der potentielt kan give problemer; vilkåret blev slettet.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet fandt, at en tilslutningstilladelse entydigt må angive, under hvilke vilkår der må ske afledning, og bør indeholde specifikke krav for de stoffer, der potentielt kan give problemer, frem for et generelt forbud mod tilledning af miljøfremmede stoffer.\",\"afgoerende_fakta\":[\"Vilkåret var generelt formuleret uden angivelse af konkrete stoffer\"],\"citat\":\"Nævnet er af den opfattelse, at en afgørelse entydigt må angive, under hvilke vilkår der må ske afledning, og at disse vilkår må tilgodese de nødvendige hensyn til kloaknet, driften af spildevandsanlægget m.v.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan en kommune i en tilslutningstilladelse forbeholde sig ret til at kræve målinger af andre parametre end dem, der er fastsat grænseværdier for?\",\"svar\":\"Nej. Der er ikke hjemmel i miljøbeskyttelseslovens § 30 til et sådant ubestemt vilkår; kommunen må i stedet anvende § 72, der efter omstændighederne kan give hjemmel til at påbyde målinger.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 30\",\"miljøbeskyttelsesloven § 72\"],\"praksisudsagn\":\"Et vilkår i en tilslutningstilladelse, hvorved kommunen forbeholder sig ret til at kræve målinger af andre parametre end de i tilladelsen nævnte, har ikke hjemmel i miljøbeskyttelseslovens § 30. Behov for yderligere målinger må håndteres efter § 72, der efter omstændighederne kan indeholde hjemmel hertil.\",\"afgoerende_fakta\":[\"Vilkåret var ubestemt og angav ikke, hvilke parametre der kunne kræves målt\"],\"citat\":\"Nævnet bemærker hertil, at der ikke er hjemmel i miljøbeskyttelseslovens § 30 til at indsætte et sådant ubestemt vilkår. Såfremt kommunen måtte finde det påkrævet at måle andre parametre, end de i tilladelsen nævnte, må den anvende miljøbeskyttelseslovens § 72, der efter omstændighederne kan indeholde hjemmel til at påbyde sådanne målinger.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Sagen angår en genoptaget klage fra en servicestationsvirksomhed over en kommunes påbud om ny tilslutningstilladelse for spildevand fra en bilvaskehal med renseanlæg. Miljøstyrelsen havde stadfæstet påbuddet med ændringer. Natur- og Miljøklagenævnet tog stilling til virksomhedens klagepunkter om COD/BOD-krav og indberetning af oplysninger, og ændrede også af egen drift vilkår om vandmængder, prøvetagning, grænseværdier, konstatering af overskridelser, flowproportional prøvetagning samt ubestemte vilkår. Nævnet stadfæstede afgørelsen med ændring af en række vilkår og slettede andre, bl.a. et vilkår om kommunens ret til at kræve målinger af andre parametre, som nævnet fandt uden hjemmel i miljøbeskyttelseslovens § 30.",
+  "udfald": "Stadfæstelse med ændringer",
+  "projekttype": "tilslutning af spildevand fra bilvaskehal på servicestation",
+  "klagertyper": [
+   "virksomhed"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Kan der i en tilslutningstilladelse for en bilvaskehal stilles krav om analyse af COD/BOD i stedet for nitrifikationshæmningstest, og hvordan skal kravet udformes?",
+    "svar": "Ja. COD/BOD giver samme identifikation som nitrifikationshæmningstest og en mere specifik karakteristik. Kun COD skal bestemmes; overskrider COD 600 mg/l, skal BOD også bestemmes, og COD/BOD-forholdet skal være mindre end 3.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 30"
+    ],
+    "praksisudsagn": "Nævnet fandt, at COD/BOD kan give samme identifikation som analyse for nitrifikationshæmning og giver en mere specifik karakteristik af spildevandet. Da spildevand fra vaskehaller på baggrund af foreliggende analyser vurderes tilstrækkeligt biologisk nedbrydeligt, og BOD ofte vil være lav, fastsatte nævnet et vilkår om, at kun COD bestemmes, og at BOD og COD/BOD-forholdet først skal bestemmes, hvis COD overskrider 600 mg/l.",
+    "afgoerende_fakta": [
+     "Analyseresultater fra andre vaskehalsager viste tilstrækkelig biologisk nedbrydelighed",
+     "BOD vil i vaskehaller ofte være lav",
+     "Vaskehallen havde renseanlæg med delvis biologisk nedbrydning"
+    ],
+    "citat": "Natur- og Miljøklagenævnet er af den opfattelse, at COD/BOD kan give samme identifikation af de forhold, der fremkommer ved analysering for nitrifikationshæmning. Imidlertid finder nævnet, at COD/BOD parametrene giver en mere specifik karakteristik af spildevandet.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er et vilkår om indberetning af oplysninger om renere teknologi og driftsforstyrrelser i en tilslutningstilladelse for en vaskehal rimeligt?",
+    "svar": "Delvist. Oplysninger om driftsforstyrrelser, der påvirker spildevandsudledningen, bør snarest muligt tilgå tilsynsmyndigheden; de øvrige dele af vilkåret er relevante og ikke urimeligt byrdefulde.",
+    "type": "skoen",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet fandt, at oplysning om driftsforstyrrelser, der påvirker spildevandsudledningen, bør tilgå tilsynsmyndigheden snarest muligt, og at de øvrige oplysningskrav var relevante og ikke pålagde virksomheden en urimeligt stor belastning.",
+    "afgoerende_fakta": [
+     "Vilkåret omfattede bl.a. oplysninger om driftsforstyrrelser, der påvirker spildevandsudledningen"
+    ],
+    "citat": "Oplysning af sådanne forstyrrelser finder nævnet, som også anført af klager, bør snarest muligt tilgå tilsynsmyndigheden. I øvrigt finder nævnet, at de øvrige dele af vilkåret er relevante og ikke vil pålægge virksomheden en urimeligt stor belastning at leve op til.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal vandforbruget fra en bilvaskehal reguleres ved en maksimal vandmængde eller ved registrering af vandforbrug og antal vaske?",
+    "svar": "Der fastsættes ikke en maksimal vandmængde; i stedet stilles vilkår om årlig aflæsning af vandmåler og registrering af antal vaskede biler og gennemsnitligt vandforbrug pr. vask, som indsendes årligt til kommunen.",
+    "type": "skoen",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet fandt, at en maksimal vandmængde fastsat ud fra et estimeret antal vaske ikke vil animere til at spare på vandet, og at en årlig aflæsning af vandmåleren kombineret med registrering af antal vaskede biler er tilstrækkelig simpel kontrol. Nævnet anførte supplerende, at vandmængden ikke bør overstige 150 l pr. bilvask for en traditionel vaskehal og bør være mindre for en vaskehal med renseanlæg.",
+    "afgoerende_fakta": [
+     "Kommunen har interesse i at kende vandmængden til kloak og renseanlæg",
+     "Branchen har gennemført tiltag for at minimere vandforbruget"
+    ],
+    "citat": "Natur- og Miljøklagenævnet finder, at der i stedet skal stilles vilkår om en årlig aflæsning af vandmåleren, hvilket, nævnet finder, er tilstrækkeligt som simpel kontrol af vandforbruget",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvordan skal prøvetagningshyppighed og grænseværdier fastsættes i en tilslutningstilladelse for en bilvaskehal med renseanlæg?",
+    "svar": "Som udgangspunkt 2 prøver årligt (én vinter, én sommer). Grænseværdier fastsættes som koncentrationsgrænser, ikke pr. bil, med udgangspunkt i Miljøstyrelsens vejledning 2/2006, i denne sag multipliceret med 1,5 af hensyn til renseanlægget (dog ikke for kobber, DEHP og mineralolie).",
+    "type": "skoen",
+    "bestemmelser": [
+     "Miljøstyrelsens vejledning nr. 2/2006 om tilslutning af industrispildevand til offentlige spildevandsanlæg",
+     "bekendtgørelsen om kvalitetskrav til miljømålinger"
+    ],
+    "praksisudsagn": "Nævnet fandt, at to årlige prøver er i overensstemmelse med Miljøstyrelsens vejledning 2/2006, og at grænseværdier udtrykt som mg/bil er meget vanskelige at eftervise, hvorfor der skal fastsættes koncentrationsgrænser. Vejledningens grænseværdier kan anvendes som udgangspunkt, men kan tilpasses de konkrete forhold, her ved multiplikation med 1,5 for at tage hensyn til renseanlæggets effekt.",
+    "afgoerende_fakta": [
+     "Vaskehallen havde renseanlæg og øget genbrug af vand",
+     "Vejledningens værdier er tænkt for vaskehaller uden renseanlæg",
+     "Manglende dokumentation for at virksomheden kunne overholde 2006-værdierne for kobber og DEHP",
+     "Mineralolie nedbrydes i renseanlægget"
+    ],
+    "citat": "Generelt finder Natur- og Miljøklagenævnet, at grænseværdier, der er fastsat som \"mg/bil\" (el. lign), vil være meget vanskelige at eftervise overholdt. Nævnet er derfor af den opfattelse, at grænseværdierne i vilkår 6.5.1 skal fastsættes som koncentrationsgrænser.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvordan skal en overskridelse af grænseværdier i en tilslutningstilladelse konstateres?",
+    "svar": "Ved overskridelse i en enkelt prøve udtages en verifikationsprøve inden for en måned; bekræftes overskridelsen, udtages seks prøver inden for 12 måneder, som vurderes statistisk efter DS 2399.",
+    "type": "skoen",
+    "bestemmelser": [
+     "DS 2399"
+    ],
+    "praksisudsagn": "Nævnet fandt det formålstjenligt at indsætte et vilkår om, hvordan overskridelse konstateres, idet en endelig afklaring kræver et større antal analyseresultater for at sikre statistisk sikkerhed.",
+    "afgoerende_fakta": [
+     "Tilladelsen indeholdt ikke en procedure for konstatering af overskridelser"
+    ],
+    "citat": "Det er således nævnets vurdering, at en endelig afklaring af et sådant forhold kræver et større antal analyseresultater, for at sikre en statistisk sikkerhed.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal kontrolprøver udtages flowproportionalt, når krav om flowmåling er udgået ved en tidligere afgørelse?",
+    "svar": "Nej. Da Miljøstyrelsen havde fundet krav om flowmåling uproportionalt og ladet vilkåret udgå, rettede nævnet vilkåret, så prøver ikke skal udtages flowproportionalt.",
+    "type": "proces",
+    "bestemmelser": [],
+    "praksisudsagn": "Ved genoptagelsen rettede nævnet sin formulering af prøvetagningsvilkåret, så den stemte overens med Miljøstyrelsens afgørelse om, at flowmåling ikke skulle kræves.",
+    "afgoerende_fakta": [
+     "Miljøstyrelsen havde ladet vilkåret om flowmåling udgå som uproportionalt",
+     "Nævnets tidligere formulering krævede flowproportionale prøver"
+    ],
+    "citat": "På denne baggrund finder Natur- og Miljøklagenævnet, at vilkår 6.6.1 udformes i overensstemmelse hermed.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan en tilslutningstilladelse indeholde et generelt vilkår om, at miljøfremmede stoffer ikke ved spild eller uheld må tilledes det offentlige spildevandssystem?",
+    "svar": "Nej. En afgørelse skal entydigt angive vilkårene for afledning med specifikke krav til de stoffer, der potentielt kan give problemer; vilkåret blev slettet.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet fandt, at en tilslutningstilladelse entydigt må angive, under hvilke vilkår der må ske afledning, og bør indeholde specifikke krav for de stoffer, der potentielt kan give problemer, frem for et generelt forbud mod tilledning af miljøfremmede stoffer.",
+    "afgoerende_fakta": [
+     "Vilkåret var generelt formuleret uden angivelse af konkrete stoffer"
+    ],
+    "citat": "Nævnet er af den opfattelse, at en afgørelse entydigt må angive, under hvilke vilkår der må ske afledning, og at disse vilkår må tilgodese de nødvendige hensyn til kloaknet, driften af spildevandsanlægget m.v.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan en kommune i en tilslutningstilladelse forbeholde sig ret til at kræve målinger af andre parametre end dem, der er fastsat grænseværdier for?",
+    "svar": "Nej. Der er ikke hjemmel i miljøbeskyttelseslovens § 30 til et sådant ubestemt vilkår; kommunen må i stedet anvende § 72, der efter omstændighederne kan give hjemmel til at påbyde målinger.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 30",
+     "miljøbeskyttelsesloven § 72"
+    ],
+    "praksisudsagn": "Et vilkår i en tilslutningstilladelse, hvorved kommunen forbeholder sig ret til at kræve målinger af andre parametre end de i tilladelsen nævnte, har ikke hjemmel i miljøbeskyttelseslovens § 30. Behov for yderligere målinger må håndteres efter § 72, der efter omstændighederne kan indeholde hjemmel hertil.",
+    "afgoerende_fakta": [
+     "Vilkåret var ubestemt og angav ikke, hvilke parametre der kunne kræves målt"
+    ],
+    "citat": "Nævnet bemærker hertil, at der ikke er hjemmel i miljøbeskyttelseslovens § 30 til at indsætte et sådant ubestemt vilkår. Såfremt kommunen måtte finde det påkrævet at måle andre parametre, end de i tilladelsen nævnte, må den anvende miljøbeskyttelseslovens § 72, der efter omstændighederne kan indeholde hjemmel til at påbyde sådanne målinger.",
+    "vaegt": "central",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 30",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "30",
+     "key": "miljøbeskyttelsesloven § 30",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 2/2006 om tilslutning af industrispildevand til offentlige spildevandsanlæg",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "bekendtgørelsen om kvalitetskrav til miljømålinger",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "DS 2399",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 30",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "30",
+     "key": "miljøbeskyttelsesloven § 30",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 72",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "72",
+     "key": "miljøbeskyttelsesloven § 72",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

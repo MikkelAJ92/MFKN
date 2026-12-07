@@ -1,0 +1,318 @@
+{
+ "id": "b242ced1-577d-43b4-b38d-2a443cd37faf",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 4640,
+  "output_tokens": 5499,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00577"
+  ],
+  "dato": "2015-01-30",
+  "titel": "Afgørelse i sag om revideret miljøgodkendelse af [...] Jagtforenings skydebane [adresse1]",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/b242ced1-577d-43b4-b38d-2a443cd37faf",
+  "udfald": [
+   "Stadfæstelse med ændring"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "skydebane/motorsport",
+   "miljøgodkendelse"
+  ]
+ },
+ "kilde_tegn": 9409,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:19:47",
+ "svar_tekst": "{\"resume\":\"Kommunen meddelte en revideret miljøgodkendelse efter miljøbeskyttelseslovens § 41 b og § 33 til en jagtforenings skydebane, herunder tilladelse til flere skydedage. Klagen angik bl.a. støjberegningerne, rådgiverens habilitet, høring af naboer, bilag IV-arter, et planlagt vådområde og forurening fra lerduer. Nævnet fandt, at godkendelsen lå inden for skydebanevejledningens rammer, og afviste klagepunkterne. Vilkår 5 fulgte dog ikke fuldt ud standardvilkårene og blev suppleret med, at arealet ikke må anvendes til dyrkning. Afgørelsen blev i øvrigt stadfæstet.\",\"udfald\":\"Stadfæstelse med ændring af vilkår 5\",\"projekttype\":\"skydebane (jagtforening, lerdueskydning)\",\"klagertyper\":[\"nabo\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Skal en miljøgodkendelse af en skydebane indeholde vilkår svarende til standardvilkårene i godkendelsesbekendtgørelsen, og hvad sker der, hvis et vilkår afviger fra standardvilkårets formulering?\",\"svar\":\"Ja. Kommunen var forpligtet til at fastsætte standardvilkår. Da vilkår 5 ikke fuldt ud svarede til standardvilkåret, supplerede nævnet vilkåret med sætningen \\\"Arealet må ikke anvendes til dyrkning\\\".\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"bekendtgørelse nr. 486 af 31. maj 2012 om godkendelse af listevirksomhed, afsnit 15.4\",\"miljøbeskyttelsesloven § 41 b\",\"miljøbeskyttelsesloven § 33\"],\"praksisudsagn\":\"Når en virksomhedstype er omfattet af standardvilkår på godkendelsestidspunktet, er godkendelsesmyndigheden forpligtet til at fastsætte vilkår i overensstemmelse med standardvilkårene. Lever et vilkår ikke helt op til standardvilkårets formulering, kan nævnet ændre vilkåret, så det svarer til standardvilkåret.\",\"afgoerende_fakta\":[\"Skydebaner var omfattet af standardvilkår på godkendelsestidspunktet\",\"Vilkår 5 om nedslag af lerduer manglede standardvilkårets forbud mod dyrkning af arealet\"],\"citat\":\"Skydebaner var på godkendelsestidspunktet omfattet af standardvilkår. Det betyder, at Slagelse Kommune var forpligtet til at fastsætte standardvilkår i overensstemmelse med afsnit 15.4. i bekendtgørelse nr. 486 af 31. maj 2012 om godkendelse af listevirksomhed.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvordan vurderes støjgrænse og antal tilladte skydedage for en skydebane, og har antallet af skud og medlemskredsens størrelse betydning?\",\"svar\":\"Vurderingen sker ud fra skydebanevejledningens princip om en støjgrænse og et tilhørende antal tilladte skydedage. Antal skud og medlemskredsens størrelse er ikke relevante. Støjgrænsen på 70 dB og det tilladte antal skydedage lå inden for vejledningens rammer.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"Miljøstyrelsens vejledning om skydebaner\"],\"praksisudsagn\":\"Godkendelsen bedømmes konkret med udgangspunkt i skydebanevejledningen, hvor eksisterende baner vurderes efter grænseværdierne for nye baner. Der tildeles en støjgrænse og et antal skydedage, så højere støj giver færre tilladte skydedage. Antal skud og medlemskredsens størrelse indgår ikke, da vejledningen kun regner i hele skydedage. Ligger støjgrænse og skydetidsrum inden for vejledningens rammer, havde nævnet ingen bemærkninger.\",\"afgoerende_fakta\":[\"Støjgrænsen var fastsat til 70 dB\",\"Vejledningen tillader ved 70 dB dagskydning 3 dage om ugen og aftenskydning 1 dag om ugen\",\"Der var kun meddelt tilladelse til 2 dagskydninger og 1 aftenskydning i sommerperioden og 1 dagskydning i vinterperioden\"],\"citat\":\"Det bemærkes, at antal mulige skud og størrelsen af skydebanens medlemskreds ikke er relevante faktorer efter skydebanevejledningen, idet vejledningen alene opererer med hele antal skuddage, uanset hvor mange der skyder de pågældende dage, og hvor mange skud, der anvendes.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal støjbelastningen fra en skydebane fastlægges ved beregning eller måling, og skal beregningen være udført af et akkrediteret laboratorium eller en certificeret person?\",\"svar\":\"Støjen fastlægges som altovervejende hovedregel ved beregning. Målinger kan overvejes ved komplicerede lydudbredelsesforhold. Det kan være rimeligt at bygge på beregninger, der ikke opfylder kvalitetsbekendtgørelsens akkrediteringskrav, hvis metode og indgangsdata er velbeskrevne og verificerbare. Nævnet havde ingen bemærkninger til beregningerne i sagen.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"kvalitetsbekendtgørelsen\"],\"praksisudsagn\":\"Støj fra skydebaner skal som altovervejende hovedregel fastlægges ved beregninger, fordi målinger er følsomme over for bl.a. vejrforhold. Målinger kan overvejes i enkelte situationer, fx ved komplicerede lydudbredelsesforhold. Det kan være rimeligt at basere godkendelsen på beregninger uden akkreditering eller certificering, når beregningsmetode og indgangsdata er velbeskrevne og enten nemme at verificere eller specificeret af Miljøstyrelsen.\",\"afgoerende_fakta\":[\"Klager foreslog målinger i stedet for beregninger\",\"Støjberegningen var udført efter en anvendt beregningsmetode, som nævnet ikke havde bemærkninger til\"],\"citat\":\"støjniveauet fra skydebaner som altovervejende hovedregel skal fastlægges ved beregninger, idet støjmålinger er følsomme over for blandt andet vejrforhold.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er der grundlag for kritik af en støjrådgiver, der har udført beregninger for ansøgeren, når rådgiveren er optaget på Miljøstyrelsens liste over godkendte laboratorier?\",\"svar\":\"Nej. Da rådgiveren var optaget på Miljøstyrelsens liste over laboratorier godkendt til ekstern støj, var der ikke grundlag for kritik.\",\"type\":\"proces\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet fandt ikke grundlag for at kritisere en rådgiver, der havde udført støjberegning for ansøgeren, når rådgiveren var optaget på Miljøstyrelsens liste over laboratorier godkendt til \\\"Miljømåling - Ekstern støj\\\".\",\"afgoerende_fakta\":[\"DAR havde udført støjberegningen for jagtforeningen\",\"DAR var optaget på Miljøstyrelsens liste over godkendte laboratorier for ekstern støj\"],\"citat\":\"DAR er optaget på Miljøstyrelsens liste over laboratorier, der er godkendt til at foretage \\\"Miljømåling - Ekstern støj\\\". Nævnet har på den baggrund ikke grundlag for at rejse kritik af DAR som rådgiver for jagtforeningen.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er naboer tilstrækkeligt orienteret, når de nærmeste naboer er underrettet direkte, og afgørelsen er annonceret efter miljøbeskyttelseslovens § 74?\",\"svar\":\"Ja. Nævnet havde ingen bemærkninger, da 9 af de nærmeste naboer var underrettet direkte og afgørelsen var annonceret efter § 74.\",\"type\":\"proces\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 74\"],\"praksisudsagn\":\"Nævnet havde ingen bemærkninger til orienteringen af naboer, da de nærmeste naboer var underrettet direkte og afgørelsen var annonceret efter miljøbeskyttelseslovens § 74.\",\"afgoerende_fakta\":[\"9 af de nærmeste naboer var underrettet direkte\",\"Afgørelsen var annonceret efter miljøbeskyttelseslovens § 74\"],\"citat\":\"Natur- og Miljøklagenævnet konstaterer, at 9 af de nærmeste naboer er underrettet direkte om miljøgodkendelsen, og at afgørelsen i øvrigt er annonceret i overensstemmelse med miljøbeskyttelseslovens § 74.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal der foretages en nærmere undersøgelse af bilag IV-arter, når kommunen i en tidligere tilladelse har vurderet, at sådanne arter ikke forekommer på arealet?\",\"svar\":\"Nej. Nævnet havde ikke grundlag for at tilsidesætte kommunens vurdering og gav ikke klager medhold i, at der burde foretages en nærmere undersøgelse.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering i en tidligere landzonetilladelse om, at der ikke forekommer bilag IV-arter på arealet. Der var derfor ikke krav om yderligere undersøgelse.\",\"afgoerende_fakta\":[\"Kommunen havde i forbindelse med landzonetilladelsen til støjvæggen vurderet, at der ikke forekommer bilag IV-arter på arealet\"],\"citat\":\"Natur- og Miljøklagenævnet har ikke grundlag for at tilsidesætte denne vurdering, og kan derfor ikke give klager medhold i, at der burde foretages en nærmere undersøgelse.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal godkendelsesmyndigheden vurdere betydningen af et planlagt vådområdeprojekt for driften, når projektets placering ikke er klarlagt?\",\"svar\":\"Nej. Det var ikke muligt at vurdere projektets betydning for driften. Spørgsmålet må afklares efter de gældende regler, når og hvis projektet gennemføres.\",\"type\":\"skoen\",\"bestemmelser\":[],\"praksisudsagn\":\"Er et naboprojekt kun på forslagsstadiet, og er dets placering ikke klarlagt, var nævnet enigt med kommunen i, at dets betydning for virksomhedens drift ikke kunne vurderes i godkendelsessagen. Spørgsmålet må afklares efter de gældende regler, hvis projektet gennemføres.\",\"afgoerende_fakta\":[\"Der var kun udarbejdet et projektforslag til vådområdet\",\"Vådområdets præcise placering var ikke klarlagt\"],\"citat\":\"Nævnet er derfor enig med kommunen i, at det ikke på nuværende tidspunkt er muligt at vurdere, om projektet vil kunne få indflydelse på driften af jagtforeningen.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Medfører nedslag af lerduer på en skydebane betydende forurening af jord eller grundvand, når standardvilkårene om lerduer er fastsat?\",\"svar\":\"Nej. Standardvilkårene imødegår forurening, og lerduer af kalk og beg eller bitumen indeholder tungtopløselige forbindelser, så der sker ingen betydende forurening med de tilladte typer lerduer.\",\"type\":\"skoen\",\"bestemmelser\":[\"bekendtgørelse nr. 486 af 31. maj 2012 om godkendelse af listevirksomhed, afsnit 15.4\"],\"praksisudsagn\":\"Nævnet lagde vægt på, at standardvilkårene tager højde for forurening med lerduer, og at lerduer af kalk og beg eller bitumen består af tungtopløselige forbindelser uden betydende risiko for jord eller grundvand. Nævnet vurderede derfor, at der ikke sker betydende jordforurening med de tilladte typer lerduer.\",\"afgoerende_fakta\":[\"Vilkårene om nedslagsområde, oprydning mindst 2 gange årligt og lagring på tæt belægning\",\"De tilladte lerduer består af kalk og beg eller et bitumenprodukt\"],\"citat\":\"Idet standardvilkårene tager højde for at imødegå forurening med lerduer, og eftersom lerduer består af kalk og beg eller et bitumenprodukt, hvor forbindelserne er tungtopløselige og derfor ikke udgør nogen betydende risiko for forurening af jord eller grundvand, er det nævnets vurdering, at der ikke sker nogen betydende forurening af jorden med de tilladte typer af lerduer.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Kommunen meddelte en revideret miljøgodkendelse efter miljøbeskyttelseslovens § 41 b og § 33 til en jagtforenings skydebane, herunder tilladelse til flere skydedage. Klagen angik bl.a. støjberegningerne, rådgiverens habilitet, høring af naboer, bilag IV-arter, et planlagt vådområde og forurening fra lerduer. Nævnet fandt, at godkendelsen lå inden for skydebanevejledningens rammer, og afviste klagepunkterne. Vilkår 5 fulgte dog ikke fuldt ud standardvilkårene og blev suppleret med, at arealet ikke må anvendes til dyrkning. Afgørelsen blev i øvrigt stadfæstet.",
+  "udfald": "Stadfæstelse med ændring af vilkår 5",
+  "projekttype": "skydebane (jagtforening, lerdueskydning)",
+  "klagertyper": [
+   "nabo"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Skal en miljøgodkendelse af en skydebane indeholde vilkår svarende til standardvilkårene i godkendelsesbekendtgørelsen, og hvad sker der, hvis et vilkår afviger fra standardvilkårets formulering?",
+    "svar": "Ja. Kommunen var forpligtet til at fastsætte standardvilkår. Da vilkår 5 ikke fuldt ud svarede til standardvilkåret, supplerede nævnet vilkåret med sætningen \"Arealet må ikke anvendes til dyrkning\".",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "bekendtgørelse nr. 486 af 31. maj 2012 om godkendelse af listevirksomhed, afsnit 15.4",
+     "miljøbeskyttelsesloven § 41 b",
+     "miljøbeskyttelsesloven § 33"
+    ],
+    "praksisudsagn": "Når en virksomhedstype er omfattet af standardvilkår på godkendelsestidspunktet, er godkendelsesmyndigheden forpligtet til at fastsætte vilkår i overensstemmelse med standardvilkårene. Lever et vilkår ikke helt op til standardvilkårets formulering, kan nævnet ændre vilkåret, så det svarer til standardvilkåret.",
+    "afgoerende_fakta": [
+     "Skydebaner var omfattet af standardvilkår på godkendelsestidspunktet",
+     "Vilkår 5 om nedslag af lerduer manglede standardvilkårets forbud mod dyrkning af arealet"
+    ],
+    "citat": "Skydebaner var på godkendelsestidspunktet omfattet af standardvilkår. Det betyder, at Slagelse Kommune var forpligtet til at fastsætte standardvilkår i overensstemmelse med afsnit 15.4. i bekendtgørelse nr. 486 af 31. maj 2012 om godkendelse af listevirksomhed.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvordan vurderes støjgrænse og antal tilladte skydedage for en skydebane, og har antallet af skud og medlemskredsens størrelse betydning?",
+    "svar": "Vurderingen sker ud fra skydebanevejledningens princip om en støjgrænse og et tilhørende antal tilladte skydedage. Antal skud og medlemskredsens størrelse er ikke relevante. Støjgrænsen på 70 dB og det tilladte antal skydedage lå inden for vejledningens rammer.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "Miljøstyrelsens vejledning om skydebaner"
+    ],
+    "praksisudsagn": "Godkendelsen bedømmes konkret med udgangspunkt i skydebanevejledningen, hvor eksisterende baner vurderes efter grænseværdierne for nye baner. Der tildeles en støjgrænse og et antal skydedage, så højere støj giver færre tilladte skydedage. Antal skud og medlemskredsens størrelse indgår ikke, da vejledningen kun regner i hele skydedage. Ligger støjgrænse og skydetidsrum inden for vejledningens rammer, havde nævnet ingen bemærkninger.",
+    "afgoerende_fakta": [
+     "Støjgrænsen var fastsat til 70 dB",
+     "Vejledningen tillader ved 70 dB dagskydning 3 dage om ugen og aftenskydning 1 dag om ugen",
+     "Der var kun meddelt tilladelse til 2 dagskydninger og 1 aftenskydning i sommerperioden og 1 dagskydning i vinterperioden"
+    ],
+    "citat": "Det bemærkes, at antal mulige skud og størrelsen af skydebanens medlemskreds ikke er relevante faktorer efter skydebanevejledningen, idet vejledningen alene opererer med hele antal skuddage, uanset hvor mange der skyder de pågældende dage, og hvor mange skud, der anvendes.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal støjbelastningen fra en skydebane fastlægges ved beregning eller måling, og skal beregningen være udført af et akkrediteret laboratorium eller en certificeret person?",
+    "svar": "Støjen fastlægges som altovervejende hovedregel ved beregning. Målinger kan overvejes ved komplicerede lydudbredelsesforhold. Det kan være rimeligt at bygge på beregninger, der ikke opfylder kvalitetsbekendtgørelsens akkrediteringskrav, hvis metode og indgangsdata er velbeskrevne og verificerbare. Nævnet havde ingen bemærkninger til beregningerne i sagen.",
+    "type": "bevis_oplysning",
+    "bestemmelser": [
+     "kvalitetsbekendtgørelsen"
+    ],
+    "praksisudsagn": "Støj fra skydebaner skal som altovervejende hovedregel fastlægges ved beregninger, fordi målinger er følsomme over for bl.a. vejrforhold. Målinger kan overvejes i enkelte situationer, fx ved komplicerede lydudbredelsesforhold. Det kan være rimeligt at basere godkendelsen på beregninger uden akkreditering eller certificering, når beregningsmetode og indgangsdata er velbeskrevne og enten nemme at verificere eller specificeret af Miljøstyrelsen.",
+    "afgoerende_fakta": [
+     "Klager foreslog målinger i stedet for beregninger",
+     "Støjberegningen var udført efter en anvendt beregningsmetode, som nævnet ikke havde bemærkninger til"
+    ],
+    "citat": "støjniveauet fra skydebaner som altovervejende hovedregel skal fastlægges ved beregninger, idet støjmålinger er følsomme over for blandt andet vejrforhold.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er der grundlag for kritik af en støjrådgiver, der har udført beregninger for ansøgeren, når rådgiveren er optaget på Miljøstyrelsens liste over godkendte laboratorier?",
+    "svar": "Nej. Da rådgiveren var optaget på Miljøstyrelsens liste over laboratorier godkendt til ekstern støj, var der ikke grundlag for kritik.",
+    "type": "proces",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet fandt ikke grundlag for at kritisere en rådgiver, der havde udført støjberegning for ansøgeren, når rådgiveren var optaget på Miljøstyrelsens liste over laboratorier godkendt til \"Miljømåling - Ekstern støj\".",
+    "afgoerende_fakta": [
+     "DAR havde udført støjberegningen for jagtforeningen",
+     "DAR var optaget på Miljøstyrelsens liste over godkendte laboratorier for ekstern støj"
+    ],
+    "citat": "DAR er optaget på Miljøstyrelsens liste over laboratorier, der er godkendt til at foretage \"Miljømåling - Ekstern støj\". Nævnet har på den baggrund ikke grundlag for at rejse kritik af DAR som rådgiver for jagtforeningen.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er naboer tilstrækkeligt orienteret, når de nærmeste naboer er underrettet direkte, og afgørelsen er annonceret efter miljøbeskyttelseslovens § 74?",
+    "svar": "Ja. Nævnet havde ingen bemærkninger, da 9 af de nærmeste naboer var underrettet direkte og afgørelsen var annonceret efter § 74.",
+    "type": "proces",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 74"
+    ],
+    "praksisudsagn": "Nævnet havde ingen bemærkninger til orienteringen af naboer, da de nærmeste naboer var underrettet direkte og afgørelsen var annonceret efter miljøbeskyttelseslovens § 74.",
+    "afgoerende_fakta": [
+     "9 af de nærmeste naboer var underrettet direkte",
+     "Afgørelsen var annonceret efter miljøbeskyttelseslovens § 74"
+    ],
+    "citat": "Natur- og Miljøklagenævnet konstaterer, at 9 af de nærmeste naboer er underrettet direkte om miljøgodkendelsen, og at afgørelsen i øvrigt er annonceret i overensstemmelse med miljøbeskyttelseslovens § 74.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal der foretages en nærmere undersøgelse af bilag IV-arter, når kommunen i en tidligere tilladelse har vurderet, at sådanne arter ikke forekommer på arealet?",
+    "svar": "Nej. Nævnet havde ikke grundlag for at tilsidesætte kommunens vurdering og gav ikke klager medhold i, at der burde foretages en nærmere undersøgelse.",
+    "type": "bevis_oplysning",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering i en tidligere landzonetilladelse om, at der ikke forekommer bilag IV-arter på arealet. Der var derfor ikke krav om yderligere undersøgelse.",
+    "afgoerende_fakta": [
+     "Kommunen havde i forbindelse med landzonetilladelsen til støjvæggen vurderet, at der ikke forekommer bilag IV-arter på arealet"
+    ],
+    "citat": "Natur- og Miljøklagenævnet har ikke grundlag for at tilsidesætte denne vurdering, og kan derfor ikke give klager medhold i, at der burde foretages en nærmere undersøgelse.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal godkendelsesmyndigheden vurdere betydningen af et planlagt vådområdeprojekt for driften, når projektets placering ikke er klarlagt?",
+    "svar": "Nej. Det var ikke muligt at vurdere projektets betydning for driften. Spørgsmålet må afklares efter de gældende regler, når og hvis projektet gennemføres.",
+    "type": "skoen",
+    "bestemmelser": [],
+    "praksisudsagn": "Er et naboprojekt kun på forslagsstadiet, og er dets placering ikke klarlagt, var nævnet enigt med kommunen i, at dets betydning for virksomhedens drift ikke kunne vurderes i godkendelsessagen. Spørgsmålet må afklares efter de gældende regler, hvis projektet gennemføres.",
+    "afgoerende_fakta": [
+     "Der var kun udarbejdet et projektforslag til vådområdet",
+     "Vådområdets præcise placering var ikke klarlagt"
+    ],
+    "citat": "Nævnet er derfor enig med kommunen i, at det ikke på nuværende tidspunkt er muligt at vurdere, om projektet vil kunne få indflydelse på driften af jagtforeningen.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Medfører nedslag af lerduer på en skydebane betydende forurening af jord eller grundvand, når standardvilkårene om lerduer er fastsat?",
+    "svar": "Nej. Standardvilkårene imødegår forurening, og lerduer af kalk og beg eller bitumen indeholder tungtopløselige forbindelser, så der sker ingen betydende forurening med de tilladte typer lerduer.",
+    "type": "skoen",
+    "bestemmelser": [
+     "bekendtgørelse nr. 486 af 31. maj 2012 om godkendelse af listevirksomhed, afsnit 15.4"
+    ],
+    "praksisudsagn": "Nævnet lagde vægt på, at standardvilkårene tager højde for forurening med lerduer, og at lerduer af kalk og beg eller bitumen består af tungtopløselige forbindelser uden betydende risiko for jord eller grundvand. Nævnet vurderede derfor, at der ikke sker betydende jordforurening med de tilladte typer lerduer.",
+    "afgoerende_fakta": [
+     "Vilkårene om nedslagsområde, oprydning mindst 2 gange årligt og lagring på tæt belægning",
+     "De tilladte lerduer består af kalk og beg eller et bitumenprodukt"
+    ],
+    "citat": "Idet standardvilkårene tager højde for at imødegå forurening med lerduer, og eftersom lerduer består af kalk og beg eller et bitumenprodukt, hvor forbindelserne er tungtopløselige og derfor ikke udgør nogen betydende risiko for forurening af jord eller grundvand, er det nævnets vurdering, at der ikke sker nogen betydende forurening af jorden med de tilladte typer af lerduer.",
+    "vaegt": "central",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "bekendtgørelse nr. 486 af 31. maj 2012 om godkendelse af listevirksomhed, afsnit 15.4",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 41 b",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "41 b",
+     "key": "miljøbeskyttelsesloven § 41 b",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Miljøstyrelsens vejledning om skydebaner",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "kvalitetsbekendtgørelsen",
+     "retsakt_key": "kvalitetsbekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 74",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "74",
+     "key": "miljøbeskyttelsesloven § 74",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "bekendtgørelse nr. 486 af 31. maj 2012 om godkendelse af listevirksomhed, afsnit 15.4",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

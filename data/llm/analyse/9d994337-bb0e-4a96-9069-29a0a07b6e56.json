@@ -1,0 +1,347 @@
+{
+ "id": "9d994337-bb0e-4a96-9069-29a0a07b6e56",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 8886,
+  "output_tokens": 5538,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-01074"
+  ],
+  "dato": "2017-12-22",
+  "titel": "Afgørelse i sag om miljøgodkendelse til virksomhed i Faaborg-Midtfyn Kommune",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/9d994337-bb0e-4a96-9069-29a0a07b6e56",
+  "udfald": [
+   "Stadfæstelse med ændring"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "lugt",
+   "miljøgodkendelse",
+   "industri/virksomhed (listevirksomhed)",
+   "luft/røg/støv"
+  ]
+ },
+ "kilde_tegn": 17985,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:19:09",
+ "svar_tekst": "{\"resume\":\"Sagen angår en kommunal miljøgodkendelse efter miljøbeskyttelseslovens § 33 til et forbehandlingsanlæg, der oparbejder emballeret organisk affald til pulp til biogasproduktion. Danmarks Naturfredningsforening klagede over placering, ressourceudnyttelse og lugtgener, herunder kumulation med et biogasanlæg på samme matrikel. Virksomheden klagede over vilkårene om præstationskontrol og vilkår om prøveudtagning og analyse fastsat efter slambekendtgørelsen. Nævnet stadfæstede godkendelsen, men præciserede lugtvilkåret, reducerede præstationskontrollen til én måling og ophævede vilkårene efter slambekendtgørelsen, idet nævnet afviste at realitetsbehandle dem, men fandt, at de ikke hørte hjemme i en miljøgodkendelse.\",\"udfald\":\"Stadfæstelse med ændringer; delvis afvisning\",\"projekttype\":\"forbehandlingsanlæg for organisk affald (pulp til biogasanlæg)\",\"klagertyper\":[\"forening\",\"ansoeger\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan der rejses indsigelse mod en forurenende virksomheds lokalisering efter miljøbeskyttelseslovens § 4, når placeringen ligger inden for en lokalplans anvendelsesbestemmelser?\",\"svar\":\"Nej, i almindelighed ikke; hensynet anses varetaget ved lokalplanens vedtagelse, og spørgsmålet om væsentlig forurening afgøres efter lovens kapitel 5. Klagen over placeringen fik ikke medhold.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 4, stk. 1 og 2\",\"planloven § 18\",\"planloven § 19\"],\"praksisudsagn\":\"Når en forurenende virksomhed kan etableres i overensstemmelse med anvendelsesbestemmelserne i en lokalplan, kan der i almindelighed ikke på grundlag af miljøbeskyttelseslovens § 4, stk. 2, rejses indsigelse mod lokaliseringen, da hensynet normalt er varetaget gennem lokalplanen. Om virksomheden giver anledning til væsentlig forurening, afgøres efter lovens kapitel 5.\",\"afgoerende_fakta\":[\"Anlæggets placering lå inden for lokalplanens anvendelsesbestemmelser\",\"Kommunen havde i lokalplanen redegjort for hensynene bag placeringen\",\"Anlægget var placeret i sammenhæng med et biogasanlæg med synergieffekt\"],\"citat\":\"Det følger heraf, at når en forurenende virksomhed kan etableres i overensstemmelse med anvendelsesbestemmelserne i en lokalplan, kan der i almindelighed ikke på grundlag af § 4, stk. 2, rejses indsigelse mod lokaliseringen. Det skyldes, at det hensyn til omgivelserne, der har fundet udtryk i bestemmelsen, normalt vil være varetaget gennem behandlingen og vedtagelsen af lokalplanen.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er et anlæg, der forbehandler organisk affald til biomasse til biogasproduktion, i overensstemmelse med miljøbeskyttelseslovens formål om ressourceudnyttelse?\",\"svar\":\"Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af, at anlægget og dets teknik er i overensstemmelse med lovens formål.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 1, stk. 2, nr. 3 og 5\"],\"praksisudsagn\":\"Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af anlæggets overensstemmelse med lovens formål og lagde vægt på, at den nationale affaldsstrategi anerkender anvendelse af organisk affald til biogas, mens det er op til kommunerne at finde de rigtige løsninger.\",\"afgoerende_fakta\":[\"Anlægget oparbejder emballeret organisk affald, der tidligere gik til forbrænding, til pulp til biogas\",\"Biogassen opgraderes til naturgas og distribueres via naturgasnettet\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder ikke grundlag for at tilsidesætte Faaborg-Midtfyn Kommunes vurdering af, at det omhandlede anlæg, herunder anlæggets teknik til udnyttelse af ressourcerne, er i overensstemmelse med miljøbeskyttelseslovens formål.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er lugtvilkår, der svarer til lugtvejledningens grænseværdier og bygger på en OML-beregning af afkasthøjde, tilstrækkelige til at begrænse lugtgener?\",\"svar\":\"Ja; grænseværdierne svarer til lugtvejledningen, og nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af, at de kan overholdes med den ansøgte skorstenshøjde. Vilkåret blev dog præciseret til normal maksimal drift og 99 %-fraktiler.\",\"type\":\"skoen\",\"bestemmelser\":[\"godkendelsesbekendtgørelsen § 21, stk. 1, nr. 9\",\"Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder\"],\"praksisudsagn\":\"Der skal i en miljøgodkendelse fastsættes vilkår om begrænsning af lugtgener med udgangspunkt i Miljøstyrelsens lugtvejledning. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af, at grænseværdierne kunne overholdes ved den OML-beregnede afkasthøjde, men præciserede, at grænseværdierne gælder ved normal maksimal drift som maksimale 99 %-fraktiler.\",\"afgoerende_fakta\":[\"Grænseværdier på 10 LE/m3 i åbent land og 5 LE/m3 i samlet bebyggelse\",\"OML-beregning viste overholdelse med 11 m skorsten ved 15.500 LE/s og 35.000 m3/t\",\"Vilkår om lukkede porte, døre og vinduer ved af- og pålæsning begrænser diffuse emissioner\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder ikke grundlag for at tilsidesætte Faaborg-Midtfyn Kommunes vurdering af, at lugtgrænserne kan overholdes ved etablering af den ansøgte skorstenshøjde.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal lugtgrænseværdier skærpes på grund af usikkerheden ved lugtmålinger?\",\"svar\":\"Nej, ikke i sagen; myndigheden må vurdere skærpelse eller lempelse ud fra lugtens og områdets karakter, og kommunen havde vurderet, at grænseværdierne kunne overholdes uanset usikkerheden.\",\"type\":\"skoen\",\"bestemmelser\":[\"Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder\"],\"praksisudsagn\":\"Som følge af usikkerheden ved lugtmålinger må godkendelses- og tilsynsmyndigheden vurdere, om lugtvejledningens grænseværdi bør skærpes eller lempes afhængigt af lugtens og områdets karakter.\",\"afgoerende_fakta\":[\"Kommunen havde vurderet, at grænseværdierne kunne overholdes uanset usikkerhed\"],\"citat\":\"For så vidt angår usikkerheden i lugtmålinger bemærker Miljø- og Fødevareklagenævnet, at godkendelses- og tilsynsmyndigheden – som følge af usikkerheden ved lugtmålinger – må vurdere, om den i lugtvejledningen anførte grænseværdi bør skærpes eller lempes afhængig af lugtens og områdets karakter.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal lugtbidrag fra en virksomhed kumuleres med lugtbidrag fra en anden virksomhed på samme matrikel?\",\"svar\":\"Nej; lugtbidrag fra forskellige virksomheder behandles som udgangspunkt uafhængigt, og addition er kun relevant ved virksomheder af samme art med lugt af samme karakter, hvilket ikke var tilfældet.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder, afsnit 5.2\"],\"praksisudsagn\":\"Efter lugtvejledningen adderes lugtbidrag fra samme virksomhed, mens bidrag fra forskellige virksomheder som udgangspunkt behandles uafhængigt; addition er kun relevant for virksomheder af samme art med lugtende stoffer af samme lugtkarakter. At virksomhederne ligger på samme matrikel gør dem ikke til samme virksomhed.\",\"afgoerende_fakta\":[\"Affaldsbehandlingsanlægget og biogasanlægget er ikke samme virksomhed\",\"Virksomhederne er ikke af samme art og har ikke lugtemissioner af samme karakter\"],\"citat\":\"Det fremgår heraf, at lugtbidrag fra samme virksomhed skal adderes. Lugtbidrag fra forskellige virksomheder skal derimod som udgangspunkt behandles uafhængigt af hinanden. Addition af lugtbidrag fra forskellige virksomheder vil alene være relevant, i det omfang det drejer sig om virksomheder af samme art, som udsender lugtende stoffer af samme lugtkarakter.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan der stilles vilkår om en ekstra præstationskontrol af lugtemissionen begrundet i sæsonvariation, når myndigheden ikke har begrundet behovet?\",\"svar\":\"Nej; i overensstemmelse med almindelig praksis for affaldsbehandlingsanlæg bør der alene stilles vilkår om én kontrolmåling senest 3 måneder efter idriftsættelse, hvorefter tilsynsmyndigheden højst én gang årligt kan kræve målinger. Vilkår 21 blev ændret og vilkår 22 ophævet.\",\"type\":\"skoen\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet fandt, at der i overensstemmelse med almindelig praksis for affaldsbehandlingsanlæg alene bør stilles vilkår om én kontrolmåling senest 3 måneder efter ibrugtagning, når myndigheden ikke har begrundet, hvorfor årstid og sæsonvariation har betydning for lugtpåvirkningen. Herefter kan tilsynsmyndigheden højst én gang årligt kræve målinger.\",\"afgoerende_fakta\":[\"Kommunen havde krævet en yderligere måling efter 5-6 måneder for at dokumentere sæsonvariation\",\"Kommunen havde ikke begrundet, hvorfor årstid og sæsonvariation havde betydning\"],\"citat\":\"På denne baggrund finder Miljø- og Fødevareklagenævnet, at der i overensstemmelse med almindelig praksis for affaldsbehandlingsanlæg alene bør stilles vilkår om en én kontrolmåling, som skal foretages senest 3 måneder efter, at anlægget er taget i brug.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan nævnet realitetsbehandle vilkår om prøveudtagning og analyse af affald fastsat efter slambekendtgørelsen i en miljøgodkendelse, og kan sådanne vilkår indgå i en miljøgodkendelse efter miljøbeskyttelseslovens § 33?\",\"svar\":\"Nej; afgørelser efter slambekendtgørelsens §§ 10 og 11 kan ikke påklages, så nævnet afviste realitetsbehandling, men da de skal meddeles med hjemmel i miljøbeskyttelseslovens § 19, stk. 5, og ikke § 33, ophævede nævnet vilkårene, så kommunen kan træffe selvstændig afgørelse.\",\"type\":\"formalitet\",\"bestemmelser\":[\"slambekendtgørelsen § 10, stk. 1 og 3\",\"slambekendtgørelsen § 11, stk. 1 og 2\",\"slambekendtgørelsen § 32, nr. 1\",\"miljøbeskyttelsesloven § 19, stk. 5\",\"miljøbeskyttelsesloven § 33\"],\"praksisudsagn\":\"Vilkår om prøveudtagning og analyse fastsat efter slambekendtgørelsens §§ 10 og 11 kan ikke påklages til nævnet, og realitetsbehandling afvises. Da sådanne afgørelser meddeles med hjemmel i miljøbeskyttelseslovens § 19, stk. 5, hører de ikke hjemme i en miljøgodkendelse efter § 33 og ophæves, så kommunen kan træffe selvstændig afgørelse.\",\"afgoerende_fakta\":[\"Vilkårene var indsat i en miljøgodkendelse efter miljøbeskyttelseslovens § 33\",\"Vilkårene angik prøveudtagning og analyse af affald til jordbrugsformål/biogasanlæg\"],\"citat\":\"Da det følger af slambekendtgørelsens § 32, nr. 1, at kommunalbestyrelsens afgørelser efter §§ 10 og 11 ikke kan påklages til anden administrativ myndighed, afviser Miljø- og Fødevareklagenævnet at realitetsbehandle den del af virksomhedens klage, der vedrører vilkårene 33-36 og 38-39.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Sagen angår en kommunal miljøgodkendelse efter miljøbeskyttelseslovens § 33 til et forbehandlingsanlæg, der oparbejder emballeret organisk affald til pulp til biogasproduktion. Danmarks Naturfredningsforening klagede over placering, ressourceudnyttelse og lugtgener, herunder kumulation med et biogasanlæg på samme matrikel. Virksomheden klagede over vilkårene om præstationskontrol og vilkår om prøveudtagning og analyse fastsat efter slambekendtgørelsen. Nævnet stadfæstede godkendelsen, men præciserede lugtvilkåret, reducerede præstationskontrollen til én måling og ophævede vilkårene efter slambekendtgørelsen, idet nævnet afviste at realitetsbehandle dem, men fandt, at de ikke hørte hjemme i en miljøgodkendelse.",
+  "udfald": "Stadfæstelse med ændringer; delvis afvisning",
+  "projekttype": "forbehandlingsanlæg for organisk affald (pulp til biogasanlæg)",
+  "klagertyper": [
+   "forening",
+   "ansoeger"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Kan der rejses indsigelse mod en forurenende virksomheds lokalisering efter miljøbeskyttelseslovens § 4, når placeringen ligger inden for en lokalplans anvendelsesbestemmelser?",
+    "svar": "Nej, i almindelighed ikke; hensynet anses varetaget ved lokalplanens vedtagelse, og spørgsmålet om væsentlig forurening afgøres efter lovens kapitel 5. Klagen over placeringen fik ikke medhold.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 4, stk. 1 og 2",
+     "planloven § 18",
+     "planloven § 19"
+    ],
+    "praksisudsagn": "Når en forurenende virksomhed kan etableres i overensstemmelse med anvendelsesbestemmelserne i en lokalplan, kan der i almindelighed ikke på grundlag af miljøbeskyttelseslovens § 4, stk. 2, rejses indsigelse mod lokaliseringen, da hensynet normalt er varetaget gennem lokalplanen. Om virksomheden giver anledning til væsentlig forurening, afgøres efter lovens kapitel 5.",
+    "afgoerende_fakta": [
+     "Anlæggets placering lå inden for lokalplanens anvendelsesbestemmelser",
+     "Kommunen havde i lokalplanen redegjort for hensynene bag placeringen",
+     "Anlægget var placeret i sammenhæng med et biogasanlæg med synergieffekt"
+    ],
+    "citat": "Det følger heraf, at når en forurenende virksomhed kan etableres i overensstemmelse med anvendelsesbestemmelserne i en lokalplan, kan der i almindelighed ikke på grundlag af § 4, stk. 2, rejses indsigelse mod lokaliseringen. Det skyldes, at det hensyn til omgivelserne, der har fundet udtryk i bestemmelsen, normalt vil være varetaget gennem behandlingen og vedtagelsen af lokalplanen.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er et anlæg, der forbehandler organisk affald til biomasse til biogasproduktion, i overensstemmelse med miljøbeskyttelseslovens formål om ressourceudnyttelse?",
+    "svar": "Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af, at anlægget og dets teknik er i overensstemmelse med lovens formål.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 1, stk. 2, nr. 3 og 5"
+    ],
+    "praksisudsagn": "Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af anlæggets overensstemmelse med lovens formål og lagde vægt på, at den nationale affaldsstrategi anerkender anvendelse af organisk affald til biogas, mens det er op til kommunerne at finde de rigtige løsninger.",
+    "afgoerende_fakta": [
+     "Anlægget oparbejder emballeret organisk affald, der tidligere gik til forbrænding, til pulp til biogas",
+     "Biogassen opgraderes til naturgas og distribueres via naturgasnettet"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet finder ikke grundlag for at tilsidesætte Faaborg-Midtfyn Kommunes vurdering af, at det omhandlede anlæg, herunder anlæggets teknik til udnyttelse af ressourcerne, er i overensstemmelse med miljøbeskyttelseslovens formål.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er lugtvilkår, der svarer til lugtvejledningens grænseværdier og bygger på en OML-beregning af afkasthøjde, tilstrækkelige til at begrænse lugtgener?",
+    "svar": "Ja; grænseværdierne svarer til lugtvejledningen, og nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af, at de kan overholdes med den ansøgte skorstenshøjde. Vilkåret blev dog præciseret til normal maksimal drift og 99 %-fraktiler.",
+    "type": "skoen",
+    "bestemmelser": [
+     "godkendelsesbekendtgørelsen § 21, stk. 1, nr. 9",
+     "Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder"
+    ],
+    "praksisudsagn": "Der skal i en miljøgodkendelse fastsættes vilkår om begrænsning af lugtgener med udgangspunkt i Miljøstyrelsens lugtvejledning. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af, at grænseværdierne kunne overholdes ved den OML-beregnede afkasthøjde, men præciserede, at grænseværdierne gælder ved normal maksimal drift som maksimale 99 %-fraktiler.",
+    "afgoerende_fakta": [
+     "Grænseværdier på 10 LE/m3 i åbent land og 5 LE/m3 i samlet bebyggelse",
+     "OML-beregning viste overholdelse med 11 m skorsten ved 15.500 LE/s og 35.000 m3/t",
+     "Vilkår om lukkede porte, døre og vinduer ved af- og pålæsning begrænser diffuse emissioner"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet finder ikke grundlag for at tilsidesætte Faaborg-Midtfyn Kommunes vurdering af, at lugtgrænserne kan overholdes ved etablering af den ansøgte skorstenshøjde.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal lugtgrænseværdier skærpes på grund af usikkerheden ved lugtmålinger?",
+    "svar": "Nej, ikke i sagen; myndigheden må vurdere skærpelse eller lempelse ud fra lugtens og områdets karakter, og kommunen havde vurderet, at grænseværdierne kunne overholdes uanset usikkerheden.",
+    "type": "skoen",
+    "bestemmelser": [
+     "Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder"
+    ],
+    "praksisudsagn": "Som følge af usikkerheden ved lugtmålinger må godkendelses- og tilsynsmyndigheden vurdere, om lugtvejledningens grænseværdi bør skærpes eller lempes afhængigt af lugtens og områdets karakter.",
+    "afgoerende_fakta": [
+     "Kommunen havde vurderet, at grænseværdierne kunne overholdes uanset usikkerhed"
+    ],
+    "citat": "For så vidt angår usikkerheden i lugtmålinger bemærker Miljø- og Fødevareklagenævnet, at godkendelses- og tilsynsmyndigheden – som følge af usikkerheden ved lugtmålinger – må vurdere, om den i lugtvejledningen anførte grænseværdi bør skærpes eller lempes afhængig af lugtens og områdets karakter.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal lugtbidrag fra en virksomhed kumuleres med lugtbidrag fra en anden virksomhed på samme matrikel?",
+    "svar": "Nej; lugtbidrag fra forskellige virksomheder behandles som udgangspunkt uafhængigt, og addition er kun relevant ved virksomheder af samme art med lugt af samme karakter, hvilket ikke var tilfældet.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder, afsnit 5.2"
+    ],
+    "praksisudsagn": "Efter lugtvejledningen adderes lugtbidrag fra samme virksomhed, mens bidrag fra forskellige virksomheder som udgangspunkt behandles uafhængigt; addition er kun relevant for virksomheder af samme art med lugtende stoffer af samme lugtkarakter. At virksomhederne ligger på samme matrikel gør dem ikke til samme virksomhed.",
+    "afgoerende_fakta": [
+     "Affaldsbehandlingsanlægget og biogasanlægget er ikke samme virksomhed",
+     "Virksomhederne er ikke af samme art og har ikke lugtemissioner af samme karakter"
+    ],
+    "citat": "Det fremgår heraf, at lugtbidrag fra samme virksomhed skal adderes. Lugtbidrag fra forskellige virksomheder skal derimod som udgangspunkt behandles uafhængigt af hinanden. Addition af lugtbidrag fra forskellige virksomheder vil alene være relevant, i det omfang det drejer sig om virksomheder af samme art, som udsender lugtende stoffer af samme lugtkarakter.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan der stilles vilkår om en ekstra præstationskontrol af lugtemissionen begrundet i sæsonvariation, når myndigheden ikke har begrundet behovet?",
+    "svar": "Nej; i overensstemmelse med almindelig praksis for affaldsbehandlingsanlæg bør der alene stilles vilkår om én kontrolmåling senest 3 måneder efter idriftsættelse, hvorefter tilsynsmyndigheden højst én gang årligt kan kræve målinger. Vilkår 21 blev ændret og vilkår 22 ophævet.",
+    "type": "skoen",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet fandt, at der i overensstemmelse med almindelig praksis for affaldsbehandlingsanlæg alene bør stilles vilkår om én kontrolmåling senest 3 måneder efter ibrugtagning, når myndigheden ikke har begrundet, hvorfor årstid og sæsonvariation har betydning for lugtpåvirkningen. Herefter kan tilsynsmyndigheden højst én gang årligt kræve målinger.",
+    "afgoerende_fakta": [
+     "Kommunen havde krævet en yderligere måling efter 5-6 måneder for at dokumentere sæsonvariation",
+     "Kommunen havde ikke begrundet, hvorfor årstid og sæsonvariation havde betydning"
+    ],
+    "citat": "På denne baggrund finder Miljø- og Fødevareklagenævnet, at der i overensstemmelse med almindelig praksis for affaldsbehandlingsanlæg alene bør stilles vilkår om en én kontrolmåling, som skal foretages senest 3 måneder efter, at anlægget er taget i brug.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan nævnet realitetsbehandle vilkår om prøveudtagning og analyse af affald fastsat efter slambekendtgørelsen i en miljøgodkendelse, og kan sådanne vilkår indgå i en miljøgodkendelse efter miljøbeskyttelseslovens § 33?",
+    "svar": "Nej; afgørelser efter slambekendtgørelsens §§ 10 og 11 kan ikke påklages, så nævnet afviste realitetsbehandling, men da de skal meddeles med hjemmel i miljøbeskyttelseslovens § 19, stk. 5, og ikke § 33, ophævede nævnet vilkårene, så kommunen kan træffe selvstændig afgørelse.",
+    "type": "formalitet",
+    "bestemmelser": [
+     "slambekendtgørelsen § 10, stk. 1 og 3",
+     "slambekendtgørelsen § 11, stk. 1 og 2",
+     "slambekendtgørelsen § 32, nr. 1",
+     "miljøbeskyttelsesloven § 19, stk. 5",
+     "miljøbeskyttelsesloven § 33"
+    ],
+    "praksisudsagn": "Vilkår om prøveudtagning og analyse fastsat efter slambekendtgørelsens §§ 10 og 11 kan ikke påklages til nævnet, og realitetsbehandling afvises. Da sådanne afgørelser meddeles med hjemmel i miljøbeskyttelseslovens § 19, stk. 5, hører de ikke hjemme i en miljøgodkendelse efter § 33 og ophæves, så kommunen kan træffe selvstændig afgørelse.",
+    "afgoerende_fakta": [
+     "Vilkårene var indsat i en miljøgodkendelse efter miljøbeskyttelseslovens § 33",
+     "Vilkårene angik prøveudtagning og analyse af affald til jordbrugsformål/biogasanlæg"
+    ],
+    "citat": "Da det følger af slambekendtgørelsens § 32, nr. 1, at kommunalbestyrelsens afgørelser efter §§ 10 og 11 ikke kan påklages til anden administrativ myndighed, afviser Miljø- og Fødevareklagenævnet at realitetsbehandle den del af virksomhedens klage, der vedrører vilkårene 33-36 og 38-39.",
+    "vaegt": "central",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 4, stk. 1 og 2",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "4",
+     "key": "miljøbeskyttelsesloven § 4",
+     "i_graf": true
+    },
+    {
+     "raw": "planloven § 18",
+     "retsakt_key": "planloven",
+     "paragraf": "18",
+     "key": "planloven § 18",
+     "i_graf": true
+    },
+    {
+     "raw": "planloven § 19",
+     "retsakt_key": "planloven",
+     "paragraf": "19",
+     "key": "planloven § 19",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 1, stk. 2, nr. 3 og 5",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "1",
+     "key": "miljøbeskyttelsesloven § 1",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "godkendelsesbekendtgørelsen § 21, stk. 1, nr. 9",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": "21",
+     "key": "miljøgodkendelsesbekendtgørelsen § 21",
+     "i_graf": true
+    },
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder, afsnit 5.2",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "slambekendtgørelsen § 10, stk. 1 og 3",
+     "retsakt_key": "slambekendtgørelsen",
+     "paragraf": "10",
+     "key": "slambekendtgørelsen § 10",
+     "i_graf": true
+    },
+    {
+     "raw": "slambekendtgørelsen § 11, stk. 1 og 2",
+     "retsakt_key": "slambekendtgørelsen",
+     "paragraf": "11",
+     "key": "slambekendtgørelsen § 11",
+     "i_graf": true
+    },
+    {
+     "raw": "slambekendtgørelsen § 32, nr. 1",
+     "retsakt_key": "slambekendtgørelsen",
+     "paragraf": "32",
+     "key": "slambekendtgørelsen § 32",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 19, stk. 5",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "19",
+     "key": "miljøbeskyttelsesloven § 19",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

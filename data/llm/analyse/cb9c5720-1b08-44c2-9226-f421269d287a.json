@@ -1,0 +1,227 @@
+{
+ "id": "cb9c5720-1b08-44c2-9226-f421269d287a",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 1989,
+  "output_tokens": 2860,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "MKN-100-00348"
+  ],
+  "dato": "2010-06-30",
+  "titel": "Miljøgodkendelse af [virksomhed1].",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/cb9c5720-1b08-44c2-9226-f421269d287a",
+  "udfald": [
+   "Stadfæstelse med ændring"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "industri/virksomhed (listevirksomhed)",
+   "miljøgodkendelse"
+  ]
+ },
+ "kilde_tegn": 3656,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:18:37",
+ "svar_tekst": "{\"resume\":\"Sagen angår Billund Kommunes reviderede miljøgodkendelse af en virksomhed på listepunkt G 201, hvor der tilføres en ny biomassekedel. Klagen vedrørte støv, svampesporer, støj og lugt. Miljøklagenævnet fandt, at vilkårene for støv og svampesporer var tilstrækkelige, men ændrede støjvilkåret, så natperioden gælder fra kl. 22 til 07. Nævnet pålagde desuden virksomheden at redegøre for mulighederne for at nedbringe lugtbelastningen i det tilstødende boligområde til 5 LE, hvorefter kommunen skal tage stilling til en eventuel skærpelse af lugtvilkåret. Afgørelsen blev i øvrigt stadfæstet.\",\"udfald\":\"Stadfæstelse med ændring\",\"projekttype\":\"energianlæg med biomassekedel (listepunkt G 201)\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Er vilkår om støvemission, der er fastsat i overensstemmelse med standardvilkårene for listepunktet, tilstrækkelige til at sikre omgivelserne mod uacceptable støvgener?\",\"svar\":\"Ja. Vilkårene svarede til standardvilkårene, og B-værdierne blev overholdt med de krævede skorstenshøjder, så virksomheden ikke påfører omgivelserne uacceptable støvgener.\",\"type\":\"skoen\",\"bestemmelser\":[\"godkendelsesbekendtgørelsen bilag 5, afsnit 2\",\"miljøbeskyttelsesloven § 33\"],\"praksisudsagn\":\"Nævnet lagde vægt på, at vilkårene for støv og øvrige emissioner var fastsat i overensstemmelse med standardvilkårene, og at B-værdierne for det højst tilladte immissionskoncentrationsbidrag ville blive overholdt med de krævede skorstenshøjder, og fandt derfor ikke, at virksomheden påførte omgivelserne uacceptable støvgener.\",\"afgoerende_fakta\":[\"Anlægget er omfattet af standardvilkår for listepunkt G 201\",\"B-værdierne overholdes med de krævede skorstenshøjder\"],\"citat\":\"Nævnet finder, at de stillede vilkår for støv og for øvrige emissioner er givet i overensstemmelse med standardvilkårene. Det fremgår af sagen, at B-værdierne for det højst tilladte immissionskoncentrationsbidrag vil blive overholdt med de krævede skorstenshøjder.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kræver risikoen for spredning af svampesporer fra skovflis særskilte vilkår, når miljøgodkendelsen ikke har beskrevet denne risiko?\",\"svar\":\"Nej. Selv om risikoen ikke var beskrevet, fandt nævnet, at vilkåret om håndtering af flis udgjorde en tilstrækkelig sikring mod spredning af stoffer, herunder svampesporer.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 33\"],\"praksisudsagn\":\"Nævnet anerkendte, at skovflis kan indeholde sundhedsskadelige svampesporer, men fandt, at et vilkår om håndtering af flis i den konkrete sag var tilstrækkeligt til at sikre mod spredning af svampesporer, selv om risikoen ikke var beskrevet i godkendelsen.\",\"afgoerende_fakta\":[\"Virksomheden anvender skovflis\",\"Risiko for emission af svampesporer var ikke beskrevet i godkendelsen\",\"Håndteringsmåden for flis er beskrevet og reguleret i vilkår 3.2\"],\"citat\":\"Håndteringsmåden for flis er beskrevet i miljøgodkendelsen, og nævnet finder, at vilkår 3.2 udgør en tilstrækkelig sikring mod spredning af stoffer, herunder svampesporer, fra den anvendte flis.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan der i et støjvilkår tillades daggrænseværdier i perioden kl. 06-07, når Miljøstyrelsens støjvejledning angiver natperioden til kl. 22-07?\",\"svar\":\"Nej, ikke uden særlig begrundelse. Da en sådan ikke forelå, blev grænsen mellem nat og dag ændret fra kl. 06 til kl. 07.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 33\",\"Miljøstyrelsens støjvejledning\"],\"praksisudsagn\":\"Nævnet lagde Miljøstyrelsens støjvejledning til grund, hvorefter natgrænseværdier bør gælde fra kl. 22-07, og fandt, at daggrænseværdier i perioden kl. 06-07 ikke kunne tillades, når der ikke i sagen sås nogen særlig begrundelse herfor.\",\"afgoerende_fakta\":[\"Vilkåret tillod daggrænseværdier fra kl. 06\",\"Der forelå ingen særlig begrundelse for afvigelse fra vejledningen\"],\"citat\":\"Miljøstyrelsens støjvejledning angiver, at natgrænseværdierne for støj bør gælde fra 22-7. Der ses i sagen ikke nogen særlig begrundelse for at tillade daggrænseværdier i perioden 6-7, hvorfor støjvilkåret revideres på dette punkt.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvilken lugtgrænse skal lægges til grund for boligområder, og skal en virksomhed, der belaster et tilstødende boligområde med mere end 5 LE, undersøge muligheden for at nedbringe belastningen?\",\"svar\":\"Nævnet henviste til sin praksis om at fastsætte 5 LE i boligområder og pålagde virksomheden, som efter præstationsmåling belaster boligområdet med 7 LE og tilfører en ny lugtkilde, at redegøre for de tekniske og økonomiske muligheder for at nå 5 LE, hvorefter kommunen skal tage stilling til en eventuel skærpelse.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 33\",\"miljøbeskyttelsesloven § 41\",\"Miljøstyrelsens lugtvejledning\"],\"praksisudsagn\":\"Miljøstyrelsens lugtvejledning anfører 5-10 LE for boligområder, og det har i en del år været nævnets praksis at fastsætte en grænse på 5 LE i boligområder. Når en virksomhed med en ny lugtkilde belaster et umiddelbart tilstødende boligområde med mere end 5 LE, kan nævnet pålægge virksomheden at redegøre for de tekniske og økonomiske muligheder for at nedbringe belastningen til 5 LE, så myndigheden derefter kan vurdere en skærpelse af vilkåret.\",\"afgoerende_fakta\":[\"Virksomheden havde hidtil en lugtgrænse på 10 LE uden for værket\",\"Anlæg af biomassekedel tilfører en ny lugtkilde\",\"Præstationsmåling viste en belastning på 7 LE i boligområdet\",\"Boligområdet grænser umiddelbart op til værket\"],\"citat\":\"Det har i en del år været nævnets praksis at fastsætte en grænse på 5 LE i boligområder. Med anlæg af en kedel for biomasse tilføres en ny lugtkilde. Virksomheden har foretaget en præstationsmåling, som viser, at virksomheden belaster boligområdet med 7 LE. Nævnet finder, at virksomheden skal undersøge muligheden for at bringe lugtbelastningen i boligområdet, som grænser umiddelbart op til værket, ned på 5 LE.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Sagen angår Billund Kommunes reviderede miljøgodkendelse af en virksomhed på listepunkt G 201, hvor der tilføres en ny biomassekedel. Klagen vedrørte støv, svampesporer, støj og lugt. Miljøklagenævnet fandt, at vilkårene for støv og svampesporer var tilstrækkelige, men ændrede støjvilkåret, så natperioden gælder fra kl. 22 til 07. Nævnet pålagde desuden virksomheden at redegøre for mulighederne for at nedbringe lugtbelastningen i det tilstødende boligområde til 5 LE, hvorefter kommunen skal tage stilling til en eventuel skærpelse af lugtvilkåret. Afgørelsen blev i øvrigt stadfæstet.",
+  "udfald": "Stadfæstelse med ændring",
+  "projekttype": "energianlæg med biomassekedel (listepunkt G 201)",
+  "klagertyper": [
+   "ukendt"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Er vilkår om støvemission, der er fastsat i overensstemmelse med standardvilkårene for listepunktet, tilstrækkelige til at sikre omgivelserne mod uacceptable støvgener?",
+    "svar": "Ja. Vilkårene svarede til standardvilkårene, og B-værdierne blev overholdt med de krævede skorstenshøjder, så virksomheden ikke påfører omgivelserne uacceptable støvgener.",
+    "type": "skoen",
+    "bestemmelser": [
+     "godkendelsesbekendtgørelsen bilag 5, afsnit 2",
+     "miljøbeskyttelsesloven § 33"
+    ],
+    "praksisudsagn": "Nævnet lagde vægt på, at vilkårene for støv og øvrige emissioner var fastsat i overensstemmelse med standardvilkårene, og at B-værdierne for det højst tilladte immissionskoncentrationsbidrag ville blive overholdt med de krævede skorstenshøjder, og fandt derfor ikke, at virksomheden påførte omgivelserne uacceptable støvgener.",
+    "afgoerende_fakta": [
+     "Anlægget er omfattet af standardvilkår for listepunkt G 201",
+     "B-værdierne overholdes med de krævede skorstenshøjder"
+    ],
+    "citat": "Nævnet finder, at de stillede vilkår for støv og for øvrige emissioner er givet i overensstemmelse med standardvilkårene. Det fremgår af sagen, at B-værdierne for det højst tilladte immissionskoncentrationsbidrag vil blive overholdt med de krævede skorstenshøjder.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kræver risikoen for spredning af svampesporer fra skovflis særskilte vilkår, når miljøgodkendelsen ikke har beskrevet denne risiko?",
+    "svar": "Nej. Selv om risikoen ikke var beskrevet, fandt nævnet, at vilkåret om håndtering af flis udgjorde en tilstrækkelig sikring mod spredning af stoffer, herunder svampesporer.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 33"
+    ],
+    "praksisudsagn": "Nævnet anerkendte, at skovflis kan indeholde sundhedsskadelige svampesporer, men fandt, at et vilkår om håndtering af flis i den konkrete sag var tilstrækkeligt til at sikre mod spredning af svampesporer, selv om risikoen ikke var beskrevet i godkendelsen.",
+    "afgoerende_fakta": [
+     "Virksomheden anvender skovflis",
+     "Risiko for emission af svampesporer var ikke beskrevet i godkendelsen",
+     "Håndteringsmåden for flis er beskrevet og reguleret i vilkår 3.2"
+    ],
+    "citat": "Håndteringsmåden for flis er beskrevet i miljøgodkendelsen, og nævnet finder, at vilkår 3.2 udgør en tilstrækkelig sikring mod spredning af stoffer, herunder svampesporer, fra den anvendte flis.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan der i et støjvilkår tillades daggrænseværdier i perioden kl. 06-07, når Miljøstyrelsens støjvejledning angiver natperioden til kl. 22-07?",
+    "svar": "Nej, ikke uden særlig begrundelse. Da en sådan ikke forelå, blev grænsen mellem nat og dag ændret fra kl. 06 til kl. 07.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 33",
+     "Miljøstyrelsens støjvejledning"
+    ],
+    "praksisudsagn": "Nævnet lagde Miljøstyrelsens støjvejledning til grund, hvorefter natgrænseværdier bør gælde fra kl. 22-07, og fandt, at daggrænseværdier i perioden kl. 06-07 ikke kunne tillades, når der ikke i sagen sås nogen særlig begrundelse herfor.",
+    "afgoerende_fakta": [
+     "Vilkåret tillod daggrænseværdier fra kl. 06",
+     "Der forelå ingen særlig begrundelse for afvigelse fra vejledningen"
+    ],
+    "citat": "Miljøstyrelsens støjvejledning angiver, at natgrænseværdierne for støj bør gælde fra 22-7. Der ses i sagen ikke nogen særlig begrundelse for at tillade daggrænseværdier i perioden 6-7, hvorfor støjvilkåret revideres på dette punkt.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvilken lugtgrænse skal lægges til grund for boligområder, og skal en virksomhed, der belaster et tilstødende boligområde med mere end 5 LE, undersøge muligheden for at nedbringe belastningen?",
+    "svar": "Nævnet henviste til sin praksis om at fastsætte 5 LE i boligområder og pålagde virksomheden, som efter præstationsmåling belaster boligområdet med 7 LE og tilfører en ny lugtkilde, at redegøre for de tekniske og økonomiske muligheder for at nå 5 LE, hvorefter kommunen skal tage stilling til en eventuel skærpelse.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 33",
+     "miljøbeskyttelsesloven § 41",
+     "Miljøstyrelsens lugtvejledning"
+    ],
+    "praksisudsagn": "Miljøstyrelsens lugtvejledning anfører 5-10 LE for boligområder, og det har i en del år været nævnets praksis at fastsætte en grænse på 5 LE i boligområder. Når en virksomhed med en ny lugtkilde belaster et umiddelbart tilstødende boligområde med mere end 5 LE, kan nævnet pålægge virksomheden at redegøre for de tekniske og økonomiske muligheder for at nedbringe belastningen til 5 LE, så myndigheden derefter kan vurdere en skærpelse af vilkåret.",
+    "afgoerende_fakta": [
+     "Virksomheden havde hidtil en lugtgrænse på 10 LE uden for værket",
+     "Anlæg af biomassekedel tilfører en ny lugtkilde",
+     "Præstationsmåling viste en belastning på 7 LE i boligområdet",
+     "Boligområdet grænser umiddelbart op til værket"
+    ],
+    "citat": "Det har i en del år været nævnets praksis at fastsætte en grænse på 5 LE i boligområder. Med anlæg af en kedel for biomasse tilføres en ny lugtkilde. Virksomheden har foretaget en præstationsmåling, som viser, at virksomheden belaster boligområdet med 7 LE. Nævnet finder, at virksomheden skal undersøge muligheden for at bringe lugtbelastningen i boligområdet, som grænser umiddelbart op til værket, ned på 5 LE.",
+    "vaegt": "central",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "godkendelsesbekendtgørelsen bilag 5, afsnit 2",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    },
+    {
+     "raw": "Miljøstyrelsens støjvejledning",
+     "retsakt_key": "støjvejledningen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 41",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "41",
+     "key": "miljøbeskyttelsesloven § 41",
+     "i_graf": true
+    },
+    {
+     "raw": "Miljøstyrelsens lugtvejledning",
+     "retsakt_key": "lugtvejledningen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

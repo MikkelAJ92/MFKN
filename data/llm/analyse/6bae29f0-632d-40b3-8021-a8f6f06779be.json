@@ -1,0 +1,124 @@
+{
+ "id": "6bae29f0-632d-40b3-8021-a8f6f06779be",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 1796,
+  "output_tokens": 1503,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00678"
+  ],
+  "dato": "2013-09-02",
+  "titel": "Afgørelse i sag om Fredderikssund Kommunes udledningstilladelse til Sillebro Å",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/6bae29f0-632d-40b3-8021-a8f6f06779be",
+  "udfald": [
+   "Afvisning"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "regnvandsbassin",
+   "spildevand/udledning",
+   "tilladelse"
+  ]
+ },
+ "kilde_tegn": 3086,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:18:35",
+ "svar_tekst": "{\"resume\":\"Sagen angik en klage over Frederikssund Kommunes udledningstilladelse til Sillebro Å via et regnvandsbassin. Afgørelsen var offentligt bekendtgjort den 24. maj 2013, og klagefristen udløb den 21. juni 2013. Kommunen havde i klagevejledningen angivet fristens udløb til kl. 12.00, selv om kommunens kontortid om fredagen sluttede kl. 14.00. Nævnet fandt, at fristen derfor udløb kl. 16.00, og at klagen, der var sendt pr. mail kl. 16.01, var for sent indgivet. Der forelå ikke særlige forhold, der kunne begrunde at se bort fra overskridelsen, og klagen blev afvist.\",\"udfald\":\"Afvisning\",\"projekttype\":\"udledning af regnvand via regnvandsbassin til vandløb\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Hvornår på dagen udløber klagefristen, når kommunen i klagevejledningen har angivet et tidspunkt, der ikke svarer til kommunens faktiske kontortidsophør?\",\"svar\":\"Har kommunen ikke angivet et korrekt tidspunkt, udløber fristen ved normal kontortids ophør, som efter udgangspunktet er kl. 16.00.\",\"type\":\"formalitet\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 93, stk. 1\"],\"praksisudsagn\":\"Efter almindelige forvaltningsretlige principper skal en klage være modtaget inden normal kontortids ophør, som er kl. 16.00, hvis ikke andet er anført. Angiver myndigheden i klagevejledningen et tidspunkt, der ikke svarer til dens faktiske kontortidsophør, er angivelsen ikke korrekt, og fristen udløber da efter udgangspunktet kl. 16.00.\",\"afgoerende_fakta\":[\"Afgørelsen blev offentligt bekendtgjort den 24. maj 2013, og fristen udløb fredag den 21. juni 2013\",\"Klagevejledningen angav fristens udløb til kl. 12.00\",\"Kommunens kontortid sluttede ifølge hjemmesiden kl. 14.00 om fredagen\"],\"citat\":\"Kommunens angivne klagefrist burde således have været fastsat i overensstemmelse med kommunens faktiske kontortidsophør. Da kommunen ikke har angivet korrekt tidspunkt, vil normal kontortidsophør i overensstemmelse med udgangspunktet være kl. 16.00.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er en klage sendt pr. mail ét minut efter klagefristens udløb rettidig, og kan der ses bort fra en så kort overskridelse?\",\"svar\":\"Nej. Klagen var for sent indgivet, og der forelå ikke særlige forhold, der kunne begrunde at se bort fra overskridelsen, selv om den var kort.\",\"type\":\"formalitet\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 93, stk. 1\"],\"praksisudsagn\":\"Nævnets praksis om klagefrister er restriktiv, fordi afgørelserne typisk berører flere parter med modsatrettede interesser. En klage indgivet efter fristens udløb vil normalt blive afvist, også selv om overskridelsen er kort, medmindre der foreligger særlige forhold.\",\"afgoerende_fakta\":[\"Klagen blev sendt pr. mail den 21. juni 2013 kl. 16.01\",\"Klagefristen udløb samme dag kl. 16.00\"],\"citat\":\"I nævnets vurdering af, om der er grundlag for at se bort fra overskridelsen af klagefristen, lægger nævnet afgørende vægt på, at afgørelsen typisk berører flere forskellige parter med modsatrettede interesser. Nævnets praksis med hensyn til klagefrister er derfor restriktiv. En klage, der er indgivet efter udløbet af klagefristen, vil normalt blive afvist, også selvom der er tale om kort overskridelse.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Sagen angik en klage over Frederikssund Kommunes udledningstilladelse til Sillebro Å via et regnvandsbassin. Afgørelsen var offentligt bekendtgjort den 24. maj 2013, og klagefristen udløb den 21. juni 2013. Kommunen havde i klagevejledningen angivet fristens udløb til kl. 12.00, selv om kommunens kontortid om fredagen sluttede kl. 14.00. Nævnet fandt, at fristen derfor udløb kl. 16.00, og at klagen, der var sendt pr. mail kl. 16.01, var for sent indgivet. Der forelå ikke særlige forhold, der kunne begrunde at se bort fra overskridelsen, og klagen blev afvist.",
+  "udfald": "Afvisning",
+  "projekttype": "udledning af regnvand via regnvandsbassin til vandløb",
+  "klagertyper": [
+   "ukendt"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Hvornår på dagen udløber klagefristen, når kommunen i klagevejledningen har angivet et tidspunkt, der ikke svarer til kommunens faktiske kontortidsophør?",
+    "svar": "Har kommunen ikke angivet et korrekt tidspunkt, udløber fristen ved normal kontortids ophør, som efter udgangspunktet er kl. 16.00.",
+    "type": "formalitet",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 93, stk. 1"
+    ],
+    "praksisudsagn": "Efter almindelige forvaltningsretlige principper skal en klage være modtaget inden normal kontortids ophør, som er kl. 16.00, hvis ikke andet er anført. Angiver myndigheden i klagevejledningen et tidspunkt, der ikke svarer til dens faktiske kontortidsophør, er angivelsen ikke korrekt, og fristen udløber da efter udgangspunktet kl. 16.00.",
+    "afgoerende_fakta": [
+     "Afgørelsen blev offentligt bekendtgjort den 24. maj 2013, og fristen udløb fredag den 21. juni 2013",
+     "Klagevejledningen angav fristens udløb til kl. 12.00",
+     "Kommunens kontortid sluttede ifølge hjemmesiden kl. 14.00 om fredagen"
+    ],
+    "citat": "Kommunens angivne klagefrist burde således have været fastsat i overensstemmelse med kommunens faktiske kontortidsophør. Da kommunen ikke har angivet korrekt tidspunkt, vil normal kontortidsophør i overensstemmelse med udgangspunktet være kl. 16.00.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er en klage sendt pr. mail ét minut efter klagefristens udløb rettidig, og kan der ses bort fra en så kort overskridelse?",
+    "svar": "Nej. Klagen var for sent indgivet, og der forelå ikke særlige forhold, der kunne begrunde at se bort fra overskridelsen, selv om den var kort.",
+    "type": "formalitet",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 93, stk. 1"
+    ],
+    "praksisudsagn": "Nævnets praksis om klagefrister er restriktiv, fordi afgørelserne typisk berører flere parter med modsatrettede interesser. En klage indgivet efter fristens udløb vil normalt blive afvist, også selv om overskridelsen er kort, medmindre der foreligger særlige forhold.",
+    "afgoerende_fakta": [
+     "Klagen blev sendt pr. mail den 21. juni 2013 kl. 16.01",
+     "Klagefristen udløb samme dag kl. 16.00"
+    ],
+    "citat": "I nævnets vurdering af, om der er grundlag for at se bort fra overskridelsen af klagefristen, lægger nævnet afgørende vægt på, at afgørelsen typisk berører flere forskellige parter med modsatrettede interesser. Nævnets praksis med hensyn til klagefrister er derfor restriktiv. En klage, der er indgivet efter udløbet af klagefristen, vil normalt blive afvist, også selvom der er tale om kort overskridelse.",
+    "vaegt": "central",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 93, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "93",
+     "key": "miljøbeskyttelsesloven § 93",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 93, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "93",
+     "key": "miljøbeskyttelsesloven § 93",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

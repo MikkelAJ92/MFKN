@@ -1,0 +1,299 @@
+{
+ "id": "7d08bb12-0df6-4b6b-8684-e1d4cc3dea67",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 4503,
+  "output_tokens": 3715,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00973"
+  ],
+  "dato": "2016-08-25",
+  "titel": "Afgørelse i sag om Ringsted Kommunes afgørelse om ekspropriation til kloakering på ejendommen [adresse1], Ringsted",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/7d08bb12-0df6-4b6b-8684-e1d4cc3dea67",
+  "udfald": [
+   "Stadfæstelse"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "spildevand/udledning"
+  ]
+ },
+ "kilde_tegn": 9092,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:18:34",
+ "svar_tekst": "{\"resume\":\"Sagen angik Ringsted Kommunes afgørelse om ekspropriation af rettigheder (servitut) over en privat ejendom til nykloakering. Klager bestred overholdelsen af en tidligere frivillig aftale om anlægget og erstatningens størrelse. Nævnet vurderede, om de formelle regler for gennemførelse af ekspropriationen var overholdt, og om kravene om lovlighed, aktualitet og nødvendighed, herunder proportionalitet, var opfyldt. Nævnet fandt alle betingelser opfyldt og stadfæstede afgørelsen. Spørgsmålet om erstatning hører under Taksationskommissionen.\",\"udfald\":\"Stadfæstelse\",\"projekttype\":\"ekspropriation til kloakledning (spildevandsanlæg)\",\"klagertyper\":[\"borger\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Hvilke oplysninger skal en kommunal spildevandsplan indeholde om berørte ejendomme for at være tilstrækkelig præcis til at danne grundlag for ekspropriation til kloakering?\",\"svar\":\"Spildevandsplanen var tilstrækkelig præcis. Et tekstafsnit om tinglysning af servitutter for anlæg på privat ejendom, kombineret med kortmateriale, der viste ejendommens planlagte kloakering, opfyldte spildevandsbekendtgørelsens § 5, stk. 1, nr. 10.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 58, stk. 1\",\"miljøbeskyttelsesloven § 32, stk. 1\",\"spildevandsbekendtgørelsen § 5, stk. 1, nr. 10\"],\"praksisudsagn\":\"Spildevandsplanen er grundlaget for ekspropriation til spildevandsanlæg og skal være tilstrækkelig præcis til at kunne udgøre et sådant grundlag. Hverken bekendtgørelsen eller vejledningen beskriver, hvordan oplysninger om pålæggelse af servitut skal fremlægges, men efter nævnets opfattelse kan et tekstafsnit kombineret med kortmateriale være fyldestgørende.\",\"afgoerende_fakta\":[\"Spildevandsplanen angav, at anlæg på privat ejendom skal tinglyses, og at pumper til én ejendom placeres på ejendommen med tinglyst servitut\",\"Kortmaterialet viste, at ejendommen var planlagt kloakeret i perioden 2012-2015\"],\"citat\":\"Det bemærkes, at det ikke er nærmere beskrevet i spildevandsbekendtgørelsen eller vejledningen hertil, hvorledes oplysningerne om pålæggelse af en servitut skal fremlægges, men det er Natur- og Miljøklagenævnets opfattelse, at et tekstafsnit kombineret med kortmateriale kan være fyldestgørende.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kræver lovlighedskravet ved ekspropriation til kloakledninger, at der er meddelt en tilladelse efter miljøbeskyttelsesloven, når anlægget ikke indebærer udledning af spildevand?\",\"svar\":\"Nævnet lagde kommunens oplysning til grund om, at der ikke kræves udledningstilladelse til et ledningsanlæg uden udledning, og fandt lovlighedskravet opfyldt, idet ekspropriationen var i overensstemmelse med spildevandsplanen. Nævnet begrundede ikke tilladelsesspørgsmålet nærmere.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 58, stk. 1\",\"grundloven § 73\"],\"praksisudsagn\":\"Ekspropriation efter miljøbeskyttelsesloven skal administreres under hensyn til grundlovens § 73 og skal være lovlig, nødvendig og tidsmæssigt aktuel. Lovlighedskravet indebærer, at der er meddelt gyldig tilladelse til anlægget og fornødne tilladelser efter anden lovgivning, og at ekspropriationens formål er i overensstemmelse med den gældende spildevandsplan.\",\"afgoerende_fakta\":[\"Der var tale om et spildevandsteknisk anlæg i form af ledninger uden udledning af spildevand\",\"Kommunen havde ikke udstedt udledningstilladelser\"],\"citat\":\"I lovlighedskravet ligger , at der skal være meddelt en gyldig tilladelse til anlægget samt de tilladelser eller dispensationer, som er fornødne efter anden lovgivning. Endvidere skal ekspropriationens formål være i overensstemmelse med den gældende spildevandsplan.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er aktualitetskravet opfyldt, når spildevandsplanen fastsætter kloakering af ejendommen i en bestemt periode, og kloakeringen allerede er gennemført?\",\"svar\":\"Ja. Aktualitetskravet var opfyldt, da ejendommen efter planen skulle kloakeres i 2012-2015, og kloakeringen allerede var gennemført.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 58, stk. 1\",\"grundloven § 73\"],\"praksisudsagn\":\"Aktualitetskravet indebærer bl.a., at realiseringen af spildevandsplanen skal være nært forestående. Nævnet lagde vægt på planens tidsangivelse for kloakeringen og på, at anlægget allerede var etableret.\",\"afgoerende_fakta\":[\"Spildevandsplanen fastsatte kloakering af ejendommen i 2012-2015\",\"Kloakeringen var allerede gennemført\"],\"citat\":\"I aktualitetskravet ligger bl.a. , at realiseringen af spildevandsplanen skal være nært forestående.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er ekspropriation af rettigheder til en kloakledning over privat ejendom nødvendig og proportional, når en tidligere frivillig aftale er bestridt af ejeren, og linjeføringen er fagligt begrundet?\",\"svar\":\"Ja. Ekspropriationen var nødvendig, fordi parterne ikke kunne opnå enighed, og linjeføringen skyldtes faldforhold og afstande til de ejendomme, der skulle tilsluttes. Det indgik, at der alene blev eksproprieret rettigheder og ikke ejendomsretten.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 58, stk. 1\",\"miljøbeskyttelsesloven § 58, stk. 3\",\"grundloven § 73\"],\"praksisudsagn\":\"Nødvendighedskravet indebærer, at ekspropriationen skal være nødvendig for virkeliggørelsen af spildevandsplanen, hvilket forudsætter, at rettighederne ikke kan erhverves ved frivillig afståelse. Efter proportionalitetsprincippet kan ekspropriation ikke gennemføres, hvis formålet kan nås på en mindre indgribende måde. Nævnet lagde vægt på den tekniske begrundelse for linjeføringen, på parternes manglende enighed og på, at der alene blev eksproprieret rettigheder.\",\"afgoerende_fakta\":[\"Der var indgået en frivillig erstatningsaftale i 2010, som klager senere bestred\",\"Ændringen i linjeføringen skyldtes faldforhold på ejendommen og afstande til ejendomme, der skulle tilsluttes\",\"Der blev alene eksproprieret rettigheder, ikke ejendomsretten\"],\"citat\":\"Under henvisning hertil og da parterne ikke har kunnet opnå enighed, finder nævnet, at ekspropriationen må anses for nødvendig. Det indgår endvidere i nævnets vurdering, at der alene er tale om ekspropriation af rettigheder - og ikke af selve ejendomsretten - over ejendommen.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er reglerne om gennemførelse af ekspropriation, herunder indvarsling og åstedsforretning, overholdt?\",\"svar\":\"Ja. På baggrund af sagens oplysninger fandt nævnet reglerne overholdt, uden nærmere begrundelse.\",\"type\":\"proces\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 60\",\"lov om offentlige veje § 99-102\"],\"praksisudsagn\":\"Ved gennemførelse af ekspropriation efter miljøbeskyttelsesloven finder vejlovens §§ 99-102 tilsvarende anvendelse. Nævnet fandt på baggrund af sagens oplysninger om indvarsling og åstedsforretning reglerne overholdt.\",\"afgoerende_fakta\":[\"Der var foretaget indvarsling og afholdt åstedsforretning\"],\"citat\":\"På baggrund af oplysningerne i sagen om gennemførelse af ekspropriation, herunder om indvarsling og afholdelse af åstedsforretning, er det nævnets opfattelse, at reglerne må anses for at være overholdt.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan nævnet tage stilling til erstatningens størrelse ved ekspropriation efter miljøbeskyttelsesloven?\",\"svar\":\"Nej. Nævnet kan ikke tage stilling til økonomiske spørgsmål. Erstatningens størrelse må indbringes for Taksationskommissionen.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"Natur- og Miljøklagenævnet kan ikke tage stilling til økonomiske spørgsmål i forbindelse med gennemførelsen af ekspropriationen. Spørgsmålet om erstatningens størrelse henhører under Taksationskommissionen.\",\"afgoerende_fakta\":[\"Klager bestred erstatningens størrelse\"],\"citat\":\"Det bemærkes, at Natur- og Miljøklagenævnet kan ikke tage stilling til økonomiske spørgsmål i forbindelse med gennemførelsen af ekspropriationen. Spørgsmålet om erstatningens størrelse må i stedet indbringes for Taksationskommissionen.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Sagen angik Ringsted Kommunes afgørelse om ekspropriation af rettigheder (servitut) over en privat ejendom til nykloakering. Klager bestred overholdelsen af en tidligere frivillig aftale om anlægget og erstatningens størrelse. Nævnet vurderede, om de formelle regler for gennemførelse af ekspropriationen var overholdt, og om kravene om lovlighed, aktualitet og nødvendighed, herunder proportionalitet, var opfyldt. Nævnet fandt alle betingelser opfyldt og stadfæstede afgørelsen. Spørgsmålet om erstatning hører under Taksationskommissionen.",
+  "udfald": "Stadfæstelse",
+  "projekttype": "ekspropriation til kloakledning (spildevandsanlæg)",
+  "klagertyper": [
+   "borger"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Hvilke oplysninger skal en kommunal spildevandsplan indeholde om berørte ejendomme for at være tilstrækkelig præcis til at danne grundlag for ekspropriation til kloakering?",
+    "svar": "Spildevandsplanen var tilstrækkelig præcis. Et tekstafsnit om tinglysning af servitutter for anlæg på privat ejendom, kombineret med kortmateriale, der viste ejendommens planlagte kloakering, opfyldte spildevandsbekendtgørelsens § 5, stk. 1, nr. 10.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 58, stk. 1",
+     "miljøbeskyttelsesloven § 32, stk. 1",
+     "spildevandsbekendtgørelsen § 5, stk. 1, nr. 10"
+    ],
+    "praksisudsagn": "Spildevandsplanen er grundlaget for ekspropriation til spildevandsanlæg og skal være tilstrækkelig præcis til at kunne udgøre et sådant grundlag. Hverken bekendtgørelsen eller vejledningen beskriver, hvordan oplysninger om pålæggelse af servitut skal fremlægges, men efter nævnets opfattelse kan et tekstafsnit kombineret med kortmateriale være fyldestgørende.",
+    "afgoerende_fakta": [
+     "Spildevandsplanen angav, at anlæg på privat ejendom skal tinglyses, og at pumper til én ejendom placeres på ejendommen med tinglyst servitut",
+     "Kortmaterialet viste, at ejendommen var planlagt kloakeret i perioden 2012-2015"
+    ],
+    "citat": "Det bemærkes, at det ikke er nærmere beskrevet i spildevandsbekendtgørelsen eller vejledningen hertil, hvorledes oplysningerne om pålæggelse af en servitut skal fremlægges, men det er Natur- og Miljøklagenævnets opfattelse, at et tekstafsnit kombineret med kortmateriale kan være fyldestgørende.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kræver lovlighedskravet ved ekspropriation til kloakledninger, at der er meddelt en tilladelse efter miljøbeskyttelsesloven, når anlægget ikke indebærer udledning af spildevand?",
+    "svar": "Nævnet lagde kommunens oplysning til grund om, at der ikke kræves udledningstilladelse til et ledningsanlæg uden udledning, og fandt lovlighedskravet opfyldt, idet ekspropriationen var i overensstemmelse med spildevandsplanen. Nævnet begrundede ikke tilladelsesspørgsmålet nærmere.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 58, stk. 1",
+     "grundloven § 73"
+    ],
+    "praksisudsagn": "Ekspropriation efter miljøbeskyttelsesloven skal administreres under hensyn til grundlovens § 73 og skal være lovlig, nødvendig og tidsmæssigt aktuel. Lovlighedskravet indebærer, at der er meddelt gyldig tilladelse til anlægget og fornødne tilladelser efter anden lovgivning, og at ekspropriationens formål er i overensstemmelse med den gældende spildevandsplan.",
+    "afgoerende_fakta": [
+     "Der var tale om et spildevandsteknisk anlæg i form af ledninger uden udledning af spildevand",
+     "Kommunen havde ikke udstedt udledningstilladelser"
+    ],
+    "citat": "I lovlighedskravet ligger , at der skal være meddelt en gyldig tilladelse til anlægget samt de tilladelser eller dispensationer, som er fornødne efter anden lovgivning. Endvidere skal ekspropriationens formål være i overensstemmelse med den gældende spildevandsplan.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er aktualitetskravet opfyldt, når spildevandsplanen fastsætter kloakering af ejendommen i en bestemt periode, og kloakeringen allerede er gennemført?",
+    "svar": "Ja. Aktualitetskravet var opfyldt, da ejendommen efter planen skulle kloakeres i 2012-2015, og kloakeringen allerede var gennemført.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 58, stk. 1",
+     "grundloven § 73"
+    ],
+    "praksisudsagn": "Aktualitetskravet indebærer bl.a., at realiseringen af spildevandsplanen skal være nært forestående. Nævnet lagde vægt på planens tidsangivelse for kloakeringen og på, at anlægget allerede var etableret.",
+    "afgoerende_fakta": [
+     "Spildevandsplanen fastsatte kloakering af ejendommen i 2012-2015",
+     "Kloakeringen var allerede gennemført"
+    ],
+    "citat": "I aktualitetskravet ligger bl.a. , at realiseringen af spildevandsplanen skal være nært forestående.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er ekspropriation af rettigheder til en kloakledning over privat ejendom nødvendig og proportional, når en tidligere frivillig aftale er bestridt af ejeren, og linjeføringen er fagligt begrundet?",
+    "svar": "Ja. Ekspropriationen var nødvendig, fordi parterne ikke kunne opnå enighed, og linjeføringen skyldtes faldforhold og afstande til de ejendomme, der skulle tilsluttes. Det indgik, at der alene blev eksproprieret rettigheder og ikke ejendomsretten.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 58, stk. 1",
+     "miljøbeskyttelsesloven § 58, stk. 3",
+     "grundloven § 73"
+    ],
+    "praksisudsagn": "Nødvendighedskravet indebærer, at ekspropriationen skal være nødvendig for virkeliggørelsen af spildevandsplanen, hvilket forudsætter, at rettighederne ikke kan erhverves ved frivillig afståelse. Efter proportionalitetsprincippet kan ekspropriation ikke gennemføres, hvis formålet kan nås på en mindre indgribende måde. Nævnet lagde vægt på den tekniske begrundelse for linjeføringen, på parternes manglende enighed og på, at der alene blev eksproprieret rettigheder.",
+    "afgoerende_fakta": [
+     "Der var indgået en frivillig erstatningsaftale i 2010, som klager senere bestred",
+     "Ændringen i linjeføringen skyldtes faldforhold på ejendommen og afstande til ejendomme, der skulle tilsluttes",
+     "Der blev alene eksproprieret rettigheder, ikke ejendomsretten"
+    ],
+    "citat": "Under henvisning hertil og da parterne ikke har kunnet opnå enighed, finder nævnet, at ekspropriationen må anses for nødvendig. Det indgår endvidere i nævnets vurdering, at der alene er tale om ekspropriation af rettigheder - og ikke af selve ejendomsretten - over ejendommen.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er reglerne om gennemførelse af ekspropriation, herunder indvarsling og åstedsforretning, overholdt?",
+    "svar": "Ja. På baggrund af sagens oplysninger fandt nævnet reglerne overholdt, uden nærmere begrundelse.",
+    "type": "proces",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 60",
+     "lov om offentlige veje § 99-102"
+    ],
+    "praksisudsagn": "Ved gennemførelse af ekspropriation efter miljøbeskyttelsesloven finder vejlovens §§ 99-102 tilsvarende anvendelse. Nævnet fandt på baggrund af sagens oplysninger om indvarsling og åstedsforretning reglerne overholdt.",
+    "afgoerende_fakta": [
+     "Der var foretaget indvarsling og afholdt åstedsforretning"
+    ],
+    "citat": "På baggrund af oplysningerne i sagen om gennemførelse af ekspropriation, herunder om indvarsling og afholdelse af åstedsforretning, er det nævnets opfattelse, at reglerne må anses for at være overholdt.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan nævnet tage stilling til erstatningens størrelse ved ekspropriation efter miljøbeskyttelsesloven?",
+    "svar": "Nej. Nævnet kan ikke tage stilling til økonomiske spørgsmål. Erstatningens størrelse må indbringes for Taksationskommissionen.",
+    "type": "formalitet",
+    "bestemmelser": [],
+    "praksisudsagn": "Natur- og Miljøklagenævnet kan ikke tage stilling til økonomiske spørgsmål i forbindelse med gennemførelsen af ekspropriationen. Spørgsmålet om erstatningens størrelse henhører under Taksationskommissionen.",
+    "afgoerende_fakta": [
+     "Klager bestred erstatningens størrelse"
+    ],
+    "citat": "Det bemærkes, at Natur- og Miljøklagenævnet kan ikke tage stilling til økonomiske spørgsmål i forbindelse med gennemførelsen af ekspropriationen. Spørgsmålet om erstatningens størrelse må i stedet indbringes for Taksationskommissionen.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 58, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "58",
+     "key": "miljøbeskyttelsesloven § 58",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 32, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "32",
+     "key": "miljøbeskyttelsesloven § 32",
+     "i_graf": true
+    },
+    {
+     "raw": "spildevandsbekendtgørelsen § 5, stk. 1, nr. 10",
+     "retsakt_key": "spildevandsbekendtgørelsen",
+     "paragraf": "5",
+     "key": "spildevandsbekendtgørelsen § 5",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 58, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "58",
+     "key": "miljøbeskyttelsesloven § 58",
+     "i_graf": true
+    },
+    {
+     "raw": "grundloven § 73",
+     "retsakt_key": "grundloven",
+     "paragraf": "73",
+     "key": "grundloven § 73",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 58, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "58",
+     "key": "miljøbeskyttelsesloven § 58",
+     "i_graf": true
+    },
+    {
+     "raw": "grundloven § 73",
+     "retsakt_key": "grundloven",
+     "paragraf": "73",
+     "key": "grundloven § 73",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 58, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "58",
+     "key": "miljøbeskyttelsesloven § 58",
+     "i_graf": true
+    },
+    {
+     "raw": "grundloven § 73",
+     "retsakt_key": "grundloven",
+     "paragraf": "73",
+     "key": "grundloven § 73",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 60",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "60",
+     "key": "miljøbeskyttelsesloven § 60",
+     "i_graf": true
+    },
+    {
+     "raw": "lov om offentlige veje § 99-102",
+     "retsakt_key": null,
+     "paragraf": "99",
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

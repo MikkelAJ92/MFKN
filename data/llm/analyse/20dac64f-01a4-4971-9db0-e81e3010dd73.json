@@ -1,0 +1,92 @@
+{
+ "id": "20dac64f-01a4-4971-9db0-e81e3010dd73",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 769,
+  "output_tokens": 846,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00386"
+  ],
+  "dato": "2011-05-30",
+  "titel": "Jammerbugt Kommune - Genbrugsplads - […] - Godkendelse",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/20dac64f-01a4-4971-9db0-e81e3010dd73",
+  "udfald": [],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "affald",
+   "miljøgodkendelse"
+  ]
+ },
+ "kilde_tegn": 1113,
+ "fuld_tekst": true,
+ "oprettet": "2026-12-07T16:19:47",
+ "svar_tekst": "{\"resume\":\"Sagen angik en klage over Jammerbugt Kommunes godkendelse af en genbrugsplads. Klageren, en privatperson, betalte ikke klagegebyret på 500 kr. inden den frist, der var fastsat i nævnets faktura. Natur- og Miljøklagenævnet besluttede derfor, at klagen ikke ville blive behandlet. Nævnets afgørelse om gebyrspørgsmål kan ikke indbringes for anden administrativ myndighed.\",\"udfald\":\"Afvisning (klagen behandles ikke pga. manglende klagegebyr)\",\"projekttype\":\"genbrugsplads\",\"klagertyper\":[\"borger\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Skal en klage behandles, når klageren ikke har indbetalt klagegebyret inden den frist, der er fastsat i nævnets faktura?\",\"svar\":\"Nej. Er gebyret ikke indbetalt inden udløbet af den fastsatte frist, behandles klagen ikke, og et gebyr indbetalt efter forfaldsdatoen returneres.\",\"type\":\"formalitet\",\"bestemmelser\":[\"bekendtgørelse nr. 1673 af 22. december 2010 om gebyr for indbringelse af klager for Natur- og Miljøklagenævnet\",\"bekendtgørelse nr. 1673 af 22. december 2010 § 2, stk. 3\"],\"praksisudsagn\":\"Ved klage til nævnet skal der indbetales et klagegebyr (500 kr. for privatpersoner, 3.000 kr. for andre) inden for en fastsat frist. Indbetales gebyret ikke inden fristens udløb, behandles klagen ikke. Nævnets afgørelse om gebyrspørgsmål kan ikke indbringes for anden administrativ myndighed.\",\"afgoerende_fakta\":[\"Nævnet havde ikke modtaget klagegebyret på 500 kr. senest på den betalingsdato, der var fastsat i fakturaen\"],\"citat\":\"Natur- og Miljøklagenævnet har ikke modtaget et klagegebyr på 500 kr. fra Dem i ovennævnte sag senest på betalingsdatoen, som er fastsat i faktura herfra. Klagen vil derfor ikke blive behandlet.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Sagen angik en klage over Jammerbugt Kommunes godkendelse af en genbrugsplads. Klageren, en privatperson, betalte ikke klagegebyret på 500 kr. inden den frist, der var fastsat i nævnets faktura. Natur- og Miljøklagenævnet besluttede derfor, at klagen ikke ville blive behandlet. Nævnets afgørelse om gebyrspørgsmål kan ikke indbringes for anden administrativ myndighed.",
+  "udfald": "Afvisning (klagen behandles ikke pga. manglende klagegebyr)",
+  "projekttype": "genbrugsplads",
+  "klagertyper": [
+   "borger"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Skal en klage behandles, når klageren ikke har indbetalt klagegebyret inden den frist, der er fastsat i nævnets faktura?",
+    "svar": "Nej. Er gebyret ikke indbetalt inden udløbet af den fastsatte frist, behandles klagen ikke, og et gebyr indbetalt efter forfaldsdatoen returneres.",
+    "type": "formalitet",
+    "bestemmelser": [
+     "bekendtgørelse nr. 1673 af 22. december 2010 om gebyr for indbringelse af klager for Natur- og Miljøklagenævnet",
+     "bekendtgørelse nr. 1673 af 22. december 2010 § 2, stk. 3"
+    ],
+    "praksisudsagn": "Ved klage til nævnet skal der indbetales et klagegebyr (500 kr. for privatpersoner, 3.000 kr. for andre) inden for en fastsat frist. Indbetales gebyret ikke inden fristens udløb, behandles klagen ikke. Nævnets afgørelse om gebyrspørgsmål kan ikke indbringes for anden administrativ myndighed.",
+    "afgoerende_fakta": [
+     "Nævnet havde ikke modtaget klagegebyret på 500 kr. senest på den betalingsdato, der var fastsat i fakturaen"
+    ],
+    "citat": "Natur- og Miljøklagenævnet har ikke modtaget et klagegebyr på 500 kr. fra Dem i ovennævnte sag senest på betalingsdatoen, som er fastsat i faktura herfra. Klagen vil derfor ikke blive behandlet.",
+    "vaegt": "central",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "bekendtgørelse nr. 1673 af 22. december 2010 om gebyr for indbringelse af klager for Natur- og Miljøklagenævnet",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "bekendtgørelse nr. 1673 af 22. december 2010 § 2, stk. 3",
+     "retsakt_key": null,
+     "paragraf": "2",
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

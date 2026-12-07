@@ -1,0 +1,90 @@
+{
+ "id": "581f8e3a-d458-4b8f-8b68-7e552cf70e38",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 834,
+  "output_tokens": 1112,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "21/10103"
+  ],
+  "dato": "2021-10-15",
+  "titel": "Afvisning af klage i sag om orientering til borgere i Kværs om aktivitet på V1s byggeplads, A1, 6300 Gråsten",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/581f8e3a-d458-4b8f-8b68-7e552cf70e38",
+  "udfald": [
+   "Afvisning"
+  ],
+  "lovomraader": [
+   "Miljøvurdering af konkrete projekter",
+   "Miljøvurdering af planer og programmer"
+  ],
+  "emner": [
+   "tilladelse",
+   "husdyrbrug/biogas",
+   "jordforurening",
+   "miljøgodkendelse"
+  ]
+ },
+ "kilde_tegn": 967,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:20:00",
+ "svar_tekst": "{\"resume\":\"Sagen angår en klage over Sønderborg Kommunes orientering af 8. juli 2021 til borgere om graveaktivitet på en byggeplads. Miljø- og Fødevareklagenævnet afviste at realitetsbehandle klagen med henvisning til § 1, stk. 1, jf. stk. 3, i lov om Miljø- og Fødevareklagenævnet. Den foreliggende tekst indeholder ikke nævnets nærmere begrundelse for afvisningen. Klagegebyret blev tilbagebetalt.\",\"udfald\":\"Afvisning\",\"projekttype\":\"graveaktivitet på byggeplads\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan nævnet realitetsbehandle en klage over en kommunes orientering til borgere om graveaktivitet på en byggeplads?\",\"svar\":\"Nej. Nævnet afviste at realitetsbehandle klagen med henvisning til § 1, stk. 1, jf. stk. 3, i lov om Miljø- og Fødevareklagenævnet. Den foreliggende tekst indeholder ikke nævnets nærmere begrundelse.\",\"type\":\"formalitet\",\"bestemmelser\":[\"lov om Miljø- og Fødevareklagenævnet § 1, stk. 1\",\"lov om Miljø- og Fødevareklagenævnet § 1, stk. 3\"],\"praksisudsagn\":\"Nævnet afviste at realitetsbehandle en klage over en kommunes orientering til borgere om graveaktivitet. Den foreliggende tekst indeholder ikke nævnets nærmere begrundelse for afvisningen.\",\"afgoerende_fakta\":[\"Det påklagede var kommunens orientering til borgere om graveaktivitet på en byggeplads\"],\"citat\":\"Miljø- og Fødevareklagenævnet afviser at realitetsbehandle klage over Sønderborg Kommunes orientering af 8. juli 2021 om graveaktivitet på V1s byggeplads, A1, 6300 Gråsten.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Sagen angår en klage over Sønderborg Kommunes orientering af 8. juli 2021 til borgere om graveaktivitet på en byggeplads. Miljø- og Fødevareklagenævnet afviste at realitetsbehandle klagen med henvisning til § 1, stk. 1, jf. stk. 3, i lov om Miljø- og Fødevareklagenævnet. Den foreliggende tekst indeholder ikke nævnets nærmere begrundelse for afvisningen. Klagegebyret blev tilbagebetalt.",
+  "udfald": "Afvisning",
+  "projekttype": "graveaktivitet på byggeplads",
+  "klagertyper": [
+   "ukendt"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Kan nævnet realitetsbehandle en klage over en kommunes orientering til borgere om graveaktivitet på en byggeplads?",
+    "svar": "Nej. Nævnet afviste at realitetsbehandle klagen med henvisning til § 1, stk. 1, jf. stk. 3, i lov om Miljø- og Fødevareklagenævnet. Den foreliggende tekst indeholder ikke nævnets nærmere begrundelse.",
+    "type": "formalitet",
+    "bestemmelser": [
+     "lov om Miljø- og Fødevareklagenævnet § 1, stk. 1",
+     "lov om Miljø- og Fødevareklagenævnet § 1, stk. 3"
+    ],
+    "praksisudsagn": "Nævnet afviste at realitetsbehandle en klage over en kommunes orientering til borgere om graveaktivitet. Den foreliggende tekst indeholder ikke nævnets nærmere begrundelse for afvisningen.",
+    "afgoerende_fakta": [
+     "Det påklagede var kommunens orientering til borgere om graveaktivitet på en byggeplads"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet afviser at realitetsbehandle klage over Sønderborg Kommunes orientering af 8. juli 2021 om graveaktivitet på V1s byggeplads, A1, 6300 Gråsten.",
+    "vaegt": "central",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "lov om Miljø- og Fødevareklagenævnet § 1, stk. 1",
+     "retsakt_key": "mfkn-loven",
+     "paragraf": "1",
+     "key": "mfkn-loven § 1",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

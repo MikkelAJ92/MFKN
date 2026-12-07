@@ -1,0 +1,90 @@
+{
+ "id": "96ca1787-c8d7-42bb-8be6-6aa0f1f739e5",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 1307,
+  "output_tokens": 1104,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00543"
+  ],
+  "dato": "2012-11-20",
+  "titel": "Afgørelse i sag om klage over støvgener fra parkeringsplads ved [...]",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/96ca1787-c8d7-42bb-8be6-6aa0f1f739e5",
+  "udfald": [
+   "Ophævelse og hjemvisning"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "vejanlæg",
+   "påbud",
+   "luft/røg/støv"
+  ]
+ },
+ "kilde_tegn": 1982,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:19:13",
+ "svar_tekst": "{\"resume\":\"Kommunen havde afslået at meddele påbud efter miljøbeskyttelseslovens § 42 om begrænsning af støvgener fra en parkeringsplads, fordi aktiviteterne på parkeringspladsen efter kommunens vurdering ikke udgjorde en erhvervsvirksomhed i lovens forstand. Natur- og Miljøklagenævnet var ikke enig. Nævnet lagde vægt på, at parkeringspladsen var en integreret del af et historisk mindesmærke, som er åbent for offentligheden og drives som kulturinstitution/museum. Nævnet ophævede afgørelsen og hjemviste sagen til fornyet behandling i kommunen.\",\"udfald\":\"Ophævelse og hjemvisning\",\"projekttype\":\"parkeringsplads ved kulturinstitution/museum (historisk mindesmærke)\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan en parkeringsplads, der er en integreret del af en offentligt tilgængelig kulturinstitution eller et museum, anses som en erhvervsvirksomhed, så kommunen kan meddele påbud efter miljøbeskyttelseslovens § 42?\",\"svar\":\"Ja. Parkeringspladsen må opfattes som en del af den erhvervsmæssige udnyttelse af et historisk mindesmærke, der er åbent for offentligheden og drives som kulturinstitution/museum. Den er derfor omfattet af begrebet erhvervsvirksomhed i miljøbeskyttelseslovens § 42.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 42, stk. 1\"],\"praksisudsagn\":\"En parkeringsplads, der udgør en integreret del af en offentligt tilgængelig kulturinstitution/museum, kan anses som en del af en erhvervsmæssig udnyttelse og dermed være en erhvervsvirksomhed, som kan meddeles påbud efter miljøbeskyttelseslovens § 42. Nævnet lagde vægt på parkeringspladsens tilknytning til institutionens drift.\",\"afgoerende_fakta\":[\"Parkeringspladsen udgør en integreret del af et historisk mindesmærke\",\"Mindesmærket er åbent for offentligheden\",\"Mindesmærket drives som 'kulturinstitution, museum m.v.'\",\"Kommunen havde afvist påbud alene med den begrundelse, at der ikke var tale om en erhvervsvirksomhed\"],\"citat\":\"Natur- og Miljøklagenævnet er ikke enig i kommunens vurdering. Nævnet lægger herved vægt på, at parkeringspladsen udgør en integreret del af [...], som er åben for offentligheden og drives som 'kulturinstitution, museum m.v.'. Det er nævnets vurdering, at parkeringspladsen må opfattes som en del af denne 'erhvervsmæssige' udnyttelse af et historisk mindesmærke.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Kommunen havde afslået at meddele påbud efter miljøbeskyttelseslovens § 42 om begrænsning af støvgener fra en parkeringsplads, fordi aktiviteterne på parkeringspladsen efter kommunens vurdering ikke udgjorde en erhvervsvirksomhed i lovens forstand. Natur- og Miljøklagenævnet var ikke enig. Nævnet lagde vægt på, at parkeringspladsen var en integreret del af et historisk mindesmærke, som er åbent for offentligheden og drives som kulturinstitution/museum. Nævnet ophævede afgørelsen og hjemviste sagen til fornyet behandling i kommunen.",
+  "udfald": "Ophævelse og hjemvisning",
+  "projekttype": "parkeringsplads ved kulturinstitution/museum (historisk mindesmærke)",
+  "klagertyper": [
+   "ukendt"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Kan en parkeringsplads, der er en integreret del af en offentligt tilgængelig kulturinstitution eller et museum, anses som en erhvervsvirksomhed, så kommunen kan meddele påbud efter miljøbeskyttelseslovens § 42?",
+    "svar": "Ja. Parkeringspladsen må opfattes som en del af den erhvervsmæssige udnyttelse af et historisk mindesmærke, der er åbent for offentligheden og drives som kulturinstitution/museum. Den er derfor omfattet af begrebet erhvervsvirksomhed i miljøbeskyttelseslovens § 42.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 42, stk. 1"
+    ],
+    "praksisudsagn": "En parkeringsplads, der udgør en integreret del af en offentligt tilgængelig kulturinstitution/museum, kan anses som en del af en erhvervsmæssig udnyttelse og dermed være en erhvervsvirksomhed, som kan meddeles påbud efter miljøbeskyttelseslovens § 42. Nævnet lagde vægt på parkeringspladsens tilknytning til institutionens drift.",
+    "afgoerende_fakta": [
+     "Parkeringspladsen udgør en integreret del af et historisk mindesmærke",
+     "Mindesmærket er åbent for offentligheden",
+     "Mindesmærket drives som 'kulturinstitution, museum m.v.'",
+     "Kommunen havde afvist påbud alene med den begrundelse, at der ikke var tale om en erhvervsvirksomhed"
+    ],
+    "citat": "Natur- og Miljøklagenævnet er ikke enig i kommunens vurdering. Nævnet lægger herved vægt på, at parkeringspladsen udgør en integreret del af [...], som er åben for offentligheden og drives som 'kulturinstitution, museum m.v.'. Det er nævnets vurdering, at parkeringspladsen må opfattes som en del af denne 'erhvervsmæssige' udnyttelse af et historisk mindesmærke.",
+    "vaegt": "central",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "med_udeladelser",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 42, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "42",
+     "key": "miljøbeskyttelsesloven § 42",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

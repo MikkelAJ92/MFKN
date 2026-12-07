@@ -1,0 +1,130 @@
+{
+ "id": "1fe58240-f64b-419a-b963-595bbae127fc",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 1565,
+  "output_tokens": 1443,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "MKN-100-00752"
+  ],
+  "dato": "2010-12-08",
+  "titel": "Miljøgodkendelse af [virksomhed1] til etablering af en omladestation.",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/1fe58240-f64b-419a-b963-595bbae127fc",
+  "udfald": [
+   "Ophævelse"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "miljøgodkendelse",
+   "industri/virksomhed (listevirksomhed)"
+  ]
+ },
+ "kilde_tegn": 3147,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:18:55",
+ "svar_tekst": "{\"resume\":\"Holstebro Kommune meddelte miljøgodkendelse efter miljøbeskyttelseslovens kapitel 5 til etablering af en omladestation, som er en godkendelsespligtig listevirksomhed. Ejeren af den ejendom, hvor omladestationen skulle placeres, klagede. Miljøklagenævnet fandt, at miljøgodkendelse bør afvente landzonemyndighedens afgørelse, når landzonetilladelse er nødvendig, og ophævede godkendelsen. Nævnet bemærkede desuden, at ejeren er part og skal partshøres før en ny afgørelse, og at nævnet ikke tog stilling til virksomhedens rådighed over arealet.\",\"udfald\":\"Ophævelse\",\"projekttype\":\"omladestation (affald)\",\"klagertyper\":[\"borger\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan der meddeles miljøgodkendelse til en listevirksomhed, før landzonemyndigheden har truffet afgørelse om en nødvendig landzonetilladelse?\",\"svar\":\"Nej. Miljøgodkendelse bør ikke meddeles, før landzonemyndigheden har truffet afgørelse, når landzonetilladelse er nødvendig. Godkendelsen blev derfor ophævet.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven kapitel 5\",\"miljøbeskyttelsesloven § 33\"],\"praksisudsagn\":\"Det er en forudsætning for miljøgodkendelse efter miljøbeskyttelseslovens kapitel 5, at det ansøgte er i overensstemmelse med de planlægningsmæssige forudsætninger efter planloven. Er landzonetilladelse nødvendig for etablering af en listevirksomhed, bør miljøgodkendelse ikke meddeles, før landzonemyndigheden har truffet afgørelse.\",\"afgoerende_fakta\":[\"Omladestationen er en godkendelsespligtig listevirksomhed.\",\"Etableringen krævede landzonetilladelse, og der var ikke truffet afgørelse om landzonetilladelse, da miljøgodkendelsen blev meddelt.\"],\"citat\":\"Det er en forudsætning for meddelelse af miljøgodkendelse efter miljøbeskyttelseslovens kapitel 5, at det ansøgte er i overensstemmelse med de planlægningsmæssige forudsætninger, der gælder for området i henhold til planloven . I de tilfælde, hvor landzonetilladelse er nødvendig for etablering af en listevirksomhed, bør miljøgodkendelse ikke meddeles, før landzonemyndigheden har truffet afgørelse.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er ejeren af den ejendom, hvor en godkendelsespligtig virksomhed ønskes placeret, part i sagen om miljøgodkendelse med krav på partshøring?\",\"svar\":\"Ja. Ejeren er part, og kommunen skal partshøre ejeren, inden der træffes en fornyet afgørelse.\",\"type\":\"proces\",\"bestemmelser\":[\"forvaltningsloven § 19\"],\"praksisudsagn\":\"Ejeren af den ejendom, hvor en virksomhed søges godkendt placeret, er part i sagen om miljøgodkendelse, og myndigheden skal derfor partshøre ejeren, før der træffes afgørelse.\",\"afgoerende_fakta\":[\"Klageren var ejer af den ejendom, hvor omladestationen skulle placeres.\",\"Virksomheden var ikke ejer af arealet.\"],\"citat\":\"Klageren  ejeren af den omhandlede ejendom  er part i sagen om miljøgodkendelse og kommunen er derfor forpligtet til at partshøre inden der træffes en fornyet afgørelse om miljøgodkendelse til placering af en omladestation på ejendommen, jf. forvaltningslovens § 19.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Holstebro Kommune meddelte miljøgodkendelse efter miljøbeskyttelseslovens kapitel 5 til etablering af en omladestation, som er en godkendelsespligtig listevirksomhed. Ejeren af den ejendom, hvor omladestationen skulle placeres, klagede. Miljøklagenævnet fandt, at miljøgodkendelse bør afvente landzonemyndighedens afgørelse, når landzonetilladelse er nødvendig, og ophævede godkendelsen. Nævnet bemærkede desuden, at ejeren er part og skal partshøres før en ny afgørelse, og at nævnet ikke tog stilling til virksomhedens rådighed over arealet.",
+  "udfald": "Ophævelse",
+  "projekttype": "omladestation (affald)",
+  "klagertyper": [
+   "borger"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Kan der meddeles miljøgodkendelse til en listevirksomhed, før landzonemyndigheden har truffet afgørelse om en nødvendig landzonetilladelse?",
+    "svar": "Nej. Miljøgodkendelse bør ikke meddeles, før landzonemyndigheden har truffet afgørelse, når landzonetilladelse er nødvendig. Godkendelsen blev derfor ophævet.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven kapitel 5",
+     "miljøbeskyttelsesloven § 33"
+    ],
+    "praksisudsagn": "Det er en forudsætning for miljøgodkendelse efter miljøbeskyttelseslovens kapitel 5, at det ansøgte er i overensstemmelse med de planlægningsmæssige forudsætninger efter planloven. Er landzonetilladelse nødvendig for etablering af en listevirksomhed, bør miljøgodkendelse ikke meddeles, før landzonemyndigheden har truffet afgørelse.",
+    "afgoerende_fakta": [
+     "Omladestationen er en godkendelsespligtig listevirksomhed.",
+     "Etableringen krævede landzonetilladelse, og der var ikke truffet afgørelse om landzonetilladelse, da miljøgodkendelsen blev meddelt."
+    ],
+    "citat": "Det er en forudsætning for meddelelse af miljøgodkendelse efter miljøbeskyttelseslovens kapitel 5, at det ansøgte er i overensstemmelse med de planlægningsmæssige forudsætninger, der gælder for området i henhold til planloven . I de tilfælde, hvor landzonetilladelse er nødvendig for etablering af en listevirksomhed, bør miljøgodkendelse ikke meddeles, før landzonemyndigheden har truffet afgørelse.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er ejeren af den ejendom, hvor en godkendelsespligtig virksomhed ønskes placeret, part i sagen om miljøgodkendelse med krav på partshøring?",
+    "svar": "Ja. Ejeren er part, og kommunen skal partshøre ejeren, inden der træffes en fornyet afgørelse.",
+    "type": "proces",
+    "bestemmelser": [
+     "forvaltningsloven § 19"
+    ],
+    "praksisudsagn": "Ejeren af den ejendom, hvor en virksomhed søges godkendt placeret, er part i sagen om miljøgodkendelse, og myndigheden skal derfor partshøre ejeren, før der træffes afgørelse.",
+    "afgoerende_fakta": [
+     "Klageren var ejer af den ejendom, hvor omladestationen skulle placeres.",
+     "Virksomheden var ikke ejer af arealet."
+    ],
+    "citat": "Klageren  ejeren af den omhandlede ejendom  er part i sagen om miljøgodkendelse og kommunen er derfor forpligtet til at partshøre inden der træffes en fornyet afgørelse om miljøgodkendelse til placering af en omladestation på ejendommen, jf. forvaltningslovens § 19.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven kapitel 5",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": false,
+   "citat_metode": null,
+   "citat_aarsag": "findes ikke i teksten",
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "forvaltningsloven § 19",
+     "retsakt_key": "forvaltningsloven",
+     "paragraf": "19",
+     "key": "forvaltningsloven § 19",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

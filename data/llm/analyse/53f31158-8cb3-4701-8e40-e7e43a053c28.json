@@ -1,0 +1,317 @@
+{
+ "id": "53f31158-8cb3-4701-8e40-e7e43a053c28",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 9634,
+  "output_tokens": 5892,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00145"
+  ],
+  "dato": "2012-06-04",
+  "titel": "Afgørelse i sag om spildevandstilladelse, [...] A.m.b.a, [adresse1], 5762 V. Skerninge",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/53f31158-8cb3-4701-8e40-e7e43a053c28",
+  "udfald": [
+   "Stadfæstelse med ændring"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "tilladelse",
+   "spildevand/udledning"
+  ]
+ },
+ "kilde_tegn": 19675,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:19:29",
+ "svar_tekst": "{\"resume\":\"En virksomhed med hudecentral og garveri klagede over Svendborg Kommunes reviderede tilslutningstilladelse til afledning af processpildevand til det kommunale spildevandssystem. Klagen angik afløbsforhold, vandmængder, grænseværdiernes omfang og størrelse samt kontrol. Nævnet lagde til grund, at afgørelsen burde have haft hjemmel i miljøbeskyttelseslovens § 30 som påbud. Nævnet stadfæstede afgørelsen med en række ændringer: chromgrænser blev vejledende med en samlet sumkontrol, sulfidkravet blev midlertidigt lempet, kravet om løbende BAT-optimering og et vilkår om dobbeltindberetning blev slettet, og prøveantallet blev nedsat til 6 om året.\",\"udfald\":\"Stadfæstelse med ændringer\",\"projekttype\":\"spildevandstilslutning fra garveri og hudecentral\",\"klagertyper\":[\"virksomhed\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Skal en revideret tilslutningstilladelse, der erstatter en eksisterende tilslutningstilladelse for en virksomhed, have hjemmel i påbudsbestemmelsen i miljøbeskyttelseslovens § 30, og har en klage over den så opsættende virkning?\",\"svar\":\"Ja. Påbudsbestemmelsen i § 30, stk. 1 og 4, burde have været anvendt som hjemmel. Klagen har derfor opsættende virkning, og under klagesagen gjaldt kravene i den tidligere tilladelse fra 2001.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 30, stk. 1\",\"miljøbeskyttelsesloven § 30, stk. 4\",\"miljøbeskyttelsesloven § 28, stk. 3\",\"miljøbeskyttelsesloven § 95, stk. 1\"],\"praksisudsagn\":\"Når en kommune reviderer en eksisterende tilslutningstilladelse, er påbudsbestemmelsen i miljøbeskyttelseslovens § 30, stk. 1 og 4, det rette hjemmelsgrundlag. Det har den virkning, at en klage har opsættende virkning efter § 95, stk. 1.\",\"afgoerende_fakta\":[\"Kommunen havde meddelt tilladelsen efter § 28, stk. 3, med en tilkendegivelse om, at den erstattede virksomhedens tilslutningstilladelse fra 2001.\",\"Virksomheden havde anmodet om særskilt stillingtagen til opsættende virkning.\"],\"citat\":\"nævnet vurderet, at påbudsbestemmelsen i miljøbeskyttelseslovens § 30, stk. 1 og 4, burde have været anvendt som hjemmelsgrundlag for den reviderede tilslutningstilladelse bl.a. med den virkning, at klage over afgørelsen - i modsætning til kommunens tilkendegivelse herom - indebærer opsættende virkning, jf. miljøbeskyttelseslovens § 95, stk. 1.\",\"vaegt\":\"supplerende\",\"henviser_til\":[\"MKN-100-00485\"]},{\"spoergsmaal\":\"Kan en virksomhed undtages fra en samlet emissionsgrænse for et stof, fordi stoffet stammer fra råvarerne og ikke håndteres aktivt af virksomheden?\",\"svar\":\"Nej. Virksomheden har ansvaret for alt, hvad den tilleder til afløbssystemet. Fordi chrom fra hudecentralen kun forekommer naturligt på sporstofniveau, kunne grænseværdien for dette afløb dog gøres vejledende. Mængden skal fortsat medregnes i det samlede chromkrav, som kontrolleres som en sum af de tre afløb.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[],\"praksisudsagn\":\"En virksomhed kan ikke fraskrive sig ansvaret for, hvad den tilleder til det fælles afløbssystem, uanset om stoffet håndteres aktivt eller findes i råvarerne. Efter nævnets opfattelse bør der som udgangspunkt fastsættes emissionsgrænser for ethvert afløb for alle relevante stoffer. Har et stof kun et lavt, naturligt indhold, kan grænsen for det enkelte afløb gøres vejledende, når mængden medregnes i et samlet udlederkrav.\",\"afgoerende_fakta\":[\"Chrom forekommer naturligt i huderne og kun på sporstofniveau i spildevandet fra hudecentralen.\",\"Det er den samlede udledning af chrom, der er kritisk for renseanlægget.\",\"Virksomheden har tre separate afløb.\"],\"citat\":\"virksomheden ikke kan fraskrive sig ansvaret for, hvad der tilledes fra virksomheden til det fælles afløbssystem, uanset om et stof - i dette tilfælde chrom - håndteres aktivt af virksomheden eller forefindes i de indkomne huder (i ukendt mængde). Nævnet mener således, at der som udgangspunkt bør fastsættes emissionsgrænser for ethvert afløb for alle relevante stoffer\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan en kommune ved revision af en tilslutningstilladelse nedsætte den maksimale vandmængde, fordi afløbssystemet ikke har tilstrækkelig kapacitet?\",\"svar\":\"Ja. Den ansvarlige for afløbssystemet kan stille krav om, hvilke vandmængder systemet kan tåle. Nævnet fandt ikke grundlag for at tilsidesætte kommunens kapacitetsvurdering og stadfæstede reduktionen. Nævnet tilføjede en frist på 6 måneder for opfyldelse af vilkåret, fordi der ikke var fastsat nogen frist.\",\"type\":\"skoen\",\"bestemmelser\":[],\"praksisudsagn\":\"Den ansvarlige for afløbssystemet må, eventuelt gennem relevant myndighed, kunne stille krav om, under hvilke vilkår en tilslutning kan ske, herunder hvilke vandmængder systemet kan tåle. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af kapaciteten. Er der ikke fastsat en frist for at opfylde et skærpet vilkår, kan nævnet selv fastsætte den.\",\"afgoerende_fakta\":[\"Kommunen oplyste, at kapaciteten ikke rakte til fortsat 1,8 l/s, og nedsatte grænsen til 0,7 l/s.\",\"Der var ikke sket yderligere tilslutninger til den berørte kloakstrækning.\",\"Tilladelsen indeholdt ingen frist for opfyldelse af det ændrede vilkår.\"],\"citat\":\"den ansvarlige for afløbssystemet - eventuelt gennem relevant myndighed - må kunne stille krav til, under hvilke vilkår en given spildevandstilslutning kan foretages, herunder hvilke vandmængder afløbssystemet kan tåle. … Nævnet finder ikke grundlag for at tilsidesætte denne vurdering og mener derfor, at vilkåret skal stadfæstes.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan den tilladte spildevandsmængde fordeles på virksomhedens enkelte afløb ud fra renseanlæggets hydrauliske kapacitet i stedet for at fastsættes som én samlet grænse?\",\"svar\":\"Ja. Nævnet fandt ikke grundlag for at tilsidesætte vurderingen af, at båndfiltrets hydrauliske kapacitet nødvendiggjorde opdelingen. Så længe der er flere afløb, må vilkårene tage højde for det faktiske antal afløb.\",\"type\":\"skoen\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet fandt ikke grundlag for at tilsidesætte en fordeling af spildevandsmængden på de enkelte afløb, som var begrundet i renseanlæggets hydrauliske kapacitet. Vilkår må fastsættes ud fra det faktiske antal afløb.\",\"afgoerende_fakta\":[\"Båndfiltret på renseanlægget har en maksimal hydraulisk kapacitet.\",\"De 410 m3/d var fordelt med 310 m3/d fra buffertanken og 100 m3/d fra chromrenseanlægget.\",\"Et samlet udløb var endnu ikke etableret.\"],\"citat\":\"Nævnet har ikke grundlag for at tilsidesætte denne vurdering og finder derfor ikke anledning til at ændre vilkåret.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan der fastsættes en midlertidig, lempeligere kravværdi for sulfid, mens resultaterne af virksomhedens forsøg med forrensning afventes?\",\"svar\":\"Ja. Kravværdien blev fastsat midlertidigt til 145 kg/d, svarende til båndfiltrets dimensionering, og udløber efter 1 år. Det forudsættes, at kommunen inden da fastsætter den endelige værdi efter § 30.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 30\"],\"praksisudsagn\":\"Nævnet fandt ikke kommunens sulfidkrav urimeligt set i forhold til BREF-dokumentets opnåelige niveau. Fordi kravet forudsatte forrensning, og resultaterne af virksomhedens forsøg ikke var kendt, fastsatte nævnet en midlertidig kravværdi ud fra renseanlæggets dimensionering. Nævnet forudsatte, at kommunen senere fastsætter den endelige værdi efter § 30.\",\"afgoerende_fakta\":[\"Båndfiltret fjerner ca. 90 % af sulfid, og 14 kg/d svarer til ca. 45 mg/l.\",\"BREF-dokumentet peger på ca. 10 mg sulfid/l som opnåeligt.\",\"Virksomheden kan kun overholde kravet med forrensning, og forsøgsresultaterne var ukendte.\"],\"citat\":\"Natur- og Miljøklagenævnet mener derfor, at kravværdien for sulfid bør fastsættes som en midlertidig værdi på 145 kg/d, der udløber 1 år fra datoen for nævnets afgørelse, idet nævnet forudsætter, at Svendborg Kommune inden da på baggrund af resultaterne fra virksomhedens forsøg med forrensning har fastsat den endelige kravværdi til sulfid med hjemmel i miljøbeskyttelseslovens § 30.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvilken målestok kan anvendes ved fastsættelse af grænseværdien for chrom i industrispildevand, der afledes til offentlig kloak?\",\"svar\":\"Nævnet brugte Miljøstyrelsens vejledning for industrispildevand (0,30 mg/l). Omregnet til den maksimale vandmængde gav det 0,03 kg Cr/d, og grænsen blev ændret til dette tal og gjort vejledende.\",\"type\":\"skoen\",\"bestemmelser\":[\"Miljøstyrelsens vejledning for industrispildevand\"],\"praksisudsagn\":\"Nævnet fastsatte grænseværdien for chrom ud fra Miljøstyrelsens vejledning for industrispildevand, omregnet til en døgnmængde ud fra den maksimale udledte vandmængde.\",\"afgoerende_fakta\":[\"Maksimal udledt vandmængde fra chromrenseanlægget var 100 m3/d.\",\"Klager fandt grænseværdien sat for lavt.\"],\"citat\":\"Miljøstyrelsens vejledning for industrispildevand angiver en grænseværdi for chrom på 0,30 mg/l, hvilket i det aktuelle tilfælde med en maksimal udledt vandmængde på 100 m3/d svarer til 0,03 kg Cr/d.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan der i en tilslutningstilladelse stilles vilkår om, at virksomheden løbende skal optimere driften og foretage procesændringer for at leve op til BAT-princippet?\",\"svar\":\"Nej. Der er ikke hjemmel i miljøbeskyttelsesloven til et sådant krav, og vilkåret blev slettet. Krav om begrænsning af ressourceforbruget hører under BAT-vurderingen ved godkendelse og revurdering af listevirksomheden.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[],\"praksisudsagn\":\"Der er ikke hjemmel i miljøbeskyttelsesloven til at stille krav om, at en virksomhed løbende skal optimere driften og foretage procesmæssige ændringer for at leve op til BAT-princippet. Krav om begrænsning af ressourceforbrug, herunder vandforbrug, indgår i BAT-vurderingen ved godkendelse og revurdering af en listevirksomhed.\",\"afgoerende_fakta\":[\"Virksomheden er godkendelsespligtig listevirksomhed.\",\"Vilkåret krævede løbende optimering og procesændringer.\"],\"citat\":\"der ikke er hjemmel i miljøbeskyttelsesloven til at stille krav om, at en virksomhed løbende skal optimere driften og foretage procesmæssige ændringer med henblik på at leve op til BAT-princippet.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvor mange årlige prøveudtagninger kan der kræves til egenkontrol af en virksomheds spildevandsafledning?\",\"svar\":\"Nævnet vurderede, at virksomheden er omfattet af kontrolniveau II i Miljøstyrelsens vejledning om industrispildevand, hvor der anbefales 6-8 prøver om året. Antallet blev derfor nedsat fra 12 til 6.\",\"type\":\"skoen\",\"bestemmelser\":[\"Miljøstyrelsens vejledning om industrispildevand\"],\"praksisudsagn\":\"Nævnet fastlagde antallet af årlige prøveudtagninger ud fra det kontrolniveau i Miljøstyrelsens vejledning om industrispildevand, som virksomheden blev vurderet at være omfattet af.\",\"afgoerende_fakta\":[\"Kommunen havde krævet 12 prøveudtagninger om året.\",\"Virksomheden blev henført til kontrolniveau II.\"],\"citat\":\"Natur- og Miljøklagenævnet vurderer ud fra Miljøstyrelsens vejledning om industrispildevand, at virksomheden er omfattet af \\\"kontrolniveau II\\\", hvor det anbefales at udtage 6-8 prøver om året. Nævnet finder på den baggrund, at antallet af prøveudtagninger kan nedsættes til 6 pr. år.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "En virksomhed med hudecentral og garveri klagede over Svendborg Kommunes reviderede tilslutningstilladelse til afledning af processpildevand til det kommunale spildevandssystem. Klagen angik afløbsforhold, vandmængder, grænseværdiernes omfang og størrelse samt kontrol. Nævnet lagde til grund, at afgørelsen burde have haft hjemmel i miljøbeskyttelseslovens § 30 som påbud. Nævnet stadfæstede afgørelsen med en række ændringer: chromgrænser blev vejledende med en samlet sumkontrol, sulfidkravet blev midlertidigt lempet, kravet om løbende BAT-optimering og et vilkår om dobbeltindberetning blev slettet, og prøveantallet blev nedsat til 6 om året.",
+  "udfald": "Stadfæstelse med ændringer",
+  "projekttype": "spildevandstilslutning fra garveri og hudecentral",
+  "klagertyper": [
+   "virksomhed"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Skal en revideret tilslutningstilladelse, der erstatter en eksisterende tilslutningstilladelse for en virksomhed, have hjemmel i påbudsbestemmelsen i miljøbeskyttelseslovens § 30, og har en klage over den så opsættende virkning?",
+    "svar": "Ja. Påbudsbestemmelsen i § 30, stk. 1 og 4, burde have været anvendt som hjemmel. Klagen har derfor opsættende virkning, og under klagesagen gjaldt kravene i den tidligere tilladelse fra 2001.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 30, stk. 1",
+     "miljøbeskyttelsesloven § 30, stk. 4",
+     "miljøbeskyttelsesloven § 28, stk. 3",
+     "miljøbeskyttelsesloven § 95, stk. 1"
+    ],
+    "praksisudsagn": "Når en kommune reviderer en eksisterende tilslutningstilladelse, er påbudsbestemmelsen i miljøbeskyttelseslovens § 30, stk. 1 og 4, det rette hjemmelsgrundlag. Det har den virkning, at en klage har opsættende virkning efter § 95, stk. 1.",
+    "afgoerende_fakta": [
+     "Kommunen havde meddelt tilladelsen efter § 28, stk. 3, med en tilkendegivelse om, at den erstattede virksomhedens tilslutningstilladelse fra 2001.",
+     "Virksomheden havde anmodet om særskilt stillingtagen til opsættende virkning."
+    ],
+    "citat": "nævnet vurderet, at påbudsbestemmelsen i miljøbeskyttelseslovens § 30, stk. 1 og 4, burde have været anvendt som hjemmelsgrundlag for den reviderede tilslutningstilladelse bl.a. med den virkning, at klage over afgørelsen - i modsætning til kommunens tilkendegivelse herom - indebærer opsættende virkning, jf. miljøbeskyttelseslovens § 95, stk. 1.",
+    "vaegt": "supplerende",
+    "henviser_til": [
+     "MKN-100-00485"
+    ]
+   },
+   {
+    "spoergsmaal": "Kan en virksomhed undtages fra en samlet emissionsgrænse for et stof, fordi stoffet stammer fra råvarerne og ikke håndteres aktivt af virksomheden?",
+    "svar": "Nej. Virksomheden har ansvaret for alt, hvad den tilleder til afløbssystemet. Fordi chrom fra hudecentralen kun forekommer naturligt på sporstofniveau, kunne grænseværdien for dette afløb dog gøres vejledende. Mængden skal fortsat medregnes i det samlede chromkrav, som kontrolleres som en sum af de tre afløb.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [],
+    "praksisudsagn": "En virksomhed kan ikke fraskrive sig ansvaret for, hvad den tilleder til det fælles afløbssystem, uanset om stoffet håndteres aktivt eller findes i råvarerne. Efter nævnets opfattelse bør der som udgangspunkt fastsættes emissionsgrænser for ethvert afløb for alle relevante stoffer. Har et stof kun et lavt, naturligt indhold, kan grænsen for det enkelte afløb gøres vejledende, når mængden medregnes i et samlet udlederkrav.",
+    "afgoerende_fakta": [
+     "Chrom forekommer naturligt i huderne og kun på sporstofniveau i spildevandet fra hudecentralen.",
+     "Det er den samlede udledning af chrom, der er kritisk for renseanlægget.",
+     "Virksomheden har tre separate afløb."
+    ],
+    "citat": "virksomheden ikke kan fraskrive sig ansvaret for, hvad der tilledes fra virksomheden til det fælles afløbssystem, uanset om et stof - i dette tilfælde chrom - håndteres aktivt af virksomheden eller forefindes i de indkomne huder (i ukendt mængde). Nævnet mener således, at der som udgangspunkt bør fastsættes emissionsgrænser for ethvert afløb for alle relevante stoffer",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan en kommune ved revision af en tilslutningstilladelse nedsætte den maksimale vandmængde, fordi afløbssystemet ikke har tilstrækkelig kapacitet?",
+    "svar": "Ja. Den ansvarlige for afløbssystemet kan stille krav om, hvilke vandmængder systemet kan tåle. Nævnet fandt ikke grundlag for at tilsidesætte kommunens kapacitetsvurdering og stadfæstede reduktionen. Nævnet tilføjede en frist på 6 måneder for opfyldelse af vilkåret, fordi der ikke var fastsat nogen frist.",
+    "type": "skoen",
+    "bestemmelser": [],
+    "praksisudsagn": "Den ansvarlige for afløbssystemet må, eventuelt gennem relevant myndighed, kunne stille krav om, under hvilke vilkår en tilslutning kan ske, herunder hvilke vandmængder systemet kan tåle. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af kapaciteten. Er der ikke fastsat en frist for at opfylde et skærpet vilkår, kan nævnet selv fastsætte den.",
+    "afgoerende_fakta": [
+     "Kommunen oplyste, at kapaciteten ikke rakte til fortsat 1,8 l/s, og nedsatte grænsen til 0,7 l/s.",
+     "Der var ikke sket yderligere tilslutninger til den berørte kloakstrækning.",
+     "Tilladelsen indeholdt ingen frist for opfyldelse af det ændrede vilkår."
+    ],
+    "citat": "den ansvarlige for afløbssystemet - eventuelt gennem relevant myndighed - må kunne stille krav til, under hvilke vilkår en given spildevandstilslutning kan foretages, herunder hvilke vandmængder afløbssystemet kan tåle. … Nævnet finder ikke grundlag for at tilsidesætte denne vurdering og mener derfor, at vilkåret skal stadfæstes.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan den tilladte spildevandsmængde fordeles på virksomhedens enkelte afløb ud fra renseanlæggets hydrauliske kapacitet i stedet for at fastsættes som én samlet grænse?",
+    "svar": "Ja. Nævnet fandt ikke grundlag for at tilsidesætte vurderingen af, at båndfiltrets hydrauliske kapacitet nødvendiggjorde opdelingen. Så længe der er flere afløb, må vilkårene tage højde for det faktiske antal afløb.",
+    "type": "skoen",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet fandt ikke grundlag for at tilsidesætte en fordeling af spildevandsmængden på de enkelte afløb, som var begrundet i renseanlæggets hydrauliske kapacitet. Vilkår må fastsættes ud fra det faktiske antal afløb.",
+    "afgoerende_fakta": [
+     "Båndfiltret på renseanlægget har en maksimal hydraulisk kapacitet.",
+     "De 410 m3/d var fordelt med 310 m3/d fra buffertanken og 100 m3/d fra chromrenseanlægget.",
+     "Et samlet udløb var endnu ikke etableret."
+    ],
+    "citat": "Nævnet har ikke grundlag for at tilsidesætte denne vurdering og finder derfor ikke anledning til at ændre vilkåret.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan der fastsættes en midlertidig, lempeligere kravværdi for sulfid, mens resultaterne af virksomhedens forsøg med forrensning afventes?",
+    "svar": "Ja. Kravværdien blev fastsat midlertidigt til 145 kg/d, svarende til båndfiltrets dimensionering, og udløber efter 1 år. Det forudsættes, at kommunen inden da fastsætter den endelige værdi efter § 30.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 30"
+    ],
+    "praksisudsagn": "Nævnet fandt ikke kommunens sulfidkrav urimeligt set i forhold til BREF-dokumentets opnåelige niveau. Fordi kravet forudsatte forrensning, og resultaterne af virksomhedens forsøg ikke var kendt, fastsatte nævnet en midlertidig kravværdi ud fra renseanlæggets dimensionering. Nævnet forudsatte, at kommunen senere fastsætter den endelige værdi efter § 30.",
+    "afgoerende_fakta": [
+     "Båndfiltret fjerner ca. 90 % af sulfid, og 14 kg/d svarer til ca. 45 mg/l.",
+     "BREF-dokumentet peger på ca. 10 mg sulfid/l som opnåeligt.",
+     "Virksomheden kan kun overholde kravet med forrensning, og forsøgsresultaterne var ukendte."
+    ],
+    "citat": "Natur- og Miljøklagenævnet mener derfor, at kravværdien for sulfid bør fastsættes som en midlertidig værdi på 145 kg/d, der udløber 1 år fra datoen for nævnets afgørelse, idet nævnet forudsætter, at Svendborg Kommune inden da på baggrund af resultaterne fra virksomhedens forsøg med forrensning har fastsat den endelige kravværdi til sulfid med hjemmel i miljøbeskyttelseslovens § 30.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvilken målestok kan anvendes ved fastsættelse af grænseværdien for chrom i industrispildevand, der afledes til offentlig kloak?",
+    "svar": "Nævnet brugte Miljøstyrelsens vejledning for industrispildevand (0,30 mg/l). Omregnet til den maksimale vandmængde gav det 0,03 kg Cr/d, og grænsen blev ændret til dette tal og gjort vejledende.",
+    "type": "skoen",
+    "bestemmelser": [
+     "Miljøstyrelsens vejledning for industrispildevand"
+    ],
+    "praksisudsagn": "Nævnet fastsatte grænseværdien for chrom ud fra Miljøstyrelsens vejledning for industrispildevand, omregnet til en døgnmængde ud fra den maksimale udledte vandmængde.",
+    "afgoerende_fakta": [
+     "Maksimal udledt vandmængde fra chromrenseanlægget var 100 m3/d.",
+     "Klager fandt grænseværdien sat for lavt."
+    ],
+    "citat": "Miljøstyrelsens vejledning for industrispildevand angiver en grænseværdi for chrom på 0,30 mg/l, hvilket i det aktuelle tilfælde med en maksimal udledt vandmængde på 100 m3/d svarer til 0,03 kg Cr/d.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan der i en tilslutningstilladelse stilles vilkår om, at virksomheden løbende skal optimere driften og foretage procesændringer for at leve op til BAT-princippet?",
+    "svar": "Nej. Der er ikke hjemmel i miljøbeskyttelsesloven til et sådant krav, og vilkåret blev slettet. Krav om begrænsning af ressourceforbruget hører under BAT-vurderingen ved godkendelse og revurdering af listevirksomheden.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [],
+    "praksisudsagn": "Der er ikke hjemmel i miljøbeskyttelsesloven til at stille krav om, at en virksomhed løbende skal optimere driften og foretage procesmæssige ændringer for at leve op til BAT-princippet. Krav om begrænsning af ressourceforbrug, herunder vandforbrug, indgår i BAT-vurderingen ved godkendelse og revurdering af en listevirksomhed.",
+    "afgoerende_fakta": [
+     "Virksomheden er godkendelsespligtig listevirksomhed.",
+     "Vilkåret krævede løbende optimering og procesændringer."
+    ],
+    "citat": "der ikke er hjemmel i miljøbeskyttelsesloven til at stille krav om, at en virksomhed løbende skal optimere driften og foretage procesmæssige ændringer med henblik på at leve op til BAT-princippet.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvor mange årlige prøveudtagninger kan der kræves til egenkontrol af en virksomheds spildevandsafledning?",
+    "svar": "Nævnet vurderede, at virksomheden er omfattet af kontrolniveau II i Miljøstyrelsens vejledning om industrispildevand, hvor der anbefales 6-8 prøver om året. Antallet blev derfor nedsat fra 12 til 6.",
+    "type": "skoen",
+    "bestemmelser": [
+     "Miljøstyrelsens vejledning om industrispildevand"
+    ],
+    "praksisudsagn": "Nævnet fastlagde antallet af årlige prøveudtagninger ud fra det kontrolniveau i Miljøstyrelsens vejledning om industrispildevand, som virksomheden blev vurderet at være omfattet af.",
+    "afgoerende_fakta": [
+     "Kommunen havde krævet 12 prøveudtagninger om året.",
+     "Virksomheden blev henført til kontrolniveau II."
+    ],
+    "citat": "Natur- og Miljøklagenævnet vurderer ud fra Miljøstyrelsens vejledning om industrispildevand, at virksomheden er omfattet af \"kontrolniveau II\", hvor det anbefales at udtage 6-8 prøver om året. Nævnet finder på den baggrund, at antallet af prøveudtagninger kan nedsættes til 6 pr. år.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 30, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "30",
+     "key": "miljøbeskyttelsesloven § 30",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 28, stk. 3",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "28",
+     "key": "miljøbeskyttelsesloven § 28",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 95, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "95",
+     "key": "miljøbeskyttelsesloven § 95",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [
+     "MKN-100-00485"
+    ],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "med_udeladelser",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 30",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "30",
+     "key": "miljøbeskyttelsesloven § 30",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Miljøstyrelsens vejledning for industrispildevand",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Miljøstyrelsens vejledning om industrispildevand",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

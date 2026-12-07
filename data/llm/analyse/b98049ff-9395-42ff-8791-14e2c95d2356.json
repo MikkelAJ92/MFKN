@@ -1,0 +1,259 @@
+{
+ "id": "b98049ff-9395-42ff-8791-14e2c95d2356",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 13416,
+  "output_tokens": 4030,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00040"
+  ],
+  "dato": "2011-07-01",
+  "titel": "Afgørelse i sag om det tidligere Vejle Amts miljøgodkendelse af [virksomhed1]",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/b98049ff-9395-42ff-8791-14e2c95d2356",
+  "udfald": [
+   "Ophævelse og hjemvisning"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "industri/virksomhed (listevirksomhed)",
+   "miljøgodkendelse"
+  ]
+ },
+ "kilde_tegn": 28378,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:19:07",
+ "svar_tekst": "{\"resume\":\"Sagen angår det tidligere Vejle Amts miljøgodkendelse fra 2006 af et dambrug, hvor foderforbruget blev opskrevet på grundlag af dambrugets egenkontrol i 2004. Nævnet fandt fire væsentlige mangler: egenkontrollen kunne ikke dokumentere rensegraderne, vilkårene om medicin og hjælpestoffer var fastsat på forkert grundlag og uden vurdering af behandlingsbehovet, produktionsbidraget af kvælstof var beregnet på et forkert datagrundlag, og amtet havde ikke inddraget udledninger fra tre opstrøms dambrug. Godkendelsen blev derfor ophævet og hjemvist til Ikast-Brande Kommune. Nævnet gav desuden en række vejledende bemærkninger til den fornyede behandling.\",\"udfald\":\"Ophævelse og hjemvisning\",\"projekttype\":\"dambrug (miljøgodkendelse med øget foderforbrug)\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan et dambrugs egenkontrol anvendes som dokumentation for rensegrader til brug for foderopskrivning, når prøvetagningen ikke dækker et helt år, ikke er jævnt fordelt og er foretaget ved et vandforbrug over det tilladte?\",\"svar\":\"Nej. Egenkontrollen kunne ikke anvendes som dokumentation for rensegraderne af N, P og BI5, og det var en væsentlig mangel.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 33, stk. 1\",\"miljøbeskyttelsesloven § 3, stk. 1\",\"miljøbeskyttelsesloven § 4, stk. 3\",\"bekendtgørelse nr. 1327 af 20. november 2006 om modeldambrug bilag 1\"],\"praksisudsagn\":\"Et dambrug, der ikke er ombygget til modeldambrug, skal dokumentere sine rensegrader for at opnå foderopskrivning. Det sker ved 26 prøvesæt af ind- og udløbsvand, fordelt jævnt over en driftsperiode på 1 år. Nævnet lagde vægt på prøvetagningens periode og fordeling, at der ikke kunne antages en direkte sammenhæng mellem dagligt foderforbrug og målt N samme dag, at vandforbruget lå over det tilladte, og at udledninger fra en anden afdeling ikke var omfattet.\",\"afgoerende_fakta\":[\"Prøverne dækkede kun 11 måneder, og intervallerne varierede mellem 5 og 28 dage\",\"Kun 12 af prøverne var udtaget i perioden med størst fiskebestand\",\"Vandets opholdstid var ca. 100 timer, men rensegraden var beregnet døgn for døgn\",\"Vandforbruget lå ved alle prøver over den tilladte gennemsnitlige indvindingsmængde på 33 l/s\",\"Udledningen fra en anden afdeling var ikke omfattet af egenkontrollen\",\"Dambruget havde overskredet sit tilladte foderforbrug med 41 % i dokumentationsåret\"],\"citat\":\"Natur- og Miljøklagenævnet finder samlet på baggrund af ovenstående, at den foretagne egenkontrol på [virksomhed1] ikke kan anvendes som dokumentation for dambrugets rensegrad af N, P og BI5, og at dette er en væsentlig mangel.\",\"vaegt\":\"central\",\"henviser_til\":[\"MKN1996.13/162-27\"]},{\"spoergsmaal\":\"Er det en væsentlig mangel, når vilkår om medicin og hjælpestoffer bygger på forkerte forbrugsdata og vandløbskoncentrationer i stedet for udløbskoncentrationer, og myndigheden ikke har vurderet dambrugets behandlingsbehov?\",\"svar\":\"Ja. Grundlaget for tilladelsen til udledning af medicin og hjælpestoffer var ikke korrekt, og det var en væsentlig mangel.\",\"type\":\"proces\",\"bestemmelser\":[],\"praksisudsagn\":\"Kravværdier for medicin i et dambrugs udløbsvand må ikke fastsættes på grundlag af koncentrationer i vandløbet. En manglende vurdering af, i hvilket omfang de tilladte stofmængder svarer til dambrugets behandlingsbehov, er efter praksis en væsentlig mangel, der bør føre til ophævelse og hjemvisning.\",\"afgoerende_fakta\":[\"Amtet havde lagt et lavere medicinforbrug til grund end det, der fremgik af VetStat\",\"Kravværdierne stammede fra ansøgningens værdier for koncentrationer i vandløbet\",\"Amtet havde ikke vurderet behandlingsbehovet ved en stående bestand på over 40.000 kg\"],\"citat\":\"Miljøklagenævnet har i afgørelse af 26. marts 2008, j.nr. MKN-104-00120 om [virksomhed4] lagt til grund, at en manglende vurdering af, i hvilket omfang de tilladte stofmængder svarer til et dambrug behov, er en væsentlig mangel, der bør føre til at afgørelsen ophæves og hjemvises til fornyet behandling.\",\"vaegt\":\"central\",\"henviser_til\":[\"MKN-104-00120\"]},{\"spoergsmaal\":\"Hvilket datagrundlag skal anvendes ved beregning af et dambrugs produktionsbidrag af totalkvælstof?\",\"svar\":\"Beregningen skal baseres på det faktiske N-indhold i de fodertyper, der blev anvendt i dokumentationsperioden, og på den foderkvotient, der faktisk blev opnået. Standardværdier fra DMU-rapporten var derfor et forkert datagrundlag.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[],\"praksisudsagn\":\"Produktionsbidraget af totalkvælstof skal beregnes ud fra oplysninger om indholdet af totalkvælstof i de fodertyper, der blev anvendt i dokumentationsperioden, og den foderkvotient, der blev opnået i samme periode. Beregninger på et forkert datagrundlag er en væsentlig mangel.\",\"afgoerende_fakta\":[\"Amtet og dambruget anvendte standardværdier, der forudsatte 7,2 % N i foderet og en foderkvotient på 0,85 eller 0,9\",\"Den faktiske foderkvotient var 0,876\",\"Mindst 94 % af foderet havde et N-indhold på højst 6,88 %\"],\"citat\":\"Miljøklagenævnet har i afgørelse af 18. oktober 2010 om Fole Dambrug (j.nr. MKN-100-00371), fastslået, at beregning af produktionsbidraget af totalkvælstof på et dambrug efter Miljøklagenævnets opfattelse skal baseres på oplysninger om indholdet af totalkvælstof i de i dokumentationsperioden anvendte fodertyper samt den foderkvotient, der blev opnået dette år.\",\"vaegt\":\"central\",\"henviser_til\":[\"MKN-100-00371\"]},{\"spoergsmaal\":\"Kan det ved fastsættelse af en fordelingsnøgle for fortynding af medicin og hjælpestoffer lægges til grund, at stofferne fra opstrøms dambrug omsættes eller immobiliseres fuldstændigt i mellemliggende søer?\",\"svar\":\"Nej. Der var ikke tilstrækkelig faglig baggrund for den antagelse. Det var en væsentlig mangel, at amtet ikke havde inddraget potentielle udledningsmængder fra de opstrøms dambrug og vandets opholdstid i søerne.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet fandt, at der aktuelt ikke er tilstrækkelig faglig baggrund for at antage en betydende omsætning eller sedimentation af medicin og hjælpestoffer i søer, der fungerer som mellemrecipient. Myndigheden skal derfor inddrage oplysninger om potentielle udledninger fra opstrøms dambrug og om vandets opholdstid i søerne.\",\"afgoerende_fakta\":[\"Amtet anvendte 1/2 Qmm ud fra en antagelse om omsætning i Halle Sø\",\"Der lå tre dambrug opstrøms, heraf to med udledning direkte til søen\",\"Der manglede viden om omsætning og sedimentation af stofferne i søer\"],\"citat\":\"Natur- og Miljøklagenævnet finder på denne baggrund ikke, at det kan antages, at der sker en fuldstændig omsætning/immobilisering i Halle Sø eller Stigsholm Sø af eventuelle udledte medicin og hjælpestoffer fra dambrug beliggende opstrøms [virksomhed1], og det er en væsentlig mangel at amtet ikke har inddraget oplysninger om potentielle udledningsmængder fra de tre dambrug samt oplysninger om opholdstiden af vandet i søerne.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er det et tilstrækkeligt grundlag for at godkende en væsentlig forhøjelse af et dambrugs foderforbrug, at den aktuelle udledning ikke påvirker vandløbets målsætning negativt, og at driften i almindelighed er miljømæssigt acceptabel?\",\"svar\":\"Nej. Hovedvægten skal lægges på, om det er godtgjort, at BAT anvendes, at målsætningerne for vandløb og søer nedstrøms kan opfyldes, og at hensynet til fjernrecipienten er tilgodeset.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 33, stk. 1\",\"miljøbeskyttelsesloven § 3, stk. 1\",\"miljøbeskyttelsesloven § 4, stk. 3\"],\"praksisudsagn\":\"Ved ansøgning om øget foderforbrug lægges hovedvægten på, om det er godtgjort, at bedste tilgængelige teknik anvendes, at målsætningerne nedstrøms kan opfyldes, og at hensynet til fjernrecipienten er tilgodeset. At den aktuelle udledning ikke påvirker målsætningen negativt, og at driften er miljømæssigt acceptabel, er ikke i sig selv tilstrækkeligt grundlag for en væsentlig forhøjelse.\",\"afgoerende_fakta\":[\"Der var søgt om opskrivning af foderforbruget fra 88 til 180 tons pr. år\"],\"citat\":\"Hovedvægten ved vurderingen af, om en ansøgning om miljøgodkendelse til øget foderforbrug kan imødekommes, må lægges på, om det er godtgjort, at dambrugets indretning og drift vil opfylde lovens bestemmelser om anvendelse af bedste, tilgængelige teknik, jf. lovens § 3, stk. 1, og § 4, stk. 3, at målsætningerne for vandløb og søer nedstrøms dambruget kan opfyldes, og at hensynet til fjernrecipienten er tilgodeset.\",\"vaegt\":\"supplerende\",\"henviser_til\":[\"MKN1996.13/162-27\"]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Sagen angår det tidligere Vejle Amts miljøgodkendelse fra 2006 af et dambrug, hvor foderforbruget blev opskrevet på grundlag af dambrugets egenkontrol i 2004. Nævnet fandt fire væsentlige mangler: egenkontrollen kunne ikke dokumentere rensegraderne, vilkårene om medicin og hjælpestoffer var fastsat på forkert grundlag og uden vurdering af behandlingsbehovet, produktionsbidraget af kvælstof var beregnet på et forkert datagrundlag, og amtet havde ikke inddraget udledninger fra tre opstrøms dambrug. Godkendelsen blev derfor ophævet og hjemvist til Ikast-Brande Kommune. Nævnet gav desuden en række vejledende bemærkninger til den fornyede behandling.",
+  "udfald": "Ophævelse og hjemvisning",
+  "projekttype": "dambrug (miljøgodkendelse med øget foderforbrug)",
+  "klagertyper": [
+   "ukendt"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Kan et dambrugs egenkontrol anvendes som dokumentation for rensegrader til brug for foderopskrivning, når prøvetagningen ikke dækker et helt år, ikke er jævnt fordelt og er foretaget ved et vandforbrug over det tilladte?",
+    "svar": "Nej. Egenkontrollen kunne ikke anvendes som dokumentation for rensegraderne af N, P og BI5, og det var en væsentlig mangel.",
+    "type": "bevis_oplysning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 33, stk. 1",
+     "miljøbeskyttelsesloven § 3, stk. 1",
+     "miljøbeskyttelsesloven § 4, stk. 3",
+     "bekendtgørelse nr. 1327 af 20. november 2006 om modeldambrug bilag 1"
+    ],
+    "praksisudsagn": "Et dambrug, der ikke er ombygget til modeldambrug, skal dokumentere sine rensegrader for at opnå foderopskrivning. Det sker ved 26 prøvesæt af ind- og udløbsvand, fordelt jævnt over en driftsperiode på 1 år. Nævnet lagde vægt på prøvetagningens periode og fordeling, at der ikke kunne antages en direkte sammenhæng mellem dagligt foderforbrug og målt N samme dag, at vandforbruget lå over det tilladte, og at udledninger fra en anden afdeling ikke var omfattet.",
+    "afgoerende_fakta": [
+     "Prøverne dækkede kun 11 måneder, og intervallerne varierede mellem 5 og 28 dage",
+     "Kun 12 af prøverne var udtaget i perioden med størst fiskebestand",
+     "Vandets opholdstid var ca. 100 timer, men rensegraden var beregnet døgn for døgn",
+     "Vandforbruget lå ved alle prøver over den tilladte gennemsnitlige indvindingsmængde på 33 l/s",
+     "Udledningen fra en anden afdeling var ikke omfattet af egenkontrollen",
+     "Dambruget havde overskredet sit tilladte foderforbrug med 41 % i dokumentationsåret"
+    ],
+    "citat": "Natur- og Miljøklagenævnet finder samlet på baggrund af ovenstående, at den foretagne egenkontrol på [virksomhed1] ikke kan anvendes som dokumentation for dambrugets rensegrad af N, P og BI5, og at dette er en væsentlig mangel.",
+    "vaegt": "central",
+    "henviser_til": [
+     "MKN1996.13/162-27"
+    ]
+   },
+   {
+    "spoergsmaal": "Er det en væsentlig mangel, når vilkår om medicin og hjælpestoffer bygger på forkerte forbrugsdata og vandløbskoncentrationer i stedet for udløbskoncentrationer, og myndigheden ikke har vurderet dambrugets behandlingsbehov?",
+    "svar": "Ja. Grundlaget for tilladelsen til udledning af medicin og hjælpestoffer var ikke korrekt, og det var en væsentlig mangel.",
+    "type": "proces",
+    "bestemmelser": [],
+    "praksisudsagn": "Kravværdier for medicin i et dambrugs udløbsvand må ikke fastsættes på grundlag af koncentrationer i vandløbet. En manglende vurdering af, i hvilket omfang de tilladte stofmængder svarer til dambrugets behandlingsbehov, er efter praksis en væsentlig mangel, der bør føre til ophævelse og hjemvisning.",
+    "afgoerende_fakta": [
+     "Amtet havde lagt et lavere medicinforbrug til grund end det, der fremgik af VetStat",
+     "Kravværdierne stammede fra ansøgningens værdier for koncentrationer i vandløbet",
+     "Amtet havde ikke vurderet behandlingsbehovet ved en stående bestand på over 40.000 kg"
+    ],
+    "citat": "Miljøklagenævnet har i afgørelse af 26. marts 2008, j.nr. MKN-104-00120 om [virksomhed4] lagt til grund, at en manglende vurdering af, i hvilket omfang de tilladte stofmængder svarer til et dambrug behov, er en væsentlig mangel, der bør føre til at afgørelsen ophæves og hjemvises til fornyet behandling.",
+    "vaegt": "central",
+    "henviser_til": [
+     "MKN-104-00120"
+    ]
+   },
+   {
+    "spoergsmaal": "Hvilket datagrundlag skal anvendes ved beregning af et dambrugs produktionsbidrag af totalkvælstof?",
+    "svar": "Beregningen skal baseres på det faktiske N-indhold i de fodertyper, der blev anvendt i dokumentationsperioden, og på den foderkvotient, der faktisk blev opnået. Standardværdier fra DMU-rapporten var derfor et forkert datagrundlag.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [],
+    "praksisudsagn": "Produktionsbidraget af totalkvælstof skal beregnes ud fra oplysninger om indholdet af totalkvælstof i de fodertyper, der blev anvendt i dokumentationsperioden, og den foderkvotient, der blev opnået i samme periode. Beregninger på et forkert datagrundlag er en væsentlig mangel.",
+    "afgoerende_fakta": [
+     "Amtet og dambruget anvendte standardværdier, der forudsatte 7,2 % N i foderet og en foderkvotient på 0,85 eller 0,9",
+     "Den faktiske foderkvotient var 0,876",
+     "Mindst 94 % af foderet havde et N-indhold på højst 6,88 %"
+    ],
+    "citat": "Miljøklagenævnet har i afgørelse af 18. oktober 2010 om Fole Dambrug (j.nr. MKN-100-00371), fastslået, at beregning af produktionsbidraget af totalkvælstof på et dambrug efter Miljøklagenævnets opfattelse skal baseres på oplysninger om indholdet af totalkvælstof i de i dokumentationsperioden anvendte fodertyper samt den foderkvotient, der blev opnået dette år.",
+    "vaegt": "central",
+    "henviser_til": [
+     "MKN-100-00371"
+    ]
+   },
+   {
+    "spoergsmaal": "Kan det ved fastsættelse af en fordelingsnøgle for fortynding af medicin og hjælpestoffer lægges til grund, at stofferne fra opstrøms dambrug omsættes eller immobiliseres fuldstændigt i mellemliggende søer?",
+    "svar": "Nej. Der var ikke tilstrækkelig faglig baggrund for den antagelse. Det var en væsentlig mangel, at amtet ikke havde inddraget potentielle udledningsmængder fra de opstrøms dambrug og vandets opholdstid i søerne.",
+    "type": "bevis_oplysning",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet fandt, at der aktuelt ikke er tilstrækkelig faglig baggrund for at antage en betydende omsætning eller sedimentation af medicin og hjælpestoffer i søer, der fungerer som mellemrecipient. Myndigheden skal derfor inddrage oplysninger om potentielle udledninger fra opstrøms dambrug og om vandets opholdstid i søerne.",
+    "afgoerende_fakta": [
+     "Amtet anvendte 1/2 Qmm ud fra en antagelse om omsætning i Halle Sø",
+     "Der lå tre dambrug opstrøms, heraf to med udledning direkte til søen",
+     "Der manglede viden om omsætning og sedimentation af stofferne i søer"
+    ],
+    "citat": "Natur- og Miljøklagenævnet finder på denne baggrund ikke, at det kan antages, at der sker en fuldstændig omsætning/immobilisering i Halle Sø eller Stigsholm Sø af eventuelle udledte medicin og hjælpestoffer fra dambrug beliggende opstrøms [virksomhed1], og det er en væsentlig mangel at amtet ikke har inddraget oplysninger om potentielle udledningsmængder fra de tre dambrug samt oplysninger om opholdstiden af vandet i søerne.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er det et tilstrækkeligt grundlag for at godkende en væsentlig forhøjelse af et dambrugs foderforbrug, at den aktuelle udledning ikke påvirker vandløbets målsætning negativt, og at driften i almindelighed er miljømæssigt acceptabel?",
+    "svar": "Nej. Hovedvægten skal lægges på, om det er godtgjort, at BAT anvendes, at målsætningerne for vandløb og søer nedstrøms kan opfyldes, og at hensynet til fjernrecipienten er tilgodeset.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 33, stk. 1",
+     "miljøbeskyttelsesloven § 3, stk. 1",
+     "miljøbeskyttelsesloven § 4, stk. 3"
+    ],
+    "praksisudsagn": "Ved ansøgning om øget foderforbrug lægges hovedvægten på, om det er godtgjort, at bedste tilgængelige teknik anvendes, at målsætningerne nedstrøms kan opfyldes, og at hensynet til fjernrecipienten er tilgodeset. At den aktuelle udledning ikke påvirker målsætningen negativt, og at driften er miljømæssigt acceptabel, er ikke i sig selv tilstrækkeligt grundlag for en væsentlig forhøjelse.",
+    "afgoerende_fakta": [
+     "Der var søgt om opskrivning af foderforbruget fra 88 til 180 tons pr. år"
+    ],
+    "citat": "Hovedvægten ved vurderingen af, om en ansøgning om miljøgodkendelse til øget foderforbrug kan imødekommes, må lægges på, om det er godtgjort, at dambrugets indretning og drift vil opfylde lovens bestemmelser om anvendelse af bedste, tilgængelige teknik, jf. lovens § 3, stk. 1, og § 4, stk. 3, at målsætningerne for vandløb og søer nedstrøms dambruget kan opfyldes, og at hensynet til fjernrecipienten er tilgodeset.",
+    "vaegt": "supplerende",
+    "henviser_til": [
+     "MKN1996.13/162-27"
+    ]
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 33, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 3, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "3",
+     "key": "miljøbeskyttelsesloven § 3",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 4, stk. 3",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "4",
+     "key": "miljøbeskyttelsesloven § 4",
+     "i_graf": true
+    },
+    {
+     "raw": "bekendtgørelse nr. 1327 af 20. november 2006 om modeldambrug bilag 1",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [
+     "13/162"
+    ],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [
+     "MKN-104-00120"
+    ],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [
+     "MKN-100-00371"
+    ],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 33, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 3, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "3",
+     "key": "miljøbeskyttelsesloven § 3",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 4, stk. 3",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "4",
+     "key": "miljøbeskyttelsesloven § 4",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [
+     "13/162"
+    ],
+    "domme": []
+   }
+  }
+ ]
+}

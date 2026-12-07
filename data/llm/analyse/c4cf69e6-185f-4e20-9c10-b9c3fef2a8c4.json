@@ -1,0 +1,209 @@
+{
+ "id": "c4cf69e6-185f-4e20-9c10-b9c3fef2a8c4",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 2422,
+  "output_tokens": 3034,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00809"
+  ],
+  "dato": "2014-10-06",
+  "titel": "Afgørelse i sag om Odense Kommunes påbud til [virksomhed1], [adresse1] om støjmåling samt forbud mod kørsel med lastbil om natten",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/c4cf69e6-185f-4e20-9c10-b9c3fef2a8c4",
+  "udfald": [
+   "Stadfæstelse med ændring"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "påbud",
+   "forbud",
+   "industri/virksomhed (listevirksomhed)",
+   "støj"
+  ]
+ },
+ "kilde_tegn": 4339,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:19:23",
+ "svar_tekst": "{\"resume\":\"Odense Kommune meddelte en virksomhed, der ikke er godkendelsespligtig, påbud om undersøgelse af støjforhold samt forbud mod lastbilkørsel og af- og pålæsning i natperioden kl. 22.00-07.00. Virksomheden klagede over forbuddet, undersøgelsespåbuddet og kommunens beslutning om at nægte klagen opsættende virkning. Nævnet fandt, at en tidligere støjmåling vedrørende lastbilkørsel på erhvervsgrunden kunne lægges til grund, men ændrede natperioden til kl. 22.00-06.00, da der blev kørt med en enkelt lastbil mellem kl. 06.00 og 07.00. Undersøgelsespåbuddet blev stadfæstet med en ny frist på to måneder, og nævnet tog ikke særskilt stilling til den opsættende virkning, da sagen blev realitetsbehandlet.\",\"udfald\":\"Stadfæstelse med ændring\",\"projekttype\":\"ikke-godkendelsespligtig virksomhed med lastbilkørsel (støj)\",\"klagertyper\":[\"virksomhed\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan en støjmåling af lastbilkørsel, der er udført i forbindelse med en tidligere klagesag om en anden virksomhed på samme erhvervsgrund, lægges til grund for et forbud mod natlig lastbilkørsel?\",\"svar\":\"Ja. Målingen omhandlede den typiske kildestyrke af langsomt kørende lastbiler, og det forhold, at den var udført i en tidligere sag om en anden virksomhed på grunden, betød ikke, at den ikke dækkede de nuværende forhold.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 42, stk. 1\"],\"praksisudsagn\":\"En støjmåling, der omhandler den typiske kildestyrke af langsomt kørende lastbiler på en erhvervsgrund, kan efter nævnets vurdering anvendes som grundlag for et påbud efter miljøbeskyttelseslovens § 42, uanset at den er udført i forbindelse med en tidligere sag om en anden virksomhed på samme grund.\",\"afgoerende_fakta\":[\"Målingen vedrørte kørsel med lastbil til og fra erhvervsgrunden\",\"Målingen omhandlede den typiske kildestyrke af langsomt kørende lastbiler\",\"Målingen var udført i en tidligere klagesag om en anden virksomhed på samme erhvervsgrund\",\"Virksomheden er ikke optaget på bilag til godkendelsesbekendtgørelsen\"],\"citat\":\"Undersøgelsen omhandler den typiske kildestyrke af langsomt kørende lastbiler, og Natur- og Miljøklagenævnet vurderer ikke, at det forhold, at undersøgelsen er udført i forbindelse med en tidligere klagesag vedrørende en anden virksomhed på erhvervsgrunden ved [adresse1] kan medføre, at undersøgelsen ikke dækker de nugældende forhold.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan natperioden i et forbud mod lastbilkørsel fastsættes til at slutte kl. 06.00 i stedet for kl. 07.00, når virksomhedens drift kræver tidlig start om morgenen?\",\"svar\":\"Ja. Efter Miljøstyrelsens vejledning nr. 5/1984 kan grænsen mellem nat og dag fastsættes til kl. 06.00, hvis driften kræver tidlig start. Da der blev kørt med en enkelt lastbil mellem kl. 06.00 og 07.00, ændrede nævnet natperioden til kl. 22.00-06.00.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 42, stk. 1\",\"Miljøstyrelsens vejledning nr. 5/1984\"],\"praksisudsagn\":\"Natperioden omfatter efter Miljøstyrelsens vejledning nr. 5/1984 kl. 22.00-07.00, men den kan ændres, så grænsen mellem nat og dag går kl. 06.00, hvis virksomhedens drift kræver særligt tidlig start om morgenen. Nævnet lagde vægt på, at der i den konkrete sag blev kørt med en enkelt lastbil mellem kl. 06.00 og 07.00.\",\"afgoerende_fakta\":[\"Der udføres kørsel med en enkelt lastbil i tidsrummet 06.00-07.00\",\"Kommunens forbud omfattede kl. 22.00-07.00\"],\"citat\":\"natperioden ifølge Miljøstyrelsens vejledning nr. 5/19845 omfatter tidsrummet 22.00-07.00, hvilket tidsrum ifølge vejledningen kan ændres, såfremt virksomhedens drift kræver, at der begyndes særligt tidligt om morgenen. I så fald kan grænsen mellem nat og dag fastsættes til kl. 06.00. Det er i sagen oplyst, at der udføres kørsel med en enkelt lastbil i tidsrummet 06.00 til 07.00.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er der grundlag for et påbud efter miljøbeskyttelseslovens § 72 om en nærmere undersøgelse af støjforholdene, når der foreligger orienterende støjoplysninger?\",\"svar\":\"Ja. Nævnet var enig med kommunen i, at der var grundlag for et undersøgelsespåbud, og henviste til, at orienterende støjmålinger kan udføres for at fastslå, om det er rimeligt begrundet at kræve en miljømåling. Fristen for undersøgelsesrapporten blev fastsat til to måneder fra nævnets afgørelse.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 72, stk. 1\",\"kvalitetsbekendtgørelsens § 9, stk. 5\",\"kvalitetsbekendtgørelsens bilag 4, punkt 4.1.2\"],\"praksisudsagn\":\"Tilsynsmyndigheden kan efter miljøbeskyttelseslovens § 72 påbyde en virksomhed for egen regning at foretage støjmålinger, og et sådant undersøgelsespåbud kan danne grundlag for at vurdere, om der skal meddeles påbud efter § 42. Efter kvalitetsbekendtgørelsen kan orienterende støjmålinger anvendes til at fastslå, om det er rimeligt begrundet at kræve en egentlig miljømåling.\",\"afgoerende_fakta\":[\"Der forelå orienterende støjoplysninger om virksomhedens forhold\",\"Kommunen havde påbudt en nærmere undersøgelse af støjforholdene\"],\"citat\":\"Natur- og Miljøklagenævnet er enig med Odense Kommune i, at der er grundlag for at meddele påbud om en nærmere undersøgelse af støjforholdene. Nævnet henviser til kvalitetsbekendtgørelsens § 9, stk. 5, og bilag 4, punkt 4.1.2, hvorefter orienterende støjmålinger kan udføres for at fastslå, om det er rimeligt begrundet at kræve en miljømåling efter reglerne i bekendtgørelsen.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal nævnet tage særskilt stilling til en klage over kommunens beslutning om at nægte opsættende virkning, når nævnet realitetsbehandler sagen?\",\"svar\":\"Nej. Da nævnet fremmede sagens realitetsbehandling, tog det ikke særskilt stilling til spørgsmålet om opsættende virkning.\",\"type\":\"proces\",\"bestemmelser\":[],\"praksisudsagn\":\"Når nævnet fremmer realitetsbehandlingen af sagen, tager det ikke særskilt stilling til underinstansens afgørelse om, at klagen ikke skal have opsættende virkning.\",\"afgoerende_fakta\":[\"Nævnet realitetsbehandlede klagen over påbuddet og forbuddet\"],\"citat\":\"Nævnet har valgt at fremme sagens realitetsbehandling og har derfor ikke taget særskilt stilling til Odense Kommunes afgørelse om, at klage ikke skal have opsættende virkning.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Odense Kommune meddelte en virksomhed, der ikke er godkendelsespligtig, påbud om undersøgelse af støjforhold samt forbud mod lastbilkørsel og af- og pålæsning i natperioden kl. 22.00-07.00. Virksomheden klagede over forbuddet, undersøgelsespåbuddet og kommunens beslutning om at nægte klagen opsættende virkning. Nævnet fandt, at en tidligere støjmåling vedrørende lastbilkørsel på erhvervsgrunden kunne lægges til grund, men ændrede natperioden til kl. 22.00-06.00, da der blev kørt med en enkelt lastbil mellem kl. 06.00 og 07.00. Undersøgelsespåbuddet blev stadfæstet med en ny frist på to måneder, og nævnet tog ikke særskilt stilling til den opsættende virkning, da sagen blev realitetsbehandlet.",
+  "udfald": "Stadfæstelse med ændring",
+  "projekttype": "ikke-godkendelsespligtig virksomhed med lastbilkørsel (støj)",
+  "klagertyper": [
+   "virksomhed"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Kan en støjmåling af lastbilkørsel, der er udført i forbindelse med en tidligere klagesag om en anden virksomhed på samme erhvervsgrund, lægges til grund for et forbud mod natlig lastbilkørsel?",
+    "svar": "Ja. Målingen omhandlede den typiske kildestyrke af langsomt kørende lastbiler, og det forhold, at den var udført i en tidligere sag om en anden virksomhed på grunden, betød ikke, at den ikke dækkede de nuværende forhold.",
+    "type": "bevis_oplysning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 42, stk. 1"
+    ],
+    "praksisudsagn": "En støjmåling, der omhandler den typiske kildestyrke af langsomt kørende lastbiler på en erhvervsgrund, kan efter nævnets vurdering anvendes som grundlag for et påbud efter miljøbeskyttelseslovens § 42, uanset at den er udført i forbindelse med en tidligere sag om en anden virksomhed på samme grund.",
+    "afgoerende_fakta": [
+     "Målingen vedrørte kørsel med lastbil til og fra erhvervsgrunden",
+     "Målingen omhandlede den typiske kildestyrke af langsomt kørende lastbiler",
+     "Målingen var udført i en tidligere klagesag om en anden virksomhed på samme erhvervsgrund",
+     "Virksomheden er ikke optaget på bilag til godkendelsesbekendtgørelsen"
+    ],
+    "citat": "Undersøgelsen omhandler den typiske kildestyrke af langsomt kørende lastbiler, og Natur- og Miljøklagenævnet vurderer ikke, at det forhold, at undersøgelsen er udført i forbindelse med en tidligere klagesag vedrørende en anden virksomhed på erhvervsgrunden ved [adresse1] kan medføre, at undersøgelsen ikke dækker de nugældende forhold.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan natperioden i et forbud mod lastbilkørsel fastsættes til at slutte kl. 06.00 i stedet for kl. 07.00, når virksomhedens drift kræver tidlig start om morgenen?",
+    "svar": "Ja. Efter Miljøstyrelsens vejledning nr. 5/1984 kan grænsen mellem nat og dag fastsættes til kl. 06.00, hvis driften kræver tidlig start. Da der blev kørt med en enkelt lastbil mellem kl. 06.00 og 07.00, ændrede nævnet natperioden til kl. 22.00-06.00.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 42, stk. 1",
+     "Miljøstyrelsens vejledning nr. 5/1984"
+    ],
+    "praksisudsagn": "Natperioden omfatter efter Miljøstyrelsens vejledning nr. 5/1984 kl. 22.00-07.00, men den kan ændres, så grænsen mellem nat og dag går kl. 06.00, hvis virksomhedens drift kræver særligt tidlig start om morgenen. Nævnet lagde vægt på, at der i den konkrete sag blev kørt med en enkelt lastbil mellem kl. 06.00 og 07.00.",
+    "afgoerende_fakta": [
+     "Der udføres kørsel med en enkelt lastbil i tidsrummet 06.00-07.00",
+     "Kommunens forbud omfattede kl. 22.00-07.00"
+    ],
+    "citat": "natperioden ifølge Miljøstyrelsens vejledning nr. 5/19845 omfatter tidsrummet 22.00-07.00, hvilket tidsrum ifølge vejledningen kan ændres, såfremt virksomhedens drift kræver, at der begyndes særligt tidligt om morgenen. I så fald kan grænsen mellem nat og dag fastsættes til kl. 06.00. Det er i sagen oplyst, at der udføres kørsel med en enkelt lastbil i tidsrummet 06.00 til 07.00.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er der grundlag for et påbud efter miljøbeskyttelseslovens § 72 om en nærmere undersøgelse af støjforholdene, når der foreligger orienterende støjoplysninger?",
+    "svar": "Ja. Nævnet var enig med kommunen i, at der var grundlag for et undersøgelsespåbud, og henviste til, at orienterende støjmålinger kan udføres for at fastslå, om det er rimeligt begrundet at kræve en miljømåling. Fristen for undersøgelsesrapporten blev fastsat til to måneder fra nævnets afgørelse.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 72, stk. 1",
+     "kvalitetsbekendtgørelsens § 9, stk. 5",
+     "kvalitetsbekendtgørelsens bilag 4, punkt 4.1.2"
+    ],
+    "praksisudsagn": "Tilsynsmyndigheden kan efter miljøbeskyttelseslovens § 72 påbyde en virksomhed for egen regning at foretage støjmålinger, og et sådant undersøgelsespåbud kan danne grundlag for at vurdere, om der skal meddeles påbud efter § 42. Efter kvalitetsbekendtgørelsen kan orienterende støjmålinger anvendes til at fastslå, om det er rimeligt begrundet at kræve en egentlig miljømåling.",
+    "afgoerende_fakta": [
+     "Der forelå orienterende støjoplysninger om virksomhedens forhold",
+     "Kommunen havde påbudt en nærmere undersøgelse af støjforholdene"
+    ],
+    "citat": "Natur- og Miljøklagenævnet er enig med Odense Kommune i, at der er grundlag for at meddele påbud om en nærmere undersøgelse af støjforholdene. Nævnet henviser til kvalitetsbekendtgørelsens § 9, stk. 5, og bilag 4, punkt 4.1.2, hvorefter orienterende støjmålinger kan udføres for at fastslå, om det er rimeligt begrundet at kræve en miljømåling efter reglerne i bekendtgørelsen.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal nævnet tage særskilt stilling til en klage over kommunens beslutning om at nægte opsættende virkning, når nævnet realitetsbehandler sagen?",
+    "svar": "Nej. Da nævnet fremmede sagens realitetsbehandling, tog det ikke særskilt stilling til spørgsmålet om opsættende virkning.",
+    "type": "proces",
+    "bestemmelser": [],
+    "praksisudsagn": "Når nævnet fremmer realitetsbehandlingen af sagen, tager det ikke særskilt stilling til underinstansens afgørelse om, at klagen ikke skal have opsættende virkning.",
+    "afgoerende_fakta": [
+     "Nævnet realitetsbehandlede klagen over påbuddet og forbuddet"
+    ],
+    "citat": "Nævnet har valgt at fremme sagens realitetsbehandling og har derfor ikke taget særskilt stilling til Odense Kommunes afgørelse om, at klage ikke skal have opsættende virkning.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 42, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "42",
+     "key": "miljøbeskyttelsesloven § 42",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 42, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "42",
+     "key": "miljøbeskyttelsesloven § 42",
+     "i_graf": true
+    },
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 5/1984",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 72, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "72",
+     "key": "miljøbeskyttelsesloven § 72",
+     "i_graf": true
+    },
+    {
+     "raw": "kvalitetsbekendtgørelsens § 9, stk. 5",
+     "retsakt_key": "kvalitetsbekendtgørelsen",
+     "paragraf": "9",
+     "key": "kvalitetsbekendtgørelsen § 9",
+     "i_graf": true
+    },
+    {
+     "raw": "kvalitetsbekendtgørelsens bilag 4, punkt 4.1.2",
+     "retsakt_key": "kvalitetsbekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

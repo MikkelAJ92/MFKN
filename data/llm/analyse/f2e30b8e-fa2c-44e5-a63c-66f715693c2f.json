@@ -1,0 +1,381 @@
+{
+ "id": "f2e30b8e-fa2c-44e5-a63c-66f715693c2f",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 12112,
+  "output_tokens": 7099,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00873"
+  ],
+  "dato": "2015-12-16",
+  "titel": "Afgørelse i sag om miljøgodkendelse af biogasanlæg på [adresse1] i Ørbæk",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/f2e30b8e-fa2c-44e5-a63c-66f715693c2f",
+  "udfald": [
+   "Stadfæstelse med ændring"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "miljøgodkendelse",
+   "industri/virksomhed (listevirksomhed)",
+   "husdyrbrug/biogas",
+   "tilladelse"
+  ]
+ },
+ "kilde_tegn": 26048,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:19:03",
+ "svar_tekst": "{\"resume\":\"Sagen angik en kommunal miljøgodkendelse af et biogasanlæg (listepunkt 5.3 b) i) på bilag 1 til godkendelsesbekendtgørelsen), der var påklaget med hensyn til kumulativ lugt, BAT, brand- og eksplosionsrisiko, nødfakkel, diffuse lugtkilder, fortolkningen af OML-beregninger og nedklassificering fra miljøklasse 7 til 6. Nævnet fastslog, at sagen skulle behandles efter den gældende godkendelsesbekendtgørelse, og at de anvendte standardvilkår dækkede BAT. Nævnet gav ikke klager medhold i klagepunkterne om kumulation, BAT, fakkel, diffuse emissioner og nedklassificering. Nævnet fandt dog, at kommunen havde fortolket OML-beregningerne forkert i forhold til lugtkravet på 5 LE/m3, og hævede efter egne beregninger biofilterafkastet fra 20 til 22 meter. Afgørelsen blev i øvrigt stadfæstet.\",\"udfald\":\"Stadfæstelse med ændring\",\"projekttype\":\"biogasanlæg\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Hvilke regler skal anvendes på en verserende godkendelsessag, når virksomheden under sagens behandling er flyttet fra bilag 2 til bilag 1 i godkendelsesbekendtgørelsen, og der ikke er en overgangsregel for situationen?\",\"svar\":\"Sagen skal behandles efter de gældende regler. Kommunen skulle derfor anvende de nye standardvilkår, mens kravet om basistilstandsrapport ikke gjaldt, fordi overgangsbestemmelserne undtager verserende sager herfra.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"godkendelsesbekendtgørelsen (nr. 669/2014) § 25\",\"godkendelsesbekendtgørelsen (nr. 669/2014) §§ 13 og 14\",\"godkendelsesbekendtgørelsen (nr. 669/2014) § 51, stk. 1\",\"godkendelsesbekendtgørelsen (nr. 669/2014) § 52, stk. 1\",\"godkendelsesbekendtgørelsen bilag 1, punkt 5.3 b) i)\"],\"praksisudsagn\":\"Mangler der en overgangsregel for en verserende sag om en virksomhed, der er skiftet fra bilag 2 til bilag 1, lægger nævnet til grund, at sagen skal behandles efter de gældende regler. Det indebærer pligt til at anvende gældende standardvilkår. Kravet om basistilstandsrapport gælder ikke for sager, som overgangsbestemmelserne specifikt undtager. Nævnet bemærker desuden, at reglerne om basistilstandsrapport kræver en selvstændig afgørelse fra kommunen i hvert enkelt tilfælde.\",\"afgoerende_fakta\":[\"Virksomheden skiftede listepunkt fra J 205 på bilag 2 til 5.3 b) i) på bilag 1 med bekendtgørelse 1454/2012\",\"Hverken bekendtgørelse 1454/2012 eller 669/2014 indeholdt overgangsregler for situationen\",\"Sagen verserede, da bekendtgørelse 669/2014 trådte i kraft ca. 3 måneder før kommunens afgørelse\"],\"citat\":\"I mangel af en overgangsregel for den omhandlede situation må nævnet lægge til grund, at sagen skulle behandles af kommunen efter de nu gældende regler, dvs. den gældende godkendelsesbekendtgørelse nr. 669/2014.\",\"vaegt\":\"supplerende\",\"henviser_til\":[\"NMK-10-00587\"]},{\"spoergsmaal\":\"Skal lugtbidrag fra en nabovirksomhed indgå ved fastsættelse af lugtvilkår og ved dimensionering af afkast for en ny virksomhed?\",\"svar\":\"Nej, ikke i denne sag. Lugtbidrag fra forskellige virksomheder behandles som udgangspunkt uafhængigt af hinanden. De adderes kun, hvis virksomhederne er af samme art og udsender lugtstoffer af samme karakter, og det var ikke tilfældet her.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder, afsnit 5.2\"],\"praksisudsagn\":\"Efter lugtvejledningen skal lugtbidrag fra samme virksomhed adderes, mens lugtbidrag fra forskellige virksomheder som udgangspunkt behandles uafhængigt af hinanden. Addition er kun relevant for virksomheder af samme art med lugtemissioner af samme karakter. Ellers dimensioneres afkast alene ud fra lugtkilder inden for virksomhedens eget skel.\",\"afgoerende_fakta\":[\"Nabovirksomheden behandler madaffald og fritureolie ved ren fysisk nedbrydning\",\"Biogasanlægget behandler hovedsageligt gylle ved en biologisk proces\",\"Produkt fra nabovirksomheden modtages i lukket rørsystem og forarbejdes omgående i en blanding, der overvejende består af landbrugsprodukter\"],\"citat\":\"Lugtbidrag fra forskellige virksomheder skal derimod som udgangspunkt behandles uafhængigt af hinanden. Addition af lugtbidrag fra forskellige virksomheder vil alene være relevant, i det omfang det drejer sig om virksomheder af samme art, som udsender lugtende stoffer af samme lugtkarakter.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er BAT-kravet opfyldt, når en miljøgodkendelse fastsætter vilkår i overensstemmelse med standardvilkårene for virksomhedstypen?\",\"svar\":\"Ja i denne sag. Standardvilkårene for biogasanlæg dækker efter nævnets opfattelse anbefalingerne i BREF-dokumentet for affaldsbehandling, og godkendelsen havde ikke mangler med hensyn til BAT.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"godkendelsesbekendtgørelsen (nr. 669/2014) § 25\",\"standardvilkårsbekendtgørelsen afsnit 25.4\"],\"praksisudsagn\":\"Godkendelsesmyndigheden skal anvende standardvilkår for bilag 1-virksomheder, hvis sådanne findes, forudsat at de ikke er lempeligere end BAT-konklusioner eller BREF-anbefalinger for anlægstypen. Nævnet fandt, at standardvilkårene i afsnit 25.4 afspejler BAT i BREF-dokumentet for affaldsbehandling. En godkendelse med vilkår i overensstemmelse hermed blev derfor ikke anset for mangelfuld med hensyn til BAT.\",\"afgoerende_fakta\":[\"Kommunen havde behandlet BAT i afgørelsen\",\"Godkendelsens vilkår svarede til standardvilkårene; kun standardvilkår 28, 29 og 31 var udeladt, fordi de ikke var relevante\",\"Anlægget etableres med supplerende teknologiske foranstaltninger til stabil drift og lugtbegrænsning\"],\"citat\":\"Nævnet har som nævnt ovenfor fundet, at standardvilkårene for biogasanlæg under punkt 5.3 b) i) i standardvilkårsbekendtgørelsen er tilstrækkeligt dækkende for anbefalingerne om BAT for biogasfremstilling i BREF-dokumentet for affaldsbehandling.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan der i en miljøgodkendelse stilles vilkår om brand- og eksplosionsrisici?\",\"svar\":\"Nej. Forebyggelse af brand og eksplosion kan ikke varetages inden for miljøbeskyttelseslovens rammer.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[],\"praksisudsagn\":\"Forebyggelse af brand eller eksplosion og formindskelse af brand- eller eksplosionsfare kan ikke varetages inden for miljøbeskyttelseslovens rammer. Miljømyndigheden kan derfor ikke stille vilkår herom i en miljøgodkendelse.\",\"afgoerende_fakta\":[\"Klager påpegede risikoen ved at placere en stor gastank op til en virksomhed, der oplagrer brandnærende stoffer\"],\"citat\":\"For så vidt angår risici ved brand bemærker nævnet, at forebyggelse af brand eller eksplosion og formindskelse af brandfare eller fare for eksplosion ikke kan varetages inden for miljøbeskyttelseslovens rammer, og at miljømyndigheden derfor heller ikke kan stille vilkår i forhold til brand- eller eksplosionsrisici i en miljøgodkendelse.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Omfatter lugtgrænser i en miljøgodkendelse brug af en nødfakkel, og hvordan skal unormale driftssituationer reguleres?\",\"svar\":\"Lugtgrænserne omfatter kun normal drift. Unormale driftssituationer, som fx brug af nødfakkel, reguleres ved krav til indretning, drift og vedligehold. Det var sket tilstrækkeligt i sagen.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"godkendelsesbekendtgørelsen § 21, stk. 1, nr. 10 og 11\"],\"praksisudsagn\":\"De vejledende lugtgrænser og lugtkrav i miljøgodkendelser omfatter alene virksomhedens normale drift. For driftsforstyrrelser og uheld skal godkendelsen indeholde krav til, hvordan virksomheden forholder sig, og krav til indretning og drift, så omgivelserne belastes mindst muligt.\",\"afgoerende_fakta\":[\"Faklen anvendes kun i nødsituationer\",\"Brug, indretning og vedligehold af faklen er beskrevet i afgørelsen\",\"Kravene til faklen følger standardvilkårene suppleret med yderligere krav om lugtforebyggelse\"],\"citat\":\"De vejledende lugtgrænser og de lugtkrav, der stilles i miljøgodkendelserne i overensstemmelse med de vejledende grænser, omfatter alene virksomhedens normale drift.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvordan skal diffuse lugtemissioner reguleres, og skal de indgå i OML-beregninger til dimensionering af afkast?\",\"svar\":\"Der findes ikke vejledende grænseværdier for diffuse emissioner. De reguleres gennem krav til drift og indretning og skal ikke indgå i OML-beregningerne. Godkendelsens vilkår var tilstrækkelige.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder, afsnit 6.1 og kapitel 5\"],\"praksisudsagn\":\"Forebyggelse af diffuse emissioner opnås og reguleres ved krav til virksomhedens drift og indretning, fx undertryk, indkapsling, vedligehold og begrænsning af udendørs oplag. Dimensionering af afkast sker efter praksis på grundlag af OML-beregninger, hvor det ikke er forudsat, at diffuse kilder indgår.\",\"afgoerende_fakta\":[\"Anlægget er indrettet og drives efter lugtvejledningens tiltag, BAT og standardvilkårene\",\"Vilkår 11, 13 og 14 sikrer mod lugt fra åbne porte, døre og vinduer\",\"Transporten udgør i alt 22 vogne mellem kl. 07 og 18\"],\"citat\":\"Nævnet skal for så vidt angår diffuse emissioner indledende bemærke, at der ikke findes vejledende grænseværdier for diffuse emissioner. Forebyggelse af diffuse emissioner, uagtet det omhandler lugt eller kemiske stoffer, opnås og reguleres ved krav til virksomhedens drift og indretning.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvordan skal resultaterne af OML-beregninger fortolkes ved vurderingen af, om en fastsat lugtgrænse overholdes og afkasthøjden er tilstrækkelig?\",\"svar\":\"Lugtgrænsen på 10 LE/m3 kunne overholdes. Kommunens fortolkning i forhold til kravet på 5 LE/m3 var derimod forkert, da der var overskridelser i afstande ud over de ca. 210 m til område med 5 LE/m3-krav. Nævnet foretog egne OML-beregninger og hævede afkastet fra 20 til 22 meter.\",\"type\":\"skoen\",\"bestemmelser\":[\"Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder, kapitel 5\"],\"praksisudsagn\":\"Når OML-beregninger bygger på ét års meteorologiske data, kan den geografiske fordeling af de beregnede koncentrationer ikke uden videre tages for pålydende. Det gælder dog ikke, hvor de fysiske forhold, fx afkastenes placering og højde, viser, at høje værdier kun kan forekomme i en bestemt retning. Viser beregningerne overskridelser i relevante retninger i afstande, der rækker ind i områder med den pågældende lugtgrænse, er afkasthøjden ikke tilstrækkelig, og nævnet kan selv ændre vilkåret på grundlag af egne beregninger.\",\"afgoerende_fakta\":[\"Der var beregnet koncentrationer over 10 LE/m3 op til 150-175 m kun i retning 190 grader, inden for virksomhedens skel\",\"De to afkast lå over 140 m fra hinanden og var kun 20-22 m høje\",\"Der var beregnet koncentrationer over 5 LE/m3 op til 250 m, og i retning 190 grader op til 350 m\",\"Der var ca. 210 m til nærmeste område med 5 LE/m3-krav\"],\"citat\":\"På det grundlag finder nævnet, at kommunens fortolkning af OML-beregningsresultaterne i forhold til kravet på 5 LE/m3 er forkert, og at de fastsatte afkasthøjder derfor ikke er tilstrækkelige til at sikre overholdelse af det fastsatte krav.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan en kommune nedklassificere et biogasanlæg fra miljøklasse 7 til miljøklasse 6 efter Håndbog om Miljø og Planlægning?\",\"svar\":\"Nævnet fandt ikke grundlag for at tilsidesætte kommunens nedklassificering. Håndbogens klasser og Biogasrejseholdets afstande er anbefalinger og ikke afstandskrav.\",\"type\":\"skoen\",\"bestemmelser\":[],\"praksisudsagn\":\"Håndbog om Miljø og Planlægning er et planlægningsværktøj uden bindende afstandskrav og erstatter ikke de konkrete oplysninger i den enkelte sag. En nedklassificering må ske ud fra, at de faktiske forureningsforhold er bedre end normalt for branchen. Biogasrejseholdets afstand på 300 m er alene en anbefaling. Nævnet lagde vægt på skærpede vilkår og afstande til boliger og fandt ikke grundlag for at tilsidesætte kommunens nedklassificering.\",\"afgoerende_fakta\":[\"Aflæsning og oplagring af ubehandlet biomasse sker udelukkende indendørs\",\"Godkendelsen indeholder udvidede krav ud over standardvilkårene: forvask før biofilter, dobbeltkammeret filter, krav til nødfakkel, lugtbegrænsning under vedligehold og backup-filter\",\"Der er et opgraderingsanlæg for biogassen\",\"Der er over 400 m til nærmeste boligområde; nærmeste enkeltbolig ligger 150 m væk i erhvervsområdet, og områder til blandet bolig og erhverv ligger ca. 200 m væk\",\"Lokalplanen udlægger delområdet til miljøklasse 6-virksomheder, herunder biogas\"],\"citat\":\"Der er således ikke tale om af-standskrav, der skal overholdes, men om, at hvis afstanden tillades kortere end den angivne, dvs. virksomheden nedklassificeres, må dette ske ud fra, at de faktiske forureningsforhold er bedre, end hvad der er normalt for den pågældende branche.\",\"vaegt\":\"central\",\"henviser_til\":[\"NMK-33-02326\",\"NMK-41-00246\",\"NMK-00426\"]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Sagen angik en kommunal miljøgodkendelse af et biogasanlæg (listepunkt 5.3 b) i) på bilag 1 til godkendelsesbekendtgørelsen), der var påklaget med hensyn til kumulativ lugt, BAT, brand- og eksplosionsrisiko, nødfakkel, diffuse lugtkilder, fortolkningen af OML-beregninger og nedklassificering fra miljøklasse 7 til 6. Nævnet fastslog, at sagen skulle behandles efter den gældende godkendelsesbekendtgørelse, og at de anvendte standardvilkår dækkede BAT. Nævnet gav ikke klager medhold i klagepunkterne om kumulation, BAT, fakkel, diffuse emissioner og nedklassificering. Nævnet fandt dog, at kommunen havde fortolket OML-beregningerne forkert i forhold til lugtkravet på 5 LE/m3, og hævede efter egne beregninger biofilterafkastet fra 20 til 22 meter. Afgørelsen blev i øvrigt stadfæstet.",
+  "udfald": "Stadfæstelse med ændring",
+  "projekttype": "biogasanlæg",
+  "klagertyper": [
+   "ukendt"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Hvilke regler skal anvendes på en verserende godkendelsessag, når virksomheden under sagens behandling er flyttet fra bilag 2 til bilag 1 i godkendelsesbekendtgørelsen, og der ikke er en overgangsregel for situationen?",
+    "svar": "Sagen skal behandles efter de gældende regler. Kommunen skulle derfor anvende de nye standardvilkår, mens kravet om basistilstandsrapport ikke gjaldt, fordi overgangsbestemmelserne undtager verserende sager herfra.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "godkendelsesbekendtgørelsen (nr. 669/2014) § 25",
+     "godkendelsesbekendtgørelsen (nr. 669/2014) §§ 13 og 14",
+     "godkendelsesbekendtgørelsen (nr. 669/2014) § 51, stk. 1",
+     "godkendelsesbekendtgørelsen (nr. 669/2014) § 52, stk. 1",
+     "godkendelsesbekendtgørelsen bilag 1, punkt 5.3 b) i)"
+    ],
+    "praksisudsagn": "Mangler der en overgangsregel for en verserende sag om en virksomhed, der er skiftet fra bilag 2 til bilag 1, lægger nævnet til grund, at sagen skal behandles efter de gældende regler. Det indebærer pligt til at anvende gældende standardvilkår. Kravet om basistilstandsrapport gælder ikke for sager, som overgangsbestemmelserne specifikt undtager. Nævnet bemærker desuden, at reglerne om basistilstandsrapport kræver en selvstændig afgørelse fra kommunen i hvert enkelt tilfælde.",
+    "afgoerende_fakta": [
+     "Virksomheden skiftede listepunkt fra J 205 på bilag 2 til 5.3 b) i) på bilag 1 med bekendtgørelse 1454/2012",
+     "Hverken bekendtgørelse 1454/2012 eller 669/2014 indeholdt overgangsregler for situationen",
+     "Sagen verserede, da bekendtgørelse 669/2014 trådte i kraft ca. 3 måneder før kommunens afgørelse"
+    ],
+    "citat": "I mangel af en overgangsregel for den omhandlede situation må nævnet lægge til grund, at sagen skulle behandles af kommunen efter de nu gældende regler, dvs. den gældende godkendelsesbekendtgørelse nr. 669/2014.",
+    "vaegt": "supplerende",
+    "henviser_til": [
+     "NMK-10-00587"
+    ]
+   },
+   {
+    "spoergsmaal": "Skal lugtbidrag fra en nabovirksomhed indgå ved fastsættelse af lugtvilkår og ved dimensionering af afkast for en ny virksomhed?",
+    "svar": "Nej, ikke i denne sag. Lugtbidrag fra forskellige virksomheder behandles som udgangspunkt uafhængigt af hinanden. De adderes kun, hvis virksomhederne er af samme art og udsender lugtstoffer af samme karakter, og det var ikke tilfældet her.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder, afsnit 5.2"
+    ],
+    "praksisudsagn": "Efter lugtvejledningen skal lugtbidrag fra samme virksomhed adderes, mens lugtbidrag fra forskellige virksomheder som udgangspunkt behandles uafhængigt af hinanden. Addition er kun relevant for virksomheder af samme art med lugtemissioner af samme karakter. Ellers dimensioneres afkast alene ud fra lugtkilder inden for virksomhedens eget skel.",
+    "afgoerende_fakta": [
+     "Nabovirksomheden behandler madaffald og fritureolie ved ren fysisk nedbrydning",
+     "Biogasanlægget behandler hovedsageligt gylle ved en biologisk proces",
+     "Produkt fra nabovirksomheden modtages i lukket rørsystem og forarbejdes omgående i en blanding, der overvejende består af landbrugsprodukter"
+    ],
+    "citat": "Lugtbidrag fra forskellige virksomheder skal derimod som udgangspunkt behandles uafhængigt af hinanden. Addition af lugtbidrag fra forskellige virksomheder vil alene være relevant, i det omfang det drejer sig om virksomheder af samme art, som udsender lugtende stoffer af samme lugtkarakter.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er BAT-kravet opfyldt, når en miljøgodkendelse fastsætter vilkår i overensstemmelse med standardvilkårene for virksomhedstypen?",
+    "svar": "Ja i denne sag. Standardvilkårene for biogasanlæg dækker efter nævnets opfattelse anbefalingerne i BREF-dokumentet for affaldsbehandling, og godkendelsen havde ikke mangler med hensyn til BAT.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "godkendelsesbekendtgørelsen (nr. 669/2014) § 25",
+     "standardvilkårsbekendtgørelsen afsnit 25.4"
+    ],
+    "praksisudsagn": "Godkendelsesmyndigheden skal anvende standardvilkår for bilag 1-virksomheder, hvis sådanne findes, forudsat at de ikke er lempeligere end BAT-konklusioner eller BREF-anbefalinger for anlægstypen. Nævnet fandt, at standardvilkårene i afsnit 25.4 afspejler BAT i BREF-dokumentet for affaldsbehandling. En godkendelse med vilkår i overensstemmelse hermed blev derfor ikke anset for mangelfuld med hensyn til BAT.",
+    "afgoerende_fakta": [
+     "Kommunen havde behandlet BAT i afgørelsen",
+     "Godkendelsens vilkår svarede til standardvilkårene; kun standardvilkår 28, 29 og 31 var udeladt, fordi de ikke var relevante",
+     "Anlægget etableres med supplerende teknologiske foranstaltninger til stabil drift og lugtbegrænsning"
+    ],
+    "citat": "Nævnet har som nævnt ovenfor fundet, at standardvilkårene for biogasanlæg under punkt 5.3 b) i) i standardvilkårsbekendtgørelsen er tilstrækkeligt dækkende for anbefalingerne om BAT for biogasfremstilling i BREF-dokumentet for affaldsbehandling.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan der i en miljøgodkendelse stilles vilkår om brand- og eksplosionsrisici?",
+    "svar": "Nej. Forebyggelse af brand og eksplosion kan ikke varetages inden for miljøbeskyttelseslovens rammer.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [],
+    "praksisudsagn": "Forebyggelse af brand eller eksplosion og formindskelse af brand- eller eksplosionsfare kan ikke varetages inden for miljøbeskyttelseslovens rammer. Miljømyndigheden kan derfor ikke stille vilkår herom i en miljøgodkendelse.",
+    "afgoerende_fakta": [
+     "Klager påpegede risikoen ved at placere en stor gastank op til en virksomhed, der oplagrer brandnærende stoffer"
+    ],
+    "citat": "For så vidt angår risici ved brand bemærker nævnet, at forebyggelse af brand eller eksplosion og formindskelse af brandfare eller fare for eksplosion ikke kan varetages inden for miljøbeskyttelseslovens rammer, og at miljømyndigheden derfor heller ikke kan stille vilkår i forhold til brand- eller eksplosionsrisici i en miljøgodkendelse.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Omfatter lugtgrænser i en miljøgodkendelse brug af en nødfakkel, og hvordan skal unormale driftssituationer reguleres?",
+    "svar": "Lugtgrænserne omfatter kun normal drift. Unormale driftssituationer, som fx brug af nødfakkel, reguleres ved krav til indretning, drift og vedligehold. Det var sket tilstrækkeligt i sagen.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "godkendelsesbekendtgørelsen § 21, stk. 1, nr. 10 og 11"
+    ],
+    "praksisudsagn": "De vejledende lugtgrænser og lugtkrav i miljøgodkendelser omfatter alene virksomhedens normale drift. For driftsforstyrrelser og uheld skal godkendelsen indeholde krav til, hvordan virksomheden forholder sig, og krav til indretning og drift, så omgivelserne belastes mindst muligt.",
+    "afgoerende_fakta": [
+     "Faklen anvendes kun i nødsituationer",
+     "Brug, indretning og vedligehold af faklen er beskrevet i afgørelsen",
+     "Kravene til faklen følger standardvilkårene suppleret med yderligere krav om lugtforebyggelse"
+    ],
+    "citat": "De vejledende lugtgrænser og de lugtkrav, der stilles i miljøgodkendelserne i overensstemmelse med de vejledende grænser, omfatter alene virksomhedens normale drift.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvordan skal diffuse lugtemissioner reguleres, og skal de indgå i OML-beregninger til dimensionering af afkast?",
+    "svar": "Der findes ikke vejledende grænseværdier for diffuse emissioner. De reguleres gennem krav til drift og indretning og skal ikke indgå i OML-beregningerne. Godkendelsens vilkår var tilstrækkelige.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder, afsnit 6.1 og kapitel 5"
+    ],
+    "praksisudsagn": "Forebyggelse af diffuse emissioner opnås og reguleres ved krav til virksomhedens drift og indretning, fx undertryk, indkapsling, vedligehold og begrænsning af udendørs oplag. Dimensionering af afkast sker efter praksis på grundlag af OML-beregninger, hvor det ikke er forudsat, at diffuse kilder indgår.",
+    "afgoerende_fakta": [
+     "Anlægget er indrettet og drives efter lugtvejledningens tiltag, BAT og standardvilkårene",
+     "Vilkår 11, 13 og 14 sikrer mod lugt fra åbne porte, døre og vinduer",
+     "Transporten udgør i alt 22 vogne mellem kl. 07 og 18"
+    ],
+    "citat": "Nævnet skal for så vidt angår diffuse emissioner indledende bemærke, at der ikke findes vejledende grænseværdier for diffuse emissioner. Forebyggelse af diffuse emissioner, uagtet det omhandler lugt eller kemiske stoffer, opnås og reguleres ved krav til virksomhedens drift og indretning.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvordan skal resultaterne af OML-beregninger fortolkes ved vurderingen af, om en fastsat lugtgrænse overholdes og afkasthøjden er tilstrækkelig?",
+    "svar": "Lugtgrænsen på 10 LE/m3 kunne overholdes. Kommunens fortolkning i forhold til kravet på 5 LE/m3 var derimod forkert, da der var overskridelser i afstande ud over de ca. 210 m til område med 5 LE/m3-krav. Nævnet foretog egne OML-beregninger og hævede afkastet fra 20 til 22 meter.",
+    "type": "skoen",
+    "bestemmelser": [
+     "Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder, kapitel 5"
+    ],
+    "praksisudsagn": "Når OML-beregninger bygger på ét års meteorologiske data, kan den geografiske fordeling af de beregnede koncentrationer ikke uden videre tages for pålydende. Det gælder dog ikke, hvor de fysiske forhold, fx afkastenes placering og højde, viser, at høje værdier kun kan forekomme i en bestemt retning. Viser beregningerne overskridelser i relevante retninger i afstande, der rækker ind i områder med den pågældende lugtgrænse, er afkasthøjden ikke tilstrækkelig, og nævnet kan selv ændre vilkåret på grundlag af egne beregninger.",
+    "afgoerende_fakta": [
+     "Der var beregnet koncentrationer over 10 LE/m3 op til 150-175 m kun i retning 190 grader, inden for virksomhedens skel",
+     "De to afkast lå over 140 m fra hinanden og var kun 20-22 m høje",
+     "Der var beregnet koncentrationer over 5 LE/m3 op til 250 m, og i retning 190 grader op til 350 m",
+     "Der var ca. 210 m til nærmeste område med 5 LE/m3-krav"
+    ],
+    "citat": "På det grundlag finder nævnet, at kommunens fortolkning af OML-beregningsresultaterne i forhold til kravet på 5 LE/m3 er forkert, og at de fastsatte afkasthøjder derfor ikke er tilstrækkelige til at sikre overholdelse af det fastsatte krav.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan en kommune nedklassificere et biogasanlæg fra miljøklasse 7 til miljøklasse 6 efter Håndbog om Miljø og Planlægning?",
+    "svar": "Nævnet fandt ikke grundlag for at tilsidesætte kommunens nedklassificering. Håndbogens klasser og Biogasrejseholdets afstande er anbefalinger og ikke afstandskrav.",
+    "type": "skoen",
+    "bestemmelser": [],
+    "praksisudsagn": "Håndbog om Miljø og Planlægning er et planlægningsværktøj uden bindende afstandskrav og erstatter ikke de konkrete oplysninger i den enkelte sag. En nedklassificering må ske ud fra, at de faktiske forureningsforhold er bedre end normalt for branchen. Biogasrejseholdets afstand på 300 m er alene en anbefaling. Nævnet lagde vægt på skærpede vilkår og afstande til boliger og fandt ikke grundlag for at tilsidesætte kommunens nedklassificering.",
+    "afgoerende_fakta": [
+     "Aflæsning og oplagring af ubehandlet biomasse sker udelukkende indendørs",
+     "Godkendelsen indeholder udvidede krav ud over standardvilkårene: forvask før biofilter, dobbeltkammeret filter, krav til nødfakkel, lugtbegrænsning under vedligehold og backup-filter",
+     "Der er et opgraderingsanlæg for biogassen",
+     "Der er over 400 m til nærmeste boligområde; nærmeste enkeltbolig ligger 150 m væk i erhvervsområdet, og områder til blandet bolig og erhverv ligger ca. 200 m væk",
+     "Lokalplanen udlægger delområdet til miljøklasse 6-virksomheder, herunder biogas"
+    ],
+    "citat": "Der er således ikke tale om af-standskrav, der skal overholdes, men om, at hvis afstanden tillades kortere end den angivne, dvs. virksomheden nedklassificeres, må dette ske ud fra, at de faktiske forureningsforhold er bedre, end hvad der er normalt for den pågældende branche.",
+    "vaegt": "central",
+    "henviser_til": [
+     "NMK-33-02326",
+     "NMK-41-00246",
+     "NMK-00426"
+    ]
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "godkendelsesbekendtgørelsen (nr. 669/2014) § 25",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": "25",
+     "key": "miljøgodkendelsesbekendtgørelsen § 25",
+     "i_graf": true
+    },
+    {
+     "raw": "godkendelsesbekendtgørelsen (nr. 669/2014) §§ 13 og 14",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": "13",
+     "key": "miljøgodkendelsesbekendtgørelsen § 13",
+     "i_graf": true
+    },
+    {
+     "raw": "godkendelsesbekendtgørelsen (nr. 669/2014) §§ 13 og 14",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": "14",
+     "key": "miljøgodkendelsesbekendtgørelsen § 14",
+     "i_graf": true
+    },
+    {
+     "raw": "godkendelsesbekendtgørelsen (nr. 669/2014) § 51, stk. 1",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": "51",
+     "key": "miljøgodkendelsesbekendtgørelsen § 51",
+     "i_graf": true
+    },
+    {
+     "raw": "godkendelsesbekendtgørelsen (nr. 669/2014) § 52, stk. 1",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": "52",
+     "key": "miljøgodkendelsesbekendtgørelsen § 52",
+     "i_graf": true
+    },
+    {
+     "raw": "godkendelsesbekendtgørelsen bilag 1, punkt 5.3 b) i)",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [
+     "NMK-10-00587"
+    ],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder, afsnit 5.2",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "godkendelsesbekendtgørelsen (nr. 669/2014) § 25",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": "25",
+     "key": "miljøgodkendelsesbekendtgørelsen § 25",
+     "i_graf": true
+    },
+    {
+     "raw": "standardvilkårsbekendtgørelsen afsnit 25.4",
+     "retsakt_key": "standardvilkårsbekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "godkendelsesbekendtgørelsen § 21, stk. 1, nr. 10 og 11",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": "21",
+     "key": "miljøgodkendelsesbekendtgørelsen § 21",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder, afsnit 6.1 og kapitel 5",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 4/1985 om begrænsning af lugtgener fra virksomheder, kapitel 5",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [
+     "NMK-33-02326",
+     "NMK-41-00246"
+    ],
+    "domme": []
+   }
+  }
+ ]
+}

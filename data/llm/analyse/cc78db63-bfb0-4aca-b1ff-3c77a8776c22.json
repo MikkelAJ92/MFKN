@@ -1,0 +1,188 @@
+{
+ "id": "cc78db63-bfb0-4aca-b1ff-3c77a8776c22",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 9088,
+  "output_tokens": 2955,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "MKN-104-00294"
+  ],
+  "dato": "2010-02-23",
+  "titel": "Lokaliseringsgodkendelse til svinefarm, [adresse1], [by1].",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/cc78db63-bfb0-4aca-b1ff-3c77a8776c22",
+  "udfald": [
+   "Stadfæstelse med ændring"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "lugt",
+   "miljøgodkendelse",
+   "husdyrbrug/biogas",
+   "støj"
+  ]
+ },
+ "kilde_tegn": 18666,
+ "fuld_tekst": true,
+ "oprettet": "2026-12-07T16:19:33",
+ "svar_tekst": "{\"resume\":\"Naboer klagede over Thisted Kommunes lokaliseringsgodkendelse efter husdyrgødningsbekendtgørelsens § 4 til udvidelse af en slagtesvineproduktion fra 127,4 DE til 209,7 DE, idet de anførte lugt- og støjgener samt værdiforringelse af deres ejendom. Miljøklagenævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af lugtgenerne, bl.a. fordi lugtbelastningen ved nærmeste nabo efter en verificeret OML-beregning kun steg fra 4 til 6 LE/m3 under GK III-kriteriet på 10 LE/m3. Nævnet tilføjede et vilkår om maksimalt 1.950 dyr på stald ad gangen, da lugtvurderingen byggede herpå. Støjvilkårene blev anset for tilstrækkelige, og klagepunktet om ejendomsværdiforringelse lå uden for nævnets kompetence.\",\"udfald\":\"Stadfæstelse med ændring (tilføjelse af vilkår)\",\"projekttype\":\"udvidelse af svinebrug (slagtesvin)\",\"klagertyper\":[\"nabo\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan en lokaliseringsgodkendelse til udvidelse af et husdyrbrug opretholdes, selv om nærmeste nabobeboelse i landzone ligger inden for FMK-geneafstanden, når OML-beregningen viser en lugtbelastning under genekriteriet?\",\"svar\":\"Ja. Nævnet fandt efter en samlet vurdering ikke grundlag for at tilsidesætte kommunens vurdering af, at udvidelsen med vilkårene ikke ville medføre væsentligt forøgede lugtgener.\",\"type\":\"skoen\",\"bestemmelser\":[\"husdyrgødningsbekendtgørelsen § 4, stk. 1\",\"husdyrgødningsbekendtgørelsen § 4, stk. 2\",\"husdyrgødningsbekendtgørelsen § 4, stk. 3\"],\"praksisudsagn\":\"FMK-metoden er kun vejledende, og der skal foretages en konkret vurdering. Selv om nabobeboelsen lå inden for FMK-geneafstanden, fandt nævnet ikke grundlag for at tilsidesætte kommunens vurdering. Nævnet lagde vægt på, at lugtbidraget ifølge en verificeret OML-beregning lå under genekriteriet for boliger i landzone, at der var gennemført lugtreducerende foranstaltninger, og at landzonen betragtes som landbrugets erhvervsområde.\",\"afgoerende_fakta\":[\"Geneafstanden for GK III øges til 138 m, og nærmeste nabo ligger ca. 75 m fra driftsbygningerne og ca. 95 m fra lugtcentrum\",\"OML-beregning viser stigning i lugtbelastning ved nærmeste nabo fra 4 til 6 LE/m3; genekriteriet for GK III er 10 LE/m3\",\"Ventilationsafkast forhøjes til 7,5 m over terræn\",\"Nævnet verificerede OML-beregningen efter at have indhentet supplerende oplysninger\",\"Klagernes bolig ligger i landzone uden landbrugspligt\"],\"citat\":\"Miljøklagenævnet har herved bl.a. lagt vægt på, at det øgede lugtbidrag som følge af udvidelsen for nærmeste nabo kun øges fra 4 LE/m3 til 6 LE/m3, og at klagernes bolig er beliggende i landzone og omfattet af GK III, for hvilken der gælder et maksimalt lugtgenekriterium på 10 LE/m3.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal en lokaliseringsgodkendelse indeholde vilkår om maksimalt antal dyr på stald ad gangen, når lugtvurderingen bygger på dette antal?\",\"svar\":\"Ja. Da lugtvurderingen var baseret på det maksimale antal dyr på stald ad gangen, burde der stilles vilkår herom, og nævnet tilføjede vilkår om maksimalt 1.950 dyr på stald ad gangen.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"husdyrgødningsbekendtgørelsen § 4, stk. 2\"],\"praksisudsagn\":\"Når vurderingen af lugtgener bygger på det maksimale antal dyr på stald ad gangen, bør godkendelsen indeholde vilkår herom svarende til det i ansøgningen oplyste, der er lagt til grund ved lugtberegningerne.\",\"afgoerende_fakta\":[\"Godkendelsen fastsatte alene vilkår om maksimal årsproduktion i DE, ikke om stipladser\",\"Lugtberegningerne byggede på det i ansøgningen oplyste antal dyr på stald\"],\"citat\":\"Da vurderingen af lugtgener er baseret på det maksimale antal dyr på stald ad gangen, finder Miljøklagenævnet, at der i godkendelsen bør stilles vilkår herom, Vilkåret (tilføjelse til vilkår 1.3) er i overensstemmelse med det i ansøgningen oplyste, som også er lagt til grund ved lugtberegningerne.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er støjvilkår fastsat i overensstemmelse med Miljøstyrelsens vejledning om ekstern støj fra virksomheder tilstrækkelige i en lokaliseringsgodkendelse til et husdyrbrug i landzone?\",\"svar\":\"Ja. Nævnet fandt kommunens støjvilkår tilstrækkelige og lagde vægt på, at støjgrænserne også vil kunne overholdes.\",\"type\":\"skoen\",\"bestemmelser\":[\"Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder\"],\"praksisudsagn\":\"Nævnet anså støjvilkår fastsat i overensstemmelse med Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder for tilstrækkelige og lagde vægt på, at støjgrænserne kunne overholdes.\",\"afgoerende_fakta\":[\"Kommunen havde fastsat støjvilkår efter vejledningens grænser for områder med blandet bolig og erhverv samt vilkår om egenkontrol\",\"Støjgrænserne vurderedes at kunne overholdes\"],\"citat\":\"Miljøklagenævnet har vurderet, at de af kommunen opstillede støjvilkår, der er fastsat i overensstemmelse med Miljøstyrelsens vejledning (nr. 5/1984) om ekstern støj fra virksomheder, er tilstrækkelige. Miljøklagenævnet har i den forbindelse lagt vægt på, at de fastsatte støjgrænser også vil kunne overholdes.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan nævnet tage stilling til naboers klage over ejendomsværdiforringelse som følge af en godkendt husdyrbrugsudvidelse?\",\"svar\":\"Nej. Ejendomsværdiforringelse indgår ikke i vurderingen af, om der kan meddeles godkendelse, og nævnet har ikke kompetence til at behandle klagepunktet.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"Eventuelle ejendomsværdiforringelser hos omboende er ikke et kriterium ved vurderingen af, om der kan meddeles godkendelse til et husdyrbrug, og et klagepunkt herom falder uden for nævnets kompetence.\",\"afgoerende_fakta\":[\"Klagerne anførte, at deres ejendom efter udvidelsen ville være umulig at afhænde\"],\"citat\":\"Eventuelle ejendomsværdiforringelser hos de omboende er ikke et kriterium, der indgår ved vurderingen af, om der kan meddeles godkendelse til den ansøgte udvidelse. Miljøklagenævnet har derfor ikke kompetence til at behandle dette klagepunkt.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Naboer klagede over Thisted Kommunes lokaliseringsgodkendelse efter husdyrgødningsbekendtgørelsens § 4 til udvidelse af en slagtesvineproduktion fra 127,4 DE til 209,7 DE, idet de anførte lugt- og støjgener samt værdiforringelse af deres ejendom. Miljøklagenævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af lugtgenerne, bl.a. fordi lugtbelastningen ved nærmeste nabo efter en verificeret OML-beregning kun steg fra 4 til 6 LE/m3 under GK III-kriteriet på 10 LE/m3. Nævnet tilføjede et vilkår om maksimalt 1.950 dyr på stald ad gangen, da lugtvurderingen byggede herpå. Støjvilkårene blev anset for tilstrækkelige, og klagepunktet om ejendomsværdiforringelse lå uden for nævnets kompetence.",
+  "udfald": "Stadfæstelse med ændring (tilføjelse af vilkår)",
+  "projekttype": "udvidelse af svinebrug (slagtesvin)",
+  "klagertyper": [
+   "nabo"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Kan en lokaliseringsgodkendelse til udvidelse af et husdyrbrug opretholdes, selv om nærmeste nabobeboelse i landzone ligger inden for FMK-geneafstanden, når OML-beregningen viser en lugtbelastning under genekriteriet?",
+    "svar": "Ja. Nævnet fandt efter en samlet vurdering ikke grundlag for at tilsidesætte kommunens vurdering af, at udvidelsen med vilkårene ikke ville medføre væsentligt forøgede lugtgener.",
+    "type": "skoen",
+    "bestemmelser": [
+     "husdyrgødningsbekendtgørelsen § 4, stk. 1",
+     "husdyrgødningsbekendtgørelsen § 4, stk. 2",
+     "husdyrgødningsbekendtgørelsen § 4, stk. 3"
+    ],
+    "praksisudsagn": "FMK-metoden er kun vejledende, og der skal foretages en konkret vurdering. Selv om nabobeboelsen lå inden for FMK-geneafstanden, fandt nævnet ikke grundlag for at tilsidesætte kommunens vurdering. Nævnet lagde vægt på, at lugtbidraget ifølge en verificeret OML-beregning lå under genekriteriet for boliger i landzone, at der var gennemført lugtreducerende foranstaltninger, og at landzonen betragtes som landbrugets erhvervsområde.",
+    "afgoerende_fakta": [
+     "Geneafstanden for GK III øges til 138 m, og nærmeste nabo ligger ca. 75 m fra driftsbygningerne og ca. 95 m fra lugtcentrum",
+     "OML-beregning viser stigning i lugtbelastning ved nærmeste nabo fra 4 til 6 LE/m3; genekriteriet for GK III er 10 LE/m3",
+     "Ventilationsafkast forhøjes til 7,5 m over terræn",
+     "Nævnet verificerede OML-beregningen efter at have indhentet supplerende oplysninger",
+     "Klagernes bolig ligger i landzone uden landbrugspligt"
+    ],
+    "citat": "Miljøklagenævnet har herved bl.a. lagt vægt på, at det øgede lugtbidrag som følge af udvidelsen for nærmeste nabo kun øges fra 4 LE/m3 til 6 LE/m3, og at klagernes bolig er beliggende i landzone og omfattet af GK III, for hvilken der gælder et maksimalt lugtgenekriterium på 10 LE/m3.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal en lokaliseringsgodkendelse indeholde vilkår om maksimalt antal dyr på stald ad gangen, når lugtvurderingen bygger på dette antal?",
+    "svar": "Ja. Da lugtvurderingen var baseret på det maksimale antal dyr på stald ad gangen, burde der stilles vilkår herom, og nævnet tilføjede vilkår om maksimalt 1.950 dyr på stald ad gangen.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "husdyrgødningsbekendtgørelsen § 4, stk. 2"
+    ],
+    "praksisudsagn": "Når vurderingen af lugtgener bygger på det maksimale antal dyr på stald ad gangen, bør godkendelsen indeholde vilkår herom svarende til det i ansøgningen oplyste, der er lagt til grund ved lugtberegningerne.",
+    "afgoerende_fakta": [
+     "Godkendelsen fastsatte alene vilkår om maksimal årsproduktion i DE, ikke om stipladser",
+     "Lugtberegningerne byggede på det i ansøgningen oplyste antal dyr på stald"
+    ],
+    "citat": "Da vurderingen af lugtgener er baseret på det maksimale antal dyr på stald ad gangen, finder Miljøklagenævnet, at der i godkendelsen bør stilles vilkår herom, Vilkåret (tilføjelse til vilkår 1.3) er i overensstemmelse med det i ansøgningen oplyste, som også er lagt til grund ved lugtberegningerne.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er støjvilkår fastsat i overensstemmelse med Miljøstyrelsens vejledning om ekstern støj fra virksomheder tilstrækkelige i en lokaliseringsgodkendelse til et husdyrbrug i landzone?",
+    "svar": "Ja. Nævnet fandt kommunens støjvilkår tilstrækkelige og lagde vægt på, at støjgrænserne også vil kunne overholdes.",
+    "type": "skoen",
+    "bestemmelser": [
+     "Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder"
+    ],
+    "praksisudsagn": "Nævnet anså støjvilkår fastsat i overensstemmelse med Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder for tilstrækkelige og lagde vægt på, at støjgrænserne kunne overholdes.",
+    "afgoerende_fakta": [
+     "Kommunen havde fastsat støjvilkår efter vejledningens grænser for områder med blandet bolig og erhverv samt vilkår om egenkontrol",
+     "Støjgrænserne vurderedes at kunne overholdes"
+    ],
+    "citat": "Miljøklagenævnet har vurderet, at de af kommunen opstillede støjvilkår, der er fastsat i overensstemmelse med Miljøstyrelsens vejledning (nr. 5/1984) om ekstern støj fra virksomheder, er tilstrækkelige. Miljøklagenævnet har i den forbindelse lagt vægt på, at de fastsatte støjgrænser også vil kunne overholdes.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan nævnet tage stilling til naboers klage over ejendomsværdiforringelse som følge af en godkendt husdyrbrugsudvidelse?",
+    "svar": "Nej. Ejendomsværdiforringelse indgår ikke i vurderingen af, om der kan meddeles godkendelse, og nævnet har ikke kompetence til at behandle klagepunktet.",
+    "type": "formalitet",
+    "bestemmelser": [],
+    "praksisudsagn": "Eventuelle ejendomsværdiforringelser hos omboende er ikke et kriterium ved vurderingen af, om der kan meddeles godkendelse til et husdyrbrug, og et klagepunkt herom falder uden for nævnets kompetence.",
+    "afgoerende_fakta": [
+     "Klagerne anførte, at deres ejendom efter udvidelsen ville være umulig at afhænde"
+    ],
+    "citat": "Eventuelle ejendomsværdiforringelser hos de omboende er ikke et kriterium, der indgår ved vurderingen af, om der kan meddeles godkendelse til den ansøgte udvidelse. Miljøklagenævnet har derfor ikke kompetence til at behandle dette klagepunkt.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "husdyrgødningsbekendtgørelsen § 4, stk. 1",
+     "retsakt_key": "husdyrgødningsbekendtgørelsen",
+     "paragraf": "4",
+     "key": "husdyrgødningsbekendtgørelsen § 4",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "husdyrgødningsbekendtgørelsen § 4, stk. 2",
+     "retsakt_key": "husdyrgødningsbekendtgørelsen",
+     "paragraf": "4",
+     "key": "husdyrgødningsbekendtgørelsen § 4",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "id": "74b979a1-84e1-41b2-a027-b1ce0d7a3155",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 4677,
+  "output_tokens": 4684,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00070"
+  ],
+  "dato": "2011-07-19",
+  "titel": "Afgørelse i sag om tilladelse til medicin og hjælpestoffer på [virksomhed1]",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/74b979a1-84e1-41b2-a027-b1ce0d7a3155",
+  "udfald": [
+   "Hjemvisning"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "industri/virksomhed (listevirksomhed)",
+   "tilladelse"
+  ]
+ },
+ "kilde_tegn": 9484,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:19:08",
+ "svar_tekst": "{\"resume\":\"Sagen angår det tidligere Vejle Amts tilladelse fra 2006 til anvendelse af medicin og hjælpestoffer på et dambrug i Vejle Å-systemet, påklaget af Vejle Kommune. Nævnet fandt, at tilladelsen var givet efter det dagældende lovgrundlag, men at den led af flere væsentlige mangler: der var ikke foretaget vurdering af behandlingsbehovet, af om fordelingsnøglen sikrede korttidskvalitetskrav, af baggrundskoncentrationer og andre kilder, af sandsynligheden for samtidig behandling på flere dambrug, eller af de marine kvalitetskrav i fjernrecipienten Vejle Fjord. I stedet for ophævelse ændrede nævnet tilladelsen til en tidsbegrænset tilladelse til 31. december 2012 og hjemviste sagen til kommunen, fordi spørgsmålet alligevel skal behandles ved en kommende miljøgodkendelse samtidig med en vandindvindingstilladelse.\",\"udfald\":\"Ændring til tidsbegrænset tilladelse; Hjemvisning\",\"projekttype\":\"dambrug – anvendelse af medicin og hjælpestoffer\",\"klagertyper\":[\"myndighed\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Skal en tilladelse til dambrugs udledning af medicin og hjælpestoffer vurderes efter de regler om kvalitetskrav, der gjaldt på tidspunktet for tilladelsen, så senere ændrede regler ikke i sig selv begrunder hjemvisning?\",\"svar\":\"Ja. Tilladelsen var givet efter den dagældende bekendtgørelse nr. 921 af 8. oktober 1996, og der var derfor ikke på dette grundlag anledning til at hjemvise sagen.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"bekendtgørelse nr. 921 af 8. oktober 1996 om kvalitetskrav for vandområder og krav til udledning af visse farlige stoffer til vandløb, søer eller havet\",\"bekendtgørelse nr. 1669 af 14. december 2006 om miljøkvalitetskrav for vandområder og krav til udledning af forurenende stoffer til vandløb, søer eller havet\"],\"praksisudsagn\":\"Nævnet prøver, om tilladelsen er i overensstemmelse med det lovgrundlag, der gjaldt på tidspunktet for tilladelsen. At kvalitetskravsbekendtgørelsen efterfølgende er erstattet, er ikke i sig selv grundlag for hjemvisning.\",\"afgoerende_fakta\":[\"Tilladelsen var dateret 19. december 2006 og udfærdiget på grundlag af bekendtgørelse nr. 921 af 1996, der gjaldt til 31. december 2006\"],\"citat\":\"Det fremgår af amtets tilladelse, der er dateret 19. december 2006, at den er udfærdiget på baggrund af ovennævnte bekendtgørelse nr. 921 af 8. oktober 1996. Tilladelsen er dermed givet i overensstemmelse med det på tidspunktet for tilladelsen gældende lovgrundlag, og der er således ikke på denne baggrund grundlag for at hjemvise sagen, som anmodet af kommunen.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er det en væsentlig mangel ved en tilladelse til dambrugs anvendelse af medicin, at myndigheden ikke har vurderet, om de tilladte medicinmængder svarer til dambrugets behandlingsbehov?\",\"svar\":\"Ja, manglende vurdering af behandlingsbehovet er en væsentlig mangel.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 33, stk. 1\"],\"praksisudsagn\":\"Myndigheden skal ved tilladelse til medicinanvendelse på dambrug vurdere, om de tilladte stofmængder svarer til dambrugets behandlingsbehov; mangler denne vurdering, er det en væsentlig mangel.\",\"afgoerende_fakta\":[\"Dambruget havde en stående biomasse på op til 32.000 kg fisk\",\"Vilkårene tillod kun behandling af 1.000 kg fisk ad gangen med oxolinsyre, sulfadiazin og trimethoprim\",\"Tilladelsen indeholdt ingen vurdering af behandlingsbehovet\"],\"citat\":\"Det fremgår ikke af amtets tilladelse, at amtet har foretaget en vurdering af, om de tilladte stofmængder af medicin svarer til dambrugets behandlingsbehov. En sådan manglende vurdering er en væsentlig mangel, jf. Miljøklagenævnets afgørelse af 26. marts 2008, j.nr. MKN-104-00120 om [virksomhed2].\",\"vaegt\":\"central\",\"henviser_til\":[\"MKN-104-00120\"]},{\"spoergsmaal\":\"Hvornår skal begrænsningen om, at pulsudledninger af højst 24 timers varighed højst må forekomme én gang om måneden, gælde for dambrugs udledning af hjælpestoffer?\",\"svar\":\"Begrænsningen bør kun gælde pulsudledninger, hvor gennemsnitskoncentrationen af det enkelte stof i vandløbet over en 24-timers periode kommer over det generelle vandkvalitetskrav.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[],\"praksisudsagn\":\"Begrænsningen af korttidseksponering til én pulsudledning om måneden bør efter nævnets opfattelse kun anvendes på pulsudledninger, hvor gennemsnitskoncentrationen af stoffet i vandløbet over 24 timer overstiger det generelle vandkvalitetskrav.\",\"afgoerende_fakta\":[\"Amtet havde afstemt de tilladte mængder brintoverilte og kobbersulfat efter, at udledningerne var pulsudledninger inden for 24 timer højst én gang om måneden\"],\"citat\":\"Natur- og Miljøklagenævnet finder, at begrænsningen om, at anvendelse af stoffer, der medfører en pulsudledning af højest 24 timers varighed højst må forekomme 1 gang om måneden, kun bør gælde pulsudledninger, hvor gennemsnitskoncentrationen af det enkelte stof i vandløbet kommer over det generelle vandkvalitetskrav over en 24 timers periode\",\"vaegt\":\"supplerende\",\"henviser_til\":[\"MKN-104-00120\"]},{\"spoergsmaal\":\"Skal myndigheden ved tilladelse til et dambrugs udledning af medicin og hjælpestoffer foretage en samlet risikovurdering for udledningen fra alle dambrug i vandløbssystemet, herunder fordelingsnøgle, korttidskvalitetskrav, baggrundskoncentrationer, andre kilder og risiko for samtidig behandling?\",\"svar\":\"Ja. Det var en væsentlig mangel, at amtet ikke havde vurderet, om fordelingsnøglen sikrede korttidskvalitetskrav, baggrundskoncentrationer, andre kilder og sandsynligheden for samtidig behandling. Dambruget burde indgå i en fordelingsnøgle med alle dambrug opstrøms det nederste dambrug i vandløbssystemet.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 33, stk. 1\"],\"praksisudsagn\":\"En samlet risikovurdering af udledningen af medicin og hjælpestoffer fra alle dambrug i et vandløbssystem skal nødvendigvis indgå i vurderingen af, om miljøkvalitetskravene kan overholdes. Dambruget bør indgå i en fordelingsnøgle med det nederste dambrug i systemet og alle dambrug opstrøms herfor. Mangler vurderingen af korttidskvalitetskrav, baggrundskoncentrationer, andre kilder og samtidig behandling, er det væsentlige mangler.\",\"afgoerende_fakta\":[\"29 dambrug i Vejle Å-systemet med potentiel udledning af medicin og hjælpestoffer, heraf nogle nedstrøms det pågældende dambrug\",\"Amtet havde ikke vurderet, om fordelingsnøglen sikrede korttidskvalitetskrav\",\"Amtet havde ikke undersøgt baggrundskoncentrationer eller andre kilder\",\"Amtet havde ikke vurderet sandsynligheden for samtidig behandling på flere dambrug\"],\"citat\":\"Nævnet skal derfor medgive kommunen, at der forud for amtets afgørelse ikke er foretaget en fyldestgørende risikovurdering for den samlede udledning af medicin og hjælpestoffer fra alle dambrug i Vejle Å systemet. Tilladelsen er således behæftet med en væsentlig mangel, idet en sådan risikovurdering nødvendigvis må inddrages i en samlet vurdering af, om gældende miljøkvalitetskrav for vandområder kan overholdes ved anvendelse af medicin og hjælpestoffer på dambrugene.\",\"vaegt\":\"central\",\"henviser_til\":[\"MKN-104-00120\"]},{\"spoergsmaal\":\"Skal myndigheden ved tilladelse til dambrugs udledning af medicin og hjælpestoffer vurdere, om miljøkvalitetskravene i en marin fjernrecipient kan overholdes?\",\"svar\":\"Ja. Det var en væsentlig mangel, at der ikke var vurderet, om de marine kvalitetskrav for fjernrecipienten kunne overholdes.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"bekendtgørelse nr. 1022 af 25. august 2010 om miljøkvalitetskrav for vandområder og krav til udledning af forurenende stoffer til vandløb, søer eller havet\"],\"praksisudsagn\":\"Ved tilladelse til udledning af medicin og hjælpestoffer fra dambrug skal det vurderes, om de marine miljøkvalitetskrav i fjernrecipienten kan overholdes; mangler den vurdering, er det en væsentlig mangel.\",\"afgoerende_fakta\":[\"Fjernrecipienten Vejle Fjord har status som marin recipient\",\"Der var ikke foretaget nogen vurdering af de marine kvalitetskrav for Vejle Fjord\"],\"citat\":\"Der er ikke i forbindelse med Vejle Amts behandling af sagerne om anvendelse af medicin og hjælpestoffer på dambrugene i Vejle Å systemet foretaget nogen vurdering af, om de marine miljøkvalitetskrav, der gælder for Vejle Fjord, kan overholdes, hvilket også er en væsentlig mangel.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan en tilladelse med væsentlige mangler ændres til en tidsbegrænset tilladelse i stedet for at blive ophævet, når forholdet alligevel snart skal behandles i en miljøgodkendelse?\",\"svar\":\"Ja. Udgangspunktet er ophævelse på grund af ugyldighed, men nævnet ændrede tilladelsen til en tidsbegrænset tilladelse til 31. december 2012 og hjemviste sagen, fordi medicinanvendelsen skulle behandles i en kommende miljøgodkendelse samtidig med en vandindvindingstilladelse.\",\"type\":\"skoen\",\"bestemmelser\":[\"bekendtgørelse nr. 267 af 3. marts 2010 om samtidig sagsbehandling af ferskvandsdambrug § 3\",\"miljøbeskyttelsesloven kapitel 5\"],\"praksisudsagn\":\"Væsentlige mangler bør som udgangspunkt føre til ophævelse på grund af ugyldighed. Nævnet fandt dog grundlag for alene at gøre tilladelsen tidsbegrænset, fordi forholdet inden for nær fremtid alligevel skal behandles i en miljøgodkendelse, der efter reglerne om samtidig sagsbehandling skal meddeles sammen med tilladelse efter vandforsyningsloven.\",\"afgoerende_fakta\":[\"Miljøklagenævnet havde 28. oktober 2010 meddelt en tidsbegrænset vandindvindingstilladelse\",\"Kommunen skal inden for nær fremtid meddele endelig tilladelse efter vandforsyningsloven og samtidig afgørelse efter miljøbeskyttelseslovens kapitel 5\"],\"citat\":\"Som udgangspunkt bør disse mangler medføre, at den påklagede tilladelse ophæves på grund af ugyldighed, men i dette tilfælde finder nævnet grundlag for, at den påklagede tilladelse alene ændres til en tidsbegrænset tilladelse, idet dambrugets nærmere anvendelse af medicin og hjælpestoffer alligevel skal behandles i forbindelse med meddelelse af en miljøgodkendelse.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Sagen angår det tidligere Vejle Amts tilladelse fra 2006 til anvendelse af medicin og hjælpestoffer på et dambrug i Vejle Å-systemet, påklaget af Vejle Kommune. Nævnet fandt, at tilladelsen var givet efter det dagældende lovgrundlag, men at den led af flere væsentlige mangler: der var ikke foretaget vurdering af behandlingsbehovet, af om fordelingsnøglen sikrede korttidskvalitetskrav, af baggrundskoncentrationer og andre kilder, af sandsynligheden for samtidig behandling på flere dambrug, eller af de marine kvalitetskrav i fjernrecipienten Vejle Fjord. I stedet for ophævelse ændrede nævnet tilladelsen til en tidsbegrænset tilladelse til 31. december 2012 og hjemviste sagen til kommunen, fordi spørgsmålet alligevel skal behandles ved en kommende miljøgodkendelse samtidig med en vandindvindingstilladelse.",
+  "udfald": "Ændring til tidsbegrænset tilladelse; Hjemvisning",
+  "projekttype": "dambrug – anvendelse af medicin og hjælpestoffer",
+  "klagertyper": [
+   "myndighed"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Skal en tilladelse til dambrugs udledning af medicin og hjælpestoffer vurderes efter de regler om kvalitetskrav, der gjaldt på tidspunktet for tilladelsen, så senere ændrede regler ikke i sig selv begrunder hjemvisning?",
+    "svar": "Ja. Tilladelsen var givet efter den dagældende bekendtgørelse nr. 921 af 8. oktober 1996, og der var derfor ikke på dette grundlag anledning til at hjemvise sagen.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "bekendtgørelse nr. 921 af 8. oktober 1996 om kvalitetskrav for vandområder og krav til udledning af visse farlige stoffer til vandløb, søer eller havet",
+     "bekendtgørelse nr. 1669 af 14. december 2006 om miljøkvalitetskrav for vandområder og krav til udledning af forurenende stoffer til vandløb, søer eller havet"
+    ],
+    "praksisudsagn": "Nævnet prøver, om tilladelsen er i overensstemmelse med det lovgrundlag, der gjaldt på tidspunktet for tilladelsen. At kvalitetskravsbekendtgørelsen efterfølgende er erstattet, er ikke i sig selv grundlag for hjemvisning.",
+    "afgoerende_fakta": [
+     "Tilladelsen var dateret 19. december 2006 og udfærdiget på grundlag af bekendtgørelse nr. 921 af 1996, der gjaldt til 31. december 2006"
+    ],
+    "citat": "Det fremgår af amtets tilladelse, der er dateret 19. december 2006, at den er udfærdiget på baggrund af ovennævnte bekendtgørelse nr. 921 af 8. oktober 1996. Tilladelsen er dermed givet i overensstemmelse med det på tidspunktet for tilladelsen gældende lovgrundlag, og der er således ikke på denne baggrund grundlag for at hjemvise sagen, som anmodet af kommunen.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er det en væsentlig mangel ved en tilladelse til dambrugs anvendelse af medicin, at myndigheden ikke har vurderet, om de tilladte medicinmængder svarer til dambrugets behandlingsbehov?",
+    "svar": "Ja, manglende vurdering af behandlingsbehovet er en væsentlig mangel.",
+    "type": "bevis_oplysning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 33, stk. 1"
+    ],
+    "praksisudsagn": "Myndigheden skal ved tilladelse til medicinanvendelse på dambrug vurdere, om de tilladte stofmængder svarer til dambrugets behandlingsbehov; mangler denne vurdering, er det en væsentlig mangel.",
+    "afgoerende_fakta": [
+     "Dambruget havde en stående biomasse på op til 32.000 kg fisk",
+     "Vilkårene tillod kun behandling af 1.000 kg fisk ad gangen med oxolinsyre, sulfadiazin og trimethoprim",
+     "Tilladelsen indeholdt ingen vurdering af behandlingsbehovet"
+    ],
+    "citat": "Det fremgår ikke af amtets tilladelse, at amtet har foretaget en vurdering af, om de tilladte stofmængder af medicin svarer til dambrugets behandlingsbehov. En sådan manglende vurdering er en væsentlig mangel, jf. Miljøklagenævnets afgørelse af 26. marts 2008, j.nr. MKN-104-00120 om [virksomhed2].",
+    "vaegt": "central",
+    "henviser_til": [
+     "MKN-104-00120"
+    ]
+   },
+   {
+    "spoergsmaal": "Hvornår skal begrænsningen om, at pulsudledninger af højst 24 timers varighed højst må forekomme én gang om måneden, gælde for dambrugs udledning af hjælpestoffer?",
+    "svar": "Begrænsningen bør kun gælde pulsudledninger, hvor gennemsnitskoncentrationen af det enkelte stof i vandløbet over en 24-timers periode kommer over det generelle vandkvalitetskrav.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [],
+    "praksisudsagn": "Begrænsningen af korttidseksponering til én pulsudledning om måneden bør efter nævnets opfattelse kun anvendes på pulsudledninger, hvor gennemsnitskoncentrationen af stoffet i vandløbet over 24 timer overstiger det generelle vandkvalitetskrav.",
+    "afgoerende_fakta": [
+     "Amtet havde afstemt de tilladte mængder brintoverilte og kobbersulfat efter, at udledningerne var pulsudledninger inden for 24 timer højst én gang om måneden"
+    ],
+    "citat": "Natur- og Miljøklagenævnet finder, at begrænsningen om, at anvendelse af stoffer, der medfører en pulsudledning af højest 24 timers varighed højst må forekomme 1 gang om måneden, kun bør gælde pulsudledninger, hvor gennemsnitskoncentrationen af det enkelte stof i vandløbet kommer over det generelle vandkvalitetskrav over en 24 timers periode",
+    "vaegt": "supplerende",
+    "henviser_til": [
+     "MKN-104-00120"
+    ]
+   },
+   {
+    "spoergsmaal": "Skal myndigheden ved tilladelse til et dambrugs udledning af medicin og hjælpestoffer foretage en samlet risikovurdering for udledningen fra alle dambrug i vandløbssystemet, herunder fordelingsnøgle, korttidskvalitetskrav, baggrundskoncentrationer, andre kilder og risiko for samtidig behandling?",
+    "svar": "Ja. Det var en væsentlig mangel, at amtet ikke havde vurderet, om fordelingsnøglen sikrede korttidskvalitetskrav, baggrundskoncentrationer, andre kilder og sandsynligheden for samtidig behandling. Dambruget burde indgå i en fordelingsnøgle med alle dambrug opstrøms det nederste dambrug i vandløbssystemet.",
+    "type": "bevis_oplysning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 33, stk. 1"
+    ],
+    "praksisudsagn": "En samlet risikovurdering af udledningen af medicin og hjælpestoffer fra alle dambrug i et vandløbssystem skal nødvendigvis indgå i vurderingen af, om miljøkvalitetskravene kan overholdes. Dambruget bør indgå i en fordelingsnøgle med det nederste dambrug i systemet og alle dambrug opstrøms herfor. Mangler vurderingen af korttidskvalitetskrav, baggrundskoncentrationer, andre kilder og samtidig behandling, er det væsentlige mangler.",
+    "afgoerende_fakta": [
+     "29 dambrug i Vejle Å-systemet med potentiel udledning af medicin og hjælpestoffer, heraf nogle nedstrøms det pågældende dambrug",
+     "Amtet havde ikke vurderet, om fordelingsnøglen sikrede korttidskvalitetskrav",
+     "Amtet havde ikke undersøgt baggrundskoncentrationer eller andre kilder",
+     "Amtet havde ikke vurderet sandsynligheden for samtidig behandling på flere dambrug"
+    ],
+    "citat": "Nævnet skal derfor medgive kommunen, at der forud for amtets afgørelse ikke er foretaget en fyldestgørende risikovurdering for den samlede udledning af medicin og hjælpestoffer fra alle dambrug i Vejle Å systemet. Tilladelsen er således behæftet med en væsentlig mangel, idet en sådan risikovurdering nødvendigvis må inddrages i en samlet vurdering af, om gældende miljøkvalitetskrav for vandområder kan overholdes ved anvendelse af medicin og hjælpestoffer på dambrugene.",
+    "vaegt": "central",
+    "henviser_til": [
+     "MKN-104-00120"
+    ]
+   },
+   {
+    "spoergsmaal": "Skal myndigheden ved tilladelse til dambrugs udledning af medicin og hjælpestoffer vurdere, om miljøkvalitetskravene i en marin fjernrecipient kan overholdes?",
+    "svar": "Ja. Det var en væsentlig mangel, at der ikke var vurderet, om de marine kvalitetskrav for fjernrecipienten kunne overholdes.",
+    "type": "bevis_oplysning",
+    "bestemmelser": [
+     "bekendtgørelse nr. 1022 af 25. august 2010 om miljøkvalitetskrav for vandområder og krav til udledning af forurenende stoffer til vandløb, søer eller havet"
+    ],
+    "praksisudsagn": "Ved tilladelse til udledning af medicin og hjælpestoffer fra dambrug skal det vurderes, om de marine miljøkvalitetskrav i fjernrecipienten kan overholdes; mangler den vurdering, er det en væsentlig mangel.",
+    "afgoerende_fakta": [
+     "Fjernrecipienten Vejle Fjord har status som marin recipient",
+     "Der var ikke foretaget nogen vurdering af de marine kvalitetskrav for Vejle Fjord"
+    ],
+    "citat": "Der er ikke i forbindelse med Vejle Amts behandling af sagerne om anvendelse af medicin og hjælpestoffer på dambrugene i Vejle Å systemet foretaget nogen vurdering af, om de marine miljøkvalitetskrav, der gælder for Vejle Fjord, kan overholdes, hvilket også er en væsentlig mangel.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan en tilladelse med væsentlige mangler ændres til en tidsbegrænset tilladelse i stedet for at blive ophævet, når forholdet alligevel snart skal behandles i en miljøgodkendelse?",
+    "svar": "Ja. Udgangspunktet er ophævelse på grund af ugyldighed, men nævnet ændrede tilladelsen til en tidsbegrænset tilladelse til 31. december 2012 og hjemviste sagen, fordi medicinanvendelsen skulle behandles i en kommende miljøgodkendelse samtidig med en vandindvindingstilladelse.",
+    "type": "skoen",
+    "bestemmelser": [
+     "bekendtgørelse nr. 267 af 3. marts 2010 om samtidig sagsbehandling af ferskvandsdambrug § 3",
+     "miljøbeskyttelsesloven kapitel 5"
+    ],
+    "praksisudsagn": "Væsentlige mangler bør som udgangspunkt føre til ophævelse på grund af ugyldighed. Nævnet fandt dog grundlag for alene at gøre tilladelsen tidsbegrænset, fordi forholdet inden for nær fremtid alligevel skal behandles i en miljøgodkendelse, der efter reglerne om samtidig sagsbehandling skal meddeles sammen med tilladelse efter vandforsyningsloven.",
+    "afgoerende_fakta": [
+     "Miljøklagenævnet havde 28. oktober 2010 meddelt en tidsbegrænset vandindvindingstilladelse",
+     "Kommunen skal inden for nær fremtid meddele endelig tilladelse efter vandforsyningsloven og samtidig afgørelse efter miljøbeskyttelseslovens kapitel 5"
+    ],
+    "citat": "Som udgangspunkt bør disse mangler medføre, at den påklagede tilladelse ophæves på grund af ugyldighed, men i dette tilfælde finder nævnet grundlag for, at den påklagede tilladelse alene ændres til en tidsbegrænset tilladelse, idet dambrugets nærmere anvendelse af medicin og hjælpestoffer alligevel skal behandles i forbindelse med meddelelse af en miljøgodkendelse.",
+    "vaegt": "central",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "bekendtgørelse nr. 921 af 8. oktober 1996 om kvalitetskrav for vandområder og krav til udledning af visse farlige stoffer til vandløb, søer eller havet",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "bekendtgørelse nr. 1669 af 14. december 2006 om miljøkvalitetskrav for vandområder og krav til udledning af forurenende stoffer til vandløb, søer eller havet",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 33, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [
+     "MKN-104-00120"
+    ],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [
+     "MKN-104-00120"
+    ],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 33, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [
+     "MKN-104-00120"
+    ],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "bekendtgørelse nr. 1022 af 25. august 2010 om miljøkvalitetskrav for vandområder og krav til udledning af forurenende stoffer til vandløb, søer eller havet",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "bekendtgørelse nr. 267 af 3. marts 2010 om samtidig sagsbehandling af ferskvandsdambrug § 3",
+     "retsakt_key": null,
+     "paragraf": "3",
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "miljøbeskyttelsesloven kapitel 5",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

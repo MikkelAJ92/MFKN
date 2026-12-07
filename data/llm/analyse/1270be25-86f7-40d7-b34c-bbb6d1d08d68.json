@@ -1,0 +1,355 @@
+{
+ "id": "1270be25-86f7-40d7-b34c-bbb6d1d08d68",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 7529,
+  "output_tokens": 5437,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00481"
+  ],
+  "dato": "2012-06-27",
+  "titel": "Afgørelse i sag om [firma1] [...], [adresse1], 5260 Odense S. - Spildevandstilladelse til opførelse af vaskehal",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/1270be25-86f7-40d7-b34c-bbb6d1d08d68",
+  "udfald": [
+   "Stadfæstelse med ændring"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "industri/virksomhed (listevirksomhed)",
+   "tilladelse",
+   "spildevand/udledning"
+  ]
+ },
+ "kilde_tegn": 15862,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:19:04",
+ "svar_tekst": "{\"resume\":\"En servicestation fik af Odense Kommune tilladelse efter miljøbeskyttelseslovens § 28, stk. 3, til at tilslutte spildevand fra en bilvaskehal, renset i et biologisk renseanlæg, til det offentlige afløbssystem, med en række vilkår. Virksomheden klagede over flere vilkår, bl.a. om opbevaring af hjælpestoffer, serviceeftersyn, prøvetagning, parametre og grænseværdier samt journalføring. Nævnet stadfæstede tilladelsen med ændringer. Vilkår 2, 22 og 23 udgik, tilsyn og prøvetagning blev lempet, og grænseværdierne blev fastsat som koncentrationskrav for færre parametre. Vilkåret om olieudskilleren blev suppleret med krav om inspektion. Nævnet henstillede desuden til Miljøstyrelsen at overveje en generel regulering af spildevand fra vaskehaller.\",\"udfald\":\"Stadfæstelse med ændringer\",\"projekttype\":\"bilvaskehal på servicestation (tilslutning af spildevand til offentligt afløbssystem)\",\"klagertyper\":[\"ansoeger\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan der i en tilslutningstilladelse stilles krav til spildevandets kvalitet, uden at der samtidig stilles krav til, hvordan kvaliteten kontrolleres?\",\"svar\":\"Nej. Vilkår om stoffer uden tilknyttet kontrolkrav, herunder LAS, PAH, NPE og DEHP samt det generelle vilkår 2, skal udgå. Kommunen kan i stedet efter forudgående varsel påbyde specifik regulering.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 28, stk. 3\"],\"praksisudsagn\":\"Nævnet finder, at en tilslutningstilladelse entydigt skal angive vilkårene for afledning, og at der ikke bør stilles krav til spildevandets kvalitet, uden at der samtidig stilles krav til, hvordan kvaliteten kontrolleres. Uentydige vilkår uden kontrolkrav udgår. Er der behov for regulering af andre stoffer, må kommunen påbyde det efter forudgående varsel.\",\"afgoerende_fakta\":[\"Vilkårene om LAS, PAH, NPE og DEHP var ikke angivet entydigt\",\"Vilkår 2 indeholdt kvalitetskrav uden tilknyttede kontrolkrav\"],\"citat\":\"Nævnet finder endvidere, at der ikke bør stilles krav til kvaliteten af spildevandet, uden at der samtidig stilles krav til, hvorledes kvaliteten af spildevandet kontrolleres. Nævnet finder således ikke, at vilkår 2 opfylder disse betingelser. Vilkåret bør derfor udgå.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal grænseværdier for spildevand fra en bilvaskehal fastsættes som mængdekrav pr. bil eller som koncentrationsgrænser?\",\"svar\":\"Som koncentrationsgrænser. Mængdekrav pr. bil er meget vanskelige at eftervise i praksis, og at anlægget er svanemærket ændrer ikke herpå.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 28, stk. 3\"],\"praksisudsagn\":\"Nævnet fandt, at grænseværdier udtrykt som mg pr. bil vil være meget vanskelige at eftervise overholdt, fordi de udledte vandmængder skal fastlægges og prøverne ikke er repræsentative på grund af store opsamlingsvoluminer. Grænseværdierne skal derfor fastsættes som koncentrationsgrænser, selv om Miljøstyrelsens miljøprojekt anbefaler mængdekrav.\",\"afgoerende_fakta\":[\"Kommunens grænseværdier var fastsat som mg/bil\",\"Renseanlægget har store opsamlingsvoluminer\",\"Anlægget var svanemærket\"],\"citat\":\"finder Natur- og Miljøklagenævnet, at grænseværdier (som i vilkår 21), der er fastsat som \\\"mg/bil\\\" (el. lign), vil være meget vanskelige i praksis at eftervise overholdt, når blandt andet henses til fastlæggelse af udledte vandmængder, samt at de udtagne spildevandsprøver ikke vil være repræsentative for de vaskede biler i udtagningsperioden på grund af store opsamlingsvoluminer.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvilke parametre og grænseværdier skal der fastsættes for spildevand fra en bilvaskehal, herunder for chrom, nikkel og kobber?\",\"svar\":\"Parametre og grænseværdier skal tage udgangspunkt i Miljøstyrelsens vejledning, analyseresultaterne i miljøprojekt 537/2000, en forventet tilledning på højst ca. 20 liter pr. bilvask og den dokumenterede renseeffekt. Chrom og nikkel udgik, da de målte værdier lå langt under de vejledende grænseværdier. For kobber blev grænseværdien fastsat til 200 µg/l.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 28, stk. 3\",\"Miljøstyrelsens vejledning nr. 2/2006 om tilslutning af industrispildevand til offentlige spildevandsanlæg\"],\"praksisudsagn\":\"Nævnet fastlagde parametre og grænseværdier ud fra Miljøstyrelsens vejledning, analyseresultaterne i miljøprojekt 537/2000, den forventede vandmængde pr. vask og anlæggets dokumenterede renseeffekt. Nævnet fandt ikke grundlag for vilkår for stoffer, hvis målte værdier lå langt under de vejledende grænseværdier. Kobber blev fastsat over vejledningens tilsigtede værdi på 100 µg/l, under hensyn til vejledningens adgang til et konkret højere niveau og de målte værdier.\",\"afgoerende_fakta\":[\"Værdierne for chrom og nikkel i miljøprojekt 537/2000 lå langt under de vejledende grænseværdier fra 1994\",\"Tre målerunder i 2002 viste kobber på 150-160 µg/l efter en højere startværdi, sandsynligvis fra nye rør\",\"Kommunens kobberkrav var beregnet ud fra 0,200 mg/l\"],\"citat\":\"finder ikke på baggrund af analyseresultaterne fra Miljøprojekt 537/2000, hvor ingen værdier ligger tæt på de vejledende grænseværdier fra 1994, samt de analyseresultater, som foreligger fra de 3 målerunder i 2002, at der er grundlag for at stille vilkår for chrom og nikkel.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvor ofte skal der udtages spildevandsprøver efter en tilslutningstilladelse for en bilvaskehal?\",\"svar\":\"Én prøvetagning i tilknytning til tilladelsen er tilstrækkelig. Derefter skal virksomheden udtage prøver på forlangende af og efter aftale med tilsynsmyndigheden. Vilkår 22 og 23 om analysefrekvens udgik som følge heraf.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 28, stk. 3\",\"Miljøstyrelsens vejledning nr. 2/2006 om tilslutning af industrispildevand til offentlige spildevandsanlæg\"],\"praksisudsagn\":\"Med henvisning til Miljøstyrelsens vejledning nr. 2/2006 fandt nævnet det tilstrækkeligt med én prøvetagning i tilknytning til tilladelsen. Herefter kan tilsynsmyndigheden forlange yderligere prøver til dokumentation for, at grænseværdierne overholdes.\",\"afgoerende_fakta\":[\"Kommunen havde krævet to årlige prøver med mulighed for at nedsætte frekvensen\"],\"citat\":\"finder nævnet, at det vil være tilstrækkeligt med én prøvetagning i tilknytning til meddelelsen af tilslutningstilladelsen, samt krav om at virksomheden efterfølgende på forlangende af og efter aftale med tilsynsmyndigheden skal udtage spildevandsprøver\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan kommunen fastsætte vilkår om, at hjælpestoffer som sæbe og voks ikke må opbevares, så større spild kan nå afløbssystemet?\",\"svar\":\"Ja. Vilkåret blev opretholdt, fordi det skal hindre, at større spildmængder ved uheld tilledes afløbssystemet.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 28, stk. 3\"],\"praksisudsagn\":\"Nævnet lagde vægt på, at vilkåret tager sigte på at undgå, at betydelige spildmængder ved større uheld tilledes afløbssystemet. Det var uden betydning, at mindre spild efter produktvejledningerne kan spules til kloak.\",\"afgoerende_fakta\":[\"Produkterne opbevares i vaskehallen i transportemballagen\"],\"citat\":\"Det er Natur- og Miljøklagenævnets vurdering, at det af Odense Kommune opstillede vilkår tager sigte på at undgå, at de betydeligere spildmængder, der opstår ved et større uheld, kan tilledes afløbssystemet. Nævnet finder derfor, at vilkår 3 skal bibeholdes.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvilke krav kan stilles til tilsyn med et renseanlæg ved en vaskehal?\",\"svar\":\"Ugentligt tilsyn af kvalificeret personale med tilkald af ekstern service efter behov blev anset for miljømæssigt forsvarligt, og vilkåret blev ændret i overensstemmelse hermed.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 28, stk. 3\"],\"praksisudsagn\":\"Nævnet vurderede, at virksomhedens eget tilsynsprogram med kvalificeret personale og tilkald af service efter behov sikrer en miljømæssigt forsvarlig driftsstandard. Vilkåret blev tilpasset dette.\",\"afgoerende_fakta\":[\"Kvalificeret personale fra virksomheden tilser renseanlægget dagligt\"],\"citat\":\"Nævnet vurderer i denne forbindelse, at det af klager beskrevne tilsynsprogram vil sikre en driftsstandard af renseanlægget, som må betegnes som miljømæssigt forsvarlig.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan der stilles krav om kvartalsvise opgørelser og opbevaring af journaloplysninger i mindst 5 år som led i egenkontrollen?\",\"svar\":\"Ja. Vilkåret letter tilsynet og er ikke en urimelig belastning. Det blev suppleret med gennemsnitligt vandforbrug pr. bil.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 28, stk. 3\"],\"praksisudsagn\":\"Nævnet anså vilkår om løbende opgørelser og journalføring som en integreret del af virksomhedens egenkontrol. Nævnet lagde vægt på, at vilkåret letter kommunens tilsyn og ikke pålægger virksomheden en urimeligt stor belastning.\",\"afgoerende_fakta\":[\"Kravet omfattede kvartalsvise opgørelser og opbevaring af journaloplysninger i mindst 5 år\"],\"citat\":\"Natur- og Miljøklagenævnet opfatter vilkåret som en integreret del af den egenkontrol, som virksomheden udfører. Nævnet vurderer, at det stillede vilkår vil lette kommunens tilsyn med virksomheden og finder ikke, at det pålægger virksomheden en urimeligt stor belastning.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal vilkår om tømning af olieudskiller ved en vaskehal suppleres med krav om inspektion, og regulerer benzinstationsbekendtgørelsen vaskehaller?\",\"svar\":\"Ja. Olieudskilleren skal inspiceres i tømt tilstand mindst én gang årligt og altid ved tømning. Benzinstationsbekendtgørelsen regulerer ikke indretning og drift af bilvaskehaller.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 28, stk. 3\",\"benzinstationsbekendtgørelsen § 11\"],\"praksisudsagn\":\"Nævnet fandt, at et vilkår om tømning af olieudskiller bør indeholde retningslinjer for inspektion, fordi olieudskillerens tilstand ikke kan vurderes fyldestgørende uden tømning. Nævnet oplyste, at samme krav er stillet til en lang række andre vaskehaller. Benzinstationsbekendtgørelsen regulerer benzin- og dieselsalgsanlæg, ikke tilknyttede bilvaskehaller.\",\"afgoerende_fakta\":[\"Klager henviste til benzinstationsbekendtgørelsen\",\"Vaskehallen er placeret ved en benzinstation\"],\"citat\":\"En fyldestgørende vurdering af olieudskillerens tilstand kan ikke gennemføres uden at tømme olieudskilleren. Nævnet skal i øvrigt den forbindelse oplyse, at samme krav er stillet til en lang række andre vaskehaller i forbindelse med nævnets behandling af klagesager.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "En servicestation fik af Odense Kommune tilladelse efter miljøbeskyttelseslovens § 28, stk. 3, til at tilslutte spildevand fra en bilvaskehal, renset i et biologisk renseanlæg, til det offentlige afløbssystem, med en række vilkår. Virksomheden klagede over flere vilkår, bl.a. om opbevaring af hjælpestoffer, serviceeftersyn, prøvetagning, parametre og grænseværdier samt journalføring. Nævnet stadfæstede tilladelsen med ændringer. Vilkår 2, 22 og 23 udgik, tilsyn og prøvetagning blev lempet, og grænseværdierne blev fastsat som koncentrationskrav for færre parametre. Vilkåret om olieudskilleren blev suppleret med krav om inspektion. Nævnet henstillede desuden til Miljøstyrelsen at overveje en generel regulering af spildevand fra vaskehaller.",
+  "udfald": "Stadfæstelse med ændringer",
+  "projekttype": "bilvaskehal på servicestation (tilslutning af spildevand til offentligt afløbssystem)",
+  "klagertyper": [
+   "ansoeger"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Kan der i en tilslutningstilladelse stilles krav til spildevandets kvalitet, uden at der samtidig stilles krav til, hvordan kvaliteten kontrolleres?",
+    "svar": "Nej. Vilkår om stoffer uden tilknyttet kontrolkrav, herunder LAS, PAH, NPE og DEHP samt det generelle vilkår 2, skal udgå. Kommunen kan i stedet efter forudgående varsel påbyde specifik regulering.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 28, stk. 3"
+    ],
+    "praksisudsagn": "Nævnet finder, at en tilslutningstilladelse entydigt skal angive vilkårene for afledning, og at der ikke bør stilles krav til spildevandets kvalitet, uden at der samtidig stilles krav til, hvordan kvaliteten kontrolleres. Uentydige vilkår uden kontrolkrav udgår. Er der behov for regulering af andre stoffer, må kommunen påbyde det efter forudgående varsel.",
+    "afgoerende_fakta": [
+     "Vilkårene om LAS, PAH, NPE og DEHP var ikke angivet entydigt",
+     "Vilkår 2 indeholdt kvalitetskrav uden tilknyttede kontrolkrav"
+    ],
+    "citat": "Nævnet finder endvidere, at der ikke bør stilles krav til kvaliteten af spildevandet, uden at der samtidig stilles krav til, hvorledes kvaliteten af spildevandet kontrolleres. Nævnet finder således ikke, at vilkår 2 opfylder disse betingelser. Vilkåret bør derfor udgå.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal grænseværdier for spildevand fra en bilvaskehal fastsættes som mængdekrav pr. bil eller som koncentrationsgrænser?",
+    "svar": "Som koncentrationsgrænser. Mængdekrav pr. bil er meget vanskelige at eftervise i praksis, og at anlægget er svanemærket ændrer ikke herpå.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 28, stk. 3"
+    ],
+    "praksisudsagn": "Nævnet fandt, at grænseværdier udtrykt som mg pr. bil vil være meget vanskelige at eftervise overholdt, fordi de udledte vandmængder skal fastlægges og prøverne ikke er repræsentative på grund af store opsamlingsvoluminer. Grænseværdierne skal derfor fastsættes som koncentrationsgrænser, selv om Miljøstyrelsens miljøprojekt anbefaler mængdekrav.",
+    "afgoerende_fakta": [
+     "Kommunens grænseværdier var fastsat som mg/bil",
+     "Renseanlægget har store opsamlingsvoluminer",
+     "Anlægget var svanemærket"
+    ],
+    "citat": "finder Natur- og Miljøklagenævnet, at grænseværdier (som i vilkår 21), der er fastsat som \"mg/bil\" (el. lign), vil være meget vanskelige i praksis at eftervise overholdt, når blandt andet henses til fastlæggelse af udledte vandmængder, samt at de udtagne spildevandsprøver ikke vil være repræsentative for de vaskede biler i udtagningsperioden på grund af store opsamlingsvoluminer.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvilke parametre og grænseværdier skal der fastsættes for spildevand fra en bilvaskehal, herunder for chrom, nikkel og kobber?",
+    "svar": "Parametre og grænseværdier skal tage udgangspunkt i Miljøstyrelsens vejledning, analyseresultaterne i miljøprojekt 537/2000, en forventet tilledning på højst ca. 20 liter pr. bilvask og den dokumenterede renseeffekt. Chrom og nikkel udgik, da de målte værdier lå langt under de vejledende grænseværdier. For kobber blev grænseværdien fastsat til 200 µg/l.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 28, stk. 3",
+     "Miljøstyrelsens vejledning nr. 2/2006 om tilslutning af industrispildevand til offentlige spildevandsanlæg"
+    ],
+    "praksisudsagn": "Nævnet fastlagde parametre og grænseværdier ud fra Miljøstyrelsens vejledning, analyseresultaterne i miljøprojekt 537/2000, den forventede vandmængde pr. vask og anlæggets dokumenterede renseeffekt. Nævnet fandt ikke grundlag for vilkår for stoffer, hvis målte værdier lå langt under de vejledende grænseværdier. Kobber blev fastsat over vejledningens tilsigtede værdi på 100 µg/l, under hensyn til vejledningens adgang til et konkret højere niveau og de målte værdier.",
+    "afgoerende_fakta": [
+     "Værdierne for chrom og nikkel i miljøprojekt 537/2000 lå langt under de vejledende grænseværdier fra 1994",
+     "Tre målerunder i 2002 viste kobber på 150-160 µg/l efter en højere startværdi, sandsynligvis fra nye rør",
+     "Kommunens kobberkrav var beregnet ud fra 0,200 mg/l"
+    ],
+    "citat": "finder ikke på baggrund af analyseresultaterne fra Miljøprojekt 537/2000, hvor ingen værdier ligger tæt på de vejledende grænseværdier fra 1994, samt de analyseresultater, som foreligger fra de 3 målerunder i 2002, at der er grundlag for at stille vilkår for chrom og nikkel.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvor ofte skal der udtages spildevandsprøver efter en tilslutningstilladelse for en bilvaskehal?",
+    "svar": "Én prøvetagning i tilknytning til tilladelsen er tilstrækkelig. Derefter skal virksomheden udtage prøver på forlangende af og efter aftale med tilsynsmyndigheden. Vilkår 22 og 23 om analysefrekvens udgik som følge heraf.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 28, stk. 3",
+     "Miljøstyrelsens vejledning nr. 2/2006 om tilslutning af industrispildevand til offentlige spildevandsanlæg"
+    ],
+    "praksisudsagn": "Med henvisning til Miljøstyrelsens vejledning nr. 2/2006 fandt nævnet det tilstrækkeligt med én prøvetagning i tilknytning til tilladelsen. Herefter kan tilsynsmyndigheden forlange yderligere prøver til dokumentation for, at grænseværdierne overholdes.",
+    "afgoerende_fakta": [
+     "Kommunen havde krævet to årlige prøver med mulighed for at nedsætte frekvensen"
+    ],
+    "citat": "finder nævnet, at det vil være tilstrækkeligt med én prøvetagning i tilknytning til meddelelsen af tilslutningstilladelsen, samt krav om at virksomheden efterfølgende på forlangende af og efter aftale med tilsynsmyndigheden skal udtage spildevandsprøver",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan kommunen fastsætte vilkår om, at hjælpestoffer som sæbe og voks ikke må opbevares, så større spild kan nå afløbssystemet?",
+    "svar": "Ja. Vilkåret blev opretholdt, fordi det skal hindre, at større spildmængder ved uheld tilledes afløbssystemet.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 28, stk. 3"
+    ],
+    "praksisudsagn": "Nævnet lagde vægt på, at vilkåret tager sigte på at undgå, at betydelige spildmængder ved større uheld tilledes afløbssystemet. Det var uden betydning, at mindre spild efter produktvejledningerne kan spules til kloak.",
+    "afgoerende_fakta": [
+     "Produkterne opbevares i vaskehallen i transportemballagen"
+    ],
+    "citat": "Det er Natur- og Miljøklagenævnets vurdering, at det af Odense Kommune opstillede vilkår tager sigte på at undgå, at de betydeligere spildmængder, der opstår ved et større uheld, kan tilledes afløbssystemet. Nævnet finder derfor, at vilkår 3 skal bibeholdes.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvilke krav kan stilles til tilsyn med et renseanlæg ved en vaskehal?",
+    "svar": "Ugentligt tilsyn af kvalificeret personale med tilkald af ekstern service efter behov blev anset for miljømæssigt forsvarligt, og vilkåret blev ændret i overensstemmelse hermed.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 28, stk. 3"
+    ],
+    "praksisudsagn": "Nævnet vurderede, at virksomhedens eget tilsynsprogram med kvalificeret personale og tilkald af service efter behov sikrer en miljømæssigt forsvarlig driftsstandard. Vilkåret blev tilpasset dette.",
+    "afgoerende_fakta": [
+     "Kvalificeret personale fra virksomheden tilser renseanlægget dagligt"
+    ],
+    "citat": "Nævnet vurderer i denne forbindelse, at det af klager beskrevne tilsynsprogram vil sikre en driftsstandard af renseanlægget, som må betegnes som miljømæssigt forsvarlig.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan der stilles krav om kvartalsvise opgørelser og opbevaring af journaloplysninger i mindst 5 år som led i egenkontrollen?",
+    "svar": "Ja. Vilkåret letter tilsynet og er ikke en urimelig belastning. Det blev suppleret med gennemsnitligt vandforbrug pr. bil.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 28, stk. 3"
+    ],
+    "praksisudsagn": "Nævnet anså vilkår om løbende opgørelser og journalføring som en integreret del af virksomhedens egenkontrol. Nævnet lagde vægt på, at vilkåret letter kommunens tilsyn og ikke pålægger virksomheden en urimeligt stor belastning.",
+    "afgoerende_fakta": [
+     "Kravet omfattede kvartalsvise opgørelser og opbevaring af journaloplysninger i mindst 5 år"
+    ],
+    "citat": "Natur- og Miljøklagenævnet opfatter vilkåret som en integreret del af den egenkontrol, som virksomheden udfører. Nævnet vurderer, at det stillede vilkår vil lette kommunens tilsyn med virksomheden og finder ikke, at det pålægger virksomheden en urimeligt stor belastning.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal vilkår om tømning af olieudskiller ved en vaskehal suppleres med krav om inspektion, og regulerer benzinstationsbekendtgørelsen vaskehaller?",
+    "svar": "Ja. Olieudskilleren skal inspiceres i tømt tilstand mindst én gang årligt og altid ved tømning. Benzinstationsbekendtgørelsen regulerer ikke indretning og drift af bilvaskehaller.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 28, stk. 3",
+     "benzinstationsbekendtgørelsen § 11"
+    ],
+    "praksisudsagn": "Nævnet fandt, at et vilkår om tømning af olieudskiller bør indeholde retningslinjer for inspektion, fordi olieudskillerens tilstand ikke kan vurderes fyldestgørende uden tømning. Nævnet oplyste, at samme krav er stillet til en lang række andre vaskehaller. Benzinstationsbekendtgørelsen regulerer benzin- og dieselsalgsanlæg, ikke tilknyttede bilvaskehaller.",
+    "afgoerende_fakta": [
+     "Klager henviste til benzinstationsbekendtgørelsen",
+     "Vaskehallen er placeret ved en benzinstation"
+    ],
+    "citat": "En fyldestgørende vurdering af olieudskillerens tilstand kan ikke gennemføres uden at tømme olieudskilleren. Nævnet skal i øvrigt den forbindelse oplyse, at samme krav er stillet til en lang række andre vaskehaller i forbindelse med nævnets behandling af klagesager.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 28, stk. 3",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "28",
+     "key": "miljøbeskyttelsesloven § 28",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 28, stk. 3",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "28",
+     "key": "miljøbeskyttelsesloven § 28",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 28, stk. 3",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "28",
+     "key": "miljøbeskyttelsesloven § 28",
+     "i_graf": true
+    },
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 2/2006 om tilslutning af industrispildevand til offentlige spildevandsanlæg",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 28, stk. 3",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "28",
+     "key": "miljøbeskyttelsesloven § 28",
+     "i_graf": true
+    },
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 2/2006 om tilslutning af industrispildevand til offentlige spildevandsanlæg",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 28, stk. 3",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "28",
+     "key": "miljøbeskyttelsesloven § 28",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 28, stk. 3",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "28",
+     "key": "miljøbeskyttelsesloven § 28",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 28, stk. 3",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "28",
+     "key": "miljøbeskyttelsesloven § 28",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 28, stk. 3",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "28",
+     "key": "miljøbeskyttelsesloven § 28",
+     "i_graf": true
+    },
+    {
+     "raw": "benzinstationsbekendtgørelsen § 11",
+     "retsakt_key": "benzinstationsbekendtgørelsen",
+     "paragraf": "11",
+     "key": "benzinstationsbekendtgørelsen § 11",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

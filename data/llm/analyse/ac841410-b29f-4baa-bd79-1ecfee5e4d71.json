@@ -1,0 +1,237 @@
+{
+ "id": "ac841410-b29f-4baa-bd79-1ecfee5e4d71",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 4392,
+  "output_tokens": 3448,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "24/02921"
+  ],
+  "dato": "2026-03-20",
+  "titel": "Stadfæstelse af afgørelse om påbud i sag om støj fra virksomhed i Odense Kommune",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/ac841410-b29f-4baa-bd79-1ecfee5e4d71",
+  "udfald": [
+   "Stadfæstelse"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "påbud",
+   "støj",
+   "industri/virksomhed (listevirksomhed)"
+  ]
+ },
+ "kilde_tegn": 8642,
+ "fuld_tekst": false,
+ "oprettet": "2026-12-07T16:19:29",
+ "svar_tekst": "{\"resume\":\"Odense Kommune meddelte en ikke-godkendelsespligtig virksomhed påbud efter miljøbeskyttelseslovens § 42 om støjende aktiviteter, så støjgrænsen på 45 dB(A) for områdetype 5 i dagperioden overholdes. En nabo klagede over støjgener samt over kommunens tilsyn, sagsbehandling og arbejdsmiljøforhold. Nævnet behandlede kun klagepunktet om støj og henviste klagepunkterne om tilsyn og arbejdsmiljø til henholdsvis Ankestyrelsen og Arbejdstilsynet. Nævnet fandt, at kommunens orienterende støjmåling og -beregning var udført i samme kvalitet som en \\\"Miljømåling – ekstern støj\\\". Da et støjniveau på 45 dB(A) med en usikkerhed på 3,2 dB ikke udgør en signifikant overskridelse, var der ikke grundlag for påbud om yderligere støjnedbringelse, og afgørelsen blev stadfæstet.\",\"udfald\":\"Stadfæstelse\",\"projekttype\":\"støj fra erhvervsvirksomhed (ikke godkendelsespligtig)\",\"klagertyper\":[\"nabo\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan en orienterende støjmåling lægges til grund for en afgørelse om påbud efter miljøbeskyttelseslovens § 42, når den ikke er udført som \\\"Miljømåling – ekstern støj\\\"?\",\"svar\":\"Ja. Som udgangspunkt kræves en \\\"Miljømåling – ekstern støj\\\", men en orienterende måling kan bruges undtagelsesvist. Her var måling og beregning udført i tilsvarende kvalitet og efter Miljøstyrelsens beregningsvejledning, så den kunne lægges til grund.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 42, stk. 1\",\"kvalitetsbekendtgørelsen\",\"Miljøstyrelsens vejledning om beregning af ekstern støj fra virksomheder\",\"Orientering nr. 38 fra Miljøstyrelsens Referencelaboratorium for støjmålinger\"],\"praksisudsagn\":\"Efter kvalitetsbekendtgørelsen og nævnets praksis skal støjmålinger som grundlag for afgørelser efter miljøbeskyttelsesloven som udgangspunkt udføres som \\\"Miljømåling – ekstern støj\\\". Undtagelsesvist kan der træffes afgørelse på grundlag af en orienterende måling, fx hvor det er åbenlyst, at støjgenerne skal mindskes, eller hvor det med stor sikkerhed kan konstateres, at der ikke er væsentlige støjgener. Der er ingen formelle krav til en orienterende måling, men den skal indeholde et minimum af oplysninger. Nævnet lagde en orienterende måling og beregning til grund, fordi den efter nævnets vurdering var udført i tilsvarende kvalitet som en \\\"Miljømåling – ekstern støj\\\".\",\"afgoerende_fakta\":[\"Kildestyrken var målt på kort afstand af den primære støjkilde under 18 operationer, og spredningen var derefter beregnet\",\"Beregningspunkterne lå i boligområdet, hvor støjniveauet var højest\",\"En 5 m høj støjskærm nord for motorvejen var medregnet\",\"Der var tillagt 5 dB for impulser\",\"Fremgangsmåden svarede til den, der anvendes ved en \\\"Miljømåling – ekstern støj\\\"\"],\"citat\":\"Der kan undtagelsesvist træffes afgørelse på baggrund af resultaterne af en orienterende støjmåling, f.eks. hvor det er åbenlyst, at støjgenerne skal mindskes, eller hvor det med stor sikkerhed kan konstateres, at der ikke foreligger væsentlige støjgener.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal der tillægges et impulstillæg på 5 dB til det beregnede støjniveau fra en aktivitet, hvor stålplader falder på stålprofiler?\",\"svar\":\"Ja. Nævnet var enig med kommunen i, at der skal tillægges 5 dB for impulsstøj.\",\"type\":\"skoen\",\"bestemmelser\":[\"Miljøstyrelsens støjvejledning\"],\"praksisudsagn\":\"Nævnet var enig i, at der skal lægges 5 dB til for impulsstøj, og lagde vægt på, at støjkilden var stålplader, der falder på stålprofiler, og at den derfor kan give impulsstøj.\",\"afgoerende_fakta\":[\"Støjkilden var stålplader, der falder på stålprofiler\",\"Impulserne i støjen var tydeligt hørbare\"],\"citat\":\"Miljø- og Fødevareklagenævnet er i den forbindelse enigt i Odense Kommunes vurdering af, at der skal tillægges 5 dB for impulsstøj til det beregnede støjniveau. Nævnet har lagt vægt på, at støjkilden er stålplader, der falder på stålprofiler, og derfor kan medføre impulsstøj.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvordan skal måle- og beregningsusikkerheden indgå i vurderingen af, om en vejledende støjgrænse er overskredet, så der foreligger væsentlig forurening, der kan begrunde påbud efter miljøbeskyttelseslovens § 42?\",\"svar\":\"En støjgrænse anses kun for signifikant overskredet, når beregningsresultatet minus den udvidede usikkerhed er større end grænsen. Et beregnet niveau på 45 dB(A) med en usikkerhed på 3,2 dB er ikke en signifikant overskridelse af grænsen på 45 dB(A). Væsentlig støjgene var derfor ikke dokumenteret, og der var ikke grundlag for påbud om yderligere nedbringelse.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 42, stk. 1\",\"Miljøstyrelsens støjvejledning\",\"Orientering nr. 36 fra Miljøstyrelsens Referencelaboratorium for støjmålinger\"],\"praksisudsagn\":\"Udgangspunktet for vurderingen af væsentlige støjgener er Miljøstyrelsens støjvejledning. Nævnet anvendte Orientering nr. 36, hvorefter en støjgrænse er signifikant overskredet, når beregningsresultatet minus den udvidede usikkerhed er større end grænsen. Når en signifikant overskridelse ikke er dokumenteret, er væsentlig støjgene ikke dokumenteret, og der er ikke grundlag for påbud om yderligere nedbringelse af støjen. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af, at grænsen kunne overholdes inden for påbuddets rammer.\",\"afgoerende_fakta\":[\"Det beregnede støjniveau inklusive impulstillæg var 45 dB(A)\",\"Grænseværdien for områdetype 5 (åben og lav boligbebyggelse) i dagperioden er 45 dB(A)\",\"Usikkerheden var opgjort til 3,2 dB på grundlag af standardusikkerheder på 2 og 3 dB for målingen og 1 dB for beregningen\",\"Usikkerheden var veldokumenteret og lå inden for det forventede niveau\"],\"citat\":\"Nævnet har ved vurderingen lagt vægt på, at det dokumenterede støjniveau på 45 dB(A) ikke udgør en signifikant overskridelse af den vejledende støjgrænse for områdetype 5 i dagperioden, idet usikkerheden på 3,2 dB ved beregningsresultaterne medfører, at virksomhedens aktiviteter ikke med sikkerhed overskrider grænseværdien før det beregnede støjniveau er 48 dB eller højere.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan Miljø- og Fødevareklagenævnet behandle klagepunkter om en kommunes tilsyn og sagsbehandling samt om arbejdsmiljøforhold i en klagesag om påbud efter miljøbeskyttelsesloven?\",\"svar\":\"Nej. Klager over kommunens sagsbehandling og tilsyn skal rettes til Ankestyrelsen, og klager over arbejdsforhold skal rettes til Arbejdstilsynet.\",\"type\":\"formalitet\",\"bestemmelser\":[\"lov om Miljø- og Fødevareklagenævnet § 11, stk. 1\"],\"praksisudsagn\":\"Nævnet kan begrænse sin prøvelse til de forhold, der er klaget over. Klager over en kommunes sagsbehandling og tilsyn hører under Ankestyrelsen som tilsynsmyndighed efter kommunestyrelsesloven. Klager over arbejdsforhold hører under Arbejdstilsynet efter arbejdsmiljøloven.\",\"afgoerende_fakta\":[\"Klager havde klaget over kommunens tilsyn og sagsbehandling samt over arbejdsmiljø\"],\"citat\":\"Miljø- og Fødevareklagenævnet bemærker til klagepunkterne om Odense Kommunes tilsyn og sagsbehandling, at klage over en kommunes sagsbehandling og tilsyn skal rettes til Ankestyrelsen, der fører tilsyn med kommunerne efter kommunestyrelsesloven.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Odense Kommune meddelte en ikke-godkendelsespligtig virksomhed påbud efter miljøbeskyttelseslovens § 42 om støjende aktiviteter, så støjgrænsen på 45 dB(A) for områdetype 5 i dagperioden overholdes. En nabo klagede over støjgener samt over kommunens tilsyn, sagsbehandling og arbejdsmiljøforhold. Nævnet behandlede kun klagepunktet om støj og henviste klagepunkterne om tilsyn og arbejdsmiljø til henholdsvis Ankestyrelsen og Arbejdstilsynet. Nævnet fandt, at kommunens orienterende støjmåling og -beregning var udført i samme kvalitet som en \"Miljømåling – ekstern støj\". Da et støjniveau på 45 dB(A) med en usikkerhed på 3,2 dB ikke udgør en signifikant overskridelse, var der ikke grundlag for påbud om yderligere støjnedbringelse, og afgørelsen blev stadfæstet.",
+  "udfald": "Stadfæstelse",
+  "projekttype": "støj fra erhvervsvirksomhed (ikke godkendelsespligtig)",
+  "klagertyper": [
+   "nabo"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Kan en orienterende støjmåling lægges til grund for en afgørelse om påbud efter miljøbeskyttelseslovens § 42, når den ikke er udført som \"Miljømåling – ekstern støj\"?",
+    "svar": "Ja. Som udgangspunkt kræves en \"Miljømåling – ekstern støj\", men en orienterende måling kan bruges undtagelsesvist. Her var måling og beregning udført i tilsvarende kvalitet og efter Miljøstyrelsens beregningsvejledning, så den kunne lægges til grund.",
+    "type": "bevis_oplysning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 42, stk. 1",
+     "kvalitetsbekendtgørelsen",
+     "Miljøstyrelsens vejledning om beregning af ekstern støj fra virksomheder",
+     "Orientering nr. 38 fra Miljøstyrelsens Referencelaboratorium for støjmålinger"
+    ],
+    "praksisudsagn": "Efter kvalitetsbekendtgørelsen og nævnets praksis skal støjmålinger som grundlag for afgørelser efter miljøbeskyttelsesloven som udgangspunkt udføres som \"Miljømåling – ekstern støj\". Undtagelsesvist kan der træffes afgørelse på grundlag af en orienterende måling, fx hvor det er åbenlyst, at støjgenerne skal mindskes, eller hvor det med stor sikkerhed kan konstateres, at der ikke er væsentlige støjgener. Der er ingen formelle krav til en orienterende måling, men den skal indeholde et minimum af oplysninger. Nævnet lagde en orienterende måling og beregning til grund, fordi den efter nævnets vurdering var udført i tilsvarende kvalitet som en \"Miljømåling – ekstern støj\".",
+    "afgoerende_fakta": [
+     "Kildestyrken var målt på kort afstand af den primære støjkilde under 18 operationer, og spredningen var derefter beregnet",
+     "Beregningspunkterne lå i boligområdet, hvor støjniveauet var højest",
+     "En 5 m høj støjskærm nord for motorvejen var medregnet",
+     "Der var tillagt 5 dB for impulser",
+     "Fremgangsmåden svarede til den, der anvendes ved en \"Miljømåling – ekstern støj\""
+    ],
+    "citat": "Der kan undtagelsesvist træffes afgørelse på baggrund af resultaterne af en orienterende støjmåling, f.eks. hvor det er åbenlyst, at støjgenerne skal mindskes, eller hvor det med stor sikkerhed kan konstateres, at der ikke foreligger væsentlige støjgener.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal der tillægges et impulstillæg på 5 dB til det beregnede støjniveau fra en aktivitet, hvor stålplader falder på stålprofiler?",
+    "svar": "Ja. Nævnet var enig med kommunen i, at der skal tillægges 5 dB for impulsstøj.",
+    "type": "skoen",
+    "bestemmelser": [
+     "Miljøstyrelsens støjvejledning"
+    ],
+    "praksisudsagn": "Nævnet var enig i, at der skal lægges 5 dB til for impulsstøj, og lagde vægt på, at støjkilden var stålplader, der falder på stålprofiler, og at den derfor kan give impulsstøj.",
+    "afgoerende_fakta": [
+     "Støjkilden var stålplader, der falder på stålprofiler",
+     "Impulserne i støjen var tydeligt hørbare"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet er i den forbindelse enigt i Odense Kommunes vurdering af, at der skal tillægges 5 dB for impulsstøj til det beregnede støjniveau. Nævnet har lagt vægt på, at støjkilden er stålplader, der falder på stålprofiler, og derfor kan medføre impulsstøj.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvordan skal måle- og beregningsusikkerheden indgå i vurderingen af, om en vejledende støjgrænse er overskredet, så der foreligger væsentlig forurening, der kan begrunde påbud efter miljøbeskyttelseslovens § 42?",
+    "svar": "En støjgrænse anses kun for signifikant overskredet, når beregningsresultatet minus den udvidede usikkerhed er større end grænsen. Et beregnet niveau på 45 dB(A) med en usikkerhed på 3,2 dB er ikke en signifikant overskridelse af grænsen på 45 dB(A). Væsentlig støjgene var derfor ikke dokumenteret, og der var ikke grundlag for påbud om yderligere nedbringelse.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 42, stk. 1",
+     "Miljøstyrelsens støjvejledning",
+     "Orientering nr. 36 fra Miljøstyrelsens Referencelaboratorium for støjmålinger"
+    ],
+    "praksisudsagn": "Udgangspunktet for vurderingen af væsentlige støjgener er Miljøstyrelsens støjvejledning. Nævnet anvendte Orientering nr. 36, hvorefter en støjgrænse er signifikant overskredet, når beregningsresultatet minus den udvidede usikkerhed er større end grænsen. Når en signifikant overskridelse ikke er dokumenteret, er væsentlig støjgene ikke dokumenteret, og der er ikke grundlag for påbud om yderligere nedbringelse af støjen. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af, at grænsen kunne overholdes inden for påbuddets rammer.",
+    "afgoerende_fakta": [
+     "Det beregnede støjniveau inklusive impulstillæg var 45 dB(A)",
+     "Grænseværdien for områdetype 5 (åben og lav boligbebyggelse) i dagperioden er 45 dB(A)",
+     "Usikkerheden var opgjort til 3,2 dB på grundlag af standardusikkerheder på 2 og 3 dB for målingen og 1 dB for beregningen",
+     "Usikkerheden var veldokumenteret og lå inden for det forventede niveau"
+    ],
+    "citat": "Nævnet har ved vurderingen lagt vægt på, at det dokumenterede støjniveau på 45 dB(A) ikke udgør en signifikant overskridelse af den vejledende støjgrænse for områdetype 5 i dagperioden, idet usikkerheden på 3,2 dB ved beregningsresultaterne medfører, at virksomhedens aktiviteter ikke med sikkerhed overskrider grænseværdien før det beregnede støjniveau er 48 dB eller højere.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan Miljø- og Fødevareklagenævnet behandle klagepunkter om en kommunes tilsyn og sagsbehandling samt om arbejdsmiljøforhold i en klagesag om påbud efter miljøbeskyttelsesloven?",
+    "svar": "Nej. Klager over kommunens sagsbehandling og tilsyn skal rettes til Ankestyrelsen, og klager over arbejdsforhold skal rettes til Arbejdstilsynet.",
+    "type": "formalitet",
+    "bestemmelser": [
+     "lov om Miljø- og Fødevareklagenævnet § 11, stk. 1"
+    ],
+    "praksisudsagn": "Nævnet kan begrænse sin prøvelse til de forhold, der er klaget over. Klager over en kommunes sagsbehandling og tilsyn hører under Ankestyrelsen som tilsynsmyndighed efter kommunestyrelsesloven. Klager over arbejdsforhold hører under Arbejdstilsynet efter arbejdsmiljøloven.",
+    "afgoerende_fakta": [
+     "Klager havde klaget over kommunens tilsyn og sagsbehandling samt over arbejdsmiljø"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet bemærker til klagepunkterne om Odense Kommunes tilsyn og sagsbehandling, at klage over en kommunes sagsbehandling og tilsyn skal rettes til Ankestyrelsen, der fører tilsyn med kommunerne efter kommunestyrelsesloven.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 42, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "42",
+     "key": "miljøbeskyttelsesloven § 42",
+     "i_graf": true
+    },
+    {
+     "raw": "kvalitetsbekendtgørelsen",
+     "retsakt_key": "kvalitetsbekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "Miljøstyrelsens vejledning om beregning af ekstern støj fra virksomheder",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "Orientering nr. 38 fra Miljøstyrelsens Referencelaboratorium for støjmålinger",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Miljøstyrelsens støjvejledning",
+     "retsakt_key": "støjvejledningen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 42, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "42",
+     "key": "miljøbeskyttelsesloven § 42",
+     "i_graf": true
+    },
+    {
+     "raw": "Miljøstyrelsens støjvejledning",
+     "retsakt_key": "støjvejledningen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "Orientering nr. 36 fra Miljøstyrelsens Referencelaboratorium for støjmålinger",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "lov om Miljø- og Fødevareklagenævnet § 11, stk. 1",
+     "retsakt_key": "mfkn-loven",
+     "paragraf": "11",
+     "key": "mfkn-loven § 11",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}

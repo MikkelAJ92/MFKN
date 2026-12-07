@@ -1,0 +1,140 @@
+{
+ "id": "419701c8-626c-4cc1-a4f1-34c88d79c0e9",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "usage": {
+  "input_tokens": 3801,
+  "output_tokens": 2432,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 5518
+ },
+ "stop_reason": "end_turn",
+ "afgoerelse": {
+  "jnr": [
+   "NMK-10-00307"
+  ],
+  "dato": "2011-08-15",
+  "titel": "Afvisning af genoptagelse af klagesag vedrørende nævnets afgørelse NMK-100-00386 om godkendelse af [virksomhed1] A/S",
+  "url": "https://mfkn.naevneneshus.dk/afgoerelse/419701c8-626c-4cc1-a4f1-34c88d79c0e9",
+  "udfald": [
+   "Stadfæstelse",
+   "Afvisning"
+  ],
+  "lovomraader": [
+   "Miljøbeskyttelsesloven"
+  ],
+  "emner": [
+   "miljøgodkendelse",
+   "støj",
+   "industri/virksomhed (listevirksomhed)",
+   "påbud"
+  ]
+ },
+ "kilde_tegn": 7618,
+ "fuld_tekst": true,
+ "oprettet": "2026-12-07T16:18:53",
+ "svar_tekst": "{\"resume\":\"Rebild Kommune anmodede om genoptagelse af Miljøklagenævnets afgørelse af 29. juni 2010, hvor nævnet havde stadfæstet en miljøgodkendelse, men begrænset driften til kl. 7-22 efter 8 måneder, fordi støjmålinger foretaget under klagesagen ikke godtgjorde overholdelse af natgrænseværdien på 35 dB(A). Kommunen gjorde gældende, at nævnet ikke måtte inddrage kontrolmålinger i godkendelsesspørgsmålet, og at ubestemtheden skulle fratrækkes måleresultatet. Natur- og Miljøklagenævnet fandt, at der hverken forelå retlige mangler eller nye relevante faktiske oplysninger. Nævnet fandt endvidere, at kontrolmålinger kan indgå i godkendelsesvurderingen, og at fradrag af ubestemthed kun gælder ved indgreb over for allerede godkendte eller påbudsregulerede virksomheder. Anmodningen om genoptagelse blev derfor afslået.\",\"udfald\":\"Afslag på genoptagelse\",\"projekttype\":\"miljøgodkendelse af industrivirksomhed (støj)\",\"klagertyper\":[\"myndighed\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Hvornår kan en klagesag, hvori nævnet har truffet afgørelse, genoptages?\",\"svar\":\"Genoptagelse kan kun ske, hvis afgørelsen lider af retlige mangler, eller hvis der er fremkommet relevante nye faktiske oplysninger, som må antages at ville have haft væsentlig betydning for udfaldet. Ingen af betingelserne var opfyldt.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet genoptager kun en afgjort klagesag, hvis afgørelsen lider af retlige mangler, eller hvis der er fremkommet relevante faktiske oplysninger, som ikke forelå ved afgørelsen, og som må antages at ville have haft væsentlig betydning for udfaldet.\",\"afgoerende_fakta\":[\"Kommunen og rådgiveren fremkom ikke med nye faktiske oplysninger, men alene med argumenter om nævnets brug af støjmålinger\",\"Rådgiverens synspunkt om, at en kortere sagsbehandlingstid ville have ført til uændret stadfæstelse, var hypotetisk\"],\"citat\":\"genoptagelse af en klagesag, hvori Miljøklagenævnet/Natur- og Miljøklagenævnet har truffet afgørelse, kan kun ske, hvis afgørelsen lider af retlige mangler, eller hvis der i forbindelse med anmodningen om genoptagelse er fremkommet relevante faktiske oplysninger, som ikke forelå ved sagens afgørelse, og som må antages at ville have haft væsentlig betydning for sagens udfald.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan klagemyndigheden i en godkendelsessag inddrage oplysninger fra kontrolmålinger foretaget i henhold til vilkår i den godkendelse, som er under behandling?\",\"svar\":\"Ja. Nævnet er ikke afskåret fra at benytte alle miljømæssigt relevante oplysninger, herunder kontrolmålinger efter godkendelsens vilkår, og skal forhåndsvurdere, om vilkårene kan overholdes.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[],\"praksisudsagn\":\"Under behandlingen af en godkendelsessag er nævnet ikke afskåret fra at benytte alle miljømæssigt relevante oplysninger om virksomheden, heller ikke oplysninger fra kontrol af vilkår i den godkendelse, der er under behandling. Ved godkendelse skal myndigheden både fastlægge betingelser for senere indgreb og forhåndsvurdere, om de fastsatte vilkår kan overholdes.\",\"afgoerende_fakta\":[\"Støjmålinger efter godkendelsens vilkår 35 blev foretaget og indsendt under klagesagens behandling\",\"Målingerne viste natværdier på 33-37 dB(A) mod en grænse på 35 dB(A), mens forhåndsberegningen viste 34 dB(A)\"],\"citat\":\"nævnet under behandlingen af en godkendelsessag ikke er afskåret fra at benytte alle miljømæssigt relevante oplysninger om en virksomhed, heller ikke selvom disse oplysninger er opstået i forbindelse med kontrol af virksomhedens overholdelse af bestemte vilkår i den godkendelse, som er under behandling i nævnet.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal måleubestemtheden fratrækkes støjmålinger, når det i en godkendelsessag vurderes, om en virksomhed kan overholde støjgrænserne?\",\"svar\":\"Nej. Fradrag af ubestemthed efter vejledning nr. 5/1984, afsnit 7.5.2, gælder alene ved overvejelser om indgreb over for en godkendt eller påbudsreguleret virksomhed. Ved godkendelsen skal det med rimelig sandsynlighed dokumenteres, at støjbelastningen er lig med eller lavere end grænseværdien.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder, afsnit 7.5.2\"],\"praksisudsagn\":\"Princippet om, at ubestemtheden trækkes fra måleresultatet, finder alene anvendelse ved overvejelser om indgreb over for en godkendt eller påbudsreguleret virksomhed med støjvilkår. Ved godkendelsen lagde nævnet vægt på, om målingerne med en rimelig sandsynlighed dokumenterede, at støjbelastningen var lavere end eller lig med grænseværdien.\",\"afgoerende_fakta\":[\"Natmålinger i fem referencepunkter viste 33, 34, 36, 36 og 37 dB(A) med en ubestemthed på 2,7-2,8 dB\",\"Natgrænseværdien var 35 dB(A)\"],\"citat\":\"Princippet om, at ubestemthed på støjmålinger/beregninger trækkes fra måleresultatet, jf. Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder, afsnit 7.5.2, finder alene anvendelse i forbindelse med overvejelser om indgreb overfor en godkendt virksomhed eller en påbudsreguleret virksomhed med støjvilkår.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "status": "ok",
+ "analyse": {
+  "resume": "Rebild Kommune anmodede om genoptagelse af Miljøklagenævnets afgørelse af 29. juni 2010, hvor nævnet havde stadfæstet en miljøgodkendelse, men begrænset driften til kl. 7-22 efter 8 måneder, fordi støjmålinger foretaget under klagesagen ikke godtgjorde overholdelse af natgrænseværdien på 35 dB(A). Kommunen gjorde gældende, at nævnet ikke måtte inddrage kontrolmålinger i godkendelsesspørgsmålet, og at ubestemtheden skulle fratrækkes måleresultatet. Natur- og Miljøklagenævnet fandt, at der hverken forelå retlige mangler eller nye relevante faktiske oplysninger. Nævnet fandt endvidere, at kontrolmålinger kan indgå i godkendelsesvurderingen, og at fradrag af ubestemthed kun gælder ved indgreb over for allerede godkendte eller påbudsregulerede virksomheder. Anmodningen om genoptagelse blev derfor afslået.",
+  "udfald": "Afslag på genoptagelse",
+  "projekttype": "miljøgodkendelse af industrivirksomhed (støj)",
+  "klagertyper": [
+   "myndighed"
+  ],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Hvornår kan en klagesag, hvori nævnet har truffet afgørelse, genoptages?",
+    "svar": "Genoptagelse kan kun ske, hvis afgørelsen lider af retlige mangler, eller hvis der er fremkommet relevante nye faktiske oplysninger, som må antages at ville have haft væsentlig betydning for udfaldet. Ingen af betingelserne var opfyldt.",
+    "type": "formalitet",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet genoptager kun en afgjort klagesag, hvis afgørelsen lider af retlige mangler, eller hvis der er fremkommet relevante faktiske oplysninger, som ikke forelå ved afgørelsen, og som må antages at ville have haft væsentlig betydning for udfaldet.",
+    "afgoerende_fakta": [
+     "Kommunen og rådgiveren fremkom ikke med nye faktiske oplysninger, men alene med argumenter om nævnets brug af støjmålinger",
+     "Rådgiverens synspunkt om, at en kortere sagsbehandlingstid ville have ført til uændret stadfæstelse, var hypotetisk"
+    ],
+    "citat": "genoptagelse af en klagesag, hvori Miljøklagenævnet/Natur- og Miljøklagenævnet har truffet afgørelse, kan kun ske, hvis afgørelsen lider af retlige mangler, eller hvis der i forbindelse med anmodningen om genoptagelse er fremkommet relevante faktiske oplysninger, som ikke forelå ved sagens afgørelse, og som må antages at ville have haft væsentlig betydning for sagens udfald.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan klagemyndigheden i en godkendelsessag inddrage oplysninger fra kontrolmålinger foretaget i henhold til vilkår i den godkendelse, som er under behandling?",
+    "svar": "Ja. Nævnet er ikke afskåret fra at benytte alle miljømæssigt relevante oplysninger, herunder kontrolmålinger efter godkendelsens vilkår, og skal forhåndsvurdere, om vilkårene kan overholdes.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [],
+    "praksisudsagn": "Under behandlingen af en godkendelsessag er nævnet ikke afskåret fra at benytte alle miljømæssigt relevante oplysninger om virksomheden, heller ikke oplysninger fra kontrol af vilkår i den godkendelse, der er under behandling. Ved godkendelse skal myndigheden både fastlægge betingelser for senere indgreb og forhåndsvurdere, om de fastsatte vilkår kan overholdes.",
+    "afgoerende_fakta": [
+     "Støjmålinger efter godkendelsens vilkår 35 blev foretaget og indsendt under klagesagens behandling",
+     "Målingerne viste natværdier på 33-37 dB(A) mod en grænse på 35 dB(A), mens forhåndsberegningen viste 34 dB(A)"
+    ],
+    "citat": "nævnet under behandlingen af en godkendelsessag ikke er afskåret fra at benytte alle miljømæssigt relevante oplysninger om en virksomhed, heller ikke selvom disse oplysninger er opstået i forbindelse med kontrol af virksomhedens overholdelse af bestemte vilkår i den godkendelse, som er under behandling i nævnet.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal måleubestemtheden fratrækkes støjmålinger, når det i en godkendelsessag vurderes, om en virksomhed kan overholde støjgrænserne?",
+    "svar": "Nej. Fradrag af ubestemthed efter vejledning nr. 5/1984, afsnit 7.5.2, gælder alene ved overvejelser om indgreb over for en godkendt eller påbudsreguleret virksomhed. Ved godkendelsen skal det med rimelig sandsynlighed dokumenteres, at støjbelastningen er lig med eller lavere end grænseværdien.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder, afsnit 7.5.2"
+    ],
+    "praksisudsagn": "Princippet om, at ubestemtheden trækkes fra måleresultatet, finder alene anvendelse ved overvejelser om indgreb over for en godkendt eller påbudsreguleret virksomhed med støjvilkår. Ved godkendelsen lagde nævnet vægt på, om målingerne med en rimelig sandsynlighed dokumenterede, at støjbelastningen var lavere end eller lig med grænseværdien.",
+    "afgoerende_fakta": [
+     "Natmålinger i fem referencepunkter viste 33, 34, 36, 36 og 37 dB(A) med en ubestemthed på 2,7-2,8 dB",
+     "Natgrænseværdien var 35 dB(A)"
+    ],
+    "citat": "Princippet om, at ubestemthed på støjmålinger/beregninger trækkes fra måleresultatet, jf. Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder, afsnit 7.5.2, finder alene anvendelse i forbindelse med overvejelser om indgreb overfor en godkendt virksomhed eller en påbudsreguleret virksomhed med støjvilkår.",
+    "vaegt": "central",
+    "henviser_til": []
+   }
+  ],
+  "praksisaendring": {
+   "aendres": false,
+   "begrundelse": null
+  }
+ },
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder, afsnit 7.5.2",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
+}
