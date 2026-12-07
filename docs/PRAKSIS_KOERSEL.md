@@ -84,6 +84,19 @@ praksislinjer, og kan køres igen uden API-adgang (fx efter en ny dump). Det til
 Efter indlæsning svarer `praksislinjer`, `hent_praksislinje` og `soeg_retsspoergsmaal` (og `hent_afgoerelse` med en
 `analyse`-nøgle). Før indlæsning svarer de med en forklarende bemærkning. Genstart MCP-serveren efter indlæsning.
 
+## 7. Gem og gendan data (cloud-sessioner)
+
+En cloud-session er midlertidig; `data/` og Neo4j forsvinder, når den lukker. Derfor:
+
+```
+bash scripts/gem_data.sh            # commit + push data/llm (analyser, praksislinjer, gennemgang) – kør efter hvert API-trin
+bash scripts/gem_data.sh --dump     # + Neo4j-dump (graf, Tekstafsnit, embeddings, praksis) og data/raw → GitHub Release data-latest
+bash scripts/hent_data.sh           # gendan dump + data/raw (cloud_setup.sh gør det automatisk, hvis releasen findes)
+```
+
+`data/llm` er undtaget fra `.gitignore` og ligger på branchen `praksis-data`. Analyser, der allerede findes i
+`data/llm/analyse` med samme prompt-version og model, springes over ved næste kørsel – de betales kun én gang.
+
 ## Kendte begrænsninger
 
 - Trin 2 læser analyserne fra `data/llm/analyse` (ikke fra grafen); kør derfor kommandoerne på samme maskine/data-mappe.
