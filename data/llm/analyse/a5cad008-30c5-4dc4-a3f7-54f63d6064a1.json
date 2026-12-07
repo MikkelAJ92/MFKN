@@ -1,13 +1,13 @@
 {
  "id": "a5cad008-30c5-4dc4-a3f7-54f63d6064a1",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v1",
- "batch_id": "msgbatch_012QPZsmqzSoUHrNjKDMErtJ",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
  "usage": {
   "input_tokens": 6771,
-  "output_tokens": 3514,
+  "output_tokens": 4709,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 3522
+  "cache_read_input_tokens": 5276
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -32,93 +32,102 @@
  },
  "kilde_tegn": 14475,
  "fuld_tekst": false,
- "oprettet": "2026-12-07T12:01:16",
- "svar_tekst": "{\"resume\":\"Storstrøms Amt meddelte revideret havbrugstilladelse til et havbrug med øget kvælstofudledning (1,16 tons) og traf afgørelse om, at ændringen ikke var VVM-pligtig. Danmarks Naturfredningsforening klagede og anførte bl.a., at der kunne ske påvirkning af et Natura 2000-område, og at der ikke var foretaget en kumulativ vurdering med tre samtidigt behandlede dambrug. Naturklagenævnet fandt, at overholdelse af regionplanens ramme ikke fritog for en selvstændig vurdering, og at screeningen var mangelfuld, fordi der ikke var foretaget en kumulativ vurdering. Da den nye VVM-myndighed efterfølgende havde vurderet den samlede merudledning som marginal, fandt nævnet ikke grundlag for at tilsidesætte den faglige vurdering, og manglen førte ikke til ugyldighed. Screeningsafgørelsen blev stående.\",\"projekttype\":\"havbrug (intensivt fiskeopdræt) – øget kvælstofudledning\",\"klagertyper\":[\"forening\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Skal der ved VVM-screening af et projekt, der kan påvirke et Natura 2000-område, tages hensyn til habitatreglerne, og udløser en ikke-udelukket væsentlig påvirkning VVM-pligt?\",\"svar\":\"Ja. Habitatreglerne gælder ved siden af VVM-reglerne, og kan amtet ikke udelukke væsentlig påvirkning af lokalitetens gunstige bevaringsstatus, må projektet antages at kunne få væsentlig indvirkning på miljøet og er VVM-pligtigt.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"habitatdirektivets artikel 6, stk. 3\",\"samlebekendtgørelsens § 3, stk. 2\"],\"praksisudsagn\":\"Ved VVM-screening af et projekt, der kan påvirke et internationalt naturbeskyttelsesområde, skal der tages hensyn til habitatreglerne. Kan myndigheden ikke udelukke, at projektet vil påvirke lokalitetens gunstige bevaringsstatus væsentligt, må projektet antages at kunne få væsentlig indvirkning på miljøet, hvilket udløser VVM-pligt.\",\"afgoerende_fakta\":[\"Udledning sker umiddelbart uden for et habitat- og fuglebeskyttelsesområde\",\"Øget kvælstofudledning til et farvand, hvor målsætningen ikke er opfyldt\"],\"citat\":\"Hvis amtet ikke kan udelukke, at projektet vil påvirke den udpegede lokalitets gunstige bevaringsstatus væsentligt, er der således i VVM-reglernes forstand tale om, at projektet må antages at kunne få væsentlig indvirkning på miljøet, hvilket ifølge samlebekendtgørelsens § 3, stk. 2, udløser krav om VVM-undersøgelse.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Fritager det for en selvstændig VVM- og habitatvurdering, at en øget udledning ligger inden for en ramme fastlagt i regionplanen?\",\"svar\":\"Nej. Overholdelse af regionplanens ramme og retningslinjer fritager ikke myndigheden for en selvstændig vurdering efter VVM- og habitatreglerne.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"samlebekendtgørelsens § 3, stk. 2\"],\"praksisudsagn\":\"At et projekt ligger inden for en regionplanfastsat udledningsramme og er placeret i overensstemmelse med regionplanens retningslinjer, er ikke ensbetydende med, at kravene efter VVM- og habitatreglerne er opfyldt, og fritager ikke myndigheden for en selvstændig vurdering.\",\"afgoerende_fakta\":[\"Udledningen indgik i en fælles ramme for havbrug fastlagt i regionplanen\",\"Myndighederne henviste til rammen og regionplanens retningslinjer\"],\"citat\":\"De nævnte forhold er ikke ensbetydende med, at kravene efter VVM- og habitatreglerne er opfyldt, og fritager derfor ikke myndighederne for en selvstændig vurdering i relation til de nævnte bestemmelser.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal en VVM-screening omfatte en kumulativ vurdering med andre samtidigt behandlede projekter af samme art i samme område?\",\"svar\":\"Ja. Det var en mangel i screeningen, at der ikke var foretaget en kumulativ vurdering af de fire samtidigt behandlede dambrug.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"samlebekendtgørelsens § 3, stk. 2\",\"samlebekendtgørelsens bilag 3\"],\"praksisudsagn\":\"VVM-reglerne stiller krav om vurdering af projektet i kumulation med andre projekter. En vis fælles sagsbehandling og henvisning til en fælles regionplanramme er ikke tilstrækkelig, og manglende kumulativ vurdering af samtidigt behandlede projekter i samme område er en mangel ved screeningen.\",\"afgoerende_fakta\":[\"Fire dambrug med samme ansøger blev sagsbehandlet samtidig i samme område\",\"Amtet havde alene vurderet hver tilladelse for sig og henvist til regionplanrammen\"],\"citat\":\"Udgangspunktet om, at rammen i regionplanen er overholdt, er som nævnt ikke tilstrækkeligt efter VVM-reglerne, der stiller krav om en vurdering af projektet i kumulation med andre projekter. Danmarks Naturfredningsforening må derfor gives medhold i, at vurderingen ikke er i overensstemmelse med VVM-reglerne, da der ikke er foretaget en kumulativ vurdering af de samtidig behandlede dambrug i samme område.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Medfører en mangel ved VVM-screeningen ugyldighed, når myndigheden efterfølgende har foretaget den manglende vurdering og fundet, at resultatet ikke ville blive et andet?\",\"svar\":\"Nej. Da den nye VVM-myndighed efterfølgende vurderede den samlede merudledning som marginal, var manglen ikke så væsentlig, at den kunne bevirke ugyldighed.\",\"type\":\"proces\",\"bestemmelser\":[],\"praksisudsagn\":\"En mangel ved screeningen, herunder manglende kumulativ vurdering, fører ikke nødvendigvis til ugyldighed; det beror på en konkret væsentlighedsvurdering, hvor det kan tillægges vægt, at myndigheden efterfølgende har vurderet, at en samlet vurdering ikke ville føre til et andet resultat.\",\"afgoerende_fakta\":[\"Lolland Kommune vurderede efterfølgende den samlede merudledning fra de fire dambrug som marginal (ca. 1,3 promille af den samlede belastning)\",\"Kommunen vurderede, at en samlet screening ikke ville ændre afgørelsen\"],\"citat\":\"Naturklagenævnet finder ikke grundlag for at tilsidesætte de involverede VVM-myndigheders faglige vurdering af ændringen og dermed heller ikke afgørelsen om, at projektet ikke er VVM-pligtigt. På denne baggrund finder Naturklagenævnet heller ikke, at den konstaterede mangel ved screeningen er så væsentlig, at den konkret kan bevirke afgørelsens ugyldighed.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"I hvilket omfang efterprøver klagenævnet myndighedens faglige vurdering ved en VVM-screening, og hvilke undersøgelseskrav gælder ved screeningen?\",\"svar\":\"Nævnet foretager alene retlig prøvelse og efterprøver normalt ikke den faglige vurdering; screeningen kan baseres på almen viden, og dybere undersøgelse kræves kun ved konkrete indikationer for risiko. Amtets vurdering af, at kvælstoffølsomme arter og naturtyper ikke påvirkes væsentligt, blev ikke tilsidesat.\",\"type\":\"skoen\",\"bestemmelser\":[\"planlovens § 58, stk. 1, nr. 4\"],\"praksisudsagn\":\"Ved en screening kan der ikke kræves undersøgelse af alle faktorer; vurderingen kan baseres på almen kendt viden og beslægtede sager, og en dyberegående undersøgelse skal foretages, når der er konkrete, faktuelle indikationer for risiko. Nævnet efterprøver ved retlig prøvelse normalt ikke myndighedens faglige og teknisk prægede vurdering.\",\"afgoerende_fakta\":[\"Amtet havde vurderet udpegningsgrundlaget med hensyn til kvælstoffølsomhed på baggrund af eksisterende viden\",\"Merudledningen var lille i forhold til den eksisterende belastning af farvandet\"],\"citat\":\"Naturklagenævnet tager ved sagens vurdering i relation til VVM- og habitatreglerne udgangspunkt i, at det ikke i forbindelse med en screening kan kræves, at der foretages en undersøgelse i relation til alle de faktorer, der kan indgå i en proces. Vurderingerne af de konkrete forhold må baseres på almen kendt viden om de pågældende forhold og beslægtede sager. En dyberegående undersøgelse skal foretages, når der er konkrete, faktuelle indikationer for risiko.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-07T12:55:56",
+ "svar_tekst": "{\"resume\":\"Storstrøms Amt meddelte revideret havbrugstilladelse til et havbrug med en øget kvælstofudledning på 1,16 tons og traf samtidig afgørelse om, at ændringen ikke var VVM-pligtig efter samlebekendtgørelsen. Danmarks Naturfredningsforening klagede med henvisning til påvirkning af et nærliggende Natura 2000-område og manglende kumulativ vurdering sammen med tre andre samtidigt behandlede dambrug. Naturklagenævnet fastslog, at habitatreglerne skal indgå i VVM-screeningen, og at overholdelse af regionplanens udledningsramme ikke fritager for en selvstændig vurdering. Nævnet gav klager medhold i, at der manglede en kumulativ vurdering, men fandt ikke grundlag for at tilsidesætte myndighedernes faglige vurdering. Da den nye myndighed efterfølgende vurderede, at en samlet vurdering ikke ville ændre resultatet, var manglen ikke væsentlig nok til at medføre ugyldighed, og screeningsafgørelsen blev stående.\",\"udfald\":\"Stadfæstelse (screeningsafgørelsen står ved magt, men mangel konstateret)\",\"projekttype\":\"havbrug (øget kvælstofudledning fra intensivt fiskeopdræt)\",\"klagertyper\":[\"forening\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Hvilken betydning har habitatdirektivets regler for vurderingen af, om et bilag 2-projekt må antages at kunne få væsentlig indvirkning på miljøet ved en VVM-screening?\",\"svar\":\"Habitatreglerne gælder ved siden af VVM-reglerne og skal tages i betragtning ved screeningen. Kan myndigheden ikke udelukke, at projektet påvirker en udpeget lokalitets gunstige bevaringsstatus væsentligt, må projektet antages at kunne få væsentlig indvirkning på miljøet, hvilket udløser VVM-pligt.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"dagældende planlovens § 6c\",\"dagældende samlebekendtgørelsens § 3, stk. 2\",\"dagældende samlebekendtgørelsens bilag 2, pkt. 1f\",\"dagældende samlebekendtgørelsens bilag 3\",\"habitatdirektivet artikel 6, stk. 3\"],\"praksisudsagn\":\"Ved VVM-screening af et projekt, der kan påvirke et internationalt naturbeskyttelsesområde, skal der tages hensyn til habitatreglernes skærpede vurdering. Kan en væsentlig påvirkning af lokalitetens gunstige bevaringsstatus ikke udelukkes, må projektet antages at kunne få væsentlig indvirkning på miljøet og er VVM-pligtigt.\",\"afgoerende_fakta\":[\"Udledningen sker umiddelbart uden for et Natura 2000-område (habitatområde og fuglebeskyttelsesområde)\",\"Havbruget er omfattet af bilag 2, pkt. 1f, intensivt fiskeopdræt\"],\"citat\":\"Habitatreglerne gælder ved siden af VVM-reglerne og angiver en særlig målrettet og skærpet vurdering, når der er tale om risiko for påvirkning af et habitatområde. Ved VVM-screeningen, der bl.a. skal forholde sig til den påvirkning af habitatområdet, som den øgede udledning medfører, skal der derfor tages hensyn til habitatreglerne. Hvis amtet ikke kan udelukke, at projektet vil påvirke den udpegede lokalitets gunstige bevaringsstatus væsentligt, er der således i VVM-reglernes forstand tale om, at projektet må antages at kunne få væsentlig indvirkning på miljøet\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvilke krav stilles der til oplysningsgrundlaget ved en VVM-screening i relation til VVM- og habitatreglerne?\",\"svar\":\"Der kan ikke kræves undersøgelse af alle faktorer; vurderingen kan baseres på almen kendt viden om forholdene og beslægtede sager, mens en dybere undersøgelse skal foretages, når der er konkrete, faktuelle indikationer for risiko.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"dagældende samlebekendtgørelsens § 3, stk. 2\",\"habitatdirektivet artikel 6, stk. 3\"],\"praksisudsagn\":\"Ved en screening kan det ikke kræves, at der foretages undersøgelse af alle faktorer; vurderingen kan baseres på almen kendt viden og beslægtede sager, men en dyberegående undersøgelse skal foretages ved konkrete, faktuelle indikationer for risiko.\",\"afgoerende_fakta\":[\"Amtet vurderede på baggrund af eksisterende viden om miljøtilstanden og de beskyttede arter, at udledningen ikke ville påvirke kvælstoffølsomme arter og naturtyper i udpegningsgrundlaget væsentligt\"],\"citat\":\"Naturklagenævnet tager ved sagens vurdering i relation til VVM- og habitatreglerne udgangspunkt i, at det ikke i forbindelse med en screening kan kræves, at der foretages en undersøgelse i relation til alle de faktorer, der kan indgå i en proces. Vurderingerne af de konkrete forhold må baseres på almen kendt viden om de pågældende forhold og beslægtede sager. En dyberegående undersøgelse skal foretages, når der er konkrete, faktuelle indikationer for risiko.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er det tilstrækkeligt efter VVM-reglerne, at en øget udledning ligger inden for en udledningsramme fastlagt i regionplanen, eller kræves en selvstændig vurdering, herunder af kumulation med andre samtidigt behandlede projekter?\",\"svar\":\"Nej. Overholdelse af regionplanens ramme fritager ikke for en selvstændig vurdering efter VVM- og habitatreglerne, og VVM-reglerne kræver en vurdering af projektet i kumulation med andre projekter. Da der ikke var foretaget en kumulativ vurdering af de samtidigt behandlede dambrug i samme område, var screeningsafgørelsen mangelfuld.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"dagældende samlebekendtgørelsens § 3, stk. 2\",\"dagældende samlebekendtgørelsens bilag 3\"],\"praksisudsagn\":\"At et projekt holder sig inden for en planlagt udledningsramme og er placeret i overensstemmelse med regionplanens retningslinjer, fritager ikke myndigheden for en selvstændig vurdering efter VVM- og habitatreglerne. Screeningen skal omfatte projektet i kumulation med andre projekter, og en blot delvis fælles vurdering af samtidigt behandlede projekter er ikke tilstrækkelig.\",\"afgoerende_fakta\":[\"Fire dambrug/havbrug med samme ansøger blev behandlet samtidig med en samlet merudledning på ca. 3,6 tons kvælstof\",\"Amtet henviste til regionplanens fælles udledningsramme\",\"Der var sket en vis fælles vurdering, bl.a. af medicinforbrug, men ikke en kumulativ vurdering af kvælstofudledningen\",\"Den generelle målsætning for vandområdet var ikke opfyldt\"],\"citat\":\"Udgangspunktet om, at rammen i regionplanen er overholdt, er som nævnt ikke tilstrækkeligt efter VVM-reglerne, der stiller krav om en vurdering af projektet i kumulation med andre projekter. Danmarks Naturfredningsforening må derfor gives medhold i, at vurderingen ikke er i overensstemmelse med VVM-reglerne, da der ikke er foretaget en kumulativ vurdering af de samtidig behandlede dambrug i samme område.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er der grundlag for at tilsidesætte VVM-myndighedens faglige vurdering af, at en øget kvælstofudledning fra et havbrug ikke vil påvirke miljøet og et nærliggende Natura 2000-område væsentligt?\",\"svar\":\"Nej. Nævnet foretager alene retlig prøvelse og efterprøver normalt ikke myndighedens faglige og teknisk prægede vurdering; der var ikke grundlag for at tilsidesætte vurderingen af, at projektet ikke er VVM-pligtigt.\",\"type\":\"skoen\",\"bestemmelser\":[\"dagældende planlovens § 58, stk. 1, nr. 4\",\"dagældende samlebekendtgørelsens § 3, stk. 2\",\"habitatdirektivet artikel 6, stk. 3\"],\"praksisudsagn\":\"Ved retlig prøvelse af en screeningsafgørelse foretager nævnet normalt ikke en egentlig efterprøvelse af myndighedens faglige og teknisk prægede vurdering af miljøkonsekvenserne og tilsidesætter den kun, hvis der er grundlag herfor (tilbageholdende prøvelse).\",\"afgoerende_fakta\":[\"Merudledningen var 1,16 tons kvælstof mod en samlet belastning af Smålandsfarvandet på ca. 2700 tons årligt\",\"Amtet vurderede, at der ikke var kvælstoffølsomme arter eller naturtyper i udpegningsgrundlaget, som ville blive væsentligt påvirket\",\"Udledningen sker uden for Natura 2000-området\"],\"citat\":\"Naturklagenævnet finder ikke grundlag for at tilsidesætte de involverede VVM-myndigheders faglige vurdering af ændringen og dermed heller ikke afgørelsen om, at projektet ikke er VVM-pligtigt.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Medfører en manglende kumulativ vurdering i en screeningsafgørelse ugyldighed, når myndigheden efterfølgende vurderer, at en samlet vurdering ikke ville føre til et andet resultat?\",\"svar\":\"Nej, ikke i dette tilfælde. Da den nye VVM-myndighed efterfølgende konkret vurderede, at den samlede merudledning var marginal og en samlet vurdering ikke ville ændre resultatet, var manglen ikke så væsentlig, at den konkret kunne bevirke ugyldighed.\",\"type\":\"proces\",\"bestemmelser\":[],\"praksisudsagn\":\"En mangel i en screeningsafgørelse, fx manglende kumulativ vurdering, medfører ikke nødvendigvis ugyldighed; det beror på en konkret vurdering af manglens væsentlighed, hvor det kan indgå, at myndigheden efterfølgende har vurderet, at en samlet vurdering ikke ville føre til et andet resultat.\",\"afgoerende_fakta\":[\"Lolland Kommune overtog myndighedskompetencen og vurderede under klagesagen, at den samlede merudledning fra de fire anlæg (ca. 1,3 promille af den samlede belastning) var marginal\",\"Kommunen vurderede, at en samlet screening ikke ville ændre afgørelsen\"],\"citat\":\"Lolland Kommune, der nu er myndighed på området, har imidlertid efterfølgende konkret vurderet, at den samlede merudledning fra de fire dambrug er marginal, og at en samlet vurdering ikke kan medføre et andet resultat. … På denne baggrund finder Naturklagenævnet heller ikke, at den konstaterede mangel ved screeningen er så væsentlig, at den konkret kan bevirke afgørelsens ugyldighed.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Storstrøms Amt meddelte revideret havbrugstilladelse til et havbrug med øget kvælstofudledning (1,16 tons) og traf afgørelse om, at ændringen ikke var VVM-pligtig. Danmarks Naturfredningsforening klagede og anførte bl.a., at der kunne ske påvirkning af et Natura 2000-område, og at der ikke var foretaget en kumulativ vurdering med tre samtidigt behandlede dambrug. Naturklagenævnet fandt, at overholdelse af regionplanens ramme ikke fritog for en selvstændig vurdering, og at screeningen var mangelfuld, fordi der ikke var foretaget en kumulativ vurdering. Da den nye VVM-myndighed efterfølgende havde vurderet den samlede merudledning som marginal, fandt nævnet ikke grundlag for at tilsidesætte den faglige vurdering, og manglen førte ikke til ugyldighed. Screeningsafgørelsen blev stående.",
-  "projekttype": "havbrug (intensivt fiskeopdræt) – øget kvælstofudledning",
+  "resume": "Storstrøms Amt meddelte revideret havbrugstilladelse til et havbrug med en øget kvælstofudledning på 1,16 tons og traf samtidig afgørelse om, at ændringen ikke var VVM-pligtig efter samlebekendtgørelsen. Danmarks Naturfredningsforening klagede med henvisning til påvirkning af et nærliggende Natura 2000-område og manglende kumulativ vurdering sammen med tre andre samtidigt behandlede dambrug. Naturklagenævnet fastslog, at habitatreglerne skal indgå i VVM-screeningen, og at overholdelse af regionplanens udledningsramme ikke fritager for en selvstændig vurdering. Nævnet gav klager medhold i, at der manglede en kumulativ vurdering, men fandt ikke grundlag for at tilsidesætte myndighedernes faglige vurdering. Da den nye myndighed efterfølgende vurderede, at en samlet vurdering ikke ville ændre resultatet, var manglen ikke væsentlig nok til at medføre ugyldighed, og screeningsafgørelsen blev stående.",
+  "udfald": "Stadfæstelse (screeningsafgørelsen står ved magt, men mangel konstateret)",
+  "projekttype": "havbrug (øget kvælstofudledning fra intensivt fiskeopdræt)",
   "klagertyper": [
    "forening"
   ],
   "retsspoergsmaal": [
    {
-    "spoergsmaal": "Skal der ved VVM-screening af et projekt, der kan påvirke et Natura 2000-område, tages hensyn til habitatreglerne, og udløser en ikke-udelukket væsentlig påvirkning VVM-pligt?",
-    "svar": "Ja. Habitatreglerne gælder ved siden af VVM-reglerne, og kan amtet ikke udelukke væsentlig påvirkning af lokalitetens gunstige bevaringsstatus, må projektet antages at kunne få væsentlig indvirkning på miljøet og er VVM-pligtigt.",
+    "spoergsmaal": "Hvilken betydning har habitatdirektivets regler for vurderingen af, om et bilag 2-projekt må antages at kunne få væsentlig indvirkning på miljøet ved en VVM-screening?",
+    "svar": "Habitatreglerne gælder ved siden af VVM-reglerne og skal tages i betragtning ved screeningen. Kan myndigheden ikke udelukke, at projektet påvirker en udpeget lokalitets gunstige bevaringsstatus væsentligt, må projektet antages at kunne få væsentlig indvirkning på miljøet, hvilket udløser VVM-pligt.",
     "type": "materiel_fortolkning",
     "bestemmelser": [
-     "habitatdirektivets artikel 6, stk. 3",
-     "samlebekendtgørelsens § 3, stk. 2"
+     "dagældende planlovens § 6c",
+     "dagældende samlebekendtgørelsens § 3, stk. 2",
+     "dagældende samlebekendtgørelsens bilag 2, pkt. 1f",
+     "dagældende samlebekendtgørelsens bilag 3",
+     "habitatdirektivet artikel 6, stk. 3"
     ],
-    "praksisudsagn": "Ved VVM-screening af et projekt, der kan påvirke et internationalt naturbeskyttelsesområde, skal der tages hensyn til habitatreglerne. Kan myndigheden ikke udelukke, at projektet vil påvirke lokalitetens gunstige bevaringsstatus væsentligt, må projektet antages at kunne få væsentlig indvirkning på miljøet, hvilket udløser VVM-pligt.",
+    "praksisudsagn": "Ved VVM-screening af et projekt, der kan påvirke et internationalt naturbeskyttelsesområde, skal der tages hensyn til habitatreglernes skærpede vurdering. Kan en væsentlig påvirkning af lokalitetens gunstige bevaringsstatus ikke udelukkes, må projektet antages at kunne få væsentlig indvirkning på miljøet og er VVM-pligtigt.",
     "afgoerende_fakta": [
-     "Udledning sker umiddelbart uden for et habitat- og fuglebeskyttelsesområde",
-     "Øget kvælstofudledning til et farvand, hvor målsætningen ikke er opfyldt"
+     "Udledningen sker umiddelbart uden for et Natura 2000-område (habitatområde og fuglebeskyttelsesområde)",
+     "Havbruget er omfattet af bilag 2, pkt. 1f, intensivt fiskeopdræt"
     ],
-    "citat": "Hvis amtet ikke kan udelukke, at projektet vil påvirke den udpegede lokalitets gunstige bevaringsstatus væsentligt, er der således i VVM-reglernes forstand tale om, at projektet må antages at kunne få væsentlig indvirkning på miljøet, hvilket ifølge samlebekendtgørelsens § 3, stk. 2, udløser krav om VVM-undersøgelse.",
+    "citat": "Habitatreglerne gælder ved siden af VVM-reglerne og angiver en særlig målrettet og skærpet vurdering, når der er tale om risiko for påvirkning af et habitatområde. Ved VVM-screeningen, der bl.a. skal forholde sig til den påvirkning af habitatområdet, som den øgede udledning medfører, skal der derfor tages hensyn til habitatreglerne. Hvis amtet ikke kan udelukke, at projektet vil påvirke den udpegede lokalitets gunstige bevaringsstatus væsentligt, er der således i VVM-reglernes forstand tale om, at projektet må antages at kunne få væsentlig indvirkning på miljøet",
     "vaegt": "supplerende",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Fritager det for en selvstændig VVM- og habitatvurdering, at en øget udledning ligger inden for en ramme fastlagt i regionplanen?",
-    "svar": "Nej. Overholdelse af regionplanens ramme og retningslinjer fritager ikke myndigheden for en selvstændig vurdering efter VVM- og habitatreglerne.",
-    "type": "materiel_fortolkning",
+    "spoergsmaal": "Hvilke krav stilles der til oplysningsgrundlaget ved en VVM-screening i relation til VVM- og habitatreglerne?",
+    "svar": "Der kan ikke kræves undersøgelse af alle faktorer; vurderingen kan baseres på almen kendt viden om forholdene og beslægtede sager, mens en dybere undersøgelse skal foretages, når der er konkrete, faktuelle indikationer for risiko.",
+    "type": "bevis_oplysning",
     "bestemmelser": [
-     "samlebekendtgørelsens § 3, stk. 2"
+     "dagældende samlebekendtgørelsens § 3, stk. 2",
+     "habitatdirektivet artikel 6, stk. 3"
     ],
-    "praksisudsagn": "At et projekt ligger inden for en regionplanfastsat udledningsramme og er placeret i overensstemmelse med regionplanens retningslinjer, er ikke ensbetydende med, at kravene efter VVM- og habitatreglerne er opfyldt, og fritager ikke myndigheden for en selvstændig vurdering.",
+    "praksisudsagn": "Ved en screening kan det ikke kræves, at der foretages undersøgelse af alle faktorer; vurderingen kan baseres på almen kendt viden og beslægtede sager, men en dyberegående undersøgelse skal foretages ved konkrete, faktuelle indikationer for risiko.",
     "afgoerende_fakta": [
-     "Udledningen indgik i en fælles ramme for havbrug fastlagt i regionplanen",
-     "Myndighederne henviste til rammen og regionplanens retningslinjer"
+     "Amtet vurderede på baggrund af eksisterende viden om miljøtilstanden og de beskyttede arter, at udledningen ikke ville påvirke kvælstoffølsomme arter og naturtyper i udpegningsgrundlaget væsentligt"
     ],
-    "citat": "De nævnte forhold er ikke ensbetydende med, at kravene efter VVM- og habitatreglerne er opfyldt, og fritager derfor ikke myndighederne for en selvstændig vurdering i relation til de nævnte bestemmelser.",
+    "citat": "Naturklagenævnet tager ved sagens vurdering i relation til VVM- og habitatreglerne udgangspunkt i, at det ikke i forbindelse med en screening kan kræves, at der foretages en undersøgelse i relation til alle de faktorer, der kan indgå i en proces. Vurderingerne af de konkrete forhold må baseres på almen kendt viden om de pågældende forhold og beslægtede sager. En dyberegående undersøgelse skal foretages, når der er konkrete, faktuelle indikationer for risiko.",
     "vaegt": "supplerende",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Skal en VVM-screening omfatte en kumulativ vurdering med andre samtidigt behandlede projekter af samme art i samme område?",
-    "svar": "Ja. Det var en mangel i screeningen, at der ikke var foretaget en kumulativ vurdering af de fire samtidigt behandlede dambrug.",
+    "spoergsmaal": "Er det tilstrækkeligt efter VVM-reglerne, at en øget udledning ligger inden for en udledningsramme fastlagt i regionplanen, eller kræves en selvstændig vurdering, herunder af kumulation med andre samtidigt behandlede projekter?",
+    "svar": "Nej. Overholdelse af regionplanens ramme fritager ikke for en selvstændig vurdering efter VVM- og habitatreglerne, og VVM-reglerne kræver en vurdering af projektet i kumulation med andre projekter. Da der ikke var foretaget en kumulativ vurdering af de samtidigt behandlede dambrug i samme område, var screeningsafgørelsen mangelfuld.",
     "type": "materiel_fortolkning",
     "bestemmelser": [
-     "samlebekendtgørelsens § 3, stk. 2",
-     "samlebekendtgørelsens bilag 3"
+     "dagældende samlebekendtgørelsens § 3, stk. 2",
+     "dagældende samlebekendtgørelsens bilag 3"
     ],
-    "praksisudsagn": "VVM-reglerne stiller krav om vurdering af projektet i kumulation med andre projekter. En vis fælles sagsbehandling og henvisning til en fælles regionplanramme er ikke tilstrækkelig, og manglende kumulativ vurdering af samtidigt behandlede projekter i samme område er en mangel ved screeningen.",
+    "praksisudsagn": "At et projekt holder sig inden for en planlagt udledningsramme og er placeret i overensstemmelse med regionplanens retningslinjer, fritager ikke myndigheden for en selvstændig vurdering efter VVM- og habitatreglerne. Screeningen skal omfatte projektet i kumulation med andre projekter, og en blot delvis fælles vurdering af samtidigt behandlede projekter er ikke tilstrækkelig.",
     "afgoerende_fakta": [
-     "Fire dambrug med samme ansøger blev sagsbehandlet samtidig i samme område",
-     "Amtet havde alene vurderet hver tilladelse for sig og henvist til regionplanrammen"
+     "Fire dambrug/havbrug med samme ansøger blev behandlet samtidig med en samlet merudledning på ca. 3,6 tons kvælstof",
+     "Amtet henviste til regionplanens fælles udledningsramme",
+     "Der var sket en vis fælles vurdering, bl.a. af medicinforbrug, men ikke en kumulativ vurdering af kvælstofudledningen",
+     "Den generelle målsætning for vandområdet var ikke opfyldt"
     ],
     "citat": "Udgangspunktet om, at rammen i regionplanen er overholdt, er som nævnt ikke tilstrækkeligt efter VVM-reglerne, der stiller krav om en vurdering af projektet i kumulation med andre projekter. Danmarks Naturfredningsforening må derfor gives medhold i, at vurderingen ikke er i overensstemmelse med VVM-reglerne, da der ikke er foretaget en kumulativ vurdering af de samtidig behandlede dambrug i samme område.",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Medfører en mangel ved VVM-screeningen ugyldighed, når myndigheden efterfølgende har foretaget den manglende vurdering og fundet, at resultatet ikke ville blive et andet?",
-    "svar": "Nej. Da den nye VVM-myndighed efterfølgende vurderede den samlede merudledning som marginal, var manglen ikke så væsentlig, at den kunne bevirke ugyldighed.",
-    "type": "proces",
-    "bestemmelser": [],
-    "praksisudsagn": "En mangel ved screeningen, herunder manglende kumulativ vurdering, fører ikke nødvendigvis til ugyldighed; det beror på en konkret væsentlighedsvurdering, hvor det kan tillægges vægt, at myndigheden efterfølgende har vurderet, at en samlet vurdering ikke ville føre til et andet resultat.",
-    "afgoerende_fakta": [
-     "Lolland Kommune vurderede efterfølgende den samlede merudledning fra de fire dambrug som marginal (ca. 1,3 promille af den samlede belastning)",
-     "Kommunen vurderede, at en samlet screening ikke ville ændre afgørelsen"
+    "spoergsmaal": "Er der grundlag for at tilsidesætte VVM-myndighedens faglige vurdering af, at en øget kvælstofudledning fra et havbrug ikke vil påvirke miljøet og et nærliggende Natura 2000-område væsentligt?",
+    "svar": "Nej. Nævnet foretager alene retlig prøvelse og efterprøver normalt ikke myndighedens faglige og teknisk prægede vurdering; der var ikke grundlag for at tilsidesætte vurderingen af, at projektet ikke er VVM-pligtigt.",
+    "type": "skoen",
+    "bestemmelser": [
+     "dagældende planlovens § 58, stk. 1, nr. 4",
+     "dagældende samlebekendtgørelsens § 3, stk. 2",
+     "habitatdirektivet artikel 6, stk. 3"
     ],
-    "citat": "Naturklagenævnet finder ikke grundlag for at tilsidesætte de involverede VVM-myndigheders faglige vurdering af ændringen og dermed heller ikke afgørelsen om, at projektet ikke er VVM-pligtigt. På denne baggrund finder Naturklagenævnet heller ikke, at den konstaterede mangel ved screeningen er så væsentlig, at den konkret kan bevirke afgørelsens ugyldighed.",
+    "praksisudsagn": "Ved retlig prøvelse af en screeningsafgørelse foretager nævnet normalt ikke en egentlig efterprøvelse af myndighedens faglige og teknisk prægede vurdering af miljøkonsekvenserne og tilsidesætter den kun, hvis der er grundlag herfor (tilbageholdende prøvelse).",
+    "afgoerende_fakta": [
+     "Merudledningen var 1,16 tons kvælstof mod en samlet belastning af Smålandsfarvandet på ca. 2700 tons årligt",
+     "Amtet vurderede, at der ikke var kvælstoffølsomme arter eller naturtyper i udpegningsgrundlaget, som ville blive væsentligt påvirket",
+     "Udledningen sker uden for Natura 2000-området"
+    ],
+    "citat": "Naturklagenævnet finder ikke grundlag for at tilsidesætte de involverede VVM-myndigheders faglige vurdering af ændringen og dermed heller ikke afgørelsen om, at projektet ikke er VVM-pligtigt.",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "I hvilket omfang efterprøver klagenævnet myndighedens faglige vurdering ved en VVM-screening, og hvilke undersøgelseskrav gælder ved screeningen?",
-    "svar": "Nævnet foretager alene retlig prøvelse og efterprøver normalt ikke den faglige vurdering; screeningen kan baseres på almen viden, og dybere undersøgelse kræves kun ved konkrete indikationer for risiko. Amtets vurdering af, at kvælstoffølsomme arter og naturtyper ikke påvirkes væsentligt, blev ikke tilsidesat.",
-    "type": "skoen",
-    "bestemmelser": [
-     "planlovens § 58, stk. 1, nr. 4"
-    ],
-    "praksisudsagn": "Ved en screening kan der ikke kræves undersøgelse af alle faktorer; vurderingen kan baseres på almen kendt viden og beslægtede sager, og en dyberegående undersøgelse skal foretages, når der er konkrete, faktuelle indikationer for risiko. Nævnet efterprøver ved retlig prøvelse normalt ikke myndighedens faglige og teknisk prægede vurdering.",
+    "spoergsmaal": "Medfører en manglende kumulativ vurdering i en screeningsafgørelse ugyldighed, når myndigheden efterfølgende vurderer, at en samlet vurdering ikke ville føre til et andet resultat?",
+    "svar": "Nej, ikke i dette tilfælde. Da den nye VVM-myndighed efterfølgende konkret vurderede, at den samlede merudledning var marginal og en samlet vurdering ikke ville ændre resultatet, var manglen ikke så væsentlig, at den konkret kunne bevirke ugyldighed.",
+    "type": "proces",
+    "bestemmelser": [],
+    "praksisudsagn": "En mangel i en screeningsafgørelse, fx manglende kumulativ vurdering, medfører ikke nødvendigvis ugyldighed; det beror på en konkret vurdering af manglens væsentlighed, hvor det kan indgå, at myndigheden efterfølgende har vurderet, at en samlet vurdering ikke ville føre til et andet resultat.",
     "afgoerende_fakta": [
-     "Amtet havde vurderet udpegningsgrundlaget med hensyn til kvælstoffølsomhed på baggrund af eksisterende viden",
-     "Merudledningen var lille i forhold til den eksisterende belastning af farvandet"
+     "Lolland Kommune overtog myndighedskompetencen og vurderede under klagesagen, at den samlede merudledning fra de fire anlæg (ca. 1,3 promille af den samlede belastning) var marginal",
+     "Kommunen vurderede, at en samlet screening ikke ville ændre afgørelsen"
     ],
-    "citat": "Naturklagenævnet tager ved sagens vurdering i relation til VVM- og habitatreglerne udgangspunkt i, at det ikke i forbindelse med en screening kan kræves, at der foretages en undersøgelse i relation til alle de faktorer, der kan indgå i en proces. Vurderingerne af de konkrete forhold må baseres på almen kendt viden om de pågældende forhold og beslægtede sager. En dyberegående undersøgelse skal foretages, når der er konkrete, faktuelle indikationer for risiko.",
+    "citat": "Lolland Kommune, der nu er myndighed på området, har imidlertid efterfølgende konkret vurderet, at den samlede merudledning fra de fire dambrug er marginal, og at en samlet vurdering ikke kan medføre et andet resultat. … På denne baggrund finder Naturklagenævnet heller ikke, at den konstaterede mangel ved screeningen er så væsentlig, at den konkret kan bevirke afgørelsens ugyldighed.",
     "vaegt": "central",
     "henviser_til": []
    }
@@ -133,20 +142,67 @@
    "citat_verificeret": true,
    "citat_metode": "ordret",
    "citat_aarsag": null,
-   "citat_for_langt": false,
+   "citat_for_langt": true,
    "bestemmelser": [
     {
-     "raw": "habitatdirektivets artikel 6, stk. 3",
+     "raw": "dagældende planlovens § 6c",
+     "retsakt_key": "planloven",
+     "paragraf": "6 c",
+     "key": "planloven § 6 c",
+     "i_graf": true
+    },
+    {
+     "raw": "dagældende samlebekendtgørelsens § 3, stk. 2",
+     "retsakt_key": "vvm-bekendtgørelsen",
+     "paragraf": "3",
+     "key": "vvm-bekendtgørelsen § 3",
+     "i_graf": true
+    },
+    {
+     "raw": "dagældende samlebekendtgørelsens bilag 2, pkt. 1f",
+     "retsakt_key": "vvm-bekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "dagældende samlebekendtgørelsens bilag 3",
+     "retsakt_key": "vvm-bekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "habitatdirektivet artikel 6, stk. 3",
      "retsakt_key": "habitatdirektivet",
      "paragraf": "art. 6",
      "key": "habitatdirektivet art. 6",
      "i_graf": true
-    },
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
     {
-     "raw": "samlebekendtgørelsens § 3, stk. 2",
+     "raw": "dagældende samlebekendtgørelsens § 3, stk. 2",
      "retsakt_key": "vvm-bekendtgørelsen",
      "paragraf": "3",
      "key": "vvm-bekendtgørelsen § 3",
+     "i_graf": true
+    },
+    {
+     "raw": "habitatdirektivet artikel 6, stk. 3",
+     "retsakt_key": "habitatdirektivet",
+     "paragraf": "art. 6",
+     "key": "habitatdirektivet art. 6",
      "i_graf": true
     }
    ],
@@ -162,33 +218,14 @@
    "citat_for_langt": false,
    "bestemmelser": [
     {
-     "raw": "samlebekendtgørelsens § 3, stk. 2",
-     "retsakt_key": "vvm-bekendtgørelsen",
-     "paragraf": "3",
-     "key": "vvm-bekendtgørelsen § 3",
-     "i_graf": true
-    }
-   ],
-   "henvisninger": {
-    "jnr": [],
-    "domme": []
-   }
-  },
-  {
-   "citat_verificeret": true,
-   "citat_metode": "ordret",
-   "citat_aarsag": null,
-   "citat_for_langt": false,
-   "bestemmelser": [
-    {
-     "raw": "samlebekendtgørelsens § 3, stk. 2",
+     "raw": "dagældende samlebekendtgørelsens § 3, stk. 2",
      "retsakt_key": "vvm-bekendtgørelsen",
      "paragraf": "3",
      "key": "vvm-bekendtgørelsen § 3",
      "i_graf": true
     },
     {
-     "raw": "samlebekendtgørelsens bilag 3",
+     "raw": "dagældende samlebekendtgørelsens bilag 3",
      "retsakt_key": "vvm-bekendtgørelsen",
      "paragraf": null,
      "key": null,
@@ -205,7 +242,29 @@
    "citat_metode": "ordret",
    "citat_aarsag": null,
    "citat_for_langt": false,
-   "bestemmelser": [],
+   "bestemmelser": [
+    {
+     "raw": "dagældende planlovens § 58, stk. 1, nr. 4",
+     "retsakt_key": "planloven",
+     "paragraf": "58",
+     "key": "planloven § 58",
+     "i_graf": true
+    },
+    {
+     "raw": "dagældende samlebekendtgørelsens § 3, stk. 2",
+     "retsakt_key": "vvm-bekendtgørelsen",
+     "paragraf": "3",
+     "key": "vvm-bekendtgørelsen § 3",
+     "i_graf": true
+    },
+    {
+     "raw": "habitatdirektivet artikel 6, stk. 3",
+     "retsakt_key": "habitatdirektivet",
+     "paragraf": "art. 6",
+     "key": "habitatdirektivet art. 6",
+     "i_graf": true
+    }
+   ],
    "henvisninger": {
     "jnr": [],
     "domme": []
@@ -213,18 +272,10 @@
   },
   {
    "citat_verificeret": true,
-   "citat_metode": "ordret",
+   "citat_metode": "med_udeladelser",
    "citat_aarsag": null,
    "citat_for_langt": false,
-   "bestemmelser": [
-    {
-     "raw": "planlovens § 58, stk. 1, nr. 4",
-     "retsakt_key": "planloven",
-     "paragraf": "58",
-     "key": "planloven § 58",
-     "i_graf": true
-    }
-   ],
+   "bestemmelser": [],
    "henvisninger": {
     "jnr": [],
     "domme": []

@@ -1,13 +1,13 @@
 {
  "id": "6494dd57-f536-483f-9c81-106a3897fc5e",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v1",
- "batch_id": "msgbatch_012QPZsmqzSoUHrNjKDMErtJ",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
  "usage": {
   "input_tokens": 7154,
-  "output_tokens": 2587,
+  "output_tokens": 2873,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 3522
+  "cache_read_input_tokens": 5276
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -32,65 +32,66 @@
  },
  "kilde_tegn": 14727,
  "fuld_tekst": false,
- "oprettet": "2026-12-07T12:01:16",
- "svar_tekst": "{\"resume\":\"Miljøstyrelsen meddelte en listevirksomhed (raffinaderi og havneterminal) påbud om TV-inspektion og tæthedsprøvning af det samlede kloaksystem mindst hvert 10. år, med første samlede inspektion inden 5 år og for proces- og DFR-området inden 3 år. Virksomheden klagede bl.a. over muligheden for at inddrage tidligere gennemførte inspektioner. Nævnet fandt, at den korrekte hjemmel var miljøbeskyttelseslovens § 72, stk. 3, og ikke § 41, men at betingelserne herfor var opfyldt, og at påbuddet var proportionalt. Nævnet ændrede påbuddet, så allerede gennemførte inspektioner kan inddrages, dog ikke ældre end 2021, og for proces- og DFR-området ikke ældre end 2019.\",\"projekttype\":\"raffinaderi og havneterminal (listevirksomhed) – kloaksystem\",\"klagertyper\":[\"virksomhed\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Hvilken hjemmel skal anvendes til et påbud til en listevirksomhed om løbende TV-inspektion og tæthedsprøvning af virksomhedens kloaksystem?\",\"svar\":\"Den korrekte hjemmel er miljøbeskyttelseslovens § 72, stk. 3, ikke § 41, da påbuddet angår overvågning og kontrol og ikke nedbringelse af forurening. Påbuddet blev ændret til et påbud efter § 72, stk. 3.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelseslovens § 72, stk. 3\",\"miljøbeskyttelseslovens § 41, stk. 1\",\"miljøbeskyttelseslovens § 72, stk. 1\"],\"praksisudsagn\":\"Et påbud, der ikke pålægger virksomheden at nedbringe forurening eller gennemføre bestemte foranstaltninger, men at overvåge og løbende kontrollere tilstanden af et anlæg med særlig forureningsrisiko, har hjemmel i miljøbeskyttelseslovens § 72, stk. 3 om egenkontrol, og ikke i § 41.\",\"afgoerende_fakta\":[\"Påbuddet angik fremadrettet overvågning og løbende kontrol af kloaksystemet\",\"Kloaksystemet havde vist sig at indebære særlig risiko for jord- og grundvandsforurening\",\"Miljøstyrelsen havde henvist til § 41\"],\"citat\":\"Nævnet har ved vurderingen lagt vægt på, at virksomheden ikke påbydes at nedbringe forurening, herunder ved gennemførelse af bestemte foranstaltninger, men i stedet påbydes fremadrettet at overvåge tilstanden af og føre løbende kontrol med virksomhedens kloaksystem, der har vist sig at indebære en særlig risiko i forhold til forurening af jord og grundvand.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er betingelserne for et påbud efter miljøbeskyttelsesloven § 72 om regelmæssig inspektion af kloaksystem opfyldt, og er påbuddet proportionalt, når der er konstateret utætheder med forurening til følge?\",\"svar\":\"Ja. Betingelserne var opfyldt, da det var overvejende sandsynligt, at der fandtes yderligere utætheder, og udgifterne var proportionale i forhold til de betydelige miljøhensyn.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelseslovens § 72, stk. 3\"],\"praksisudsagn\":\"Påbud efter § 72 forudsætter, at tilsynsmyndigheden har sandsynliggjort, at virksomheden kan give anledning til væsentlig forurening, og skal administreres i overensstemmelse med proportionalitetsprincippet, så der er forhold mellem udgiften til de påbudte undersøgelser og omfanget og arten af den antagne forurening. Løbende kontrol kan være proportional, når efterfølgende afværge eller oprensning må antages at være væsentligt dyrere.\",\"afgoerende_fakta\":[\"Der var ved tidligere undersøgelser konstateret flere utætheder, som havde givet jord- og grundvandsforurening\",\"Kloaksystemets alder og tilstand gjorde det overvejende sandsynligt, at der var tilsvarende utætheder i ikke-inspicerede dele\",\"Virksomheden havde i 2017-2021 afholdt ca. 4 mio. kr. til inspektioner og ca. 11 mio. kr. til reparation m.v.\",\"Klager var enig i behovet for undersøgelse og regelmæssig inspektion\"],\"citat\":\"Det må således efter nævnets vurdering lægges til grund, at efterfølgende afværge eller oprensning af eventuelle jord- og grundvandsforureninger som følge af utætheder i det underjordiske spildevandssystem vil være væsentligt mere omkostningstungt for virksomheden end løbende kontrol og dermed mulighed for forebyggelse eller hurtig indgriben hvor nødvendigt\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan tidligere gennemførte inspektioner og tæthedsprøvninger inddrages ved opfyldelse af et påbud om inspektion med 10-årigt interval, og hvor gamle må de være?\",\"svar\":\"Ja, inspektioner kan inddrages, hvis de på fristen for første samlede inspektion ikke er ældre end 10 år; for proces- og DFR-området (frist 3 år) derfor fra 2019, ellers fra 2021. Påbuddet blev ændret i overensstemmelse hermed.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelseslovens § 72, stk. 3\"],\"praksisudsagn\":\"Når parterne er enige om et 10-årigt inspektionsinterval, kan tidligere udførte inspektioner anvendes til opfyldelse af påbuddet, hvis de ikke er mere end 10 år gamle ved fristen for den første samlede inspektion. Det er en forudsætning, at det entydigt kan identificeres, hvilke strækninger og brønde der er undersøgt og hvornår, og at materialet har en kvalitet, der kan danne grundlag for vurdering af tilstanden.\",\"afgoerende_fakta\":[\"Klager accepterede, at undersøgelser maksimalt må være 10 år gamle\",\"Første samlede inspektion skal være gennemført senest 5 år efter nævnets afgørelse (2031), for proces- og DFR-området senest 3 år (2029)\",\"Påbuddet tillod oprindeligt kun inspektioner fra 2021\"],\"citat\":\"Såfremt klager har gennemført TV-inspektioner og tæthedsprøvninger indenfor dette område i perioden fra 2019 og frem til nu, må de således efter Miljø- og Fødevareklagenævnets vurdering kunne anvendes til opfyldelse af denne del af påbuddet, såfremt Miljøstyrelsen og klagers udgangspunkt om 10 års intervaller fastholdes.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-07T12:55:56",
+ "svar_tekst": "{\"resume\":\"Miljøstyrelsen meddelte en raffinaderi- og havneterminalvirksomhed (listevirksomhed) påbud efter miljøbeskyttelseslovens § 41 om TV-inspektion og tæthedsprøvning af det samlede kloaksystem mindst hvert 10. år samt en plan herfor. Virksomheden klagede bl.a. over hjemmelsgrundlaget, proportionaliteten og muligheden for at inddrage ældre inspektioner. Nævnet fandt, at den korrekte hjemmel var miljøbeskyttelseslovens § 72, stk. 3, idet påbuddet angik overvågning og kontrol og ikke nedbringelse af forurening. Betingelserne herfor var opfyldt, og påbuddet var proportionalt. Nævnet ændrede påbuddet, så inspektioner inden for proces- og DFR-området fra 2019 og frem kan inddrages.\",\"udfald\":\"Ændring\",\"projekttype\":\"olieraffinaderi og havneterminal (kloaksystem)\",\"klagertyper\":[\"virksomhed\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan et påbud til en listevirksomhed om løbende TV-inspektion og tæthedsprøvning af kloaksystemet meddeles efter miljøbeskyttelseslovens § 41, eller er den korrekte hjemmel § 72, stk. 3?\",\"svar\":\"Den korrekte hjemmel er miljøbeskyttelseslovens § 72, stk. 3, da virksomheden ikke påbydes at nedbringe forurening, men at overvåge og føre løbende kontrol med kloaksystemet. Påbuddet blev ændret til et påbud efter § 72, stk. 3.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 41, stk. 1\",\"miljøbeskyttelsesloven § 72, stk. 1\",\"miljøbeskyttelsesloven § 72, stk. 3\"],\"praksisudsagn\":\"Et påbud, der ikke pålægger virksomheden at nedbringe forurening eller gennemføre bestemte foranstaltninger, men at overvåge tilstanden af og føre løbende kontrol med anlæg, der indebærer en særlig forureningsrisiko, har hjemmel i miljøbeskyttelseslovens § 72, stk. 3, og ikke i § 41. Har myndigheden anvendt forkert hjemmel, kan nævnet ændre påbuddet til et påbud efter den korrekte hjemmel, når betingelserne herfor er opfyldt.\",\"afgoerende_fakta\":[\"Påbuddet angik regelmæssig TV-inspektion/tæthedsprøvning af hele kloaksystemet mindst hvert 10. år\",\"Kloaksystemet havde vist sig at indebære særlig risiko for jord- og grundvandsforurening\",\"Miljøstyrelsen havde meddelt påbuddet efter § 41\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder, at den korrekte hjemmel for det meddelte påbud er miljøbeskyttelseslovens § 72, stk. 3. Nævnet har ved vurderingen lagt vægt på, at virksomheden ikke påbydes at nedbringe forurening, herunder ved gennemførelse af bestemte foranstaltninger, men i stedet påbydes fremadrettet at overvåge tilstanden af og føre løbende kontrol med virksomhedens kloaksystem\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er betingelserne for at meddele påbud efter miljøbeskyttelseslovens § 72 om løbende inspektion af en virksomheds kloaksystem opfyldt, herunder er påbuddet proportionalt, når der allerede er konstateret utætheder, som har medført jord- og grundvandsforurening?\",\"svar\":\"Ja. Det er sandsynliggjort, at virksomheden kan give anledning til væsentlig forurening, og udgifterne til løbende kontrol er proportionale i forhold til de betydelige miljø- og sundhedsmæssige hensyn, da efterfølgende afværge og oprensning vil være væsentligt dyrere.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 72, stk. 3\"],\"praksisudsagn\":\"Det er efter nævnets praksis en forudsætning for påbud efter miljøbeskyttelseslovens § 72, at tilsynsmyndigheden har sandsynliggjort, at virksomheden kan give anledning til væsentlig forurening, og påbuddet skal overholde proportionalitetsprincippet, så der er forhold mellem omfanget og udgiften til de påbudte undersøgelser og omfanget og arten af den antagne forurening. Ved proportionalitetsvurderingen kan indgå, at forebyggende kontrol må antages at være billigere end senere afværge og oprensning.\",\"afgoerende_fakta\":[\"Der var ved tidligere undersøgelser konstateret flere utætheder, som havde medført jord- og grundvandsforurening\",\"Kloaksystemets generelle alder og tilstand gjorde det overvejende sandsynligt, at der fandtes tilsvarende utætheder på uinspicerede dele\",\"Klager havde i 2017-2021 afholdt ca. 15 mio. kr., heraf ca. 4 mio. kr. til inspektioner og ca. 11 mio. kr. til reparation og udskiftning\",\"Klager var enig i behovet for undersøgelse og regelmæssig inspektion\"],\"citat\":\"Det følger af nævnets praksis, at forudsætningen for at meddele påbud efter miljøbeskyttelseslovens § 72 er, at tilsynsmyndigheden har sandsynliggjort, at virksomheden kan give anledning til væsentlig forurening.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan allerede gennemførte TV-inspektioner og tæthedsprøvninger, der er ældre end den af myndigheden fastsatte skæringsdato, inddrages ved opfyldelsen af et påbud om løbende inspektion med 10-års interval?\",\"svar\":\"Ja, for proces- og DFR-området, hvor første inspektion skal være gennemført inden 3 år, kan inspektioner fra 2019 og frem inddrages, da de så vil være inden for 10-årsintervallet. For øvrige strækninger fastholdes 2021. Det forudsættes, at strækninger og tidspunkt entydigt kan identificeres, og at materialet har tilstrækkelig kvalitet.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 72, stk. 3\"],\"praksisudsagn\":\"Når der er enighed om et inspektionsinterval på 10 år, kan tidligere udførte inspektioner anvendes til påbuddets opfyldelse, hvis de ikke er ældre end 10 år på fristtidspunktet for den første inspektion. Det er en forudsætning, at det entydigt kan identificeres, hvilke strækninger og brønde der er undersøgt og hvornår, og at materialet er egnet til at vurdere tilstanden og forureningsrisikoen.\",\"afgoerende_fakta\":[\"Klager og Miljøstyrelsen var enige om 10 år som passende interval\",\"Første samlede inspektion skal være gennemført 5 år efter afgørelsen (2031), og for proces- og DFR-området 3 år efter (2029)\",\"Påbuddet tillod kun inddragelse af undersøgelser fra 2021 og frem\"],\"citat\":\"Såfremt klager har gennemført TV-inspektioner og tæthedsprøvninger indenfor dette område i perioden fra 2019 og frem til nu, må de således efter Miljø- og Fødevareklagenævnets vurdering kunne anvendes til opfyldelse af denne del af påbuddet, såfremt Miljøstyrelsen og klagers udgangspunkt om 10 års intervaller fastholdes.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Miljøstyrelsen meddelte en listevirksomhed (raffinaderi og havneterminal) påbud om TV-inspektion og tæthedsprøvning af det samlede kloaksystem mindst hvert 10. år, med første samlede inspektion inden 5 år og for proces- og DFR-området inden 3 år. Virksomheden klagede bl.a. over muligheden for at inddrage tidligere gennemførte inspektioner. Nævnet fandt, at den korrekte hjemmel var miljøbeskyttelseslovens § 72, stk. 3, og ikke § 41, men at betingelserne herfor var opfyldt, og at påbuddet var proportionalt. Nævnet ændrede påbuddet, så allerede gennemførte inspektioner kan inddrages, dog ikke ældre end 2021, og for proces- og DFR-området ikke ældre end 2019.",
-  "projekttype": "raffinaderi og havneterminal (listevirksomhed) – kloaksystem",
+  "resume": "Miljøstyrelsen meddelte en raffinaderi- og havneterminalvirksomhed (listevirksomhed) påbud efter miljøbeskyttelseslovens § 41 om TV-inspektion og tæthedsprøvning af det samlede kloaksystem mindst hvert 10. år samt en plan herfor. Virksomheden klagede bl.a. over hjemmelsgrundlaget, proportionaliteten og muligheden for at inddrage ældre inspektioner. Nævnet fandt, at den korrekte hjemmel var miljøbeskyttelseslovens § 72, stk. 3, idet påbuddet angik overvågning og kontrol og ikke nedbringelse af forurening. Betingelserne herfor var opfyldt, og påbuddet var proportionalt. Nævnet ændrede påbuddet, så inspektioner inden for proces- og DFR-området fra 2019 og frem kan inddrages.",
+  "udfald": "Ændring",
+  "projekttype": "olieraffinaderi og havneterminal (kloaksystem)",
   "klagertyper": [
    "virksomhed"
   ],
   "retsspoergsmaal": [
    {
-    "spoergsmaal": "Hvilken hjemmel skal anvendes til et påbud til en listevirksomhed om løbende TV-inspektion og tæthedsprøvning af virksomhedens kloaksystem?",
-    "svar": "Den korrekte hjemmel er miljøbeskyttelseslovens § 72, stk. 3, ikke § 41, da påbuddet angår overvågning og kontrol og ikke nedbringelse af forurening. Påbuddet blev ændret til et påbud efter § 72, stk. 3.",
+    "spoergsmaal": "Kan et påbud til en listevirksomhed om løbende TV-inspektion og tæthedsprøvning af kloaksystemet meddeles efter miljøbeskyttelseslovens § 41, eller er den korrekte hjemmel § 72, stk. 3?",
+    "svar": "Den korrekte hjemmel er miljøbeskyttelseslovens § 72, stk. 3, da virksomheden ikke påbydes at nedbringe forurening, men at overvåge og føre løbende kontrol med kloaksystemet. Påbuddet blev ændret til et påbud efter § 72, stk. 3.",
     "type": "materiel_fortolkning",
     "bestemmelser": [
-     "miljøbeskyttelseslovens § 72, stk. 3",
-     "miljøbeskyttelseslovens § 41, stk. 1",
-     "miljøbeskyttelseslovens § 72, stk. 1"
+     "miljøbeskyttelsesloven § 41, stk. 1",
+     "miljøbeskyttelsesloven § 72, stk. 1",
+     "miljøbeskyttelsesloven § 72, stk. 3"
     ],
-    "praksisudsagn": "Et påbud, der ikke pålægger virksomheden at nedbringe forurening eller gennemføre bestemte foranstaltninger, men at overvåge og løbende kontrollere tilstanden af et anlæg med særlig forureningsrisiko, har hjemmel i miljøbeskyttelseslovens § 72, stk. 3 om egenkontrol, og ikke i § 41.",
+    "praksisudsagn": "Et påbud, der ikke pålægger virksomheden at nedbringe forurening eller gennemføre bestemte foranstaltninger, men at overvåge tilstanden af og føre løbende kontrol med anlæg, der indebærer en særlig forureningsrisiko, har hjemmel i miljøbeskyttelseslovens § 72, stk. 3, og ikke i § 41. Har myndigheden anvendt forkert hjemmel, kan nævnet ændre påbuddet til et påbud efter den korrekte hjemmel, når betingelserne herfor er opfyldt.",
     "afgoerende_fakta": [
-     "Påbuddet angik fremadrettet overvågning og løbende kontrol af kloaksystemet",
+     "Påbuddet angik regelmæssig TV-inspektion/tæthedsprøvning af hele kloaksystemet mindst hvert 10. år",
      "Kloaksystemet havde vist sig at indebære særlig risiko for jord- og grundvandsforurening",
-     "Miljøstyrelsen havde henvist til § 41"
+     "Miljøstyrelsen havde meddelt påbuddet efter § 41"
     ],
-    "citat": "Nævnet har ved vurderingen lagt vægt på, at virksomheden ikke påbydes at nedbringe forurening, herunder ved gennemførelse af bestemte foranstaltninger, men i stedet påbydes fremadrettet at overvåge tilstanden af og føre løbende kontrol med virksomhedens kloaksystem, der har vist sig at indebære en særlig risiko i forhold til forurening af jord og grundvand.",
+    "citat": "Miljø- og Fødevareklagenævnet finder, at den korrekte hjemmel for det meddelte påbud er miljøbeskyttelseslovens § 72, stk. 3. Nævnet har ved vurderingen lagt vægt på, at virksomheden ikke påbydes at nedbringe forurening, herunder ved gennemførelse af bestemte foranstaltninger, men i stedet påbydes fremadrettet at overvåge tilstanden af og føre løbende kontrol med virksomhedens kloaksystem",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Er betingelserne for et påbud efter miljøbeskyttelsesloven § 72 om regelmæssig inspektion af kloaksystem opfyldt, og er påbuddet proportionalt, når der er konstateret utætheder med forurening til følge?",
-    "svar": "Ja. Betingelserne var opfyldt, da det var overvejende sandsynligt, at der fandtes yderligere utætheder, og udgifterne var proportionale i forhold til de betydelige miljøhensyn.",
+    "spoergsmaal": "Er betingelserne for at meddele påbud efter miljøbeskyttelseslovens § 72 om løbende inspektion af en virksomheds kloaksystem opfyldt, herunder er påbuddet proportionalt, når der allerede er konstateret utætheder, som har medført jord- og grundvandsforurening?",
+    "svar": "Ja. Det er sandsynliggjort, at virksomheden kan give anledning til væsentlig forurening, og udgifterne til løbende kontrol er proportionale i forhold til de betydelige miljø- og sundhedsmæssige hensyn, da efterfølgende afværge og oprensning vil være væsentligt dyrere.",
     "type": "skoen",
     "bestemmelser": [
-     "miljøbeskyttelseslovens § 72, stk. 3"
+     "miljøbeskyttelsesloven § 72, stk. 3"
     ],
-    "praksisudsagn": "Påbud efter § 72 forudsætter, at tilsynsmyndigheden har sandsynliggjort, at virksomheden kan give anledning til væsentlig forurening, og skal administreres i overensstemmelse med proportionalitetsprincippet, så der er forhold mellem udgiften til de påbudte undersøgelser og omfanget og arten af den antagne forurening. Løbende kontrol kan være proportional, når efterfølgende afværge eller oprensning må antages at være væsentligt dyrere.",
+    "praksisudsagn": "Det er efter nævnets praksis en forudsætning for påbud efter miljøbeskyttelseslovens § 72, at tilsynsmyndigheden har sandsynliggjort, at virksomheden kan give anledning til væsentlig forurening, og påbuddet skal overholde proportionalitetsprincippet, så der er forhold mellem omfanget og udgiften til de påbudte undersøgelser og omfanget og arten af den antagne forurening. Ved proportionalitetsvurderingen kan indgå, at forebyggende kontrol må antages at være billigere end senere afværge og oprensning.",
     "afgoerende_fakta": [
-     "Der var ved tidligere undersøgelser konstateret flere utætheder, som havde givet jord- og grundvandsforurening",
-     "Kloaksystemets alder og tilstand gjorde det overvejende sandsynligt, at der var tilsvarende utætheder i ikke-inspicerede dele",
-     "Virksomheden havde i 2017-2021 afholdt ca. 4 mio. kr. til inspektioner og ca. 11 mio. kr. til reparation m.v.",
+     "Der var ved tidligere undersøgelser konstateret flere utætheder, som havde medført jord- og grundvandsforurening",
+     "Kloaksystemets generelle alder og tilstand gjorde det overvejende sandsynligt, at der fandtes tilsvarende utætheder på uinspicerede dele",
+     "Klager havde i 2017-2021 afholdt ca. 15 mio. kr., heraf ca. 4 mio. kr. til inspektioner og ca. 11 mio. kr. til reparation og udskiftning",
      "Klager var enig i behovet for undersøgelse og regelmæssig inspektion"
     ],
-    "citat": "Det må således efter nævnets vurdering lægges til grund, at efterfølgende afværge eller oprensning af eventuelle jord- og grundvandsforureninger som følge af utætheder i det underjordiske spildevandssystem vil være væsentligt mere omkostningstungt for virksomheden end løbende kontrol og dermed mulighed for forebyggelse eller hurtig indgriben hvor nødvendigt",
+    "citat": "Det følger af nævnets praksis, at forudsætningen for at meddele påbud efter miljøbeskyttelseslovens § 72 er, at tilsynsmyndigheden har sandsynliggjort, at virksomheden kan give anledning til væsentlig forurening.",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Kan tidligere gennemførte inspektioner og tæthedsprøvninger inddrages ved opfyldelse af et påbud om inspektion med 10-årigt interval, og hvor gamle må de være?",
-    "svar": "Ja, inspektioner kan inddrages, hvis de på fristen for første samlede inspektion ikke er ældre end 10 år; for proces- og DFR-området (frist 3 år) derfor fra 2019, ellers fra 2021. Påbuddet blev ændret i overensstemmelse hermed.",
+    "spoergsmaal": "Kan allerede gennemførte TV-inspektioner og tæthedsprøvninger, der er ældre end den af myndigheden fastsatte skæringsdato, inddrages ved opfyldelsen af et påbud om løbende inspektion med 10-års interval?",
+    "svar": "Ja, for proces- og DFR-området, hvor første inspektion skal være gennemført inden 3 år, kan inspektioner fra 2019 og frem inddrages, da de så vil være inden for 10-årsintervallet. For øvrige strækninger fastholdes 2021. Det forudsættes, at strækninger og tidspunkt entydigt kan identificeres, og at materialet har tilstrækkelig kvalitet.",
     "type": "skoen",
     "bestemmelser": [
-     "miljøbeskyttelseslovens § 72, stk. 3"
+     "miljøbeskyttelsesloven § 72, stk. 3"
     ],
-    "praksisudsagn": "Når parterne er enige om et 10-årigt inspektionsinterval, kan tidligere udførte inspektioner anvendes til opfyldelse af påbuddet, hvis de ikke er mere end 10 år gamle ved fristen for den første samlede inspektion. Det er en forudsætning, at det entydigt kan identificeres, hvilke strækninger og brønde der er undersøgt og hvornår, og at materialet har en kvalitet, der kan danne grundlag for vurdering af tilstanden.",
+    "praksisudsagn": "Når der er enighed om et inspektionsinterval på 10 år, kan tidligere udførte inspektioner anvendes til påbuddets opfyldelse, hvis de ikke er ældre end 10 år på fristtidspunktet for den første inspektion. Det er en forudsætning, at det entydigt kan identificeres, hvilke strækninger og brønde der er undersøgt og hvornår, og at materialet er egnet til at vurdere tilstanden og forureningsrisikoen.",
     "afgoerende_fakta": [
-     "Klager accepterede, at undersøgelser maksimalt må være 10 år gamle",
-     "Første samlede inspektion skal være gennemført senest 5 år efter nævnets afgørelse (2031), for proces- og DFR-området senest 3 år (2029)",
-     "Påbuddet tillod oprindeligt kun inspektioner fra 2021"
+     "Klager og Miljøstyrelsen var enige om 10 år som passende interval",
+     "Første samlede inspektion skal være gennemført 5 år efter afgørelsen (2031), og for proces- og DFR-området 3 år efter (2029)",
+     "Påbuddet tillod kun inddragelse af undersøgelser fra 2021 og frem"
     ],
     "citat": "Såfremt klager har gennemført TV-inspektioner og tæthedsprøvninger indenfor dette område i perioden fra 2019 og frem til nu, må de således efter Miljø- og Fødevareklagenævnets vurdering kunne anvendes til opfyldelse af denne del af påbuddet, såfremt Miljøstyrelsen og klagers udgangspunkt om 10 års intervaller fastholdes.",
     "vaegt": "central",
@@ -110,33 +111,14 @@
    "citat_for_langt": false,
    "bestemmelser": [
     {
-     "raw": "miljøbeskyttelseslovens § 72, stk. 3",
-     "retsakt_key": "miljøbeskyttelsesloven",
-     "paragraf": "72",
-     "key": "miljøbeskyttelsesloven § 72",
-     "i_graf": true
-    },
-    {
-     "raw": "miljøbeskyttelseslovens § 41, stk. 1",
+     "raw": "miljøbeskyttelsesloven § 41, stk. 1",
      "retsakt_key": "miljøbeskyttelsesloven",
      "paragraf": "41",
      "key": "miljøbeskyttelsesloven § 41",
      "i_graf": true
-    }
-   ],
-   "henvisninger": {
-    "jnr": [],
-    "domme": []
-   }
-  },
-  {
-   "citat_verificeret": true,
-   "citat_metode": "ordret",
-   "citat_aarsag": null,
-   "citat_for_langt": false,
-   "bestemmelser": [
+    },
     {
-     "raw": "miljøbeskyttelseslovens § 72, stk. 3",
+     "raw": "miljøbeskyttelsesloven § 72, stk. 1",
      "retsakt_key": "miljøbeskyttelsesloven",
      "paragraf": "72",
      "key": "miljøbeskyttelsesloven § 72",
@@ -155,7 +137,26 @@
    "citat_for_langt": false,
    "bestemmelser": [
     {
-     "raw": "miljøbeskyttelseslovens § 72, stk. 3",
+     "raw": "miljøbeskyttelsesloven § 72, stk. 3",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "72",
+     "key": "miljøbeskyttelsesloven § 72",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 72, stk. 3",
      "retsakt_key": "miljøbeskyttelsesloven",
      "paragraf": "72",
      "key": "miljøbeskyttelsesloven § 72",

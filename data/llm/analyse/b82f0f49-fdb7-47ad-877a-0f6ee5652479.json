@@ -1,13 +1,13 @@
 {
  "id": "b82f0f49-fdb7-47ad-877a-0f6ee5652479",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v1",
- "batch_id": "msgbatch_012QPZsmqzSoUHrNjKDMErtJ",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
  "usage": {
   "input_tokens": 1873,
-  "output_tokens": 1596,
+  "output_tokens": 1627,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 3522
+  "cache_read_input_tokens": 5276
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -31,44 +31,45 @@
  },
  "kilde_tegn": 3475,
  "fuld_tekst": false,
- "oprettet": "2026-12-07T12:01:16",
- "svar_tekst": "{\"resume\":\"En lokal forening klagede over Naturstyrelsens klaptilladelse til en virksomhed i farvandet ud for Trelde Næs. Nævnet vurderede, om foreningen var klageberettiget efter havmiljølovens § 52, stk. 2, og om foreningens medlemmer havde en individuel, væsentlig interesse efter § 52, stk. 1, nr. 1. Foreningens vedtægtsbestemte formål var at forholde sig til fælles forhold i lokalområdet, og den havde derfor ikke natur og miljø som hovedformål og varetog ikke væsentlige rekreative interesser. Da klappladsen lå ca. 9 km fra land, havde medlemmerne heller ikke en individuel interesse. Klagen blev afvist.\",\"projekttype\":\"klapning af havbundsmateriale\",\"klagertyper\":[\"forening\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Er en lokal forening, hvis vedtægtsbestemte formål er at forholde sig til fælles forhold i lokalområdet og påvirke udviklingen sammen med myndighederne, klageberettiget over en klaptilladelse efter havmiljøloven?\",\"svar\":\"Nej. Foreningen har ikke natur og miljø som hovedformål og varetager ikke væsentlige rekreative interesser og er derfor ikke klageberettiget.\",\"type\":\"formalitet\",\"bestemmelser\":[\"havmiljølovens § 52, stk. 2, nr. 1\",\"havmiljølovens § 52, stk. 2, nr. 2\",\"havmiljølovens § 49, stk. 3\"],\"praksisudsagn\":\"Lokale foreninger er kun klageberettigede efter havmiljøloven, hvis de efter deres formål har beskyttelse af natur og miljø som hovedformål eller varetager væsentlige rekreative interesser. Vurderingen foretages ud fra foreningens vedtægtsbestemte formål, og en forening med et generelt lokalpolitisk formål om fælles forhold i området opfylder ikke kravene.\",\"afgoerende_fakta\":[\"Foreningens formål efter vedtægternes § 2 var at forholde sig til fælles forhold i området og påvirke udviklingen i lokalområderne sammen med myndighederne\"],\"citat\":\"Natur- og Miljøklagenævnet finder ikke, at [forening1] kan anses for en forening eller organisation i henhold til havmiljølovens § 52, stk. 2, idet foreningens formål jf. § 2 i foreningens vedtægter er ”at forholde sig til fælles forhold i området og derved påvirke udviklingen i lokalområderne sammen med myndighederne”. [forening1] har således ikke natur- og miljø som hovedformål eller varetager væsentlige rekreative interesser.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Har personer bosat i et lokalområde ved kysten en individuel, væsentlig interesse i en klaptilladelse til en klapplads, der ligger ca. 9 km fra land?\",\"svar\":\"Nej. En eventuel påvirkning på land vil ramme alle og enhver inden for en større personkreds, og klagers interesse adskiller sig ikke fra en almindelig interesse i beskyttelse af områdets miljø.\",\"type\":\"formalitet\",\"bestemmelser\":[\"havmiljølovens § 52, stk. 1, nr. 1\"],\"praksisudsagn\":\"Klageberettigelse efter havmiljølovens § 52, stk. 1, nr. 1, forudsætter, at klager er berørt i en vis kvalificeret grad, og at påvirkningen er speciel i forhold til den påvirkning, afgørelsen har for alle og enhver inden for en større personkreds. En almindelig interesse i et områdes natur- og miljøforhold er ikke i sig selv tilstrækkelig, og afstanden fra klappladsen til land indgår i vurderingen.\",\"afgoerende_fakta\":[\"Klappladsen ligger ca. 9 km fra land\",\"Klagers interesse adskilte sig ikke fra en almindelig interesse i beskyttelse af områdets miljø\"],\"citat\":\"Nævnet har ved vurderingen af spørgsmålet om klageberettigelse lagt vægt på, at klappladsen ligger ca. 9 km fra land. En eventuel påvirkning fra klappladsen på land vil derfor ske over for alle og enhver inden for en større personkreds.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-07T12:55:55",
+ "svar_tekst": "{\"resume\":\"En lokal forening klagede over Naturstyrelsens klaptilladelse til en virksomhed i farvandet ud for Trelde Næs. Natur- og Miljøklagenævnet vurderede, om foreningen var klageberettiget efter havmiljølovens § 52, stk. 2, og om foreningens enkelte medlemmer havde en individuel, væsentlig interesse efter § 52, stk. 1, nr. 1. Nævnet fandt, at foreningens formål hverken var natur- og miljøbeskyttelse eller varetagelse af væsentlige rekreative interesser. Nævnet fandt også, at medlemmerne ikke havde en individuel, væsentlig interesse, da klappladsen ligger ca. 9 km fra land. Klagen blev derfor afvist.\",\"udfald\":\"Afvisning\",\"projekttype\":\"klapning af havbundsmateriale\",\"klagertyper\":[\"forening\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Er en lokal forening, hvis vedtægtsmæssige formål er at forholde sig til fælles forhold i lokalområdet og påvirke udviklingen sammen med myndighederne, klageberettiget over en klaptilladelse efter havmiljøloven?\",\"svar\":\"Nej. Foreningen har hverken beskyttelse af natur og miljø som hovedformål, eller varetager den efter sit formål væsentlige rekreative interesser. Den opfylder derfor ikke betingelserne i havmiljølovens § 52, stk. 2.\",\"type\":\"formalitet\",\"bestemmelser\":[\"havmiljøloven § 52, stk. 2, nr. 1\",\"havmiljøloven § 52, stk. 2, nr. 2\",\"havmiljøloven § 49, stk. 3\"],\"praksisudsagn\":\"En lokal forening er kun klageberettiget efter havmiljølovens § 52, stk. 2, hvis den har beskyttelse af natur og miljø som hovedformål eller efter sit formål varetager væsentlige rekreative interesser, som afgørelsen berører. Vurderingen foretages ud fra foreningens formål i vedtægterne. Et generelt formål om at varetage fælles lokale forhold er ikke tilstrækkeligt.\",\"afgoerende_fakta\":[\"Foreningens formål efter vedtægternes § 2 var at forholde sig til fælles forhold i området og påvirke udviklingen i lokalområderne sammen med myndighederne\"],\"citat\":\"Natur- og Miljøklagenævnet finder ikke, at [forening1] kan anses for en forening eller organisation i henhold til havmiljølovens § 52, stk. 2, idet foreningens formål jf. § 2 i foreningens vedtægter er ”at forholde sig til fælles forhold i området og derved påvirke udviklingen i lokalområderne sammen med myndighederne”.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Har personer, der bor på land, en individuel, væsentlig interesse i en klaptilladelse, når klappladsen ligger ca. 9 km fra land?\",\"svar\":\"Nej. En eventuel påvirkning på land vil ramme alle og enhver inden for en større personkreds. Klagernes interesse adskiller sig ikke fra en almindelig interesse i beskyttelse af områdets miljø, og de er derfor ikke klageberettigede efter havmiljølovens § 52, stk. 1, nr. 1.\",\"type\":\"formalitet\",\"bestemmelser\":[\"havmiljøloven § 52, stk. 1, nr. 1\"],\"praksisudsagn\":\"Klageberettigelse efter havmiljølovens § 52, stk. 1, nr. 1 kræver, at klager er berørt i en vis kvalificeret grad, og at påvirkningen er speciel i forhold til den påvirkning, afgørelsen har for alle og enhver inden for en større personkreds. En almindelig interesse i et områdes natur- og miljøforhold kan ikke i sig selv begrunde klageret.\",\"afgoerende_fakta\":[\"Klappladsen ligger ca. 9 km fra land\",\"Klagernes konkrete interesse adskilte sig ikke fra en almindelig interesse i beskyttelse af områdets miljø\"],\"citat\":\"Nævnet har ved vurderingen af spørgsmålet om klageberettigelse lagt vægt på, at klappladsen ligger ca. 9 km fra land. En eventuel påvirkning fra klappladsen på land vil derfor ske over for alle og enhver inden for en større personkreds.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "En lokal forening klagede over Naturstyrelsens klaptilladelse til en virksomhed i farvandet ud for Trelde Næs. Nævnet vurderede, om foreningen var klageberettiget efter havmiljølovens § 52, stk. 2, og om foreningens medlemmer havde en individuel, væsentlig interesse efter § 52, stk. 1, nr. 1. Foreningens vedtægtsbestemte formål var at forholde sig til fælles forhold i lokalområdet, og den havde derfor ikke natur og miljø som hovedformål og varetog ikke væsentlige rekreative interesser. Da klappladsen lå ca. 9 km fra land, havde medlemmerne heller ikke en individuel interesse. Klagen blev afvist.",
+  "resume": "En lokal forening klagede over Naturstyrelsens klaptilladelse til en virksomhed i farvandet ud for Trelde Næs. Natur- og Miljøklagenævnet vurderede, om foreningen var klageberettiget efter havmiljølovens § 52, stk. 2, og om foreningens enkelte medlemmer havde en individuel, væsentlig interesse efter § 52, stk. 1, nr. 1. Nævnet fandt, at foreningens formål hverken var natur- og miljøbeskyttelse eller varetagelse af væsentlige rekreative interesser. Nævnet fandt også, at medlemmerne ikke havde en individuel, væsentlig interesse, da klappladsen ligger ca. 9 km fra land. Klagen blev derfor afvist.",
+  "udfald": "Afvisning",
   "projekttype": "klapning af havbundsmateriale",
   "klagertyper": [
    "forening"
   ],
   "retsspoergsmaal": [
    {
-    "spoergsmaal": "Er en lokal forening, hvis vedtægtsbestemte formål er at forholde sig til fælles forhold i lokalområdet og påvirke udviklingen sammen med myndighederne, klageberettiget over en klaptilladelse efter havmiljøloven?",
-    "svar": "Nej. Foreningen har ikke natur og miljø som hovedformål og varetager ikke væsentlige rekreative interesser og er derfor ikke klageberettiget.",
+    "spoergsmaal": "Er en lokal forening, hvis vedtægtsmæssige formål er at forholde sig til fælles forhold i lokalområdet og påvirke udviklingen sammen med myndighederne, klageberettiget over en klaptilladelse efter havmiljøloven?",
+    "svar": "Nej. Foreningen har hverken beskyttelse af natur og miljø som hovedformål, eller varetager den efter sit formål væsentlige rekreative interesser. Den opfylder derfor ikke betingelserne i havmiljølovens § 52, stk. 2.",
     "type": "formalitet",
     "bestemmelser": [
-     "havmiljølovens § 52, stk. 2, nr. 1",
-     "havmiljølovens § 52, stk. 2, nr. 2",
-     "havmiljølovens § 49, stk. 3"
+     "havmiljøloven § 52, stk. 2, nr. 1",
+     "havmiljøloven § 52, stk. 2, nr. 2",
+     "havmiljøloven § 49, stk. 3"
     ],
-    "praksisudsagn": "Lokale foreninger er kun klageberettigede efter havmiljøloven, hvis de efter deres formål har beskyttelse af natur og miljø som hovedformål eller varetager væsentlige rekreative interesser. Vurderingen foretages ud fra foreningens vedtægtsbestemte formål, og en forening med et generelt lokalpolitisk formål om fælles forhold i området opfylder ikke kravene.",
+    "praksisudsagn": "En lokal forening er kun klageberettiget efter havmiljølovens § 52, stk. 2, hvis den har beskyttelse af natur og miljø som hovedformål eller efter sit formål varetager væsentlige rekreative interesser, som afgørelsen berører. Vurderingen foretages ud fra foreningens formål i vedtægterne. Et generelt formål om at varetage fælles lokale forhold er ikke tilstrækkeligt.",
     "afgoerende_fakta": [
      "Foreningens formål efter vedtægternes § 2 var at forholde sig til fælles forhold i området og påvirke udviklingen i lokalområderne sammen med myndighederne"
     ],
-    "citat": "Natur- og Miljøklagenævnet finder ikke, at [forening1] kan anses for en forening eller organisation i henhold til havmiljølovens § 52, stk. 2, idet foreningens formål jf. § 2 i foreningens vedtægter er ”at forholde sig til fælles forhold i området og derved påvirke udviklingen i lokalområderne sammen med myndighederne”. [forening1] har således ikke natur- og miljø som hovedformål eller varetager væsentlige rekreative interesser.",
+    "citat": "Natur- og Miljøklagenævnet finder ikke, at [forening1] kan anses for en forening eller organisation i henhold til havmiljølovens § 52, stk. 2, idet foreningens formål jf. § 2 i foreningens vedtægter er ”at forholde sig til fælles forhold i området og derved påvirke udviklingen i lokalområderne sammen med myndighederne”.",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Har personer bosat i et lokalområde ved kysten en individuel, væsentlig interesse i en klaptilladelse til en klapplads, der ligger ca. 9 km fra land?",
-    "svar": "Nej. En eventuel påvirkning på land vil ramme alle og enhver inden for en større personkreds, og klagers interesse adskiller sig ikke fra en almindelig interesse i beskyttelse af områdets miljø.",
+    "spoergsmaal": "Har personer, der bor på land, en individuel, væsentlig interesse i en klaptilladelse, når klappladsen ligger ca. 9 km fra land?",
+    "svar": "Nej. En eventuel påvirkning på land vil ramme alle og enhver inden for en større personkreds. Klagernes interesse adskiller sig ikke fra en almindelig interesse i beskyttelse af områdets miljø, og de er derfor ikke klageberettigede efter havmiljølovens § 52, stk. 1, nr. 1.",
     "type": "formalitet",
     "bestemmelser": [
-     "havmiljølovens § 52, stk. 1, nr. 1"
+     "havmiljøloven § 52, stk. 1, nr. 1"
     ],
-    "praksisudsagn": "Klageberettigelse efter havmiljølovens § 52, stk. 1, nr. 1, forudsætter, at klager er berørt i en vis kvalificeret grad, og at påvirkningen er speciel i forhold til den påvirkning, afgørelsen har for alle og enhver inden for en større personkreds. En almindelig interesse i et områdes natur- og miljøforhold er ikke i sig selv tilstrækkelig, og afstanden fra klappladsen til land indgår i vurderingen.",
+    "praksisudsagn": "Klageberettigelse efter havmiljølovens § 52, stk. 1, nr. 1 kræver, at klager er berørt i en vis kvalificeret grad, og at påvirkningen er speciel i forhold til den påvirkning, afgørelsen har for alle og enhver inden for en større personkreds. En almindelig interesse i et områdes natur- og miljøforhold kan ikke i sig selv begrunde klageret.",
     "afgoerende_fakta": [
      "Klappladsen ligger ca. 9 km fra land",
-     "Klagers interesse adskilte sig ikke fra en almindelig interesse i beskyttelse af områdets miljø"
+     "Klagernes konkrete interesse adskilte sig ikke fra en almindelig interesse i beskyttelse af områdets miljø"
     ],
     "citat": "Nævnet har ved vurderingen af spørgsmålet om klageberettigelse lagt vægt på, at klappladsen ligger ca. 9 km fra land. En eventuel påvirkning fra klappladsen på land vil derfor ske over for alle og enhver inden for en større personkreds.",
     "vaegt": "central",
@@ -88,14 +89,14 @@
    "citat_for_langt": false,
    "bestemmelser": [
     {
-     "raw": "havmiljølovens § 52, stk. 2, nr. 1",
+     "raw": "havmiljøloven § 52, stk. 2, nr. 1",
      "retsakt_key": "havmiljøloven",
      "paragraf": "52",
      "key": "havmiljøloven § 52",
      "i_graf": true
     },
     {
-     "raw": "havmiljølovens § 49, stk. 3",
+     "raw": "havmiljøloven § 49, stk. 3",
      "retsakt_key": "havmiljøloven",
      "paragraf": "49",
      "key": "havmiljøloven § 49",
@@ -114,7 +115,7 @@
    "citat_for_langt": false,
    "bestemmelser": [
     {
-     "raw": "havmiljølovens § 52, stk. 1, nr. 1",
+     "raw": "havmiljøloven § 52, stk. 1, nr. 1",
      "retsakt_key": "havmiljøloven",
      "paragraf": "52",
      "key": "havmiljøloven § 52",

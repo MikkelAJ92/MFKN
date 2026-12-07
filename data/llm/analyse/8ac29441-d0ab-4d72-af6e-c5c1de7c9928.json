@@ -1,13 +1,13 @@
 {
  "id": "8ac29441-d0ab-4d72-af6e-c5c1de7c9928",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v1",
- "batch_id": "msgbatch_012QPZsmqzSoUHrNjKDMErtJ",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
  "usage": {
   "input_tokens": 2114,
-  "output_tokens": 2297,
+  "output_tokens": 2590,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 3522
+  "cache_read_input_tokens": 5276
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -32,76 +32,79 @@
  },
  "kilde_tegn": 3880,
  "fuld_tekst": false,
- "oprettet": "2026-12-07T12:01:16",
- "svar_tekst": "{\"resume\":\"Dansk Dambrugerforening klagede over Miljøstyrelsens afvisning af foreningens klage over Viborg Amts tilladelse til udledning af opspædet spildevand fra overløb ved et udligningsbassin til en søkanal. Miljøklagenævnet fandt sagen principiel og dermed omfattet af nævnets kompetence. Nævnet var enig i, at foreningen ikke som forening var klageberettiget, men fandt, at klagen til styrelsen efter sit indhold måtte anses som indgivet på vegne af ejeren af et dambrug. Styrelsens afgørelse blev ophævet og sagen hjemvist, så styrelsen kan tage stilling til dambrugsejerens klageberettigelse.\",\"projekttype\":\"udledning af spildevand fra overløb ved udligningsbassin\",\"klagertyper\":[\"forening\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan en klage over Miljøstyrelsens afvisning af en klage som klagemyndighed behandles af Miljøklagenævnet som en større eller principiel sag?\",\"svar\":\"Ja, nævnet fandt betingelserne for nævnsbehandling opfyldt.\",\"type\":\"formalitet\",\"bestemmelser\":[\"miljøbeskyttelseslovens § 103, stk. 1, nr. 2\",\"miljøbeskyttelseslovens § 103, stk. 2\"],\"praksisudsagn\":\"Miljøstyrelsens afgørelser som klagemyndighed kan kun påklages til Miljøklagenævnet, hvis der er tale om større eller principielle afgørelser, og nævnet afgør selv sin kompetence hertil.\",\"afgoerende_fakta\":[\"Styrelsen havde afvist en klage fra en brancheforening som ikke klageberettiget\"],\"citat\":\"Miljøklagenævnet skal indledningsvis bemærke, at nævnet finder, at betingelserne for en nævnsbehandling, jf. miljøbeskyttelseslovens § 103, stk. 1, nr. 2, er opfyldt.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er en brancheforening for dambrugere som forening klageberettiget over en tilladelse til udledning af spildevand?\",\"svar\":\"Nej, nævnet var enig med styrelsen i, at foreningen ikke som forening var klageberettiget.\",\"type\":\"formalitet\",\"bestemmelser\":[\"miljøbeskyttelseslovens § 98\",\"miljøbeskyttelseslovens § 99\"],\"praksisudsagn\":\"En brancheforening, der ikke selv har en individuel og væsentlig interesse i en udledningstilladelse, er ikke i egen ret klageberettiget efter miljøbeskyttelseslovens §§ 98 og 99.\",\"afgoerende_fakta\":[\"Foreningen havde ikke en individuel og væsentlig interesse, der direkte blev berørt af amtets afgørelse\"],\"citat\":\"Nævnet er enig med Miljøstyrelsen i, at Dansk Dambrugerforening ikke som forening kan anses for klageberettiget, jf. miljøbeskyttelseslovens §§ 98 og 99.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan en klage indgivet af en forening anses som indgivet på vegne af et medlem, selv om der ikke foreligger en udtrykkelig fuldmagt, når klagens indhold tilsiger det?\",\"svar\":\"Ja, klagen måtte efter sit indhold anses som en klage på vegne af dambrugets ejer, hvilket blev bekræftet af senere modtagne oplysninger; styrelsens afgørelse blev ophævet og sagen hjemvist.\",\"type\":\"formalitet\",\"bestemmelser\":[\"miljøbeskyttelseslovens § 98\"],\"praksisudsagn\":\"Om en forening har klaget på vegne af en person med klageinteresse, beror på en vurdering af klageskrivelsens indhold, og oplysninger fremkommet under klagesagen kan bekræfte en sådan repræsentation. Har klagemyndigheden fejlagtigt afvist klagen af denne grund, ophæves afgørelsen og sagen hjemvises.\",\"afgoerende_fakta\":[\"Foreningens klageskrivelse havde et indhold, der viste, at den var indgivet på vegne af dambrugets ejer\",\"Foreningen fremsendte under nævnssagen oplysninger, der bekræftede repræsentationen\"],\"citat\":\"Dansk Dambrugerforenings klageskrivelse af 15. marts 1999 til Miljøstyrelsen har imidlertid et sådant indhold, at skrivelsen efter nævnets opfattelse bør anses som en klage på vegne af Nørhå Dambrugs ejer. De oplysninger, nævnet har modtaget med foreningens skrivelse af 18. juni 1999, bekræfter denne opfattelse.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal klagenævnet selv tage stilling til en repræsenteret persons klageberettigelse, når den underliggende klagemyndighed ikke har vurderet spørgsmålet?\",\"svar\":\"Nej, da styrelsen hverken havde beskrevet de faktiske forhold eller vurderet ejerens interesse, overlod nævnet spørgsmålet til styrelsen i første instans.\",\"type\":\"proces\",\"bestemmelser\":[],\"praksisudsagn\":\"Har klagemyndigheden ikke beskrevet sagens faktiske omstændigheder eller vurderet den repræsenterede persons interesse i afgørelsen, tager nævnet ikke selv stilling til klageberettigelsen, men overlader det i første række til klagemyndigheden efter hjemvisning.\",\"afgoerende_fakta\":[\"Styrelsens afgørelse indeholdt ingen beskrivelse af de faktiske omstændigheder\",\"Ingen vurdering af dambrugsejerens interesse i udledningen\"],\"citat\":\"Nævnet har som følge heraf lagt til grund, at der ikke med styrelsens afgørelse er taget stilling til, om dambrugets ejer kan anses som klageberettiget i forhold til Viborg Amts afgørelse. Nævnet har derfor ikke foretaget nogen vurdering af dette spørgsmål, idet det i første række er op til styrelsen at tage stilling hertil.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-07T12:55:56",
+ "svar_tekst": "{\"resume\":\"Dansk Dambrugerforening klagede over Viborg Amts tilladelse til udledning af opspædet spildevand fra overløb ved et udligningsbassin til en søkanal. Miljøstyrelsen afviste klagen, fordi foreningen ikke var klageberettiget og ikke havde klaget som repræsentant for en personkreds med en individuel og væsentlig interesse. Miljøklagenævnet fandt sagen større eller principiel og var enig i, at foreningen ikke selv var klageberettiget. Nævnet fandt dog, at foreningens klage efter sit indhold måtte anses som indgivet på vegne af ejeren af et dambrug. Styrelsens afgørelse blev ophævet, og sagen blev hjemvist, så styrelsen kan tage stilling til dambrugsejerens klageberettigelse.\",\"udfald\":\"Ophævelse og hjemvisning\",\"projekttype\":\"udledning af opspædet spildevand fra overløb ved udligningsbassin\",\"klagertyper\":[\"forening\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan Miljøklagenævnet behandle en klage over Miljøstyrelsens afvisning af en forenings klage som ikke klageberettiget som en større eller principiel sag?\",\"svar\":\"Ja. Nævnet fandt betingelserne for nævnsbehandling opfyldt, men begrundede det ikke nærmere.\",\"type\":\"formalitet\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 103, stk. 1, nr. 2\",\"miljøbeskyttelsesloven § 103, stk. 2\"],\"praksisudsagn\":\"Miljøklagenævnet afgør selv, om en sag afgjort af Miljøstyrelsen som klagemyndighed er større eller principiel. I denne sag fandt nævnet uden nærmere begrundelse, at betingelserne var opfyldt.\",\"afgoerende_fakta\":[\"Miljøstyrelsen havde afvist foreningens klage som klagemyndighed med henvisning til manglende klageberettigelse\"],\"citat\":\"Miljøklagenævnet skal indledningsvis bemærke, at nævnet finder, at betingelserne for en nævnsbehandling, jf. miljøbeskyttelseslovens § 103, stk. 1, nr. 2, er opfyldt.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er en erhvervsforening (Dansk Dambrugerforening) selv klageberettiget over et amts tilladelse til udledning af opspædet spildevand fra et overløb?\",\"svar\":\"Nej. Nævnet var enig med Miljøstyrelsen i, at foreningen ikke som forening var klageberettiget, men begrundede det ikke nærmere.\",\"type\":\"formalitet\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 98\",\"miljøbeskyttelsesloven § 99\"],\"praksisudsagn\":\"Nævnet tiltrådte uden selvstændig begrundelse Miljøstyrelsens vurdering af, at foreningen ikke som forening var klageberettiget i den konkrete sag.\",\"afgoerende_fakta\":[\"Klagen var indgivet af en erhvervsforening for dambrugere\",\"Miljøstyrelsen havde vurderet, at foreningen ikke havde en individuel og væsentlig interesse, der blev direkte berørt af amtets afgørelse\"],\"citat\":\"Nævnet er enig med Miljøstyrelsen i, at Dansk Dambrugerforening ikke som forening kan anses for klageberettiget, jf. miljøbeskyttelseslovens §§ 98 og 99.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan en forenings klage anses som indgivet på vegne af et medlem, selv om der ikke er en udtrykkelig fuldmagt, når klageskrivelsens indhold viser, at den er indgivet på medlemmets vegne?\",\"svar\":\"Ja. Nævnet fandt, at foreningens klageskrivelse efter sit indhold måtte anses som en klage på vegne af dambrugets ejer. Det blev bekræftet af oplysninger, foreningen senere indsendte til nævnet.\",\"type\":\"formalitet\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 98\"],\"praksisudsagn\":\"Om en forenings klage er indgivet på vegne af en person med individuel og væsentlig interesse, afgøres ud fra klageskrivelsens indhold. Oplysninger, der kommer frem under nævnets behandling, kan indgå som bekræftelse heraf.\",\"afgoerende_fakta\":[\"Foreningens klageskrivelse til Miljøstyrelsen havde et indhold, der viste, at den var indgivet på vegne af dambrugets ejer\",\"Foreningen sendte under nævnets behandling oplysninger, der bekræftede repræsentationen\",\"Miljøstyrelsen havde afvist klagen, fordi foreningen efter styrelsens opfattelse ikke havde fornøden fuldmagt\"],\"citat\":\"Dansk Dambrugerforenings klageskrivelse af 15. marts 1999 til Miljøstyrelsen har imidlertid et sådant indhold, at skrivelsen efter nævnets opfattelse bør anses som en klage på vegne af Nørhå Dambrugs ejer. De oplysninger, nævnet har modtaget med foreningens skrivelse af 18. juni 1999, bekræfter denne opfattelse.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal klagenævnet selv tage stilling til en repræsenteret persons klageberettigelse, når den underordnede klagemyndighed ikke har vurderet den, eller skal sagen hjemvises?\",\"svar\":\"Sagen hjemvises. Styrelsens afgørelse indeholdt hverken en beskrivelse af de faktiske omstændigheder eller en vurdering af dambrugsejerens interesse, og det er i første række styrelsen, der skal tage stilling til spørgsmålet.\",\"type\":\"proces\",\"bestemmelser\":[],\"praksisudsagn\":\"Har den underordnede klagemyndighed ikke beskrevet sagens faktiske omstændigheder og ikke vurderet den repræsenterede persons interesse, foretager nævnet ikke selv vurderingen af klageberettigelsen. Nævnet ophæver og hjemviser, da det i første række er den underordnede myndigheds opgave.\",\"afgoerende_fakta\":[\"Styrelsens afgørelse indeholdt ingen beskrivelse af sagens faktiske omstændigheder\",\"Styrelsens afgørelse indeholdt ingen vurdering af dambrugsejerens interesse i udledningen\"],\"citat\":\"Det tilføjes, at Miljøstyrelsens afgørelse hverken indeholder nogen beskrivelse af sagens faktiske omstændigheder eller nogen nærmere vurdering af den interesse, som dambrugets ejer måtte have i forhold til udledningen fra udligningsbassinet. … Nævnet har derfor ikke foretaget nogen vurdering af dette spørgsmål, idet det i første række er op til styrelsen at tage stilling hertil.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Dansk Dambrugerforening klagede over Miljøstyrelsens afvisning af foreningens klage over Viborg Amts tilladelse til udledning af opspædet spildevand fra overløb ved et udligningsbassin til en søkanal. Miljøklagenævnet fandt sagen principiel og dermed omfattet af nævnets kompetence. Nævnet var enig i, at foreningen ikke som forening var klageberettiget, men fandt, at klagen til styrelsen efter sit indhold måtte anses som indgivet på vegne af ejeren af et dambrug. Styrelsens afgørelse blev ophævet og sagen hjemvist, så styrelsen kan tage stilling til dambrugsejerens klageberettigelse.",
-  "projekttype": "udledning af spildevand fra overløb ved udligningsbassin",
+  "resume": "Dansk Dambrugerforening klagede over Viborg Amts tilladelse til udledning af opspædet spildevand fra overløb ved et udligningsbassin til en søkanal. Miljøstyrelsen afviste klagen, fordi foreningen ikke var klageberettiget og ikke havde klaget som repræsentant for en personkreds med en individuel og væsentlig interesse. Miljøklagenævnet fandt sagen større eller principiel og var enig i, at foreningen ikke selv var klageberettiget. Nævnet fandt dog, at foreningens klage efter sit indhold måtte anses som indgivet på vegne af ejeren af et dambrug. Styrelsens afgørelse blev ophævet, og sagen blev hjemvist, så styrelsen kan tage stilling til dambrugsejerens klageberettigelse.",
+  "udfald": "Ophævelse og hjemvisning",
+  "projekttype": "udledning af opspædet spildevand fra overløb ved udligningsbassin",
   "klagertyper": [
    "forening"
   ],
   "retsspoergsmaal": [
    {
-    "spoergsmaal": "Kan en klage over Miljøstyrelsens afvisning af en klage som klagemyndighed behandles af Miljøklagenævnet som en større eller principiel sag?",
-    "svar": "Ja, nævnet fandt betingelserne for nævnsbehandling opfyldt.",
+    "spoergsmaal": "Kan Miljøklagenævnet behandle en klage over Miljøstyrelsens afvisning af en forenings klage som ikke klageberettiget som en større eller principiel sag?",
+    "svar": "Ja. Nævnet fandt betingelserne for nævnsbehandling opfyldt, men begrundede det ikke nærmere.",
     "type": "formalitet",
     "bestemmelser": [
-     "miljøbeskyttelseslovens § 103, stk. 1, nr. 2",
-     "miljøbeskyttelseslovens § 103, stk. 2"
+     "miljøbeskyttelsesloven § 103, stk. 1, nr. 2",
+     "miljøbeskyttelsesloven § 103, stk. 2"
     ],
-    "praksisudsagn": "Miljøstyrelsens afgørelser som klagemyndighed kan kun påklages til Miljøklagenævnet, hvis der er tale om større eller principielle afgørelser, og nævnet afgør selv sin kompetence hertil.",
+    "praksisudsagn": "Miljøklagenævnet afgør selv, om en sag afgjort af Miljøstyrelsen som klagemyndighed er større eller principiel. I denne sag fandt nævnet uden nærmere begrundelse, at betingelserne var opfyldt.",
     "afgoerende_fakta": [
-     "Styrelsen havde afvist en klage fra en brancheforening som ikke klageberettiget"
+     "Miljøstyrelsen havde afvist foreningens klage som klagemyndighed med henvisning til manglende klageberettigelse"
     ],
     "citat": "Miljøklagenævnet skal indledningsvis bemærke, at nævnet finder, at betingelserne for en nævnsbehandling, jf. miljøbeskyttelseslovens § 103, stk. 1, nr. 2, er opfyldt.",
     "vaegt": "supplerende",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Er en brancheforening for dambrugere som forening klageberettiget over en tilladelse til udledning af spildevand?",
-    "svar": "Nej, nævnet var enig med styrelsen i, at foreningen ikke som forening var klageberettiget.",
+    "spoergsmaal": "Er en erhvervsforening (Dansk Dambrugerforening) selv klageberettiget over et amts tilladelse til udledning af opspædet spildevand fra et overløb?",
+    "svar": "Nej. Nævnet var enig med Miljøstyrelsen i, at foreningen ikke som forening var klageberettiget, men begrundede det ikke nærmere.",
     "type": "formalitet",
     "bestemmelser": [
-     "miljøbeskyttelseslovens § 98",
-     "miljøbeskyttelseslovens § 99"
+     "miljøbeskyttelsesloven § 98",
+     "miljøbeskyttelsesloven § 99"
     ],
-    "praksisudsagn": "En brancheforening, der ikke selv har en individuel og væsentlig interesse i en udledningstilladelse, er ikke i egen ret klageberettiget efter miljøbeskyttelseslovens §§ 98 og 99.",
+    "praksisudsagn": "Nævnet tiltrådte uden selvstændig begrundelse Miljøstyrelsens vurdering af, at foreningen ikke som forening var klageberettiget i den konkrete sag.",
     "afgoerende_fakta": [
-     "Foreningen havde ikke en individuel og væsentlig interesse, der direkte blev berørt af amtets afgørelse"
+     "Klagen var indgivet af en erhvervsforening for dambrugere",
+     "Miljøstyrelsen havde vurderet, at foreningen ikke havde en individuel og væsentlig interesse, der blev direkte berørt af amtets afgørelse"
     ],
     "citat": "Nævnet er enig med Miljøstyrelsen i, at Dansk Dambrugerforening ikke som forening kan anses for klageberettiget, jf. miljøbeskyttelseslovens §§ 98 og 99.",
     "vaegt": "supplerende",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Kan en klage indgivet af en forening anses som indgivet på vegne af et medlem, selv om der ikke foreligger en udtrykkelig fuldmagt, når klagens indhold tilsiger det?",
-    "svar": "Ja, klagen måtte efter sit indhold anses som en klage på vegne af dambrugets ejer, hvilket blev bekræftet af senere modtagne oplysninger; styrelsens afgørelse blev ophævet og sagen hjemvist.",
+    "spoergsmaal": "Kan en forenings klage anses som indgivet på vegne af et medlem, selv om der ikke er en udtrykkelig fuldmagt, når klageskrivelsens indhold viser, at den er indgivet på medlemmets vegne?",
+    "svar": "Ja. Nævnet fandt, at foreningens klageskrivelse efter sit indhold måtte anses som en klage på vegne af dambrugets ejer. Det blev bekræftet af oplysninger, foreningen senere indsendte til nævnet.",
     "type": "formalitet",
     "bestemmelser": [
-     "miljøbeskyttelseslovens § 98"
+     "miljøbeskyttelsesloven § 98"
     ],
-    "praksisudsagn": "Om en forening har klaget på vegne af en person med klageinteresse, beror på en vurdering af klageskrivelsens indhold, og oplysninger fremkommet under klagesagen kan bekræfte en sådan repræsentation. Har klagemyndigheden fejlagtigt afvist klagen af denne grund, ophæves afgørelsen og sagen hjemvises.",
+    "praksisudsagn": "Om en forenings klage er indgivet på vegne af en person med individuel og væsentlig interesse, afgøres ud fra klageskrivelsens indhold. Oplysninger, der kommer frem under nævnets behandling, kan indgå som bekræftelse heraf.",
     "afgoerende_fakta": [
-     "Foreningens klageskrivelse havde et indhold, der viste, at den var indgivet på vegne af dambrugets ejer",
-     "Foreningen fremsendte under nævnssagen oplysninger, der bekræftede repræsentationen"
+     "Foreningens klageskrivelse til Miljøstyrelsen havde et indhold, der viste, at den var indgivet på vegne af dambrugets ejer",
+     "Foreningen sendte under nævnets behandling oplysninger, der bekræftede repræsentationen",
+     "Miljøstyrelsen havde afvist klagen, fordi foreningen efter styrelsens opfattelse ikke havde fornøden fuldmagt"
     ],
     "citat": "Dansk Dambrugerforenings klageskrivelse af 15. marts 1999 til Miljøstyrelsen har imidlertid et sådant indhold, at skrivelsen efter nævnets opfattelse bør anses som en klage på vegne af Nørhå Dambrugs ejer. De oplysninger, nævnet har modtaget med foreningens skrivelse af 18. juni 1999, bekræfter denne opfattelse.",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Skal klagenævnet selv tage stilling til en repræsenteret persons klageberettigelse, når den underliggende klagemyndighed ikke har vurderet spørgsmålet?",
-    "svar": "Nej, da styrelsen hverken havde beskrevet de faktiske forhold eller vurderet ejerens interesse, overlod nævnet spørgsmålet til styrelsen i første instans.",
+    "spoergsmaal": "Skal klagenævnet selv tage stilling til en repræsenteret persons klageberettigelse, når den underordnede klagemyndighed ikke har vurderet den, eller skal sagen hjemvises?",
+    "svar": "Sagen hjemvises. Styrelsens afgørelse indeholdt hverken en beskrivelse af de faktiske omstændigheder eller en vurdering af dambrugsejerens interesse, og det er i første række styrelsen, der skal tage stilling til spørgsmålet.",
     "type": "proces",
     "bestemmelser": [],
-    "praksisudsagn": "Har klagemyndigheden ikke beskrevet sagens faktiske omstændigheder eller vurderet den repræsenterede persons interesse i afgørelsen, tager nævnet ikke selv stilling til klageberettigelsen, men overlader det i første række til klagemyndigheden efter hjemvisning.",
+    "praksisudsagn": "Har den underordnede klagemyndighed ikke beskrevet sagens faktiske omstændigheder og ikke vurderet den repræsenterede persons interesse, foretager nævnet ikke selv vurderingen af klageberettigelsen. Nævnet ophæver og hjemviser, da det i første række er den underordnede myndigheds opgave.",
     "afgoerende_fakta": [
-     "Styrelsens afgørelse indeholdt ingen beskrivelse af de faktiske omstændigheder",
-     "Ingen vurdering af dambrugsejerens interesse i udledningen"
+     "Styrelsens afgørelse indeholdt ingen beskrivelse af sagens faktiske omstændigheder",
+     "Styrelsens afgørelse indeholdt ingen vurdering af dambrugsejerens interesse i udledningen"
     ],
-    "citat": "Nævnet har som følge heraf lagt til grund, at der ikke med styrelsens afgørelse er taget stilling til, om dambrugets ejer kan anses som klageberettiget i forhold til Viborg Amts afgørelse. Nævnet har derfor ikke foretaget nogen vurdering af dette spørgsmål, idet det i første række er op til styrelsen at tage stilling hertil.",
-    "vaegt": "supplerende",
+    "citat": "Det tilføjes, at Miljøstyrelsens afgørelse hverken indeholder nogen beskrivelse af sagens faktiske omstændigheder eller nogen nærmere vurdering af den interesse, som dambrugets ejer måtte have i forhold til udledningen fra udligningsbassinet. … Nævnet har derfor ikke foretaget nogen vurdering af dette spørgsmål, idet det i første række er op til styrelsen at tage stilling hertil.",
+    "vaegt": "central",
     "henviser_til": []
    }
   ],
@@ -118,7 +121,7 @@
    "citat_for_langt": false,
    "bestemmelser": [
     {
-     "raw": "miljøbeskyttelseslovens § 103, stk. 1, nr. 2",
+     "raw": "miljøbeskyttelsesloven § 103, stk. 1, nr. 2",
      "retsakt_key": "miljøbeskyttelsesloven",
      "paragraf": "103",
      "key": "miljøbeskyttelsesloven § 103",
@@ -137,14 +140,14 @@
    "citat_for_langt": false,
    "bestemmelser": [
     {
-     "raw": "miljøbeskyttelseslovens § 98",
+     "raw": "miljøbeskyttelsesloven § 98",
      "retsakt_key": "miljøbeskyttelsesloven",
      "paragraf": "98",
      "key": "miljøbeskyttelsesloven § 98",
      "i_graf": true
     },
     {
-     "raw": "miljøbeskyttelseslovens § 99",
+     "raw": "miljøbeskyttelsesloven § 99",
      "retsakt_key": "miljøbeskyttelsesloven",
      "paragraf": "99",
      "key": "miljøbeskyttelsesloven § 99",
@@ -163,7 +166,7 @@
    "citat_for_langt": false,
    "bestemmelser": [
     {
-     "raw": "miljøbeskyttelseslovens § 98",
+     "raw": "miljøbeskyttelsesloven § 98",
      "retsakt_key": "miljøbeskyttelsesloven",
      "paragraf": "98",
      "key": "miljøbeskyttelsesloven § 98",
@@ -177,7 +180,7 @@
   },
   {
    "citat_verificeret": true,
-   "citat_metode": "ordret",
+   "citat_metode": "med_udeladelser",
    "citat_aarsag": null,
    "citat_for_langt": false,
    "bestemmelser": [],

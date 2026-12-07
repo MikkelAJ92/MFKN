@@ -1,13 +1,13 @@
 {
  "id": "0ede811f-8817-46f9-8914-3aa3d47e5993",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v1",
- "batch_id": "msgbatch_012QPZsmqzSoUHrNjKDMErtJ",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
  "usage": {
   "input_tokens": 6174,
-  "output_tokens": 3320,
+  "output_tokens": 3986,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 3522
+  "cache_read_input_tokens": 5276
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -31,80 +31,69 @@
  },
  "kilde_tegn": 12233,
  "fuld_tekst": false,
- "oprettet": "2026-12-07T12:01:16",
- "svar_tekst": "{\"resume\":\"Miljøstyrelsen meddelte tilladelse efter havmiljøloven § 26 til klapning af oprensningsmateriale fra en erhvervshavn og sejlrende på en klapplads i et vandområde i ikke-god kemisk tilstand. Nævnet genoptog en tidligere afvist klage og behandlede den sammen med tre andre klager, men begrænsede prøvelsen til klapningens påvirkning af vandområdet. Da miljøkvalitetskravet for nonylphenoler i sediment var overskredet i vandområdet, og der ikke forelå målinger af nonylphenoler i klapmaterialet, kunne en forringelse af den kemiske tilstand ikke udelukkes. Afgørelsen blev ophævet og hjemvist. Nævnet gav desuden bemærkninger om dokumentation for, at materialet ikke kan nyttiggøres, og om vurdering af kvælstoffrigivelse i forhold til indsatsbehovet.\",\"projekttype\":\"klapning af havnesediment\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan der meddeles tilladelse til klapning i et vandområde i ikke-god kemisk tilstand, hvor miljøkvalitetskravet for et stof i sediment er overskredet, når der ikke foreligger målinger af stoffet i klapmaterialet?\",\"svar\":\"Nej. Det kunne ikke udelukkes, at klapningen ville forringe den kemiske tilstand. Afgørelsen led derfor af en væsentlig retlig mangel og blev ophævet og hjemvist.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"indsatsbekendtgørelsens § 8, stk. 1\",\"indsatsbekendtgørelsens § 8, stk. 3\",\"indsatsbekendtgørelsens § 8, stk. 5\",\"vandrammedirektivets artikel 4, stk. 1, litra a), nr. i)\",\"havmiljølovens § 26\"],\"praksisudsagn\":\"En klaptilladelse, der påvirker et overfladevandområde, hvor miljømålet for kemisk tilstand ikke er opfyldt, forudsætter, at det kan udelukkes, at klapningen forringer tilstanden. Er miljøkvalitetskravet for et stof i sediment overskredet, og er stoffet ikke målt i klapmaterialet, kan forringelse ikke udelukkes. Afgørelsen lider da af en væsentlig retlig mangel.\",\"afgoerende_fakta\":[\"Vandområdet var i ikke-god kemisk tilstand\",\"Miljøkvalitetskravet for nonylphenoler i sediment var overskredet ca. 1,3 gange\",\"Der forelå ingen målinger af nonylphenoler i klapmaterialet\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder på den baggrund, at det ikke på det foreliggende grundlag kan udelukkes, at klapningen af optagningsmaterialet vil føre til en forringelse af den kemiske tilstand i vandområde 224, Nordlige Lillebælt, som er i laveste tilstandsklasse (ikke-god).\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan en måling af et stof i en station et stykke fra havnen lægges til grund som udtryk for koncentrationen af stoffet i havnens sediment?\",\"svar\":\"Nej. En måling fra en station mere end 1.200 m fra havnen var ikke udtryk for den reelle koncentration i havnen.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"indsatsbekendtgørelsens § 8, stk. 3\"],\"praksisudsagn\":\"Målinger af et stof i et vandområde uden for havnen kan ikke uden videre lægges til grund som udtryk for koncentrationen i det materiale, der skal klappes. Vurderingen beror på målestationens beliggenhed i forhold til oprensningsområdet.\",\"afgoerende_fakta\":[\"Målingen var foretaget i en fjord mere end 1.200 m øst for havnen\"],\"citat\":\"Nævnet har vurderet, at målingen ikke er et udtryk for den reelle koncentration af nonylphenoler i havnen. Nævnet har herved lagt vægt på, at målingen er foretaget på en station beliggende i Vejle Fjord, mere end 1.200 m øst for havnen.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal myndigheden ved klaptilladelse inddrage opdaterede vandplandata og kumulative påvirkninger ved vurderingen af risikoen for forringelse?\",\"svar\":\"Ja. Ved den fornyede behandling skal Miljøstyrelsen vurdere de genbesøgte data for overskredne stoffer og foretage en kumulativ vurdering efter § 8, stk. 5.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"indsatsbekendtgørelsens § 8, stk. 5\"],\"praksisudsagn\":\"Myndigheden skal konkret vurdere betydningen af opdaterede data om overskridelser af miljøkvalitetskrav. Den skal også inddrage den samlede påvirkning fra øvrige kilder, så klapningen ikke kumulativt kan føre til yderligere forringelse. Beregningsmetoden skal sikre overholdelse af indsatsbekendtgørelsen og vandrammedirektivet.\",\"afgoerende_fakta\":[\"Genbesøgte data viste yderligere overskridelser, bl.a. DEHP i sediment i vandområde 224 og nikkel og TBT i vandområde 123\"],\"citat\":\"Styrelsen skal ligeledes foretage en konkret vurdering i forhold til indsatsbekendtgørelsens § 8, stk. 5, med henblik på at sikre, at der kumulativt ikke kan ske yderligere forringelse af den kemiske tilstand i vandområde 224.\",\"vaegt\":\"supplerende\",\"henviser_til\":[\"22/15753\"]},{\"spoergsmaal\":\"Hvilken dokumentation kræves for, at oprensningsmateriale ikke kan nyttiggøres, før der gives klaptilladelse?\",\"svar\":\"Ansøger skal dokumentere, at materialet ikke kan nyttiggøres, eller at det vil være uforholdsmæssigt dyrt. En generel vurdering uden nærmere redegørelse for sedimentets kvaliteter er ikke tilstrækkelig.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"klapbekendtgørelsens § 3, stk. 1\",\"havmiljølovens § 26\"],\"praksisudsagn\":\"Efter hierarkiet bypass, nyttiggørelse og klapning er det en forudsætning for klaptilladelse, at ansøgeren dokumenterer, at materialet ikke kan nyttiggøres, eller at dette vil være uforholdsmæssigt dyrt. Myndigheden skal sikre, at der foreligger nødvendig og tilstrækkelig dokumentation herfor.\",\"afgoerende_fakta\":[\"Styrelsen havde alene vurderet lav sandsynlighed for en aftager på grund af højt organisk indhold og lavt tørstofindhold\",\"Sagsmaterialet indeholdt ingen nærmere redegørelse for sedimentets kvaliteter\"],\"citat\":\"Miljø- og Fødevareklagenævnet bemærker i den forbindelse, at det er en forudsætning for at få tilladelse til klapning, at ansøgeren dokumenterer, at materialet ikke kan nyttiggøres, eller at dette vil være uforholdsmæssigt dyrt.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er det tilstrækkeligt at vurdere næringsstoffrigivelse fra klapning som en procentdel af den samlede landbelastning, når der er et indsatsbehov for kvælstof i vandområdet?\",\"svar\":\"Nej. Myndigheden skal konkret vurdere betydningen af kvælstoffrigivelsen for opfyldelsen af miljømålene og indsatsprogrammets foranstaltninger.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"indsatsbekendtgørelsens § 8, stk. 1\",\"indsatsbekendtgørelsens § 8, stk. 3\"],\"praksisudsagn\":\"Er der et indsatsbehov for kvælstof i det berørte vandområde, skal myndigheden redegøre for, hvilken betydning frigivelsen af kvælstof fra klapmaterialet har for vandområdeplanerne. Det skal sikres, at klapningen ikke hindrer opfyldelse af miljømålene.\",\"afgoerende_fakta\":[\"Klapningen frigiver op til 0,410 tons N/år\",\"Vandområdet har et fordelt indsatsbehov på 129,8 tons N/år\",\"Styrelsen havde kun sammenholdt frigivelsen med landbelastningen\"],\"citat\":\"Miljø- og Fødevareklagenævnet konstaterer, at Miljøstyrelsen ikke har redegjort for, hvilken betydning en frigivelse af 0,410 tons N/år vil have for vandområdeplanerne, hvor der er et indsatsbehov for kvælstof.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-07T12:55:56",
+ "svar_tekst": "{\"resume\":\"Miljøstyrelsen gav tilladelse efter havmiljøloven til klapning af oprensningsmateriale fra Vejle Erhvervshavn og -sejlrende på en klapplads i Nordlige Lillebælt (vandområde 224). Afgørelsen blev påklaget af fire klagere, og nævnet genoptog en tidligere afvist klage og behandlede den sammen med de øvrige. Nævnet begrænsede prøvelsen til klapningens påvirkning af vandområde 224. Nævnet fandt, at det ikke kunne udelukkes, at klapningen ville forringe den kemiske tilstand i vandområdet, der allerede er i ikke-god tilstand med overskridelse af miljøkvalitetskravet for nonylphenoler, fordi der ikke var målt nonylphenoler i klapmaterialet. Afgørelsen blev ophævet og hjemvist, og nævnet gav desuden anvisninger om nyttiggørelse, næringsstoffer, genbesøgte data og kumulation ved den fornyede behandling.\",\"udfald\":\"Ophævelse og hjemvisning\",\"projekttype\":\"klapning af havneoprensningsmateriale\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan der meddeles tilladelse til klapning i et vandområde i ikke-god kemisk tilstand, hvor miljøkvalitetskravet for et stof i sediment er overskredet, når der ikke foreligger målinger af stoffet i klapmaterialet?\",\"svar\":\"Nej. Når det ikke på det foreliggende grundlag kan udelukkes, at klapmaterialet indeholder stoffet og vil kunne forringe den kemiske tilstand, lider tilladelsen af en væsentlig retlig mangel. En måling fra en station i et andet vandområde over 1.200 m fra havnen var ikke udtryk for den reelle koncentration i havnen.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"vandrammedirektivet artikel 4, stk. 1, litra a), nr. i)\",\"indsatsbekendtgørelsens § 8, stk. 1\",\"indsatsbekendtgørelsens § 8, stk. 3\",\"havmiljøloven § 26\"],\"praksisudsagn\":\"Efter indsatsbekendtgørelsens § 8, stk. 3, kan der kun gives tilladelse til klapning, der påvirker et vandområde, hvor miljømålet ikke er opfyldt, hvis klapningen ikke vil kunne medføre en forringelse af tilstanden. Kan en forringelse ikke udelukkes på det foreliggende grundlag, fordi materialets indhold af et stof, hvis miljøkvalitetskrav er overskredet i vandområdet, ikke er undersøgt, er afgørelsen behæftet med en væsentlig retlig mangel.\",\"afgoerende_fakta\":[\"Vandområde 224 er i ikke-god kemisk tilstand\",\"Miljøkvalitetskravet for nonylphenoler i sediment (0,09425 mg/kg TS) er overskredet ca. 1,3 gange (målt 0,1235 mg/kg TS)\",\"Der forelå ingen målinger af nonylphenoler i klapmaterialet\",\"Den lave måling i vandområde 123 var foretaget i Vejle Fjord mere end 1.200 m øst for havnen\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder på den baggrund, at det ikke på det foreliggende grundlag kan udelukkes, at klapningen af optagningsmaterialet vil føre til en forringelse af den kemiske tilstand i vandområde 224, Nordlige Lillebælt, som er i laveste tilstandsklasse (ikke-god).\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal myndigheden ved vurdering af klapning efter indsatsbekendtgørelsen inddrage opdaterede (genbesøgte) vandplandata og den kumulative påvirkning fra andre kilder?\",\"svar\":\"Ja. Ved den fornyede behandling skal styrelsen konkret vurdere betydningen af de genbesøgte data, hvorefter yderligere miljøkvalitetskrav er overskredet, og foretage en kumulativ vurdering efter § 8, stk. 5, samt sikre at beregningsmetoden overholder indsatsbekendtgørelsen og vandrammedirektivet.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"indsatsbekendtgørelsens § 8, stk. 3\",\"indsatsbekendtgørelsens § 8, stk. 5\"],\"praksisudsagn\":\"Myndigheden skal ved vurderingen af en klapningstilladelse inddrage de seneste data om vandområdernes tilstand og vurdere, om klapningen kan føre til yderligere forringelse for de stoffer, hvis miljøkvalitetskrav er overskredet, herunder kumulativt med andre kilder efter indsatsbekendtgørelsens § 8, stk. 5.\",\"afgoerende_fakta\":[\"Genbesøgte data viste overskridelse af miljøkvalitetskrav for benz(a)pyren og TBT i biota samt nikkel og TBT i sediment i vandområde 123\",\"Genbesøgte data viste overskridelse af miljøkvalitetskravet for DEHP i sediment i vandområde 224\"],\"citat\":\"Ved den fornyede behandling af sagen skal Miljøstyrelsen derfor foretage en konkret vurdering af betydningen af de genbesøgte data for vandområderne med henblik på at sikre, at klapningen ikke kan føre til en yderligere forringelse i relation til indholdet af ovennævnte miljøfarlige forurenende stoffer i vandområde 123 og 224.\",\"vaegt\":\"supplerende\",\"henviser_til\":[\"22/15753\"]},{\"spoergsmaal\":\"Hvilke krav stilles til dokumentation for, at oprensningsmateriale ikke kan nyttiggøres, før der gives tilladelse til klapning?\",\"svar\":\"Det er en forudsætning for klaptilladelse, at ansøgeren dokumenterer, at materialet ikke kan nyttiggøres, eller at det vil være uforholdsmæssigt dyrt. En generel henvisning til højt organisk indhold, lavt tørstofindhold og kornkurve uden nærmere redegørelse for sedimentets kvaliteter var ikke tilstrækkelig.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"klapbekendtgørelsens § 3, stk. 1\",\"havmiljøloven § 26\"],\"praksisudsagn\":\"Administrationen af havmiljølovens § 26 skal følge hierarkiet bypass, nyttiggørelse og klapning, og det er en forudsætning for klaptilladelse, at ansøgeren dokumenterer, at materialet ikke kan nyttiggøres, eller at nyttiggørelse vil være uforholdsmæssigt dyrt.\",\"afgoerende_fakta\":[\"Styrelsen vurderede blot lav sandsynlighed for at finde en aftager pga. højt organisk indhold og lavt tørstofindhold\",\"Ca. 88 % af materialet var silt\",\"Sagsmaterialet indeholdt ingen nærmere redegørelse for sedimentets kvaliteter\"],\"citat\":\"Miljø- og Fødevareklagenævnet bemærker i den forbindelse, at det er en forudsætning for at få tilladelse til klapning, at ansøgeren dokumenterer, at materialet ikke kan nyttiggøres, eller at dette vil være uforholdsmæssigt dyrt.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er det tilstrækkeligt at vurdere frigivelse af kvælstof fra klapmateriale som en procentdel af landbelastningen, når vandområdet har et indsatsbehov for kvælstof?\",\"svar\":\"Nej. Myndigheden skal konkret vurdere betydningen af frigivelsen for vandområdeplanerne og indsatsbehovet med henblik på at sikre, at klapningen ikke hindrer opfyldelse af miljømålene.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"indsatsbekendtgørelsens § 8, stk. 1\",\"indsatsbekendtgørelsens § 8, stk. 3\"],\"praksisudsagn\":\"Hvor der er et indsatsbehov for kvælstof i vandområdet, skal myndigheden redegøre konkret for betydningen af klapningens kvælstoffrigivelse i forhold til vandområdeplanerne, så det sikres, at klapningen ikke hindrer opfyldelse af de fastlagte miljømål og indsatsprogrammets foranstaltninger.\",\"afgoerende_fakta\":[\"Klapningen ville frigive op til 0,410 tons N/år til vandområde 224\",\"Styrelsen sammenlignede alene med statusbelastningen fra land (0,027 %)\",\"Vandområde 224 har et fordelt indsatsbehov på 129,8 tons N/år, men intet indsatsbehov for fosfor\"],\"citat\":\"Miljø- og Fødevareklagenævnet konstaterer, at Miljøstyrelsen ikke har redegjort for, hvilken betydning en frigivelse af 0,410 tons N/år vil have for vandområdeplanerne, hvor der er et indsatsbehov for kvælstof.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Miljøstyrelsen meddelte tilladelse efter havmiljøloven § 26 til klapning af oprensningsmateriale fra en erhvervshavn og sejlrende på en klapplads i et vandområde i ikke-god kemisk tilstand. Nævnet genoptog en tidligere afvist klage og behandlede den sammen med tre andre klager, men begrænsede prøvelsen til klapningens påvirkning af vandområdet. Da miljøkvalitetskravet for nonylphenoler i sediment var overskredet i vandområdet, og der ikke forelå målinger af nonylphenoler i klapmaterialet, kunne en forringelse af den kemiske tilstand ikke udelukkes. Afgørelsen blev ophævet og hjemvist. Nævnet gav desuden bemærkninger om dokumentation for, at materialet ikke kan nyttiggøres, og om vurdering af kvælstoffrigivelse i forhold til indsatsbehovet.",
-  "projekttype": "klapning af havnesediment",
+  "resume": "Miljøstyrelsen gav tilladelse efter havmiljøloven til klapning af oprensningsmateriale fra Vejle Erhvervshavn og -sejlrende på en klapplads i Nordlige Lillebælt (vandområde 224). Afgørelsen blev påklaget af fire klagere, og nævnet genoptog en tidligere afvist klage og behandlede den sammen med de øvrige. Nævnet begrænsede prøvelsen til klapningens påvirkning af vandområde 224. Nævnet fandt, at det ikke kunne udelukkes, at klapningen ville forringe den kemiske tilstand i vandområdet, der allerede er i ikke-god tilstand med overskridelse af miljøkvalitetskravet for nonylphenoler, fordi der ikke var målt nonylphenoler i klapmaterialet. Afgørelsen blev ophævet og hjemvist, og nævnet gav desuden anvisninger om nyttiggørelse, næringsstoffer, genbesøgte data og kumulation ved den fornyede behandling.",
+  "udfald": "Ophævelse og hjemvisning",
+  "projekttype": "klapning af havneoprensningsmateriale",
   "klagertyper": [
    "ukendt"
   ],
   "retsspoergsmaal": [
    {
     "spoergsmaal": "Kan der meddeles tilladelse til klapning i et vandområde i ikke-god kemisk tilstand, hvor miljøkvalitetskravet for et stof i sediment er overskredet, når der ikke foreligger målinger af stoffet i klapmaterialet?",
-    "svar": "Nej. Det kunne ikke udelukkes, at klapningen ville forringe den kemiske tilstand. Afgørelsen led derfor af en væsentlig retlig mangel og blev ophævet og hjemvist.",
+    "svar": "Nej. Når det ikke på det foreliggende grundlag kan udelukkes, at klapmaterialet indeholder stoffet og vil kunne forringe den kemiske tilstand, lider tilladelsen af en væsentlig retlig mangel. En måling fra en station i et andet vandområde over 1.200 m fra havnen var ikke udtryk for den reelle koncentration i havnen.",
     "type": "materiel_fortolkning",
     "bestemmelser": [
+     "vandrammedirektivet artikel 4, stk. 1, litra a), nr. i)",
      "indsatsbekendtgørelsens § 8, stk. 1",
      "indsatsbekendtgørelsens § 8, stk. 3",
-     "indsatsbekendtgørelsens § 8, stk. 5",
-     "vandrammedirektivets artikel 4, stk. 1, litra a), nr. i)",
-     "havmiljølovens § 26"
+     "havmiljøloven § 26"
     ],
-    "praksisudsagn": "En klaptilladelse, der påvirker et overfladevandområde, hvor miljømålet for kemisk tilstand ikke er opfyldt, forudsætter, at det kan udelukkes, at klapningen forringer tilstanden. Er miljøkvalitetskravet for et stof i sediment overskredet, og er stoffet ikke målt i klapmaterialet, kan forringelse ikke udelukkes. Afgørelsen lider da af en væsentlig retlig mangel.",
+    "praksisudsagn": "Efter indsatsbekendtgørelsens § 8, stk. 3, kan der kun gives tilladelse til klapning, der påvirker et vandområde, hvor miljømålet ikke er opfyldt, hvis klapningen ikke vil kunne medføre en forringelse af tilstanden. Kan en forringelse ikke udelukkes på det foreliggende grundlag, fordi materialets indhold af et stof, hvis miljøkvalitetskrav er overskredet i vandområdet, ikke er undersøgt, er afgørelsen behæftet med en væsentlig retlig mangel.",
     "afgoerende_fakta": [
-     "Vandområdet var i ikke-god kemisk tilstand",
-     "Miljøkvalitetskravet for nonylphenoler i sediment var overskredet ca. 1,3 gange",
-     "Der forelå ingen målinger af nonylphenoler i klapmaterialet"
+     "Vandområde 224 er i ikke-god kemisk tilstand",
+     "Miljøkvalitetskravet for nonylphenoler i sediment (0,09425 mg/kg TS) er overskredet ca. 1,3 gange (målt 0,1235 mg/kg TS)",
+     "Der forelå ingen målinger af nonylphenoler i klapmaterialet",
+     "Den lave måling i vandområde 123 var foretaget i Vejle Fjord mere end 1.200 m øst for havnen"
     ],
     "citat": "Miljø- og Fødevareklagenævnet finder på den baggrund, at det ikke på det foreliggende grundlag kan udelukkes, at klapningen af optagningsmaterialet vil føre til en forringelse af den kemiske tilstand i vandområde 224, Nordlige Lillebælt, som er i laveste tilstandsklasse (ikke-god).",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Kan en måling af et stof i en station et stykke fra havnen lægges til grund som udtryk for koncentrationen af stoffet i havnens sediment?",
-    "svar": "Nej. En måling fra en station mere end 1.200 m fra havnen var ikke udtryk for den reelle koncentration i havnen.",
-    "type": "bevis_oplysning",
-    "bestemmelser": [
-     "indsatsbekendtgørelsens § 8, stk. 3"
-    ],
-    "praksisudsagn": "Målinger af et stof i et vandområde uden for havnen kan ikke uden videre lægges til grund som udtryk for koncentrationen i det materiale, der skal klappes. Vurderingen beror på målestationens beliggenhed i forhold til oprensningsområdet.",
-    "afgoerende_fakta": [
-     "Målingen var foretaget i en fjord mere end 1.200 m øst for havnen"
-    ],
-    "citat": "Nævnet har vurderet, at målingen ikke er et udtryk for den reelle koncentration af nonylphenoler i havnen. Nævnet har herved lagt vægt på, at målingen er foretaget på en station beliggende i Vejle Fjord, mere end 1.200 m øst for havnen.",
-    "vaegt": "central",
-    "henviser_til": []
-   },
-   {
-    "spoergsmaal": "Skal myndigheden ved klaptilladelse inddrage opdaterede vandplandata og kumulative påvirkninger ved vurderingen af risikoen for forringelse?",
-    "svar": "Ja. Ved den fornyede behandling skal Miljøstyrelsen vurdere de genbesøgte data for overskredne stoffer og foretage en kumulativ vurdering efter § 8, stk. 5.",
+    "spoergsmaal": "Skal myndigheden ved vurdering af klapning efter indsatsbekendtgørelsen inddrage opdaterede (genbesøgte) vandplandata og den kumulative påvirkning fra andre kilder?",
+    "svar": "Ja. Ved den fornyede behandling skal styrelsen konkret vurdere betydningen af de genbesøgte data, hvorefter yderligere miljøkvalitetskrav er overskredet, og foretage en kumulativ vurdering efter § 8, stk. 5, samt sikre at beregningsmetoden overholder indsatsbekendtgørelsen og vandrammedirektivet.",
     "type": "materiel_fortolkning",
     "bestemmelser": [
+     "indsatsbekendtgørelsens § 8, stk. 3",
      "indsatsbekendtgørelsens § 8, stk. 5"
     ],
-    "praksisudsagn": "Myndigheden skal konkret vurdere betydningen af opdaterede data om overskridelser af miljøkvalitetskrav. Den skal også inddrage den samlede påvirkning fra øvrige kilder, så klapningen ikke kumulativt kan føre til yderligere forringelse. Beregningsmetoden skal sikre overholdelse af indsatsbekendtgørelsen og vandrammedirektivet.",
+    "praksisudsagn": "Myndigheden skal ved vurderingen af en klapningstilladelse inddrage de seneste data om vandområdernes tilstand og vurdere, om klapningen kan føre til yderligere forringelse for de stoffer, hvis miljøkvalitetskrav er overskredet, herunder kumulativt med andre kilder efter indsatsbekendtgørelsens § 8, stk. 5.",
     "afgoerende_fakta": [
-     "Genbesøgte data viste yderligere overskridelser, bl.a. DEHP i sediment i vandområde 224 og nikkel og TBT i vandområde 123"
+     "Genbesøgte data viste overskridelse af miljøkvalitetskrav for benz(a)pyren og TBT i biota samt nikkel og TBT i sediment i vandområde 123",
+     "Genbesøgte data viste overskridelse af miljøkvalitetskravet for DEHP i sediment i vandområde 224"
     ],
-    "citat": "Styrelsen skal ligeledes foretage en konkret vurdering i forhold til indsatsbekendtgørelsens § 8, stk. 5, med henblik på at sikre, at der kumulativt ikke kan ske yderligere forringelse af den kemiske tilstand i vandområde 224.",
+    "citat": "Ved den fornyede behandling af sagen skal Miljøstyrelsen derfor foretage en konkret vurdering af betydningen af de genbesøgte data for vandområderne med henblik på at sikre, at klapningen ikke kan føre til en yderligere forringelse i relation til indholdet af ovennævnte miljøfarlige forurenende stoffer i vandområde 123 og 224.",
     "vaegt": "supplerende",
     "henviser_til": [
      "22/15753"
     ]
    },
    {
-    "spoergsmaal": "Hvilken dokumentation kræves for, at oprensningsmateriale ikke kan nyttiggøres, før der gives klaptilladelse?",
-    "svar": "Ansøger skal dokumentere, at materialet ikke kan nyttiggøres, eller at det vil være uforholdsmæssigt dyrt. En generel vurdering uden nærmere redegørelse for sedimentets kvaliteter er ikke tilstrækkelig.",
+    "spoergsmaal": "Hvilke krav stilles til dokumentation for, at oprensningsmateriale ikke kan nyttiggøres, før der gives tilladelse til klapning?",
+    "svar": "Det er en forudsætning for klaptilladelse, at ansøgeren dokumenterer, at materialet ikke kan nyttiggøres, eller at det vil være uforholdsmæssigt dyrt. En generel henvisning til højt organisk indhold, lavt tørstofindhold og kornkurve uden nærmere redegørelse for sedimentets kvaliteter var ikke tilstrækkelig.",
     "type": "bevis_oplysning",
     "bestemmelser": [
      "klapbekendtgørelsens § 3, stk. 1",
-     "havmiljølovens § 26"
+     "havmiljøloven § 26"
     ],
-    "praksisudsagn": "Efter hierarkiet bypass, nyttiggørelse og klapning er det en forudsætning for klaptilladelse, at ansøgeren dokumenterer, at materialet ikke kan nyttiggøres, eller at dette vil være uforholdsmæssigt dyrt. Myndigheden skal sikre, at der foreligger nødvendig og tilstrækkelig dokumentation herfor.",
+    "praksisudsagn": "Administrationen af havmiljølovens § 26 skal følge hierarkiet bypass, nyttiggørelse og klapning, og det er en forudsætning for klaptilladelse, at ansøgeren dokumenterer, at materialet ikke kan nyttiggøres, eller at nyttiggørelse vil være uforholdsmæssigt dyrt.",
     "afgoerende_fakta": [
-     "Styrelsen havde alene vurderet lav sandsynlighed for en aftager på grund af højt organisk indhold og lavt tørstofindhold",
+     "Styrelsen vurderede blot lav sandsynlighed for at finde en aftager pga. højt organisk indhold og lavt tørstofindhold",
+     "Ca. 88 % af materialet var silt",
      "Sagsmaterialet indeholdt ingen nærmere redegørelse for sedimentets kvaliteter"
     ],
     "citat": "Miljø- og Fødevareklagenævnet bemærker i den forbindelse, at det er en forudsætning for at få tilladelse til klapning, at ansøgeren dokumenterer, at materialet ikke kan nyttiggøres, eller at dette vil være uforholdsmæssigt dyrt.",
@@ -112,18 +101,18 @@
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Er det tilstrækkeligt at vurdere næringsstoffrigivelse fra klapning som en procentdel af den samlede landbelastning, når der er et indsatsbehov for kvælstof i vandområdet?",
-    "svar": "Nej. Myndigheden skal konkret vurdere betydningen af kvælstoffrigivelsen for opfyldelsen af miljømålene og indsatsprogrammets foranstaltninger.",
+    "spoergsmaal": "Er det tilstrækkeligt at vurdere frigivelse af kvælstof fra klapmateriale som en procentdel af landbelastningen, når vandområdet har et indsatsbehov for kvælstof?",
+    "svar": "Nej. Myndigheden skal konkret vurdere betydningen af frigivelsen for vandområdeplanerne og indsatsbehovet med henblik på at sikre, at klapningen ikke hindrer opfyldelse af miljømålene.",
     "type": "materiel_fortolkning",
     "bestemmelser": [
      "indsatsbekendtgørelsens § 8, stk. 1",
      "indsatsbekendtgørelsens § 8, stk. 3"
     ],
-    "praksisudsagn": "Er der et indsatsbehov for kvælstof i det berørte vandområde, skal myndigheden redegøre for, hvilken betydning frigivelsen af kvælstof fra klapmaterialet har for vandområdeplanerne. Det skal sikres, at klapningen ikke hindrer opfyldelse af miljømålene.",
+    "praksisudsagn": "Hvor der er et indsatsbehov for kvælstof i vandområdet, skal myndigheden redegøre konkret for betydningen af klapningens kvælstoffrigivelse i forhold til vandområdeplanerne, så det sikres, at klapningen ikke hindrer opfyldelse af de fastlagte miljømål og indsatsprogrammets foranstaltninger.",
     "afgoerende_fakta": [
-     "Klapningen frigiver op til 0,410 tons N/år",
-     "Vandområdet har et fordelt indsatsbehov på 129,8 tons N/år",
-     "Styrelsen havde kun sammenholdt frigivelsen med landbelastningen"
+     "Klapningen ville frigive op til 0,410 tons N/år til vandområde 224",
+     "Styrelsen sammenlignede alene med statusbelastningen fra land (0,027 %)",
+     "Vandområde 224 har et fordelt indsatsbehov på 129,8 tons N/år, men intet indsatsbehov for fosfor"
     ],
     "citat": "Miljø- og Fødevareklagenævnet konstaterer, at Miljøstyrelsen ikke har redegjort for, hvilken betydning en frigivelse af 0,410 tons N/år vil have for vandområdeplanerne, hvor der er et indsatsbehov for kvælstof.",
     "vaegt": "supplerende",
@@ -143,6 +132,13 @@
    "citat_for_langt": false,
    "bestemmelser": [
     {
+     "raw": "vandrammedirektivet artikel 4, stk. 1, litra a), nr. i)",
+     "retsakt_key": "vandrammedirektivet",
+     "paragraf": "art. 4",
+     "key": "vandrammedirektivet art. 4",
+     "i_graf": true
+    },
+    {
      "raw": "indsatsbekendtgørelsens § 8, stk. 1",
      "retsakt_key": "indsatsbekendtgørelsen",
      "paragraf": "8",
@@ -150,14 +146,7 @@
      "i_graf": true
     },
     {
-     "raw": "vandrammedirektivets artikel 4, stk. 1, litra a), nr. i)",
-     "retsakt_key": "vandrammedirektivet",
-     "paragraf": "art. 4",
-     "key": "vandrammedirektivet art. 4",
-     "i_graf": true
-    },
-    {
-     "raw": "havmiljølovens § 26",
+     "raw": "havmiljøloven § 26",
      "retsakt_key": "havmiljøloven",
      "paragraf": "26",
      "key": "havmiljøloven § 26",
@@ -177,25 +166,6 @@
    "bestemmelser": [
     {
      "raw": "indsatsbekendtgørelsens § 8, stk. 3",
-     "retsakt_key": "indsatsbekendtgørelsen",
-     "paragraf": "8",
-     "key": "indsatsbekendtgørelsen § 8",
-     "i_graf": true
-    }
-   ],
-   "henvisninger": {
-    "jnr": [],
-    "domme": []
-   }
-  },
-  {
-   "citat_verificeret": true,
-   "citat_metode": "ordret",
-   "citat_aarsag": null,
-   "citat_for_langt": false,
-   "bestemmelser": [
-    {
-     "raw": "indsatsbekendtgørelsens § 8, stk. 5",
      "retsakt_key": "indsatsbekendtgørelsen",
      "paragraf": "8",
      "key": "indsatsbekendtgørelsen § 8",
@@ -223,7 +193,7 @@
      "i_graf": true
     },
     {
-     "raw": "havmiljølovens § 26",
+     "raw": "havmiljøloven § 26",
      "retsakt_key": "havmiljøloven",
      "paragraf": "26",
      "key": "havmiljøloven § 26",

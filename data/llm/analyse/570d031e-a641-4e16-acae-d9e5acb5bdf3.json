@@ -1,13 +1,13 @@
 {
  "id": "570d031e-a641-4e16-acae-d9e5acb5bdf3",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v1",
- "batch_id": "msgbatch_012QPZsmqzSoUHrNjKDMErtJ",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
  "usage": {
   "input_tokens": 1012,
-  "output_tokens": 903,
+  "output_tokens": 842,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 3522
+  "cache_read_input_tokens": 5276
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -27,26 +27,27 @@
  },
  "kilde_tegn": 1565,
  "fuld_tekst": true,
- "oprettet": "2026-12-07T12:01:15",
- "svar_tekst": "{\"resume\":\"En lokal forening klagede over en kommunes afgørelse om at udarbejde en miljøvurdering i forbindelse med et lokalplanforslag for butikker. Under nævnets behandling viste det sig, at kommunen havde besluttet ikke at vedtage lokalplanen endeligt og i stedet havde vedtaget et forslag til en ny lokalplan med et andet område. Den nye plans miljøvurderingsafgørelse var ikke påklaget. Nævnet anså klagesagen for uaktuel og bortfaldet og tilbagebetalte klagegebyret.\",\"projekttype\":\"lokalplan for butikker\",\"klagertyper\":[\"forening\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Bortfalder en klagesag over en kommunes afgørelse om miljøvurdering af et lokalplanforslag, når kommunen efterfølgende beslutter ikke at vedtage lokalplanen endeligt?\",\"svar\":\"Ja. Sagen blev anset for uaktuel og bortfaldet, nævnet foretog sig ikke yderligere, og gebyret blev tilbagebetalt.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"Når kommunen beslutter ikke at vedtage den plan, som den påklagede miljøvurderingsafgørelse angår, er klagesagen uaktuel og anses for bortfaldet, og klagegebyret tilbagebetales.\",\"afgoerende_fakta\":[\"Kommunen havde besluttet ikke at vedtage den oprindelige lokalplan endeligt\",\"Kommunen havde i stedet vedtaget forslag til en ny lokalplan med et ændret område\",\"Kommunens afgørelse om ikke at miljøvurdere den nye plan var ikke påklaget inden for klagefristen\"],\"citat\":\"På baggrund af kommunens beslutning om ikke at vedtage lokalplan 08.1 endeligt, anses nærværende sag for uaktuel og dermed bortfaldet.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-07T12:55:55",
+ "svar_tekst": "{\"resume\":\"En lokal forening klagede over Halsnæs Kommunes afgørelse om at udarbejde en miljøvurdering i forbindelse med et forslag til lokalplan for butikker i Hundested. Under nævnets behandling viste det sig, at kommunen havde besluttet ikke at vedtage lokalplanen endeligt og i stedet havde vedtaget forslag til en ny lokalplan med et ændret område, ledsaget af en afgørelse om ikke at miljøvurdere, som ikke blev påklaget. Natur- og Miljøklagenævnet anså herefter klagesagen for uaktuel og bortfaldet, og det indbetalte gebyr blev tilbagebetalt.\",\"udfald\":\"Bortfald\",\"projekttype\":\"lokalplan for butikker\",\"klagertyper\":[\"forening\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Bortfalder en klagesag om en miljøvurderingsafgørelse vedrørende et lokalplanforslag, når kommunen har besluttet ikke at vedtage lokalplanen endeligt?\",\"svar\":\"Ja. Nævnet anså sagen for uaktuel og dermed bortfaldet, da kommunen havde besluttet ikke at vedtage lokalplanen endeligt; gebyret blev tilbagebetalt.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"Når kommunen beslutter ikke at vedtage den lokalplan endeligt, som den påklagede miljøvurderingsafgørelse vedrører, anser nævnet klagesagen for uaktuel og bortfaldet og foretager sig ikke yderligere.\",\"afgoerende_fakta\":[\"Kommunen havde besluttet ikke at vedtage den oprindelige lokalplan endeligt\",\"Kommunen havde vedtaget forslag til en ny lokalplan, hvor den omhandlede ejendom ikke længere var omfattet\",\"Kommunens afgørelse om ikke at miljøvurdere den nye lokalplan blev annonceret med klagevejledning og ikke påklaget\"],\"citat\":\"På baggrund af kommunens beslutning om ikke at vedtage lokalplan 08.1 endeligt, anses nærværende sag for uaktuel og dermed bortfaldet.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "En lokal forening klagede over en kommunes afgørelse om at udarbejde en miljøvurdering i forbindelse med et lokalplanforslag for butikker. Under nævnets behandling viste det sig, at kommunen havde besluttet ikke at vedtage lokalplanen endeligt og i stedet havde vedtaget et forslag til en ny lokalplan med et andet område. Den nye plans miljøvurderingsafgørelse var ikke påklaget. Nævnet anså klagesagen for uaktuel og bortfaldet og tilbagebetalte klagegebyret.",
+  "resume": "En lokal forening klagede over Halsnæs Kommunes afgørelse om at udarbejde en miljøvurdering i forbindelse med et forslag til lokalplan for butikker i Hundested. Under nævnets behandling viste det sig, at kommunen havde besluttet ikke at vedtage lokalplanen endeligt og i stedet havde vedtaget forslag til en ny lokalplan med et ændret område, ledsaget af en afgørelse om ikke at miljøvurdere, som ikke blev påklaget. Natur- og Miljøklagenævnet anså herefter klagesagen for uaktuel og bortfaldet, og det indbetalte gebyr blev tilbagebetalt.",
+  "udfald": "Bortfald",
   "projekttype": "lokalplan for butikker",
   "klagertyper": [
    "forening"
   ],
   "retsspoergsmaal": [
    {
-    "spoergsmaal": "Bortfalder en klagesag over en kommunes afgørelse om miljøvurdering af et lokalplanforslag, når kommunen efterfølgende beslutter ikke at vedtage lokalplanen endeligt?",
-    "svar": "Ja. Sagen blev anset for uaktuel og bortfaldet, nævnet foretog sig ikke yderligere, og gebyret blev tilbagebetalt.",
+    "spoergsmaal": "Bortfalder en klagesag om en miljøvurderingsafgørelse vedrørende et lokalplanforslag, når kommunen har besluttet ikke at vedtage lokalplanen endeligt?",
+    "svar": "Ja. Nævnet anså sagen for uaktuel og dermed bortfaldet, da kommunen havde besluttet ikke at vedtage lokalplanen endeligt; gebyret blev tilbagebetalt.",
     "type": "formalitet",
     "bestemmelser": [],
-    "praksisudsagn": "Når kommunen beslutter ikke at vedtage den plan, som den påklagede miljøvurderingsafgørelse angår, er klagesagen uaktuel og anses for bortfaldet, og klagegebyret tilbagebetales.",
+    "praksisudsagn": "Når kommunen beslutter ikke at vedtage den lokalplan endeligt, som den påklagede miljøvurderingsafgørelse vedrører, anser nævnet klagesagen for uaktuel og bortfaldet og foretager sig ikke yderligere.",
     "afgoerende_fakta": [
      "Kommunen havde besluttet ikke at vedtage den oprindelige lokalplan endeligt",
-     "Kommunen havde i stedet vedtaget forslag til en ny lokalplan med et ændret område",
-     "Kommunens afgørelse om ikke at miljøvurdere den nye plan var ikke påklaget inden for klagefristen"
+     "Kommunen havde vedtaget forslag til en ny lokalplan, hvor den omhandlede ejendom ikke længere var omfattet",
+     "Kommunens afgørelse om ikke at miljøvurdere den nye lokalplan blev annonceret med klagevejledning og ikke påklaget"
     ],
     "citat": "På baggrund af kommunens beslutning om ikke at vedtage lokalplan 08.1 endeligt, anses nærværende sag for uaktuel og dermed bortfaldet.",
     "vaegt": "central",

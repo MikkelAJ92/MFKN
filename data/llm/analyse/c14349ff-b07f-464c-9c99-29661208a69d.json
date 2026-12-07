@@ -1,13 +1,13 @@
 {
  "id": "c14349ff-b07f-464c-9c99-29661208a69d",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v1",
- "batch_id": "msgbatch_012QPZsmqzSoUHrNjKDMErtJ",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
  "usage": {
   "input_tokens": 2075,
-  "output_tokens": 979,
+  "output_tokens": 1604,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 3522
+  "cache_read_input_tokens": 5276
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -33,29 +33,42 @@
  },
  "kilde_tegn": 3895,
  "fuld_tekst": false,
- "oprettet": "2026-12-07T12:01:16",
- "svar_tekst": "{\"resume\":\"Nævnet havde ophævet og hjemvist Miljøstyrelsens tilladelse til klapning af uddybnings- og oprensningsmateriale fra Odense Havn, men efter anmodning fra Miljøstyrelsen genoptaget sagen og afvist at realitetsbehandle klagen. Den oprindelige klager, repræsenteret ved en landsdækkende borgergruppe, anmodede herefter om genoptagelse. Nævnet fandt, at de anførte forhold om klapningen og klappladsen var nye klagepunkter, som ikke var gjort gældende i den oprindelige klagesag. Nye klagepunkter kan ikke begrunde genoptagelse, og anmodningen blev afslået. Klagegebyret tilbagebetales ikke.\",\"projekttype\":\"klapning af havnesediment\",\"klagertyper\":[\"forening\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Har nævnet pligt til at genoptage en afsluttet klagesag, når klageren i genoptagelsesanmodningen fremfører klagepunkter, som ikke blev gjort gældende i den oprindelige klagesag?\",\"svar\":\"Nej. Forholdene om klapningen og klappladsen var nye klagepunkter, som ikke kan begrunde genoptagelse, og anmodningen blev afslået.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet har pligt til at genoptage ved nye væsentlige faktiske oplysninger med en vis sandsynlighed for et andet udfald, ved væsentlige sagsbehandlingsfejl eller ved væsentlige nye retlige forhold. Nye klagepunkter, som ikke er fremført i den oprindelige klagesag, og som nævnet ikke af egen drift havde pligt til at påse, giver ikke grundlag for genoptagelse, da det ville omgå klage- og søgsmålsfristerne.\",\"afgoerende_fakta\":[\"Klagers anmodning vedrørte forhold ved klapningen og klappladsen\",\"Disse forhold var ikke gjort gældende i den oprindelige klagesag\",\"Der var ikke påvist nye faktiske oplysninger, væsentlige fejl eller nye retlige forhold\"],\"citat\":\"Miljø- og Fødevareklagenævnet har imidlertid ikke pligt til at genoptage behandlingen af en sag alene af den grund, at en part kommer med nye klagepunkter, som ikke har været fremført i forbindelse med den oprindelige klagesag. Efter nævnets opfattelse vil det således føre til omgåelse af de lovbestemte klage- og søgsmålsfrister\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-07T12:55:56",
+ "svar_tekst": "{\"resume\":\"Nævnet havde i maj 2024 ophævet og hjemvist Miljøstyrelsens tilladelse fra 2019 til klapning af uddybnings- og oprensningsmateriale fra OST Nord i Odense Havn, men havde efter anmodning fra Miljøstyrelsen genoptaget sagen og i oktober 2024 afvist at realitetsbehandle klagen. Den oprindelige klager, repræsenteret ved en landsdækkende borgergruppe, anmodede herefter om genoptagelse. Nævnet fandt, at de anførte forhold om klapningen og klappladsen var nye klagepunkter, som ikke var gjort gældende i den oprindelige klagesag, og som ikke kan begrunde genoptagelse. Anmodningen blev afslået, og klagegebyret blev ikke tilbagebetalt.\",\"udfald\":\"Afslag på genoptagelse\",\"projekttype\":\"klapning af havnesediment (uddybnings- og oprensningsmateriale)\",\"klagertyper\":[\"forening\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan nye klagepunkter, som ikke blev gjort gældende i den oprindelige klagesag, begrunde genoptagelse af en klagesag, som nævnet har afgjort?\",\"svar\":\"Nej. Nævnet har ikke pligt til at genoptage alene fordi en part kommer med nye klagepunkter, og da klagers anførsler om klapningen og klappladsen var nye klagepunkter, blev genoptagelse afslået.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet har ikke pligt til at genoptage en sag alene fordi en part fremfører nye klagepunkter, som ikke har været gjort gældende i klagesagen, eller som nævnet ikke af egen drift havde pligt til at påse, da det ville føre til omgåelse af de lovbestemte klage- og søgsmålsfrister.\",\"afgoerende_fakta\":[\"Klagers anmodning om genoptagelse angik forhold vedrørende klapningen og forholdene ved klappladsen\",\"Disse forhold var ikke gjort gældende i den oprindelige klagesag\"],\"citat\":\"Miljø- og Fødevareklagenævnet har imidlertid ikke pligt til at genoptage behandlingen af en sag alene af den grund, at en part kommer med nye klagepunkter, som ikke har været fremført i forbindelse med den oprindelige klagesag. Efter nævnets opfattelse vil det således føre til omgåelse af de lovbestemte klage- og søgsmålsfrister\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvornår er Miljø- og Fødevareklagenævnet forpligtet til at genoptage behandlingen af en tidligere afgjort sag?\",\"svar\":\"Ved nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald, ved væsentlige fejl i den tidligere sagsbehandling, eller ved væsentlige nye retlige forhold, fx domstolsunderkendelse af fortolkning/praksis i en tilsvarende sag eller ændring af retsgrundlaget med tilbagevirkende kraft.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet har pligt til at genoptage, hvis der fremkommer nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald. Pligt kan også følge af væsentlige fejl i den tidligere sagsbehandling eller væsentlige nye retlige forhold, fx at domstolene i en tilsvarende sag har underkendt myndighedens fortolkning eller praksis, eller at retsgrundlaget er ændret væsentligt med tilbagevirkende kraft.\",\"afgoerende_fakta\":[\"Anmodningen indeholdt alene nye klagepunkter\"],\"citat\":\"Miljø- og Fødevareklagenævnet er forpligtet til at genoptage behandlingen af en sag, hvis der i forbindelse med en anmodning om genoptagelse fremkommer nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for, at sagen havde fået et andet udfald, hvis oplysningerne havde foreligget i forbindelse med den tidligere behandling af sagen.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Nævnet havde ophævet og hjemvist Miljøstyrelsens tilladelse til klapning af uddybnings- og oprensningsmateriale fra Odense Havn, men efter anmodning fra Miljøstyrelsen genoptaget sagen og afvist at realitetsbehandle klagen. Den oprindelige klager, repræsenteret ved en landsdækkende borgergruppe, anmodede herefter om genoptagelse. Nævnet fandt, at de anførte forhold om klapningen og klappladsen var nye klagepunkter, som ikke var gjort gældende i den oprindelige klagesag. Nye klagepunkter kan ikke begrunde genoptagelse, og anmodningen blev afslået. Klagegebyret tilbagebetales ikke.",
-  "projekttype": "klapning af havnesediment",
+  "resume": "Nævnet havde i maj 2024 ophævet og hjemvist Miljøstyrelsens tilladelse fra 2019 til klapning af uddybnings- og oprensningsmateriale fra OST Nord i Odense Havn, men havde efter anmodning fra Miljøstyrelsen genoptaget sagen og i oktober 2024 afvist at realitetsbehandle klagen. Den oprindelige klager, repræsenteret ved en landsdækkende borgergruppe, anmodede herefter om genoptagelse. Nævnet fandt, at de anførte forhold om klapningen og klappladsen var nye klagepunkter, som ikke var gjort gældende i den oprindelige klagesag, og som ikke kan begrunde genoptagelse. Anmodningen blev afslået, og klagegebyret blev ikke tilbagebetalt.",
+  "udfald": "Afslag på genoptagelse",
+  "projekttype": "klapning af havnesediment (uddybnings- og oprensningsmateriale)",
   "klagertyper": [
    "forening"
   ],
   "retsspoergsmaal": [
    {
-    "spoergsmaal": "Har nævnet pligt til at genoptage en afsluttet klagesag, når klageren i genoptagelsesanmodningen fremfører klagepunkter, som ikke blev gjort gældende i den oprindelige klagesag?",
-    "svar": "Nej. Forholdene om klapningen og klappladsen var nye klagepunkter, som ikke kan begrunde genoptagelse, og anmodningen blev afslået.",
+    "spoergsmaal": "Kan nye klagepunkter, som ikke blev gjort gældende i den oprindelige klagesag, begrunde genoptagelse af en klagesag, som nævnet har afgjort?",
+    "svar": "Nej. Nævnet har ikke pligt til at genoptage alene fordi en part kommer med nye klagepunkter, og da klagers anførsler om klapningen og klappladsen var nye klagepunkter, blev genoptagelse afslået.",
     "type": "formalitet",
     "bestemmelser": [],
-    "praksisudsagn": "Nævnet har pligt til at genoptage ved nye væsentlige faktiske oplysninger med en vis sandsynlighed for et andet udfald, ved væsentlige sagsbehandlingsfejl eller ved væsentlige nye retlige forhold. Nye klagepunkter, som ikke er fremført i den oprindelige klagesag, og som nævnet ikke af egen drift havde pligt til at påse, giver ikke grundlag for genoptagelse, da det ville omgå klage- og søgsmålsfristerne.",
+    "praksisudsagn": "Nævnet har ikke pligt til at genoptage en sag alene fordi en part fremfører nye klagepunkter, som ikke har været gjort gældende i klagesagen, eller som nævnet ikke af egen drift havde pligt til at påse, da det ville føre til omgåelse af de lovbestemte klage- og søgsmålsfrister.",
     "afgoerende_fakta": [
-     "Klagers anmodning vedrørte forhold ved klapningen og klappladsen",
-     "Disse forhold var ikke gjort gældende i den oprindelige klagesag",
-     "Der var ikke påvist nye faktiske oplysninger, væsentlige fejl eller nye retlige forhold"
+     "Klagers anmodning om genoptagelse angik forhold vedrørende klapningen og forholdene ved klappladsen",
+     "Disse forhold var ikke gjort gældende i den oprindelige klagesag"
     ],
     "citat": "Miljø- og Fødevareklagenævnet har imidlertid ikke pligt til at genoptage behandlingen af en sag alene af den grund, at en part kommer med nye klagepunkter, som ikke har været fremført i forbindelse med den oprindelige klagesag. Efter nævnets opfattelse vil det således føre til omgåelse af de lovbestemte klage- og søgsmålsfrister",
     "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvornår er Miljø- og Fødevareklagenævnet forpligtet til at genoptage behandlingen af en tidligere afgjort sag?",
+    "svar": "Ved nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald, ved væsentlige fejl i den tidligere sagsbehandling, eller ved væsentlige nye retlige forhold, fx domstolsunderkendelse af fortolkning/praksis i en tilsvarende sag eller ændring af retsgrundlaget med tilbagevirkende kraft.",
+    "type": "formalitet",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet har pligt til at genoptage, hvis der fremkommer nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald. Pligt kan også følge af væsentlige fejl i den tidligere sagsbehandling eller væsentlige nye retlige forhold, fx at domstolene i en tilsvarende sag har underkendt myndighedens fortolkning eller praksis, eller at retsgrundlaget er ændret væsentligt med tilbagevirkende kraft.",
+    "afgoerende_fakta": [
+     "Anmodningen indeholdt alene nye klagepunkter"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet er forpligtet til at genoptage behandlingen af en sag, hvis der i forbindelse med en anmodning om genoptagelse fremkommer nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for, at sagen havde fået et andet udfald, hvis oplysningerne havde foreligget i forbindelse med den tidligere behandling af sagen.",
+    "vaegt": "supplerende",
     "henviser_til": []
    }
   ],
@@ -65,6 +78,17 @@
   }
  },
  "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
   {
    "citat_verificeret": true,
    "citat_metode": "ordret",

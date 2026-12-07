@@ -1,13 +1,13 @@
 {
  "id": "5bd8eb97-00c8-44b4-b7ab-fdcb9872292c",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v1",
- "batch_id": "msgbatch_012QPZsmqzSoUHrNjKDMErtJ",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
  "usage": {
   "input_tokens": 4477,
-  "output_tokens": 3082,
+  "output_tokens": 3820,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 3522
+  "cache_read_input_tokens": 5276
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -32,31 +32,33 @@
  },
  "kilde_tegn": 8820,
  "fuld_tekst": false,
- "oprettet": "2026-12-07T12:01:16",
- "svar_tekst": "{\"resume\":\"Natur- og Miljøklagenævnet behandlede klager over Helsingør Kommunes screeningsafgørelse om, at der ikke skulle udarbejdes miljøvurdering af en lokalplan og et kommuneplantillæg for en skole i bymidten med mulighed for en multihal, samt over den endelige vedtagelse af planerne. Nævnet fandt screeningen mangelfuld, fordi hverken lokalplanen, redegørelsen eller screeningsskemaet beskrev multihallens aktiviteter, trafikale påvirkninger eller skolens omfang. Screeningsafgørelsen blev hjemvist, og den endelige vedtagelse af planerne blev ophævet som konsekvens, da miljøvurdering skal foreligge før endelig vedtagelse. Nævnet fandt desuden, at høringsmaterialet ikke var retvisende for lokalplanens afgrænsning, og at kommunens parkeringsnormer er en del af kommuneplanens rammedel, som lokalplanen skal overholde.\",\"projekttype\":\"lokalplan for skole og multihal i bymidte\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Er en screeningsafgørelse om, at en lokalplan ikke skal miljøvurderes, tilstrækkeligt oplyst, når hverken planen eller screeningsskemaet beskriver de planlagte aktiviteter, deres omfang og de forventede trafikale og øvrige påvirkninger?\",\"svar\":\"Nej. Screeningen var mangelfuld, da det ikke var muligt at vurdere, hvilke miljøpåvirkninger der lå til grund for den, og afgørelsen blev hjemvist.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"miljøvurderingsloven § 3, stk. 1, nr. 3\",\"miljøvurderingsloven § 4, stk. 2\",\"miljøvurderingsloven bilag 2\"],\"praksisudsagn\":\"En screening efter miljøvurderingsloven skal gøre det muligt at vurdere, hvilke miljøpåvirkninger der ligger til grund for den. Mangler oplysninger om aktiviteternes art og omfang, forventede trafikale og øvrige påvirkninger samt anlæggets omfang, er screeningen mangelfuld, særligt når planen muliggør en anden anvendelse end den gældende plan.\",\"afgoerende_fakta\":[\"Planen muliggjorde en multihal til brug for skolen og byen med fodaftryk på op til 80 % af grundarealet\",\"Hverken lokalplanen, redegørelsen eller screeningsskemaet beskrev multihallens aktiviteter eller deres omfang\",\"Trafikale og øvrige påvirkninger var ikke beskrevet\",\"Skolens omfang (elever, lærere, spor) var ikke oplyst\",\"Multihallen indebar en anden anvendelse end den gældende lokalplans byggemuligheder\"],\"citat\":\"Natur- og Miljøklagenævnet finder herefter, at kommunens miljøscreening er mangelfuld, da det ikke er muligt at vurdere hvilke miljøpåvirkninger, der ligger til grund for kommunens screening for miljøvurdering, og afgørelsen hjemvises derfor til fornyet behandling.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal den endelige vedtagelse af en plan ophæves, når screeningsafgørelsen om ikke-miljøvurdering hjemvises?\",\"svar\":\"Ja. Da miljøvurderingen skal udarbejdes inden endelig vedtagelse, blev vedtagelsen af lokalplanen og kommuneplantillægget ophævet.\",\"type\":\"proces\",\"bestemmelser\":[\"miljøvurderingsloven § 6\"],\"praksisudsagn\":\"Når en screeningsafgørelse om ikke-miljøvurdering hjemvises, ophæves den endelige vedtagelse af planen som konsekvens, fordi en eventuel miljøvurdering skal foreligge før endelig vedtagelse.\",\"afgoerende_fakta\":[\"Planerne var endeligt vedtaget og offentliggjort, før nævnet hjemviste screeningsafgørelsen\"],\"citat\":\"Da miljøvurderingen af et planforslag ifølge miljøvurderingslovens § 6 skal udarbejdes inden den endelige vedtagelse af planen, ophæver Natur- og Miljøklagenævnet som konsekvens af afgørelsen efter miljøvurderingsloven tillige kommunens afgørelse om endelig vedtagelse af lokalplan 1.139\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er det en mangel ved høringsproceduren, når høringsbrev og avisannonce ikke svarer til lokalplanens faktiske geografiske afgrænsning?\",\"svar\":\"Ja. Høringsmaterialet var ikke retvisende for lokalplanens afgrænsning, hvilket var en mangel ved høringsproceduren.\",\"type\":\"proces\",\"bestemmelser\":[],\"praksisudsagn\":\"Lokalplanens geografiske afgrænsning reguleres af planens bestemmelser og kortbilag, og høringsmateriale, der ikke er retvisende for denne afgrænsning, udgør en mangel ved kommunens høringsprocedure efter planloven.\",\"afgoerende_fakta\":[\"Lokalplanens § 2 og kortbilag angav matrikler og vejarealer, som ikke svarede til høringsbrevet og avisannoncen\"],\"citat\":\"Høringsmaterialet, som har været sendt ud, har således ikke været retvisende for lokalplanens afgrænsning.\\n\\nNatur- og Miljøklagenævnet finder, at dette er en mangel i forhold til kommunens høringsprocedure i henhold til planloven.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er parkeringsnormer, der er medtaget som generelle rammebestemmelser i kommuneplanens rammedel, bindende for lokalplanlægningen?\",\"svar\":\"Ja. Parkeringsnormerne var en del af rammedelen og skal overholdes; de er ikke blot et administrationsgrundlag.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"planloven § 13, stk. 1, nr. 1\"],\"praksisudsagn\":\"Parkeringsnormer, der efter kommuneplanens formulering indgår i rammedelens generelle rammebestemmelser, må anses for en del af rammedelen og er bindende for lokalplanlægningen; kommunen skal tage stilling til lokalplanens overensstemmelse hermed.\",\"afgoerende_fakta\":[\"Kommuneplanens rammedel indeholdt generelle rammebestemmelser om parkeringsnormer, vedtaget 19. januar 2009 og gældende indtil nye vedtages\",\"Kommunen havde anset normerne for alene et administrationsgrundlag\"],\"citat\":\"Natur- og Miljøklagenævnet finder, at disse parkeringsnormer må anses for at være en del af kommuneplanens rammedel, og derfor skal overholdes ved lokalplanlægningen, jf. planlovens § 13, stk. 1, nr. 1. Nævnet kan således ikke tiltræde kommunens vurdering af, at der alene er tale om et administrationsgrundlag, sådan som rammebestemmelsen er formuleret i kommuneplan 2013-2025.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kræver planloven, at en lokalplan indeholder retningslinjer for maksimal anvendelse og åbningstider for et anlæg, som planen muliggør?\",\"svar\":\"Nej. Planloven indeholder ikke et sådant krav.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"planloven § 15, stk. 1\"],\"praksisudsagn\":\"Planlovens § 15 regulerer udtømmende lokalplaners indhold, og der er ikke krav om, at en lokalplan fastsætter retningslinjer for maksimal anvendelse, åbningstider m.v. for et anlæg, planen giver mulighed for.\",\"afgoerende_fakta\":[\"Klagerne kritiserede manglende regulering af multihallens anvendelse og åbningstider\"],\"citat\":\"Planloven indeholder således ikke noget krav om, at en lokalplan skal indeholde retningslinjer for maksimal anvendelse, åbningstider m.v. i forhold til et anlæg, som lokalplanen giver mulighed for at etablere.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-07T12:55:56",
+ "svar_tekst": "{\"resume\":\"Natur- og Miljøklagenævnet behandlede klager over Helsingør Kommunes screeningsafgørelse om, at der ikke skulle udarbejdes miljøvurdering af forslag til lokalplan for en skole i bymidten med multihal og tilhørende kommuneplantillæg, samt over den endelige vedtagelse af planerne. Nævnet fandt screeningen mangelfuld, fordi hverken lokalplanen, redegørelsen eller screeningsskemaet oplyste om multihallens aktiviteter og omfang, trafikale og øvrige påvirkninger eller skolens størrelse. Screeningsafgørelsen blev derfor hjemvist. Da miljøvurderingen skal foreligge før den endelige vedtagelse, blev vedtagelsen af lokalplanen og kommuneplantillægget ophævet. Nævnet bemærkede desuden, at høringsmaterialet ikke var retvisende for lokalplanens afgrænsning, og at kommunens parkeringsnormer var en del af kommuneplanens rammedel og skal overholdes.\",\"udfald\":\"Hjemvisning; Ophævelse\",\"projekttype\":\"lokalplan og kommuneplantillæg for skole med multihal\",\"klagertyper\":[\"borger\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Er en screeningsafgørelse om, at en lokalplan ikke skal miljøvurderes, tilstrækkeligt oplyst, når hverken planen, redegørelsen eller screeningsskemaet beskriver de planlagte aktiviteter, deres omfang og de forventede trafikale og øvrige påvirkninger?\",\"svar\":\"Nej. Screeningen var mangelfuld, da det ikke var muligt at vurdere, hvilke miljøpåvirkninger der lå til grund for den, og afgørelsen blev hjemvist.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"dagældende lov om miljøvurdering af planer og programmer § 3, stk. 1, nr. 3\",\"dagældende lov om miljøvurdering af planer og programmer § 3, stk. 2\",\"dagældende lov om miljøvurdering af planer og programmer § 4, stk. 2\",\"dagældende lov om miljøvurdering af planer og programmer bilag 2\"],\"praksisudsagn\":\"En screening efter miljøvurderingsloven skal ske under hensyn til kriterierne i lovens bilag 2, og den er mangelfuld, hvis det ikke er muligt at vurdere, hvilke miljøpåvirkninger der ligger til grund for den. Det indgår i vurderingen, om planen muliggør en anden anvendelse end den gældende plan.\",\"afgoerende_fakta\":[\"Lokalplanen gav mulighed for en multihal til brug for skolen og byen med fodaftryk på op til 80 % af grundarealet\",\"Hverken lokalplan, redegørelse eller screeningsskema oplyste multihallens aktiviteter eller omfanget heraf\",\"Trafikale og øvrige påvirkninger fra multihallen var ikke beskrevet\",\"Skolens forventede størrelse (elever, lærere, spor) var ikke oplyst\",\"Multihallen indebar en anden anvendelse end den gældende lokalplans byggemuligheder\"],\"citat\":\"Natur- og Miljøklagenævnet finder herefter, at kommunens miljøscreening er mangelfuld, da det ikke er muligt at vurdere hvilke miljøpåvirkninger, der ligger til grund for kommunens screening for miljøvurdering, og afgørelsen hjemvises derfor til fornyet behandling.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal den endelige vedtagelse af en plan ophæves, når screeningsafgørelsen om ikke-miljøvurdering hjemvises?\",\"svar\":\"Ja. Da miljøvurderingen skal udarbejdes inden den endelige vedtagelse, ophæves vedtagelsen af lokalplanen og kommuneplantillægget som konsekvens af hjemvisningen.\",\"type\":\"proces\",\"bestemmelser\":[\"dagældende lov om miljøvurdering af planer og programmer § 6\"],\"praksisudsagn\":\"Da miljøvurderingen af et planforslag skal udarbejdes inden planens endelige vedtagelse, medfører hjemvisning af en screeningsafgørelse, at den endelige vedtagelse af planen ophæves.\",\"afgoerende_fakta\":[\"Kommunen havde offentliggjort den endelige vedtagelse af lokalplanen og kommuneplantillægget\",\"Screeningsafgørelsen blev hjemvist\"],\"citat\":\"Da miljøvurderingen af et planforslag ifølge miljøvurderingslovens § 6 skal udarbejdes inden den endelige vedtagelse af planen, ophæver Natur- og Miljøklagenævnet som konsekvens af afgørelsen efter miljøvurderingsloven tillige kommunens afgørelse om endelig vedtagelse af lokalplan 1.139\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er screeningen foretaget på et forkert grundlag, når der er uoverensstemmelse om planområdets afgrænsning, men screeningsskemaet beskriver de omtvistede dele?\",\"svar\":\"Nej. Nævnet fandt ikke grundlag for at antage, at screeningen ikke var foretaget på baggrund af den afgrænsning, lokalplanens bestemmelser fastlægger, da planerne for alléen var beskrevet i screeningsskemaet.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[],\"praksisudsagn\":\"En lokalplans geografiske afgrænsning reguleres af planens bestemmelser. Er de omtvistede arealer beskrevet i screeningsskemaet, er der ikke grundlag for at antage, at screeningen er foretaget på et andet grundlag end planens afgrænsning.\",\"afgoerende_fakta\":[\"Lokalplanens § 2 og kortbilag fastlagde de omfattede matrikler og vejarealer\",\"Planerne for alléen var beskrevet i screeningsskemaet\"],\"citat\":\"Natur- og Miljøklagenævnet har ikke fundet grundlag for at antage, at Helsingør Kommunens miljøscreening ikke skulle være foretaget på baggrund af den afgrænsning, som lokalplanens bestemmelser fastlægger herom. Nævnet har herved lagt vægt på, at planerne for alléen er beskrevet i screeningsskemaet.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er det en mangel ved høringsproceduren, at høringsbrev og annonce om et lokalplanforslag ikke svarer til lokalplanens faktiske afgrænsning?\",\"svar\":\"Ja. Høringsmaterialet var ikke retvisende for lokalplanens afgrænsning, hvilket er en mangel ved kommunens høringsprocedure efter planloven.\",\"type\":\"proces\",\"bestemmelser\":[],\"praksisudsagn\":\"Høringsmateriale om et lokalplanforslag skal være retvisende for lokalplanens geografiske afgrænsning, som denne fremgår af planens bestemmelser. Er det ikke tilfældet, er der tale om en mangel ved høringsproceduren efter planloven.\",\"afgoerende_fakta\":[\"Afgrænsningen i lokalplanens § 2 og kortbilag stemte ikke overens med høringsbrevet til klagerne og avisannoncen\"],\"citat\":\"Høringsmaterialet, som har været sendt ud, har således ikke været retvisende for lokalplanens afgrænsning. Natur- og Miljøklagenævnet finder, at dette er en mangel i forhold til kommunens høringsprocedure i henhold til planloven.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er parkeringsnormer, der er optaget som generelle rammebestemmelser i kommuneplanens rammedel, bindende for lokalplanlægningen?\",\"svar\":\"Ja. Parkeringsnormerne er en del af kommuneplanens rammedel og skal overholdes ved lokalplanlægningen; de er ikke blot et administrationsgrundlag.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"planloven § 13, stk. 1, nr. 1\"],\"praksisudsagn\":\"Kommuneplanens rammedel er bindende for lokalplanlægningen. Parkeringsnormer, der i kommuneplanens rammedel er formuleret som generelle rammebestemmelser, er en del af rammedelen og skal overholdes ved lokalplanlægningen.\",\"afgoerende_fakta\":[\"Kommuneplanens rammedel indeholdt generelle rammebestemmelser om parkeringsnormer vedtaget den 19. januar 2009, gældende indtil nye normer vedtages\",\"Kommunen anså normerne for alene at være et administrationsgrundlag\"],\"citat\":\"Natur- og Miljøklagenævnet finder, at disse parkeringsnormer må anses for at være en del af kommuneplanens rammedel, og derfor skal overholdes ved lokalplanlægningen, jf. planlovens § 13, stk. 1, nr. 1. Nævnet kan således ikke tiltræde kommunens vurdering af, at der alene er tale om et administrationsgrundlag\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal en lokalplan indeholde bestemmelser om maksimal anvendelse, åbningstider m.v. for et anlæg, som planen giver mulighed for?\",\"svar\":\"Nej. Planloven indeholder ikke et sådant krav; lokalplanen skal efter § 15, stk. 1, 1. pkt., indeholde oplysninger om planens formål og retsvirkninger.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"planloven § 15, stk. 1\"],\"praksisudsagn\":\"Planlovens § 15 regulerer udtømmende, hvad en lokalplan skal og kan indeholde, og loven kræver ikke, at en lokalplan fastsætter retningslinjer for maksimal anvendelse eller åbningstider for et anlæg, som planen muliggør.\",\"afgoerende_fakta\":[\"Lokalplanen muliggjorde en multihal uden bestemmelser om anvendelsesomfang og åbningstider\"],\"citat\":\"Planloven indeholder således ikke noget krav om, at en lokalplan skal indeholde retningslinjer for maksimal anvendelse, åbningstider m.v. i forhold til et anlæg, som lokalplanen giver mulighed for at etablere.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Natur- og Miljøklagenævnet behandlede klager over Helsingør Kommunes screeningsafgørelse om, at der ikke skulle udarbejdes miljøvurdering af en lokalplan og et kommuneplantillæg for en skole i bymidten med mulighed for en multihal, samt over den endelige vedtagelse af planerne. Nævnet fandt screeningen mangelfuld, fordi hverken lokalplanen, redegørelsen eller screeningsskemaet beskrev multihallens aktiviteter, trafikale påvirkninger eller skolens omfang. Screeningsafgørelsen blev hjemvist, og den endelige vedtagelse af planerne blev ophævet som konsekvens, da miljøvurdering skal foreligge før endelig vedtagelse. Nævnet fandt desuden, at høringsmaterialet ikke var retvisende for lokalplanens afgrænsning, og at kommunens parkeringsnormer er en del af kommuneplanens rammedel, som lokalplanen skal overholde.",
-  "projekttype": "lokalplan for skole og multihal i bymidte",
+  "resume": "Natur- og Miljøklagenævnet behandlede klager over Helsingør Kommunes screeningsafgørelse om, at der ikke skulle udarbejdes miljøvurdering af forslag til lokalplan for en skole i bymidten med multihal og tilhørende kommuneplantillæg, samt over den endelige vedtagelse af planerne. Nævnet fandt screeningen mangelfuld, fordi hverken lokalplanen, redegørelsen eller screeningsskemaet oplyste om multihallens aktiviteter og omfang, trafikale og øvrige påvirkninger eller skolens størrelse. Screeningsafgørelsen blev derfor hjemvist. Da miljøvurderingen skal foreligge før den endelige vedtagelse, blev vedtagelsen af lokalplanen og kommuneplantillægget ophævet. Nævnet bemærkede desuden, at høringsmaterialet ikke var retvisende for lokalplanens afgrænsning, og at kommunens parkeringsnormer var en del af kommuneplanens rammedel og skal overholdes.",
+  "udfald": "Hjemvisning; Ophævelse",
+  "projekttype": "lokalplan og kommuneplantillæg for skole med multihal",
   "klagertyper": [
-   "ukendt"
+   "borger"
   ],
   "retsspoergsmaal": [
    {
-    "spoergsmaal": "Er en screeningsafgørelse om, at en lokalplan ikke skal miljøvurderes, tilstrækkeligt oplyst, når hverken planen eller screeningsskemaet beskriver de planlagte aktiviteter, deres omfang og de forventede trafikale og øvrige påvirkninger?",
+    "spoergsmaal": "Er en screeningsafgørelse om, at en lokalplan ikke skal miljøvurderes, tilstrækkeligt oplyst, når hverken planen, redegørelsen eller screeningsskemaet beskriver de planlagte aktiviteter, deres omfang og de forventede trafikale og øvrige påvirkninger?",
     "svar": "Nej. Screeningen var mangelfuld, da det ikke var muligt at vurdere, hvilke miljøpåvirkninger der lå til grund for den, og afgørelsen blev hjemvist.",
     "type": "bevis_oplysning",
     "bestemmelser": [
-     "miljøvurderingsloven § 3, stk. 1, nr. 3",
-     "miljøvurderingsloven § 4, stk. 2",
-     "miljøvurderingsloven bilag 2"
+     "dagældende lov om miljøvurdering af planer og programmer § 3, stk. 1, nr. 3",
+     "dagældende lov om miljøvurdering af planer og programmer § 3, stk. 2",
+     "dagældende lov om miljøvurdering af planer og programmer § 4, stk. 2",
+     "dagældende lov om miljøvurdering af planer og programmer bilag 2"
     ],
-    "praksisudsagn": "En screening efter miljøvurderingsloven skal gøre det muligt at vurdere, hvilke miljøpåvirkninger der ligger til grund for den. Mangler oplysninger om aktiviteternes art og omfang, forventede trafikale og øvrige påvirkninger samt anlæggets omfang, er screeningen mangelfuld, særligt når planen muliggør en anden anvendelse end den gældende plan.",
+    "praksisudsagn": "En screening efter miljøvurderingsloven skal ske under hensyn til kriterierne i lovens bilag 2, og den er mangelfuld, hvis det ikke er muligt at vurdere, hvilke miljøpåvirkninger der ligger til grund for den. Det indgår i vurderingen, om planen muliggør en anden anvendelse end den gældende plan.",
     "afgoerende_fakta": [
-     "Planen muliggjorde en multihal til brug for skolen og byen med fodaftryk på op til 80 % af grundarealet",
-     "Hverken lokalplanen, redegørelsen eller screeningsskemaet beskrev multihallens aktiviteter eller deres omfang",
-     "Trafikale og øvrige påvirkninger var ikke beskrevet",
-     "Skolens omfang (elever, lærere, spor) var ikke oplyst",
+     "Lokalplanen gav mulighed for en multihal til brug for skolen og byen med fodaftryk på op til 80 % af grundarealet",
+     "Hverken lokalplan, redegørelse eller screeningsskema oplyste multihallens aktiviteter eller omfanget heraf",
+     "Trafikale og øvrige påvirkninger fra multihallen var ikke beskrevet",
+     "Skolens forventede størrelse (elever, lærere, spor) var ikke oplyst",
      "Multihallen indebar en anden anvendelse end den gældende lokalplans byggemuligheder"
     ],
     "citat": "Natur- og Miljøklagenævnet finder herefter, at kommunens miljøscreening er mangelfuld, da det ikke er muligt at vurdere hvilke miljøpåvirkninger, der ligger til grund for kommunens screening for miljøvurdering, og afgørelsen hjemvises derfor til fornyet behandling.",
@@ -65,58 +67,73 @@
    },
    {
     "spoergsmaal": "Skal den endelige vedtagelse af en plan ophæves, når screeningsafgørelsen om ikke-miljøvurdering hjemvises?",
-    "svar": "Ja. Da miljøvurderingen skal udarbejdes inden endelig vedtagelse, blev vedtagelsen af lokalplanen og kommuneplantillægget ophævet.",
+    "svar": "Ja. Da miljøvurderingen skal udarbejdes inden den endelige vedtagelse, ophæves vedtagelsen af lokalplanen og kommuneplantillægget som konsekvens af hjemvisningen.",
     "type": "proces",
     "bestemmelser": [
-     "miljøvurderingsloven § 6"
+     "dagældende lov om miljøvurdering af planer og programmer § 6"
     ],
-    "praksisudsagn": "Når en screeningsafgørelse om ikke-miljøvurdering hjemvises, ophæves den endelige vedtagelse af planen som konsekvens, fordi en eventuel miljøvurdering skal foreligge før endelig vedtagelse.",
+    "praksisudsagn": "Da miljøvurderingen af et planforslag skal udarbejdes inden planens endelige vedtagelse, medfører hjemvisning af en screeningsafgørelse, at den endelige vedtagelse af planen ophæves.",
     "afgoerende_fakta": [
-     "Planerne var endeligt vedtaget og offentliggjort, før nævnet hjemviste screeningsafgørelsen"
+     "Kommunen havde offentliggjort den endelige vedtagelse af lokalplanen og kommuneplantillægget",
+     "Screeningsafgørelsen blev hjemvist"
     ],
     "citat": "Da miljøvurderingen af et planforslag ifølge miljøvurderingslovens § 6 skal udarbejdes inden den endelige vedtagelse af planen, ophæver Natur- og Miljøklagenævnet som konsekvens af afgørelsen efter miljøvurderingsloven tillige kommunens afgørelse om endelig vedtagelse af lokalplan 1.139",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Er det en mangel ved høringsproceduren, når høringsbrev og avisannonce ikke svarer til lokalplanens faktiske geografiske afgrænsning?",
-    "svar": "Ja. Høringsmaterialet var ikke retvisende for lokalplanens afgrænsning, hvilket var en mangel ved høringsproceduren.",
-    "type": "proces",
+    "spoergsmaal": "Er screeningen foretaget på et forkert grundlag, når der er uoverensstemmelse om planområdets afgrænsning, men screeningsskemaet beskriver de omtvistede dele?",
+    "svar": "Nej. Nævnet fandt ikke grundlag for at antage, at screeningen ikke var foretaget på baggrund af den afgrænsning, lokalplanens bestemmelser fastlægger, da planerne for alléen var beskrevet i screeningsskemaet.",
+    "type": "bevis_oplysning",
     "bestemmelser": [],
-    "praksisudsagn": "Lokalplanens geografiske afgrænsning reguleres af planens bestemmelser og kortbilag, og høringsmateriale, der ikke er retvisende for denne afgrænsning, udgør en mangel ved kommunens høringsprocedure efter planloven.",
+    "praksisudsagn": "En lokalplans geografiske afgrænsning reguleres af planens bestemmelser. Er de omtvistede arealer beskrevet i screeningsskemaet, er der ikke grundlag for at antage, at screeningen er foretaget på et andet grundlag end planens afgrænsning.",
     "afgoerende_fakta": [
-     "Lokalplanens § 2 og kortbilag angav matrikler og vejarealer, som ikke svarede til høringsbrevet og avisannoncen"
+     "Lokalplanens § 2 og kortbilag fastlagde de omfattede matrikler og vejarealer",
+     "Planerne for alléen var beskrevet i screeningsskemaet"
     ],
-    "citat": "Høringsmaterialet, som har været sendt ud, har således ikke været retvisende for lokalplanens afgrænsning.\n\nNatur- og Miljøklagenævnet finder, at dette er en mangel i forhold til kommunens høringsprocedure i henhold til planloven.",
+    "citat": "Natur- og Miljøklagenævnet har ikke fundet grundlag for at antage, at Helsingør Kommunens miljøscreening ikke skulle være foretaget på baggrund af den afgrænsning, som lokalplanens bestemmelser fastlægger herom. Nævnet har herved lagt vægt på, at planerne for alléen er beskrevet i screeningsskemaet.",
     "vaegt": "supplerende",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Er parkeringsnormer, der er medtaget som generelle rammebestemmelser i kommuneplanens rammedel, bindende for lokalplanlægningen?",
-    "svar": "Ja. Parkeringsnormerne var en del af rammedelen og skal overholdes; de er ikke blot et administrationsgrundlag.",
+    "spoergsmaal": "Er det en mangel ved høringsproceduren, at høringsbrev og annonce om et lokalplanforslag ikke svarer til lokalplanens faktiske afgrænsning?",
+    "svar": "Ja. Høringsmaterialet var ikke retvisende for lokalplanens afgrænsning, hvilket er en mangel ved kommunens høringsprocedure efter planloven.",
+    "type": "proces",
+    "bestemmelser": [],
+    "praksisudsagn": "Høringsmateriale om et lokalplanforslag skal være retvisende for lokalplanens geografiske afgrænsning, som denne fremgår af planens bestemmelser. Er det ikke tilfældet, er der tale om en mangel ved høringsproceduren efter planloven.",
+    "afgoerende_fakta": [
+     "Afgrænsningen i lokalplanens § 2 og kortbilag stemte ikke overens med høringsbrevet til klagerne og avisannoncen"
+    ],
+    "citat": "Høringsmaterialet, som har været sendt ud, har således ikke været retvisende for lokalplanens afgrænsning. Natur- og Miljøklagenævnet finder, at dette er en mangel i forhold til kommunens høringsprocedure i henhold til planloven.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er parkeringsnormer, der er optaget som generelle rammebestemmelser i kommuneplanens rammedel, bindende for lokalplanlægningen?",
+    "svar": "Ja. Parkeringsnormerne er en del af kommuneplanens rammedel og skal overholdes ved lokalplanlægningen; de er ikke blot et administrationsgrundlag.",
     "type": "materiel_fortolkning",
     "bestemmelser": [
      "planloven § 13, stk. 1, nr. 1"
     ],
-    "praksisudsagn": "Parkeringsnormer, der efter kommuneplanens formulering indgår i rammedelens generelle rammebestemmelser, må anses for en del af rammedelen og er bindende for lokalplanlægningen; kommunen skal tage stilling til lokalplanens overensstemmelse hermed.",
+    "praksisudsagn": "Kommuneplanens rammedel er bindende for lokalplanlægningen. Parkeringsnormer, der i kommuneplanens rammedel er formuleret som generelle rammebestemmelser, er en del af rammedelen og skal overholdes ved lokalplanlægningen.",
     "afgoerende_fakta": [
-     "Kommuneplanens rammedel indeholdt generelle rammebestemmelser om parkeringsnormer, vedtaget 19. januar 2009 og gældende indtil nye vedtages",
-     "Kommunen havde anset normerne for alene et administrationsgrundlag"
+     "Kommuneplanens rammedel indeholdt generelle rammebestemmelser om parkeringsnormer vedtaget den 19. januar 2009, gældende indtil nye normer vedtages",
+     "Kommunen anså normerne for alene at være et administrationsgrundlag"
     ],
-    "citat": "Natur- og Miljøklagenævnet finder, at disse parkeringsnormer må anses for at være en del af kommuneplanens rammedel, og derfor skal overholdes ved lokalplanlægningen, jf. planlovens § 13, stk. 1, nr. 1. Nævnet kan således ikke tiltræde kommunens vurdering af, at der alene er tale om et administrationsgrundlag, sådan som rammebestemmelsen er formuleret i kommuneplan 2013-2025.",
+    "citat": "Natur- og Miljøklagenævnet finder, at disse parkeringsnormer må anses for at være en del af kommuneplanens rammedel, og derfor skal overholdes ved lokalplanlægningen, jf. planlovens § 13, stk. 1, nr. 1. Nævnet kan således ikke tiltræde kommunens vurdering af, at der alene er tale om et administrationsgrundlag",
     "vaegt": "supplerende",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Kræver planloven, at en lokalplan indeholder retningslinjer for maksimal anvendelse og åbningstider for et anlæg, som planen muliggør?",
-    "svar": "Nej. Planloven indeholder ikke et sådant krav.",
+    "spoergsmaal": "Skal en lokalplan indeholde bestemmelser om maksimal anvendelse, åbningstider m.v. for et anlæg, som planen giver mulighed for?",
+    "svar": "Nej. Planloven indeholder ikke et sådant krav; lokalplanen skal efter § 15, stk. 1, 1. pkt., indeholde oplysninger om planens formål og retsvirkninger.",
     "type": "materiel_fortolkning",
     "bestemmelser": [
      "planloven § 15, stk. 1"
     ],
-    "praksisudsagn": "Planlovens § 15 regulerer udtømmende lokalplaners indhold, og der er ikke krav om, at en lokalplan fastsætter retningslinjer for maksimal anvendelse, åbningstider m.v. for et anlæg, planen giver mulighed for.",
+    "praksisudsagn": "Planlovens § 15 regulerer udtømmende, hvad en lokalplan skal og kan indeholde, og loven kræver ikke, at en lokalplan fastsætter retningslinjer for maksimal anvendelse eller åbningstider for et anlæg, som planen muliggør.",
     "afgoerende_fakta": [
-     "Klagerne kritiserede manglende regulering af multihallens anvendelse og åbningstider"
+     "Lokalplanen muliggjorde en multihal uden bestemmelser om anvendelsesomfang og åbningstider"
     ],
     "citat": "Planloven indeholder således ikke noget krav om, at en lokalplan skal indeholde retningslinjer for maksimal anvendelse, åbningstider m.v. i forhold til et anlæg, som lokalplanen giver mulighed for at etablere.",
     "vaegt": "supplerende",
@@ -136,21 +153,21 @@
    "citat_for_langt": false,
    "bestemmelser": [
     {
-     "raw": "miljøvurderingsloven § 3, stk. 1, nr. 3",
+     "raw": "dagældende lov om miljøvurdering af planer og programmer § 3, stk. 1, nr. 3",
      "retsakt_key": "miljøvurderingsloven",
      "paragraf": "3",
      "key": "miljøvurderingsloven § 3",
      "i_graf": true
     },
     {
-     "raw": "miljøvurderingsloven § 4, stk. 2",
+     "raw": "dagældende lov om miljøvurdering af planer og programmer § 4, stk. 2",
      "retsakt_key": "miljøvurderingsloven",
      "paragraf": "4",
      "key": "miljøvurderingsloven § 4",
      "i_graf": true
     },
     {
-     "raw": "miljøvurderingsloven bilag 2",
+     "raw": "dagældende lov om miljøvurdering af planer og programmer bilag 2",
      "retsakt_key": "miljøvurderingsloven",
      "paragraf": null,
      "key": null,
@@ -169,13 +186,24 @@
    "citat_for_langt": false,
    "bestemmelser": [
     {
-     "raw": "miljøvurderingsloven § 6",
+     "raw": "dagældende lov om miljøvurdering af planer og programmer § 6",
      "retsakt_key": "miljøvurderingsloven",
      "paragraf": "6",
      "key": "miljøvurderingsloven § 6",
      "i_graf": true
     }
    ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
    "henvisninger": {
     "jnr": [],
     "domme": []

@@ -1,13 +1,13 @@
 {
  "id": "b7dcc398-d050-48cb-b404-96065c123b81",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v1",
- "batch_id": "msgbatch_012QPZsmqzSoUHrNjKDMErtJ",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
  "usage": {
   "input_tokens": 15143,
-  "output_tokens": 635,
+  "output_tokens": 500,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 3522
+  "cache_read_input_tokens": 5276
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -30,12 +30,13 @@
  },
  "kilde_tegn": 31644,
  "fuld_tekst": false,
- "oprettet": "2026-12-07T12:01:16",
- "svar_tekst": "{\"resume\":\"Sagen angår klager fra omboende i en nærliggende landsby over Skov- og Naturstyrelsens afgørelse af 11. april 2003. Afgørelsen vedrørte kommunens godkendelse efter miljøbeskyttelseslovens § 33 af en udvidelse af en svineproduktion fra ca. 244 til 395 DE med ny stald og gylletank. Klagerne gjorde navnlig gældende, at godkendelsen ikke løser problemer med nedfald og lugt fra ventilationsanlæggene. De mente også, at bidraget fra den godkendte ejendom og en tilstødende ejendom, der drives i samme interessentskab, skal vurderes samlet som ét anlæg. Den foreliggende tekst indeholder kun nævnets redegørelse for sagen og de tidligere trufne afgørelser og vilkår. Nævnets egen vurdering og resultat fremgår ikke, så der kan ikke udledes retsspørgsmål med sikkerhed.\",\"projekttype\":\"udvidelse af svinebrug (slagtesvin)\",\"klagertyper\":[\"nabo\"],\"retsspoergsmaal\":[],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-07T12:55:56",
+ "svar_tekst": "{\"resume\":\"Sagen angår omboendes klage til Miljøklagenævnet over Skov- og Naturstyrelsens afgørelse af 11. april 2003. Afgørelsen vedrører Jelling Kommunes miljøgodkendelse efter miljøbeskyttelseslovens § 33 af en udvidelse af en svineproduktion fra ca. 244 DE til 11.970 slagtesvin om året (395 DE), herunder en ny stald og en ny gylletank. Klagerne gør navnlig gældende, at godkendelsen ikke løser problemer med nedfald og lugt fra ventilationsanlæggene. De mener også, at to naboejendomme, der drives i interessentskab, skal vurderes samlet. Den foreliggende tekst indeholder kun sagsfremstillingen, de tidligere afgørelser og kommunens vilkår, men ikke nævnets vurdering eller resultat.\",\"udfald\":\"Fremgår ikke af den foreliggende tekst\",\"projekttype\":\"svinebrug (udvidelse af slagtesvineproduktion)\",\"klagertyper\":[\"nabo\"],\"retsspoergsmaal\":[],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Sagen angår klager fra omboende i en nærliggende landsby over Skov- og Naturstyrelsens afgørelse af 11. april 2003. Afgørelsen vedrørte kommunens godkendelse efter miljøbeskyttelseslovens § 33 af en udvidelse af en svineproduktion fra ca. 244 til 395 DE med ny stald og gylletank. Klagerne gjorde navnlig gældende, at godkendelsen ikke løser problemer med nedfald og lugt fra ventilationsanlæggene. De mente også, at bidraget fra den godkendte ejendom og en tilstødende ejendom, der drives i samme interessentskab, skal vurderes samlet som ét anlæg. Den foreliggende tekst indeholder kun nævnets redegørelse for sagen og de tidligere trufne afgørelser og vilkår. Nævnets egen vurdering og resultat fremgår ikke, så der kan ikke udledes retsspørgsmål med sikkerhed.",
-  "projekttype": "udvidelse af svinebrug (slagtesvin)",
+  "resume": "Sagen angår omboendes klage til Miljøklagenævnet over Skov- og Naturstyrelsens afgørelse af 11. april 2003. Afgørelsen vedrører Jelling Kommunes miljøgodkendelse efter miljøbeskyttelseslovens § 33 af en udvidelse af en svineproduktion fra ca. 244 DE til 11.970 slagtesvin om året (395 DE), herunder en ny stald og en ny gylletank. Klagerne gør navnlig gældende, at godkendelsen ikke løser problemer med nedfald og lugt fra ventilationsanlæggene. De mener også, at to naboejendomme, der drives i interessentskab, skal vurderes samlet. Den foreliggende tekst indeholder kun sagsfremstillingen, de tidligere afgørelser og kommunens vilkår, men ikke nævnets vurdering eller resultat.",
+  "udfald": "Fremgår ikke af den foreliggende tekst",
+  "projekttype": "svinebrug (udvidelse af slagtesvineproduktion)",
   "klagertyper": [
    "nabo"
   ],
