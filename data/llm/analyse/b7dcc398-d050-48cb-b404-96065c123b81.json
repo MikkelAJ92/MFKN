@@ -1,13 +1,13 @@
 {
  "id": "b7dcc398-d050-48cb-b404-96065c123b81",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v2",
- "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01TKunz93MFZ7BNubwWVSf2b",
  "usage": {
-  "input_tokens": 15143,
-  "output_tokens": 500,
+  "input_tokens": 45635,
+  "output_tokens": 9697,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 5276
+  "cache_read_input_tokens": 5518
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -28,23 +28,402 @@
    "natur/Natura 2000"
   ]
  },
- "kilde_tegn": 31644,
- "fuld_tekst": false,
- "oprettet": "2026-12-07T12:55:56",
- "svar_tekst": "{\"resume\":\"Sagen angår omboendes klage til Miljøklagenævnet over Skov- og Naturstyrelsens afgørelse af 11. april 2003. Afgørelsen vedrører Jelling Kommunes miljøgodkendelse efter miljøbeskyttelseslovens § 33 af en udvidelse af en svineproduktion fra ca. 244 DE til 11.970 slagtesvin om året (395 DE), herunder en ny stald og en ny gylletank. Klagerne gør navnlig gældende, at godkendelsen ikke løser problemer med nedfald og lugt fra ventilationsanlæggene. De mener også, at to naboejendomme, der drives i interessentskab, skal vurderes samlet. Den foreliggende tekst indeholder kun sagsfremstillingen, de tidligere afgørelser og kommunens vilkår, men ikke nævnets vurdering eller resultat.\",\"udfald\":\"Fremgår ikke af den foreliggende tekst\",\"projekttype\":\"svinebrug (udvidelse af slagtesvineproduktion)\",\"klagertyper\":[\"nabo\"],\"retsspoergsmaal\":[],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "kilde_tegn": 98487,
+ "fuld_tekst": true,
+ "oprettet": "2026-12-07T13:20:56",
+ "svar_tekst": "{\"resume\":\"Sagen angår en miljøgodkendelse efter miljøbeskyttelseslovens § 33 til udvidelse af et svinebrug fra ca. 244 DE til 11.970 slagtesvin årligt med ny stald og gylletank. Omboende i en nærliggende landsby klagede over lugt, partikelnedfald, ammoniak og algevækst. De mente også, at svinebruget og en udstykket naboejendom, der drives af samme interessentskab, burde vurderes samlet. Miljøklagenævnet fandt det betænkeligt at anse ejendommene for selvstændige virksomheder, men krævede på grund af ejernes gode tro ikke en samlet godkendelse i denne sag. Nævnet stadfæstede i det væsentlige godkendelsen, men ændrede dyreenhedsangivelsen efter de nugældende beregningsregler og skærpede vilkårene om flydelag, overbrusning, partikelnedfald, sandfang og opbevaring af naboejendommens gylle.\",\"udfald\":\"Ændring\",\"projekttype\":\"udvidelse af svinebrug (slagtesvin)\",\"klagertyper\":[\"nabo\",\"borger\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Skal antallet af dyreenheder i en miljøgodkendelse af et husdyrbrug beregnes efter de beregningsregler, der gælder på klageinstansens afgørelsestidspunkt, når en ny husdyrgødningsbekendtgørelse er trådt i kraft efter førsteinstansens afgørelse?\",\"svar\":\"Ja. Den nye bekendtgørelse indeholdt ikke overgangsregler af betydning for beregningen. Nævnet lagde derfor de nugældende beregningsregler til grund, og vilkåret blev ændret fra 395 DE til 321 DE.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"godkendelsesbekendtgørelsen (bekendtgørelse nr. 652 af 3. juli 2003) bilag 1, punkt I.1.a\",\"husdyrgødningsbekendtgørelsen (bekendtgørelse nr. 604 af 5. juli 2002) § 2, nr. 11\",\"husdyrgødningsbekendtgørelsen (bekendtgørelse nr. 604 af 5. juli 2002) bilag 1\"],\"praksisudsagn\":\"Når hverken husdyrgødningsbekendtgørelsen eller godkendelsesbekendtgørelsen indeholder relevante overgangsregler, lægger nævnet de beregningsregler for dyreenheder til grund, der gælder på tidspunktet for nævnets afgørelse. Et vilkår om dyreholdets størrelse, der er fastsat efter den tidligere bekendtgørelse, ændres derfor.\",\"afgoerende_fakta\":[\"Den nye husdyrgødningsbekendtgørelse trådte i kraft 1. august 2002, efter kommunens afgørelse\",\"Produktionen består af 11.970 slagtesvin på 30-98 kg årligt\",\"Styrelsens vilkår var fastsat efter omregningsfaktoren i bekendtgørelse nr. 877 af 10. december 1998\"],\"citat\":\"Hverken husdyrgødningsbekendtgørelsen eller godkendelsesbekendtgørelsen indeholder overgangsregler af betydning for beregningen af dyreenheder i den foreliggende sag. Det må derfor antages, at nævnet skal lægge de nugældende beregningsregler til grund i sagen.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal to landbrugsejendomme, der drives af samme interessentskab og har tætliggende produktionsanlæg, betragtes som én virksomhed i relation til godkendelsespligten efter miljøbeskyttelseslovens § 33, og skal en godkendelse af den ene ejendom i så fald ophæves?\",\"svar\":\"Nævnet fandt det betænkeligt at anse ejendommene for selvstændige virksomheder. Godkendelsen blev alligevel ikke ophævet og hjemvist, fordi ejerne havde været i god tro, da staldbyggeriet på naboejendommen blev anmeldt uden krav om samlet vurdering. Kommunen skal tage spørgsmålet op igen ved fremtidige udvidelser eller ændringer, der medfører forøget forurening.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 33\",\"miljøbeskyttelsesloven § 33, stk. 1, 2. pkt.\"],\"praksisudsagn\":\"Nævnet lagde vægt på fælles drift i et interessentskab, fælles brug af maskiner og maskinhuse, fælles gylleopbevaring og så tæt beliggende anlæg, at lugt- og støjforureningen næppe kan adskilles teknisk. På den baggrund fandt nævnet det betænkeligt at anse ejendommene for selvstændige virksomheder. Henset til ejernes gode tro om den tidligere anmeldte stald fandt nævnet ikke, at klagesagen burde føre til ophævelse med henblik på samlet godkendelse. Spørgsmålet skal i stedet vurderes ved senere udvidelser.\",\"afgoerende_fakta\":[\"Ejendommene drives af et interessentskab ejet 50/50 af far og søn, som også ejer ejendommene\",\"Gylle fra naboejendommen ledes i rør til tank på godkendelsesejendommen\",\"Maskiner og maskinhuse bruges til driften af begge ejendomme\",\"Afstanden mellem staldbygningerne er ca. 65 m, og der er ca. 25 m fra naboejendommens stald til nærmeste gylletank\",\"Naboejendommens stald blev opført i 2000 efter anmeldelse, uden at kommunen krævede samlet vurdering\"],\"citat\":\"Under disse omstændigheder finder Miljøklagenævnet det betænkeligt at anse ejendommene for selvstændige virksomheder i relation til godkendelsesreglerne i miljøbeskyttelseslovens § 33. … Jørgen og Henrik Mols har således med hensyn til dette byggeri været i god tro i relation til spørgsmålet om behovet for en samlet regulering af forureningen fra de to ejendomme i medfør af miljøbeskyttelseslovens § 33.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er de vejledende afstandskrav for lugt i Miljøstyrelsens vejledning om godkendelse af husdyrbrug overholdt, og hvilke omregningsfaktorer for dyreenheder skal bruges ved beregningen af afstandskravet?\",\"svar\":\"Ja. Afstandskravene var overholdt, også hvis begge ejendomme blev betragtet som én virksomhed. Ved beregningen af afstandskravet skal de tidligere omregningsfaktorer bruges. Oplysningerne om dyretæthed gav ikke i sig selv grundlag for en anden vurdering.\",\"type\":\"skoen\",\"bestemmelser\":[\"Miljøstyrelsens vejledning nr. 4/1997 om godkendelse af husdyrbrug\"],\"praksisudsagn\":\"Ved vurderingen af lugtgener brugte nævnet vejledningens vejledende afstandskrav som målestok. Afstandskravet beregnes med de tidligere omregningsfaktorer for dyreenheder. Kravet halveres som udgangspunkt for boliger i det åbne land uden for byzone, sommerhusområde og lokalplanlagt boligområde. Oplysninger om dyretætheden i området gav ikke i sig selv grundlag for en anden vurdering end den, der følger af vejledningens generelle retningslinjer.\",\"afgoerende_fakta\":[\"Samlet husdyrhold på 395 DE + 170 DE giver et vejledende afstandskrav på 462 m til byzone/sommerhusområde\",\"Nærmeste nabo i det åbne land ligger ca. 390 m væk\",\"Nærmeste samlede bebyggelse ligger mindst 550 m væk\"],\"citat\":\"Dette gælder uanset, at det ved beregningen af afstandskravet er de tidligere omregningsfaktorer for dyreenheder, der skal benyttes, jf. nævnets afgørelse af 2. december 2003 i sag nr. 13/161-10.\",\"vaegt\":\"central\",\"henviser_til\":[\"13/161-10\"]},{\"spoergsmaal\":\"Skal transport og udspredning af gylle, som stammer fra en anden ejendom men opbevares på den godkendte ejendom, indgå i og reguleres af godkendelsen, og begrunder trafikken et afslag?\",\"svar\":\"Ja, opbevaringen er en del af aktiviteterne på den godkendte ejendom og skal reguleres i godkendelsen. Der blev fastsat vilkår om mængden: gylle svarende til 143 DE, dog højst 3.000 m3. Trafikken havde ikke et omfang eller en karakter, der begrundede afslag.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 33\"],\"praksisudsagn\":\"Opbevaring af gylle fra en anden ejendom i en tank på den godkendte ejendom er en del af den godkendte virksomheds aktiviteter og skal reguleres i dennes godkendelse. Transporterne i forbindelse med udspredningen indgår i vurderingen af virksomhedens trafikale påvirkning.\",\"afgoerende_fakta\":[\"Gylle fra naboejendommen pumpes til tanken på godkendelsesejendommen og køres ud derfra\",\"Lejeaftalen omfatter maksimalt 3.000 m3 årligt\",\"Naboejendommens produktion svarer til 143 DE efter de nugældende regler\"],\"citat\":\"I vurderingen indgår transporterne fra Kiddegård i forbindelse med udspredning af den på ejendommen opbevarede gylle fra Kiddegårdsvej nr. 3, idet denne opbevaring er en del af aktiviteterne på Kiddegård og derfor skal reguleres i forbindelse med den foreliggende godkendelse af svinefarmen på denne ejendom.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan godkendelse af en husdyrbrugsudvidelse nægtes på grund af øget ammoniakdeposition og ammoniakimmission ved nabobeboelser?\",\"svar\":\"Nej. Merbelastningen i forhold til baggrundsbelastningen var ikke af et omfang, der kunne begrunde afslag. Efter nævnets skøn var Luftvejledningens B-værdi for ammoniak ikke overskredet i landsbyen.\",\"type\":\"skoen\",\"bestemmelser\":[\"Skov- og Naturstyrelsens vejledning vedrørende sagsvurdering for lokale miljøeffekter som følge af luftbårent kvælstof ved udvidelse og etablering af husdyrbrug (2003)\",\"Luftvejledningen\"],\"praksisudsagn\":\"Nævnet foretog en selvstændig vurdering af ammoniakdepositionen efter Skov- og Naturstyrelsens vejledning og sammenholdt den med baggrundsbelastningen. Emissionen blev vurderet i lyset af Luftvejledningens B-værdi. Nævnet fandt ikke, at en øget belastning af den foreliggende størrelse kunne begrunde afslag, og henviste også til amtets vurdering i VVM-redegørelsen.\",\"afgoerende_fakta\":[\"Deposition 400 m øst for anlægget stiger fra 3,7-10,6 til 4,8-13,8 kg NH3-N/ha/år, med op til 50 % usikkerhed\",\"Baggrundsbelastningen er 12,88 kg NH3-N/ha/år, og total-N-deposition ca. 22,3 kg N/ha/år\",\"Der er mange lave afkast med varierende luftmængde\"],\"citat\":\"Selvom tallene viser en øget belastning ved udvidelsen i forhold til baggrundsværdien, finder nævnet ikke, at merbelastningen er af et sådant omfang, at godkendelse kan nægtes.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan der med henvisning til princippet om bedst mulige forureningsbegrænsende foranstaltninger stilles skærpede vilkår til indretning og drift af en ny stald, selv om de vejledende grænser er overholdt?\",\"svar\":\"Ja. Nævnet fastsatte vilkår om tætsluttende flydelag i gyllekanaler eller hyppig gyllefjernelse samt om overbrusningsanlæg i den nye stald, så ammoniak og lugt begrænses bedst muligt.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 3, stk. 1\"],\"praksisudsagn\":\"Selv om afslag ikke var begrundet, fandt nævnet i lyset af princippet i miljøbeskyttelseslovens § 3, stk. 1, at det gennem vilkår bør sikres, at ammoniakafsætning og lugtgener begrænses bedst muligt ved indretning og drift af en ny stald. Nævnet lagde vægt på at undgå uhensigtsmæssig adfærd hos dyrene, fx søling, og at sikre tørre forhold.\",\"afgoerende_fakta\":[\"Den nye stald har toklima-indretning med almindelige gyllekanaler uden særlige lugtbegrænsende foranstaltninger\",\"Produktionen udvides med over 60 %\"],\"citat\":\"I lyset af princippet om anvendelse af de bedst mulige forureningsbegrænsende foranstaltninger - jf. herved miljøbeskyttelseslovens § 3, stk. 1, - finder nævnet dog under alle omstændigheder, at det gennem vilkår i godkendelsen bør sikres, at såvel ammoniakafsætningen som lugtgener begrænses bedst muligt ved indretningen og driften af den nye stald.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Gælder kravet om tæt overdækning af gylletanke i husdyrgødningsbekendtgørelsen også under blæsende vejrforhold, og kan der stilles vilkår om opdeling af tankoverfladen for at sikre det?\",\"svar\":\"Ja. Kravet om tæt overdækning gælder efter nævnets opfattelse også under blæsende vejrforhold. Nævnet stillede vilkår om opdeling af tankoverfladen eller lignende foranstaltninger, medmindre der etableres fast overdækning. Vilkåret omfatter også tanken med gylle fra naboejendommen.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"husdyrgødningsbekendtgørelsen § 18, stk. 1\",\"husdyrgødningsbekendtgørelsen § 18, stk. 2\"],\"praksisudsagn\":\"Det almindelige krav om tæt overdækning af gylletanke gælder også under blæsende vejrforhold. Et vilkår om opdeling af tankoverfladen eller lignende foranstaltninger uddyber, hvordan kravet skal overholdes, når der i sagen er oplysninger om dårlige læforhold.\",\"afgoerende_fakta\":[\"Sagen indeholdt oplysninger om behov for bedre læforhold ved gylletankene\",\"Det er vanskeligt at sikre tæt flydelag i blæsevejr\"],\"citat\":\"det almindelige krav om tæt overdækning i husdyrgødningsbekendtgørelsens § 18, stk. 2, - der efter nævnets opfattelse også gælder under blæsende vejrforhold\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan der i en miljøgodkendelse af et svinebrug stilles krav om rensning af afkastluften fra stalden?\",\"svar\":\"Nej. Den fornødne teknik kunne ikke anses for tilgængelig i den forstand, som miljøbeskyttelseslovens § 3, stk. 1, forudsætter, dvs. både teknisk og økonomisk gennemførlig for sektoren.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 3, stk. 1\"],\"praksisudsagn\":\"Krav om en bestemt forureningsbegrænsende teknologi forudsætter efter nævnets opfattelse, at teknologien er tilgængelig, dvs. både teknisk og økonomisk gennemførlig for den relevante sektor. Nævnet fandt ikke, at luftrensning af afkastluft fra svineproduktion opfyldte dette.\",\"afgoerende_fakta\":[\"Klagerne krævede rensning af afkastluften fra staldene\"],\"citat\":\"Det bemærkes, at der efter nævnets opfattelse ikke kan stilles krav om rensning af afkastluften fra svineproduktionen, idet den fornødne teknik ikke kan anses for tilgængelig for virksomheden i den forstand, der er forudsat i miljøbeskyttelseslovens § 3, stk. 1, og hvorefter den pågældende teknologi skal være såvel teknisk som økonomisk gennemførlig for den relevante sektor.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Bør en godkendelse af et husdyrbrug indeholde et vilkår om partikelnedfald, når naboer klager over nedfald fra virksomhedens anlæg?\",\"svar\":\"Ja. Nævnet tilføjede et vilkår om, at virksomheden ikke må give anledning til væsentlige gener som følge af partikelnedfald i omgivelserne, så kommunen kan gribe ind.\",\"type\":\"skoen\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet fandt, at godkendelsen bør indeholde et vilkår, der giver tilsynsmyndigheden mulighed for at gribe ind, hvis virksomhedens anlæg måtte give anledning til væsentlige gener fra partikelnedfald. Det gælder fx korntørring, foderblanding, modtageanlæg for foder og ventilation.\",\"afgoerende_fakta\":[\"Omboende klagede over nedfald og algebelægninger\",\"Virksomheden har korntørringsanlæg, foderblandingsanlæg, modtageanlæg og ventilationsanlæg\"],\"citat\":\"Med hensyn til spørgsmålet om eventuelt partikelnedfald finder nævnet, at godkendelsen bør tilføjes et vilkår, der sikrer Jelling Kommune mulighed for at gribe ind\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal klageinstansen tage stilling til hjemmelsgrundlaget for et vilkår, der er til fordel for klagerne, når afgørelsen alene er påklaget med påstand om skærpelse?\",\"svar\":\"Nej. Nævnet tog ikke stilling til hjemmelen for vilkåret om maksimalt kvælstofoverskud, fordi klagen alene angik skærpelse, og fordi en overskridelse efter vilkåret kun udløser en redegørelsespligt. Nævnet forudsatte, at senere påbud meddeles efter § 41 a med klageadgang.\",\"type\":\"proces\",\"bestemmelser\":[\"miljøbeskyttelsesloven § 41 a\"],\"praksisudsagn\":\"Nævnet undlod at tage stilling til hjemmelen for et vilkår, når afgørelsen alene var påklaget med påstand om skærpelse og vilkårets retsvirkning var begrænset til en redegørelsespligt. Senere påbud forudsattes meddelt efter miljøbeskyttelseslovens § 41 a med klageadgang.\",\"afgoerende_fakta\":[\"Klagerne påstod alene skærpelse af kravene\",\"En overskridelse af vilkåret udløser kun pligt til at indsende en redegørelse\"],\"citat\":\"Nævnet har herved lagt vægt på, at Skov- og Naturstyrelsens afgørelse alene er påklaget til skærpelse af kravene i godkendelsen\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Sagen angår omboendes klage til Miljøklagenævnet over Skov- og Naturstyrelsens afgørelse af 11. april 2003. Afgørelsen vedrører Jelling Kommunes miljøgodkendelse efter miljøbeskyttelseslovens § 33 af en udvidelse af en svineproduktion fra ca. 244 DE til 11.970 slagtesvin om året (395 DE), herunder en ny stald og en ny gylletank. Klagerne gør navnlig gældende, at godkendelsen ikke løser problemer med nedfald og lugt fra ventilationsanlæggene. De mener også, at to naboejendomme, der drives i interessentskab, skal vurderes samlet. Den foreliggende tekst indeholder kun sagsfremstillingen, de tidligere afgørelser og kommunens vilkår, men ikke nævnets vurdering eller resultat.",
-  "udfald": "Fremgår ikke af den foreliggende tekst",
-  "projekttype": "svinebrug (udvidelse af slagtesvineproduktion)",
+  "resume": "Sagen angår en miljøgodkendelse efter miljøbeskyttelseslovens § 33 til udvidelse af et svinebrug fra ca. 244 DE til 11.970 slagtesvin årligt med ny stald og gylletank. Omboende i en nærliggende landsby klagede over lugt, partikelnedfald, ammoniak og algevækst. De mente også, at svinebruget og en udstykket naboejendom, der drives af samme interessentskab, burde vurderes samlet. Miljøklagenævnet fandt det betænkeligt at anse ejendommene for selvstændige virksomheder, men krævede på grund af ejernes gode tro ikke en samlet godkendelse i denne sag. Nævnet stadfæstede i det væsentlige godkendelsen, men ændrede dyreenhedsangivelsen efter de nugældende beregningsregler og skærpede vilkårene om flydelag, overbrusning, partikelnedfald, sandfang og opbevaring af naboejendommens gylle.",
+  "udfald": "Ændring",
+  "projekttype": "udvidelse af svinebrug (slagtesvin)",
   "klagertyper": [
-   "nabo"
+   "nabo",
+   "borger"
   ],
-  "retsspoergsmaal": [],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Skal antallet af dyreenheder i en miljøgodkendelse af et husdyrbrug beregnes efter de beregningsregler, der gælder på klageinstansens afgørelsestidspunkt, når en ny husdyrgødningsbekendtgørelse er trådt i kraft efter førsteinstansens afgørelse?",
+    "svar": "Ja. Den nye bekendtgørelse indeholdt ikke overgangsregler af betydning for beregningen. Nævnet lagde derfor de nugældende beregningsregler til grund, og vilkåret blev ændret fra 395 DE til 321 DE.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "godkendelsesbekendtgørelsen (bekendtgørelse nr. 652 af 3. juli 2003) bilag 1, punkt I.1.a",
+     "husdyrgødningsbekendtgørelsen (bekendtgørelse nr. 604 af 5. juli 2002) § 2, nr. 11",
+     "husdyrgødningsbekendtgørelsen (bekendtgørelse nr. 604 af 5. juli 2002) bilag 1"
+    ],
+    "praksisudsagn": "Når hverken husdyrgødningsbekendtgørelsen eller godkendelsesbekendtgørelsen indeholder relevante overgangsregler, lægger nævnet de beregningsregler for dyreenheder til grund, der gælder på tidspunktet for nævnets afgørelse. Et vilkår om dyreholdets størrelse, der er fastsat efter den tidligere bekendtgørelse, ændres derfor.",
+    "afgoerende_fakta": [
+     "Den nye husdyrgødningsbekendtgørelse trådte i kraft 1. august 2002, efter kommunens afgørelse",
+     "Produktionen består af 11.970 slagtesvin på 30-98 kg årligt",
+     "Styrelsens vilkår var fastsat efter omregningsfaktoren i bekendtgørelse nr. 877 af 10. december 1998"
+    ],
+    "citat": "Hverken husdyrgødningsbekendtgørelsen eller godkendelsesbekendtgørelsen indeholder overgangsregler af betydning for beregningen af dyreenheder i den foreliggende sag. Det må derfor antages, at nævnet skal lægge de nugældende beregningsregler til grund i sagen.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal to landbrugsejendomme, der drives af samme interessentskab og har tætliggende produktionsanlæg, betragtes som én virksomhed i relation til godkendelsespligten efter miljøbeskyttelseslovens § 33, og skal en godkendelse af den ene ejendom i så fald ophæves?",
+    "svar": "Nævnet fandt det betænkeligt at anse ejendommene for selvstændige virksomheder. Godkendelsen blev alligevel ikke ophævet og hjemvist, fordi ejerne havde været i god tro, da staldbyggeriet på naboejendommen blev anmeldt uden krav om samlet vurdering. Kommunen skal tage spørgsmålet op igen ved fremtidige udvidelser eller ændringer, der medfører forøget forurening.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 33",
+     "miljøbeskyttelsesloven § 33, stk. 1, 2. pkt."
+    ],
+    "praksisudsagn": "Nævnet lagde vægt på fælles drift i et interessentskab, fælles brug af maskiner og maskinhuse, fælles gylleopbevaring og så tæt beliggende anlæg, at lugt- og støjforureningen næppe kan adskilles teknisk. På den baggrund fandt nævnet det betænkeligt at anse ejendommene for selvstændige virksomheder. Henset til ejernes gode tro om den tidligere anmeldte stald fandt nævnet ikke, at klagesagen burde føre til ophævelse med henblik på samlet godkendelse. Spørgsmålet skal i stedet vurderes ved senere udvidelser.",
+    "afgoerende_fakta": [
+     "Ejendommene drives af et interessentskab ejet 50/50 af far og søn, som også ejer ejendommene",
+     "Gylle fra naboejendommen ledes i rør til tank på godkendelsesejendommen",
+     "Maskiner og maskinhuse bruges til driften af begge ejendomme",
+     "Afstanden mellem staldbygningerne er ca. 65 m, og der er ca. 25 m fra naboejendommens stald til nærmeste gylletank",
+     "Naboejendommens stald blev opført i 2000 efter anmeldelse, uden at kommunen krævede samlet vurdering"
+    ],
+    "citat": "Under disse omstændigheder finder Miljøklagenævnet det betænkeligt at anse ejendommene for selvstændige virksomheder i relation til godkendelsesreglerne i miljøbeskyttelseslovens § 33. … Jørgen og Henrik Mols har således med hensyn til dette byggeri været i god tro i relation til spørgsmålet om behovet for en samlet regulering af forureningen fra de to ejendomme i medfør af miljøbeskyttelseslovens § 33.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er de vejledende afstandskrav for lugt i Miljøstyrelsens vejledning om godkendelse af husdyrbrug overholdt, og hvilke omregningsfaktorer for dyreenheder skal bruges ved beregningen af afstandskravet?",
+    "svar": "Ja. Afstandskravene var overholdt, også hvis begge ejendomme blev betragtet som én virksomhed. Ved beregningen af afstandskravet skal de tidligere omregningsfaktorer bruges. Oplysningerne om dyretæthed gav ikke i sig selv grundlag for en anden vurdering.",
+    "type": "skoen",
+    "bestemmelser": [
+     "Miljøstyrelsens vejledning nr. 4/1997 om godkendelse af husdyrbrug"
+    ],
+    "praksisudsagn": "Ved vurderingen af lugtgener brugte nævnet vejledningens vejledende afstandskrav som målestok. Afstandskravet beregnes med de tidligere omregningsfaktorer for dyreenheder. Kravet halveres som udgangspunkt for boliger i det åbne land uden for byzone, sommerhusområde og lokalplanlagt boligområde. Oplysninger om dyretætheden i området gav ikke i sig selv grundlag for en anden vurdering end den, der følger af vejledningens generelle retningslinjer.",
+    "afgoerende_fakta": [
+     "Samlet husdyrhold på 395 DE + 170 DE giver et vejledende afstandskrav på 462 m til byzone/sommerhusområde",
+     "Nærmeste nabo i det åbne land ligger ca. 390 m væk",
+     "Nærmeste samlede bebyggelse ligger mindst 550 m væk"
+    ],
+    "citat": "Dette gælder uanset, at det ved beregningen af afstandskravet er de tidligere omregningsfaktorer for dyreenheder, der skal benyttes, jf. nævnets afgørelse af 2. december 2003 i sag nr. 13/161-10.",
+    "vaegt": "central",
+    "henviser_til": [
+     "13/161-10"
+    ]
+   },
+   {
+    "spoergsmaal": "Skal transport og udspredning af gylle, som stammer fra en anden ejendom men opbevares på den godkendte ejendom, indgå i og reguleres af godkendelsen, og begrunder trafikken et afslag?",
+    "svar": "Ja, opbevaringen er en del af aktiviteterne på den godkendte ejendom og skal reguleres i godkendelsen. Der blev fastsat vilkår om mængden: gylle svarende til 143 DE, dog højst 3.000 m3. Trafikken havde ikke et omfang eller en karakter, der begrundede afslag.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 33"
+    ],
+    "praksisudsagn": "Opbevaring af gylle fra en anden ejendom i en tank på den godkendte ejendom er en del af den godkendte virksomheds aktiviteter og skal reguleres i dennes godkendelse. Transporterne i forbindelse med udspredningen indgår i vurderingen af virksomhedens trafikale påvirkning.",
+    "afgoerende_fakta": [
+     "Gylle fra naboejendommen pumpes til tanken på godkendelsesejendommen og køres ud derfra",
+     "Lejeaftalen omfatter maksimalt 3.000 m3 årligt",
+     "Naboejendommens produktion svarer til 143 DE efter de nugældende regler"
+    ],
+    "citat": "I vurderingen indgår transporterne fra Kiddegård i forbindelse med udspredning af den på ejendommen opbevarede gylle fra Kiddegårdsvej nr. 3, idet denne opbevaring er en del af aktiviteterne på Kiddegård og derfor skal reguleres i forbindelse med den foreliggende godkendelse af svinefarmen på denne ejendom.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan godkendelse af en husdyrbrugsudvidelse nægtes på grund af øget ammoniakdeposition og ammoniakimmission ved nabobeboelser?",
+    "svar": "Nej. Merbelastningen i forhold til baggrundsbelastningen var ikke af et omfang, der kunne begrunde afslag. Efter nævnets skøn var Luftvejledningens B-værdi for ammoniak ikke overskredet i landsbyen.",
+    "type": "skoen",
+    "bestemmelser": [
+     "Skov- og Naturstyrelsens vejledning vedrørende sagsvurdering for lokale miljøeffekter som følge af luftbårent kvælstof ved udvidelse og etablering af husdyrbrug (2003)",
+     "Luftvejledningen"
+    ],
+    "praksisudsagn": "Nævnet foretog en selvstændig vurdering af ammoniakdepositionen efter Skov- og Naturstyrelsens vejledning og sammenholdt den med baggrundsbelastningen. Emissionen blev vurderet i lyset af Luftvejledningens B-værdi. Nævnet fandt ikke, at en øget belastning af den foreliggende størrelse kunne begrunde afslag, og henviste også til amtets vurdering i VVM-redegørelsen.",
+    "afgoerende_fakta": [
+     "Deposition 400 m øst for anlægget stiger fra 3,7-10,6 til 4,8-13,8 kg NH3-N/ha/år, med op til 50 % usikkerhed",
+     "Baggrundsbelastningen er 12,88 kg NH3-N/ha/år, og total-N-deposition ca. 22,3 kg N/ha/år",
+     "Der er mange lave afkast med varierende luftmængde"
+    ],
+    "citat": "Selvom tallene viser en øget belastning ved udvidelsen i forhold til baggrundsværdien, finder nævnet ikke, at merbelastningen er af et sådant omfang, at godkendelse kan nægtes.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan der med henvisning til princippet om bedst mulige forureningsbegrænsende foranstaltninger stilles skærpede vilkår til indretning og drift af en ny stald, selv om de vejledende grænser er overholdt?",
+    "svar": "Ja. Nævnet fastsatte vilkår om tætsluttende flydelag i gyllekanaler eller hyppig gyllefjernelse samt om overbrusningsanlæg i den nye stald, så ammoniak og lugt begrænses bedst muligt.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 3, stk. 1"
+    ],
+    "praksisudsagn": "Selv om afslag ikke var begrundet, fandt nævnet i lyset af princippet i miljøbeskyttelseslovens § 3, stk. 1, at det gennem vilkår bør sikres, at ammoniakafsætning og lugtgener begrænses bedst muligt ved indretning og drift af en ny stald. Nævnet lagde vægt på at undgå uhensigtsmæssig adfærd hos dyrene, fx søling, og at sikre tørre forhold.",
+    "afgoerende_fakta": [
+     "Den nye stald har toklima-indretning med almindelige gyllekanaler uden særlige lugtbegrænsende foranstaltninger",
+     "Produktionen udvides med over 60 %"
+    ],
+    "citat": "I lyset af princippet om anvendelse af de bedst mulige forureningsbegrænsende foranstaltninger - jf. herved miljøbeskyttelseslovens § 3, stk. 1, - finder nævnet dog under alle omstændigheder, at det gennem vilkår i godkendelsen bør sikres, at såvel ammoniakafsætningen som lugtgener begrænses bedst muligt ved indretningen og driften af den nye stald.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Gælder kravet om tæt overdækning af gylletanke i husdyrgødningsbekendtgørelsen også under blæsende vejrforhold, og kan der stilles vilkår om opdeling af tankoverfladen for at sikre det?",
+    "svar": "Ja. Kravet om tæt overdækning gælder efter nævnets opfattelse også under blæsende vejrforhold. Nævnet stillede vilkår om opdeling af tankoverfladen eller lignende foranstaltninger, medmindre der etableres fast overdækning. Vilkåret omfatter også tanken med gylle fra naboejendommen.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "husdyrgødningsbekendtgørelsen § 18, stk. 1",
+     "husdyrgødningsbekendtgørelsen § 18, stk. 2"
+    ],
+    "praksisudsagn": "Det almindelige krav om tæt overdækning af gylletanke gælder også under blæsende vejrforhold. Et vilkår om opdeling af tankoverfladen eller lignende foranstaltninger uddyber, hvordan kravet skal overholdes, når der i sagen er oplysninger om dårlige læforhold.",
+    "afgoerende_fakta": [
+     "Sagen indeholdt oplysninger om behov for bedre læforhold ved gylletankene",
+     "Det er vanskeligt at sikre tæt flydelag i blæsevejr"
+    ],
+    "citat": "det almindelige krav om tæt overdækning i husdyrgødningsbekendtgørelsens § 18, stk. 2, - der efter nævnets opfattelse også gælder under blæsende vejrforhold",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan der i en miljøgodkendelse af et svinebrug stilles krav om rensning af afkastluften fra stalden?",
+    "svar": "Nej. Den fornødne teknik kunne ikke anses for tilgængelig i den forstand, som miljøbeskyttelseslovens § 3, stk. 1, forudsætter, dvs. både teknisk og økonomisk gennemførlig for sektoren.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 3, stk. 1"
+    ],
+    "praksisudsagn": "Krav om en bestemt forureningsbegrænsende teknologi forudsætter efter nævnets opfattelse, at teknologien er tilgængelig, dvs. både teknisk og økonomisk gennemførlig for den relevante sektor. Nævnet fandt ikke, at luftrensning af afkastluft fra svineproduktion opfyldte dette.",
+    "afgoerende_fakta": [
+     "Klagerne krævede rensning af afkastluften fra staldene"
+    ],
+    "citat": "Det bemærkes, at der efter nævnets opfattelse ikke kan stilles krav om rensning af afkastluften fra svineproduktionen, idet den fornødne teknik ikke kan anses for tilgængelig for virksomheden i den forstand, der er forudsat i miljøbeskyttelseslovens § 3, stk. 1, og hvorefter den pågældende teknologi skal være såvel teknisk som økonomisk gennemførlig for den relevante sektor.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Bør en godkendelse af et husdyrbrug indeholde et vilkår om partikelnedfald, når naboer klager over nedfald fra virksomhedens anlæg?",
+    "svar": "Ja. Nævnet tilføjede et vilkår om, at virksomheden ikke må give anledning til væsentlige gener som følge af partikelnedfald i omgivelserne, så kommunen kan gribe ind.",
+    "type": "skoen",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet fandt, at godkendelsen bør indeholde et vilkår, der giver tilsynsmyndigheden mulighed for at gribe ind, hvis virksomhedens anlæg måtte give anledning til væsentlige gener fra partikelnedfald. Det gælder fx korntørring, foderblanding, modtageanlæg for foder og ventilation.",
+    "afgoerende_fakta": [
+     "Omboende klagede over nedfald og algebelægninger",
+     "Virksomheden har korntørringsanlæg, foderblandingsanlæg, modtageanlæg og ventilationsanlæg"
+    ],
+    "citat": "Med hensyn til spørgsmålet om eventuelt partikelnedfald finder nævnet, at godkendelsen bør tilføjes et vilkår, der sikrer Jelling Kommune mulighed for at gribe ind",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal klageinstansen tage stilling til hjemmelsgrundlaget for et vilkår, der er til fordel for klagerne, når afgørelsen alene er påklaget med påstand om skærpelse?",
+    "svar": "Nej. Nævnet tog ikke stilling til hjemmelen for vilkåret om maksimalt kvælstofoverskud, fordi klagen alene angik skærpelse, og fordi en overskridelse efter vilkåret kun udløser en redegørelsespligt. Nævnet forudsatte, at senere påbud meddeles efter § 41 a med klageadgang.",
+    "type": "proces",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven § 41 a"
+    ],
+    "praksisudsagn": "Nævnet undlod at tage stilling til hjemmelen for et vilkår, når afgørelsen alene var påklaget med påstand om skærpelse og vilkårets retsvirkning var begrænset til en redegørelsespligt. Senere påbud forudsattes meddelt efter miljøbeskyttelseslovens § 41 a med klageadgang.",
+    "afgoerende_fakta": [
+     "Klagerne påstod alene skærpelse af kravene",
+     "En overskridelse af vilkåret udløser kun pligt til at indsende en redegørelse"
+    ],
+    "citat": "Nævnet har herved lagt vægt på, at Skov- og Naturstyrelsens afgørelse alene er påklaget til skærpelse af kravene i godkendelsen",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
   "praksisaendring": {
    "aendres": false,
    "begrundelse": null
   }
  },
- "verifikation": []
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "godkendelsesbekendtgørelsen (bekendtgørelse nr. 652 af 3. juli 2003) bilag 1, punkt I.1.a",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "husdyrgødningsbekendtgørelsen (bekendtgørelse nr. 604 af 5. juli 2002) § 2, nr. 11",
+     "retsakt_key": "husdyrgødningsbekendtgørelsen",
+     "paragraf": "2",
+     "key": "husdyrgødningsbekendtgørelsen § 2",
+     "i_graf": true
+    },
+    {
+     "raw": "husdyrgødningsbekendtgørelsen (bekendtgørelse nr. 604 af 5. juli 2002) bilag 1",
+     "retsakt_key": "husdyrgødningsbekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "med_udeladelser",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 4/1997 om godkendelse af husdyrbrug",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [
+     "13/161"
+    ],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Skov- og Naturstyrelsens vejledning vedrørende sagsvurdering for lokale miljøeffekter som følge af luftbårent kvælstof ved udvidelse og etablering af husdyrbrug (2003)",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "Luftvejledningen",
+     "retsakt_key": "luftvejledningen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 3, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "3",
+     "key": "miljøbeskyttelsesloven § 3",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "husdyrgødningsbekendtgørelsen § 18, stk. 1",
+     "retsakt_key": "husdyrgødningsbekendtgørelsen",
+     "paragraf": "18",
+     "key": "husdyrgødningsbekendtgørelsen § 18",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 3, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "3",
+     "key": "miljøbeskyttelsesloven § 3",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven § 41 a",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "41 a",
+     "key": "miljøbeskyttelsesloven § 41 a",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
 }

@@ -1,13 +1,13 @@
 {
  "id": "d09cce59-7fc5-466a-a392-2f6c646427b6",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v2",
- "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01TKunz93MFZ7BNubwWVSf2b",
  "usage": {
-  "input_tokens": 19733,
-  "output_tokens": 551,
+  "input_tokens": 144274,
+  "output_tokens": 11323,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 5276
+  "cache_read_input_tokens": 5518
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -28,24 +28,458 @@
    "industri/virksomhed (listevirksomhed)"
   ]
  },
- "kilde_tegn": 42221,
- "fuld_tekst": false,
- "oprettet": "2026-12-07T12:55:56",
- "svar_tekst": "{\"resume\":\"Sagen angår klager over Miljøstyrelsens afgørelse af 25. november 1996. Miljøstyrelsen stadfæstede heri Frederiksborg Amts miljøgodkendelse fra 1994 af Det Danske Stålvalseværk A/S som helhed og amtets godkendelse fra 1993 af et permanent depot for produktionsaffald efter miljøbeskyttelseslovens § 33. Beboerne ved Hvide Klint klagede over forhold vedrørende produktion og støj, og Frederiksborg Amt klagede over deponering af affald. Den foreliggende tekst indeholder kun sagsfremstillingen om virksomheden, luftforurening, støj og affald. Den slutter, før Miljøklagenævnets vurdering og afgørelse fremgår.\",\"udfald\":\"Fremgår ikke af den foreliggende tekst\",\"projekttype\":\"stålvalseværk (miljøgodkendelse af listevirksomhed, herunder affaldsdepoter)\",\"klagertyper\":[\"nabo\",\"myndighed\"],\"retsspoergsmaal\":[],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "kilde_tegn": 314180,
+ "fuld_tekst": true,
+ "oprettet": "2026-12-07T13:20:53",
+ "svar_tekst": "{\"resume\":\"Sagen angik Miljøstyrelsens stadfæstelse med ændringer af Frederiksborg Amts samlede miljøgodkendelse efter miljøbeskyttelseslovens § 33 af et stålvalseværk og af et særskilt godkendt affaldsdepot. Miljøstyrelsen havde ophævet amtets tidsbegrænsning og godkendt depoterne som midlertidige, så længe værket er i drift. Afgørelsen blev påklaget af en beboergruppe (støj og produktionsudvidelse) og af amtet (depoternes karakter). Nævnet tog også luftforureningen op af egen drift. Nævnet stadfæstede med ændringer: krav om egenkontrol af alle afkast inklusive dioxin, mulighed for at fastsætte emissionsgrænser, handlingsplan og revisionsadgang for støj fra 2002, tidsbegrænsning af depotgodkendelsen til 8 år samt en ny frist for ansøgning om ny godkendelse.\",\"udfald\":\"Stadfæstelse med ændringer\",\"projekttype\":\"stålvalseværk (listevirksomhed) med affaldsdepoter\",\"klagertyper\":[\"nabo\",\"myndighed\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan et vilkår i en miljøgodkendelse tillade produktionsudvidelser ud over det godkendte niveau mod anmeldelse, også når udvidelsen kræver nye rensningsforanstaltninger for at overholde gældende vilkår?\",\"svar\":\"Nej. En produktionsudvidelse er godkendelsespligtig, hvis den kræver nye rensningsforanstaltninger for at overholde vilkårene. Denne retstilstand kan ikke fraviges eller omgås ved den måde, vilkårene udformes på. Nævnet forstod Miljøstyrelsens vilkår i overensstemmelse hermed.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 33, stk. 1, 2. pkt.\"],\"praksisudsagn\":\"Efter hidtidig rets- og administrativ praksis om miljøbeskyttelseslovens § 33 er en produktionsudvidelse godkendelsespligtig, hvis den kræver nye rensningsforanstaltninger for at overholde gældende vilkår. Godkendelsespligten kan ikke fraviges eller omgås ved udformningen af vilkårene i en miljøgodkendelse.\",\"afgoerende_fakta\":[\"Miljøstyrelsen havde ophævet den faste produktionsgrænse og tilladt udvidelse med det eksisterende anlæg mod anmeldelse, hvis alle vilkår overholdes\",\"Virksomheden ønskede vilkåret opretholdt uden nævnets fortolkningsbidrag\"],\"citat\":\"Det bemærkes herved, at nævnet må forstå Miljøstyrelsens afgørelse således, at en produktionsudvidelse også er godkendelsespligtig, hvis udvidelsen kræver, at der gennemføres nye rensningsforanstaltninger, for at gældende vilkår kan overholdes. Dette følger af den forståelse af bestemmelsen i lovens § 33, som er lagt til grund i hidtidig rets- og administrativ praksis.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er der grundlag for at tilsidesætte myndighedernes vurdering af, at en udvidelse af driftstiden til døgndrift alle ugens dage er nødvendig for virksomhedens rentabilitet?\",\"svar\":\"Nej. Nævnet fandt ikke grundlag for at tilsidesætte vurderingen og begrundede det ikke nærmere.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 33\"],\"praksisudsagn\":\"Nævnet fandt ikke grundlag for at tilsidesætte amtets og Miljøstyrelsens vurdering af, at en udvidelse af driftstiden var nødvendig af hensyn til virksomhedens rentabilitet.\",\"afgoerende_fakta\":[\"Pladeværket og Kontiværket fik udvidet driftstiden til 7-døgnsdrift\",\"Støjen oversteg i forvejen de vejledende grænseværdier væsentligt\"],\"citat\":\"Frederiksborg Amt og Miljøstyrelsen har anset udvidelsen af driftstiden nødvendig af hensyn til værkets rentabilitet. Nævnet har ikke grundlag for at tilsidesætte denne vurdering.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan klagenævnet ved behandlingen af en klage over en samlet miljøgodkendelse prøve og ændre vilkår om forhold, som ikke er specifikt påklaget?\",\"svar\":\"Ja. Nævnet prøvede og ændrede vilkårene om luftforurening, selv om de ikke var påklaget, fordi luftforureningen var virksomhedens væsentligste bidrag til forurening af omgivelserne.\",\"type\":\"proces\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet fandt anledning til at prøve godkendelsesvilkår om luftforurening, som ikke var specifikt påklaget. Det lagde vægt på, at luftforureningen udgjorde virksomhedens væsentligste bidrag til forureningen af omgivelserne.\",\"afgoerende_fakta\":[\"Klagerne angik alene støj, produktion og depoter\",\"Luftforureningen var den væsentligste forurening af fjord og landarealer\",\"Flere vejledende B-værdier var ikke overholdt\"],\"citat\":\"Luftforureningen fra Det Danske Stålvalseværk må anses for at udgøre virksomhedens væsentligste bidrag til forurening af omgivelserne, herunder såvel af fjorden som af de omkringliggende landarealer. Nævnet har bl.a. under hensyn hertil fundet anledning til at foretage en nærmere vurdering af godkendelsesvilkårene om luftforurening, uanset at dette spørgsmål ikke er påklaget specifikt til nævnet.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal egenkontrollen af luftforurening i en miljøgodkendelse omfatte alle virksomhedens afkast, herunder mindre betydende afkast, og kan der stilles krav om dioxinmålinger?\",\"svar\":\"Ja. Egenkontrollen bør principielt omfatte al forurening og alle afkast, som også bør indgå i OML-beregningen. Målinger kan dog undlades, hvor der foreligger rimelig sikker viden om forureningen fra et afkast, som tilsynsmyndigheden kan acceptere. Nævnet fastsatte et nyt vilkår 61 om et egenkontrolprogram for alle afkast med dioxinmålinger. En uafsluttet korrespondance mellem virksomhed og amt kunne ikke træde i stedet for et godkendt egenkontrolprogram.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 33\"],\"praksisudsagn\":\"Den forurening, der godkendes og kontrolleres gennem egenkontrollen, bør principielt omfatte al forurening fra virksomheden, så der opnås et troværdigt billede af luftforureningen. Unødvendige måleudgifter bør dog undgås, hvor der foreligger rimelig sikker viden, som tilsynsmyndigheden kan acceptere. Efter oplysningerne om det mulige omfang af dioxinemissionen fandt nævnet det nødvendigt med udtrykkelige vilkår om dioxinmålinger.\",\"afgoerende_fakta\":[\"Ca. 160 afkast, men kun de 46 mest betydende var målt\",\"Over 100 afkast betegnet som mindre betydende indgik ikke i OML-beregningen\",\"Dioxinmålinger pegede på en udledning i størrelsesordenen 10 g/år med varierende koncentrationer\",\"Korrespondancen om egenkontrol fremstod som uafsluttet\"],\"citat\":\"Nævnet bemærker herved, at den forurening som godkendes og kontrolleres gennem egenkontrollen principielt bør omfatte al forurening fra virksomheden.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Bør vilkår om luftforurening i en miljøgodkendelse indeholde emissionsgrænser, selv om immissionskrav (B-værdier) er fastsat og de vejledende emissionsgrænser formentlig overholdes?\",\"svar\":\"Ja. Vilkår om luftforurening bør indeholde emissionsgrænser. De vejledende emissionsgrænser bør ikke kunne overholdes ved at bruge uforholdsvis store luftmængder. Amtet blev på grundlag af en redegørelse fra virksomheden givet adgang til at fastsætte emissionsgrænser og grænser for luftmængder for hvert afkast, også for dioxin.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"Miljøstyrelsens vejledning nr. 6/1990 om begrænsning af luftforurening fra virksomheder\"],\"praksisudsagn\":\"Nævnet fandt, at vilkår om luftforurening bør indeholde emissionsgrænser, som ikke bør overskrides, og at det er almindelig praksis at fastsætte både emissionsgrænser og B-værdier. Grænserne skal fastsættes under hensyn til de udsendte luftmængder, da de vejledende emissionsgrænser ikke bør kunne overholdes ved brug af uforholdsvis store luftmængder.\",\"afgoerende_fakta\":[\"Massestrømmene for støv og tungmetaller oversteg vejledningens massestrømsgrænser\",\"Overholdelsen af emissionsgrænserne skyldtes meget store luftmængder\",\"Godkendelsen indeholdt ingen emissionsgrænser\"],\"citat\":\"Det er nævnets opfattelse, at vilkår om luftforurening bør indeholde grænseværdier for emissionskoncentrationen (emissionsgrænser) som ikke bør overskrides.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan der i en godkendelse af en bestående, samfundsmæssigt betydningsfuld virksomhed fastsættes støjgrænser væsentligt over de vejledende grænseværdier?\",\"svar\":\"Ja. Nævnet fandt ikke grundlag for at fastsætte lavere støjgrænser end Miljøstyrelsen. Det lagde vægt på de meget store omkostninger ved yderligere støjdæmpning og virksomhedens særlige betydning for lokalsamfundet og samfundet som helhed.\",\"type\":\"skoen\",\"bestemmelser\":[\"Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder\",\"Supplement til Miljøstyrelsens vejledning om ekstern støj fra virksomheder nr. 3/1996\"],\"praksisudsagn\":\"Efter supplementsvejledningen kan der efter en konkret teknisk-økonomisk vurdering gives tillæg til de vejledende støjgrænser, herunder tillæg over 10 dB ved stor samfundsmæssig betydning. Nævnet lagde vægt på de meget store omkostninger ved støjdæmpning og virksomhedens særlige karakter og betydning.\",\"afgoerende_fakta\":[\"Udgiften til yderligere støjdæmpning var ca. 10 mio. kr. pr. dB\",\"Støjdæmpningsplanen kostede ca. 68-100 mio. kr.\",\"Virksomheden havde stor beskæftigelse og genanvendte stort set landets skrot\",\"Overskridelserne var 10-15 dB i referencepunkterne og op til ca. 25 dB ved de mest belastede boliger\"],\"citat\":\"Nævnet kan ligeledes tilslutte sig styrelsens opfattelse, hvorefter der ved fastsættelsen af godkendelsesvilkårene bør tages hensyn til Det Danske Stålvalseværks særlige karakter og betydning for såvel lokalsamfundet som for det danske samfund som helhed. Nævnet finder derfor ikke grundlag for i forbindelse med nærværende godkendelse at fastsætte lavere grænseværdier for virksomhedens støjudsendelse end sket i den påklagede afgørelse.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan der meddeles tidsubegrænset godkendelse uden revisionsadgang til støjniveauer langt over de vejledende grænseværdier, og kan revisionsadgangen fastsættes tidligere end supplementsvejledningens ca. 4 år?\",\"svar\":\"Nej til det første. Generelt bør der ikke meddeles tidsubegrænsede godkendelser til støjniveauer op til 25 dB over de vejledende grænseværdier. Nævnet krævede en handlingsplan for de mest udsatte boliger og fastsatte adgang til revision af støjvilkårene fra 1. januar 2002, uanset at supplementsvejledningen angiver ca. 4 år.\",\"type\":\"skoen\",\"bestemmelser\":[\"Supplement til Miljøstyrelsens vejledning om ekstern støj fra virksomheder nr. 3/1996\",\"Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder\"],\"praksisudsagn\":\"Nævnet fandt, at der generelt ikke bør meddeles tidsubegrænsede godkendelser til støjniveauer op til 25 dB over de vejledende grænseværdier. Ved så store støjproblemer og så høje grænseværdier kunne revisionsadgangen fastsættes tidligere end supplementsvejledningens ca. 4 år. Undersøgelser af de mest udsatte boliger kunne kræves, selv om der ikke forelå ændrede produktionsforhold eller teknologiske fremskridt.\",\"afgoerende_fakta\":[\"Boliger ved R2b og R3 kunne modtage op til 10 dB mere støj end referencepunkterne, svarende til ca. 60 dB(A) om natten\",\"De hidtidige undersøgelser belyste ikke de mest udsatte boliger tilstrækkeligt\"],\"citat\":\"Imidlertid bør der efter nævnets opfattelse generelt ikke meddeles tidsubegrænsede godkendelser til støjniveauer, der er op til 25 dB højere end Miljøstyrelsens vejledende grænseværdier.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal klagenævnet efterprøve ikke-påklagede spildevandsvilkår i forhold til en ny bekendtgørelse om kvalitetskrav, der trådte i kraft kort før klageafgørelsen?\",\"svar\":\"Nej. Nævnet fandt ikke grundlag for at efterprøve spildevandsvilkårene. Det henledte amtets opmærksomhed på, at amtsrådet skal bringe allerede meddelte tilladelser i overensstemmelse med bekendtgørelsens krav.\",\"type\":\"proces\",\"bestemmelser\":[\"bekendtgørelse nr. 921 af 8. oktober 1996 om kvalitetskrav for vandområder og krav til udledning af visse farlige stoffer til vandløb, søer eller havet § 3\",\"bekendtgørelse nr. 921 af 8. oktober 1996 om kvalitetskrav for vandområder og krav til udledning af visse farlige stoffer til vandløb, søer eller havet § 10\",\"miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 14, stk. 3-4\"],\"praksisudsagn\":\"Nævnet efterprøvede ikke ikke-påklagede spildevandsvilkår, hvor sagsmaterialet ikke gav mulighed for at vurdere dem i forhold til bekendtgørelsen. Efter bekendtgørelsens § 10 påhviler det amtsrådet at bringe vilkårene i en allerede meddelt spildevandstilladelse i overensstemmelse med bekendtgørelsens krav.\",\"afgoerende_fakta\":[\"Bekendtgørelsen trådte i kraft umiddelbart før Miljøstyrelsens afgørelse\",\"Spildevandsvilkårene var ikke særskilt påklaget\"],\"citat\":\"Nævnet skal imidlertid henlede Frederiksborg Amts opmærksomhed på, at det ifølge bekendtgørelsens § 10 påhviler amtsrådet at bringe vilkårene i en allerede meddelt spildevands-tilladelse i overensstemmelse med bekendtgørelsens krav.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Bør kystnære affaldsdepoter med tungmetalholdigt affald på et sætningsgivende underlag godkendes uden tidsbegrænsning?\",\"svar\":\"Nej. Godkendelsen af de tre depoter blev tidsbegrænset til 8 år med krav om ansøgning om fornyet godkendelse og en redegørelse for permanente løsninger. Nævnet afviste dermed også amtets ønske om at anerkende depoterne som slutdeponeringer.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 33\",\"miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 41, stk. 4\"],\"praksisudsagn\":\"Nævnet fandt ikke grundlag for at tilsidesætte vurderingen af, at der ikke forventes yderligere sætninger, men anså vidensgrundlaget for spinkelt. Under hensyn til depoternes beliggenhed ved fjorden og det vedvarende forureningspotentiale fandt nævnet, at der ikke burde meddeles tidsubegrænset godkendelse. Lokaliseringen skulle vurderes på ny efter retsbeskyttelsesperioden.\",\"afgoerende_fakta\":[\"Depoterne lå umiddelbart ved Roskilde Fjord på op mod 25 m postglaciale, sætningsgivende aflejringer\",\"Der var målt sætninger på 3,5-12 mm på et år\",\"Bundmembranerne var af skeovnsslagge af hidtil ukendt kvalitet\",\"Overdækningen fulgte ikke de normale retningslinjer\",\"Der vil fortsat blive frembragt store affaldsmængder\"],\"citat\":\"Under hensyn til depoternes beliggenhed umiddelbart ved Roskilde Fjord finder nævnet på den ovenfor anførte baggrund ikke, at der bør meddeles en tidsubegrænset godkendelse.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan en godkendelse efter miljøbeskyttelseslovens kapitel 5 knytte tidsbegrænsning eller krav om fjernelse af privatejede affaldsdepoter til tidspunktet for virksomhedens ophør?\",\"svar\":\"Nej. Spørgsmålet om fjernelse må vurderes på grundlag af den viden, der foreligger til den tid. Regulering af de særlige problemer ved privatejede depoter efter ophør kan ikke ske efter kapitel 5, men må i givet fald ske efter § 50. Nævnet er ikke klagemyndighed for afgørelser efter § 50.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) kapitel 5\",\"miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 50\"],\"praksisudsagn\":\"En tidsbegrænsning eller et krav om fjernelse af depoter kan ikke knyttes til virksomhedens eventuelle nedlæggelse. Regulering, der sigter på de særlige problemer ved privatejede depoter, kan ikke ske efter lovens kapitel 5, men må søges gennemført efter § 50.\",\"afgoerende_fakta\":[\"Miljøstyrelsen havde godkendt depoterne, så længe værket er i drift, og forudsat bortskaffelse ved nedlæggelse\",\"Amtet gjorde gældende, at dette overvæltede omkostningerne på det offentlige\"],\"citat\":\"Nævnet finder derimod ikke, at en tidsbegrænsning - eller et eventuelt krav om depoternes fjernelse - kan knyttes til tidspunktet for Det Danske Stålvalseværks eventuelle nedlæggelse. … en regulering, der tager sigte på at løse de særlige problemer, der er forbundet med, at depoterne er privatejede, ikke kan ske i medfør af lovens kapitel 5, men i givet fald skal søges gennemført inden for rammerne af bestemmelserne i lovens § 50.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Fra hvilket tidspunkt regnes retsbeskyttelsesperioden for en godkendelse, der stadfæstes af klagenævnet?\",\"svar\":\"Retsbeskyttelsesperioden regnes fra tidspunktet for nævnets afgørelse. Fristen for ansøgning om ny samlet godkendelse blev derfor fastsat til 7 år fra nævnets afgørelse.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 41, stk. 4\",\"miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 41, stk. 5\"],\"praksisudsagn\":\"Ved klagebehandling regnes retsbeskyttelsesperioden fra tidspunktet for klagenævnets afgørelse. Et vilkår om ansøgning om ny samlet godkendelse i en tidsubegrænset godkendelse forstås som en pligt til at tilvejebringe grundlaget for vilkårsrevision efter retsbeskyttelsesperiodens udløb.\",\"afgoerende_fakta\":[\"Miljøstyrelsens vilkår 2.5 regnede fristen fra styrelsens afgørelse\"],\"citat\":\"Da retsbeskyttelsesperioden skal regnes fra tidspunktet for nævnets afgørelse, kan fristen i vilkår 2.5 fastsættes til 7 år fra nævnets afgørelse.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Sagen angår klager over Miljøstyrelsens afgørelse af 25. november 1996. Miljøstyrelsen stadfæstede heri Frederiksborg Amts miljøgodkendelse fra 1994 af Det Danske Stålvalseværk A/S som helhed og amtets godkendelse fra 1993 af et permanent depot for produktionsaffald efter miljøbeskyttelseslovens § 33. Beboerne ved Hvide Klint klagede over forhold vedrørende produktion og støj, og Frederiksborg Amt klagede over deponering af affald. Den foreliggende tekst indeholder kun sagsfremstillingen om virksomheden, luftforurening, støj og affald. Den slutter, før Miljøklagenævnets vurdering og afgørelse fremgår.",
-  "udfald": "Fremgår ikke af den foreliggende tekst",
-  "projekttype": "stålvalseværk (miljøgodkendelse af listevirksomhed, herunder affaldsdepoter)",
+  "resume": "Sagen angik Miljøstyrelsens stadfæstelse med ændringer af Frederiksborg Amts samlede miljøgodkendelse efter miljøbeskyttelseslovens § 33 af et stålvalseværk og af et særskilt godkendt affaldsdepot. Miljøstyrelsen havde ophævet amtets tidsbegrænsning og godkendt depoterne som midlertidige, så længe værket er i drift. Afgørelsen blev påklaget af en beboergruppe (støj og produktionsudvidelse) og af amtet (depoternes karakter). Nævnet tog også luftforureningen op af egen drift. Nævnet stadfæstede med ændringer: krav om egenkontrol af alle afkast inklusive dioxin, mulighed for at fastsætte emissionsgrænser, handlingsplan og revisionsadgang for støj fra 2002, tidsbegrænsning af depotgodkendelsen til 8 år samt en ny frist for ansøgning om ny godkendelse.",
+  "udfald": "Stadfæstelse med ændringer",
+  "projekttype": "stålvalseværk (listevirksomhed) med affaldsdepoter",
   "klagertyper": [
    "nabo",
    "myndighed"
   ],
-  "retsspoergsmaal": [],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Kan et vilkår i en miljøgodkendelse tillade produktionsudvidelser ud over det godkendte niveau mod anmeldelse, også når udvidelsen kræver nye rensningsforanstaltninger for at overholde gældende vilkår?",
+    "svar": "Nej. En produktionsudvidelse er godkendelsespligtig, hvis den kræver nye rensningsforanstaltninger for at overholde vilkårene. Denne retstilstand kan ikke fraviges eller omgås ved den måde, vilkårene udformes på. Nævnet forstod Miljøstyrelsens vilkår i overensstemmelse hermed.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 33, stk. 1, 2. pkt."
+    ],
+    "praksisudsagn": "Efter hidtidig rets- og administrativ praksis om miljøbeskyttelseslovens § 33 er en produktionsudvidelse godkendelsespligtig, hvis den kræver nye rensningsforanstaltninger for at overholde gældende vilkår. Godkendelsespligten kan ikke fraviges eller omgås ved udformningen af vilkårene i en miljøgodkendelse.",
+    "afgoerende_fakta": [
+     "Miljøstyrelsen havde ophævet den faste produktionsgrænse og tilladt udvidelse med det eksisterende anlæg mod anmeldelse, hvis alle vilkår overholdes",
+     "Virksomheden ønskede vilkåret opretholdt uden nævnets fortolkningsbidrag"
+    ],
+    "citat": "Det bemærkes herved, at nævnet må forstå Miljøstyrelsens afgørelse således, at en produktionsudvidelse også er godkendelsespligtig, hvis udvidelsen kræver, at der gennemføres nye rensningsforanstaltninger, for at gældende vilkår kan overholdes. Dette følger af den forståelse af bestemmelsen i lovens § 33, som er lagt til grund i hidtidig rets- og administrativ praksis.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er der grundlag for at tilsidesætte myndighedernes vurdering af, at en udvidelse af driftstiden til døgndrift alle ugens dage er nødvendig for virksomhedens rentabilitet?",
+    "svar": "Nej. Nævnet fandt ikke grundlag for at tilsidesætte vurderingen og begrundede det ikke nærmere.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 33"
+    ],
+    "praksisudsagn": "Nævnet fandt ikke grundlag for at tilsidesætte amtets og Miljøstyrelsens vurdering af, at en udvidelse af driftstiden var nødvendig af hensyn til virksomhedens rentabilitet.",
+    "afgoerende_fakta": [
+     "Pladeværket og Kontiværket fik udvidet driftstiden til 7-døgnsdrift",
+     "Støjen oversteg i forvejen de vejledende grænseværdier væsentligt"
+    ],
+    "citat": "Frederiksborg Amt og Miljøstyrelsen har anset udvidelsen af driftstiden nødvendig af hensyn til værkets rentabilitet. Nævnet har ikke grundlag for at tilsidesætte denne vurdering.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan klagenævnet ved behandlingen af en klage over en samlet miljøgodkendelse prøve og ændre vilkår om forhold, som ikke er specifikt påklaget?",
+    "svar": "Ja. Nævnet prøvede og ændrede vilkårene om luftforurening, selv om de ikke var påklaget, fordi luftforureningen var virksomhedens væsentligste bidrag til forurening af omgivelserne.",
+    "type": "proces",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet fandt anledning til at prøve godkendelsesvilkår om luftforurening, som ikke var specifikt påklaget. Det lagde vægt på, at luftforureningen udgjorde virksomhedens væsentligste bidrag til forureningen af omgivelserne.",
+    "afgoerende_fakta": [
+     "Klagerne angik alene støj, produktion og depoter",
+     "Luftforureningen var den væsentligste forurening af fjord og landarealer",
+     "Flere vejledende B-værdier var ikke overholdt"
+    ],
+    "citat": "Luftforureningen fra Det Danske Stålvalseværk må anses for at udgøre virksomhedens væsentligste bidrag til forurening af omgivelserne, herunder såvel af fjorden som af de omkringliggende landarealer. Nævnet har bl.a. under hensyn hertil fundet anledning til at foretage en nærmere vurdering af godkendelsesvilkårene om luftforurening, uanset at dette spørgsmål ikke er påklaget specifikt til nævnet.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal egenkontrollen af luftforurening i en miljøgodkendelse omfatte alle virksomhedens afkast, herunder mindre betydende afkast, og kan der stilles krav om dioxinmålinger?",
+    "svar": "Ja. Egenkontrollen bør principielt omfatte al forurening og alle afkast, som også bør indgå i OML-beregningen. Målinger kan dog undlades, hvor der foreligger rimelig sikker viden om forureningen fra et afkast, som tilsynsmyndigheden kan acceptere. Nævnet fastsatte et nyt vilkår 61 om et egenkontrolprogram for alle afkast med dioxinmålinger. En uafsluttet korrespondance mellem virksomhed og amt kunne ikke træde i stedet for et godkendt egenkontrolprogram.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 33"
+    ],
+    "praksisudsagn": "Den forurening, der godkendes og kontrolleres gennem egenkontrollen, bør principielt omfatte al forurening fra virksomheden, så der opnås et troværdigt billede af luftforureningen. Unødvendige måleudgifter bør dog undgås, hvor der foreligger rimelig sikker viden, som tilsynsmyndigheden kan acceptere. Efter oplysningerne om det mulige omfang af dioxinemissionen fandt nævnet det nødvendigt med udtrykkelige vilkår om dioxinmålinger.",
+    "afgoerende_fakta": [
+     "Ca. 160 afkast, men kun de 46 mest betydende var målt",
+     "Over 100 afkast betegnet som mindre betydende indgik ikke i OML-beregningen",
+     "Dioxinmålinger pegede på en udledning i størrelsesordenen 10 g/år med varierende koncentrationer",
+     "Korrespondancen om egenkontrol fremstod som uafsluttet"
+    ],
+    "citat": "Nævnet bemærker herved, at den forurening som godkendes og kontrolleres gennem egenkontrollen principielt bør omfatte al forurening fra virksomheden.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Bør vilkår om luftforurening i en miljøgodkendelse indeholde emissionsgrænser, selv om immissionskrav (B-værdier) er fastsat og de vejledende emissionsgrænser formentlig overholdes?",
+    "svar": "Ja. Vilkår om luftforurening bør indeholde emissionsgrænser. De vejledende emissionsgrænser bør ikke kunne overholdes ved at bruge uforholdsvis store luftmængder. Amtet blev på grundlag af en redegørelse fra virksomheden givet adgang til at fastsætte emissionsgrænser og grænser for luftmængder for hvert afkast, også for dioxin.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "Miljøstyrelsens vejledning nr. 6/1990 om begrænsning af luftforurening fra virksomheder"
+    ],
+    "praksisudsagn": "Nævnet fandt, at vilkår om luftforurening bør indeholde emissionsgrænser, som ikke bør overskrides, og at det er almindelig praksis at fastsætte både emissionsgrænser og B-værdier. Grænserne skal fastsættes under hensyn til de udsendte luftmængder, da de vejledende emissionsgrænser ikke bør kunne overholdes ved brug af uforholdsvis store luftmængder.",
+    "afgoerende_fakta": [
+     "Massestrømmene for støv og tungmetaller oversteg vejledningens massestrømsgrænser",
+     "Overholdelsen af emissionsgrænserne skyldtes meget store luftmængder",
+     "Godkendelsen indeholdt ingen emissionsgrænser"
+    ],
+    "citat": "Det er nævnets opfattelse, at vilkår om luftforurening bør indeholde grænseværdier for emissionskoncentrationen (emissionsgrænser) som ikke bør overskrides.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan der i en godkendelse af en bestående, samfundsmæssigt betydningsfuld virksomhed fastsættes støjgrænser væsentligt over de vejledende grænseværdier?",
+    "svar": "Ja. Nævnet fandt ikke grundlag for at fastsætte lavere støjgrænser end Miljøstyrelsen. Det lagde vægt på de meget store omkostninger ved yderligere støjdæmpning og virksomhedens særlige betydning for lokalsamfundet og samfundet som helhed.",
+    "type": "skoen",
+    "bestemmelser": [
+     "Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder",
+     "Supplement til Miljøstyrelsens vejledning om ekstern støj fra virksomheder nr. 3/1996"
+    ],
+    "praksisudsagn": "Efter supplementsvejledningen kan der efter en konkret teknisk-økonomisk vurdering gives tillæg til de vejledende støjgrænser, herunder tillæg over 10 dB ved stor samfundsmæssig betydning. Nævnet lagde vægt på de meget store omkostninger ved støjdæmpning og virksomhedens særlige karakter og betydning.",
+    "afgoerende_fakta": [
+     "Udgiften til yderligere støjdæmpning var ca. 10 mio. kr. pr. dB",
+     "Støjdæmpningsplanen kostede ca. 68-100 mio. kr.",
+     "Virksomheden havde stor beskæftigelse og genanvendte stort set landets skrot",
+     "Overskridelserne var 10-15 dB i referencepunkterne og op til ca. 25 dB ved de mest belastede boliger"
+    ],
+    "citat": "Nævnet kan ligeledes tilslutte sig styrelsens opfattelse, hvorefter der ved fastsættelsen af godkendelsesvilkårene bør tages hensyn til Det Danske Stålvalseværks særlige karakter og betydning for såvel lokalsamfundet som for det danske samfund som helhed. Nævnet finder derfor ikke grundlag for i forbindelse med nærværende godkendelse at fastsætte lavere grænseværdier for virksomhedens støjudsendelse end sket i den påklagede afgørelse.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan der meddeles tidsubegrænset godkendelse uden revisionsadgang til støjniveauer langt over de vejledende grænseværdier, og kan revisionsadgangen fastsættes tidligere end supplementsvejledningens ca. 4 år?",
+    "svar": "Nej til det første. Generelt bør der ikke meddeles tidsubegrænsede godkendelser til støjniveauer op til 25 dB over de vejledende grænseværdier. Nævnet krævede en handlingsplan for de mest udsatte boliger og fastsatte adgang til revision af støjvilkårene fra 1. januar 2002, uanset at supplementsvejledningen angiver ca. 4 år.",
+    "type": "skoen",
+    "bestemmelser": [
+     "Supplement til Miljøstyrelsens vejledning om ekstern støj fra virksomheder nr. 3/1996",
+     "Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder"
+    ],
+    "praksisudsagn": "Nævnet fandt, at der generelt ikke bør meddeles tidsubegrænsede godkendelser til støjniveauer op til 25 dB over de vejledende grænseværdier. Ved så store støjproblemer og så høje grænseværdier kunne revisionsadgangen fastsættes tidligere end supplementsvejledningens ca. 4 år. Undersøgelser af de mest udsatte boliger kunne kræves, selv om der ikke forelå ændrede produktionsforhold eller teknologiske fremskridt.",
+    "afgoerende_fakta": [
+     "Boliger ved R2b og R3 kunne modtage op til 10 dB mere støj end referencepunkterne, svarende til ca. 60 dB(A) om natten",
+     "De hidtidige undersøgelser belyste ikke de mest udsatte boliger tilstrækkeligt"
+    ],
+    "citat": "Imidlertid bør der efter nævnets opfattelse generelt ikke meddeles tidsubegrænsede godkendelser til støjniveauer, der er op til 25 dB højere end Miljøstyrelsens vejledende grænseværdier.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal klagenævnet efterprøve ikke-påklagede spildevandsvilkår i forhold til en ny bekendtgørelse om kvalitetskrav, der trådte i kraft kort før klageafgørelsen?",
+    "svar": "Nej. Nævnet fandt ikke grundlag for at efterprøve spildevandsvilkårene. Det henledte amtets opmærksomhed på, at amtsrådet skal bringe allerede meddelte tilladelser i overensstemmelse med bekendtgørelsens krav.",
+    "type": "proces",
+    "bestemmelser": [
+     "bekendtgørelse nr. 921 af 8. oktober 1996 om kvalitetskrav for vandområder og krav til udledning af visse farlige stoffer til vandløb, søer eller havet § 3",
+     "bekendtgørelse nr. 921 af 8. oktober 1996 om kvalitetskrav for vandområder og krav til udledning af visse farlige stoffer til vandløb, søer eller havet § 10",
+     "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 14, stk. 3-4"
+    ],
+    "praksisudsagn": "Nævnet efterprøvede ikke ikke-påklagede spildevandsvilkår, hvor sagsmaterialet ikke gav mulighed for at vurdere dem i forhold til bekendtgørelsen. Efter bekendtgørelsens § 10 påhviler det amtsrådet at bringe vilkårene i en allerede meddelt spildevandstilladelse i overensstemmelse med bekendtgørelsens krav.",
+    "afgoerende_fakta": [
+     "Bekendtgørelsen trådte i kraft umiddelbart før Miljøstyrelsens afgørelse",
+     "Spildevandsvilkårene var ikke særskilt påklaget"
+    ],
+    "citat": "Nævnet skal imidlertid henlede Frederiksborg Amts opmærksomhed på, at det ifølge bekendtgørelsens § 10 påhviler amtsrådet at bringe vilkårene i en allerede meddelt spildevands-tilladelse i overensstemmelse med bekendtgørelsens krav.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Bør kystnære affaldsdepoter med tungmetalholdigt affald på et sætningsgivende underlag godkendes uden tidsbegrænsning?",
+    "svar": "Nej. Godkendelsen af de tre depoter blev tidsbegrænset til 8 år med krav om ansøgning om fornyet godkendelse og en redegørelse for permanente løsninger. Nævnet afviste dermed også amtets ønske om at anerkende depoterne som slutdeponeringer.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 33",
+     "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 41, stk. 4"
+    ],
+    "praksisudsagn": "Nævnet fandt ikke grundlag for at tilsidesætte vurderingen af, at der ikke forventes yderligere sætninger, men anså vidensgrundlaget for spinkelt. Under hensyn til depoternes beliggenhed ved fjorden og det vedvarende forureningspotentiale fandt nævnet, at der ikke burde meddeles tidsubegrænset godkendelse. Lokaliseringen skulle vurderes på ny efter retsbeskyttelsesperioden.",
+    "afgoerende_fakta": [
+     "Depoterne lå umiddelbart ved Roskilde Fjord på op mod 25 m postglaciale, sætningsgivende aflejringer",
+     "Der var målt sætninger på 3,5-12 mm på et år",
+     "Bundmembranerne var af skeovnsslagge af hidtil ukendt kvalitet",
+     "Overdækningen fulgte ikke de normale retningslinjer",
+     "Der vil fortsat blive frembragt store affaldsmængder"
+    ],
+    "citat": "Under hensyn til depoternes beliggenhed umiddelbart ved Roskilde Fjord finder nævnet på den ovenfor anførte baggrund ikke, at der bør meddeles en tidsubegrænset godkendelse.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan en godkendelse efter miljøbeskyttelseslovens kapitel 5 knytte tidsbegrænsning eller krav om fjernelse af privatejede affaldsdepoter til tidspunktet for virksomhedens ophør?",
+    "svar": "Nej. Spørgsmålet om fjernelse må vurderes på grundlag af den viden, der foreligger til den tid. Regulering af de særlige problemer ved privatejede depoter efter ophør kan ikke ske efter kapitel 5, men må i givet fald ske efter § 50. Nævnet er ikke klagemyndighed for afgørelser efter § 50.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) kapitel 5",
+     "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 50"
+    ],
+    "praksisudsagn": "En tidsbegrænsning eller et krav om fjernelse af depoter kan ikke knyttes til virksomhedens eventuelle nedlæggelse. Regulering, der sigter på de særlige problemer ved privatejede depoter, kan ikke ske efter lovens kapitel 5, men må søges gennemført efter § 50.",
+    "afgoerende_fakta": [
+     "Miljøstyrelsen havde godkendt depoterne, så længe værket er i drift, og forudsat bortskaffelse ved nedlæggelse",
+     "Amtet gjorde gældende, at dette overvæltede omkostningerne på det offentlige"
+    ],
+    "citat": "Nævnet finder derimod ikke, at en tidsbegrænsning - eller et eventuelt krav om depoternes fjernelse - kan knyttes til tidspunktet for Det Danske Stålvalseværks eventuelle nedlæggelse. … en regulering, der tager sigte på at løse de særlige problemer, der er forbundet med, at depoterne er privatejede, ikke kan ske i medfør af lovens kapitel 5, men i givet fald skal søges gennemført inden for rammerne af bestemmelserne i lovens § 50.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Fra hvilket tidspunkt regnes retsbeskyttelsesperioden for en godkendelse, der stadfæstes af klagenævnet?",
+    "svar": "Retsbeskyttelsesperioden regnes fra tidspunktet for nævnets afgørelse. Fristen for ansøgning om ny samlet godkendelse blev derfor fastsat til 7 år fra nævnets afgørelse.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 41, stk. 4",
+     "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 41, stk. 5"
+    ],
+    "praksisudsagn": "Ved klagebehandling regnes retsbeskyttelsesperioden fra tidspunktet for klagenævnets afgørelse. Et vilkår om ansøgning om ny samlet godkendelse i en tidsubegrænset godkendelse forstås som en pligt til at tilvejebringe grundlaget for vilkårsrevision efter retsbeskyttelsesperiodens udløb.",
+    "afgoerende_fakta": [
+     "Miljøstyrelsens vilkår 2.5 regnede fristen fra styrelsens afgørelse"
+    ],
+    "citat": "Da retsbeskyttelsesperioden skal regnes fra tidspunktet for nævnets afgørelse, kan fristen i vilkår 2.5 fastsættes til 7 år fra nævnets afgørelse.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
   "praksisaendring": {
    "aendres": false,
    "begrundelse": null
   }
  },
- "verifikation": []
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 33, stk. 1, 2. pkt.",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 6/1990 om begrænsning af luftforurening fra virksomheder",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "Supplement til Miljøstyrelsens vejledning om ekstern støj fra virksomheder nr. 3/1996",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "Supplement til Miljøstyrelsens vejledning om ekstern støj fra virksomheder nr. 3/1996",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "bekendtgørelse nr. 921 af 8. oktober 1996 om kvalitetskrav for vandområder og krav til udledning af visse farlige stoffer til vandløb, søer eller havet § 3",
+     "retsakt_key": null,
+     "paragraf": "3",
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "bekendtgørelse nr. 921 af 8. oktober 1996 om kvalitetskrav for vandområder og krav til udledning af visse farlige stoffer til vandløb, søer eller havet § 10",
+     "retsakt_key": null,
+     "paragraf": "10",
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 14, stk. 3-4",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "14",
+     "key": "miljøbeskyttelsesloven § 14",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 33",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 41, stk. 4",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "41",
+     "key": "miljøbeskyttelsesloven § 41",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "med_udeladelser",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) kapitel 5",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 50",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "50",
+     "key": "miljøbeskyttelsesloven § 50",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøbeskyttelsesloven (lov nr. 358 af 6. juni 1991) § 41, stk. 4",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "41",
+     "key": "miljøbeskyttelsesloven § 41",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
 }

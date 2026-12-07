@@ -1,13 +1,13 @@
 {
  "id": "3b073e51-e8bb-450a-89c9-9e1835f56e1c",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v2",
- "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01TKunz93MFZ7BNubwWVSf2b",
  "usage": {
-  "input_tokens": 10937,
-  "output_tokens": 5411,
+  "input_tokens": 12282,
+  "output_tokens": 5541,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 5276
+  "cache_read_input_tokens": 5518
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -29,95 +29,110 @@
    "natur/Natura 2000"
   ]
  },
- "kilde_tegn": 22986,
+ "kilde_tegn": 25876,
  "fuld_tekst": false,
- "oprettet": "2026-12-07T12:55:56",
- "svar_tekst": "{\"resume\":\"Miljøstyrelsen meddelte tilladelse efter havmiljøloven § 26 til klapning af 35.000 m3 oprensningsmateriale fra Flådestation Korsør på en klapplads i Smålandsfarvandets åbne del. Nævnet stadfæstede i januar 2025 tilladelsen, men genoptog efter anmodning fra klager sagen og traf ny afgørelse, der erstatter den tidligere. Nævnet fandt, at klapning ikke er omfattet af miljøvurderingslovens bilag 1 eller 2, og fandt ikke grundlag for at tilsidesætte styrelsens vurderinger af påvirkningen af vandområde 206 (herunder kumulation), Natura 2000-områder og bilag IV-arten marsvin. Tilladelsen blev stadfæstet med forlængelse af gyldighedsperioden svarende til nævnets sagsbehandlingstid.\",\"udfald\":\"Stadfæstelse med ændring af vilkår (gyldighedsperiode)\",\"projekttype\":\"klapning af havnesediment\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan nævnet ved klage over en afgørelse efter havmiljøloven tage stilling til alternative bortskaffelsesmuligheder som deponering på land eller afvanding?\",\"svar\":\"Nej. Nævnet kan kun tage stilling til forhold omfattet af havmiljølovgivningen og tog derfor ikke stilling til klagepunktet om deponering på land, geotubes eller afvandingslaguner.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"Ved klager over afgørelser efter havmiljøloven kan nævnet kun tage stilling til forhold, der er omfattet af havmiljølovgivningen; klagepunkter om alternativ håndtering af materialet på land ligger uden for prøvelsen.\",\"afgoerende_fakta\":[\"Klager rejste spørgsmål om deponering på land, afvanding i geotubes eller afvandingslaguner\"],\"citat\":\"Miljø- og Fødevareklagenævnet bemærker, at nævnet ved behandlingen af klager over afgørelser efter havmiljøloven kun kan tage stilling til forhold, der er omfattet af havmiljølovgivningen. Nævnet tager derfor ikke stilling til klagepunktet vedrørende muligheden for deponering på land, afvanding i geotubes eller afvandingslaguner.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er klapning af oprensnings- og uddybningsmateriale efter havmiljøloven § 26 omfattet af miljøvurderingslovens bilag 1 eller 2, herunder som anlæg til bortskaffelse af affald eller opfyldning på søterritoriet?\",\"svar\":\"Nej. Klapning er ikke omfattet af bilag 1 eller 2. Materialet er undtaget fra affaldsrammedirektivet efter dets artikel 2, stk. 3, og undtagelsen gælder også affaldsbegrebet i VVM-direktivet, så der er ikke tale om anlæg til bortskaffelse af affald. Bilag 2, pkt. 10, litra l, omfatter alene opfyldning med henblik på landindvinding.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøvurderingsloven § 2, stk. 1, nr. 2\",\"miljøvurderingsloven bilag 2, pkt. 11, litra b\",\"miljøvurderingsloven bilag 2, pkt. 10, litra l\",\"affaldsrammedirektivet artikel 2, stk. 3\",\"klapbekendtgørelsen § 2, nr. 3\",\"klapbekendtgørelsen § 2, nr. 4\",\"havmiljøloven § 26, stk. 3\"],\"praksisudsagn\":\"Bilag 1 og 2 til miljøvurderingsloven angiver udtømmende, hvilke projekter der kan være miljøvurderingspligtige, og klapning i sig selv er ikke omfattet. Oprensnings- og uddybningsmateriale, der klappes efter havmiljøloven § 26, er undtaget fra affaldsrammedirektivet efter artikel 2, stk. 3, og undtagelsen gælder også affaldsbegrebet i VVM-direktivet, hvorfor klapning ikke er anlæg til bortskaffelse af affald. Opfyldning på søterritoriet i bilag 2, pkt. 10, litra l, omfatter alene opfyldning med henblik på landindvinding.\",\"afgoerende_fakta\":[\"Klapning af 35.000 m3 oprensningsmateriale fra en havn/flådestation\",\"Klapning forudsætter efter havmiljøloven, at materialet kun indeholder uvæsentlige mængder miljøfarlige stoffer\",\"Klapningen skete ikke med henblik på landindvinding\"],\"citat\":\"Affaldsrammedirektivets artikel 2, stk. 3, sammenholdt med reglerne i havmiljøloven og klapbekendtgørelsen må derfor efter Miljø- og Fødevareklagenævnets vurdering forstås sådan, at oprensnings- og uddybningsmateriale, der klappes i henhold til havmiljølovens § 26, er undtaget fra affaldsrammedirektivet, hvorfor der ikke kan være tale om anlæg til bortskaffelse af affald. Det er endvidere nævnets vurdering, at undtagelsen efter affaldsrammedirektivet også finder anvendelse på affaldsbegrebet, som dette er anvendt i VVM-direktivet.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Vil klapning af materiale, hvis indhold af et stof overskrider sedimentets miljøkvalitetskrav, medføre en forringelse af den kemiske tilstand i et vandområde i strid med indsatsbekendtgørelsens § 8, når kravet i vandområdets sediment ikke overskrides som følge af klapningen?\",\"svar\":\"Nævnet fandt ikke grundlag for at tilsidesætte styrelsens vurdering af, at der ikke sker fald i tilstandsklasse for klaprelevante stoffer, idet miljøkvalitetskravene i vandområdets sediment ikke overskrides med klapningen, selv om antracenkoncentrationen i klapmaterialet overskred kravet.\",\"type\":\"skoen\",\"bestemmelser\":[\"indsatsbekendtgørelsen § 8, stk. 1\",\"indsatsbekendtgørelsen § 8, stk. 3\",\"vandrammedirektivet artikel 4, stk. 1, litra a, nr. i\"],\"praksisudsagn\":\"Nævnet prøver myndighedens vurdering af forringelse af den kemiske tilstand tilbageholdende og lægger vægt på, om miljøkvalitetskravene i vandområdets sediment bliver overskredet som følge af klapningen; at koncentrationen i selve klapmaterialet overskrider kravet, førte ikke i sig selv til tilsidesættelse.\",\"afgoerende_fakta\":[\"Vandområdets samlede kemiske tilstand er ikke-god pga. overskridelse for bly, kviksølv og cadmium i biota\",\"Antracen i klapmateriale 0,0650 mg/kg TS mod krav 0,00984 mg/kg TS\",\"Cadmium i klapmateriale 0,45 mg/kg TS mod krav 3,686 mg/kg TS\",\"Sedimentkoncentrationer i vandområdet overskrider ikke kravene for cadmium og antracen\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder ikke grundlag for at tilsidesætte Miljøstyrelsens vurdering af, at der ikke som følge af den tilladte klapning vil ske et fald i tilstandsklasse for klaprelevante miljøfarlige forurenende stoffer, herunder antracen og cadmium, hvorfor klapningen ikke vil medføre en forringelse af den kemiske tilstand i vandområde 206 … Nævnet har ved vurderingen lagt vægt på, at miljøkvalitetskravene i vandområde 206 med klapningen ikke bliver overskredet.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvilke klaptilladelser skal indgå i vurderingen af kumulerende effekter på et vandområdes kemiske tilstand efter indsatsbekendtgørelsens § 8, stk. 5?\",\"svar\":\"Vurderingen skal ske på baggrund af alle relevante klaptilladelser i vandområdet, ikke kun de aktuelle. Da kravene i sedimentet heller ikke blev overskredet med alle 19 relevante tilladelser, fandt nævnet ikke anledning til at tilsidesætte styrelsens vurdering.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"indsatsbekendtgørelsen § 8, stk. 5\"],\"praksisudsagn\":\"Kumulerende effekter på et vandområdes kemiske tilstand skal vurderes på baggrund af alle relevante klaptilladelser i vandområdet og ikke alene de aktuelle klaptilladelser; uudnyttede tilladelser kan indgå med 0 m3.\",\"afgoerende_fakta\":[\"Styrelsen medtog under den genoptagne sag 19 klaptilladelser til vandområdet\",\"Uudnyttet tilladelse indgik med 0 m3\",\"Cadmium 0,370 og antracen 0,003 mg/kg TS i sediment, under kravene\"],\"citat\":\"Nævnet har ved vurderingen forudsat, at de kumulerende effekter skal vurderes på baggrund af alle relevante klaptilladelser i vandområde 206, og ikke alene de aktuelle klaptilladelser.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er der grundlag for at tilsidesætte en væsentlighedsvurdering, hvorefter en tidsbegrænset klapning ikke påvirker udpegningsgrundlaget i nærliggende Natura 2000-områder væsentligt?\",\"svar\":\"Nej. Nævnet tilsidesatte ikke vurderingen, da relevant viden om arters levesteder, fødesøgningsområder, naturtyper, strømforhold og sedimentfaner var inddraget, klapningen var tidsbegrænset uden varige forandringer, og området i forvejen er trafikeret.\",\"type\":\"skoen\",\"bestemmelser\":[\"habitatbekendtgørelsen § 6, stk. 1\",\"habitatbekendtgørelsen § 6, stk. 2\",\"habitatbekendtgørelsen § 7, stk. 11, nr. 1\",\"habitatdirektivet artikel 6, stk. 3\"],\"praksisudsagn\":\"Et projekt skal anses for at kunne påvirke et Natura 2000-område væsentligt, hvis det risikerer at skade bevaringsmålsætningen, og forsigtighedsprincippet gælder. Nævnet tilsidesætter ikke myndighedens væsentlighedsvurdering, når relevant viden om arters levesteder og sedimentfaners mulige påvirkning er inddraget, og påvirkningen er midlertidig.\",\"afgoerende_fakta\":[\"Inddragelse af viden om levesteder, fødesøgningsområder og marine naturtyper i forhold til øst-vestgående strøm og sedimentfaner\",\"Klapningen er tidsmæssigt begrænset uden varige forandringer\",\"Smålandsfarvandet er i forvejen relativt trafikeret\"],\"citat\":\"Nævnet har ved vurderingen lagt vægt på, at der i væsentlighedsvurderingen er inddraget relevant viden og tilgængelige oplysninger om udpegede arters konkrete levesteder og fødesøgningsområder samt om nærliggende marine naturtyper i forhold til øst-vestgående strømforhold og sedimentfaners mulige påvirkning.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er der grundlag for at tilsidesætte myndighedens vurdering af, at en tidsbegrænset klapning ikke beskadiger eller ødelægger marsvins yngle- eller rasteområder?\",\"svar\":\"Nej. Der er ikke unikke levesteder eller gydepladser for fisk nær klappladsen, klapningen er tidsbegrænset, og klapning er ikke angivet som trussel mod marsvinebestanden i Bælthavet.\",\"type\":\"skoen\",\"bestemmelser\":[\"habitatbekendtgørelsen § 10, stk. 1, nr. 1\",\"habitatbekendtgørelsen § 7\",\"habitatbekendtgørelsen § 10, stk. 2\"],\"praksisudsagn\":\"Nævnet tilsidesætter ikke myndighedens vurdering af, at den økologiske funktionalitet af bilag IV-arters yngle- og rasteområder ikke beskadiges, når der ikke er unikke levesteder eller fødegrundlag nær projektet, påvirkningen er tidsbegrænset, og aktiviteten ikke er angivet som trussel mod bestanden.\",\"afgoerende_fakta\":[\"Ingen unikke levesteder eller gydepladser for fisk nær klappladsen\",\"Klapningen er tidsmæssigt begrænset\",\"Klapning ikke angivet som trussel mod marsvin i Bælthavet\"],\"citat\":\"Nævnet har ved vurderingen lagt vægt på, at der ikke er unikke levesteder eller gydepladser for fisk nær klappladsen og dermed for fødegrundlaget for marsvin, at klapningen er tidsmæssigt begrænset, og at klapning ikke er angivet som en trussel mod bestanden af marsvin i Bælthavet.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal gyldighedsperioden for en tidsbegrænset klaptilladelse forlænges, når klagen har opsættende virkning?\",\"svar\":\"Ja. Nævnet ændrede vilkåret om gyldighedsperiode svarende til en forlængelse med nævnets sagsbehandlingstid, så tilladelsen gælder i 2 år fra nævnets afgørelse.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"havmiljøloven § 53, stk. 2\"],\"praksisudsagn\":\"Når en tidsbegrænset klaptilladelse påklages, og klagen har opsættende virkning efter havmiljøloven § 53, stk. 2, ændrer nævnet gyldighedsperioden svarende til en forlængelse med nævnets sagsbehandlingstid.\",\"afgoerende_fakta\":[\"Tilladelsen var tidsbegrænset til 2 år\",\"Klagen havde opsættende virkning\"],\"citat\":\"Idet der er tale om en tidsbegrænset tilladelse gældende i 2 år, jf. vilkår A, og klagen har opsættende virkning, jf. havmiljølovens § 53, stk. 2, ændrer Miljø- og Fødevareklagenævnet tilladelsens gyldighedsperiode svarende til en forlængelse med nævnets sagsbehandlingstid.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-07T13:20:56",
+ "svar_tekst": "{\"resume\":\"Sagen angår Miljøstyrelsens tilladelse efter havmiljøloven til klapning af 35.000 m3 oprensningsmateriale fra Flådestation Korsør på en klapplads i Smålandsfarvandets åbne del. Nævnet havde tidligere stadfæstet tilladelsen med ændret gyldighedsperiode, men genoptog sagen efter anmodning fra klager. Nævnet fandt, at klapning ikke er omfattet af miljøvurderingslovens bilag 1 eller 2, og fandt ikke grundlag for at tilsidesætte styrelsens vurderinger af påvirkningen af vandområde 206 (herunder kumulation), Natura 2000-områder og bilag IV-arten marsvin. Tilladelsen blev stadfæstet med ændring af gyldighedsperioden svarende til nævnets sagsbehandlingstid, og afgørelsen erstatter nævnets tidligere afgørelse.\",\"udfald\":\"Stadfæstelse med ændring\",\"projekttype\":\"klapning af oprensningsmateriale fra havn\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan nævnet ved behandling af en klage over en klaptilladelse efter havmiljøloven tage stilling til alternativer som deponering på land eller afvanding?\",\"svar\":\"Nej. Nævnet kan kun tage stilling til forhold omfattet af havmiljølovgivningen og tog derfor ikke stilling til klagepunktet om deponering på land, afvanding i geotubes eller afvandingslaguner.\",\"type\":\"formalitet\",\"bestemmelser\":[\"lov om Miljø- og Fødevareklagenævnet § 11, stk. 1\"],\"praksisudsagn\":\"Ved klager over afgørelser efter havmiljøloven kan nævnet kun tage stilling til forhold, der er omfattet af havmiljølovgivningen; klagepunkter om alternative bortskaffelsesmetoder på land behandles derfor ikke.\",\"afgoerende_fakta\":[\"Klager havde anført muligheden for deponering på land, afvanding i geotubes eller afvandingslaguner\"],\"citat\":\"Miljø- og Fødevareklagenævnet bemærker, at nævnet ved behandlingen af klager over afgørelser efter havmiljøloven kun kan tage stilling til forhold, der er omfattet af havmiljølovgivningen. Nævnet tager derfor ikke stilling til klagepunktet vedrørende muligheden for deponering på land, afvanding i geotubes eller afvandingslaguner.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er klapning af oprensnings- og uddybningsmateriale omfattet af miljøvurderingslovens bilag 1 eller 2, herunder bilag 2, pkt. 11, litra b, om anlæg til bortskaffelse af affald?\",\"svar\":\"Nej. Klapning er i sig selv ikke omfattet af bilag 1 eller 2. Materiale, der klappes efter havmiljølovens § 26, er undtaget fra affaldsrammedirektivet efter dettes artikel 2, stk. 3, og undtagelsen gælder også affaldsbegrebet i VVM-direktivet, så der er ikke tale om anlæg til bortskaffelse af affald.\",\"type\":\"eu_ret\",\"bestemmelser\":[\"miljøvurderingsloven § 2, stk. 1, nr. 2\",\"miljøvurderingsloven bilag 2, pkt. 11, litra b\",\"affaldsrammedirektivet artikel 2, stk. 3\",\"havmiljøloven § 26, stk. 3\",\"klapbekendtgørelsen § 2, nr. 3\",\"klapbekendtgørelsen § 2, nr. 4\"],\"praksisudsagn\":\"Bilag 1 og 2 til miljøvurderingsloven angiver udtømmende, hvilke projekter der kan være omfattet af miljøvurdering, og klapning er ikke omfattet. Affaldsrammedirektivets artikel 2, stk. 3, sammenholdt med havmiljøloven og klapbekendtgørelsen forstås sådan, at oprensnings- og uddybningsmateriale, der klappes efter havmiljølovens § 26, er undtaget fra affaldsrammedirektivet, og undtagelsen finder også anvendelse på affaldsbegrebet i VVM-direktivet.\",\"afgoerende_fakta\":[\"Tilladelsen angik klapning af oprensningsmateriale efter havmiljølovens § 26\",\"Klapning forudsætter, at materialet kun indeholder uvæsentlige mængder af miljøfarlige stoffer, jf. havmiljølovens § 26, stk. 3\"],\"citat\":\"Affaldsrammedirektivets artikel 2, stk. 3, sammenholdt med reglerne i havmiljøloven og klapbekendtgørelsen må derfor efter Miljø- og Fødevareklagenævnets vurdering forstås sådan, at oprensnings- og uddybningsmateriale, der klappes i henhold til havmiljølovens § 26, er undtaget fra affaldsrammedirektivet, hvorfor der ikke kan være tale om anlæg til bortskaffelse af affald.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er klapning omfattet af miljøvurderingslovens bilag 2, pkt. 10, litra l, om opfyldning på søterritoriet?\",\"svar\":\"Nej. Opfyldning efter dette bilagspunkt omfatter alene opfyldning med henblik på landindvinding, hvilket ikke var tilfældet.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøvurderingsloven bilag 2, pkt. 10, litra l\"],\"praksisudsagn\":\"Ved opfyldning på søterritoriet efter miljøvurderingslovens bilag 2, pkt. 10, litra l, forstås alene opfyldning med henblik på landindvinding.\",\"afgoerende_fakta\":[\"Klapningen skete ikke med henblik på landindvinding\"],\"citat\":\"klapning heller ikke er omfattet af miljøvurderingslovens bilag 2, pkt. 10, litra l, om opfyldning på søterritoriet, da der ved opfyldning efter dette bilagspunkt alene skal forstås opfyldning med henblik på landindvinding, hvilket der ikke er tale om i den konkrete sag.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Vil klapning af materiale, hvor koncentrationen af et stof overstiger miljøkvalitetskravet for sediment, medføre forringelse af vandområdets kemiske tilstand i strid med indsatsbekendtgørelsens § 8?\",\"svar\":\"Nævnet fandt ikke grundlag for at tilsidesætte styrelsens vurdering af, at klapningen ikke medfører fald i tilstandsklasse for antracen og cadmium og ikke hindrer målopfyldelse, idet miljøkvalitetskravene i vandområdet ikke overskrides med klapningen.\",\"type\":\"skoen\",\"bestemmelser\":[\"indsatsbekendtgørelsen § 8, stk. 1\",\"indsatsbekendtgørelsen § 8, stk. 3\",\"vandrammedirektivet artikel 4, stk. 1, litra a), nr. i)\"],\"praksisudsagn\":\"Nævnet fandt ikke grundlag for at tilsidesætte myndighedens vurdering af, at klapningen ikke vil forringe den kemiske tilstand, og lagde vægt på, at miljøkvalitetskravene i sediment i vandområdet ikke overskrides med klapningen, selv om koncentrationen af et stof i selve klapmaterialet overstiger miljøkvalitetskravet.\",\"afgoerende_fakta\":[\"Vandområdets samlede kemiske tilstand er ikke-god pga. bly, kviksølv og cadmium i biota\",\"Antracen i klapmaterialet (0,0650 mg/kg TS) overskrider sedimentkravet (0,00984 mg/kg TS)\",\"Cadmium i klapmaterialet (0,45 mg/kg TS) overskrider ikke sedimentkravet (3,686 mg/kg TS)\",\"Koncentrationerne i vandområdets sediment overskrider ikke miljøkvalitetskravene\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder ikke grundlag for at tilsidesætte Miljøstyrelsens vurdering af, at der ikke som følge af den tilladte klapning vil ske et fald i tilstandsklasse for klaprelevante miljøfarlige forurenende stoffer, herunder antracen og cadmium … Nævnet har ved vurderingen lagt vægt på, at miljøkvalitetskravene i vandområde 206 med klapningen ikke bliver overskredet.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal vurderingen af kumulerende effekter på et vandområde efter indsatsbekendtgørelsen omfatte alle relevante klaptilladelser i vandområdet?\",\"svar\":\"Ja. Nævnet forudsatte, at kumulation skal vurderes på baggrund af alle relevante klaptilladelser i vandområdet og ikke kun de aktuelle, og fandt ikke grundlag for at tilsidesætte styrelsens vurdering, da miljøkvalitetskravene ikke overskrides, når alle tilladelser inddrages.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"indsatsbekendtgørelsen § 8, stk. 5\"],\"praksisudsagn\":\"Kumulerende effekter skal vurderes på baggrund af alle relevante klaptilladelser i vandområdet og ikke alene de aktuelle klaptilladelser. Nævnet fandt ikke anledning til at tilsidesætte myndighedens vurdering, når miljøkvalitetskravene i sediment ikke overskrides med alle relevante tilladelser medregnet.\",\"afgoerende_fakta\":[\"Styrelsen havde medtaget 19 klaptilladelser til vandområdet\",\"En uudnyttet tilladelse indgik med 0 m3\",\"Med alle tilladelser var cadmium 0,370 mg/kg TS og antracen 0,003 mg/kg TS i vandområdets sediment, under kravene\"],\"citat\":\"Nævnet har ved vurderingen forudsat, at de kumulerende effekter skal vurderes på baggrund af alle relevante klaptilladelser i vandområde 206, og ikke alene de aktuelle klaptilladelser.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan klapningen påvirke Natura 2000-områder væsentligt, så der kræves konsekvensvurdering?\",\"svar\":\"Nævnet fandt ikke grundlag for at tilsidesætte styrelsens vurdering af, at udpegningsgrundlaget ikke påvirkes væsentligt, og at der ikke skal udarbejdes konsekvensvurdering.\",\"type\":\"skoen\",\"bestemmelser\":[\"habitatbekendtgørelsen § 6, stk. 1\",\"habitatbekendtgørelsen § 6, stk. 2\",\"habitatbekendtgørelsen § 7, stk. 11, nr. 1\",\"habitatdirektivet artikel 6, stk. 3\"],\"praksisudsagn\":\"Nævnet fandt ikke grundlag for at tilsidesætte myndighedens væsentlighedsvurdering og lagde vægt på, at der var inddraget relevant viden om arternes levesteder og fødesøgningsområder samt nærliggende naturtyper i forhold til strømforhold og sedimentfaner, at klapningen var tidsmæssigt begrænset uden varige forandringer, og at området i forvejen var relativt forstyrret.\",\"afgoerende_fakta\":[\"Væsentlighedsvurderingen inddrog arters levesteder og fødesøgningsområder samt strømforhold og sedimentfaner\",\"Klapningen er tidsmæssigt begrænset uden varige forandringer\",\"Smålandsfarvandet er relativt trafikeret\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder, at der ikke er grundlag for at tilsidesætte Miljøstyrelsens vurdering af, at udpegningsgrundlaget i Natura 2000-område nr. 116 og 162, herunder marine naturtyper og fuglearter, ikke påvirkes væsentligt, og at der derfor ikke skal udarbejdes en konsekvensvurdering.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Vil klapningen beskadige eller ødelægge yngle- eller rasteområder for bilag IV-arten marsvin?\",\"svar\":\"Nævnet fandt ikke grundlag for at tilsidesætte styrelsens vurdering af, at den økologiske funktionalitet af yngle- eller rasteområder for marsvin ikke beskadiges eller ødelægges.\",\"type\":\"skoen\",\"bestemmelser\":[\"habitatbekendtgørelsen § 10, stk. 1, nr. 1\",\"habitatbekendtgørelsen § 10, stk. 2\"],\"praksisudsagn\":\"Nævnet fandt ikke grundlag for at tilsidesætte myndighedens vurdering og lagde vægt på fraværet af unikke levesteder eller gydepladser for fisk nær klappladsen, at klapningen var tidsmæssigt begrænset, og at klapning ikke er angivet som trussel mod marsvinbestanden.\",\"afgoerende_fakta\":[\"Ingen unikke levesteder eller gydepladser for fisk nær klappladsen\",\"Klapningen er tidsmæssigt begrænset\",\"Klapning er ikke angivet som trussel mod marsvin i Bælthavet\"],\"citat\":\"Nævnet har ved vurderingen lagt vægt på, at der ikke er unikke levesteder eller gydepladser for fisk nær klappladsen og dermed for fødegrundlaget for marsvin, at klapningen er tidsmæssigt begrænset, og at klapning ikke er angivet som en trussel mod bestanden af marsvin i Bælthavet.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal gyldighedsperioden for en tidsbegrænset klaptilladelse forlænges, når klagen har opsættende virkning?\",\"svar\":\"Ja. Nævnet ændrede gyldighedsperioden svarende til en forlængelse med nævnets sagsbehandlingstid.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"havmiljøloven § 53, stk. 2\",\"havmiljøloven § 27, stk. 1\"],\"praksisudsagn\":\"Når en tidsbegrænset klaptilladelse er påklaget, og klagen har opsættende virkning, ændrer nævnet tilladelsens gyldighedsperiode svarende til en forlængelse med nævnets sagsbehandlingstid.\",\"afgoerende_fakta\":[\"Tilladelsen var tidsbegrænset til 2 år efter vilkår A\",\"Klagen havde opsættende virkning\"],\"citat\":\"Idet der er tale om en tidsbegrænset tilladelse gældende i 2 år, jf. vilkår A, og klagen har opsættende virkning, jf. havmiljølovens § 53, stk. 2, ændrer Miljø- og Fødevareklagenævnet tilladelsens gyldighedsperiode svarende til en forlængelse med nævnets sagsbehandlingstid.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Miljøstyrelsen meddelte tilladelse efter havmiljøloven § 26 til klapning af 35.000 m3 oprensningsmateriale fra Flådestation Korsør på en klapplads i Smålandsfarvandets åbne del. Nævnet stadfæstede i januar 2025 tilladelsen, men genoptog efter anmodning fra klager sagen og traf ny afgørelse, der erstatter den tidligere. Nævnet fandt, at klapning ikke er omfattet af miljøvurderingslovens bilag 1 eller 2, og fandt ikke grundlag for at tilsidesætte styrelsens vurderinger af påvirkningen af vandområde 206 (herunder kumulation), Natura 2000-områder og bilag IV-arten marsvin. Tilladelsen blev stadfæstet med forlængelse af gyldighedsperioden svarende til nævnets sagsbehandlingstid.",
-  "udfald": "Stadfæstelse med ændring af vilkår (gyldighedsperiode)",
-  "projekttype": "klapning af havnesediment",
+  "resume": "Sagen angår Miljøstyrelsens tilladelse efter havmiljøloven til klapning af 35.000 m3 oprensningsmateriale fra Flådestation Korsør på en klapplads i Smålandsfarvandets åbne del. Nævnet havde tidligere stadfæstet tilladelsen med ændret gyldighedsperiode, men genoptog sagen efter anmodning fra klager. Nævnet fandt, at klapning ikke er omfattet af miljøvurderingslovens bilag 1 eller 2, og fandt ikke grundlag for at tilsidesætte styrelsens vurderinger af påvirkningen af vandområde 206 (herunder kumulation), Natura 2000-områder og bilag IV-arten marsvin. Tilladelsen blev stadfæstet med ændring af gyldighedsperioden svarende til nævnets sagsbehandlingstid, og afgørelsen erstatter nævnets tidligere afgørelse.",
+  "udfald": "Stadfæstelse med ændring",
+  "projekttype": "klapning af oprensningsmateriale fra havn",
   "klagertyper": [
    "ukendt"
   ],
   "retsspoergsmaal": [
    {
-    "spoergsmaal": "Kan nævnet ved klage over en afgørelse efter havmiljøloven tage stilling til alternative bortskaffelsesmuligheder som deponering på land eller afvanding?",
-    "svar": "Nej. Nævnet kan kun tage stilling til forhold omfattet af havmiljølovgivningen og tog derfor ikke stilling til klagepunktet om deponering på land, geotubes eller afvandingslaguner.",
+    "spoergsmaal": "Kan nævnet ved behandling af en klage over en klaptilladelse efter havmiljøloven tage stilling til alternativer som deponering på land eller afvanding?",
+    "svar": "Nej. Nævnet kan kun tage stilling til forhold omfattet af havmiljølovgivningen og tog derfor ikke stilling til klagepunktet om deponering på land, afvanding i geotubes eller afvandingslaguner.",
     "type": "formalitet",
-    "bestemmelser": [],
-    "praksisudsagn": "Ved klager over afgørelser efter havmiljøloven kan nævnet kun tage stilling til forhold, der er omfattet af havmiljølovgivningen; klagepunkter om alternativ håndtering af materialet på land ligger uden for prøvelsen.",
+    "bestemmelser": [
+     "lov om Miljø- og Fødevareklagenævnet § 11, stk. 1"
+    ],
+    "praksisudsagn": "Ved klager over afgørelser efter havmiljøloven kan nævnet kun tage stilling til forhold, der er omfattet af havmiljølovgivningen; klagepunkter om alternative bortskaffelsesmetoder på land behandles derfor ikke.",
     "afgoerende_fakta": [
-     "Klager rejste spørgsmål om deponering på land, afvanding i geotubes eller afvandingslaguner"
+     "Klager havde anført muligheden for deponering på land, afvanding i geotubes eller afvandingslaguner"
     ],
     "citat": "Miljø- og Fødevareklagenævnet bemærker, at nævnet ved behandlingen af klager over afgørelser efter havmiljøloven kun kan tage stilling til forhold, der er omfattet af havmiljølovgivningen. Nævnet tager derfor ikke stilling til klagepunktet vedrørende muligheden for deponering på land, afvanding i geotubes eller afvandingslaguner.",
     "vaegt": "supplerende",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Er klapning af oprensnings- og uddybningsmateriale efter havmiljøloven § 26 omfattet af miljøvurderingslovens bilag 1 eller 2, herunder som anlæg til bortskaffelse af affald eller opfyldning på søterritoriet?",
-    "svar": "Nej. Klapning er ikke omfattet af bilag 1 eller 2. Materialet er undtaget fra affaldsrammedirektivet efter dets artikel 2, stk. 3, og undtagelsen gælder også affaldsbegrebet i VVM-direktivet, så der er ikke tale om anlæg til bortskaffelse af affald. Bilag 2, pkt. 10, litra l, omfatter alene opfyldning med henblik på landindvinding.",
-    "type": "materiel_fortolkning",
+    "spoergsmaal": "Er klapning af oprensnings- og uddybningsmateriale omfattet af miljøvurderingslovens bilag 1 eller 2, herunder bilag 2, pkt. 11, litra b, om anlæg til bortskaffelse af affald?",
+    "svar": "Nej. Klapning er i sig selv ikke omfattet af bilag 1 eller 2. Materiale, der klappes efter havmiljølovens § 26, er undtaget fra affaldsrammedirektivet efter dettes artikel 2, stk. 3, og undtagelsen gælder også affaldsbegrebet i VVM-direktivet, så der er ikke tale om anlæg til bortskaffelse af affald.",
+    "type": "eu_ret",
     "bestemmelser": [
      "miljøvurderingsloven § 2, stk. 1, nr. 2",
      "miljøvurderingsloven bilag 2, pkt. 11, litra b",
-     "miljøvurderingsloven bilag 2, pkt. 10, litra l",
      "affaldsrammedirektivet artikel 2, stk. 3",
+     "havmiljøloven § 26, stk. 3",
      "klapbekendtgørelsen § 2, nr. 3",
-     "klapbekendtgørelsen § 2, nr. 4",
-     "havmiljøloven § 26, stk. 3"
+     "klapbekendtgørelsen § 2, nr. 4"
     ],
-    "praksisudsagn": "Bilag 1 og 2 til miljøvurderingsloven angiver udtømmende, hvilke projekter der kan være miljøvurderingspligtige, og klapning i sig selv er ikke omfattet. Oprensnings- og uddybningsmateriale, der klappes efter havmiljøloven § 26, er undtaget fra affaldsrammedirektivet efter artikel 2, stk. 3, og undtagelsen gælder også affaldsbegrebet i VVM-direktivet, hvorfor klapning ikke er anlæg til bortskaffelse af affald. Opfyldning på søterritoriet i bilag 2, pkt. 10, litra l, omfatter alene opfyldning med henblik på landindvinding.",
+    "praksisudsagn": "Bilag 1 og 2 til miljøvurderingsloven angiver udtømmende, hvilke projekter der kan være omfattet af miljøvurdering, og klapning er ikke omfattet. Affaldsrammedirektivets artikel 2, stk. 3, sammenholdt med havmiljøloven og klapbekendtgørelsen forstås sådan, at oprensnings- og uddybningsmateriale, der klappes efter havmiljølovens § 26, er undtaget fra affaldsrammedirektivet, og undtagelsen finder også anvendelse på affaldsbegrebet i VVM-direktivet.",
     "afgoerende_fakta": [
-     "Klapning af 35.000 m3 oprensningsmateriale fra en havn/flådestation",
-     "Klapning forudsætter efter havmiljøloven, at materialet kun indeholder uvæsentlige mængder miljøfarlige stoffer",
-     "Klapningen skete ikke med henblik på landindvinding"
+     "Tilladelsen angik klapning af oprensningsmateriale efter havmiljølovens § 26",
+     "Klapning forudsætter, at materialet kun indeholder uvæsentlige mængder af miljøfarlige stoffer, jf. havmiljølovens § 26, stk. 3"
     ],
-    "citat": "Affaldsrammedirektivets artikel 2, stk. 3, sammenholdt med reglerne i havmiljøloven og klapbekendtgørelsen må derfor efter Miljø- og Fødevareklagenævnets vurdering forstås sådan, at oprensnings- og uddybningsmateriale, der klappes i henhold til havmiljølovens § 26, er undtaget fra affaldsrammedirektivet, hvorfor der ikke kan være tale om anlæg til bortskaffelse af affald. Det er endvidere nævnets vurdering, at undtagelsen efter affaldsrammedirektivet også finder anvendelse på affaldsbegrebet, som dette er anvendt i VVM-direktivet.",
+    "citat": "Affaldsrammedirektivets artikel 2, stk. 3, sammenholdt med reglerne i havmiljøloven og klapbekendtgørelsen må derfor efter Miljø- og Fødevareklagenævnets vurdering forstås sådan, at oprensnings- og uddybningsmateriale, der klappes i henhold til havmiljølovens § 26, er undtaget fra affaldsrammedirektivet, hvorfor der ikke kan være tale om anlæg til bortskaffelse af affald.",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Vil klapning af materiale, hvis indhold af et stof overskrider sedimentets miljøkvalitetskrav, medføre en forringelse af den kemiske tilstand i et vandområde i strid med indsatsbekendtgørelsens § 8, når kravet i vandområdets sediment ikke overskrides som følge af klapningen?",
-    "svar": "Nævnet fandt ikke grundlag for at tilsidesætte styrelsens vurdering af, at der ikke sker fald i tilstandsklasse for klaprelevante stoffer, idet miljøkvalitetskravene i vandområdets sediment ikke overskrides med klapningen, selv om antracenkoncentrationen i klapmaterialet overskred kravet.",
+    "spoergsmaal": "Er klapning omfattet af miljøvurderingslovens bilag 2, pkt. 10, litra l, om opfyldning på søterritoriet?",
+    "svar": "Nej. Opfyldning efter dette bilagspunkt omfatter alene opfyldning med henblik på landindvinding, hvilket ikke var tilfældet.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøvurderingsloven bilag 2, pkt. 10, litra l"
+    ],
+    "praksisudsagn": "Ved opfyldning på søterritoriet efter miljøvurderingslovens bilag 2, pkt. 10, litra l, forstås alene opfyldning med henblik på landindvinding.",
+    "afgoerende_fakta": [
+     "Klapningen skete ikke med henblik på landindvinding"
+    ],
+    "citat": "klapning heller ikke er omfattet af miljøvurderingslovens bilag 2, pkt. 10, litra l, om opfyldning på søterritoriet, da der ved opfyldning efter dette bilagspunkt alene skal forstås opfyldning med henblik på landindvinding, hvilket der ikke er tale om i den konkrete sag.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Vil klapning af materiale, hvor koncentrationen af et stof overstiger miljøkvalitetskravet for sediment, medføre forringelse af vandområdets kemiske tilstand i strid med indsatsbekendtgørelsens § 8?",
+    "svar": "Nævnet fandt ikke grundlag for at tilsidesætte styrelsens vurdering af, at klapningen ikke medfører fald i tilstandsklasse for antracen og cadmium og ikke hindrer målopfyldelse, idet miljøkvalitetskravene i vandområdet ikke overskrides med klapningen.",
     "type": "skoen",
     "bestemmelser": [
      "indsatsbekendtgørelsen § 8, stk. 1",
      "indsatsbekendtgørelsen § 8, stk. 3",
-     "vandrammedirektivet artikel 4, stk. 1, litra a, nr. i"
+     "vandrammedirektivet artikel 4, stk. 1, litra a), nr. i)"
     ],
-    "praksisudsagn": "Nævnet prøver myndighedens vurdering af forringelse af den kemiske tilstand tilbageholdende og lægger vægt på, om miljøkvalitetskravene i vandområdets sediment bliver overskredet som følge af klapningen; at koncentrationen i selve klapmaterialet overskrider kravet, førte ikke i sig selv til tilsidesættelse.",
+    "praksisudsagn": "Nævnet fandt ikke grundlag for at tilsidesætte myndighedens vurdering af, at klapningen ikke vil forringe den kemiske tilstand, og lagde vægt på, at miljøkvalitetskravene i sediment i vandområdet ikke overskrides med klapningen, selv om koncentrationen af et stof i selve klapmaterialet overstiger miljøkvalitetskravet.",
     "afgoerende_fakta": [
-     "Vandområdets samlede kemiske tilstand er ikke-god pga. overskridelse for bly, kviksølv og cadmium i biota",
-     "Antracen i klapmateriale 0,0650 mg/kg TS mod krav 0,00984 mg/kg TS",
-     "Cadmium i klapmateriale 0,45 mg/kg TS mod krav 3,686 mg/kg TS",
-     "Sedimentkoncentrationer i vandområdet overskrider ikke kravene for cadmium og antracen"
+     "Vandområdets samlede kemiske tilstand er ikke-god pga. bly, kviksølv og cadmium i biota",
+     "Antracen i klapmaterialet (0,0650 mg/kg TS) overskrider sedimentkravet (0,00984 mg/kg TS)",
+     "Cadmium i klapmaterialet (0,45 mg/kg TS) overskrider ikke sedimentkravet (3,686 mg/kg TS)",
+     "Koncentrationerne i vandområdets sediment overskrider ikke miljøkvalitetskravene"
     ],
-    "citat": "Miljø- og Fødevareklagenævnet finder ikke grundlag for at tilsidesætte Miljøstyrelsens vurdering af, at der ikke som følge af den tilladte klapning vil ske et fald i tilstandsklasse for klaprelevante miljøfarlige forurenende stoffer, herunder antracen og cadmium, hvorfor klapningen ikke vil medføre en forringelse af den kemiske tilstand i vandområde 206 … Nævnet har ved vurderingen lagt vægt på, at miljøkvalitetskravene i vandområde 206 med klapningen ikke bliver overskredet.",
+    "citat": "Miljø- og Fødevareklagenævnet finder ikke grundlag for at tilsidesætte Miljøstyrelsens vurdering af, at der ikke som følge af den tilladte klapning vil ske et fald i tilstandsklasse for klaprelevante miljøfarlige forurenende stoffer, herunder antracen og cadmium … Nævnet har ved vurderingen lagt vægt på, at miljøkvalitetskravene i vandområde 206 med klapningen ikke bliver overskredet.",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Hvilke klaptilladelser skal indgå i vurderingen af kumulerende effekter på et vandområdes kemiske tilstand efter indsatsbekendtgørelsens § 8, stk. 5?",
-    "svar": "Vurderingen skal ske på baggrund af alle relevante klaptilladelser i vandområdet, ikke kun de aktuelle. Da kravene i sedimentet heller ikke blev overskredet med alle 19 relevante tilladelser, fandt nævnet ikke anledning til at tilsidesætte styrelsens vurdering.",
+    "spoergsmaal": "Skal vurderingen af kumulerende effekter på et vandområde efter indsatsbekendtgørelsen omfatte alle relevante klaptilladelser i vandområdet?",
+    "svar": "Ja. Nævnet forudsatte, at kumulation skal vurderes på baggrund af alle relevante klaptilladelser i vandområdet og ikke kun de aktuelle, og fandt ikke grundlag for at tilsidesætte styrelsens vurdering, da miljøkvalitetskravene ikke overskrides, når alle tilladelser inddrages.",
     "type": "materiel_fortolkning",
     "bestemmelser": [
      "indsatsbekendtgørelsen § 8, stk. 5"
     ],
-    "praksisudsagn": "Kumulerende effekter på et vandområdes kemiske tilstand skal vurderes på baggrund af alle relevante klaptilladelser i vandområdet og ikke alene de aktuelle klaptilladelser; uudnyttede tilladelser kan indgå med 0 m3.",
+    "praksisudsagn": "Kumulerende effekter skal vurderes på baggrund af alle relevante klaptilladelser i vandområdet og ikke alene de aktuelle klaptilladelser. Nævnet fandt ikke anledning til at tilsidesætte myndighedens vurdering, når miljøkvalitetskravene i sediment ikke overskrides med alle relevante tilladelser medregnet.",
     "afgoerende_fakta": [
-     "Styrelsen medtog under den genoptagne sag 19 klaptilladelser til vandområdet",
-     "Uudnyttet tilladelse indgik med 0 m3",
-     "Cadmium 0,370 og antracen 0,003 mg/kg TS i sediment, under kravene"
+     "Styrelsen havde medtaget 19 klaptilladelser til vandområdet",
+     "En uudnyttet tilladelse indgik med 0 m3",
+     "Med alle tilladelser var cadmium 0,370 mg/kg TS og antracen 0,003 mg/kg TS i vandområdets sediment, under kravene"
     ],
     "citat": "Nævnet har ved vurderingen forudsat, at de kumulerende effekter skal vurderes på baggrund af alle relevante klaptilladelser i vandområde 206, og ikke alene de aktuelle klaptilladelser.",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Er der grundlag for at tilsidesætte en væsentlighedsvurdering, hvorefter en tidsbegrænset klapning ikke påvirker udpegningsgrundlaget i nærliggende Natura 2000-områder væsentligt?",
-    "svar": "Nej. Nævnet tilsidesatte ikke vurderingen, da relevant viden om arters levesteder, fødesøgningsområder, naturtyper, strømforhold og sedimentfaner var inddraget, klapningen var tidsbegrænset uden varige forandringer, og området i forvejen er trafikeret.",
+    "spoergsmaal": "Kan klapningen påvirke Natura 2000-områder væsentligt, så der kræves konsekvensvurdering?",
+    "svar": "Nævnet fandt ikke grundlag for at tilsidesætte styrelsens vurdering af, at udpegningsgrundlaget ikke påvirkes væsentligt, og at der ikke skal udarbejdes konsekvensvurdering.",
     "type": "skoen",
     "bestemmelser": [
      "habitatbekendtgørelsen § 6, stk. 1",
@@ -125,30 +140,29 @@
      "habitatbekendtgørelsen § 7, stk. 11, nr. 1",
      "habitatdirektivet artikel 6, stk. 3"
     ],
-    "praksisudsagn": "Et projekt skal anses for at kunne påvirke et Natura 2000-område væsentligt, hvis det risikerer at skade bevaringsmålsætningen, og forsigtighedsprincippet gælder. Nævnet tilsidesætter ikke myndighedens væsentlighedsvurdering, når relevant viden om arters levesteder og sedimentfaners mulige påvirkning er inddraget, og påvirkningen er midlertidig.",
+    "praksisudsagn": "Nævnet fandt ikke grundlag for at tilsidesætte myndighedens væsentlighedsvurdering og lagde vægt på, at der var inddraget relevant viden om arternes levesteder og fødesøgningsområder samt nærliggende naturtyper i forhold til strømforhold og sedimentfaner, at klapningen var tidsmæssigt begrænset uden varige forandringer, og at området i forvejen var relativt forstyrret.",
     "afgoerende_fakta": [
-     "Inddragelse af viden om levesteder, fødesøgningsområder og marine naturtyper i forhold til øst-vestgående strøm og sedimentfaner",
+     "Væsentlighedsvurderingen inddrog arters levesteder og fødesøgningsområder samt strømforhold og sedimentfaner",
      "Klapningen er tidsmæssigt begrænset uden varige forandringer",
-     "Smålandsfarvandet er i forvejen relativt trafikeret"
+     "Smålandsfarvandet er relativt trafikeret"
     ],
-    "citat": "Nævnet har ved vurderingen lagt vægt på, at der i væsentlighedsvurderingen er inddraget relevant viden og tilgængelige oplysninger om udpegede arters konkrete levesteder og fødesøgningsområder samt om nærliggende marine naturtyper i forhold til øst-vestgående strømforhold og sedimentfaners mulige påvirkning.",
+    "citat": "Miljø- og Fødevareklagenævnet finder, at der ikke er grundlag for at tilsidesætte Miljøstyrelsens vurdering af, at udpegningsgrundlaget i Natura 2000-område nr. 116 og 162, herunder marine naturtyper og fuglearter, ikke påvirkes væsentligt, og at der derfor ikke skal udarbejdes en konsekvensvurdering.",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Er der grundlag for at tilsidesætte myndighedens vurdering af, at en tidsbegrænset klapning ikke beskadiger eller ødelægger marsvins yngle- eller rasteområder?",
-    "svar": "Nej. Der er ikke unikke levesteder eller gydepladser for fisk nær klappladsen, klapningen er tidsbegrænset, og klapning er ikke angivet som trussel mod marsvinebestanden i Bælthavet.",
+    "spoergsmaal": "Vil klapningen beskadige eller ødelægge yngle- eller rasteområder for bilag IV-arten marsvin?",
+    "svar": "Nævnet fandt ikke grundlag for at tilsidesætte styrelsens vurdering af, at den økologiske funktionalitet af yngle- eller rasteområder for marsvin ikke beskadiges eller ødelægges.",
     "type": "skoen",
     "bestemmelser": [
      "habitatbekendtgørelsen § 10, stk. 1, nr. 1",
-     "habitatbekendtgørelsen § 7",
      "habitatbekendtgørelsen § 10, stk. 2"
     ],
-    "praksisudsagn": "Nævnet tilsidesætter ikke myndighedens vurdering af, at den økologiske funktionalitet af bilag IV-arters yngle- og rasteområder ikke beskadiges, når der ikke er unikke levesteder eller fødegrundlag nær projektet, påvirkningen er tidsbegrænset, og aktiviteten ikke er angivet som trussel mod bestanden.",
+    "praksisudsagn": "Nævnet fandt ikke grundlag for at tilsidesætte myndighedens vurdering og lagde vægt på fraværet af unikke levesteder eller gydepladser for fisk nær klappladsen, at klapningen var tidsmæssigt begrænset, og at klapning ikke er angivet som trussel mod marsvinbestanden.",
     "afgoerende_fakta": [
      "Ingen unikke levesteder eller gydepladser for fisk nær klappladsen",
      "Klapningen er tidsmæssigt begrænset",
-     "Klapning ikke angivet som trussel mod marsvin i Bælthavet"
+     "Klapning er ikke angivet som trussel mod marsvin i Bælthavet"
     ],
     "citat": "Nævnet har ved vurderingen lagt vægt på, at der ikke er unikke levesteder eller gydepladser for fisk nær klappladsen og dermed for fødegrundlaget for marsvin, at klapningen er tidsmæssigt begrænset, og at klapning ikke er angivet som en trussel mod bestanden af marsvin i Bælthavet.",
     "vaegt": "central",
@@ -156,14 +170,15 @@
    },
    {
     "spoergsmaal": "Skal gyldighedsperioden for en tidsbegrænset klaptilladelse forlænges, når klagen har opsættende virkning?",
-    "svar": "Ja. Nævnet ændrede vilkåret om gyldighedsperiode svarende til en forlængelse med nævnets sagsbehandlingstid, så tilladelsen gælder i 2 år fra nævnets afgørelse.",
+    "svar": "Ja. Nævnet ændrede gyldighedsperioden svarende til en forlængelse med nævnets sagsbehandlingstid.",
     "type": "materiel_fortolkning",
     "bestemmelser": [
-     "havmiljøloven § 53, stk. 2"
+     "havmiljøloven § 53, stk. 2",
+     "havmiljøloven § 27, stk. 1"
     ],
-    "praksisudsagn": "Når en tidsbegrænset klaptilladelse påklages, og klagen har opsættende virkning efter havmiljøloven § 53, stk. 2, ændrer nævnet gyldighedsperioden svarende til en forlængelse med nævnets sagsbehandlingstid.",
+    "praksisudsagn": "Når en tidsbegrænset klaptilladelse er påklaget, og klagen har opsættende virkning, ændrer nævnet tilladelsens gyldighedsperiode svarende til en forlængelse med nævnets sagsbehandlingstid.",
     "afgoerende_fakta": [
-     "Tilladelsen var tidsbegrænset til 2 år",
+     "Tilladelsen var tidsbegrænset til 2 år efter vilkår A",
      "Klagen havde opsættende virkning"
     ],
     "citat": "Idet der er tale om en tidsbegrænset tilladelse gældende i 2 år, jf. vilkår A, og klagen har opsættende virkning, jf. havmiljølovens § 53, stk. 2, ændrer Miljø- og Fødevareklagenævnet tilladelsens gyldighedsperiode svarende til en forlængelse med nævnets sagsbehandlingstid.",
@@ -182,7 +197,15 @@
    "citat_metode": "ordret",
    "citat_aarsag": null,
    "citat_for_langt": false,
-   "bestemmelser": [],
+   "bestemmelser": [
+    {
+     "raw": "lov om Miljø- og Fødevareklagenævnet § 11, stk. 1",
+     "retsakt_key": "mfkn-loven",
+     "paragraf": "11",
+     "key": "mfkn-loven § 11",
+     "i_graf": true
+    }
+   ],
    "henvisninger": {
     "jnr": [],
     "domme": []
@@ -192,7 +215,7 @@
    "citat_verificeret": true,
    "citat_metode": "ordret",
    "citat_aarsag": null,
-   "citat_for_langt": true,
+   "citat_for_langt": false,
    "bestemmelser": [
     {
      "raw": "miljøvurderingsloven § 2, stk. 1, nr. 2",
@@ -209,24 +232,10 @@
      "i_graf": false
     },
     {
-     "raw": "miljøvurderingsloven bilag 2, pkt. 10, litra l",
-     "retsakt_key": "miljøvurderingsloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
-    },
-    {
      "raw": "affaldsrammedirektivet artikel 2, stk. 3",
      "retsakt_key": "affaldsrammedirektivet",
      "paragraf": "art. 2",
      "key": "affaldsrammedirektivet art. 2",
-     "i_graf": true
-    },
-    {
-     "raw": "klapbekendtgørelsen § 2, nr. 3",
-     "retsakt_key": "klapbekendtgørelsen",
-     "paragraf": "2",
-     "key": "klapbekendtgørelsen § 2",
      "i_graf": true
     },
     {
@@ -235,6 +244,32 @@
      "paragraf": "26",
      "key": "havmiljøloven § 26",
      "i_graf": true
+    },
+    {
+     "raw": "klapbekendtgørelsen § 2, nr. 3",
+     "retsakt_key": "klapbekendtgørelsen",
+     "paragraf": "2",
+     "key": "klapbekendtgørelsen § 2",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven bilag 2, pkt. 10, litra l",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
     }
    ],
    "henvisninger": {
@@ -256,7 +291,7 @@
      "i_graf": true
     },
     {
-     "raw": "vandrammedirektivet artikel 4, stk. 1, litra a, nr. i",
+     "raw": "vandrammedirektivet artikel 4, stk. 1, litra a), nr. i)",
      "retsakt_key": "vandrammedirektivet",
      "paragraf": "art. 4",
      "key": "vandrammedirektivet art. 4",
@@ -332,13 +367,6 @@
      "paragraf": "10",
      "key": "habitatbekendtgørelsen § 10",
      "i_graf": true
-    },
-    {
-     "raw": "habitatbekendtgørelsen § 7",
-     "retsakt_key": "habitatbekendtgørelsen",
-     "paragraf": "7",
-     "key": "habitatbekendtgørelsen § 7",
-     "i_graf": true
     }
    ],
    "henvisninger": {
@@ -357,6 +385,13 @@
      "retsakt_key": "havmiljøloven",
      "paragraf": "53",
      "key": "havmiljøloven § 53",
+     "i_graf": true
+    },
+    {
+     "raw": "havmiljøloven § 27, stk. 1",
+     "retsakt_key": "havmiljøloven",
+     "paragraf": "27",
+     "key": "havmiljøloven § 27",
      "i_graf": true
     }
    ],

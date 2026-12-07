@@ -1,13 +1,13 @@
 {
  "id": "c9d78ce3-7839-476e-9267-b40b46bc8031",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v2",
- "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01TKunz93MFZ7BNubwWVSf2b",
  "usage": {
-  "input_tokens": 5977,
-  "output_tokens": 639,
+  "input_tokens": 20093,
+  "output_tokens": 2184,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 5276
+  "cache_read_input_tokens": 5518
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -30,23 +30,122 @@
    "kemikalier"
   ]
  },
- "kilde_tegn": 12148,
- "fuld_tekst": false,
- "oprettet": "2026-12-07T12:55:56",
- "svar_tekst": "{\"resume\":\"Sagen angår Miljøstyrelsens godkendelse af 22. marts 1996 af ukrudtsmidlet Safari, der indeholder det aktive stof triflusulfuron-methyl, til ukrudtsbekæmpelse i bederoer. Styrelsen klassificerede midlet som sundhedsfarligt, fordi det aktive stof blev vurderet som kræftfremkaldende i kategori Carc3, og fastsatte vilkår om mærkning med risikosætningen R40/20. Ansøgeren, Du Pont de Nemours (Agro) A/S, klagede til Miljøklagenævnet med den begrundelse, at stoffet slet ikke skal klassificeres. Den foreliggende tekst slutter i gengivelsen af klagerens redegørelse og indeholder ikke nævnets vurdering eller begrundelse.\",\"udfald\":\"Fremgår ikke af den foreliggende tekst (metadata angiver stadfæstelse)\",\"projekttype\":\"godkendelse og klassificering af bekæmpelsesmiddel (ukrudtsmiddel)\",\"klagertyper\":[\"ansoeger\"],\"retsspoergsmaal\":[],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "kilde_tegn": 43602,
+ "fuld_tekst": true,
+ "oprettet": "2026-12-07T13:20:53",
+ "svar_tekst": "{\"resume\":\"Et selskab klagede over Miljøstyrelsens klassificering af ukrudtsmidlet Safari (aktivstof triflusulfuron-methyl) som kræftfremkaldende i kategori Carc3 med farebetegnelsen sundhedsskadelig og risikosætning R40/20. Selskabet gjorde gældende, at undtagelsen i klassificeringsbekendtgørelsens bilag 1, punkt 3.2.7.1.2, var opfyldt, fordi mekanismen for Leydig celle tumorer i rotter var klart identificeret og ikke kunne ekstrapoleres til mennesker. Nævnet fandt, at mekanismen var kendt, men at der ikke var tilstrækkelig god dokumentation for, at den ikke kunne ekstrapoleres til mennesker, bl.a. fordi mennesker har samme aromatasesystem og samme LH-regulering. Miljøstyrelsens afgørelse blev stadfæstet.\",\"udfald\":\"Stadfæstelse\",\"projekttype\":\"godkendelse og klassificering af bekæmpelsesmiddel\",\"klagertyper\":[\"ansoeger\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Efter hvilke kriterier skal et kemisk bekæmpelsesmiddel klassificeres og tildeles farebetegnelse?\",\"svar\":\"Bekæmpelsesmidler klassificeres efter bekæmpelsesmiddelbekendtgørelsens § 12 og bilag 2, og tildeling af farebetegnelse skal ske efter kriterierne i den gældende klassificeringsbekendtgørelse.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"bekendtgørelse nr. 722 af 12. september 1997 om bekæmpelsesmidler § 12\",\"bekendtgørelse nr. 722 af 12. september 1997 om bekæmpelsesmidler bilag 2\",\"bekendtgørelse nr. 801 af 23. oktober 1997 om klassificering, emballering, mærkning, salg og opbevaring af kemiske stoffer og produkter\",\"lov om kemiske stoffer og produkter kapitel 7\"],\"praksisudsagn\":\"Nævnet tiltrådte, at tildeling af farebetegnelse til et bekæmpelsesmiddel skal ske i overensstemmelse med kriterierne i den senest gældende bekendtgørelse om klassificering, emballering, mærkning, salg og opbevaring af kemiske stoffer og produkter.\",\"afgoerende_fakta\":[\"Midlet er omfattet af godkendelsesordningen i kapitel 7 i lov om kemiske stoffer og produkter\",\"Klagen angik vilkår om klassificering og mærkning\"],\"citat\":\"Nævnet kan tiltræde, at tildeling af farebetegnelse i den foreliggende sag skal ske i overensstemmelse med kriterier, der er angivet i bekendtgørelse om klassificering, emballering, mærkning, salg og opbevaring af kemiske stoffer og produkter, senest bekendtgørelse nr. 801 af 23. oktober 1997 som ændret ved bekendtgørelse nr. 1043 af 17. december 1997.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er undtagelsen fra klassificering som kræftfremkaldende opfyldt, når tumormekanismen i rotteforsøg er identificeret, men mennesker har samme grundlæggende enzym- og hormonsystem som rotter?\",\"svar\":\"Nej. Mekanismen var klart identificeret (kriterium a), men nævnet kunne ikke tilsidesætte Miljøstyrelsens vurdering af, at der manglede tilstrækkelig god dokumentation for, at mekanismen ikke kan ekstrapoleres til mennesker (kriterium b). Stoffet og midlet skulle derfor klassificeres som Carc3.\",\"type\":\"skoen\",\"bestemmelser\":[\"bekendtgørelse nr. 801 af 23. oktober 1997 om klassificering, emballering, mærkning, salg og opbevaring af kemiske stoffer og produkter bilag 1, punkt 3.2.7.1.2\"],\"praksisudsagn\":\"Undtagelsen fra klassificering forudsætter både, at tumormekanismen er klart identificeret, og at der er god dokumentation for, at den ikke kan ekstrapoleres til mennesker. Nævnet fandt, at forskelle i receptorantal mellem rotte og menneske ikke var tilstrækkelige, når mennesker har samme aromatasesystem, samme LH-regulering og samme mekanisme for LH-stimulering, og når dokumentationen kun i ringe grad belyste de tidlige effekter, og fandt ikke at kunne tilsidesætte Miljøstyrelsens vurdering.\",\"afgoerende_fakta\":[\"Triflusulfuron-methyl gav Leydig celle adenomer i rotter ved 750 ppm\",\"Virkningsmekanismen er hæmning af aromatase via cytochrom P-450 med forhøjet LH\",\"Rotte Leydig celler har flere LH-receptorer og unikke LHRH-receptorer i forhold til mennesker\",\"Mennesker og rotter har samme P-450/aromatasesystem og samme hypothalamus-hypofyse-testikel-regulering\",\"Dokumentationen redegjorde kun i ringe grad for stoffets tidlige effekter\"],\"citat\":\"Da mennesker har det samme aromatasesystem som rotter, finder nævnet derfor ikke at kunne afvise, at en passende koncentration af triflusulfuron-methyl vil kunne forårsage en hæmning af enzymet med den efterfølgende effekt på østrogen- og LH-niveauet også hos mennesker. … På denne baggrund finder nævnet ikke at kunne tilsidesætte Miljøstyrelsens vurdering af, at der mangler tilstrækkelig god dokumentation for, at triflusulfuron-methyls virkningsmekanisme ikke kan ekstrapoleres til mennesket.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Sagen angår Miljøstyrelsens godkendelse af 22. marts 1996 af ukrudtsmidlet Safari, der indeholder det aktive stof triflusulfuron-methyl, til ukrudtsbekæmpelse i bederoer. Styrelsen klassificerede midlet som sundhedsfarligt, fordi det aktive stof blev vurderet som kræftfremkaldende i kategori Carc3, og fastsatte vilkår om mærkning med risikosætningen R40/20. Ansøgeren, Du Pont de Nemours (Agro) A/S, klagede til Miljøklagenævnet med den begrundelse, at stoffet slet ikke skal klassificeres. Den foreliggende tekst slutter i gengivelsen af klagerens redegørelse og indeholder ikke nævnets vurdering eller begrundelse.",
-  "udfald": "Fremgår ikke af den foreliggende tekst (metadata angiver stadfæstelse)",
-  "projekttype": "godkendelse og klassificering af bekæmpelsesmiddel (ukrudtsmiddel)",
+  "resume": "Et selskab klagede over Miljøstyrelsens klassificering af ukrudtsmidlet Safari (aktivstof triflusulfuron-methyl) som kræftfremkaldende i kategori Carc3 med farebetegnelsen sundhedsskadelig og risikosætning R40/20. Selskabet gjorde gældende, at undtagelsen i klassificeringsbekendtgørelsens bilag 1, punkt 3.2.7.1.2, var opfyldt, fordi mekanismen for Leydig celle tumorer i rotter var klart identificeret og ikke kunne ekstrapoleres til mennesker. Nævnet fandt, at mekanismen var kendt, men at der ikke var tilstrækkelig god dokumentation for, at den ikke kunne ekstrapoleres til mennesker, bl.a. fordi mennesker har samme aromatasesystem og samme LH-regulering. Miljøstyrelsens afgørelse blev stadfæstet.",
+  "udfald": "Stadfæstelse",
+  "projekttype": "godkendelse og klassificering af bekæmpelsesmiddel",
   "klagertyper": [
    "ansoeger"
   ],
-  "retsspoergsmaal": [],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Efter hvilke kriterier skal et kemisk bekæmpelsesmiddel klassificeres og tildeles farebetegnelse?",
+    "svar": "Bekæmpelsesmidler klassificeres efter bekæmpelsesmiddelbekendtgørelsens § 12 og bilag 2, og tildeling af farebetegnelse skal ske efter kriterierne i den gældende klassificeringsbekendtgørelse.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "bekendtgørelse nr. 722 af 12. september 1997 om bekæmpelsesmidler § 12",
+     "bekendtgørelse nr. 722 af 12. september 1997 om bekæmpelsesmidler bilag 2",
+     "bekendtgørelse nr. 801 af 23. oktober 1997 om klassificering, emballering, mærkning, salg og opbevaring af kemiske stoffer og produkter",
+     "lov om kemiske stoffer og produkter kapitel 7"
+    ],
+    "praksisudsagn": "Nævnet tiltrådte, at tildeling af farebetegnelse til et bekæmpelsesmiddel skal ske i overensstemmelse med kriterierne i den senest gældende bekendtgørelse om klassificering, emballering, mærkning, salg og opbevaring af kemiske stoffer og produkter.",
+    "afgoerende_fakta": [
+     "Midlet er omfattet af godkendelsesordningen i kapitel 7 i lov om kemiske stoffer og produkter",
+     "Klagen angik vilkår om klassificering og mærkning"
+    ],
+    "citat": "Nævnet kan tiltræde, at tildeling af farebetegnelse i den foreliggende sag skal ske i overensstemmelse med kriterier, der er angivet i bekendtgørelse om klassificering, emballering, mærkning, salg og opbevaring af kemiske stoffer og produkter, senest bekendtgørelse nr. 801 af 23. oktober 1997 som ændret ved bekendtgørelse nr. 1043 af 17. december 1997.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er undtagelsen fra klassificering som kræftfremkaldende opfyldt, når tumormekanismen i rotteforsøg er identificeret, men mennesker har samme grundlæggende enzym- og hormonsystem som rotter?",
+    "svar": "Nej. Mekanismen var klart identificeret (kriterium a), men nævnet kunne ikke tilsidesætte Miljøstyrelsens vurdering af, at der manglede tilstrækkelig god dokumentation for, at mekanismen ikke kan ekstrapoleres til mennesker (kriterium b). Stoffet og midlet skulle derfor klassificeres som Carc3.",
+    "type": "skoen",
+    "bestemmelser": [
+     "bekendtgørelse nr. 801 af 23. oktober 1997 om klassificering, emballering, mærkning, salg og opbevaring af kemiske stoffer og produkter bilag 1, punkt 3.2.7.1.2"
+    ],
+    "praksisudsagn": "Undtagelsen fra klassificering forudsætter både, at tumormekanismen er klart identificeret, og at der er god dokumentation for, at den ikke kan ekstrapoleres til mennesker. Nævnet fandt, at forskelle i receptorantal mellem rotte og menneske ikke var tilstrækkelige, når mennesker har samme aromatasesystem, samme LH-regulering og samme mekanisme for LH-stimulering, og når dokumentationen kun i ringe grad belyste de tidlige effekter, og fandt ikke at kunne tilsidesætte Miljøstyrelsens vurdering.",
+    "afgoerende_fakta": [
+     "Triflusulfuron-methyl gav Leydig celle adenomer i rotter ved 750 ppm",
+     "Virkningsmekanismen er hæmning af aromatase via cytochrom P-450 med forhøjet LH",
+     "Rotte Leydig celler har flere LH-receptorer og unikke LHRH-receptorer i forhold til mennesker",
+     "Mennesker og rotter har samme P-450/aromatasesystem og samme hypothalamus-hypofyse-testikel-regulering",
+     "Dokumentationen redegjorde kun i ringe grad for stoffets tidlige effekter"
+    ],
+    "citat": "Da mennesker har det samme aromatasesystem som rotter, finder nævnet derfor ikke at kunne afvise, at en passende koncentration af triflusulfuron-methyl vil kunne forårsage en hæmning af enzymet med den efterfølgende effekt på østrogen- og LH-niveauet også hos mennesker. … På denne baggrund finder nævnet ikke at kunne tilsidesætte Miljøstyrelsens vurdering af, at der mangler tilstrækkelig god dokumentation for, at triflusulfuron-methyls virkningsmekanisme ikke kan ekstrapoleres til mennesket.",
+    "vaegt": "central",
+    "henviser_til": []
+   }
+  ],
   "praksisaendring": {
    "aendres": false,
    "begrundelse": null
   }
  },
- "verifikation": []
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "bekendtgørelse nr. 722 af 12. september 1997 om bekæmpelsesmidler § 12",
+     "retsakt_key": null,
+     "paragraf": "12",
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "bekendtgørelse nr. 722 af 12. september 1997 om bekæmpelsesmidler bilag 2",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "bekendtgørelse nr. 801 af 23. oktober 1997 om klassificering, emballering, mærkning, salg og opbevaring af kemiske stoffer og produkter",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "lov om kemiske stoffer og produkter kapitel 7",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "med_udeladelser",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "bekendtgørelse nr. 801 af 23. oktober 1997 om klassificering, emballering, mærkning, salg og opbevaring af kemiske stoffer og produkter bilag 1, punkt 3.2.7.1.2",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
 }

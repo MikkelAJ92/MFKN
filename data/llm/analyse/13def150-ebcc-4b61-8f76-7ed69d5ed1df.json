@@ -1,13 +1,13 @@
 {
  "id": "13def150-ebcc-4b61-8f76-7ed69d5ed1df",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v2",
- "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01TKunz93MFZ7BNubwWVSf2b",
  "usage": {
   "input_tokens": 2021,
-  "output_tokens": 2115,
+  "output_tokens": 2696,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 5276
+  "cache_read_input_tokens": 5518
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -32,58 +32,70 @@
  },
  "kilde_tegn": 3647,
  "fuld_tekst": false,
- "oprettet": "2026-12-07T12:55:56",
- "svar_tekst": "{\"resume\":\"Nævnet havde afvist at realitetsbehandle en klage over Hedensted Kommunes reviderede miljøgodkendelse og tillæg til miljøgodkendelse til en virksomhed, der fremstiller kabler og rør i plast, fordi klager ikke var klageberettiget. Klager anmodede om genoptagelse og anførte bl.a., at klagers tidligere arbejdsplads var nabo til virksomheden, og at nævnet ved afvisningen havde overtrådt retssikkerhedsloven og straffeloven. Nævnet fandt, at der ikke var påvist fejl, nye faktiske oplysninger af væsentlig betydning eller nye retlige forhold, og afslog genoptagelse. Nævnet henviste klager til Ankestyrelsen vedrørende kommunens tilsyn og til politiet vedrørende eventuelle strafbare forhold.\",\"udfald\":\"Afslag på genoptagelse\",\"projekttype\":\"plastvirksomhed (fremstilling af kabler og rør i plast)\",\"klagertyper\":[\"borger\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan en sag om afvisning af en klage på grund af manglende klageberettigelse genoptages, når klager oplyser, at klagers tidligere arbejdsplads er nabo til den miljøgodkendte virksomhed?\",\"svar\":\"Nej. Der var ikke påvist fejl, nye faktiske oplysninger af væsentlig betydning eller nye retlige forhold; at klagers tidligere arbejdsplads ligger som nabo til virksomheden, kan ikke ændre vurderingen af, at klager ikke har en individuel, væsentlig interesse.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"Genoptagelse forudsætter, at der påvises fejl ved sagens behandling, nye faktiske oplysninger af væsentlig betydning eller nye retlige forhold. Oplysninger, der ikke kan ændre vurderingen af klagers manglende individuelle, væsentlige interesse, begrunder ikke genoptagelse.\",\"afgoerende_fakta\":[\"Klagers tidligere arbejdsplads var nabo til den miljøgodkendte virksomhed\",\"Der var ikke fremkommet andre nye faktiske oplysninger om klagers tilknytning\"],\"citat\":\"Nævnet har ved vurderingen lagt vægt på, at der med anmodningen om genoptagelse ikke er fremkommet nye faktiske oplysninger, der kan ændre ved nævnets vurdering af, at klager ikke har en individuel, væsentlig interesse i sagens udfald, idet den omstændighed, at klagers tidligere arbejdsplads er nabo til den miljøgodkendte virksomhed, ikke kan ændre herpå.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvordan vurderes klageberettigelse ud fra kriteriet individuel, væsentlig interesse i sager om forurenende virksomheder?\",\"svar\":\"Klageberettigelse vurderes på baggrund af nærheden til den forurenende virksomhed, og et stort antal berørte personer kan udtynde den enkeltes interesse, så den falder under væsentlighedstærsklen.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"Efter fast praksis og den juridiske litteratur vurderes individuel, væsentlig interesse ud fra nærheden til den forurenende virksomhed. Et stort antal berørte kan medføre en udtynding af den enkeltes interesse under væsentlighedstærsklen.\",\"afgoerende_fakta\":[\"Klager havde ikke en nærhed til virksomheden, der gav individuel, væsentlig interesse\"],\"citat\":\"det er i overensstemmelse med fast praksis og den juridiske litteratur på området, at spørgsmålet om klageberettigelse ud fra kriteriet individuel, væsentlig interesse vurderes på baggrund af nærheden til den forurenende virksomhed. Hertil kommer, at et stort antal af berørte personer kan bevirke en sådan udtynding af den enkeltes interesse, at den falder under væsentlighedstærsklen.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan nævnet undersøge påståede ulovligheder begået af kommune og virksomhed, når klager ikke er klageberettiget?\",\"svar\":\"Nej. Nævnet er klagemyndighed i det omfang, det fastsættes i lovgivningen, og når de formelle betingelser for klageadgang, herunder klageberettigelse, ikke er opfyldt, kan nævnet ikke prøve klagepunkterne. Klager over kommunens tilsyn skal rettes til Ankestyrelsen, og strafbare forhold anmeldes til politiet.\",\"type\":\"formalitet\",\"bestemmelser\":[\"lov om Miljø- og Fødevareklagenævnet § 1\",\"kommunestyrelsesloven\"],\"praksisudsagn\":\"Nævnet kan kun prøve klagepunkter, når de formelle betingelser for klageadgang i den relevante lovgivning, herunder klageberettigelse, er opfyldt. Klager over kommunens udøvelse af tilsynspligt hører under Ankestyrelsen.\",\"afgoerende_fakta\":[\"Klager anførte, at nævnet ved afvisningen havde overtrådt retssikkerhedslovens §§ 10-12 og straffelovens kapitel 16 ved ikke at undersøge ulovligheder\",\"Klager var ikke klageberettiget\"],\"citat\":\"Såfremt de formelle betingelser for klageadgang fastsat i den relevante lovgivning, herunder om klageberettigelse, ikke er opfyldt, har nævnet ikke mulighed for at foretage en prøvelse af de klagepunkter, der er anført.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-07T13:20:55",
+ "svar_tekst": "{\"resume\":\"Klager anmodede om genoptagelse af en klagesag, hvor nævnet havde afvist at realitetsbehandle en klage over en revideret miljøgodkendelse og tillæg til miljøgodkendelse til fremstilling af kabler og rør i plast, fordi klager ikke var klageberettiget. Nævnet fandt, at der ikke var påvist fejl, nye faktiske oplysninger af væsentlig betydning eller nye retlige forhold, og at den omstændighed, at klagers tidligere arbejdsplads er nabo til virksomheden, ikke ændrer vurderingen af klageberettigelse. Nævnet bemærkede, at det ikke kan prøve klagepunkter, når klageberettigelse ikke foreligger, og henviste klager til Ankestyrelsen vedrørende kommunens tilsyn og til politiet vedrørende eventuelle strafbare forhold. Anmodningen om genoptagelse blev afslået.\",\"udfald\":\"Afslag på genoptagelse\",\"projekttype\":\"virksomhed til fremstilling af kabler og rør i plast (miljøgodkendelse)\",\"klagertyper\":[\"borger\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan en sag om afvisning på grund af manglende klageberettigelse genoptages, når klager oplyser, at klagers tidligere arbejdsplads er nabo til den miljøgodkendte virksomhed?\",\"svar\":\"Nej. Der var ikke påvist fejl, nye faktiske oplysninger af væsentlig betydning eller nye retlige forhold; oplysningen om, at klagers tidligere arbejdsplads er nabo til virksomheden, kan ikke ændre vurderingen af, at klager ikke har en individuel, væsentlig interesse i sagens udfald.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"Genoptagelse forudsætter, at der påvises fejl ved sagens behandling, nye faktiske oplysninger af væsentlig betydning eller nye retlige forhold. Nævnet fandt, at en tidligere arbejdsplads' naboskab til virksomheden ikke kan ændre vurderingen af, at klager ikke har en individuel, væsentlig interesse.\",\"afgoerende_fakta\":[\"Klagers tidligere arbejdsplads er nabo til den miljøgodkendte virksomhed\",\"Der var ikke fremkommet nye faktiske oplysninger af betydning for vurderingen af klageberettigelse\"],\"citat\":\"Nævnet har ved vurderingen lagt vægt på, at der med anmodningen om genoptagelse ikke er fremkommet nye faktiske oplysninger, der kan ændre ved nævnets vurdering af, at klager ikke har en individuel, væsentlig interesse i sagens udfald, idet den omstændighed, at klagers tidligere arbejdsplads er nabo til den miljøgodkendte virksomhed, ikke kan ændre herpå.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvilke kriterier lægges til grund ved vurderingen af, om en klager har individuel, væsentlig interesse i en afgørelse om miljøgodkendelse af en forurenende virksomhed?\",\"svar\":\"Vurderingen foretages på baggrund af nærheden til den forurenende virksomhed, og et stort antal berørte personer kan udtynde den enkeltes interesse, så den falder under væsentlighedstærsklen.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[],\"praksisudsagn\":\"Det er i overensstemmelse med fast praksis og den juridiske litteratur, at klageberettigelse ud fra kriteriet individuel, væsentlig interesse vurderes på baggrund af nærheden til den forurenende virksomhed. Et stort antal berørte personer kan bevirke en udtynding af den enkeltes interesse, så den falder under væsentlighedstærsklen.\",\"afgoerende_fakta\":[\"Klagers tilknytning bestod i, at en tidligere arbejdsplads lå som nabo til virksomheden\"],\"citat\":\"Miljø- og Fødevareklagenævnet bemærker, at det er i overensstemmelse med fast praksis og den juridiske litteratur på området, at spørgsmålet om klageberettigelse ud fra kriteriet individuel, væsentlig interesse vurderes på baggrund af nærheden til den forurenende virksomhed. Hertil kommer, at et stort antal af berørte personer kan bevirke en sådan udtynding af den enkeltes interesse, at den falder under væsentlighedstærsklen.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan nævnet prøve klagepunkter om ulovligheder begået af kommunen og virksomheden, når klager ikke er klageberettiget?\",\"svar\":\"Nej. Nævnet er klagemyndighed i det omfang, det fastsættes i lovgivningen, og når de formelle betingelser for klageadgang ikke er opfyldt, kan nævnet ikke prøve de anførte klagepunkter.\",\"type\":\"formalitet\",\"bestemmelser\":[\"lov om Miljø- og Fødevareklagenævnet § 1\"],\"praksisudsagn\":\"Nævnet er klagemyndighed for administrative afgørelser i det omfang, det fastsættes i den øvrige lovgivning. Er de formelle betingelser for klageadgang, herunder klageberettigelse, ikke opfyldt, har nævnet ikke mulighed for at prøve de anførte klagepunkter.\",\"afgoerende_fakta\":[\"Klager gjorde gældende, at nævnet ved afvisningen havde overtrådt retssikkerhedsloven og straffeloven ved ikke at undersøge ulovligheder\",\"Klager var ikke klageberettiget\"],\"citat\":\"Såfremt de formelle betingelser for klageadgang fastsat i den relevante lovgivning, herunder om klageberettigelse, ikke er opfyldt, har nævnet ikke mulighed for at foretage en prøvelse af de klagepunkter, der er anført. Nævnet har derfor ikke mulighed for at undersøge eller efterprøve det af klager anførte, eftersom klager ikke er klageberettiget.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan nævnet behandle en klage over kommunens udøvelse af sin tilsynspligt?\",\"svar\":\"Nej. En klage over kommunens udøvelse af tilsynspligten skal indgives til Ankestyrelsen, der fører tilsyn med kommunerne efter kommunestyrelsesloven; mulige strafbare forhold må anmeldes til politiet.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"Klager over den måde, hvorpå en kommune udøver sin tilsynspligt, skal indgives til Ankestyrelsen, som selv beslutter, om der skal rejses en tilsynssag. Formodede strafbare handlinger må anmeldes til politiet.\",\"afgoerende_fakta\":[\"Klager rejste kritik af kommunens tilsyn med virksomheden gennem mange år\"],\"citat\":\"Afslutningsvist bemærker Miljø- og Fødevareklagenævnet, at en eventuel klage over den måde, hvorpå Hedensted Kommune udøver sin tilsynspligt, skal indgives til Ankestyrelsen, der fører tilsyn med kommunerne efter kommunestyrelsesloven.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Nævnet havde afvist at realitetsbehandle en klage over Hedensted Kommunes reviderede miljøgodkendelse og tillæg til miljøgodkendelse til en virksomhed, der fremstiller kabler og rør i plast, fordi klager ikke var klageberettiget. Klager anmodede om genoptagelse og anførte bl.a., at klagers tidligere arbejdsplads var nabo til virksomheden, og at nævnet ved afvisningen havde overtrådt retssikkerhedsloven og straffeloven. Nævnet fandt, at der ikke var påvist fejl, nye faktiske oplysninger af væsentlig betydning eller nye retlige forhold, og afslog genoptagelse. Nævnet henviste klager til Ankestyrelsen vedrørende kommunens tilsyn og til politiet vedrørende eventuelle strafbare forhold.",
+  "resume": "Klager anmodede om genoptagelse af en klagesag, hvor nævnet havde afvist at realitetsbehandle en klage over en revideret miljøgodkendelse og tillæg til miljøgodkendelse til fremstilling af kabler og rør i plast, fordi klager ikke var klageberettiget. Nævnet fandt, at der ikke var påvist fejl, nye faktiske oplysninger af væsentlig betydning eller nye retlige forhold, og at den omstændighed, at klagers tidligere arbejdsplads er nabo til virksomheden, ikke ændrer vurderingen af klageberettigelse. Nævnet bemærkede, at det ikke kan prøve klagepunkter, når klageberettigelse ikke foreligger, og henviste klager til Ankestyrelsen vedrørende kommunens tilsyn og til politiet vedrørende eventuelle strafbare forhold. Anmodningen om genoptagelse blev afslået.",
   "udfald": "Afslag på genoptagelse",
-  "projekttype": "plastvirksomhed (fremstilling af kabler og rør i plast)",
+  "projekttype": "virksomhed til fremstilling af kabler og rør i plast (miljøgodkendelse)",
   "klagertyper": [
    "borger"
   ],
   "retsspoergsmaal": [
    {
-    "spoergsmaal": "Kan en sag om afvisning af en klage på grund af manglende klageberettigelse genoptages, når klager oplyser, at klagers tidligere arbejdsplads er nabo til den miljøgodkendte virksomhed?",
-    "svar": "Nej. Der var ikke påvist fejl, nye faktiske oplysninger af væsentlig betydning eller nye retlige forhold; at klagers tidligere arbejdsplads ligger som nabo til virksomheden, kan ikke ændre vurderingen af, at klager ikke har en individuel, væsentlig interesse.",
+    "spoergsmaal": "Kan en sag om afvisning på grund af manglende klageberettigelse genoptages, når klager oplyser, at klagers tidligere arbejdsplads er nabo til den miljøgodkendte virksomhed?",
+    "svar": "Nej. Der var ikke påvist fejl, nye faktiske oplysninger af væsentlig betydning eller nye retlige forhold; oplysningen om, at klagers tidligere arbejdsplads er nabo til virksomheden, kan ikke ændre vurderingen af, at klager ikke har en individuel, væsentlig interesse i sagens udfald.",
     "type": "formalitet",
     "bestemmelser": [],
-    "praksisudsagn": "Genoptagelse forudsætter, at der påvises fejl ved sagens behandling, nye faktiske oplysninger af væsentlig betydning eller nye retlige forhold. Oplysninger, der ikke kan ændre vurderingen af klagers manglende individuelle, væsentlige interesse, begrunder ikke genoptagelse.",
+    "praksisudsagn": "Genoptagelse forudsætter, at der påvises fejl ved sagens behandling, nye faktiske oplysninger af væsentlig betydning eller nye retlige forhold. Nævnet fandt, at en tidligere arbejdsplads' naboskab til virksomheden ikke kan ændre vurderingen af, at klager ikke har en individuel, væsentlig interesse.",
     "afgoerende_fakta": [
-     "Klagers tidligere arbejdsplads var nabo til den miljøgodkendte virksomhed",
-     "Der var ikke fremkommet andre nye faktiske oplysninger om klagers tilknytning"
+     "Klagers tidligere arbejdsplads er nabo til den miljøgodkendte virksomhed",
+     "Der var ikke fremkommet nye faktiske oplysninger af betydning for vurderingen af klageberettigelse"
     ],
     "citat": "Nævnet har ved vurderingen lagt vægt på, at der med anmodningen om genoptagelse ikke er fremkommet nye faktiske oplysninger, der kan ændre ved nævnets vurdering af, at klager ikke har en individuel, væsentlig interesse i sagens udfald, idet den omstændighed, at klagers tidligere arbejdsplads er nabo til den miljøgodkendte virksomhed, ikke kan ændre herpå.",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Hvordan vurderes klageberettigelse ud fra kriteriet individuel, væsentlig interesse i sager om forurenende virksomheder?",
-    "svar": "Klageberettigelse vurderes på baggrund af nærheden til den forurenende virksomhed, og et stort antal berørte personer kan udtynde den enkeltes interesse, så den falder under væsentlighedstærsklen.",
-    "type": "formalitet",
+    "spoergsmaal": "Hvilke kriterier lægges til grund ved vurderingen af, om en klager har individuel, væsentlig interesse i en afgørelse om miljøgodkendelse af en forurenende virksomhed?",
+    "svar": "Vurderingen foretages på baggrund af nærheden til den forurenende virksomhed, og et stort antal berørte personer kan udtynde den enkeltes interesse, så den falder under væsentlighedstærsklen.",
+    "type": "materiel_fortolkning",
     "bestemmelser": [],
-    "praksisudsagn": "Efter fast praksis og den juridiske litteratur vurderes individuel, væsentlig interesse ud fra nærheden til den forurenende virksomhed. Et stort antal berørte kan medføre en udtynding af den enkeltes interesse under væsentlighedstærsklen.",
+    "praksisudsagn": "Det er i overensstemmelse med fast praksis og den juridiske litteratur, at klageberettigelse ud fra kriteriet individuel, væsentlig interesse vurderes på baggrund af nærheden til den forurenende virksomhed. Et stort antal berørte personer kan bevirke en udtynding af den enkeltes interesse, så den falder under væsentlighedstærsklen.",
     "afgoerende_fakta": [
-     "Klager havde ikke en nærhed til virksomheden, der gav individuel, væsentlig interesse"
+     "Klagers tilknytning bestod i, at en tidligere arbejdsplads lå som nabo til virksomheden"
     ],
-    "citat": "det er i overensstemmelse med fast praksis og den juridiske litteratur på området, at spørgsmålet om klageberettigelse ud fra kriteriet individuel, væsentlig interesse vurderes på baggrund af nærheden til den forurenende virksomhed. Hertil kommer, at et stort antal af berørte personer kan bevirke en sådan udtynding af den enkeltes interesse, at den falder under væsentlighedstærsklen.",
+    "citat": "Miljø- og Fødevareklagenævnet bemærker, at det er i overensstemmelse med fast praksis og den juridiske litteratur på området, at spørgsmålet om klageberettigelse ud fra kriteriet individuel, væsentlig interesse vurderes på baggrund af nærheden til den forurenende virksomhed. Hertil kommer, at et stort antal af berørte personer kan bevirke en sådan udtynding af den enkeltes interesse, at den falder under væsentlighedstærsklen.",
     "vaegt": "supplerende",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Kan nævnet undersøge påståede ulovligheder begået af kommune og virksomhed, når klager ikke er klageberettiget?",
-    "svar": "Nej. Nævnet er klagemyndighed i det omfang, det fastsættes i lovgivningen, og når de formelle betingelser for klageadgang, herunder klageberettigelse, ikke er opfyldt, kan nævnet ikke prøve klagepunkterne. Klager over kommunens tilsyn skal rettes til Ankestyrelsen, og strafbare forhold anmeldes til politiet.",
+    "spoergsmaal": "Kan nævnet prøve klagepunkter om ulovligheder begået af kommunen og virksomheden, når klager ikke er klageberettiget?",
+    "svar": "Nej. Nævnet er klagemyndighed i det omfang, det fastsættes i lovgivningen, og når de formelle betingelser for klageadgang ikke er opfyldt, kan nævnet ikke prøve de anførte klagepunkter.",
     "type": "formalitet",
     "bestemmelser": [
-     "lov om Miljø- og Fødevareklagenævnet § 1",
-     "kommunestyrelsesloven"
+     "lov om Miljø- og Fødevareklagenævnet § 1"
     ],
-    "praksisudsagn": "Nævnet kan kun prøve klagepunkter, når de formelle betingelser for klageadgang i den relevante lovgivning, herunder klageberettigelse, er opfyldt. Klager over kommunens udøvelse af tilsynspligt hører under Ankestyrelsen.",
+    "praksisudsagn": "Nævnet er klagemyndighed for administrative afgørelser i det omfang, det fastsættes i den øvrige lovgivning. Er de formelle betingelser for klageadgang, herunder klageberettigelse, ikke opfyldt, har nævnet ikke mulighed for at prøve de anførte klagepunkter.",
     "afgoerende_fakta": [
-     "Klager anførte, at nævnet ved afvisningen havde overtrådt retssikkerhedslovens §§ 10-12 og straffelovens kapitel 16 ved ikke at undersøge ulovligheder",
+     "Klager gjorde gældende, at nævnet ved afvisningen havde overtrådt retssikkerhedsloven og straffeloven ved ikke at undersøge ulovligheder",
      "Klager var ikke klageberettiget"
     ],
-    "citat": "Såfremt de formelle betingelser for klageadgang fastsat i den relevante lovgivning, herunder om klageberettigelse, ikke er opfyldt, har nævnet ikke mulighed for at foretage en prøvelse af de klagepunkter, der er anført.",
+    "citat": "Såfremt de formelle betingelser for klageadgang fastsat i den relevante lovgivning, herunder om klageberettigelse, ikke er opfyldt, har nævnet ikke mulighed for at foretage en prøvelse af de klagepunkter, der er anført. Nævnet har derfor ikke mulighed for at undersøge eller efterprøve det af klager anførte, eftersom klager ikke er klageberettiget.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan nævnet behandle en klage over kommunens udøvelse af sin tilsynspligt?",
+    "svar": "Nej. En klage over kommunens udøvelse af tilsynspligten skal indgives til Ankestyrelsen, der fører tilsyn med kommunerne efter kommunestyrelsesloven; mulige strafbare forhold må anmeldes til politiet.",
+    "type": "formalitet",
+    "bestemmelser": [],
+    "praksisudsagn": "Klager over den måde, hvorpå en kommune udøver sin tilsynspligt, skal indgives til Ankestyrelsen, som selv beslutter, om der skal rejses en tilsynssag. Formodede strafbare handlinger må anmeldes til politiet.",
+    "afgoerende_fakta": [
+     "Klager rejste kritik af kommunens tilsyn med virksomheden gennem mange år"
+    ],
+    "citat": "Afslutningsvist bemærker Miljø- og Fødevareklagenævnet, at en eventuel klage over den måde, hvorpå Hedensted Kommune udøver sin tilsynspligt, skal indgives til Ankestyrelsen, der fører tilsyn med kommunerne efter kommunestyrelsesloven.",
     "vaegt": "supplerende",
     "henviser_til": []
    }
@@ -128,15 +140,19 @@
      "paragraf": "1",
      "key": "mfkn-loven § 1",
      "i_graf": true
-    },
-    {
-     "raw": "kommunestyrelsesloven",
-     "retsakt_key": "kommunestyrelsesloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
     }
    ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
    "henvisninger": {
     "jnr": [],
     "domme": []

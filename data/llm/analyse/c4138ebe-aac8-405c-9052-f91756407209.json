@@ -1,13 +1,13 @@
 {
  "id": "c4138ebe-aac8-405c-9052-f91756407209",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v2",
- "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01TKunz93MFZ7BNubwWVSf2b",
  "usage": {
-  "input_tokens": 4794,
-  "output_tokens": 2685,
+  "input_tokens": 6132,
+  "output_tokens": 3001,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 5276
+  "cache_read_input_tokens": 5518
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -30,72 +30,71 @@
    "grundvand/BNBO/pesticider"
   ]
  },
- "kilde_tegn": 9023,
+ "kilde_tegn": 11944,
  "fuld_tekst": false,
- "oprettet": "2026-12-07T12:55:56",
- "svar_tekst": "{\"resume\":\"Sagen angik en klage over Vordingborg Kommunes afgørelse af 8. september 2015 om, at en udvidelse af et biogasanlæg fra 19.000 til 30.000 tons biomasse om året ikke var VVM-pligtig. Nævnet vurderede først, om udvidelsen var omfattet af VVM-bekendtgørelsens bilag 1, punkt 10, og fandt, at den daglige kapacitet var under 100 tons, hvorfor anlægget alene var screeningspligtigt. Nævnet fandt dernæst ikke grundlag for at tilsidesætte kommunens faglige vurdering af, at udvidelsen ikke ville medføre væsentlige indvirkninger på miljøet, og heller ikke kommunens vurdering af, at der var tale om en udvidelse og ikke et nyanlæg. Klagen fik ikke medhold.\",\"udfald\":\"Ikke medhold (stadfæstelse)\",\"projekttype\":\"udvidelse af biogasanlæg\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Er et biogasanlæg, der behandler 30.000 tons biomasse om året, omfattet af VVM-bekendtgørelsens bilag 1, punkt 10, eller alene af bilag 2 og dermed screeningspligtigt?\",\"svar\":\"Nej, anlægget er ikke omfattet af bilag 1, punkt 10, da den daglige kapacitet er under 100 tons. Det er screeningspligtigt efter bilag 2.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"dagældende VVM-bekendtgørelse § 1, stk. 2\",\"dagældende VVM-bekendtgørelse § 1, stk. 3\",\"dagældende VVM-bekendtgørelse bilag 1, punkt 10\",\"dagældende VVM-bekendtgørelse bilag 2, punkt 12b\"],\"praksisudsagn\":\"Biogasanlæg har ikke et selvstændigt punkt i VVM-bekendtgørelsens bilag 1 eller 2 og kan afhængig af kapacitet og indretning navnlig være omfattet af bilag 1, punkt 10, eller bilag 2, punkt 12b. Bilagspunkterne skelner ikke mellem gårdbiogasanlæg og industrianlæg, men omhandler alene kapaciteten; ved en kapacitet under 100 tons/dag er anlægget ikke omfattet af bilag 1, punkt 10.\",\"afgoerende_fakta\":[\"Anlægget skal behandle 30.000 tons biomasse om året\",\"Den daglige kapacitet er dermed under 100 tons\"],\"citat\":\"Bilagspunkterne skelner således ikke mellem, om anlægget defineres som et gårdbiogasanlæg eller et industrianlæg, men omhandler alene anlæggets kapacitet. Miljø- og Fødevareklagenævnet finder, at udvidelsen ikke er omfattet af VVM-bekendtgørelsens bilag 1, punkt 10. Anlægget er således ikke umiddelbart VVM-pligtigt, men screeningspligtigt.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er der grundlag for at tilsidesætte kommunens screeningsvurdering af, at en udvidelse af et biogasanlæg ikke vil medføre væsentlige indvirkninger på miljøet, når screeningen omfatter input/affaldstyper, påvirkning af Natura 2000 ved udspredning, udsprinkling af overfladevand og kumulation med tilknyttet husdyrbrug?\",\"svar\":\"Nej, nævnet fandt efter en samlet vurdering ikke grundlag for at tilsidesætte kommunens faglige vurdering.\",\"type\":\"skoen\",\"bestemmelser\":[\"dagældende VVM-bekendtgørelse § 3, stk. 1\",\"dagældende VVM-bekendtgørelse bilag 2, punkt 14\",\"dagældende VVM-bekendtgørelse bilag 3\",\"dagældende planlov § 58, stk. 1, nr. 4\"],\"praksisudsagn\":\"En screening er en foreløbig vurdering af, om en væsentlig miljøpåvirkning er påregnelig, hvor der må accepteres et vist spillerum, og som skal kunne træffes ret hurtigt på grundlag af foreliggende oplysninger og almene erfaringer; behov for mere indgående undersøgelser taler for VVM-pligt. Nævnet prøver kommunens faglige vurdering tilbageholdende og tilsidesætter den ikke, når screeningen har omfattet de relevante miljøpåvirkninger.\",\"afgoerende_fakta\":[\"Screeningen vurderede de forskellige input til anlægget, herunder affaldstyper\",\"Screeningen vurderede påvirkning af Natura 2000-områder ved udbringning af afgasset biomasse\",\"Screeningen vurderede udsprinkling af opsamlet overfladevand\",\"Screeningen vurderede kumulativ påvirkning med det tilknyttede husdyrbrug\"],\"citat\":\"Miljø- og Fødevareklagenævnet har, efter en samlet vurdering af sagens oplysninger, ikke fundet grundlag for at tilsidesætte Vordingborg Kommunes faglige vurdering af, at miljøpåvirkningerne som følge af udvidelsen af biogasanlægget ikke vil medføre væsentlige indvirkninger på miljøet, og dermed udløser krav om udarbejdelse af en VVM-redegørelse.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan kommunens vurdering af, at et projekt er en udvidelse af et eksisterende anlæg efter VVM-bekendtgørelsens bilag 2, pkt. 14, og ikke et nyanlæg, opretholdes, selv om vurderingen ikke er præciseret i den påklagede afgørelse, når den fremgår af en tidligere screening?\",\"svar\":\"Ja, nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af, at der var tale om en udvidelse, da kommunen havde foretaget denne vurdering i en tidligere screening af en større udvidelse.\",\"type\":\"skoen\",\"bestemmelser\":[\"dagældende VVM-bekendtgørelse bilag 2, punkt 14\"],\"praksisudsagn\":\"At kommunen ikke i afgørelsen har præciseret sin vurdering af, at der er tale om en udvidelse frem for et nyanlæg, fører ikke til tilsidesættelse, når vurderingen er foretaget i en tidligere screening af en større udvidelse af samme anlæg; nævnet prøver vurderingen tilbageholdende.\",\"afgoerende_fakta\":[\"Kommunens VVM-screening fra 2008 vurderede en udvidelse fra 19.000 til 38.000 tons biomasse om året som udvidelse af et eksisterende anlæg\",\"Den aktuelle ansøgning angik en mindre udvidelse fra 19.000 til 30.000 tons\"],\"citat\":\"Nævnet konstaterer, at Vordingborg Kommune i deres VVM-screening fra 2008 har foretaget denne vurdering og kom frem til, at der var tale om en udvidelse af et eksisterende anlæg fra 19.000 tons biomasse om året til 38.000 tons biomasse om året. I den nuværende ansøgning er der tale om en mindre udvidelse\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-07T13:20:55",
+ "svar_tekst": "{\"resume\":\"Sagen angik Vordingborg Kommunes afgørelse fra 2015 om, at en udvidelse af et biogasanlæg fra 19.000 til 30.000 tons biomasse om året ikke var VVM-pligtig. Nævnet behandlede sagen efter de dagældende VVM-regler i planloven og bekendtgørelse nr. 957 af 27. juni 2016. Nævnet fandt, at udvidelsen ikke var omfattet af bilag 1, punkt 10, fordi den daglige kapacitet var under 100 tons. Udvidelsen var derfor screeningspligtig efter bilag 2. Nævnet fandt ikke grundlag for at tilsidesætte kommunens faglige vurdering af, at der ikke var VVM-pligt, eller kommunens vurdering af, at der var tale om en udvidelse og ikke et nyanlæg, og gav ikke medhold i klagen.\",\"udfald\":\"Ikke medhold (stadfæstelse)\",\"projekttype\":\"biogasanlæg (udvidelse)\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Er en udvidelse af et biogasanlæg til en årlig behandling på 30.000 tons omfattet af VVM-bekendtgørelsens bilag 1, punkt 10, eller alene screeningspligtig efter bilag 2?\",\"svar\":\"Nej, udvidelsen er ikke omfattet af bilag 1, punkt 10. 30.000 tons om året svarer til under 100 tons om dagen, og anlægget er derfor screeningspligtigt efter bilag 2.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) § 1, stk. 2\",\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) § 1, stk. 3\",\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) bilag 1, punkt 10\",\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) bilag 2, punkt 12b\"],\"praksisudsagn\":\"Biogasanlæg har ikke et selvstændigt bilagspunkt og kan afhængigt af kapacitet og indretning være omfattet af bilag 1, punkt 10, eller bilag 2, punkt 12b. Bilagspunkterne skelner ikke mellem gårdbiogasanlæg og industrianlæg, men omhandler alene anlæggets kapacitet. Ligger den daglige kapacitet under 100 tons, er anlægget ikke omfattet af bilag 1, punkt 10.\",\"afgoerende_fakta\":[\"Biogasanlægget skal behandle 30.000 tons om året, hvilket svarer til under 100 tons om dagen\"],\"citat\":\"Bilagspunkterne skelner således ikke mellem, om anlægget defineres som et gårdbiogasanlæg eller et industrianlæg, men omhandler alene anlæggets kapacitet. Miljø- og Fødevareklagenævnet finder, at udvidelsen ikke er omfattet af VVM-bekendtgørelsens bilag 1, punkt 10.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er der grundlag for at tilsidesætte kommunens screeningsvurdering af, at udvidelsen af et biogasanlæg ikke kan antages at få væsentlig indvirkning på miljøet?\",\"svar\":\"Nej. Nævnet fandt efter en samlet vurdering ikke grundlag for at tilsidesætte kommunens faglige vurdering af, at udvidelsen ikke er VVM-pligtig.\",\"type\":\"skoen\",\"bestemmelser\":[\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) § 3, stk. 1\",\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) bilag 2, punkt 14\",\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) bilag 3\",\"dagældende lov om planlægning § 58, stk. 1, nr. 4\"],\"praksisudsagn\":\"En screening er en foreløbig vurdering, hvor der må accepteres et vist spillerum, og den skal kunne træffes ret hurtigt på grundlag af foreliggende oplysninger og almene erfaringer. Nævnet fandt ikke grundlag for at tilsidesætte kommunens faglige vurdering. Nævnet lagde vægt på, at screeningen vurderede input og affaldstyper, påvirkning af Natura 2000-områder ved udbringning af afgasset biomasse, udsprinkling af opsamlet overfladevand og kumulation med det tilknyttede husdyrbrug.\",\"afgoerende_fakta\":[\"Screeningen vurderede de forskellige input til anlægget, herunder hvilke affaldstyper der tilføres\",\"Screeningen vurderede påvirkningen af Natura 2000-områder ved udbringning af afgasset biomasse\",\"Screeningen vurderede udsprinkling af opsamlet overfladevand\",\"Screeningen vurderede den kumulative påvirkning sammen med det tilknyttede husdyrbrug\"],\"citat\":\"Miljø- og Fødevareklagenævnet har, efter en samlet vurdering af sagens oplysninger, ikke fundet grundlag for at tilsidesætte Vordingborg Kommunes faglige vurdering af, at miljøpåvirkningerne som følge af udvidelsen af biogasanlægget ikke vil medføre væsentlige indvirkninger på miljøet, og dermed udløser krav om udarbejdelse af en VVM-redegørelse.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan en kapacitetsforøgelse af et eksisterende biogasanlæg screenes som en udvidelse efter bilag 2, punkt 14, selv om kommunen ikke har præciseret denne vurdering i afgørelsen?\",\"svar\":\"Ja. Kommunen havde foretaget vurderingen i en tidligere screening fra 2008, og den nuværende ansøgning er en mindre udvidelse. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af, at der er tale om en udvidelse og ikke et nyanlæg.\",\"type\":\"skoen\",\"bestemmelser\":[\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) bilag 2, punkt 14\"],\"praksisudsagn\":\"Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af, at der var tale om en udvidelse af et eksisterende anlæg og ikke et nyanlæg. Nævnet lagde vægt på, at vurderingen var foretaget i en tidligere screening, og at den aktuelle ansøgning angik en mindre udvidelse end den tidligere vurderede.\",\"afgoerende_fakta\":[\"Kommunens VVM-screening fra 2008 vurderede en udvidelse fra 19.000 til 38.000 tons biomasse om året som en udvidelse af et eksisterende anlæg\",\"Den aktuelle ansøgning angik en udvidelse fra 19.000 til 30.000 tons biomasse\"],\"citat\":\"I den nuværende ansøgning er der tale om en mindre udvidelse, da der er ansøgt om en udvidelse fra 19.000 tons til 30.000 tons biomasse. Nævnet finder ikke grundlag for at tilsidesætte kommunens vurdering af, at der er tale om en udvidelse, jf. VVM-bekendtgørelsens bilag 2, pkt. 14.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Sagen angik en klage over Vordingborg Kommunes afgørelse af 8. september 2015 om, at en udvidelse af et biogasanlæg fra 19.000 til 30.000 tons biomasse om året ikke var VVM-pligtig. Nævnet vurderede først, om udvidelsen var omfattet af VVM-bekendtgørelsens bilag 1, punkt 10, og fandt, at den daglige kapacitet var under 100 tons, hvorfor anlægget alene var screeningspligtigt. Nævnet fandt dernæst ikke grundlag for at tilsidesætte kommunens faglige vurdering af, at udvidelsen ikke ville medføre væsentlige indvirkninger på miljøet, og heller ikke kommunens vurdering af, at der var tale om en udvidelse og ikke et nyanlæg. Klagen fik ikke medhold.",
+  "resume": "Sagen angik Vordingborg Kommunes afgørelse fra 2015 om, at en udvidelse af et biogasanlæg fra 19.000 til 30.000 tons biomasse om året ikke var VVM-pligtig. Nævnet behandlede sagen efter de dagældende VVM-regler i planloven og bekendtgørelse nr. 957 af 27. juni 2016. Nævnet fandt, at udvidelsen ikke var omfattet af bilag 1, punkt 10, fordi den daglige kapacitet var under 100 tons. Udvidelsen var derfor screeningspligtig efter bilag 2. Nævnet fandt ikke grundlag for at tilsidesætte kommunens faglige vurdering af, at der ikke var VVM-pligt, eller kommunens vurdering af, at der var tale om en udvidelse og ikke et nyanlæg, og gav ikke medhold i klagen.",
   "udfald": "Ikke medhold (stadfæstelse)",
-  "projekttype": "udvidelse af biogasanlæg",
+  "projekttype": "biogasanlæg (udvidelse)",
   "klagertyper": [
    "ukendt"
   ],
   "retsspoergsmaal": [
    {
-    "spoergsmaal": "Er et biogasanlæg, der behandler 30.000 tons biomasse om året, omfattet af VVM-bekendtgørelsens bilag 1, punkt 10, eller alene af bilag 2 og dermed screeningspligtigt?",
-    "svar": "Nej, anlægget er ikke omfattet af bilag 1, punkt 10, da den daglige kapacitet er under 100 tons. Det er screeningspligtigt efter bilag 2.",
+    "spoergsmaal": "Er en udvidelse af et biogasanlæg til en årlig behandling på 30.000 tons omfattet af VVM-bekendtgørelsens bilag 1, punkt 10, eller alene screeningspligtig efter bilag 2?",
+    "svar": "Nej, udvidelsen er ikke omfattet af bilag 1, punkt 10. 30.000 tons om året svarer til under 100 tons om dagen, og anlægget er derfor screeningspligtigt efter bilag 2.",
     "type": "materiel_fortolkning",
     "bestemmelser": [
-     "dagældende VVM-bekendtgørelse § 1, stk. 2",
-     "dagældende VVM-bekendtgørelse § 1, stk. 3",
-     "dagældende VVM-bekendtgørelse bilag 1, punkt 10",
-     "dagældende VVM-bekendtgørelse bilag 2, punkt 12b"
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) § 1, stk. 2",
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) § 1, stk. 3",
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) bilag 1, punkt 10",
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) bilag 2, punkt 12b"
     ],
-    "praksisudsagn": "Biogasanlæg har ikke et selvstændigt punkt i VVM-bekendtgørelsens bilag 1 eller 2 og kan afhængig af kapacitet og indretning navnlig være omfattet af bilag 1, punkt 10, eller bilag 2, punkt 12b. Bilagspunkterne skelner ikke mellem gårdbiogasanlæg og industrianlæg, men omhandler alene kapaciteten; ved en kapacitet under 100 tons/dag er anlægget ikke omfattet af bilag 1, punkt 10.",
+    "praksisudsagn": "Biogasanlæg har ikke et selvstændigt bilagspunkt og kan afhængigt af kapacitet og indretning være omfattet af bilag 1, punkt 10, eller bilag 2, punkt 12b. Bilagspunkterne skelner ikke mellem gårdbiogasanlæg og industrianlæg, men omhandler alene anlæggets kapacitet. Ligger den daglige kapacitet under 100 tons, er anlægget ikke omfattet af bilag 1, punkt 10.",
     "afgoerende_fakta": [
-     "Anlægget skal behandle 30.000 tons biomasse om året",
-     "Den daglige kapacitet er dermed under 100 tons"
+     "Biogasanlægget skal behandle 30.000 tons om året, hvilket svarer til under 100 tons om dagen"
     ],
-    "citat": "Bilagspunkterne skelner således ikke mellem, om anlægget defineres som et gårdbiogasanlæg eller et industrianlæg, men omhandler alene anlæggets kapacitet. Miljø- og Fødevareklagenævnet finder, at udvidelsen ikke er omfattet af VVM-bekendtgørelsens bilag 1, punkt 10. Anlægget er således ikke umiddelbart VVM-pligtigt, men screeningspligtigt.",
+    "citat": "Bilagspunkterne skelner således ikke mellem, om anlægget defineres som et gårdbiogasanlæg eller et industrianlæg, men omhandler alene anlæggets kapacitet. Miljø- og Fødevareklagenævnet finder, at udvidelsen ikke er omfattet af VVM-bekendtgørelsens bilag 1, punkt 10.",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Er der grundlag for at tilsidesætte kommunens screeningsvurdering af, at en udvidelse af et biogasanlæg ikke vil medføre væsentlige indvirkninger på miljøet, når screeningen omfatter input/affaldstyper, påvirkning af Natura 2000 ved udspredning, udsprinkling af overfladevand og kumulation med tilknyttet husdyrbrug?",
-    "svar": "Nej, nævnet fandt efter en samlet vurdering ikke grundlag for at tilsidesætte kommunens faglige vurdering.",
+    "spoergsmaal": "Er der grundlag for at tilsidesætte kommunens screeningsvurdering af, at udvidelsen af et biogasanlæg ikke kan antages at få væsentlig indvirkning på miljøet?",
+    "svar": "Nej. Nævnet fandt efter en samlet vurdering ikke grundlag for at tilsidesætte kommunens faglige vurdering af, at udvidelsen ikke er VVM-pligtig.",
     "type": "skoen",
     "bestemmelser": [
-     "dagældende VVM-bekendtgørelse § 3, stk. 1",
-     "dagældende VVM-bekendtgørelse bilag 2, punkt 14",
-     "dagældende VVM-bekendtgørelse bilag 3",
-     "dagældende planlov § 58, stk. 1, nr. 4"
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) § 3, stk. 1",
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) bilag 2, punkt 14",
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) bilag 3",
+     "dagældende lov om planlægning § 58, stk. 1, nr. 4"
     ],
-    "praksisudsagn": "En screening er en foreløbig vurdering af, om en væsentlig miljøpåvirkning er påregnelig, hvor der må accepteres et vist spillerum, og som skal kunne træffes ret hurtigt på grundlag af foreliggende oplysninger og almene erfaringer; behov for mere indgående undersøgelser taler for VVM-pligt. Nævnet prøver kommunens faglige vurdering tilbageholdende og tilsidesætter den ikke, når screeningen har omfattet de relevante miljøpåvirkninger.",
+    "praksisudsagn": "En screening er en foreløbig vurdering, hvor der må accepteres et vist spillerum, og den skal kunne træffes ret hurtigt på grundlag af foreliggende oplysninger og almene erfaringer. Nævnet fandt ikke grundlag for at tilsidesætte kommunens faglige vurdering. Nævnet lagde vægt på, at screeningen vurderede input og affaldstyper, påvirkning af Natura 2000-områder ved udbringning af afgasset biomasse, udsprinkling af opsamlet overfladevand og kumulation med det tilknyttede husdyrbrug.",
     "afgoerende_fakta": [
-     "Screeningen vurderede de forskellige input til anlægget, herunder affaldstyper",
-     "Screeningen vurderede påvirkning af Natura 2000-områder ved udbringning af afgasset biomasse",
+     "Screeningen vurderede de forskellige input til anlægget, herunder hvilke affaldstyper der tilføres",
+     "Screeningen vurderede påvirkningen af Natura 2000-områder ved udbringning af afgasset biomasse",
      "Screeningen vurderede udsprinkling af opsamlet overfladevand",
-     "Screeningen vurderede kumulativ påvirkning med det tilknyttede husdyrbrug"
+     "Screeningen vurderede den kumulative påvirkning sammen med det tilknyttede husdyrbrug"
     ],
     "citat": "Miljø- og Fødevareklagenævnet har, efter en samlet vurdering af sagens oplysninger, ikke fundet grundlag for at tilsidesætte Vordingborg Kommunes faglige vurdering af, at miljøpåvirkningerne som følge af udvidelsen af biogasanlægget ikke vil medføre væsentlige indvirkninger på miljøet, og dermed udløser krav om udarbejdelse af en VVM-redegørelse.",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Kan kommunens vurdering af, at et projekt er en udvidelse af et eksisterende anlæg efter VVM-bekendtgørelsens bilag 2, pkt. 14, og ikke et nyanlæg, opretholdes, selv om vurderingen ikke er præciseret i den påklagede afgørelse, når den fremgår af en tidligere screening?",
-    "svar": "Ja, nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af, at der var tale om en udvidelse, da kommunen havde foretaget denne vurdering i en tidligere screening af en større udvidelse.",
+    "spoergsmaal": "Kan en kapacitetsforøgelse af et eksisterende biogasanlæg screenes som en udvidelse efter bilag 2, punkt 14, selv om kommunen ikke har præciseret denne vurdering i afgørelsen?",
+    "svar": "Ja. Kommunen havde foretaget vurderingen i en tidligere screening fra 2008, og den nuværende ansøgning er en mindre udvidelse. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af, at der er tale om en udvidelse og ikke et nyanlæg.",
     "type": "skoen",
     "bestemmelser": [
-     "dagældende VVM-bekendtgørelse bilag 2, punkt 14"
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) bilag 2, punkt 14"
     ],
-    "praksisudsagn": "At kommunen ikke i afgørelsen har præciseret sin vurdering af, at der er tale om en udvidelse frem for et nyanlæg, fører ikke til tilsidesættelse, når vurderingen er foretaget i en tidligere screening af en større udvidelse af samme anlæg; nævnet prøver vurderingen tilbageholdende.",
+    "praksisudsagn": "Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af, at der var tale om en udvidelse af et eksisterende anlæg og ikke et nyanlæg. Nævnet lagde vægt på, at vurderingen var foretaget i en tidligere screening, og at den aktuelle ansøgning angik en mindre udvidelse end den tidligere vurderede.",
     "afgoerende_fakta": [
-     "Kommunens VVM-screening fra 2008 vurderede en udvidelse fra 19.000 til 38.000 tons biomasse om året som udvidelse af et eksisterende anlæg",
-     "Den aktuelle ansøgning angik en mindre udvidelse fra 19.000 til 30.000 tons"
+     "Kommunens VVM-screening fra 2008 vurderede en udvidelse fra 19.000 til 38.000 tons biomasse om året som en udvidelse af et eksisterende anlæg",
+     "Den aktuelle ansøgning angik en udvidelse fra 19.000 til 30.000 tons biomasse"
     ],
-    "citat": "Nævnet konstaterer, at Vordingborg Kommune i deres VVM-screening fra 2008 har foretaget denne vurdering og kom frem til, at der var tale om en udvidelse af et eksisterende anlæg fra 19.000 tons biomasse om året til 38.000 tons biomasse om året. I den nuværende ansøgning er der tale om en mindre udvidelse",
+    "citat": "I den nuværende ansøgning er der tale om en mindre udvidelse, da der er ansøgt om en udvidelse fra 19.000 tons til 30.000 tons biomasse. Nævnet finder ikke grundlag for at tilsidesætte kommunens vurdering af, at der er tale om en udvidelse, jf. VVM-bekendtgørelsens bilag 2, pkt. 14.",
     "vaegt": "supplerende",
     "henviser_til": []
    }
@@ -113,22 +112,22 @@
    "citat_for_langt": false,
    "bestemmelser": [
     {
-     "raw": "dagældende VVM-bekendtgørelse § 1, stk. 2",
-     "retsakt_key": "vvm-bekendtgørelsen",
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) § 1, stk. 2",
+     "retsakt_key": "miljøvurderingsloven",
      "paragraf": "1",
-     "key": "vvm-bekendtgørelsen § 1",
+     "key": "miljøvurderingsloven § 1",
      "i_graf": true
     },
     {
-     "raw": "dagældende VVM-bekendtgørelse bilag 1, punkt 10",
-     "retsakt_key": "vvm-bekendtgørelsen",
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) bilag 1, punkt 10",
+     "retsakt_key": "miljøvurderingsloven",
      "paragraf": null,
      "key": null,
      "i_graf": false
     },
     {
-     "raw": "dagældende VVM-bekendtgørelse bilag 2, punkt 12b",
-     "retsakt_key": "vvm-bekendtgørelsen",
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) bilag 2, punkt 12b",
+     "retsakt_key": "miljøvurderingsloven",
      "paragraf": null,
      "key": null,
      "i_graf": false
@@ -146,28 +145,28 @@
    "citat_for_langt": false,
    "bestemmelser": [
     {
-     "raw": "dagældende VVM-bekendtgørelse § 3, stk. 1",
-     "retsakt_key": "vvm-bekendtgørelsen",
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) § 3, stk. 1",
+     "retsakt_key": "miljøvurderingsloven",
      "paragraf": "3",
-     "key": "vvm-bekendtgørelsen § 3",
+     "key": "miljøvurderingsloven § 3",
      "i_graf": true
     },
     {
-     "raw": "dagældende VVM-bekendtgørelse bilag 2, punkt 14",
-     "retsakt_key": "vvm-bekendtgørelsen",
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) bilag 2, punkt 14",
+     "retsakt_key": "miljøvurderingsloven",
      "paragraf": null,
      "key": null,
      "i_graf": false
     },
     {
-     "raw": "dagældende VVM-bekendtgørelse bilag 3",
-     "retsakt_key": "vvm-bekendtgørelsen",
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) bilag 3",
+     "retsakt_key": "miljøvurderingsloven",
      "paragraf": null,
      "key": null,
      "i_graf": false
     },
     {
-     "raw": "dagældende planlov § 58, stk. 1, nr. 4",
+     "raw": "dagældende lov om planlægning § 58, stk. 1, nr. 4",
      "retsakt_key": "planloven",
      "paragraf": "58",
      "key": "planloven § 58",
@@ -186,8 +185,8 @@
    "citat_for_langt": false,
    "bestemmelser": [
     {
-     "raw": "dagældende VVM-bekendtgørelse bilag 2, punkt 14",
-     "retsakt_key": "vvm-bekendtgørelsen",
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) bilag 2, punkt 14",
+     "retsakt_key": "miljøvurderingsloven",
      "paragraf": null,
      "key": null,
      "i_graf": false

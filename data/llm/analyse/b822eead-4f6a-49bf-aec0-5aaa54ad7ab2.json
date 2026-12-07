@@ -1,13 +1,13 @@
 {
  "id": "b822eead-4f6a-49bf-aec0-5aaa54ad7ab2",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v2",
- "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01TKunz93MFZ7BNubwWVSf2b",
  "usage": {
   "input_tokens": 5787,
-  "output_tokens": 4247,
+  "output_tokens": 4577,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 5276
+  "cache_read_input_tokens": 5518
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -30,67 +30,69 @@
  },
  "kilde_tegn": 12183,
  "fuld_tekst": false,
- "oprettet": "2026-12-07T12:55:56",
- "svar_tekst": "{\"resume\":\"Naturstyrelsen gav tilladelse efter havmiljøloven til klapning af 225.000 m3 finkornet bundudskiftningsmateriale (gytje) fra en cellefangedæmning og 65.000 m3 grovkornet uddybningsmateriale fra arealer ved Krydstogtterminalen i Københavns Nordhavn på en klapplads i Køge Bugt. Natur- og Miljøklagenævnet vurderede materialernes egnethed efter klapvejledningen, hensynet til et tilstødende råstofindvindingsområde, påvirkningen af Natura 2000-områder og hensynet til fiskeriet. Nævnet fandt, at det finkornede, organisk rige materiale ikke var af samme type som havbunden ved klappladsen, og at spild herfra ville aflejres i et aktivt råstofindvindingsområde. Det grovkornede materiale fandtes egnet og uden risiko for skade på Natura 2000-områderne. Tilladelsen blev stadfæstet med ændrede vilkår, således at kun det grovkornede materiale kan klappes.\",\"udfald\":\"Stadfæstelse med ændring af vilkår\",\"projekttype\":\"klapning af uddybningsmateriale fra havneudvidelse\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan finkornet uddybningsmateriale med højt indhold af organisk stof tillades klappet på en klapplads, hvor havbunden primært består af sand med lavt organisk indhold?\",\"svar\":\"Nej. Materialet var ikke af samme type som havbunden omkring klappladsen, og klapning ville ikke være forenelig med klapvejledningens anbefalinger; at der i sugehuller fandtes organisk materiale ændrede ikke herpå, da materialet efter vilkårene skulle spredes jævnt på klappladsen.\",\"type\":\"skoen\",\"bestemmelser\":[\"havmiljøloven § 26, stk. 3\",\"bekendtgørelse nr. 32 af 7. januar 2011 om dumpning af optaget havbundsmateriale (klapning) § 3, stk. 1, nr. 2\",\"Vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning\"],\"praksisudsagn\":\"Ved vurderingen af en klaptilladelse lægger nævnet vægt på klapvejledningens anbefaling om, at klapmaterialet tilstræbes at være af samme type som havbunden på og omkring klappladsen med hensyn til organisk stof og kornstørrelsesfordeling. Materiale, der markant afviger herfra, kan efter en konkret vurdering findes uegnet til klapning på pladsen.\",\"afgoerende_fakta\":[\"Klapmaterialet var gytje med 56,5-71,7 % organisk stof af TS og mediankornstørrelse ca. 78 µm (medium silt)\",\"Havbunden omkring klappladsen bestod primært af sand med lavt organisk indhold\",\"Vilkår 1.1 H krævede, at materialet ved afslutning skulle være spredt jævnt på klappladsen\",\"Øverste 0,5 m af gytjen overskred øvre aktionsniveau for kviksølv og cadmium og var undtaget fra tilladelsen\"],\"citat\":\"Da mediankornstørrelsen i klapmaterialet fra cellefangedæmningen er lav svarende til silt og indholdet af organisk stof højt, finder nævnet ikke, at klapning af 225.000 m3 dette finkornede uddybningsmateriale kan karakteriseres som værende af samme type som havbunden omkring sugehullerne, og en klapning af materialet vil således ikke være forenelig med anbefalingerne i klapvejledningen.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan klapning af finkornet materiale tillades på en klapplads, når spild fra klapningen primært vil aflejres i et tilstødende aktivt råstofindvindingsområde?\",\"svar\":\"Nej. Nævnet fandt klapning af det finkornede materiale uforenelig med, at klappladsen delvis ligger i et område udlagt til sandindvinding, selvom klappladsen eksisterede før udlægningen af indvindingsområdet.\",\"type\":\"skoen\",\"bestemmelser\":[\"havmiljøloven bilag 1\",\"Vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning\"],\"praksisudsagn\":\"Råstofinteresser skal med stor vægt indgå i vurderingen af, om havbundsmateriale kan klappes på en given klapplads. Ved klapning af meget finkornede materialer foretages en konkret vurdering af risikoen for spredning af finkornede sedimenter til et råstofområde.\",\"afgoerende_fakta\":[\"Simuleringer viste, at spild på 10 % af finkornet materiale aflejres over et relativt stort område omkring klappladsen\",\"Spildet ville primært aflejres i det tilstødende aktive råstofindvindingsområde for sand\",\"Klappladsen lå delvis i råstofindvindingsområde 548-FA\"],\"citat\":\"Da et spild fra klapning af finkornede materiale fra cellefangedæmningen således primært vil aflejres i det tilstødende aktive råstofindvindingsområde for sand, finder nævnet desuden ikke, at en klapning af dette materiale på klappladsen vil være forenelig med, at klappladsen delvis er beliggende i et område udlagt til råstofindvinding af sand, råstofindvindingsområde 548-FA.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er grovkornet uddybningsmateriale af sand og grus med indhold af miljøfremmede stoffer under eller omkring nedre aktionsniveau egnet til klapning efter klapvejledningen?\",\"svar\":\"Ja. Materialet fandtes egnet til klapning på klappladsen; nævnet gik ud fra, at den samlede TBT-mængde var under 1 kg, selvom der ikke forelå en mængdeberegning.\",\"type\":\"skoen\",\"bestemmelser\":[\"havmiljøloven § 26, stk. 3\",\"Vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning\"],\"praksisudsagn\":\"Klapvejledningens aktionsniveauer og mængdegrænser for TBT og kobber anvendes som målestok for, om materiale kan klappes; materiale under nedre aktionsniveau kan som udgangspunkt klappes, mens materiale over øvre aktionsniveau som udgangspunkt skal deponeres på land.\",\"afgoerende_fakta\":[\"Materialet bestod af sand og grus med glødetab 0,8-2,8 % af TS\",\"Indholdet af miljøfremmede stoffer var generelt under eller på niveau med nedre aktionsniveau\",\"TBT-indholdet lå under øvre aktionsværdi\"],\"citat\":\"Nævnet finder dog, at de mere grovkornede uddybningsmaterialer fra arealerne ved Krydstogtterminalen og [...], bestående af sand og grus, i henhold til klapvejledningen vil være egnet til klapning på klappladsen ved [...].\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan klapning af grovkornet materiale på en klapplads nær Natura 2000-områder påvirke bevaringsmålsætningerne og medføre skade, når simuleringer viser kortvarige, lave koncentrationer af suspenderet materiale i området?\",\"svar\":\"Nej. På baggrund af simuleringerne fandt nævnet ikke, at klapning af op til 65.000 m3 grovkornet materiale kunne påvirke bevaringsmålsætningerne eller skade Natura 2000-områderne.\",\"type\":\"skoen\",\"bestemmelser\":[\"havmiljøloven § 26, stk. 1\",\"bekendtgørelse nr. 408 af 1. maj 2007 om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter § 7\",\"bekendtgørelse nr. 408 af 1. maj 2007 om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter § 8, stk. 7\"],\"praksisudsagn\":\"Tilladelse til klapning må ikke gives, før det er vurderet, om projektet alene eller sammen med andre planer og projekter kan påvirke et Natura 2000-område væsentligt; kan det, skal der foretages en konsekvensvurdering, og viser den skade, kan tilladelse ikke meddeles.\",\"afgoerende_fakta\":[\"Simuleringer viste, at selv ved klapning af op til 250.000 m3 finkornet materiale ville materialet kun i meget korte perioder optræde i Natura 2000-området ved Saltholm i koncentrationer under 0,5 mg/l\",\"Sedimentationen ville være af samme størrelsesorden som den naturlige\",\"Det tilladte materiale var grovkornet\"],\"citat\":\"På den baggrund finder Nævnet ikke, at en klapning af op til 65.000 m3 grovkornede materialer fra uddybningen af arealerne ved Krydstogtterminalen og [...] på klappladsen ville kunne påvirke bevaringsmålsætningerne i de aktuelle Natura 2000-områder og medføre skade i disse.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan der stilles vilkår om tidspunkter på året, hvor der ikke må klappes af hensyn til fiskeriet, når generne for fiskeriet ikke er dokumenteret?\",\"svar\":\"Nej. Der forelå ikke tilstrækkeligt dokumenterede oplysninger om gener for fiskeriet til at stille specifikke krav om klapningsperioder.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[],\"praksisudsagn\":\"Specifikke vilkår om perioder uden klapning af hensyn til fiskeriet forudsætter tilstrækkeligt dokumenterede oplysninger om gener for fiskeriet.\",\"afgoerende_fakta\":[\"Der forelå ikke dokumentation for gener for fiskeriet ved klapningen\",\"Opfyldning af sugehuller fra tidligere råstofgravning ansås for naturbeskyttelsesmæssigt hensigtsmæssig\"],\"citat\":\"Nævnet finder ikke at der foreligger tilstrækkeligt dokumenterede oplysninger om gener for fiskeriet ved klapningen af materialer ved [...] til, at der kan stilles specifikke krav med hensyn til tidspunkter på året, hvor der ikke må klappes.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-07T13:20:55",
+ "svar_tekst": "{\"resume\":\"Naturstyrelsen havde givet tilladelse til klapning af 225.000 m3 finkornet, organisk rigt bundudskiftningsmateriale (gytje) fra en cellefangsdæmning i Københavns Nordhavn og 65.000 m3 grovkornet uddybningsmateriale fra arealer ved Krydstogtterminalen på en klapplads i Køge Bugt. Natur- og Miljøklagenævnet vurderede materialerne efter klapbekendtgørelsen og klapvejledningen. Nævnet fandt, at det finkornede materiale ikke svarede til havbunden på klappladsen, og at spild herfra ville aflejres i et tilstødende aktivt råstofindvindingsområde. Det grovkornede materiale fandt nævnet egnet til klapning og uden risiko for skade på Natura 2000-områder. Tilladelsen blev stadfæstet med ændrede vilkår, så den alene omfatter det grovkornede materiale, og der blev ikke fastsat tidsmæssige begrænsninger af hensyn til fiskeriet.\",\"udfald\":\"Stadfæstelse med ændring af vilkår (tilladelsen begrænset til det grovkornede materiale)\",\"projekttype\":\"klapning af uddybningsmateriale fra havneudvidelse\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan finkornet uddybningsmateriale med højt indhold af organisk stof klappes på en klapplads, hvor havbunden primært består af sand med lavt organisk indhold?\",\"svar\":\"Nej. Nævnet fandt, at materialet ikke var af samme type som havbunden omkring klappladsen, og at klapning derfor ikke var forenelig med klapvejledningens anbefalinger. Det ændrede ikke herved, at der i sugehullerne lå organisk materiale, da klapmaterialet efter vilkårene skulle spredes jævnt på klappladsen.\",\"type\":\"skoen\",\"bestemmelser\":[\"havmiljøloven § 26, stk. 3\",\"bekendtgørelse nr. 32 af 7. januar 2011 om dumpning af optaget havbundsmateriale (klapning) § 3, stk. 1, nr. 2\",\"vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning\"],\"praksisudsagn\":\"Nævnet anvendte klapvejledningens anbefaling om, at klapmaterialet skal tilstræbes at være af samme type som havbunden på og omkring klappladsen med hensyn til organisk stof og kornstørrelse, som målestok. Materiale, der afviger markant herfra, fandt nævnet ikke foreneligt med vejledningen.\",\"afgoerende_fakta\":[\"Bundudskiftningsmaterialet var gytje med organisk stof på 56,5-71,7 % af TS og gennemsnitlig mediankornstørrelse på 78 µm (medium silt)\",\"Havbunden omkring klappladsen bestod primært af sand med lavt organisk indhold\",\"Den øverste halve meter af gytjen overskred øvre aktionsniveau for kviksølv og cadmium\",\"Vilkår 1.1 H krævede, at klapmaterialet ved klapningens afslutning skulle være spredt jævnt på klappladsen\"],\"citat\":\"Da mediankornstørrelsen i klapmaterialet fra cellefangedæmningen er lav svarende til silt og indholdet af organisk stof højt, finder nævnet ikke, at klapning af 225.000 m3 dette finkornede uddybningsmateriale kan karakteriseres som værende af samme type som havbunden omkring sugehullerne, og en klapning af materialet vil således ikke være forenelig med anbefalingerne i klapvejledningen.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan der tillades klapning af finkornet materiale på en klapplads, når spild fra klapningen primært vil aflejres i et tilstødende aktivt råstofindvindingsområde?\",\"svar\":\"Nej. Nævnet fandt, at klapning af det finkornede materiale ikke var forenelig med, at klappladsen delvis lå i et område udlagt til råstofindvinding af sand. Det gjaldt, selv om klappladsen eksisterede før udlægningen af indvindingsområdet.\",\"type\":\"skoen\",\"bestemmelser\":[\"havmiljøloven bilag 1\",\"vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning\"],\"praksisudsagn\":\"Råstofinteresser skal indgå med stor vægt i vurderingen af, om havbundsmateriale kan klappes på en given klapplads. Nævnet inddrog, at der ved klapning af meget finkornede materialer bør foretages en konkret vurdering af risikoen for spredning til råstofområder.\",\"afgoerende_fakta\":[\"Simuleringer viste, at spild fra klapning af finkornet materiale ved 10 % spild ville aflejres over et relativt stort område omkring klappladsen\",\"Spildet ville primært aflejres i det tilstødende aktive råstofindvindingsområde for sand\",\"Klappladsen lå delvis i råstofindvindingsområde 548-FA\",\"Klappladsen eksisterede før udlægningen af indvindingsområdet\"],\"citat\":\"Da et spild fra klapning af finkornede materiale fra cellefangedæmningen således primært vil aflejres i det tilstødende aktive råstofindvindingsområde for sand, finder nævnet desuden ikke, at en klapning af dette materiale på klappladsen vil være forenelig med, at klappladsen delvis er beliggende i et område udlagt til råstofindvinding af sand, råstofindvindingsområde 548-FA.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er grovkornet uddybningsmateriale af sand og grus med lavt indhold af forurenende stoffer egnet til klapning efter klapvejledningen?\",\"svar\":\"Ja. Nævnet fandt materialet egnet til klapning på klappladsen. Nævnet gik ud fra, at den samlede mængde TBT var under 1 kg, selv om der ikke forelå en mængdeberegning, fordi TBT-indholdet lå under den øvre aktionsværdi.\",\"type\":\"skoen\",\"bestemmelser\":[\"vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning\",\"bekendtgørelse nr. 32 af 7. januar 2011 om dumpning af optaget havbundsmateriale (klapning) § 3, stk. 1, nr. 2\"],\"praksisudsagn\":\"Nævnet vurderede egnetheden ud fra klapvejledningens aktionsniveauer og mængdegrænser for TBT og kobber. Lå TBT-indholdet under øvre aktionsværdi, lagde nævnet til grund, at mængdegrænsen var overholdt, uden at der forelå en mængdeberegning.\",\"afgoerende_fakta\":[\"Materialet bestod af sand og grus\",\"Glødetab var mellem 0,8 og 2,8 % af TS\",\"Indholdet af miljøfremmede stoffer lå generelt under eller på niveau med nedre aktionsniveau\",\"TBT-indholdet lå under øvre aktionsværdi\"],\"citat\":\"Nævnet finder dog, at de mere grovkornede uddybningsmaterialer fra arealerne ved Krydstogtterminalen og [...], bestående af sand og grus, i henhold til klapvejledningen vil være egnet til klapning på klappladsen ved [...].\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan klapning af grovkornet uddybningsmateriale påvirke nærliggende Natura 2000-områders bevaringsmålsætninger, når simuleringer for finkornet materiale kun viser kortvarige, lave koncentrationer og sedimentation på niveau med den naturlige?\",\"svar\":\"Nej. Nævnet fandt, at klapning af op til 65.000 m3 grovkornet materiale ikke ville kunne påvirke bevaringsmålsætningerne eller medføre skade på Natura 2000-områderne.\",\"type\":\"skoen\",\"bestemmelser\":[\"habitatbekendtgørelsen (bekendtgørelse nr. 408 af 1. maj 2007) § 7, stk. 2\",\"habitatbekendtgørelsen (bekendtgørelse nr. 408 af 1. maj 2007) § 8, stk. 7\",\"havmiljøloven § 26, stk. 1\"],\"praksisudsagn\":\"Tilladelser til klapning efter havmiljøloven er omfattet af habitatbekendtgørelsens krav om forudgående vurdering af væsentlig påvirkning af Natura 2000-områder. Nævnet lagde vægt på, at selv simuleringer af klapning af finkornet materiale kun viste kortvarige lave koncentrationer i Natura 2000-området og sedimentation på niveau med den naturlige.\",\"afgoerende_fakta\":[\"Simuleringer for op til 250.000 m3 finkornet materiale viste kun kortvarig forekomst i den sydligste del af Natura 2000-området med koncentrationer under 0,5 mg/l\",\"Sedimentationen var af samme størrelsesorden som den naturlige\",\"Det tilladte materiale var grovkornet\"],\"citat\":\"På den baggrund finder Nævnet ikke, at en klapning af op til 65.000 m3 grovkornede materialer fra uddybningen af arealerne ved Krydstogtterminalen og [...] på klappladsen ville kunne påvirke bevaringsmålsætningerne i de aktuelle Natura 2000-områder og medføre skade i disse.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan der i en klaptilladelse stilles krav om perioder, hvor der ikke må klappes af hensyn til fiskeriet, når generne for fiskeriet ikke er dokumenteret?\",\"svar\":\"Nej. Nævnet fandt ikke tilstrækkeligt dokumenterede oplysninger om gener for fiskeriet til at stille specifikke krav om tidspunkter på året, hvor der ikke må klappes.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"havmiljøloven bilag 1\"],\"praksisudsagn\":\"Nævnet stillede ikke krav om tidsmæssige begrænsninger af klapningen af hensyn til fiskeriet, fordi generne for fiskeriet ikke var tilstrækkeligt dokumenterede.\",\"afgoerende_fakta\":[\"Der forelå ikke tilstrækkeligt dokumenterede oplysninger om gener for fiskeriet\",\"Opfyldning af sugehuller fra tidligere råstofgravning blev anset for naturbeskyttelsesmæssigt hensigtsmæssig\"],\"citat\":\"Nævnet finder ikke at der foreligger tilstrækkeligt dokumenterede oplysninger om gener for fiskeriet ved klapningen af materialer ved [...] til, at der kan stilles specifikke krav med hensyn til tidspunkter på året, hvor der ikke må klappes.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Naturstyrelsen gav tilladelse efter havmiljøloven til klapning af 225.000 m3 finkornet bundudskiftningsmateriale (gytje) fra en cellefangedæmning og 65.000 m3 grovkornet uddybningsmateriale fra arealer ved Krydstogtterminalen i Københavns Nordhavn på en klapplads i Køge Bugt. Natur- og Miljøklagenævnet vurderede materialernes egnethed efter klapvejledningen, hensynet til et tilstødende råstofindvindingsområde, påvirkningen af Natura 2000-områder og hensynet til fiskeriet. Nævnet fandt, at det finkornede, organisk rige materiale ikke var af samme type som havbunden ved klappladsen, og at spild herfra ville aflejres i et aktivt råstofindvindingsområde. Det grovkornede materiale fandtes egnet og uden risiko for skade på Natura 2000-områderne. Tilladelsen blev stadfæstet med ændrede vilkår, således at kun det grovkornede materiale kan klappes.",
-  "udfald": "Stadfæstelse med ændring af vilkår",
+  "resume": "Naturstyrelsen havde givet tilladelse til klapning af 225.000 m3 finkornet, organisk rigt bundudskiftningsmateriale (gytje) fra en cellefangsdæmning i Københavns Nordhavn og 65.000 m3 grovkornet uddybningsmateriale fra arealer ved Krydstogtterminalen på en klapplads i Køge Bugt. Natur- og Miljøklagenævnet vurderede materialerne efter klapbekendtgørelsen og klapvejledningen. Nævnet fandt, at det finkornede materiale ikke svarede til havbunden på klappladsen, og at spild herfra ville aflejres i et tilstødende aktivt råstofindvindingsområde. Det grovkornede materiale fandt nævnet egnet til klapning og uden risiko for skade på Natura 2000-områder. Tilladelsen blev stadfæstet med ændrede vilkår, så den alene omfatter det grovkornede materiale, og der blev ikke fastsat tidsmæssige begrænsninger af hensyn til fiskeriet.",
+  "udfald": "Stadfæstelse med ændring af vilkår (tilladelsen begrænset til det grovkornede materiale)",
   "projekttype": "klapning af uddybningsmateriale fra havneudvidelse",
   "klagertyper": [
    "ukendt"
   ],
   "retsspoergsmaal": [
    {
-    "spoergsmaal": "Kan finkornet uddybningsmateriale med højt indhold af organisk stof tillades klappet på en klapplads, hvor havbunden primært består af sand med lavt organisk indhold?",
-    "svar": "Nej. Materialet var ikke af samme type som havbunden omkring klappladsen, og klapning ville ikke være forenelig med klapvejledningens anbefalinger; at der i sugehuller fandtes organisk materiale ændrede ikke herpå, da materialet efter vilkårene skulle spredes jævnt på klappladsen.",
+    "spoergsmaal": "Kan finkornet uddybningsmateriale med højt indhold af organisk stof klappes på en klapplads, hvor havbunden primært består af sand med lavt organisk indhold?",
+    "svar": "Nej. Nævnet fandt, at materialet ikke var af samme type som havbunden omkring klappladsen, og at klapning derfor ikke var forenelig med klapvejledningens anbefalinger. Det ændrede ikke herved, at der i sugehullerne lå organisk materiale, da klapmaterialet efter vilkårene skulle spredes jævnt på klappladsen.",
     "type": "skoen",
     "bestemmelser": [
      "havmiljøloven § 26, stk. 3",
      "bekendtgørelse nr. 32 af 7. januar 2011 om dumpning af optaget havbundsmateriale (klapning) § 3, stk. 1, nr. 2",
-     "Vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning"
+     "vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning"
     ],
-    "praksisudsagn": "Ved vurderingen af en klaptilladelse lægger nævnet vægt på klapvejledningens anbefaling om, at klapmaterialet tilstræbes at være af samme type som havbunden på og omkring klappladsen med hensyn til organisk stof og kornstørrelsesfordeling. Materiale, der markant afviger herfra, kan efter en konkret vurdering findes uegnet til klapning på pladsen.",
+    "praksisudsagn": "Nævnet anvendte klapvejledningens anbefaling om, at klapmaterialet skal tilstræbes at være af samme type som havbunden på og omkring klappladsen med hensyn til organisk stof og kornstørrelse, som målestok. Materiale, der afviger markant herfra, fandt nævnet ikke foreneligt med vejledningen.",
     "afgoerende_fakta": [
-     "Klapmaterialet var gytje med 56,5-71,7 % organisk stof af TS og mediankornstørrelse ca. 78 µm (medium silt)",
+     "Bundudskiftningsmaterialet var gytje med organisk stof på 56,5-71,7 % af TS og gennemsnitlig mediankornstørrelse på 78 µm (medium silt)",
      "Havbunden omkring klappladsen bestod primært af sand med lavt organisk indhold",
-     "Vilkår 1.1 H krævede, at materialet ved afslutning skulle være spredt jævnt på klappladsen",
-     "Øverste 0,5 m af gytjen overskred øvre aktionsniveau for kviksølv og cadmium og var undtaget fra tilladelsen"
+     "Den øverste halve meter af gytjen overskred øvre aktionsniveau for kviksølv og cadmium",
+     "Vilkår 1.1 H krævede, at klapmaterialet ved klapningens afslutning skulle være spredt jævnt på klappladsen"
     ],
     "citat": "Da mediankornstørrelsen i klapmaterialet fra cellefangedæmningen er lav svarende til silt og indholdet af organisk stof højt, finder nævnet ikke, at klapning af 225.000 m3 dette finkornede uddybningsmateriale kan karakteriseres som værende af samme type som havbunden omkring sugehullerne, og en klapning af materialet vil således ikke være forenelig med anbefalingerne i klapvejledningen.",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Kan klapning af finkornet materiale tillades på en klapplads, når spild fra klapningen primært vil aflejres i et tilstødende aktivt råstofindvindingsområde?",
-    "svar": "Nej. Nævnet fandt klapning af det finkornede materiale uforenelig med, at klappladsen delvis ligger i et område udlagt til sandindvinding, selvom klappladsen eksisterede før udlægningen af indvindingsområdet.",
+    "spoergsmaal": "Kan der tillades klapning af finkornet materiale på en klapplads, når spild fra klapningen primært vil aflejres i et tilstødende aktivt råstofindvindingsområde?",
+    "svar": "Nej. Nævnet fandt, at klapning af det finkornede materiale ikke var forenelig med, at klappladsen delvis lå i et område udlagt til råstofindvinding af sand. Det gjaldt, selv om klappladsen eksisterede før udlægningen af indvindingsområdet.",
     "type": "skoen",
     "bestemmelser": [
      "havmiljøloven bilag 1",
-     "Vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning"
+     "vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning"
     ],
-    "praksisudsagn": "Råstofinteresser skal med stor vægt indgå i vurderingen af, om havbundsmateriale kan klappes på en given klapplads. Ved klapning af meget finkornede materialer foretages en konkret vurdering af risikoen for spredning af finkornede sedimenter til et råstofområde.",
+    "praksisudsagn": "Råstofinteresser skal indgå med stor vægt i vurderingen af, om havbundsmateriale kan klappes på en given klapplads. Nævnet inddrog, at der ved klapning af meget finkornede materialer bør foretages en konkret vurdering af risikoen for spredning til råstofområder.",
     "afgoerende_fakta": [
-     "Simuleringer viste, at spild på 10 % af finkornet materiale aflejres over et relativt stort område omkring klappladsen",
+     "Simuleringer viste, at spild fra klapning af finkornet materiale ved 10 % spild ville aflejres over et relativt stort område omkring klappladsen",
      "Spildet ville primært aflejres i det tilstødende aktive råstofindvindingsområde for sand",
-     "Klappladsen lå delvis i råstofindvindingsområde 548-FA"
+     "Klappladsen lå delvis i råstofindvindingsområde 548-FA",
+     "Klappladsen eksisterede før udlægningen af indvindingsområdet"
     ],
     "citat": "Da et spild fra klapning af finkornede materiale fra cellefangedæmningen således primært vil aflejres i det tilstødende aktive råstofindvindingsområde for sand, finder nævnet desuden ikke, at en klapning af dette materiale på klappladsen vil være forenelig med, at klappladsen delvis er beliggende i et område udlagt til råstofindvinding af sand, råstofindvindingsområde 548-FA.",
     "vaegt": "central",
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Er grovkornet uddybningsmateriale af sand og grus med indhold af miljøfremmede stoffer under eller omkring nedre aktionsniveau egnet til klapning efter klapvejledningen?",
-    "svar": "Ja. Materialet fandtes egnet til klapning på klappladsen; nævnet gik ud fra, at den samlede TBT-mængde var under 1 kg, selvom der ikke forelå en mængdeberegning.",
+    "spoergsmaal": "Er grovkornet uddybningsmateriale af sand og grus med lavt indhold af forurenende stoffer egnet til klapning efter klapvejledningen?",
+    "svar": "Ja. Nævnet fandt materialet egnet til klapning på klappladsen. Nævnet gik ud fra, at den samlede mængde TBT var under 1 kg, selv om der ikke forelå en mængdeberegning, fordi TBT-indholdet lå under den øvre aktionsværdi.",
     "type": "skoen",
     "bestemmelser": [
-     "havmiljøloven § 26, stk. 3",
-     "Vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning"
+     "vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning",
+     "bekendtgørelse nr. 32 af 7. januar 2011 om dumpning af optaget havbundsmateriale (klapning) § 3, stk. 1, nr. 2"
     ],
-    "praksisudsagn": "Klapvejledningens aktionsniveauer og mængdegrænser for TBT og kobber anvendes som målestok for, om materiale kan klappes; materiale under nedre aktionsniveau kan som udgangspunkt klappes, mens materiale over øvre aktionsniveau som udgangspunkt skal deponeres på land.",
+    "praksisudsagn": "Nævnet vurderede egnetheden ud fra klapvejledningens aktionsniveauer og mængdegrænser for TBT og kobber. Lå TBT-indholdet under øvre aktionsværdi, lagde nævnet til grund, at mængdegrænsen var overholdt, uden at der forelå en mængdeberegning.",
     "afgoerende_fakta": [
-     "Materialet bestod af sand og grus med glødetab 0,8-2,8 % af TS",
-     "Indholdet af miljøfremmede stoffer var generelt under eller på niveau med nedre aktionsniveau",
+     "Materialet bestod af sand og grus",
+     "Glødetab var mellem 0,8 og 2,8 % af TS",
+     "Indholdet af miljøfremmede stoffer lå generelt under eller på niveau med nedre aktionsniveau",
      "TBT-indholdet lå under øvre aktionsværdi"
     ],
     "citat": "Nævnet finder dog, at de mere grovkornede uddybningsmaterialer fra arealerne ved Krydstogtterminalen og [...], bestående af sand og grus, i henhold til klapvejledningen vil være egnet til klapning på klappladsen ved [...].",
@@ -98,18 +100,18 @@
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Kan klapning af grovkornet materiale på en klapplads nær Natura 2000-områder påvirke bevaringsmålsætningerne og medføre skade, når simuleringer viser kortvarige, lave koncentrationer af suspenderet materiale i området?",
-    "svar": "Nej. På baggrund af simuleringerne fandt nævnet ikke, at klapning af op til 65.000 m3 grovkornet materiale kunne påvirke bevaringsmålsætningerne eller skade Natura 2000-områderne.",
+    "spoergsmaal": "Kan klapning af grovkornet uddybningsmateriale påvirke nærliggende Natura 2000-områders bevaringsmålsætninger, når simuleringer for finkornet materiale kun viser kortvarige, lave koncentrationer og sedimentation på niveau med den naturlige?",
+    "svar": "Nej. Nævnet fandt, at klapning af op til 65.000 m3 grovkornet materiale ikke ville kunne påvirke bevaringsmålsætningerne eller medføre skade på Natura 2000-områderne.",
     "type": "skoen",
     "bestemmelser": [
-     "havmiljøloven § 26, stk. 1",
-     "bekendtgørelse nr. 408 af 1. maj 2007 om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter § 7",
-     "bekendtgørelse nr. 408 af 1. maj 2007 om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter § 8, stk. 7"
+     "habitatbekendtgørelsen (bekendtgørelse nr. 408 af 1. maj 2007) § 7, stk. 2",
+     "habitatbekendtgørelsen (bekendtgørelse nr. 408 af 1. maj 2007) § 8, stk. 7",
+     "havmiljøloven § 26, stk. 1"
     ],
-    "praksisudsagn": "Tilladelse til klapning må ikke gives, før det er vurderet, om projektet alene eller sammen med andre planer og projekter kan påvirke et Natura 2000-område væsentligt; kan det, skal der foretages en konsekvensvurdering, og viser den skade, kan tilladelse ikke meddeles.",
+    "praksisudsagn": "Tilladelser til klapning efter havmiljøloven er omfattet af habitatbekendtgørelsens krav om forudgående vurdering af væsentlig påvirkning af Natura 2000-områder. Nævnet lagde vægt på, at selv simuleringer af klapning af finkornet materiale kun viste kortvarige lave koncentrationer i Natura 2000-området og sedimentation på niveau med den naturlige.",
     "afgoerende_fakta": [
-     "Simuleringer viste, at selv ved klapning af op til 250.000 m3 finkornet materiale ville materialet kun i meget korte perioder optræde i Natura 2000-området ved Saltholm i koncentrationer under 0,5 mg/l",
-     "Sedimentationen ville være af samme størrelsesorden som den naturlige",
+     "Simuleringer for op til 250.000 m3 finkornet materiale viste kun kortvarig forekomst i den sydligste del af Natura 2000-området med koncentrationer under 0,5 mg/l",
+     "Sedimentationen var af samme størrelsesorden som den naturlige",
      "Det tilladte materiale var grovkornet"
     ],
     "citat": "På den baggrund finder Nævnet ikke, at en klapning af op til 65.000 m3 grovkornede materialer fra uddybningen af arealerne ved Krydstogtterminalen og [...] på klappladsen ville kunne påvirke bevaringsmålsætningerne i de aktuelle Natura 2000-områder og medføre skade i disse.",
@@ -117,14 +119,16 @@
     "henviser_til": []
    },
    {
-    "spoergsmaal": "Kan der stilles vilkår om tidspunkter på året, hvor der ikke må klappes af hensyn til fiskeriet, når generne for fiskeriet ikke er dokumenteret?",
-    "svar": "Nej. Der forelå ikke tilstrækkeligt dokumenterede oplysninger om gener for fiskeriet til at stille specifikke krav om klapningsperioder.",
+    "spoergsmaal": "Kan der i en klaptilladelse stilles krav om perioder, hvor der ikke må klappes af hensyn til fiskeriet, når generne for fiskeriet ikke er dokumenteret?",
+    "svar": "Nej. Nævnet fandt ikke tilstrækkeligt dokumenterede oplysninger om gener for fiskeriet til at stille specifikke krav om tidspunkter på året, hvor der ikke må klappes.",
     "type": "bevis_oplysning",
-    "bestemmelser": [],
-    "praksisudsagn": "Specifikke vilkår om perioder uden klapning af hensyn til fiskeriet forudsætter tilstrækkeligt dokumenterede oplysninger om gener for fiskeriet.",
+    "bestemmelser": [
+     "havmiljøloven bilag 1"
+    ],
+    "praksisudsagn": "Nævnet stillede ikke krav om tidsmæssige begrænsninger af klapningen af hensyn til fiskeriet, fordi generne for fiskeriet ikke var tilstrækkeligt dokumenterede.",
     "afgoerende_fakta": [
-     "Der forelå ikke dokumentation for gener for fiskeriet ved klapningen",
-     "Opfyldning af sugehuller fra tidligere råstofgravning ansås for naturbeskyttelsesmæssigt hensigtsmæssig"
+     "Der forelå ikke tilstrækkeligt dokumenterede oplysninger om gener for fiskeriet",
+     "Opfyldning af sugehuller fra tidligere råstofgravning blev anset for naturbeskyttelsesmæssigt hensigtsmæssig"
     ],
     "citat": "Nævnet finder ikke at der foreligger tilstrækkeligt dokumenterede oplysninger om gener for fiskeriet ved klapningen af materialer ved [...] til, at der kan stilles specifikke krav med hensyn til tidspunkter på året, hvor der ikke må klappes.",
     "vaegt": "supplerende",
@@ -158,7 +162,7 @@
      "i_graf": false
     },
     {
-     "raw": "Vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning",
+     "raw": "vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning",
      "retsakt_key": null,
      "paragraf": null,
      "key": null,
@@ -184,7 +188,7 @@
      "i_graf": false
     },
     {
-     "raw": "Vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning",
+     "raw": "vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning",
      "retsakt_key": null,
      "paragraf": null,
      "key": null,
@@ -203,51 +207,51 @@
    "citat_for_langt": false,
    "bestemmelser": [
     {
-     "raw": "havmiljøloven § 26, stk. 3",
-     "retsakt_key": "havmiljøloven",
-     "paragraf": "26",
-     "key": "havmiljøloven § 26",
+     "raw": "vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "bekendtgørelse nr. 32 af 7. januar 2011 om dumpning af optaget havbundsmateriale (klapning) § 3, stk. 1, nr. 2",
+     "retsakt_key": null,
+     "paragraf": "3",
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "med_udeladelser",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "habitatbekendtgørelsen (bekendtgørelse nr. 408 af 1. maj 2007) § 7, stk. 2",
+     "retsakt_key": "habitatbekendtgørelsen",
+     "paragraf": "7",
+     "key": "habitatbekendtgørelsen § 7",
      "i_graf": true
     },
     {
-     "raw": "Vejledning nr. 9702 af 20. oktober 2008 om dumpning af optaget havbundsmateriale - klapning",
-     "retsakt_key": null,
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
-    }
-   ],
-   "henvisninger": {
-    "jnr": [],
-    "domme": []
-   }
-  },
-  {
-   "citat_verificeret": true,
-   "citat_metode": "med_udeladelser",
-   "citat_aarsag": null,
-   "citat_for_langt": false,
-   "bestemmelser": [
+     "raw": "habitatbekendtgørelsen (bekendtgørelse nr. 408 af 1. maj 2007) § 8, stk. 7",
+     "retsakt_key": "habitatbekendtgørelsen",
+     "paragraf": "8",
+     "key": "habitatbekendtgørelsen § 8",
+     "i_graf": true
+    },
     {
      "raw": "havmiljøloven § 26, stk. 1",
      "retsakt_key": "havmiljøloven",
      "paragraf": "26",
      "key": "havmiljøloven § 26",
      "i_graf": true
-    },
-    {
-     "raw": "bekendtgørelse nr. 408 af 1. maj 2007 om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter § 7",
-     "retsakt_key": null,
-     "paragraf": "7",
-     "key": null,
-     "i_graf": false
-    },
-    {
-     "raw": "bekendtgørelse nr. 408 af 1. maj 2007 om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter § 8, stk. 7",
-     "retsakt_key": null,
-     "paragraf": "8",
-     "key": null,
-     "i_graf": false
     }
    ],
    "henvisninger": {
@@ -260,7 +264,15 @@
    "citat_metode": "med_udeladelser",
    "citat_aarsag": null,
    "citat_for_langt": false,
-   "bestemmelser": [],
+   "bestemmelser": [
+    {
+     "raw": "havmiljøloven bilag 1",
+     "retsakt_key": "havmiljøloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
    "henvisninger": {
     "jnr": [],
     "domme": []

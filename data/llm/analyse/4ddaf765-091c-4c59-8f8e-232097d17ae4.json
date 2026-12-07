@@ -1,13 +1,13 @@
 {
  "id": "4ddaf765-091c-4c59-8f8e-232097d17ae4",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v2",
- "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01TKunz93MFZ7BNubwWVSf2b",
  "usage": {
   "input_tokens": 1737,
-  "output_tokens": 1612,
+  "output_tokens": 1599,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 5276
+  "cache_read_input_tokens": 5518
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -32,27 +32,26 @@
  },
  "kilde_tegn": 3062,
  "fuld_tekst": false,
- "oprettet": "2026-12-07T12:55:56",
- "svar_tekst": "{\"resume\":\"Klager anmodede om genoptagelse af nævnets afgørelse af 20. december 2017, hvorved en klage over Styrelsen for Vand- og Naturforvaltnings afgørelse om ikke VVM-pligt for ændrede dimensioner på to forsøgsvindmøller var afvist som indgivet for sent. Klager anførte, at klagen var indgivet rettidigt til den e-mailadresse, der fremgik af klagevejledningen, hvilket nævnet forstod som en henvisning til indgivelse via Klageportalen. Nævnet fastholdt, at klagen var indgivet til styrelsen 6 dage efter klagefristens udløb, og fandt hverken væsentlige sagsbehandlingsfejl, nye faktiske oplysninger eller nye retlige forhold. Anmodningen om genoptagelse blev afslået.\",\"udfald\":\"Afslag på genoptagelse\",\"projekttype\":\"forsøgsvindmøller\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Hvornår har nævnet pligt til at genoptage en afsluttet klagesag efter anmodning fra en part?\",\"svar\":\"Nævnet har pligt til at genoptage, hvis der foreligger nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet resultat, hvis nævnet har begået væsentlige sagsbehandlingsfejl, eller hvis der er væsentlige nye retlige forhold. Ingen af betingelserne var opfyldt.\",\"type\":\"proces\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet skal vurdere en anmodning om genoptagelse fra en part og har pligt til at genoptage ved nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet resultat. Pligt til genoptagelse kan også følge af væsentlige sagsbehandlingsfejl eller væsentlige nye retlige forhold, fx hvis domstolene i en tilsvarende sag har underkendt nævnets fortolkning eller praksis.\",\"afgoerende_fakta\":[\"Klager anførte alene, at klagen var indgivet rettidigt til den e-mailadresse, der fremgik af klagevejledningen\",\"Klagen var indgivet til styrelsen 6 dage efter klagefristens udløb\",\"Der var ikke fremkommet nye faktiske oplysninger eller nye retlige forhold\"],\"citat\":\"Hvis der er nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for, at sagen ville have fået et andet resultat, hvis oplysningerne havde foreligget ved nævnets tidligere stillingtagen til sagen, har nævnet pligt til at genoptage sagen og vurdere den på ny.\",\"vaegt\":\"central\",\"henviser_til\":[\"NMK-34-00604\"]},{\"spoergsmaal\":\"Kan en klage anses for rettidig, når den er indgivet til den påklagede myndighed efter klagefristens udløb, og klager henviser til at have brugt den adresse, der fremgik af klagevejledningen?\",\"svar\":\"Nej. Nævnet fastholdt, at klagen ikke var indgivet til rette myndighed inden for klagefristen, men 6 dage efter fristens udløb, og at den derfor skulle afvises. Nævnet begrunder ikke nærmere.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"En klage, der er indgivet til den påklagede myndighed efter klagefristens udløb, afvises fra realitetsbehandling; klagers henvisning til at have anvendt den indgivelsesvej, der fremgik af klagevejledningen, ændrede ikke nævnets vurdering i den konkrete sag.\",\"afgoerende_fakta\":[\"Klagen blev indgivet til SVANA 6 dage efter klagefristens udløb\",\"Klager henviste til at have anvendt den e-mailadresse, der fremgik af klagevejledningen, hvilket nævnet forstod som Klageportalen\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder fortsat, at klagen ikke er indgivet til rette myndighed indenfor klagefristen. Nævnet finder, at klagen er indgivet til SVANA 6 dage efter klagefristens udløb med den følge, at klagen afvises fra realitetsbehandling\",\"vaegt\":\"central\",\"henviser_til\":[\"NMK-34-00604\"]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-07T13:20:55",
+ "svar_tekst": "{\"resume\":\"Klager anmodede om genoptagelse af nævnets afgørelse af 20. december 2017, hvorved en klage over Styrelsen for Vand- og Naturforvaltnings afgørelse om ikke VVM-pligt for ændring af dimensioner på to forsøgsvindmøller blev afvist som indgivet for sent. Klager gjorde gældende, at klagen var indgivet rettidigt til den e-mailadresse, der fremgik af klagevejledningen. Nævnet fandt fortsat, at klagen var indgivet til rette myndighed seks dage efter klagefristens udløb, og at der ikke forelå væsentlige sagsbehandlingsfejl, nye faktiske oplysninger eller nye retlige forhold. Anmodningen om genoptagelse blev afslået.\",\"udfald\":\"Afslag på genoptagelse\",\"projekttype\":\"forsøgsvindmøller (ændring af dimensioner)\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Hvornår har klagenævnet pligt til at genoptage en tidligere afgørelse efter anmodning fra en part?\",\"svar\":\"Nævnet har pligt til at genoptage, hvis der foreligger nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet resultat, hvis der er begået væsentlige sagsbehandlingsfejl, eller hvis væsentlige nye retlige forhold foreligger. Ingen af disse betingelser var opfyldt.\",\"type\":\"proces\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet har pligt til at vurdere en genoptagelsesanmodning fra en part og skal genoptage, hvis nye faktiske oplysninger med en vis sandsynlighed ville have ført til et andet resultat. Pligt kan også følge af væsentlige sagsbehandlingsfejl ved den tidligere behandling eller af væsentlige nye retlige forhold, fx at domstolene i en tilsvarende sag har underkendt nævnets fortolkning eller praksis.\",\"afgoerende_fakta\":[\"Klager henviste alene til, at klagen var indgivet rettidigt til den e-mailadresse, der fremgik af klagevejledningen\",\"Der forelå ikke nye oplysninger eller retlige forhold, som kunne ændre vurderingen\"],\"citat\":\"Hvis der er nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for, at sagen ville have fået et andet resultat, hvis oplysningerne havde foreligget ved nævnets tidligere stillingtagen til sagen, har nævnet pligt til at genoptage sagen og vurdere den på ny.\",\"vaegt\":\"central\",\"henviser_til\":[\"NMK-34-00604\"]},{\"spoergsmaal\":\"Er en klage rettidig, når den er indgivet til rette myndighed efter klagefristens udløb, selv om klager anfører at have sendt den til den e-mailadresse, der fremgik af klagevejledningen?\",\"svar\":\"Nej. Nævnet fandt fortsat, at klagen var indgivet til rette myndighed seks dage efter klagefristens udløb, og fastholdt afvisningen. Nævnet begrunder ikke nærmere, hvorfor klagerens henvisning til e-mailadressen ikke ændrer dette.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet fastholdt, at en klage, der var indgivet til rette myndighed efter klagefristens udløb, skulle afvises, og at klagerens henvisning til at have anvendt den e-mailadresse, der fremgik af klagevejledningen, ikke gav grundlag for genoptagelse.\",\"afgoerende_fakta\":[\"Klagen blev indgivet til styrelsen seks dage efter klagefristens udløb\",\"Nævnet forstod klagerens anbringende således, at klager henviste til indgivelse gennem Klageportalen\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder fortsat, at klagen ikke er indgivet til rette myndighed indenfor klagefristen. Nævnet finder, at klagen er indgivet til SVANA 6 dage efter klagefristens udløb med den følge, at klagen afvises fra realitetsbehandling, således som anført i nævnets afgørelse af 20. december 2017.\",\"vaegt\":\"central\",\"henviser_til\":[\"NMK-34-00604\"]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Klager anmodede om genoptagelse af nævnets afgørelse af 20. december 2017, hvorved en klage over Styrelsen for Vand- og Naturforvaltnings afgørelse om ikke VVM-pligt for ændrede dimensioner på to forsøgsvindmøller var afvist som indgivet for sent. Klager anførte, at klagen var indgivet rettidigt til den e-mailadresse, der fremgik af klagevejledningen, hvilket nævnet forstod som en henvisning til indgivelse via Klageportalen. Nævnet fastholdt, at klagen var indgivet til styrelsen 6 dage efter klagefristens udløb, og fandt hverken væsentlige sagsbehandlingsfejl, nye faktiske oplysninger eller nye retlige forhold. Anmodningen om genoptagelse blev afslået.",
+  "resume": "Klager anmodede om genoptagelse af nævnets afgørelse af 20. december 2017, hvorved en klage over Styrelsen for Vand- og Naturforvaltnings afgørelse om ikke VVM-pligt for ændring af dimensioner på to forsøgsvindmøller blev afvist som indgivet for sent. Klager gjorde gældende, at klagen var indgivet rettidigt til den e-mailadresse, der fremgik af klagevejledningen. Nævnet fandt fortsat, at klagen var indgivet til rette myndighed seks dage efter klagefristens udløb, og at der ikke forelå væsentlige sagsbehandlingsfejl, nye faktiske oplysninger eller nye retlige forhold. Anmodningen om genoptagelse blev afslået.",
   "udfald": "Afslag på genoptagelse",
-  "projekttype": "forsøgsvindmøller",
+  "projekttype": "forsøgsvindmøller (ændring af dimensioner)",
   "klagertyper": [
    "ukendt"
   ],
   "retsspoergsmaal": [
    {
-    "spoergsmaal": "Hvornår har nævnet pligt til at genoptage en afsluttet klagesag efter anmodning fra en part?",
-    "svar": "Nævnet har pligt til at genoptage, hvis der foreligger nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet resultat, hvis nævnet har begået væsentlige sagsbehandlingsfejl, eller hvis der er væsentlige nye retlige forhold. Ingen af betingelserne var opfyldt.",
+    "spoergsmaal": "Hvornår har klagenævnet pligt til at genoptage en tidligere afgørelse efter anmodning fra en part?",
+    "svar": "Nævnet har pligt til at genoptage, hvis der foreligger nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet resultat, hvis der er begået væsentlige sagsbehandlingsfejl, eller hvis væsentlige nye retlige forhold foreligger. Ingen af disse betingelser var opfyldt.",
     "type": "proces",
     "bestemmelser": [],
-    "praksisudsagn": "Nævnet skal vurdere en anmodning om genoptagelse fra en part og har pligt til at genoptage ved nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet resultat. Pligt til genoptagelse kan også følge af væsentlige sagsbehandlingsfejl eller væsentlige nye retlige forhold, fx hvis domstolene i en tilsvarende sag har underkendt nævnets fortolkning eller praksis.",
+    "praksisudsagn": "Nævnet har pligt til at vurdere en genoptagelsesanmodning fra en part og skal genoptage, hvis nye faktiske oplysninger med en vis sandsynlighed ville have ført til et andet resultat. Pligt kan også følge af væsentlige sagsbehandlingsfejl ved den tidligere behandling eller af væsentlige nye retlige forhold, fx at domstolene i en tilsvarende sag har underkendt nævnets fortolkning eller praksis.",
     "afgoerende_fakta": [
-     "Klager anførte alene, at klagen var indgivet rettidigt til den e-mailadresse, der fremgik af klagevejledningen",
-     "Klagen var indgivet til styrelsen 6 dage efter klagefristens udløb",
-     "Der var ikke fremkommet nye faktiske oplysninger eller nye retlige forhold"
+     "Klager henviste alene til, at klagen var indgivet rettidigt til den e-mailadresse, der fremgik af klagevejledningen",
+     "Der forelå ikke nye oplysninger eller retlige forhold, som kunne ændre vurderingen"
     ],
     "citat": "Hvis der er nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for, at sagen ville have fået et andet resultat, hvis oplysningerne havde foreligget ved nævnets tidligere stillingtagen til sagen, har nævnet pligt til at genoptage sagen og vurdere den på ny.",
     "vaegt": "central",
@@ -61,16 +60,16 @@
     ]
    },
    {
-    "spoergsmaal": "Kan en klage anses for rettidig, når den er indgivet til den påklagede myndighed efter klagefristens udløb, og klager henviser til at have brugt den adresse, der fremgik af klagevejledningen?",
-    "svar": "Nej. Nævnet fastholdt, at klagen ikke var indgivet til rette myndighed inden for klagefristen, men 6 dage efter fristens udløb, og at den derfor skulle afvises. Nævnet begrunder ikke nærmere.",
+    "spoergsmaal": "Er en klage rettidig, når den er indgivet til rette myndighed efter klagefristens udløb, selv om klager anfører at have sendt den til den e-mailadresse, der fremgik af klagevejledningen?",
+    "svar": "Nej. Nævnet fandt fortsat, at klagen var indgivet til rette myndighed seks dage efter klagefristens udløb, og fastholdt afvisningen. Nævnet begrunder ikke nærmere, hvorfor klagerens henvisning til e-mailadressen ikke ændrer dette.",
     "type": "formalitet",
     "bestemmelser": [],
-    "praksisudsagn": "En klage, der er indgivet til den påklagede myndighed efter klagefristens udløb, afvises fra realitetsbehandling; klagers henvisning til at have anvendt den indgivelsesvej, der fremgik af klagevejledningen, ændrede ikke nævnets vurdering i den konkrete sag.",
+    "praksisudsagn": "Nævnet fastholdt, at en klage, der var indgivet til rette myndighed efter klagefristens udløb, skulle afvises, og at klagerens henvisning til at have anvendt den e-mailadresse, der fremgik af klagevejledningen, ikke gav grundlag for genoptagelse.",
     "afgoerende_fakta": [
-     "Klagen blev indgivet til SVANA 6 dage efter klagefristens udløb",
-     "Klager henviste til at have anvendt den e-mailadresse, der fremgik af klagevejledningen, hvilket nævnet forstod som Klageportalen"
+     "Klagen blev indgivet til styrelsen seks dage efter klagefristens udløb",
+     "Nævnet forstod klagerens anbringende således, at klager henviste til indgivelse gennem Klageportalen"
     ],
-    "citat": "Miljø- og Fødevareklagenævnet finder fortsat, at klagen ikke er indgivet til rette myndighed indenfor klagefristen. Nævnet finder, at klagen er indgivet til SVANA 6 dage efter klagefristens udløb med den følge, at klagen afvises fra realitetsbehandling",
+    "citat": "Miljø- og Fødevareklagenævnet finder fortsat, at klagen ikke er indgivet til rette myndighed indenfor klagefristen. Nævnet finder, at klagen er indgivet til SVANA 6 dage efter klagefristens udløb med den følge, at klagen afvises fra realitetsbehandling, således som anført i nævnets afgørelse af 20. december 2017.",
     "vaegt": "central",
     "henviser_til": [
      "NMK-34-00604"

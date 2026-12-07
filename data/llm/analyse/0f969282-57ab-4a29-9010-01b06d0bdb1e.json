@@ -1,13 +1,13 @@
 {
  "id": "0f969282-57ab-4a29-9010-01b06d0bdb1e",
  "model": "claude-opus-5-5",
- "prompt_version": "praksis-v2",
- "batch_id": "msgbatch_0129MnzYx6Ahvz9ZJ6n9RN1a",
+ "prompt_version": "praksis-v3",
+ "batch_id": "msgbatch_01TKunz93MFZ7BNubwWVSf2b",
  "usage": {
-  "input_tokens": 10309,
-  "output_tokens": 621,
+  "input_tokens": 24464,
+  "output_tokens": 4862,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 5276
+  "cache_read_input_tokens": 5518
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -30,23 +30,227 @@
    "natur/Natura 2000"
   ]
  },
- "kilde_tegn": 21487,
- "fuld_tekst": false,
- "oprettet": "2026-12-07T12:55:56",
- "svar_tekst": "{\"resume\":\"Sagen angår Danmarks Naturfredningsforenings klage over Ribe Amts 1-årige tilladelse efter havmiljøloven til klapning af 350.000-400.000 m3 havnesediment fra en række af Esbjerg Havns havneafsnit på klappladserne E og F i Vadehavet. Klappladserne ligger umiddelbart op til et internationalt naturbeskyttelsesområde (fuglebeskyttelses-, Ramsar- og habitatområde). Skov- og Naturstyrelsen gav samtykke for de mindre belastede havneafsnit. Klageren gør gældende, at undersøgelser af TBT og PAH viser, at Vadehavet belastes fra havnen, og at klapningen ikke bør fortsætte på grundlag af midlertidige tilladelser. Den foreliggende tekst slutter i gengivelsen af klagen og indeholder ikke nævnets begrundelse.\",\"udfald\":\"Fremgår ikke af den foreliggende tekst (metadata angiver stadfæstelse)\",\"projekttype\":\"klapning af havnesediment\",\"klagertyper\":[\"forening\"],\"retsspoergsmaal\":[],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "kilde_tegn": 53357,
+ "fuld_tekst": true,
+ "oprettet": "2026-12-07T13:20:55",
+ "svar_tekst": "{\"resume\":\"Danmarks Naturfredningsforening klagede over Ribe Amts 1-årige tilladelse til klapning af 350.000-400.000 m3 havnesediment fra Esbjerg Havn på klappladser i Vadehavet tæt på internationale naturbeskyttelsesområder, under henvisning til sedimentets indhold af TBT og PAH og forsigtighedsprincippet. Miljøklagenævnet fandt sig kompetent for hele klapområdet, selv om en del af klapplads E ligger på dybder over 6 m. Nævnet tiltrådte, at en eventuel ændring af hidtidig klappraksis bør afvente Miljøstyrelsens kommende retningslinjer, da der ikke fandtes anerkendte grænseværdier for TBT og PAH, og at der ikke var tilstrækkeligt grundlag for at formode afgørende skadelig virkning. Tilladelsen blev stadfæstet med forlængelse af gyldighedsperioden til 1. juni 2002 på grund af sagsbehandlingstiden, og nævnet pegede på habitatdirektivets krav for fremtidige tilladelser.\",\"udfald\":\"Stadfæstelse med ændring (gyldighedsperiode forlænget til 1. juni 2002)\",\"projekttype\":\"klapning af havnesediment\",\"klagertyper\":[\"forening\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Er Miljøklagenævnet klageinstans for en klaptilladelse, når klappladsen delvis ligger på havdybder over 6 m, hvor Miljøstyrelsen ellers er klageinstans?\",\"svar\":\"Ja. Da hovedparten af klappladsen lå på dybder under 6 m, og der var tale om et sammenhængende klapområde med største dybde under 8 m, traf nævnet afgørelse for hele området med Miljøstyrelsens tilslutning.\",\"type\":\"formalitet\",\"bestemmelser\":[\"lov nr. 476 af 30. juni 1993 om beskyttelse af havmiljøet § 51, stk. 3\"],\"praksisudsagn\":\"Ligger en del af et sammenhængende klapområde på dybder over 6 m, hvor Miljøstyrelsen er klageinstans, kan nævnet træffe afgørelse for hele området, når hovedparten ligger under 6 m, og klapmaterialet videretransporteres med tidevandsstrømmen; i sagen erklærede Miljøstyrelsen sig enig.\",\"afgoerende_fakta\":[\"ca. 1/3 af klapplads E ligger på dybder over 6 m\",\"hovedparten af klappladsen og hele klapplads F ligger under 6 m\",\"sammenhængende klapområde med største dybde under 8 m\",\"klapmaterialet videretransporteres med tidevandsstrømmen\",\"Miljøstyrelsen erklærede sig telefonisk enig\"],\"citat\":\"Da hovedparten af klappladsen imidlertid ligger på positioner med havdybder under 6 m, og da der er tale om et sammenhængende klapområde med største dybde under 8 m, hvor klapmaterialet videretransporteres med tidevandsstrømmen, har nævnet fundet at burde træffe afgørelse for det samlede område. Miljøstyrelsen har telefonisk erklæret sig enig heri.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan en klagesag om klaptilladelse behandles fremskyndet i stedet for at tage stilling til en anmodning om ophævelse af klagens opsættende virkning, når en sådan stillingtagen kræver en vurdering svarende til en egentlig klaptilladelse?\",\"svar\":\"Ja. Nævnet valgte at fremskynde behandlingen af selve klagesagen i stedet for at tage stilling til ophævelse af den opsættende virkning.\",\"type\":\"proces\",\"bestemmelser\":[\"havmiljøloven § 53, stk. 2\"],\"praksisudsagn\":\"Hvor en ophævelse af klagens opsættende virkning efter nævnets opfattelse forudsætter en vurdering og sagsbehandling, der stort set svarer til meddelelse af en egentlig klaptilladelse, og ansøgerens behov er presserende, valgte nævnet i stedet at fremskynde behandlingen af selve klagesagen mest muligt.\",\"afgoerende_fakta\":[\"havnen og Kystinspektoratet anmodede om ophævelse af opsættende virkning\",\"havnens behov for oprensning var presserende på grund af nedsatte vanddybder og forestående anløb af boreplatform\"],\"citat\":\"Da dette i en sag som den foreliggende efter nævnets opfattelse forudsætter en vurdering og sagsbehandling fra nævnets side, der stort set svarer til, hvad der kræves i forbindelse med meddelelsen af en egentlig klaptilladelse - og da havnens behov for oprensning på den anden side efter det oplyste er presserende - har nævnet valgt i stedet at fremskynde behandlingen af selve klagesagen mest muligt.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan en tidsbegrænset klaptilladelse til havnesediment med indhold af TBT og PAH meddeles på grundlag af hidtidig praksis, når der ikke findes anerkendte grænseværdier eller administrativ praksis for disse stoffer, og nye retningslinjer er under udarbejdelse?\",\"svar\":\"Ja. Nævnet tiltrådte under de foreliggende omstændigheder, at en eventuel ændring af hidtidig klappraksis bør afvente Miljøstyrelsens kommende retningslinjer, og stadfæstede den 1-årige tilladelse.\",\"type\":\"skoen\",\"bestemmelser\":[\"havmiljøloven § 26, stk. 5\",\"havmiljøloven § 26\"],\"praksisudsagn\":\"Når der ikke findes anerkendte danske grænseværdier eller administrativ praksis for indhold af TBT og PAH i klapmateriale, og retningslinjer er under udarbejdelse, kunne nævnet under de foreliggende omstændigheder tiltræde, at en eventuel ændring af hidtidig klappraksis afventer de kommende retningslinjer. Nævnet lagde til grund, at tungmetalindholdet lå inden for baggrundsniveauet for Vadehavet, og at styrelsens samtykkepraksis i almindelighed forudsætter, at klapmaterialet svarer til naturligt bundmateriale uden miljøfremmede stoffer ud over baggrundsniveauet.\",\"afgoerende_fakta\":[\"tungmetalindholdet i klapsedimenterne lå i 1999 og 2000 inden for 95%-konfidensgrænsen for vadehavssedimenter\",\"de mest belastede havneafsnit var undtaget fra tilladelsen\",\"TBT i havnesedimentet 2,7-77 µg Sn/kg TS og i Grådyb 0,2-4,0 µg Sn/kg TS; kilden til TBT i Grådyb kunne ikke afgøres\",\"TBT-koncentrationer væsentligt lavere end i østdanske havne\",\"PAH middelhøj; ERL overskredet for nogle PAH'er og ERM for én komponent\",\"oprensningsmaterialet antages hjemmehørende i Grådyb tidevandsområde\",\"Miljøstyrelsens handlingsplan/retningslinjer ventedes i 3. kvartal 2001\",\"tilladelsen var 1-årig\"],\"citat\":\"For så vidt angår indholdet af antibegroningsmidler, herunder TBT samt indholdet af PAH findes der for tiden ikke anerkendte danske grænseværdier eller administrativ praksis, der kan lægges til grund for myndighedernes administration af dette område. … Miljøklagenævnet kan under de foreliggende omstændigheder tiltræde, at en eventuel ændring af hidtidig praksis i relation til klapning af oprensningsmaterialer fra Esbjerg Havn bør afvente de kommende retningslinier fra Miljøstyrelsen.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er forsigtighedsprincippet til hinder for en tidsbegrænset klaptilladelse, når der er usikkerhed om klapningens bidrag til forurening af et internationalt beskyttet område?\",\"svar\":\"Nej. Nævnet fandt ikke tilstrækkeligt grundlag for at formode, at den 1-årige tilladelse i sig selv kunne få afgørende skadelig virkning på miljøet, men bemærkede, at en langvarig praksis med 1-årige tilladelser reelt kan svare til en længerevarende tilladelse og må vurderes i det lys.\",\"type\":\"skoen\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet lagde forsigtighedsprincippet i den trilaterale Stadedeklarations udformning til grund, hvorefter handlinger, der kan formodes at have afgørende skadelig virkning, skal undgås selv uden fuld videnskabelig dokumentation, men fandt ikke tilstrækkeligt grundlag for at formode en sådan virkning af den 1-årige tilladelse i sig selv. Nævnet bemærkede, at en praksis med gentagne 1-årige tilladelser reelt kan få samme konsekvenser som en længerevarende tilladelse og på et tidspunkt må vurderes i dette lys.\",\"afgoerende_fakta\":[\"tilladelsen var begrænset til 1 år\",\"klapning havde fundet sted på samme pladser siden 1977 med gentagne kortvarige tilladelser\",\"usikkerhed om kilderne til TBT og PAH i Grådyb\"],\"citat\":\"Efter nævnets opfattelse er der ikke tilstrækkeligt grundlag til at formode, at den i sagen omhandlede 1-årige tilladelse til klapning i sig selv vil kunne få afgørende skadelig virkning på miljøet. Nævnet er imidlertid opmærksom på, at en praksis, der gennem længere tid har baseret sig på meddelelsen af 1-årige tilladelser, reelt kan få samme konsekvenser for miljøet som en enkeltstående, længerevarende tilladelse og derfor på et tidspunkt må vurderes af myndighederne i dette lys.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal myndigheden ved fortsat klapning nær et habitatområde vurdere påvirkningen af lokalitetens integritet for en prioriteret art, og hvad kræves, hvis den vil lægge vægt på meromkostninger ved alternativer?\",\"svar\":\"Nævnet pegede på, at det bør overvejes, om fortsat klapning kan skade lokalitetens integritet som habitat for den prioriterede art snæbel, og at amtet skal indhente en udtalelse fra Europa-Kommissionen, hvis det trods sådanne konsekvenser vil lægge vægt på meromkostningerne ved alternativ bortskaffelse.\",\"type\":\"eu_ret\",\"bestemmelser\":[\"habitatdirektivet artikel 6, stk. 4\"],\"praksisudsagn\":\"Hvor klapmateriale kan spredes ind i et habitatområde udpeget for en prioriteret art, bør det overvejes, om fortsat klapning kan skade lokalitetens integritet for arten; vil myndigheden trods sådanne konsekvenser lægge vægt på økonomiske hensyn, skal der efter nævnets bemærkning indhentes udtalelse fra Europa-Kommissionen.\",\"afgoerende_fakta\":[\"Vadehavet er udpeget som habitat for den prioriterede art snæbel\",\"klapmaterialet kan spredes med tidevandet ind i beskyttelsesområderne\",\"alternativ bortskaffelse medfører betydelige meromkostninger\"],\"citat\":\"Det bør derfor overvejes, hvorvidt fortsat klapning kan skade lokalitetens integritet som habitat for specielt denne art. Såfremt Ribe Amt på trods af sådanne konsekvenser ønsker at lægge vægt på hensynet til de - betydelige - meromkostninger, der ifølge sagens oplysninger vil være forbundet med en alternativ bortskaffelse af klapmaterialerne, skal amtet indhente en udtalelse fra Europa-Kommissionen, jf. herved habitatdirektivets artikel 6, stk. 4.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan nævnet forlænge en tidsbegrænset tilladelses gyldighedsperiode under hensyn til sagsbehandlingstiden i klagesagen?\",\"svar\":\"Ja. Nævnet forlængede tilladelsen fra 31. marts 2002 til 1. juni 2002 under hensyn til sagsbehandlingstiden; nævnet begrunder ikke nærmere.\",\"type\":\"proces\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet forlængede gyldighedsperioden for en tidsbegrænset tilladelse under hensyn til sagsbehandlingstiden i nævnet, uden nærmere begrundelse.\",\"afgoerende_fakta\":[\"den tidligere tilladelse udløb samtidig med, at klagen blev indbragt\",\"klagen havde opsættende virkning under nævnsbehandlingen\"],\"citat\":\"Med disse bemærkninger finder nævnet herefter at kunne stadfæste Ribe Amtsråds afgørelse, idet dog tilladelsens gyldighedsperiode under hensyn til sagsbehandlingstiden i nævnet forlænges til den 1. juni 2002.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Sagen angår Danmarks Naturfredningsforenings klage over Ribe Amts 1-årige tilladelse efter havmiljøloven til klapning af 350.000-400.000 m3 havnesediment fra en række af Esbjerg Havns havneafsnit på klappladserne E og F i Vadehavet. Klappladserne ligger umiddelbart op til et internationalt naturbeskyttelsesområde (fuglebeskyttelses-, Ramsar- og habitatområde). Skov- og Naturstyrelsen gav samtykke for de mindre belastede havneafsnit. Klageren gør gældende, at undersøgelser af TBT og PAH viser, at Vadehavet belastes fra havnen, og at klapningen ikke bør fortsætte på grundlag af midlertidige tilladelser. Den foreliggende tekst slutter i gengivelsen af klagen og indeholder ikke nævnets begrundelse.",
-  "udfald": "Fremgår ikke af den foreliggende tekst (metadata angiver stadfæstelse)",
+  "resume": "Danmarks Naturfredningsforening klagede over Ribe Amts 1-årige tilladelse til klapning af 350.000-400.000 m3 havnesediment fra Esbjerg Havn på klappladser i Vadehavet tæt på internationale naturbeskyttelsesområder, under henvisning til sedimentets indhold af TBT og PAH og forsigtighedsprincippet. Miljøklagenævnet fandt sig kompetent for hele klapområdet, selv om en del af klapplads E ligger på dybder over 6 m. Nævnet tiltrådte, at en eventuel ændring af hidtidig klappraksis bør afvente Miljøstyrelsens kommende retningslinjer, da der ikke fandtes anerkendte grænseværdier for TBT og PAH, og at der ikke var tilstrækkeligt grundlag for at formode afgørende skadelig virkning. Tilladelsen blev stadfæstet med forlængelse af gyldighedsperioden til 1. juni 2002 på grund af sagsbehandlingstiden, og nævnet pegede på habitatdirektivets krav for fremtidige tilladelser.",
+  "udfald": "Stadfæstelse med ændring (gyldighedsperiode forlænget til 1. juni 2002)",
   "projekttype": "klapning af havnesediment",
   "klagertyper": [
    "forening"
   ],
-  "retsspoergsmaal": [],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Er Miljøklagenævnet klageinstans for en klaptilladelse, når klappladsen delvis ligger på havdybder over 6 m, hvor Miljøstyrelsen ellers er klageinstans?",
+    "svar": "Ja. Da hovedparten af klappladsen lå på dybder under 6 m, og der var tale om et sammenhængende klapområde med største dybde under 8 m, traf nævnet afgørelse for hele området med Miljøstyrelsens tilslutning.",
+    "type": "formalitet",
+    "bestemmelser": [
+     "lov nr. 476 af 30. juni 1993 om beskyttelse af havmiljøet § 51, stk. 3"
+    ],
+    "praksisudsagn": "Ligger en del af et sammenhængende klapområde på dybder over 6 m, hvor Miljøstyrelsen er klageinstans, kan nævnet træffe afgørelse for hele området, når hovedparten ligger under 6 m, og klapmaterialet videretransporteres med tidevandsstrømmen; i sagen erklærede Miljøstyrelsen sig enig.",
+    "afgoerende_fakta": [
+     "ca. 1/3 af klapplads E ligger på dybder over 6 m",
+     "hovedparten af klappladsen og hele klapplads F ligger under 6 m",
+     "sammenhængende klapområde med største dybde under 8 m",
+     "klapmaterialet videretransporteres med tidevandsstrømmen",
+     "Miljøstyrelsen erklærede sig telefonisk enig"
+    ],
+    "citat": "Da hovedparten af klappladsen imidlertid ligger på positioner med havdybder under 6 m, og da der er tale om et sammenhængende klapområde med største dybde under 8 m, hvor klapmaterialet videretransporteres med tidevandsstrømmen, har nævnet fundet at burde træffe afgørelse for det samlede område. Miljøstyrelsen har telefonisk erklæret sig enig heri.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan en klagesag om klaptilladelse behandles fremskyndet i stedet for at tage stilling til en anmodning om ophævelse af klagens opsættende virkning, når en sådan stillingtagen kræver en vurdering svarende til en egentlig klaptilladelse?",
+    "svar": "Ja. Nævnet valgte at fremskynde behandlingen af selve klagesagen i stedet for at tage stilling til ophævelse af den opsættende virkning.",
+    "type": "proces",
+    "bestemmelser": [
+     "havmiljøloven § 53, stk. 2"
+    ],
+    "praksisudsagn": "Hvor en ophævelse af klagens opsættende virkning efter nævnets opfattelse forudsætter en vurdering og sagsbehandling, der stort set svarer til meddelelse af en egentlig klaptilladelse, og ansøgerens behov er presserende, valgte nævnet i stedet at fremskynde behandlingen af selve klagesagen mest muligt.",
+    "afgoerende_fakta": [
+     "havnen og Kystinspektoratet anmodede om ophævelse af opsættende virkning",
+     "havnens behov for oprensning var presserende på grund af nedsatte vanddybder og forestående anløb af boreplatform"
+    ],
+    "citat": "Da dette i en sag som den foreliggende efter nævnets opfattelse forudsætter en vurdering og sagsbehandling fra nævnets side, der stort set svarer til, hvad der kræves i forbindelse med meddelelsen af en egentlig klaptilladelse - og da havnens behov for oprensning på den anden side efter det oplyste er presserende - har nævnet valgt i stedet at fremskynde behandlingen af selve klagesagen mest muligt.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan en tidsbegrænset klaptilladelse til havnesediment med indhold af TBT og PAH meddeles på grundlag af hidtidig praksis, når der ikke findes anerkendte grænseværdier eller administrativ praksis for disse stoffer, og nye retningslinjer er under udarbejdelse?",
+    "svar": "Ja. Nævnet tiltrådte under de foreliggende omstændigheder, at en eventuel ændring af hidtidig klappraksis bør afvente Miljøstyrelsens kommende retningslinjer, og stadfæstede den 1-årige tilladelse.",
+    "type": "skoen",
+    "bestemmelser": [
+     "havmiljøloven § 26, stk. 5",
+     "havmiljøloven § 26"
+    ],
+    "praksisudsagn": "Når der ikke findes anerkendte danske grænseværdier eller administrativ praksis for indhold af TBT og PAH i klapmateriale, og retningslinjer er under udarbejdelse, kunne nævnet under de foreliggende omstændigheder tiltræde, at en eventuel ændring af hidtidig klappraksis afventer de kommende retningslinjer. Nævnet lagde til grund, at tungmetalindholdet lå inden for baggrundsniveauet for Vadehavet, og at styrelsens samtykkepraksis i almindelighed forudsætter, at klapmaterialet svarer til naturligt bundmateriale uden miljøfremmede stoffer ud over baggrundsniveauet.",
+    "afgoerende_fakta": [
+     "tungmetalindholdet i klapsedimenterne lå i 1999 og 2000 inden for 95%-konfidensgrænsen for vadehavssedimenter",
+     "de mest belastede havneafsnit var undtaget fra tilladelsen",
+     "TBT i havnesedimentet 2,7-77 µg Sn/kg TS og i Grådyb 0,2-4,0 µg Sn/kg TS; kilden til TBT i Grådyb kunne ikke afgøres",
+     "TBT-koncentrationer væsentligt lavere end i østdanske havne",
+     "PAH middelhøj; ERL overskredet for nogle PAH'er og ERM for én komponent",
+     "oprensningsmaterialet antages hjemmehørende i Grådyb tidevandsområde",
+     "Miljøstyrelsens handlingsplan/retningslinjer ventedes i 3. kvartal 2001",
+     "tilladelsen var 1-årig"
+    ],
+    "citat": "For så vidt angår indholdet af antibegroningsmidler, herunder TBT samt indholdet af PAH findes der for tiden ikke anerkendte danske grænseværdier eller administrativ praksis, der kan lægges til grund for myndighedernes administration af dette område. … Miljøklagenævnet kan under de foreliggende omstændigheder tiltræde, at en eventuel ændring af hidtidig praksis i relation til klapning af oprensningsmaterialer fra Esbjerg Havn bør afvente de kommende retningslinier fra Miljøstyrelsen.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er forsigtighedsprincippet til hinder for en tidsbegrænset klaptilladelse, når der er usikkerhed om klapningens bidrag til forurening af et internationalt beskyttet område?",
+    "svar": "Nej. Nævnet fandt ikke tilstrækkeligt grundlag for at formode, at den 1-årige tilladelse i sig selv kunne få afgørende skadelig virkning på miljøet, men bemærkede, at en langvarig praksis med 1-årige tilladelser reelt kan svare til en længerevarende tilladelse og må vurderes i det lys.",
+    "type": "skoen",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet lagde forsigtighedsprincippet i den trilaterale Stadedeklarations udformning til grund, hvorefter handlinger, der kan formodes at have afgørende skadelig virkning, skal undgås selv uden fuld videnskabelig dokumentation, men fandt ikke tilstrækkeligt grundlag for at formode en sådan virkning af den 1-årige tilladelse i sig selv. Nævnet bemærkede, at en praksis med gentagne 1-årige tilladelser reelt kan få samme konsekvenser som en længerevarende tilladelse og på et tidspunkt må vurderes i dette lys.",
+    "afgoerende_fakta": [
+     "tilladelsen var begrænset til 1 år",
+     "klapning havde fundet sted på samme pladser siden 1977 med gentagne kortvarige tilladelser",
+     "usikkerhed om kilderne til TBT og PAH i Grådyb"
+    ],
+    "citat": "Efter nævnets opfattelse er der ikke tilstrækkeligt grundlag til at formode, at den i sagen omhandlede 1-årige tilladelse til klapning i sig selv vil kunne få afgørende skadelig virkning på miljøet. Nævnet er imidlertid opmærksom på, at en praksis, der gennem længere tid har baseret sig på meddelelsen af 1-årige tilladelser, reelt kan få samme konsekvenser for miljøet som en enkeltstående, længerevarende tilladelse og derfor på et tidspunkt må vurderes af myndighederne i dette lys.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal myndigheden ved fortsat klapning nær et habitatområde vurdere påvirkningen af lokalitetens integritet for en prioriteret art, og hvad kræves, hvis den vil lægge vægt på meromkostninger ved alternativer?",
+    "svar": "Nævnet pegede på, at det bør overvejes, om fortsat klapning kan skade lokalitetens integritet som habitat for den prioriterede art snæbel, og at amtet skal indhente en udtalelse fra Europa-Kommissionen, hvis det trods sådanne konsekvenser vil lægge vægt på meromkostningerne ved alternativ bortskaffelse.",
+    "type": "eu_ret",
+    "bestemmelser": [
+     "habitatdirektivet artikel 6, stk. 4"
+    ],
+    "praksisudsagn": "Hvor klapmateriale kan spredes ind i et habitatområde udpeget for en prioriteret art, bør det overvejes, om fortsat klapning kan skade lokalitetens integritet for arten; vil myndigheden trods sådanne konsekvenser lægge vægt på økonomiske hensyn, skal der efter nævnets bemærkning indhentes udtalelse fra Europa-Kommissionen.",
+    "afgoerende_fakta": [
+     "Vadehavet er udpeget som habitat for den prioriterede art snæbel",
+     "klapmaterialet kan spredes med tidevandet ind i beskyttelsesområderne",
+     "alternativ bortskaffelse medfører betydelige meromkostninger"
+    ],
+    "citat": "Det bør derfor overvejes, hvorvidt fortsat klapning kan skade lokalitetens integritet som habitat for specielt denne art. Såfremt Ribe Amt på trods af sådanne konsekvenser ønsker at lægge vægt på hensynet til de - betydelige - meromkostninger, der ifølge sagens oplysninger vil være forbundet med en alternativ bortskaffelse af klapmaterialerne, skal amtet indhente en udtalelse fra Europa-Kommissionen, jf. herved habitatdirektivets artikel 6, stk. 4.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan nævnet forlænge en tidsbegrænset tilladelses gyldighedsperiode under hensyn til sagsbehandlingstiden i klagesagen?",
+    "svar": "Ja. Nævnet forlængede tilladelsen fra 31. marts 2002 til 1. juni 2002 under hensyn til sagsbehandlingstiden; nævnet begrunder ikke nærmere.",
+    "type": "proces",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet forlængede gyldighedsperioden for en tidsbegrænset tilladelse under hensyn til sagsbehandlingstiden i nævnet, uden nærmere begrundelse.",
+    "afgoerende_fakta": [
+     "den tidligere tilladelse udløb samtidig med, at klagen blev indbragt",
+     "klagen havde opsættende virkning under nævnsbehandlingen"
+    ],
+    "citat": "Med disse bemærkninger finder nævnet herefter at kunne stadfæste Ribe Amtsråds afgørelse, idet dog tilladelsens gyldighedsperiode under hensyn til sagsbehandlingstiden i nævnet forlænges til den 1. juni 2002.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
   "praksisaendring": {
    "aendres": false,
    "begrundelse": null
   }
  },
- "verifikation": []
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "lov nr. 476 af 30. juni 1993 om beskyttelse af havmiljøet § 51, stk. 3",
+     "retsakt_key": null,
+     "paragraf": "51",
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "havmiljøloven § 53, stk. 2",
+     "retsakt_key": "havmiljøloven",
+     "paragraf": "53",
+     "key": "havmiljøloven § 53",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "med_udeladelser",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "havmiljøloven § 26, stk. 5",
+     "retsakt_key": "havmiljøloven",
+     "paragraf": "26",
+     "key": "havmiljøloven § 26",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "habitatdirektivet artikel 6, stk. 4",
+     "retsakt_key": "habitatdirektivet",
+     "paragraf": "art. 6",
+     "key": "habitatdirektivet art. 6",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
 }
