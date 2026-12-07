@@ -80,6 +80,20 @@ praksislinjer, og kan køres igen uden API-adgang (fx efter en ny dump). Det til
 `Praksislinje`, vektorindeksene `retsspoergsmaal_embedding` og `praksislinje_embedding` og fuldtekstindeksene
 `retsspoergsmaal_tekst` og `praksislinje_tekst`, og sætter `analyse_*`-properties på `Afgoerelse`. Eksisterende data slettes aldrig.
 
+Til sidst kører `load-praksis` efterbehandlingen (praksis/efterbehandling.py; alene: `mfkn-graph praksis-efterbehandling`,
+ingen API-kald):
+- `lovskift_efter` genberegnes fra lovhistorikken (lovfamiliens skift; for bestemmelsesgrupper retsaktens skift i
+  `RETSAKT_SKIFT`: miljøbeskyttelses-, naturbeskyttelses-, plan-, jordforurenings- og vandløbsloven), og
+  `aktualitet_advarsler` sættes ved lovskift efter seneste bekræftelse eller praksis, der ikke er bekræftet i over 10 år.
+  Modellens egen `aktualitet` ændres ikke.
+- Praksislinjer om (næsten) samme regel fra forskellige grupper får `OVERLAPPER_MED` (cosinus ≥ 0,93, eller ≥ 0,90 med
+  fælles retsspørgsmål/afgørelser). De stærkeste overlap (≥ 0,95, eller ≥ 0,94 med fælles grundlag) samles om den
+  stærkeste linje; de øvrige får `dublet_af` og foldes ind under hovedlinjen i `praksislinjer`-søgninger.
+
+Lovhistorikken (praksis/lovhistorik.py) er kontrolleret mod retsinformation.dk (december 2026; hvert skift har `kilde`).
+`RETSAKT_SKIFT` indgår ikke i trin 2's gruppering eller input. Ændringer i `FAMILIER` ændrer derimod input-hashen for
+familiegrupperne, som så genkøres ved næste `praksislinjer --resume` (koster API-kald).
+
 `principielle` (praksis/principiel.py) læser `CITERER_AFGOERELSE` og retsspørgsmålenes henvisninger og
 - kobler henvisninger, der står med en anden variant af journalnummeret ('21/05337 og 21/05338') eller kun med dato, til
   afgørelsen i korpus (journalnummer eller titelord i sætningen afgør tvivlstilfælde; ellers kobles ikke),

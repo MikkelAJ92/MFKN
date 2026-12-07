@@ -780,9 +780,38 @@ class TestLovhistorik:
 
     def test_lovskift_efter(self):
         from mfkn_graph.praksis import lovhistorik as L
-        assert [s.dato for s in L.lovskift_efter("miljoevurdering", "2010-03-01")] == ["2017-05-16"]
-        assert L.lovskift_efter("miljoevurdering", "2020-01-01") == []
+        assert [s.dato for s in L.lovskift_efter("miljoevurdering", "2010-03-01")] == ["2017-05-16", "2021-01-01",
+                                                                                        "2025-07-01"]
+        assert L.lovskift_efter("miljoevurdering", "2025-08-01") == []
         assert L.lovskift_efter(None, "2020-01-01") == []
+
+    def test_tabellen_er_verificeret_og_sorteret(self):
+        from mfkn_graph.praksis import lovhistorik as L
+        alle = [*(s for f in L.FAMILIER for s in f.skift), *(s for t in L.RETSAKT_SKIFT.values() for s in t)]
+        assert all(s.verificeret and s.kilde.startswith("https://www.retsinformation.dk/eli/") for s in alle)
+        for skift in [*(f.skift for f in L.FAMILIER), *L.RETSAKT_SKIFT.values()]:
+            assert [s.dato for s in skift] == sorted(s.dato for s in skift)
+        assert "5. maj 2004" in L.lovskift("miljoevurdering")[0].tekst
+
+    def test_husdyrgodkendelsesloven_foer_2017(self):
+        from mfkn_graph.praksis import lovhistorik as L
+        assert L.dagaeldende("husdyrbrugloven § 12", "2012-01-01") == "husdyrgodkendelsesloven § 12"
+        assert L.dagaeldende("husdyrbrugloven § 16 a", "2018-01-01") == "husdyrbrugloven § 16 a"
+        assert L.familie_for("husdyrgodkendelsesloven § 12").key == "husdyrbrug"
+        assert L.familie_for("planloven § 11 h, stk. 2").key == "miljoevurdering"
+
+    def test_skift_for_gruppe_og_advarsler(self):
+        from mfkn_graph.praksis import lovhistorik as L
+        assert L.skift_for_gruppe("familie", "klagenaevn") == L.lovskift("klagenaevn")
+        assert [s.dato for s in L.skift_for_gruppe("bestemmelse", "dagældende planloven § 6 c")][2] == "2017-02-01"
+        assert L.skift_for_gruppe("bestemmelse", "forvaltningsloven § 24") == ()
+        assert L.skift_for_gruppe("emne", "støj") == ()
+        adv = L.aktualitet_advarsler("bestemmelse", "planloven § 35", "2015-03-01", "2026-12-07")
+        assert any("2017-02-01" in a for a in adv) and any("10 år" in a for a in adv)
+        assert L.aktualitet_advarsler("emne", "støj", "2020-01-01", "2026-12-07") == []
+        assert L.aktualitet_advarsler("emne", "støj", "2016-12-06", "2026-12-07")  # over 10 år
+        assert L.aktualitet_advarsler("emne", "støj", "2016-12-08", "2026-12-07") == []
+        assert L.aktualitet_advarsler("emne", "støj", None) == []
 
 
 class TestTidTrin2:
@@ -808,7 +837,7 @@ class TestTidTrin2:
         t = run.tidsfelter({"ledende": ["a#rs1"], "stoettende": ["b#rs1"], "afvigende": ["c#rs1"]}, g)
         assert t["periode_fra"] == "2005-01-01" and t["periode_til"] == "2021-01-01"
         assert t["senest_bekraeftet"] == "2012-06-01"
-        assert len(t["lovskift_efter"]) == 1 and t["lovskift_efter"][0].startswith("2017-05-16")
+        assert [x[:10] for x in t["lovskift_efter"]] == ["2017-05-16", "2021-01-01", "2025-07-01"]
 
     def test_trin2_har_egen_version(self):
         assert prompts.PROMPT_VERSION_TRIN2 != prompts.PROMPT_VERSION
@@ -830,3 +859,12 @@ class TestRsVektorer:
         assert list(v["a#rs1"]) == [3.0, 1.0] and list(v["b#rs1"]) == [4.0, 1.0]
         run._rs_vektorer({"a#rs1": "abc", "d#rs1": "x"})
         assert kald[1] == ["x"]  # resten kommer fra disk-cachen
+
+
+def test_arkiver_foraeldede_gruppefiler(miljoe):
+    from mfkn_graph.praksis import llm
+    for gid in ("pl-a", "pl-b"):
+        llm.skriv_json(run.gruppe_fil(gid), {"id": gid, "status": "ok", "linjer": []})
+    assert run.arkiver_foraeldede([{"id": "pl-a"}], out=lambda *_: None) == ["pl-b"]
+    assert [r["id"] for r in run.laes_praksislinjer()] == ["pl-a"]
+    assert (llm.llm_dir("arkiv", "praksislinjer-foraeldet", "pl-b.json")).exists()

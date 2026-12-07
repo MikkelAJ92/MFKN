@@ -1,0 +1,348 @@
+{
+ "beskrivelse": "Claude-QA af 40 stratificerede praksislinjer (trin 2, praksislinjer-v2) mod de underliggende afgørelser.",
+ "dato": "2026-12-07",
+ "opsummering": {
+  "vurdering": {
+   "delvist": 12,
+   "korrekt": 28
+  },
+  "fejltyper": {
+   "upraecis": 11,
+   "forkert_styrke": 6,
+   "overgeneralisering": 5,
+   "forkert_aktualitet": 4,
+   "forkert_udvikling": 2,
+   "fejlplacerede_udsagn": 2,
+   "andet": 1
+  }
+ },
+ "linjer": [
+  {
+   "id": "pl-927a21373e0265036ee6-13",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_styrke",
+    "forkert_udvikling"
+   ],
+   "begrundelse": "De to afgørelser er gengivet korrekt, men forskellen kan forklares: 2013-afgørelsen anvendte en udtrykkelig overgangsregel (bek. 1454/2012 § 57, stk. 2, og § 52, stk. 2), som pålagde behandling efter de gældende standardvilkår. Der er altså ikke tale om modstridende praksis eller en antydet udvikling. Linjen burde skelne mellem udgangspunktet om retsgrundlaget på afgørelsestidspunktet (2010) og en særlig overgangsregel (2013).",
+   "forslag": "Sæt styrke til enkeltstaaende for hver af de to situationer, og fjern 'afvigende'-markeringen og udviklingsteksten. Skriv i stedet, at nævnet i 2013 fulgte overgangsreglen i bek. 1454/2012 § 57, stk. 2, mens 2010-afgørelsen ikke inddrog senere standardvilkår, der ikke var gældende på kommunens afgørelsestidspunkt."
+  },
+  {
+   "id": "pl-64678b7f476bf4274406-3",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "upraecis",
+    "overgeneralisering"
+   ],
+   "begrundelse": "Gengivelsen af de enkelte krav (kumulation, 2 %-kriteriet, fuld påvirkning, responsafstand, Band/PBR) er loyal. Den afsluttende kontrast holder dog ikke: at en 250 m-zone blev underkendt, fordi den byggede på studier af lavere møller, og at en zone af samme størrelse blev accepteret i a67d4756 (2024), har ingen dækning i de henviste udsagn. a67d4756 nævner hverken 250 m eller mølletype, og adbcf5df nævner ikke lavere møller. Desuden bygger fast_praksis kun på den overordnede konkrete-dokumentation-standard; de fleste delregler hviler på én afgørelse.",
+   "forslag": "Slet sætningerne om 250 m-zonen 'underkendt/accepteret'. Erstat dem med: 'I 2021 var begrundelsen for en forstyrrelseszone på 250 m ved 150 m høje møller ufuldstændig [adbcf5df#rs3]'. Angiv også, at delreglerne om 2 %-kriterium, fuld påvirkning og responsafstand hver bygger på én afgørelse."
+  },
+  {
+   "id": "pl-d003d85396de56d01876-2",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Loyal og nuanceret sammenfatning af mange forskellige afgørelser fra 2004-2010. Udviklingen fra vejledning 4/1997 til FMK-geneafstande er korrekt henført til nyt regelgrundlag, og aktualitet usikker er rimelig. Linjen overlapper dog i høj grad med pl-b46dfda409fb3431fa4c-13 (samme udsagn b7dcc398, ebe7d3c8, 799740dc, 01924c86, 1a7a32cd).",
+   "forslag": "Overvej at slå linjen sammen med pl-b46dfda409fb3431fa4c-13. Nævn evt. i aktualitet_begrundelse, at husdyrreguleringen og lugtvurderingen er ændret efter 2010."
+  },
+  {
+   "id": "pl-18411de28d186a29f30a-2",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Gengiver den ene afgørelse fra 2008 præcist, og styrke enkeltstaaende og aktualitet usikker passer. Faktumdetaljen om 300/331 l/s og udsagnet om, at regelgrundlaget 'har været under revision', kan ikke genfindes i udsagnet.",
+   "forslag": "Fjern eller underbyg tallet 300/331 l/s. Formulér aktualitet_begrundelse uden at påstå en senere revision, som input ikke viser, fx 'bygger alene på en afgørelse fra 2008 efter de dagældende dambrugs- og modeldambrugsbekendtgørelser'."
+  },
+  {
+   "id": "pl-b4674b7c82179ac25176-1",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Meget velunderbygget: mange enslydende afgørelser fra 2011-2016 bærer prøvelsesrammen, og afgrænsningseksemplerne er korrekt henført. Udviklingen er korrekt forklaret med lovskiftet i 2017 og den ændrede klagenævnsstruktur (2019-afgørelsen). Etiketten 'forladt' er lidt upræcis, fordi praksis ikke er fraveget materielt. Kompetencen er flyttet til Planklagenævnet, men begrundelsen gør det klart.",
+   "forslag": "Overvej at angive lovskiftet 16.05.2017 i lovskift_efter. Placér 24f4c763 som afvigende (kompetenceafvisning) frem for ledende, eller præcisér at den kun dokumenterer kompetenceskiftet."
+  },
+  {
+   "id": "pl-9ef9e44f85712362d14d-2",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Syv afgørelser fra 2019-2024 bærer konsistent kravet om en afgørelse efter miljøvurderingsloven fra den kompetente myndighed, så fast_praksis og gaeldende er rimelige. Cityring-sagen fra 2013 angår klageadgang efter særlov under den gamle § 16 og hører kun løst til, men den er korrekt markeret som 'før 2017'.",
+   "forslag": ""
+  },
+  {
+   "id": "pl-6c1bdc86de523e99a3c7-4",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Loyal gengivelse af de to afgørelser. 724e74ed bærer reglen om garantiforskrifter og ugyldighed, og 5e25a77a er supplerende, så enkeltstaaende og usikker er rimelige. Bemærkningen om, at praksis er knyttet til regler om bestående listevirksomheder, gælder kun 5e25a77a; selve princippet i fvl. §§ 22 og 24 er generelt.",
+   "forslag": "Præcisér, at kun 2004-afgørelsen bygger på bek. 532/1992, mens begrundelseskravet følger af forvaltningsloven."
+  },
+  {
+   "id": "pl-1fd4cb432528a58f1571-2",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "fejlplacerede_udsagn",
+    "forkert_styrke"
+   ],
+   "begrundelse": "53685314 (2010) accepterede en skelgrænse under den vejledende værdi, når overholdelse var sandsynliggjort, og peger dermed i samme retning som 'afvigende' 544a6ae7. Alligevel er den placeret som støttende til 2017-linjen. Spændingen kan også i vid udstrækning forklares ud fra fakta: myndighedens egen skærpelse godtages, når virksomheden kan overholde den (2010, 2013). Nævnet skærper ikke selv uden særlige forhold (2010, 2013). En videregående driftstidsbegrænsning kræver særlig begrundelse (2017). Derfor er uklar_modstridende for hård.",
+   "forslag": "Flyt 53685314 til samme gruppe som 544a6ae7, og beskriv tre konsistente delregler i stedet for modstrid: (1) nævnet skærper ikke vejledende grænser uden særlige forhold, (2) myndighedens lavere grænse godtages, når den kan overholdes, og (3) en driftstidsbegrænsning ud over det nødvendige kræver særlige miljømæssige grunde. Sæt styrke til begyndende."
+  },
+  {
+   "id": "pl-ffb385871af1cf3843fc-4",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Udsagnene er gengivet korrekt: retsbeskyttelsen regnes fra klageinstansens afgørelse, revurdering giver ikke ny retsbeskyttelse, og forbehold rækker kun til skærpelse ved nye oplysninger. Linjen siger selv, at sagerne er spredte. Begyndende og usikker passer til fire afgørelser fra 1998-2011 under ældre regler.",
+   "forslag": ""
+  },
+  {
+   "id": "pl-a9a29335f7bdc0f13ff5-6",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "To afgørelser fra 2012-2013 med udtrykkelig henvisning til fast nævnspraksis bærer linjen, og begyndende og usikker er rimelige.",
+   "forslag": "Nævn i aktualitet_begrundelse, at klager over planmiljøvurderinger for lokalplaner efter miljøvurderingsloven fra 2017 hører under Planklagenævnet (jf. 2019-afgørelsen i linjen om prøvelsesrammen), så linjen er primært historisk for dette nævn."
+  },
+  {
+   "id": "pl-7c4bb7af868bac855b2a-9",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "To nye afgørelser fra 2026 med samme begrundelse, så begyndende og gaeldende er korrekte. Det opstillede tredje kriterium, 'afgørelsen var truffet på grundlag af bygherrens ansøgning', har dog ingen dækning i udsagnene.",
+   "forslag": "Erstat de 'tre forhold' med de to, udsagnene bærer: kommunen var ikke bygherre, og der var ingen oplysninger om usaglig opgavevaretagelse. Tilføj funktionsopdelingen som yderligere moment i salgssituationen."
+  },
+  {
+   "id": "pl-1cec223bcf89931bb7a9-2",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Begge udsagn er gengivet præcist. Linjen erkender selv, at de angår beslægtede, men forskellige spørgsmål. Strengt taget er hver delregel enkeltstående, men samlet er linjen brugbar.",
+   "forslag": "Overvej styrke enkeltstaaende, fordi hver delregel kun bæres af én afgørelse."
+  },
+  {
+   "id": "pl-e8801843120e8c66a139-2",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Præcis gengivelse af én afgørelse fra 2022 om forholdet mellem miljøvurderingslovens § 51 og naturbeskyttelseslovens §§ 43 og 87. Styrke og aktualitet er rigtigt angivet, og begrænsningen er tydeligt markeret.",
+   "forslag": ""
+  },
+  {
+   "id": "pl-8a00a1b453fc0aed6d54-5",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Loyal gengivelse af én afgørelse fra 2017, og enkeltstaaende og usikker er rimelige. Udsagn rs7 om hydrauliske beregninger angår oplysningsgrundlaget og ikke projektændringer, så det hører kun løst til linjen.",
+   "forslag": "Fjern rs7 fra linjen eller placér det i en linje om oplysningsgrundlag og undersøgelseskrav."
+  },
+  {
+   "id": "pl-b46dfda409fb3431fa4c-13",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Syv afgørelser fra 2004-2010 bærer en konsistent geneafstandsbaseret vurdering, og fast_praksis og usikker er rimelige. Linjen dublerer dog i vid udstrækning pl-d003d85396de56d01876-2. Udviklingen angiver FMK 'fra 2010', mens den anden linje siger 2009, og gruppen 'natur/Natura 2000' passer ikke til emnet.",
+   "forslag": "Slå linjen sammen med pl-d003d85396de56d01876-2, eller afgræns den til spørgsmålet om lugtemissionsgrænser og OML-beregninger. Skriv 'senest 2010 (i materialet)' i udviklingen."
+  },
+  {
+   "id": "pl-6345b7b98f0b3a597b98-10",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "De to modsatrettede afgørelser fra 2010 og 2015 er præcist gengivet, og uklar_modstridende og usikker er velbegrundede. Linjen afholder sig korrekt fra at konstruere en praksisændring.",
+   "forslag": "Bemærk evt., at 2015-afgørelsens bærende begrundelse var, at kravet allerede fulgte af tilsynsbeføjelsen efter et eksisterende vilkår."
+  },
+  {
+   "id": "pl-c901a75ac16850c48ac8-1",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Gengiver præcist nævnets skæringsdato (8.9.2005) for virkningen af C-416/02 og 2010-afgørelsens supplerende konkrete momenter. Begyndende og usikker er passende for en overgangsproblemstilling. 2005-udsagnet er en obiter-bemærkning i en kompetencesag og er rimeligt markeret som støttende.",
+   "forslag": "Angiv evt. i aktualitet_begrundelse, at problemstillingen er udtømt (historisk), da den kun angår ansøgninger indgivet før september 2005."
+  },
+  {
+   "id": "pl-251dae2f0971de9b25f3-3",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Tre konsistente stadfæstelser fra september 2026 er præcist gengivet, og begyndende og gaeldende er korrekte.",
+   "forslag": "Overvej at nævne de proportionalitetsmomenter, som alle tre afgørelser lægger vægt på (nødvendighed, fuld erstatning, forsøgt frivillig aftale), eller henvise til en særskilt linje herom."
+  },
+  {
+   "id": "pl-3929401d86f3d14e3953-8",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Seks enslydende afgørelser fra 2014 anvender overgangsreglerne korrekt, og lovskiftet i 2017 er angivet. Linjen er korrekt, men har kun historisk værdi.",
+   "forslag": "Overvej i aktualitet_begrundelse at skrive, at linjen kun har betydning for sager omfattet af overgangsreglerne fra 2014 og i praksis er udtømt."
+  },
+  {
+   "id": "pl-44660ad1f9759b260b58-1",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "En lang og ensartet række dambrugsafgørelser fra 2009-2010 (forskellige dambrug, ikke gentagelser af samme sag) bærer reglen om sidestilling med påbud og opsættende virkning. Det generelle grundlag fra 2005 (§ 95 analogt, § 96) er korrekt gengivet. Fast_praksis og usikker er rimelige.",
+   "forslag": "Præcisér evt., at ophævelserne især byggede på, at reguleringen burde ske gennem den verserende godkendelsessag [7de5f368#rs4], og ikke på spørgsmålet om opsættende virkning."
+  },
+  {
+   "id": "pl-f1707e3377b9567aa290-12",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "overgeneralisering",
+    "upraecis"
+   ],
+   "begrundelse": "Begge udsagn stammer fra samme afgørelse (jnr. 21/05337 og 21/05338), så enkeltstaaende er rigtigt. Men afgørelsen siger, at nova kan inddrages 'i hvert fald, når' oplysningerne kun underbygger konklusionen. Linjen gør det til betingelser ('Det forudsætter'), og det har afgørelsen ikke fastslået. Aktualitet er sat til gaeldende, men begrundelsen er et forbehold.",
+   "forslag": "Erstat 'Det forudsætter, at' med 'Nævnet lagde vægt på, at' / 'Det gælder i hvert fald, når'. Fjern 'formentlig' (samme jnr.), og sæt aktualitet_begrundelse til null eller aktualitet til usikker."
+  },
+  {
+   "id": "pl-7be0a943a4179954ff69-17",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Linjen gengiver loyalt de fire afgørelser (2014-2022) om socioøkonomi og materielle goder, herunder at ejendomsværdier ikke skal vurderes. Styrken begyndende passer. Usikker er forsvarligt, da alle anvender dagældende VVM-bekendtgørelser. 3f8c6883 bærer dog kun 'tilstrækkelig', ikke henvisningen til værditabsordningen.",
+   "forslag": "Flyt [3f8c6883#rs11] til en mere generel sætning om tilstrækkelighed. Bemærk evt., at begrebet materielle goder er videreført i miljøvurderingsloven."
+  },
+  {
+   "id": "pl-0998f65619823dcd8a98-2",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Linjen er loyal over for to forskellige afgørelser fra 2008 om (i)-mærkede virksomheder under den gamle klageordning. Styrke og overgangsbegrundelse er dækkende. Linjen er reelt kun af historisk interesse, og det fremgår af begrundelsen.",
+   "forslag": "Skriv evt. i aktualitet_begrundelse, at reglen kun har betydning for overgangssager og i praksis er udløbet."
+  },
+  {
+   "id": "pl-845a5e2e66806251a067-2",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Linjen gengiver den ene afgørelse præcist og angiver selv, at den er enkeltstående og har supplerende vægt. Den mangler den konkrete kontekst (drænvand fra kunstgræsbane). Paragrafhenvisningerne bør kontrolleres mod den gældende spildevandsbekendtgørelse.",
+   "forslag": "Tilføj sagstypen (nedsivning af drænvand fra kunstgræsbane). Overvej aktualitet usikker, hvis spildevandsbekendtgørelsen er omnummereret efter 2021."
+  },
+  {
+   "id": "pl-9a84cd1fe83ee58882db-6",
+   "vurdering": "korrekt",
+   "fejltyper": [
+    "upraecis"
+   ],
+   "begrundelse": "Linjen gengiver kriterierne fra den ene afgørelse fra 2020 loyalt og markerer, at den er enkeltstående. Udsagnet siger, at selv korte henstillinger 'i den konkrete sag' bør omfattes, men linjen generaliserer det. Kommunens 4-timers/5 %-kriterium bæres ikke af det henviste udsagn.",
+   "forslag": "Indsæt 'i den konkrete sag' ved udsagnet om meget korte henstillinger, og henvis til det udsagn, der bærer kommunens 4 t/5 %-kriterium. Sæt aktualitet_begrundelse til null eller aktualitet til usikker."
+  },
+  {
+   "id": "pl-ecf8646a3f7a55c91639-3",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_styrke",
+    "upraecis"
+   ],
+   "begrundelse": "Indholdet er korrekt, men linjen samler to retsspørgsmål med hver tre afgørelser: sagsbehandlingstid og kommunalretlige spørgsmål/delegation. To af sagsbehandlingstidsafgørelserne er parallelle havbrugssager med enslydende tekst, og alle udsagn har kun supplerende vægt. Fast_praksis er derfor for højt for hvert delspørgsmål. Sagsbehandlingstid behandles desuden dobbelt med linje pl-7e6e15a6e9f18bba54df-8.",
+   "forslag": "Del linjen i to (sagsbehandlingstid; kommunestyrelseslov/delegation → Ankestyrelsen), hver med styrke begyndende. Alternativt fjern sagsbehandlingstid her og henvis til den særskilte linje."
+  },
+  {
+   "id": "pl-3f1f08c28a083b4b95b2-6",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_aktualitet"
+   ],
+   "begrundelse": "Linjen gengiver klageberettigelseskriterierne og afstandseksemplerne loyalt, og begyndende passer til tre afgørelser. Men den nyeste afgørelse er fra 2015. Fra 2017 behandles planklager af Planklagenævnet, så det er usikkert, om der er tale om nævnets aktuelle praksis.",
+   "forslag": "Sæt aktualitet til usikker med begrundelsen: 'Afgørelserne er fra 2012-2015 (Natur- og Miljøklagenævnet); planklager behandles siden 2017 af Planklagenævnet.' Ret stavefejlen 'Klageberetttigelsen'."
+  },
+  {
+   "id": "pl-857b38c4ec94c053b487-14",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_styrke",
+    "overgeneralisering",
+    "forkert_aktualitet",
+    "fejlplacerede_udsagn"
+   ],
+   "begrundelse": "Linjen samler ti afgørelser fra 2000-2026 om helt forskellige egenkontrolspørgsmål, og hver delregel bygger kun på 1-2 sager. Fast_praksis er derfor misvisende. Udsagnenes 'bør' er gjort til 'skal'. Husdyrdelen bygger på lokaliseringsgodkendelser fra 2009-2010 efter det gamle regime. EEMUA-udsagnet (f438ed4d) handler ikke om egenkontrollens nødvendige omfang.",
+   "forslag": "Formulér som 'bør stilles'. Sæt styrke til begyndende, eller angiv, at kun det overordnede proportionalitetsprincip er fast. Markér husdyrdelen som usikker (gammelt regime), og flyt f438ed4d ud."
+  },
+  {
+   "id": "pl-2ce0fd6bfe635447cf86-8",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_aktualitet",
+    "upraecis"
+   ],
+   "begrundelse": "Linjen sammenfatter fire forskellige spørgsmål rimeligt loyalt: lempelse for forsøg (1999), pilotanlæg efter Orientering 4/1987 (2010), fornyet tidsbegrænsning (2017) og OML-grundlag (2015). Kernen om lempet oplysningskrav for forsøgsanlæg er ikke bekræftet siden 2010, og det siger begrundelsen selv. Alligevel er aktualitet sat til gaeldende. 'Kapitel 5' mangler lovangivelse.",
+   "forslag": "Sæt aktualitet til usikker for lempelsesreglen (seneste 1999/2010), og skriv 'miljøbeskyttelseslovens kapitel 5'. Overvej at udskille tidsbegrænsning (2017) som selvstændigt punkt."
+  },
+  {
+   "id": "pl-b57197c314094c2fe0f0-5",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Linjen gengiver tre konsistente afgørelser (2012, 2015, 2023) loyalt om, at påbud efter §§ 42 og 30 skal rettes til driftsherren med retlig rådeevne. Styrke, roller og aktualitet passer.",
+   "forslag": "Tilføj evt., at havnen i f700cb6d fortsat var rette adressat for egne havnerelaterede aktiviteter."
+  },
+  {
+   "id": "pl-86a1a4b59bfd5cc4fce1-4",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_styrke",
+    "overgeneralisering",
+    "upraecis"
+   ],
+   "begrundelse": "Linjen samler en række forskellige støjvilkårsspørgsmål, som hver kun har én afgørelse (motorbaner, flyveplads, bemanding, særvilkår, dokumentationsfrist). Fast_praksis kan højst dække reglen om egenkontrol én gang årligt. 'Nævnet skærper ikke kontrolvilkår ud over det, vejledningen forudsætter' bæres ikke af 4fe49420 og 364ec574, der ikke angår vejledningen. Flyvepladsudsagnet (df1c4d15) går den modsatte vej og stiller skærpede journalkrav.",
+   "forslag": "Sæt styrke til begyndende eller del linjen op. Omformulér til 'Nævnet har i konkrete sager ikke fundet grundlag for at skærpe egenkontrolvilkår, når de svarer til vejledning eller er tilstrækkelige'. Placér flyvepladsjournalen som en selvstændig nuance."
+  },
+  {
+   "id": "pl-7e6e15a6e9f18bba54df-8",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_udvikling",
+    "upraecis"
+   ],
+   "begrundelse": "Kernen er korrekt: nævnet behandler ikke klager over sagsbehandlingstid, og erstatning hører under domstolene. Udviklingsfeltet konstruerer dog en ændring ud fra en forskel i henvisningsformulering (2005 versus 2024-25), selv om linjen selv siger, at resultatet er det samme. Påstanden om, at det også gælder, når sagsbehandlingstiden har betydning for de anvendte regler, bæres ikke af 2a169f9b. Tre af afgørelserne er parallelle havbrugssager.",
+   "forslag": "Sæt udvikling til null, eller nævn kun skiftet af nævn som et lovskift. Fjern eller underbyg sætningen om regelvalg, og koordinér med linje pl-ecf8646a3f7a55c91639-3 for at undgå dobbeltdækning."
+  },
+  {
+   "id": "pl-24aa158713a3f53a16bb-5",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Linjen er loyal over for ni konsistente afgørelser (2008-2015) om undtagelsen for mindre områder/mindre ændringer, og eksemplerne er korrekt gengivet. Usikker med henvisning til miljøvurderingsloven fra 2017 følger instruksen. Fast_praksis er forsvarligt for kernen, selv om delspørgsmålene hver har færre sager.",
+   "forslag": "Angiv, at undtagelsen er videreført i miljøvurderingsloven, og at planklager siden 2017 behandles af Planklagenævnet. Det vil gøre linjen lettere at bruge."
+  },
+  {
+   "id": "pl-6bd20b6b076dfff15ed9-4",
+   "vurdering": "korrekt",
+   "fejltyper": [
+    "upraecis"
+   ],
+   "begrundelse": "Linjen er velunderbygget med 24 udsagn (2013-2026), fast_praksis er berettiget, og udviklingen fra 2015-17 til nuanceringen i december 2020 er reel og dateret. Eksemplet 'møller over 100 m fra ledelinjer' bæres ikke af de henviste udsagn. Sætningen om alternative fourageringsmuligheder generaliserer en enkelt konkret sag (f3bb1678).",
+   "forslag": "Fjern eller underbyg '100 m'. Omformulér fourageringssætningen til 'I en konkret sag lagde nævnet vægt på alternative fourageringsmuligheder…'."
+  },
+  {
+   "id": "pl-a01ddb65eed3f2891283-7",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_styrke",
+    "overgeneralisering"
+   ],
+   "begrundelse": "Ni udsagn fra seks afgørelser om forskellige dokumentationsspørgsmål. Kun reglen om egenkontrol højst én gang årligt kaldes fast praksis i selve afgørelsen, og de øvrige punkter bygger på én sag hver. Afgørelserne krævede kombinationen 'overskridelse og forældet vurdering' (b67297d6) eller 'tidligere overskridelser og lempede grænser' (aaa2754e), men linjen gør det til et 'eller'.",
+   "forslag": "Ret til 'Viser beregninger overskridelser, og er støjvurderingen samtidig forældet…'. Sæt styrke til begyndende, med en bemærkning om, at kun årlig egenkontrol beskrives som fast praksis."
+  },
+  {
+   "id": "pl-7fc11e7366ea2516702f-3",
+   "vurdering": "korrekt",
+   "fejltyper": [
+    "upraecis"
+   ],
+   "begrundelse": "Linjen gengiver loyalt nævnets læsning af VLD 5.5.2010 som et minimum og proportionalitetsbegrundelsen for træningsdage, og styrken begyndende passer. 'Fem årlige stævner' i udviklingen bæres ikke af 2003-udsagnet. Skiftet i 2017 skyldes landsretsdommen fra 2010, ikke en egentlig praksisændring.",
+   "forslag": "Fjern 'fem' eller underbyg det, og formulér udviklingen som en følge af VLD 2010 frem for en praksisændring."
+  },
+  {
+   "id": "pl-0d99b0c6bc0922327be7-7",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_aktualitet",
+    "upraecis"
+   ],
+   "begrundelse": "Princippet er loyalt gengivet med eksempler fra otte afgørelser: standardvilkår er udgangspunktet, og fravigelse kræver konkret grundlag. Men den nyeste afgørelse er fra 2015, og standardvilkårsreglerne er revideret siden. Aktualitetsbegrundelsens henvisning til, at grundlaget 'fortsat er lagt til grund i 2020', bæres ikke af de henviste udsagn. Delreglerne (biogas, skadedyr, farligt affald) bygger hver på 1-2 sager.",
+   "forslag": "Sæt aktualitet til usikker: 'Seneste afgørelse er fra 2015; standardvilkårsbekendtgørelsen er siden revideret.' Angiv, at fast praksis kun gælder det overordnede princip."
+  },
+  {
+   "id": "pl-766f1e153e273866752d-2",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Linjen er en tro gengivelse af én afgørelse fra 1999. Styrken enkeltstaaende og aktualiteten usikker er rigtige. Brugbarheden er begrænset, men det fremgår af linjen.",
+   "forslag": "Nævn i aktualitet_begrundelse, at offentlighedsloven er afløst af loven fra 2013."
+  },
+  {
+   "id": "pl-9cdde41c697e936858cd-2",
+   "vurdering": "korrekt",
+   "fejltyper": [
+    "upraecis",
+    "andet"
+   ],
+   "begrundelse": "Fem konsistente afgørelser fra 2017-2026 om, at måle- eller beregningsresultatet minus usikkerheden skal overstige grænsen, før der gives påbud. Fast_praksis og gaeldende er berettiget. Sidste afsnit henviser til e1e0bb32#rs2, som ikke står i linjens lister. Afsnittet om 'at lægge ubestemtheden til' i en kontrolsituation er uklart og kan forveksles med hovedreglen.",
+   "forslag": "Fjern sidste afsnit, eller tilføj e1e0bb32#rs2 til stoettende og omformulér det klart. Tilføj usikkerheden (3,2 dB) i eksemplet med 45 mod 45 dB(A)."
+  },
+  {
+   "id": "pl-8927da23d9dd45ec0ff2-1",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Linjen gengiver to enslydende afgørelser (2013, 2019) loyalt: anlæg vedtaget ved særlig lov er undtaget fra planlovens VVM-regler, og klager afvises. Begyndende og usikker med henvisning til det senere retsgrundlag er rimeligt.",
+   "forslag": "Angiv, at en tilsvarende undtagelse for anlægslove nu findes i miljøvurderingsloven, så brugeren kan finde det aktuelle grundlag."
+  }
+ ]
+}

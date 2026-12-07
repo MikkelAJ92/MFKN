@@ -1491,8 +1491,9 @@ def citerede_domme(dom: str | None = None, limit: int = DEFAULT_LIMIT) -> dict[s
 
 PRAKSIS_NOTE = ("Praksislinjer og praksisudsagn er maskinlavede synteser (LLM) over de enkelte afgørelser. Citér altid "
                 "de underliggende afgørelser (jnr, dato, url) og citater, og læs afgørelsen (hent_afgoerelse med "
-                "afsnit='naevnets_vurdering') før juridisk brug. Tjek 'aktualitet' og 'lovskift_efter': praksis, der "
-                "kun er bekræftet før et lovskift, kan være overhalet af ny lovgivning.")
+                "afsnit='naevnets_vurdering') før juridisk brug. Tjek 'aktualitet' (og dens 'aktualitet_advarsler'): "
+                "praksis, der kun er bekræftet før et lovskift eller for mange år siden, kan være overhalet. "
+                "'overlappende' peger på praksislinjer om (næsten) samme regel fra andre grupper.")
 _INGEN_PRAKSIS = ("Der er endnu ikke indlæst praksistolkning i grafen (ingen {hvad}). Den bygges med "
                   "'mfkn-graph analyse', 'mfkn-graph praksislinjer' og 'mfkn-graph load-praksis' (se docs/PRAKSIS_KOERSEL.md). "
                   "Brug i mellemtiden soeg_afgoerelser, lignende_sager eller praksis_for_bestemmelse.")
@@ -1514,11 +1515,41 @@ _PL_RETURN = """
   p.udvikling AS udvikling, p.model AS model,
   p.aktualitet AS aktualitet, p.aktualitet_begrundelse AS aktualitet_begrundelse,
   p.senest_bekraeftet AS senest_bekraeftet, p.lovskift_efter AS lovskift_efter, p.lovfamilie AS lovfamilie,
+  p.aktualitet_advarsler AS aktualitet_advarsler, p.dublet_af AS dublet_af,
+  [(p)-[o:OVERLAPPER_MED]-(q:Praksislinje) | {id: q.id, titel: q.titel, score: o.score, dublet: o.dublet}]
+    AS overlappende,
   [(p)-[:VEDROERER]->(x) | coalesce(x.label, x.navn)] AS vedroerer,
   [(p)-[b:BASERET_PAA {rolle: 'ledende'}]->(r:Retsspoergsmaal)-[:I_AFGOERELSE]->(a:Afgoerelse) |
      {rs: r.id, jnr: a.jnr, dato: a.dato, url: a.url, praksisudsagn: r.praksisudsagn,
       citat_verificeret: r.citat_verificeret}] AS ledende
 """
+
+
+def _aktualitet(r: dict[str, Any]) -> dict[str, Any]:
+    out: dict[str, Any] = {"aktualitet": r.get("aktualitet"),
+                           "senest_bekraeftet": str(r["senest_bekraeftet"])[:10] if r.get("senest_bekraeftet") else None}
+    if r.get("aktualitet_begrundelse"):
+        out["aktualitet_begrundelse"] = afkort(r["aktualitet_begrundelse"], 400)
+    if r.get("aktualitet_advarsler"):
+        out["aktualitet_advarsler"] = r["aktualitet_advarsler"]
+    return {"aktualitet": out}
+
+
+def _overlap(r: dict[str, Any], maks: int = 20) -> dict[str, Any]:
+    out: dict[str, Any] = {}
+    if r.get("dublet_af"):
+        out["dublet_af"] = r["dublet_af"]
+    ov = sorted(r.get("overlappende") or [], key=lambda x: -(x.get("score") or 0))
+    if ov:
+        out["overlappende"] = [{"id": x["id"], "titel": x["titel"], "dublet": bool(x.get("dublet"))} for x in ov[:maks]]
+    return out
+
+
+def _fold_dubletter(rows: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], int]:
+    """Fjern dubletter, hvis hovedlinje også er i resultatet (de står under hovedlinjens 'overlappende')."""
+    ids = {r["id"] for r in rows}
+    ud = [r for r in rows if not (r.get("dublet_af") and r["dublet_af"] in ids)]
+    return ud, len(rows) - len(ud)
 
 
 def _pl_kort(r: dict[str, Any], score: float | None = None) -> dict[str, Any]:
@@ -1528,6 +1559,8 @@ def _pl_kort(r: dict[str, Any], score: float | None = None) -> dict[str, Any]:
            "vedroerer": r["vedroerer"], "gaeldende_praksis": afkort(r["gaeldende_praksis"], 900)}
     if r.get("udvikling"):
         out["udvikling"] = afkort(r["udvikling"], 500)
+    out.update(_aktualitet(r))
+    out.update(_overlap(r, maks=5))
     out["ledende"] = [{"retsspoergsmaal_id": x["rs"],
                        "jnr": ", ".join(x["jnr"]) if isinstance(x["jnr"], list) else x["jnr"],
                        "dato": str(x["dato"])[:10] if x["dato"] else None, "url": x["url"],
@@ -1579,12 +1612,16 @@ def praksislinjer(bestemmelse: str | None = None, emne: str | None = None, tekst
     if not rows:
         return _tom("Ingen praksislinjer matcher. Prøv en bredere bestemmelse/tekst, fjern filtre, eller brug "
                     "soeg_retsspoergsmaal / praksis_for_bestemmelse. " + PRAKSIS_NOTE, filtre=beskr)
+    rows, foldet = _fold_dubletter(rows)
     total = len(rows)
     res = [_pl_kort(r, scores.get(r["id"])) for r in rows[:limit]]
     out: dict[str, Any] = {"antal_i_alt": total, "viser": len(res), "sorteret_efter": sorteret, "resultater": res}
     if beskr:
         out["filtre"] = beskr
     out["bemaerkning"] = PRAKSIS_NOTE + (f" {total - len(res)} flere praksislinjer; indsnævr eller hæv limit." if total > len(res) else "")
+    if foldet:
+        out["bemaerkning"] += (f" {foldet} næsten enslydende praksislinjer er foldet ind under deres hovedlinje "
+                               "('overlappende' med dublet=true); hent dem med hent_praksislinje.")
     return out
 
 
@@ -1651,6 +1688,10 @@ def hent_praksislinje(id: str, max_udsagn: int = 15) -> dict[str, Any]:
     out["gaeldende_praksis"] = p["gaeldende_praksis"]
     if p.get("udvikling"):
         out["udvikling"] = p["udvikling"]
+    out.update(_aktualitet(p))
+    if p.get("lovskift_efter"):
+        out["aktualitet"]["lovskift_efter"] = p["lovskift_efter"]
+    out.update(_overlap(p))
     noter = [PRAKSIS_NOTE]
     for rolle in ("ledende", "stoettende", "afvigende"):
         mine = [x for x in ud if x["rolle"] == rolle]

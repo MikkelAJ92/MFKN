@@ -1,4 +1,4 @@
-"""Kommandolinje: mfkn-graph {scrape,extract,load,embed,analyse,praksislinjer,load-praksis,gennemgang,export-csv,stats,all}."""
+"""Kommandolinje: mfkn-graph {scrape,extract,load,embed,analyse,praksislinjer,load-praksis,praksis-efterbehandling,principielle,gennemgang,export-csv,stats,all}."""
 from __future__ import annotations
 
 import argparse
@@ -70,6 +70,8 @@ def main(argv: list[str] | None = None) -> int:
     lp.add_argument("--password", default=config.NEO4J_PASSWORD)
     lp.add_argument("--database", default=config.NEO4J_DATABASE)
 
+    sub.add_parser("praksis-efterbehandling", help="aktualitetsadvarsler og overlappende praksislinjer (graf → graf); "
+                                                   "ingen API-kald (køres også af load-praksis)")
     sub.add_parser("principielle", help="principielle afgørelser ud fra henvisninger mellem sager (graf → graf); ingen API-kald")
 
     gg = sub.add_parser("gennemgang", help="HTML-gennemgangsark af analyserne (data/llm/gennemgang.html)")
@@ -122,6 +124,9 @@ def main(argv: list[str] | None = None) -> int:
     if a.cmd == "load-praksis":
         from .praksis.load import load_praksis
         print("Load-praksis:", load_praksis(uri=a.uri, user=a.user, password=a.password, database=a.database))
+    if a.cmd == "praksis-efterbehandling":
+        from .praksis import efterbehandling
+        print("Efterbehandling:", efterbehandling.koer_db())
     if a.cmd == "gennemgang":
         from .praksis.review import gennemgang
         print("Skrev", gennemgang(ids=a.ids, ud=a.ud))

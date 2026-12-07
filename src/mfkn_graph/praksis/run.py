@@ -450,7 +450,7 @@ def tidsfelter(linje: dict[str, Any], g: dict[str, Any]) -> dict[str, Any]:
     alle = sorted(d for i in (*linje["ledende"], *linje["stoettende"], *linje["afvigende"]) if (d := dato.get(i)))
     bekr = sorted(d for i in (*linje["ledende"], *linje["stoettende"]) if (d := dato.get(i)))
     senest = bekr[-1] if bekr else None
-    efter = lovhistorik.lovskift_efter(g.get("key"), senest) if g.get("type") == "familie" and senest else []
+    efter = [x for x in lovhistorik.skift_for_gruppe(g.get("type"), g.get("key")) if senest and x.dato > senest]
     return {"periode_fra": alle[0] if alle else None, "periode_til": alle[-1] if alle else None,
             "senest_bekraeftet": senest, "lovskift_efter": [f"{x.dato}: {x.tekst}" for x in efter]}
 
@@ -579,6 +579,7 @@ def praksislinjer(min_udsagn: int = 3, model: str | None = None, mode: str = "ba
     if not yes:
         out("Intet kørt. Tilføj --yes for at starte kørslen.")
         return {"grupper": len(grupper), "estimat": est.dict(), "afventer_bekraeftelse": True}
+    arkiver_foraeldede(grupper, out)
     client = client or est_client or llm.make_client()
     if not batch:
         import anthropic
@@ -597,6 +598,23 @@ def praksislinjer(min_udsagn: int = 3, model: str | None = None, mode: str = "ba
     for b in bids:
         llm.vent_paa_batch(client, b, sleep=sleep, maks_ventetid=maks_ventetid, out=out)
     return _saml_trin2(client, bids, {g["id"]: g for g in todo}, model, PROMPT_VERSION_TRIN2, out)
+
+
+def arkiver_foraeldede(grupper: list[dict[str, Any]], out=print) -> list[str]:
+    """Flyt resultater for grupper, der ikke længere findes (fx omnummererede klynger efter ændret gruppering), til
+    data/llm/arkiv/praksislinjer-foraeldet, så load-praksis ikke indlæser dem side om side med de nye."""
+    d = llm.llm_dir("praksislinjer")
+    ids = {g["id"] for g in grupper}
+    flyttet = []
+    for f in sorted(d.glob("*.json")) if d.exists() else []:
+        if f.stem not in ids:
+            mal = d.parent / "arkiv" / "praksislinjer-foraeldet" / f.name
+            mal.parent.mkdir(parents=True, exist_ok=True)
+            f.replace(mal)
+            flyttet.append(f.stem)
+    if flyttet:
+        out(f"{len(flyttet)} resultater for grupper, der ikke længere findes, er flyttet til {mal.parent}.")
+    return flyttet
 
 
 def _gyldig_gruppe(rec, g, model) -> bool:

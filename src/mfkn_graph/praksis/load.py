@@ -129,6 +129,7 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
 
     t0 = time.time()
     analyser = run.laes_analyser() if analyser is None else analyser
+    alle_linjer = linjer is None  # fra data/llm: grafens praksislinjer fra grupper uden fil er forældede
     linjer = run.laes_praksislinjer() if linjer is None else linjer
     if embed_fn is None:
         from ..search.embed import embed_passages as embed_fn
@@ -235,10 +236,17 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
             stats["praksislinjer"] += res["pl"]
             stats["baseret_paa"] += res["bp"]
             stats["praksislinjer_vedroerer"] += res["v"]
+        if alle_linjer:
+            stats["praksislinjer_foraeldede_slettet"] = s.run(
+                "MATCH (p:Praksislinje) WHERE NOT p.gruppe_id IN $gids DETACH DELETE p RETURN count(*) AS n",
+                gids=[g["id"] for g in linjer]).single()["n"]
         if dim:
             s.run("CALL db.awaitIndexes(300)").consume()
             s.run("MERGE (m:Meta {key:'praksis'}) SET m.embedding_model = $m, m.dim = $d, m.prompt_version = $v, "
                   "m.opdateret = datetime()", m=config.EMBEDDING_MODEL, d=dim, v=next(iter(analyser.values()))["prompt_version"]
                   if analyser else None).consume()
+        if linjer:
+            from . import efterbehandling
+            stats["efterbehandling"] = efterbehandling.koer(s)
     stats["sekunder"] = round(time.time() - t0, 1)
     return stats
