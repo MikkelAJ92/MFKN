@@ -44,7 +44,7 @@ def ensure_indexes(session, dim: int) -> None:
 _SLET_RS = "MATCH (r:Retsspoergsmaal)-[:I_AFGOERELSE]->(a:Afgoerelse {id: $id}) DETACH DELETE r"
 _AFG = """
 MATCH (a:Afgoerelse {id: $id})
-SET a.analyse_resume = $resume, a.projekttype = $projekttype, a.klagertyper = $klagertyper,
+SET a.analyse_resume = $resume, a.analyse_udfald = $udfald, a.projekttype = $projekttype, a.klagertyper = $klagertyper,
     a.praksisaendring = $aendres, a.praksisaendring_begrundelse = $begrundelse,
     a.analyse_model = $model, a.analyse_version = $version
 RETURN a.id AS id"""
@@ -187,7 +187,7 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
 
             def tx(t, r=r, a=a, rows=rows, afg_id=afg_id):
                 t.run(_SLET_RS, id=afg_id).consume()
-                ok = t.run(_AFG, id=afg_id, resume=a["resume"], projekttype=a["projekttype"], klagertyper=a["klagertyper"],
+                ok = t.run(_AFG, id=afg_id, resume=a["resume"], udfald=a.get("udfald"), projekttype=a["projekttype"], klagertyper=a["klagertyper"],
                            aendres=a["praksisaendring"]["aendres"], begrundelse=a["praksisaendring"]["begrundelse"],
                            model=r["model"], version=r["prompt_version"]).single()
                 if ok is None:

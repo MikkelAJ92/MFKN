@@ -97,14 +97,26 @@ def _dato(d: Any) -> str | None:
     return s if len(s) == 10 and s[4] == "-" else None
 
 
-def dagaeldende(key: str | None, dato: Any) -> str | None:
-    """Key for den lov, der faktisk gjaldt på afgørelsens dato (uændret, hvis intet kaldenavn har skiftet)."""
+DAGAELDENDE_PREFIX = "dagældende "
+
+
+def dagaeldende(key: str | None, dato: Any, raa: str | None = None) -> str | None:
+    """Key for den lov, der faktisk gjaldt (uændret, hvis intet kaldenavn har skiftet).
+
+    Skriver afgørelsen selv "dagældende" (`raa`, bestemmelsen som modellen skrev den), vejer det tungere end datoen:
+    kendte kaldenavne omdøbes, andre får præfikset "dagældende ", så de ikke kobles til den nuværende lovs paragraffer.
+    """
     if not key:
         return key
+    r = _retsakt(key)
+    if raa and "dagældende" in raa.lower():
+        for navn, _fra, gammel in _DAGAELDENDE:
+            if r == navn:
+                return gammel + key[len(r):]
+        return key if key.startswith(DAGAELDENDE_PREFIX) else DAGAELDENDE_PREFIX + key
     d = _dato(dato)
     if d is None:
         return key
-    r = _retsakt(key)
     for navn, fra, gammel in _DAGAELDENDE:
         if r == navn and d < fra:
             return gammel + key[len(r):]
@@ -116,7 +128,7 @@ def tidsret_bestemmelser(bestemmelser: list[dict[str, Any]], dato: Any) -> list[
     ud = []
     for b in bestemmelser:
         b = dict(b)
-        ny = dagaeldende(b.get("key"), dato)
+        ny = dagaeldende(b.get("key"), dato, b.get("raw"))
         if ny != b.get("key"):
             b.update(key=ny, dagaeldende=True, i_graf=False)
         ud.append(b)
@@ -126,6 +138,7 @@ def tidsret_bestemmelser(bestemmelser: list[dict[str, Any]], dato: Any) -> list[
 def familie_for(key: str | None) -> Familie | None:
     if not key:
         return None
+    key = key.removeprefix(DAGAELDENDE_PREFIX)
     if key in _BESTEMMELSE_FAMILIE:
         return _BESTEMMELSE_FAMILIE[key]
     for b, f in _BESTEMMELSE_FAMILIE.items():  # 'planloven § 11 g, stk. 2' hører under 'planloven § 11 g'

@@ -34,7 +34,7 @@ def rs_dict(**kw):
 
 
 def analyse_dict(n=1, **kw):
-    d = {"resume": "Sagen drejer sig om klageberettigelse.", "projekttype": "biogasanlæg", "klagertyper": ["nabo"],
+    d = {"resume": "Sagen drejer sig om klageberettigelse.", "udfald": "Stadfæstelse", "projekttype": "biogasanlæg", "klagertyper": ["nabo"],
          "retsspoergsmaal": [rs_dict() for _ in range(n)],
          "praksisaendring": {"aendres": False, "begrundelse": None}}
     d.update(kw)
@@ -720,6 +720,13 @@ class TestLovhistorik:
         assert L.dagaeldende("miljøvurderingsloven § 3", "2017-05-16") == "miljøvurderingsloven § 3"
         assert L.dagaeldende("miljøvurderingsloven § 3", None) == "miljøvurderingsloven § 3"
         assert L.dagaeldende("miljøbeskyttelsesloven § 33", "1999-01-01") == "miljøbeskyttelsesloven § 33"
+
+    def test_dagaeldende_i_teksten_vejer_tungere_end_datoen(self):
+        from mfkn_graph.praksis import lovhistorik as L
+        raa = "dagældende lov om miljøvurdering af planer og programmer § 3, stk. 1"
+        assert L.dagaeldende("miljøvurderingsloven § 3", "2018-01-01", raa) == "smv-loven-2004 § 3"
+        assert L.dagaeldende("planloven § 11 g", "2018-01-01", "dagældende planlovs § 11 g") == "dagældende planloven § 11 g"
+        assert L.familie_for("dagældende planloven § 11 g").key == "miljoevurdering"
 
     def test_tidsret_bestemmelser_markerer_og_afkobler(self):
         from mfkn_graph.praksis import lovhistorik as L

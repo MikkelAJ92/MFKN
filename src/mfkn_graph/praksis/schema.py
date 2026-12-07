@@ -40,6 +40,7 @@ class Praksisaendring(_Base):
 
 class Afgoerelsesanalyse(_Base):
     resume: str
+    udfald: str
     projekttype: str
     klagertyper: list[KlagerType]
     retsspoergsmaal: list[Retsspoergsmaal]

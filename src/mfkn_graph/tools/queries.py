@@ -857,7 +857,7 @@ def hent_afgoerelse(id: str | None = None, jnr: str | None = None, med_tekst: bo
 
 _ANALYSE = """
 MATCH (a:Afgoerelse {id: $id}) WHERE a.analyse_resume IS NOT NULL
-RETURN a.analyse_resume AS resume, a.projekttype AS projekttype, a.klagertyper AS klagertyper,
+RETURN a.analyse_resume AS resume, a.analyse_udfald AS udfald, a.projekttype AS projekttype, a.klagertyper AS klagertyper,
   a.praksisaendring AS praksisaendring, a.praksisaendring_begrundelse AS praksisaendring_begrundelse,
   a.analyse_model AS model, a.analyse_version AS version,
   [(r:Retsspoergsmaal)-[:I_AFGOERELSE]->(a) | {id: r.id, spoergsmaal: r.spoergsmaal, svar: r.svar, type: r.type,
@@ -886,7 +886,7 @@ def _analyse_for(afg_id: str, slim: bool) -> dict[str, Any] | None:
             d["citat"] = x["citat"]
         d["citat_verificeret"] = x["citat_verificeret"]
         ud.append(d)
-    out = {"resume": r["resume"], "projekttype": r["projekttype"], "klagertyper": r["klagertyper"],
+    out = {"resume": r["resume"], "udfald": r.get("udfald"), "projekttype": r["projekttype"], "klagertyper": r["klagertyper"],
            "retsspoergsmaal": ud, "model": r["model"], "bemaerkning": ANALYSE_NOTE}
     if r["praksisaendring"]:
         out["praksisaendring"] = r["praksisaendring_begrundelse"] or True

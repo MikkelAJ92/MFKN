@@ -60,6 +60,7 @@ def _afg_html(r: dict[str, Any]) -> str:
          f' · {e(", ".join(m.get("lovomraader") or []))}'
          f'{" · <b>hele teksten sendt (ingen vurderingssektion)</b>" if r.get("fuld_tekst") else ""}</div>',
          f'<p><b>Resumé:</b> {e(a["resume"])}</p>',
+         *([f'<div class="meta">Udfald ifølge analysen: <b>{e(a["udfald"])}</b></div>'] if a.get("udfald") else []),
          f'<div class="meta">Projekttype: {e(a["projekttype"])} · Klagertyper: {e(", ".join(a["klagertyper"]))}'
          f' · Praksisændring: {"ja – " + e(a["praksisaendring"]["begrundelse"] or "") if a["praksisaendring"]["aendres"] else "nej"}'
          '</div>']
