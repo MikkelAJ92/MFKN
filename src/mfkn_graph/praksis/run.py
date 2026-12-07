@@ -9,6 +9,7 @@ Lager (git-ignoreret, under config.LLM_DIR = data/llm):
 from __future__ import annotations
 
 import hashlib
+import json
 import logging
 import random
 import re
@@ -478,6 +479,31 @@ def valider_id(linjer: Praksislinjer, tilladte: set[str]) -> list[str]:
     return sorted(set(ukendte))
 
 
+def aliaser(g: dict[str, Any]) -> dict[str, str]:
+    """Korte id'er (U1, U2 …) i kronologisk orden for en gruppes udsagn: udsagns-id -> alias."""
+    return {u["id"]: f"U{n}" for n, u in enumerate(prompts.kronologisk(g["udsagn"]), 1)}
+
+
+_ALIAS_RE = re.compile(r"\b(U\d+)(?:#rs\d+)?\b")  # modellen hænger af og til "#rs1" på aliaset
+
+
+def fra_alias(d: Any, tilbage: dict[str, str]) -> Any:
+    """Oversæt aliaser (U12) tilbage til udsagns-id'er i et parset svar; ukendte efterlades og fanges af valider_id."""
+    if isinstance(d, dict):
+        return {k: ([_et_alias(str(i), tilbage) for i in v] if k in ("ledende", "stoettende", "afvigende")
+                    and isinstance(v, list) else fra_alias(v, tilbage)) for k, v in d.items()}
+    if isinstance(d, list):
+        return [fra_alias(x, tilbage) for x in d]
+    if isinstance(d, str):
+        return _ALIAS_RE.sub(lambda m: tilbage.get(m.group(1), m.group(0)), d)
+    return d
+
+
+def _et_alias(i: str, tilbage: dict[str, str]) -> str:
+    m = _ALIAS_RE.fullmatch(i.strip("[] "))
+    return tilbage.get(m.group(1), i) if m else i
+
+
 def behandl_svar_trin2(g: dict[str, Any], svar: llm.Svar, *, model: str, prompt_version: str,
                        batch_id: str | None) -> dict[str, Any]:
     rec: dict[str, Any] = {"id": g["id"], "gruppe": {k: g[k] for k in ("navn", "type", "key", "klynge")},
@@ -490,8 +516,9 @@ def behandl_svar_trin2(g: dict[str, Any], svar: llm.Svar, *, model: str, prompt_
         return rec
     rec["svar_tekst"] = svar.tekst
     try:
-        pl = Praksislinjer.model_validate_json(svar.tekst)
-    except ValidationError as e:
+        tilbage = {a: i for i, a in aliaser(g).items()}
+        pl = Praksislinjer.model_validate(fra_alias(json.loads(svar.tekst), tilbage))
+    except (ValidationError, ValueError) as e:
         rec.update(status="fejl", fejltype="skema", fejl=str(e)[:1500])
         return rec
     ukendte = valider_id(pl, set(rec["input_ids"]))
@@ -540,7 +567,7 @@ def praksislinjer(min_udsagn: int = 3, model: str | None = None, mode: str = "ba
         return {"grupper": len(grupper), "koert": 0, "fejl": {}}
     sys_ = prompts.system_blokke(prompts.SYSTEM_TRIN2)
     fmt = output_format(Praksislinjer)
-    reqs = {g["id"]: llm.byg_request(model, sys_, prompts.bygg_bruger_trin2(g["navn"], g["udsagn"], _lovskift_tekst(g)), fmt,
+    reqs = {g["id"]: llm.byg_request(model, sys_, prompts.bygg_bruger_trin2(g["navn"], g["udsagn"], _lovskift_tekst(g), aliaser(g)), fmt,
                                      EFFORT_TRIN2, max_tokens) for g in todo}
     batch = mode == "batch"
     est_client = client

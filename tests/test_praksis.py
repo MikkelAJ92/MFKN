@@ -582,6 +582,23 @@ class TestTrin2:
         assert r["linjer"][0]["stoettende"] == ["a1#rs1"]  # id kun på én liste
         assert run.behandl_svar_trin2(g, llm.Svar(False, "refusal"), model="m", prompt_version="v", batch_id=None)["status"] == "fejl"
 
+    def test_aliaser_oversaettes_tilbage(self):
+        g = run.byg_grupper({f"a{i}": _an_rec(f"a{i}") for i in range(3)}, 3)[0]
+        al = run.aliaser(g)
+        assert sorted(al.values()) == ["U1", "U2", "U3"]
+        m = prompts.bygg_bruger_trin2(g["navn"], g["udsagn"], "", al)
+        assert "[U1]" in m and "#rs1]" not in m
+        u1, u2 = (next(i for i, a in al.items() if a == x) for x in ("U1", "U2"))
+        svar = llm.Svar(True, tekst=json.dumps({"linjer": [self._linje(
+            gaeldende_praksis="Praksis [U1], jf. U2#rs1", ledende=["U1#rs1"], stoettende=["[U2]"])]}), stop_reason="end_turn", usage={})
+        r = run.behandl_svar_trin2(g, svar, model="m", prompt_version="v", batch_id="b")
+        assert r["status"] == "ok", r.get("fejl")
+        l = r["linjer"][0]
+        assert l["ledende"] == [u1] and l["stoettende"] == [u2] and l["gaeldende_praksis"] == f"Praksis [{u1}], jf. {u2}"
+        forkert = llm.Svar(True, tekst=json.dumps({"linjer": [self._linje(ledende=["U9"], stoettende=[])]}),
+                           stop_reason="end_turn", usage={})
+        assert run.behandl_svar_trin2(g, forkert, model="m", prompt_version="v", batch_id="b")["fejltype"] == "ugyldige_id"
+
     def test_hele_trin2_batch(self, miljoe):
         an = {f"a{i}": _an_rec(f"a{i}") for i in range(4)}
         def svar(cid):

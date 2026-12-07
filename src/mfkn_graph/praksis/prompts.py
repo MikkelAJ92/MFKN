@@ -198,15 +198,22 @@ def system_blokke(system: str) -> list[dict[str, Any]]:
     return [{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}]
 
 
-def bygg_bruger_trin2(gruppe_navn: str, udsagn: list[dict[str, Any]], lovskift: str = "") -> str:
+def kronologisk(udsagn: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    return sorted(udsagn, key=lambda u: (str(u.get("dato") or "9999"), u["id"]))
+
+
+def bygg_bruger_trin2(gruppe_navn: str, udsagn: list[dict[str, Any]], lovskift: str = "",
+                      alias: dict[str, str] | None = None) -> str:
     """Kompakt input til én gruppe/klynge, kronologisk. udsagn: {id, dato, udfald, spoergsmaal, praksisudsagn, vaegt,
-    citat_verificeret, afgoerende_fakta?, bestemmelser?}. lovskift: linjer 'ÅÅÅÅ-MM-DD: tekst' for emnets lovfamilie."""
+    citat_verificeret, afgoerende_fakta?, bestemmelser?}. lovskift: linjer 'ÅÅÅÅ-MM-DD: tekst' for emnets lovfamilie.
+    alias: korte id'er (U1, U2 …) i stedet for de lange afgørelses-id'er, som modellen ellers kan skrive forkert."""
+    alias = alias or {}
     lines = []
-    for u in sorted(udsagn, key=lambda u: (str(u.get("dato") or "9999"), u["id"])):
+    for u in kronologisk(udsagn):
         fakta = f"\n  fakta: {_liste(u.get('afgoerende_fakta'))}" if u.get("afgoerende_fakta") else ""
         best = f"\n  bestemmelser: {_liste(u.get('bestemmelser'))}" if u.get("bestemmelser") else ""
         lines.append(
-            f"[{u['id']}] {u.get('dato') or '?'} | udfald: {_liste(u.get('udfald'))} | vægt: {u.get('vaegt') or '?'} | "
+            f"[{alias.get(u['id'], u['id'])}] {u.get('dato') or '?'} | udfald: {_liste(u.get('udfald'))} | vægt: {u.get('vaegt') or '?'} | "
             f"citat_verificeret={'ja' if u.get('citat_verificeret') else 'nej'}\n"
             f"  spørgsmål: {u['spoergsmaal']}\n  udsagn: {u['praksisudsagn']}{fakta}{best}")
     skift = f"<lovskift>\n{lovskift}\n</lovskift>\n\n" if lovskift else ""
