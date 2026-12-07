@@ -19,9 +19,9 @@ from typing import Any, Callable
 from pydantic import ValidationError
 
 from .. import config
-from . import llm, prompts
+from . import llm, lovhistorik, prompts
 from .inputs import AnalyseInput, alle_afgoerelser, byg_inputs
-from .prompts import PROMPT_VERSION
+from .prompts import PROMPT_VERSION, PROMPT_VERSION_TRIN2
 from .schema import Afgoerelsesanalyse, Praksislinjer, output_format
 from .verify import berig_bestemmelser, parse_henvisninger, verificer_citat
 
@@ -350,31 +350,40 @@ def _gruppe_id(navn: str) -> str:
     return "pl-" + hashlib.sha1(navn.encode("utf-8")).hexdigest()[:20]
 
 
+def _gruppe_navn(typ: str, key: str) -> str:
+    fam = lovhistorik.familie(key) if typ == "familie" else None
+    return f"familie:{key} – {fam.navn}" if fam else f"{typ}:{key}"
+
+
 def byg_grupper(analyser: dict[str, dict[str, Any]], min_udsagn: int = 3, embed_fn=None,
                 max_gruppe: int = MAX_GRUPPE) -> list[dict[str, Any]]:
-    """Gruppér retsspørgsmål efter bestemmelse (uden bestemmelse: efter emne); klyngedel store grupper.
+    """Gruppér retsspørgsmål efter lovfamilie (lovhistorik: samme regulering på tværs af reformer), ellers efter
+    bestemmelse (dagældende lov), uden bestemmelse efter emne; klyngedel store grupper. Udsagn står kronologisk.
 
     -> [{id, navn, type, key, klynge, udsagn:[{id, dato, udfald, spoergsmaal, praksisudsagn, vaegt, citat_verificeret,
-    afgoerende_fakta}]}]"""
+    afgoerende_fakta, bestemmelser}]}]"""
     rader: dict[str, dict[str, Any]] = {}
     grp: dict[tuple[str, str], list[str]] = defaultdict(list)
     for afg_id, r in sorted(analyser.items()):
         meta = r.get("afgoerelse") or {}
         for n, (rs, v) in enumerate(zip(r["analyse"]["retsspoergsmaal"], r["verifikation"]), 1):
             rid = f"{afg_id}#rs{n}"
+            best = lovhistorik.tidsret_bestemmelser(v["bestemmelser"], meta.get("dato"))
             rader[rid] = {"id": rid, "dato": meta.get("dato"), "udfald": meta.get("udfald") or [],
                           "spoergsmaal": rs["spoergsmaal"], "praksisudsagn": rs["praksisudsagn"], "vaegt": rs["vaegt"],
-                          "citat_verificeret": bool(v["citat_verificeret"]), "afgoerende_fakta": rs["afgoerende_fakta"]}
-            keys = list(dict.fromkeys(b["key"] for b in v["bestemmelser"] if b.get("key")))
+                          "citat_verificeret": bool(v["citat_verificeret"]), "afgoerende_fakta": rs["afgoerende_fakta"],
+                          "bestemmelser": rs.get("bestemmelser") or []}
+            keys = list(dict.fromkeys(b["key"] for b in best if b.get("key")))
             if keys:
                 for k in keys:
-                    grp[("bestemmelse", k)].append(rid)
+                    fam = lovhistorik.familie_for(k)
+                    grp[("familie", fam.key) if fam else ("bestemmelse", k)].append(rid)
             else:
                 for e in meta.get("emner") or []:
                     grp[("emne", e)].append(rid)
     ud: list[dict[str, Any]] = []
     for (typ, key), rids in sorted(grp.items()):
-        rids = list(dict.fromkeys(rids))
+        rids = sorted(dict.fromkeys(rids), key=lambda i: (str(rader[i]["dato"] or "9999"), i))  # kronologisk
         if len(rids) < min_udsagn:
             continue
         if len(rids) > max_gruppe:
@@ -383,18 +392,38 @@ def byg_grupper(analyser: dict[str, dict[str, Any]], min_udsagn: int = 3, embed_
             vec = embed_fn([f"{rader[i]['spoergsmaal']} {rader[i]['praksisudsagn']}" for i in rids])
             kl = klyngedel(vec, max_gruppe)
             for j, idxs in enumerate(kl, 1):
-                navn = f"{typ}:{key} (klynge {j}/{len(kl)})"
+                navn = f"{_gruppe_navn(typ, key)} (klynge {j}/{len(kl)})"
                 ud.append({"id": _gruppe_id(navn), "navn": navn, "type": typ, "key": key, "klynge": j,
                            "udsagn": [rader[rids[i]] for i in idxs]})
         else:
-            navn = f"{typ}:{key}"
+            navn = _gruppe_navn(typ, key)
             ud.append({"id": _gruppe_id(navn), "navn": navn, "type": typ, "key": key, "klynge": None,
                        "udsagn": [rader[i] for i in rids]})
     return ud
 
 
+def _lovskift_tekst(g: dict[str, Any]) -> str:
+    """Lovskift i gruppens lovfamilie som tekst til trin 2's input (tom for grupper uden familie)."""
+    if g.get("type") != "familie":
+        return ""
+    return "\n".join(f"{s.dato}: {s.tekst}" for s in lovhistorik.lovskift(g.get("key")))
+
+
 def _input_hash(g: dict[str, Any]) -> str:
-    return hashlib.sha1("|".join(sorted(u["id"] for u in g["udsagn"])).encode()).hexdigest()[:16]
+    return hashlib.sha1(("|".join(sorted(u["id"] for u in g["udsagn"])) + "|" + _lovskift_tekst(g))
+                        .encode()).hexdigest()[:16]
+
+
+def tidsfelter(linje: dict[str, Any], g: dict[str, Any]) -> dict[str, Any]:
+    """Deterministiske tidsfelter for en praksislinje: periode, senest bekræftet (nyeste ledende/støttende udsagn) og
+    lovskift i familien efter den seneste bekræftelse (praksis kan være overhalet af lovændring)."""
+    dato = {u["id"]: str(u.get("dato") or "")[:10] or None for u in g["udsagn"]}
+    alle = sorted(d for i in (*linje["ledende"], *linje["stoettende"], *linje["afvigende"]) if (d := dato.get(i)))
+    bekr = sorted(d for i in (*linje["ledende"], *linje["stoettende"]) if (d := dato.get(i)))
+    senest = bekr[-1] if bekr else None
+    efter = lovhistorik.lovskift_efter(g.get("key"), senest) if g.get("type") == "familie" and senest else []
+    return {"periode_fra": alle[0] if alle else None, "periode_til": alle[-1] if alle else None,
+            "senest_bekraeftet": senest, "lovskift_efter": [f"{x.dato}: {x.tekst}" for x in efter]}
 
 
 def gruppe_fil(gid: str):
@@ -449,6 +478,7 @@ def behandl_svar_trin2(g: dict[str, Any], svar: llm.Svar, *, model: str, prompt_
             d[k] = [i for i in dict.fromkeys(d[k]) if i not in brugt]
             brugt.update(d[k])
         d["id"] = f"{g['id']}-{n}"
+        d.update(tidsfelter(d, g))
         linjer.append(d)
     rec.update(status="ok", linjer=linjer)
     return rec
@@ -482,7 +512,7 @@ def praksislinjer(min_udsagn: int = 3, model: str | None = None, mode: str = "ba
         return {"grupper": len(grupper), "koert": 0, "fejl": {}}
     sys_ = prompts.system_blokke(prompts.SYSTEM_TRIN2)
     fmt = output_format(Praksislinjer)
-    reqs = {g["id"]: llm.byg_request(model, sys_, prompts.bygg_bruger_trin2(g["navn"], g["udsagn"]), fmt,
+    reqs = {g["id"]: llm.byg_request(model, sys_, prompts.bygg_bruger_trin2(g["navn"], g["udsagn"], _lovskift_tekst(g)), fmt,
                                      EFFORT_TRIN2, max_tokens) for g in todo}
     batch = mode == "batch"
     est_client = client
@@ -504,18 +534,18 @@ def praksislinjer(min_udsagn: int = 3, model: str | None = None, mode: str = "ba
                 svar = llm.laes_besked(llm.kald_direkte(client, p))
             except anthropic.APIError as e:
                 svar = llm.Svar(False, "api_fejl", f"{type(e).__name__}: {str(e)[:300]}")
-            recs.append(_gem_trin2(by_id[gid], svar, model, PROMPT_VERSION, None))
+            recs.append(_gem_trin2(by_id[gid], svar, model, PROMPT_VERSION_TRIN2, None))
             out(f"  [{n}/{len(reqs)}] {by_id[gid]['navn']}: {recs[-1]['status']}")
         return _afslut_trin2(recs, [], out)
-    bids = llm.opret_batches(client, reqs, trin="praksislinjer", model=model, prompt_version=PROMPT_VERSION)
+    bids = llm.opret_batches(client, reqs, trin="praksislinjer", model=model, prompt_version=PROMPT_VERSION_TRIN2)
     out(f"Batches oprettet: {', '.join(bids)} (genoptag med --resume <id>)")
     for b in bids:
         llm.vent_paa_batch(client, b, sleep=sleep, maks_ventetid=maks_ventetid, out=out)
-    return _saml_trin2(client, bids, {g["id"]: g for g in todo}, model, PROMPT_VERSION, out)
+    return _saml_trin2(client, bids, {g["id"]: g for g in todo}, model, PROMPT_VERSION_TRIN2, out)
 
 
 def _gyldig_gruppe(rec, g, model) -> bool:
-    return er_gyldig(rec, model) and rec.get("input_hash") == _input_hash(g)
+    return er_gyldig(rec, model, PROMPT_VERSION_TRIN2) and rec.get("input_hash") == _input_hash(g)
 
 
 def _gem_trin2(g, svar, model, version, batch_id) -> dict[str, Any]:

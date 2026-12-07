@@ -1,8 +1,9 @@
 """Prompts til trin 1 (afgørelsesanalyse) og trin 2 (praksislinjer).
 
 System-prompten er statisk (ingen datoer, id'er eller andet der varierer mellem kald), så den kan prompt-caches.
-Bump PROMPT_VERSION ved enhver ændring af prompts eller skema: inkrementel kørsel springer kun over afgørelser
-med samme version.
+Bump PROMPT_VERSION (trin 1) eller PROMPT_VERSION_TRIN2 ved enhver ændring af det pågældende trins prompt eller
+skema: inkrementel kørsel springer kun over resultater med samme version. De er adskilt, så en ændring i trin 2 ikke
+gør de (betalte) trin 1-analyser forældede.
 """
 from __future__ import annotations
 
@@ -11,6 +12,7 @@ from typing import Any
 from .inputs import AnalyseInput
 
 PROMPT_VERSION = "praksis-v1"
+PROMPT_VERSION_TRIN2 = "praksislinjer-v2"  # v2: kronologi, lovfamilier, lovskift, aktualitet
 
 SYSTEM_TRIN1 = """\
 Du er en erfaren miljøjurist, der læser afgørelser fra Miljø- og Fødevareklagenævnet (og dets forgængere) og skriver \
@@ -89,10 +91,17 @@ For hver linje:
 bagvedliggende udsagn med deres id i firkantet parentes, fx [abc#rs1], efter de påstande de understøtter. Beskriv \
 også, hvad der afgør udfaldet (afgørende fakta), og hvor praksis er sparsom eller afhænger af konkrete forhold.
 - udvikling: ændringer over tid med årstal og id'er, hvis udsagnene viser nogen; ellers null. Konstruér ikke en \
-udvikling ud fra tilfældige forskelle mellem sager.
+udvikling ud fra tilfældige forskelle mellem sager. Udsagnene står i kronologisk rækkefølge, og hvert udsagn viser de \
+bestemmelser, afgørelsen anvendte. Er der angivet lovskift for emnet, så skeln mellem ændringer, der følger af et \
+lovskift (ny lov, nye paragrafnumre, nyt nævn), og egentlige ændringer i nævnets praksis; et nyt paragrafnummer for \
+den samme regel er ikke i sig selv en praksisændring.
 - styrke: fast_praksis (mindst fem konsistente afgørelser, ikke blot gentagelser af samme afgørelse), begyndende \
 (få konsistente afgørelser), enkeltstaaende (én afgørelse eller kun én central), uklar_modstridende (udsagnene peger \
 i forskellig retning uden at forskellen kan forklares ud fra fakta eller tid).
+- aktualitet: gaeldende (praksis er bekræftet efter det seneste relevante lovskift, eller intet lovskift har \
+betydning), usikker (praksis bygger kun på afgørelser fra før et lovskift, der kan have ændret retsgrundlaget, eller \
+den nyeste afgørelse er gammel), forladt (nyere afgørelser har fraveget eller ændret praksis). aktualitet_begrundelse: \
+én sætning med årstal; null ved gaeldende uden forbehold.
 - ledende: id'er på de udsagn, der bedst belyser linjen — typisk central vægt, grundigst begrundede, eller nyeste \
 bekræftelse eller ændring. Støttende: øvrige udsagn i samme retning. Afvigende: udsagn der peger i anden retning.
 
@@ -145,15 +154,17 @@ def system_blokke(system: str) -> list[dict[str, Any]]:
     return [{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}]
 
 
-def bygg_bruger_trin2(gruppe_navn: str, udsagn: list[dict[str, Any]]) -> str:
-    """Kompakt input til én gruppe/klynge. udsagn: {id, dato, udfald, spoergsmaal, praksisudsagn, vaegt,
-    citat_verificeret, afgoerende_fakta?}."""
+def bygg_bruger_trin2(gruppe_navn: str, udsagn: list[dict[str, Any]], lovskift: str = "") -> str:
+    """Kompakt input til én gruppe/klynge, kronologisk. udsagn: {id, dato, udfald, spoergsmaal, praksisudsagn, vaegt,
+    citat_verificeret, afgoerende_fakta?, bestemmelser?}. lovskift: linjer 'ÅÅÅÅ-MM-DD: tekst' for emnets lovfamilie."""
     lines = []
-    for u in udsagn:
+    for u in sorted(udsagn, key=lambda u: (str(u.get("dato") or "9999"), u["id"])):
         fakta = f"\n  fakta: {_liste(u.get('afgoerende_fakta'))}" if u.get("afgoerende_fakta") else ""
+        best = f"\n  bestemmelser: {_liste(u.get('bestemmelser'))}" if u.get("bestemmelser") else ""
         lines.append(
             f"[{u['id']}] {u.get('dato') or '?'} | udfald: {_liste(u.get('udfald'))} | vægt: {u.get('vaegt') or '?'} | "
             f"citat_verificeret={'ja' if u.get('citat_verificeret') else 'nej'}\n"
-            f"  spørgsmål: {u['spoergsmaal']}\n  udsagn: {u['praksisudsagn']}{fakta}")
-    return (f"<emne>{gruppe_navn}</emne>\n\n<praksisudsagn antal=\"{len(udsagn)}\">\n" + "\n".join(lines)
-            + "\n</praksisudsagn>\n\nSkriv praksislinjerne for dette emne.")
+            f"  spørgsmål: {u['spoergsmaal']}\n  udsagn: {u['praksisudsagn']}{fakta}{best}")
+    skift = f"<lovskift>\n{lovskift}\n</lovskift>\n\n" if lovskift else ""
+    return (f"<emne>{gruppe_navn}</emne>\n\n{skift}<praksisudsagn antal=\"{len(udsagn)}\" orden=\"kronologisk\">\n"
+            + "\n".join(lines) + "\n</praksisudsagn>\n\nSkriv praksislinjerne for dette emne.")

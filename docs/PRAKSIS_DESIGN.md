@@ -77,6 +77,27 @@ vurdering er ca. 50.000 tokens.
 Id'er der ikke findes i input afvises i kode. Praksislinjer er **synteser** og markeres sådan i
 værktøjerne: man skal altid kunne gå fra linje → retsspørgsmål → citat → afgørelse.
 
+### 2a. Tid og lovskift (trin 2, `praksislinjer-v2`)
+
+Korpusset spænder fra 1994 til i dag, og flere love er afløst undervejs. Derfor
+([`praksis/lovhistorik.py`](../src/mfkn_graph/praksis/lovhistorik.py)):
+
+- **Dagældende lov.** En bestemmelse normaliseret til en nuværende lov, men brugt i en afgørelse fra før lovens
+  ikrafttræden, får en key for den dagældende lov. Eksempel: "miljøvurderingsloven § 3" i 2014 er lov om
+  miljøvurdering af planer og programmer (2004), ikke § 3 i loven fra 2016. Den nye key kobles ikke forkert i grafen.
+- **Lovfamilier.** Bestemmelser, der regulerer det samme på tværs af reformer (VVM-bekendtgørelsen, planlovens
+  § 11 g, miljøvurderingsloven, VVM/SMV-direktivet; NMKN-/MFKN-loven; husdyrbrugloven), grupperes efter familie og
+  klyngedeles semantisk i stedet for efter paragrafnummer. Så kan én praksislinje følge et retsspørgsmål over 30 år.
+- **Kronologi og lovskift i input.** Udsagnene sendes kronologisk med de anvendte bestemmelser, og familiens lovskift
+  sendes med. Modellen skal skelne mellem ændringer, der skyldes lovskift, og egentlige praksisændringer.
+- **Aktualitet.** Modellen sætter `aktualitet` (`gaeldende`/`usikker`/`forladt`) med begrundelse. Koden beregner
+  `senest_bekraeftet` (nyeste ledende/støttende udsagn) og `lovskift_efter` (familiens lovskift efter den dato).
+  MCP-værktøjerne viser felterne og advarer om praksis, der kun er bekræftet før et lovskift.
+
+Tabellen over familier og lovskift er et **udkast** (`verificeret: False`) og skal gennemgås af en fagperson. Ændringer
+i tabellen ændrer gruppernes input-hash, så de berørte grupper køres igen ved næste `mfkn-graph praksislinjer`.
+Trin 2 har sin egen promptversion, så ændringer her ikke gør de betalte trin 1-analyser forældede.
+
 ## 3. Grafmodel (tilføjelser)
 
 ```
@@ -89,7 +110,8 @@ værktøjerne: man skal altid kunne gå fra linje → retsspørgsmål → citat 
 (:Afgoerelse) + properties: analyse_resume, projekttype, klagertyper[], praksisaendring,
                             praksisaendring_begrundelse, analyse_model, analyse_version
 
-(:Praksislinje {id, titel, gaeldende_praksis, udvikling, styrke, antal_afgoerelser,
+(:Praksislinje {id, titel, gaeldende_praksis, udvikling, styrke, aktualitet, aktualitet_begrundelse,
+                senest_bekraeftet, lovskift_efter[], lovfamilie, antal_afgoerelser,
                 periode_fra, periode_til, model, opdateret, embedding})
    -[:BASERET_PAA {rolle: 'ledende'|'stoettende'|'afvigende'}]->(:Retsspoergsmaal)
    -[:VEDROERER]->(:Bestemmelse | :Emne)

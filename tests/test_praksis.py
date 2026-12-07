@@ -72,11 +72,11 @@ class TestSkema:
 
     def test_praksislinjer(self):
         schema.Praksislinjer.model_validate({"linjer": [{"titel": "t", "gaeldende_praksis": "g [a#rs1]", "udvikling": None,
-                                                         "styrke": "begyndende", "ledende": ["a#rs1"], "stoettende": [],
+                                                         "styrke": "begyndende", "aktualitet": "gaeldende", "aktualitet_begrundelse": None, "ledende": ["a#rs1"], "stoettende": [],
                                                          "afvigende": []}]})
         with pytest.raises(Exception):
             schema.Praksislinjer.model_validate({"linjer": [{"titel": "t", "gaeldende_praksis": "g", "udvikling": None,
-                                                             "styrke": "stærk", "ledende": [], "stoettende": [], "afvigende": []}]})
+                                                             "styrke": "stærk", "aktualitet": "gaeldende", "aktualitet_begrundelse": None, "ledende": [], "stoettende": [], "afvigende": []}]})
 
 
 # --------------------------------------------------------------------------- prompts + input
@@ -134,7 +134,7 @@ class TestPromptsOgInput:
         u = [{"id": "a#rs1", "dato": "2020-01-01", "udfald": ["Stadfæstelse"], "spoergsmaal": "Q?", "praksisudsagn": "U",
               "vaegt": "central", "citat_verificeret": False, "afgoerende_fakta": ["f"]}]
         m = prompts.bygg_bruger_trin2("bestemmelse:x § 1", u)
-        assert "[a#rs1]" in m and "citat_verificeret=nej" in m and "<praksisudsagn antal=\"1\">" in m
+        assert "[a#rs1]" in m and "citat_verificeret=nej" in m and "<praksisudsagn antal=\"1\" orden=\"kronologisk\">" in m
 
     @GRAF
     def test_input_fra_graf_readonly(self):
@@ -546,7 +546,7 @@ class TestTrin2:
 
     def _linje(self, **kw):
         d = {"titel": "T", "gaeldende_praksis": "Praksis [a0#rs1]", "udvikling": None, "styrke": "begyndende",
-             "ledende": ["a0#rs1"], "stoettende": ["a1#rs1"], "afvigende": []}
+             "aktualitet": "gaeldende", "aktualitet_begrundelse": None, "ledende": ["a0#rs1"], "stoettende": ["a1#rs1"], "afvigende": []}
         d.update(kw)
         return d
 
@@ -661,7 +661,7 @@ class TestLoad:
         for r in (a1, a2, a3):
             r["analyse"]["praksisaendring"] = {"aendres": r["id"] == "test-afg-2", "begrundelse": "fraviger"}
         linje = {"id": "test-pl-1-1", "titel": "Testlinje", "gaeldende_praksis": "Praksis om støj [test-afg-1#rs1]", "udvikling": None,
-                 "styrke": "begyndende", "ledende": ["test-afg-1#rs1"], "stoettende": ["test-afg-2#rs1"], "afvigende": []}
+                 "styrke": "begyndende", "aktualitet": "gaeldende", "aktualitet_begrundelse": None, "ledende": ["test-afg-1#rs1"], "stoettende": ["test-afg-2#rs1"], "afvigende": []}
         grp = {"id": "test-pl-1", "status": "ok", "model": "m", "prompt_version": "v", "gruppe": {"navn": "bestemmelse:miljøbeskyttelsesloven § 33",
                "type": "bestemmelse", "key": "miljøbeskyttelsesloven § 33", "klynge": None}, "linjer": [linje]}
         an = {"test-afg-1": a1, "test-afg-2": a2, "test-findes-ikke": a3}
@@ -693,7 +693,7 @@ class TestLoad:
         from mfkn_graph.tools import queries as q
         a1 = _an_rec("test-afg-1", n_rs=1)
         linje = {"id": "test-pl-2-1", "titel": "Naboers klageberettigelse ved støj", "gaeldende_praksis": "Naboer er klageberettigede ved væsentlig støj [test-afg-1#rs1]",
-                 "udvikling": None, "styrke": "enkeltstaaende", "ledende": ["test-afg-1#rs1"], "stoettende": [], "afvigende": []}
+                 "udvikling": None, "styrke": "enkeltstaaende", "aktualitet": "gaeldende", "aktualitet_begrundelse": None, "ledende": ["test-afg-1#rs1"], "stoettende": [], "afvigende": []}
         grp = {"id": "test-pl-2", "status": "ok", "model": "m", "prompt_version": "v", "gruppe": {"navn": "x", "type": "bestemmelse",
                "key": "miljøbeskyttelsesloven § 33", "klynge": None}, "linjer": [linje]}
         load.load_praksis(analyser={"test-afg-1": a1}, linjer=[grp])
@@ -709,3 +709,63 @@ class TestLoad:
         assert an["resume"] and an["retsspoergsmaal"][0]["citat"] and an["retsspoergsmaal"][0]["bestemmelser"]
         assert "citat" not in q._analyse_for("test-afg-1", slim=True)["retsspoergsmaal"][0]
         assert q._analyse_for("test-afg-2", slim=False) is None
+
+
+# ---------------------------------------------------------------------------- tid og lovhistorik
+
+class TestLovhistorik:
+    def test_dagaeldende_miljoevurderingsloven(self):
+        from mfkn_graph.praksis import lovhistorik as L
+        assert L.dagaeldende("miljøvurderingsloven § 3", "2014-07-14") == "smv-loven-2004 § 3"
+        assert L.dagaeldende("miljøvurderingsloven § 3", "2017-05-16") == "miljøvurderingsloven § 3"
+        assert L.dagaeldende("miljøvurderingsloven § 3", None) == "miljøvurderingsloven § 3"
+        assert L.dagaeldende("miljøbeskyttelsesloven § 33", "1999-01-01") == "miljøbeskyttelsesloven § 33"
+
+    def test_tidsret_bestemmelser_markerer_og_afkobler(self):
+        from mfkn_graph.praksis import lovhistorik as L
+        ud = L.tidsret_bestemmelser([{"key": "miljøvurderingsloven § 4", "i_graf": True}], "2010-01-01")
+        assert ud == [{"key": "smv-loven-2004 § 4", "i_graf": False, "dagaeldende": True}]
+
+    def test_familier(self):
+        from mfkn_graph.praksis import lovhistorik as L
+        for k in ("vvm-bekendtgørelsen § 3", "miljøvurderingsloven § 21", "smv-loven-2004 § 3", "planloven § 11 g",
+                  "vvm-direktivet art. 4"):
+            assert L.familie_for(k).key == "miljoevurdering", k
+        assert L.familie_for("planloven § 11") is None
+        assert L.familie_for("nmkn-loven § 7").key == L.familie_for("mfkn-loven § 11").key == "klagenaevn"
+        assert L.familie_for("miljøbeskyttelsesloven § 33") is None
+
+    def test_lovskift_efter(self):
+        from mfkn_graph.praksis import lovhistorik as L
+        assert [s.dato for s in L.lovskift_efter("miljoevurdering", "2010-03-01")] == ["2017-05-16"]
+        assert L.lovskift_efter("miljoevurdering", "2020-01-01") == []
+        assert L.lovskift_efter(None, "2020-01-01") == []
+
+
+class TestTidTrin2:
+    @staticmethod
+    def _an(afg, dato, key):
+        return {afg: {"afgoerelse": {"dato": dato, "udfald": [], "emner": []}, "analyse": {"retsspoergsmaal": [
+            {"spoergsmaal": "Q", "praksisudsagn": "U", "vaegt": "central", "afgoerende_fakta": [],
+             "bestemmelser": [key]}]}, "verifikation": [{"citat_verificeret": True, "bestemmelser": [{"key": key}]}]}}
+
+    def test_familiegruppe_kronologisk_paa_tvaers_af_reform(self):
+        an = {**self._an("c", "2021-01-01", "miljøvurderingsloven § 21"), **self._an("a", "2005-01-01", "vvm-bekendtgørelsen § 3"),
+              **self._an("b", "2012-01-01", "miljøvurderingsloven § 3")}
+        g = run.byg_grupper(an, min_udsagn=1)
+        assert len(g) == 1 and g[0]["type"] == "familie" and g[0]["key"] == "miljoevurdering"
+        assert [u["id"] for u in g[0]["udsagn"]] == ["a#rs1", "b#rs1", "c#rs1"]
+        assert "2017-05-16" in run._lovskift_tekst(g[0])
+        assert "<lovskift>" in prompts.bygg_bruger_trin2(g[0]["navn"], g[0]["udsagn"], run._lovskift_tekst(g[0]))
+
+    def test_tidsfelter(self):
+        an = {**self._an("a", "2005-01-01", "vvm-bekendtgørelsen § 3"), **self._an("b", "2012-06-01", "miljøvurderingsloven § 3"),
+              **self._an("c", "2021-01-01", "miljøvurderingsloven § 21")}
+        g = run.byg_grupper(an, min_udsagn=1)[0]
+        t = run.tidsfelter({"ledende": ["a#rs1"], "stoettende": ["b#rs1"], "afvigende": ["c#rs1"]}, g)
+        assert t["periode_fra"] == "2005-01-01" and t["periode_til"] == "2021-01-01"
+        assert t["senest_bekraeftet"] == "2012-06-01"
+        assert len(t["lovskift_efter"]) == 1 and t["lovskift_efter"][0].startswith("2017-05-16")
+
+    def test_trin2_har_egen_version(self):
+        assert prompts.PROMPT_VERSION_TRIN2 != prompts.PROMPT_VERSION

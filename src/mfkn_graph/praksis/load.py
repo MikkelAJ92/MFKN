@@ -11,6 +11,7 @@ import time
 from typing import Any, Callable
 
 from .. import config
+from . import lovhistorik
 
 log = logging.getLogger(__name__)
 
@@ -81,6 +82,9 @@ SET p.titel = row.titel, p.gaeldende_praksis = row.gaeldende_praksis, p.udviklin
     p.styrke = row.styrke, p.antal_afgoerelser = row.antal_afgoerelser,
     p.periode_fra = CASE WHEN row.fra IS NULL THEN null ELSE date(row.fra) END,
     p.periode_til = CASE WHEN row.til IS NULL THEN null ELSE date(row.til) END,
+    p.senest_bekraeftet = CASE WHEN row.senest_bekraeftet IS NULL THEN null ELSE date(row.senest_bekraeftet) END,
+    p.aktualitet = row.aktualitet, p.aktualitet_begrundelse = row.aktualitet_begrundelse,
+    p.lovskift_efter = row.lovskift_efter, p.lovfamilie = row.lovfamilie,
     p.model = row.model, p.prompt_version = row.version, p.gruppe_id = row.gruppe_id, p.gruppe_navn = row.gruppe_navn,
     p.opdateret = datetime()
 WITH p, row
@@ -93,6 +97,10 @@ MERGE (p)-[x:BASERET_PAA]->(r) SET x.rolle = row.rolle RETURN count(*) AS n"""
 _PL_VEDR_B = """
 UNWIND $rows AS row
 MATCH (p:Praksislinje {id: row.id}), (b:Bestemmelse {key: row.key}) MERGE (p)-[:VEDROERER]->(b) RETURN count(*) AS n"""
+_PL_VEDR_FAM = """
+UNWIND $rows AS row
+MATCH (p:Praksislinje {id: row.id})-[:BASERET_PAA]->(:Retsspoergsmaal)-[:VEDROERER]->(b:Bestemmelse)
+WITH DISTINCT p, b MERGE (p)-[:VEDROERER]->(b) RETURN count(*) AS n"""
 _PL_VEDR_E = """
 UNWIND $rows AS row
 MATCH (p:Praksislinje {id: row.id}), (e:Emne {navn: row.navn}) MERGE (p)-[:VEDROERER]->(e) RETURN count(*) AS n"""
@@ -129,7 +137,8 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
     rs_rader: list[dict[str, Any]] = []
     for afg_id, r in sorted(analyser.items()):
         for n, (rs, v) in enumerate(zip(r["analyse"]["retsspoergsmaal"], r["verifikation"]), 1):
-            keys = [b["key"] for b in v["bestemmelser"] if b.get("key")]
+            dato = (r.get("afgoerelse") or {}).get("dato")
+            keys = [b["key"] for b in lovhistorik.tidsret_bestemmelser(v["bestemmelser"], dato) if b.get("key")]
             rs_rader.append({
                 "afg": afg_id, "id": f"{afg_id}#rs{n}", "spoergsmaal": rs["spoergsmaal"], "svar": rs["svar"],
                 "type": rs["type"], "praksisudsagn": rs["praksisudsagn"], "afgoerende_fakta": rs["afgoerende_fakta"],
@@ -146,7 +155,11 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
             pl_rader.append({
                 "id": l["id"], "titel": l["titel"], "gaeldende_praksis": l["gaeldende_praksis"], "udvikling": l["udvikling"],
                 "styrke": l["styrke"], "antal_afgoerelser": len({i.split("#")[0] for i in ids}),
-                "fra": datoer[0] if datoer else None, "til": datoer[-1] if datoer else None, "model": g["model"],
+                "fra": l.get("periode_fra") or (datoer[0] if datoer else None),
+                "til": l.get("periode_til") or (datoer[-1] if datoer else None),
+                "senest_bekraeftet": l.get("senest_bekraeftet"), "aktualitet": l.get("aktualitet"),
+                "aktualitet_begrundelse": l.get("aktualitet_begrundelse"), "lovskift_efter": l.get("lovskift_efter") or [],
+                "lovfamilie": g["gruppe"]["key"] if g["gruppe"]["type"] == "familie" else None, "model": g["model"],
                 "version": g["prompt_version"], "gruppe_id": g["id"], "gruppe_navn": g["gruppe"]["navn"],
                 "gruppe": g["gruppe"], "roller": [(i, rolle) for rolle in ("ledende", "stoettende", "afvigende")
                                                    for i in l[rolle]]})
@@ -212,6 +225,8 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
                 gr = g["gruppe"]
                 if gr["type"] == "bestemmelse":
                     n["v"] = t.run(_PL_VEDR_B, rows=[{"id": x["id"], "key": gr["key"]} for x in mine]).single()["n"]
+                elif gr["type"] == "familie":  # alle bestemmelser (på tværs af lovudgaver), som linjens udsagn angår
+                    n["v"] = t.run(_PL_VEDR_FAM, rows=[{"id": x["id"]} for x in mine]).single()["n"]
                 else:
                     n["v"] = t.run(_PL_VEDR_E, rows=[{"id": x["id"], "navn": gr["key"]} for x in mine]).single()["n"]
                 return n

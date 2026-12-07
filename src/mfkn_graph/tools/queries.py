@@ -1488,7 +1488,8 @@ def citerede_domme(dom: str | None = None, limit: int = DEFAULT_LIMIT) -> dict[s
 
 PRAKSIS_NOTE = ("Praksislinjer og praksisudsagn er maskinlavede synteser (LLM) over de enkelte afgørelser. Citér altid "
                 "de underliggende afgørelser (jnr, dato, url) og citater, og læs afgørelsen (hent_afgoerelse med "
-                "afsnit='naevnets_vurdering') før juridisk brug.")
+                "afsnit='naevnets_vurdering') før juridisk brug. Tjek 'aktualitet' og 'lovskift_efter': praksis, der "
+                "kun er bekræftet før et lovskift, kan være overhalet af ny lovgivning.")
 _INGEN_PRAKSIS = ("Der er endnu ikke indlæst praksistolkning i grafen (ingen {hvad}). Den bygges med "
                   "'mfkn-graph analyse', 'mfkn-graph praksislinjer' og 'mfkn-graph load-praksis' (se docs/PRAKSIS_KOERSEL.md). "
                   "Brug i mellemtiden soeg_afgoerelser, lignende_sager eller praksis_for_bestemmelse.")
@@ -1508,6 +1509,8 @@ _PL_RETURN = """
   p.id AS id, p.titel AS titel, p.styrke AS styrke, p.antal_afgoerelser AS antal_afgoerelser,
   p.periode_fra AS periode_fra, p.periode_til AS periode_til, p.gaeldende_praksis AS gaeldende_praksis,
   p.udvikling AS udvikling, p.model AS model,
+  p.aktualitet AS aktualitet, p.aktualitet_begrundelse AS aktualitet_begrundelse,
+  p.senest_bekraeftet AS senest_bekraeftet, p.lovskift_efter AS lovskift_efter, p.lovfamilie AS lovfamilie,
   [(p)-[:VEDROERER]->(x) | coalesce(x.label, x.navn)] AS vedroerer,
   [(p)-[b:BASERET_PAA {rolle: 'ledende'}]->(r:Retsspoergsmaal)-[:I_AFGOERELSE]->(a:Afgoerelse) |
      {rs: r.id, jnr: a.jnr, dato: a.dato, url: a.url, praksisudsagn: r.praksisudsagn,

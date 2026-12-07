@@ -14,6 +14,7 @@ KlagerType = Literal["nabo", "forening", "virksomhed", "ansoeger", "myndighed", 
 SpoergsmaalType = Literal["materiel_fortolkning", "skoen", "proces", "formalitet", "bevis_oplysning", "eu_ret"]
 Vaegt = Literal["central", "supplerende"]
 Styrke = Literal["fast_praksis", "begyndende", "enkeltstaaende", "uklar_modstridende"]
+Aktualitet = Literal["gaeldende", "usikker", "forladt"]
 
 
 class _Base(BaseModel):
@@ -50,6 +51,8 @@ class Praksislinje(_Base):
     gaeldende_praksis: str
     udvikling: str | None
     styrke: Styrke
+    aktualitet: Aktualitet
+    aktualitet_begrundelse: str | None
     ledende: list[str]
     stoettende: list[str]
     afvigende: list[str]
