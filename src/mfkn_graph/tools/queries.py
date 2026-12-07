@@ -17,7 +17,7 @@ from typing import Any, Callable
 from ..extract.laws import normalize_retsakt
 from ..models import bestemmelse_key
 from . import db
-from .format import AFG_KORT_RETURN, afg_kort, afkort, snippet
+from .format import AFG_KORT_RETURN, _iso, afg_kort, afkort, snippet
 
 # Praksistolkning er valgfri; før den er indlæst giver forespørgsler om ikke-eksisterende labels/properties blot støj
 logging.getLogger("neo4j.notifications").setLevel(logging.ERROR)
@@ -771,7 +771,8 @@ def hent_afgoerelse(id: str | None = None, jnr: str | None = None, med_tekst: bo
           a.udsteder AS udsteder, a.resume AS resume, a.er_naevnsafgoerelse AS er_naevnsafgoerelse,
           a.indbragt_for_domstol AS indbragt_for_domstol, a.er_principafgoerelse AS er_principafgoerelse,
           a.klagegebyr_tilbagebetales AS klagegebyr_tilbagebetales, a.afgjort_af AS afgjort_af,
-          size(a.tekst) AS tekst_tegn,
+          size(a.tekst) AS tekst_tegn, a.principiel_niveau AS principiel_niveau,
+          a.principiel_begrundelse AS principiel_begrundelse,
           [(a)-[r:HAR_HJEMMEL]->(b:Bestemmelse) | {{bestemmelse: b.label, stk: r.stk, nr: r.nr}}] AS hjemmel,
           [(a)-[r:HENVISER_TIL]->(b:Bestemmelse) | {{b: b.label, antal: r.antal}}] AS henviser_til,
           [(a)-[:HENVISER_TIL_RETSAKT]->(x:Retsakt) | x.navn] AS retsakter,
@@ -787,6 +788,8 @@ def hent_afgoerelse(id: str | None = None, jnr: str | None = None, med_tekst: bo
               "klagegebyr_tilbagebetales"):
         if base.get(k) is not None:
             out[k] = base[k]
+    if base.get("principiel_niveau"):
+        out["principiel"] = {"niveau": base["principiel_niveau"], "begrundelse": base["principiel_begrundelse"]}
     if base.get("resume"):
         out["resume"] = afkort(base["resume"], 600)
     slim = bool(afsnit or med_tekst)  # når tekst er bedt om: hold metadata kort, så svaret ikke bliver for stort
@@ -1763,4 +1766,91 @@ def soeg_retsspoergsmaal(tekst: str | None = None, bestemmelse: str | None = Non
     if beskr:
         out["filtre"] = beskr
     out["bemaerkning"] = PRAKSIS_NOTE
+    return out
+
+
+# ---------------------------------------------------------------------------
+# Principielle afgørelser (fra henvisninger mellem sager; se praksis/principiel.py)
+# ---------------------------------------------------------------------------
+
+PRINCIPIEL_NIVEAUER = ["principiel", "sandsynlig", "mulig"]
+PRINCIPIEL_NOTE = ("Principiel-niveauet er beregnet ud fra, hvor mange senere afgørelser der henviser til sagen og i "
+                   "hvilken sammenhæng (nævnets egen begrundelse vægter mest; henvisninger i samme sagsforløb tæller "
+                   "ikke), suppleret med om sagen er afgjort af nævnet frem for formanden alene. Det er ikke en "
+                   "officiel markering fra nævnet: læs afgørelsen og de citerende afgørelser før juridisk brug.")
+
+_PRINCIPIELLE = f"""
+MATCH (a:Afgoerelse) WHERE a.principiel_niveau IN $niveauer AND {FILTER}
+  AND ($keys IS NULL OR EXISTS {{ (a)-[:HAR_HJEMMEL|HENVISER_TIL]->(b:Bestemmelse) WHERE b.key IN $keys }}
+       OR EXISTS {{ (a)<-[:I_AFGOERELSE]-(:Retsspoergsmaal)-[:VEDROERER]->(b:Bestemmelse) WHERE b.key IN $keys }})
+WITH a ORDER BY a.principiel_score DESC, a.dato DESC
+WITH collect(a) AS alle
+WITH size(alle) AS total, alle[0..$limit] AS top
+UNWIND top AS a
+RETURN total, {AFG_KORT_RETURN}, a.principiel_niveau AS niveau, a.principiel_score AS score,
+  a.principiel_begrundelse AS begrundelse, a.citeret_af AS citeret_af, a.citeret_af_praksis AS citeret_af_praksis,
+  [(a)<-[:I_AFGOERELSE]-(r:Retsspoergsmaal) WHERE r.vaegt = 'central' | {{spoergsmaal: r.spoergsmaal,
+     praksisudsagn: r.praksisudsagn}}][0..2] AS centrale,
+  [(c:Afgoerelse)-[k:CITERER_AFGOERELSE]->(a) WHERE k.kategori = 'praksis' | {{jnr: c.jnr, dato: c.dato,
+     uddrag: k.uddrag}}] AS citeret_i
+ORDER BY score DESC, a.dato DESC
+"""
+_EKSTERNE = """
+MATCH (r:ReferenceAfgoerelse) WHERE r.citeret_vaegtet >= 1
+WITH r ORDER BY r.citeret_vaegtet DESC LIMIT $limit
+RETURN [(c:Afgoerelse)-[k:CITERER_AFGOERELSE]->(r) WHERE k.kategori <> 'sagshistorik' | c.id] AS citerende, r.key AS key, r.jnr AS jnr, r.dato AS dato, r.udsteder AS udsteder, r.raw AS raw, r.citeret_af AS citeret_af,
+  r.citeret_af_praksis AS citeret_af_praksis, r.citeret_fra_aar AS fra, r.citeret_til_aar AS til,
+  [(c:Afgoerelse)-[k:CITERER_AFGOERELSE]->(r) WHERE k.kategori = 'praksis' | {jnr: c.jnr, dato: c.dato, uddrag: k.uddrag}][0..2]
+    AS citeret_i
+"""
+
+
+@_safe
+def principielle_afgoerelser(lovomraade: str | None = None, emne: str | None = None, bestemmelse: str | None = None,
+                             niveau: str = "sandsynlig", fra_dato: str | None = None, til_dato: str | None = None,
+                             limit: int = DEFAULT_LIMIT, eksterne: bool = False) -> dict[str, Any]:
+    """Principielle afgørelser rangeret efter henvisninger fra senere afgørelser (+ nævnsbehandling)."""
+    limit = _limit(limit)
+    if eksterne:
+        rows, grupper = db.read(_EKSTERNE, limit=limit * 4), {}
+        for r in rows:  # én afgørelse med flere journalnumre henvises der til samlet: vis den én gang
+            g = grupper.setdefault(frozenset(r["citerende"]), dict(r, jnrs=[]))
+            g["jnrs"].append(r["jnr"] or r["raw"])
+        rows = list(grupper.values())[:limit]
+        res = [{k: v for k, v in {
+            "henvisning": ", ".join(r["jnrs"]), "udsteder": r["udsteder"], "dato": _iso(r["dato"]) if r["dato"] else None,
+            "citeret_af": r["citeret_af"], "heraf_som_praksis": r["citeret_af_praksis"],
+            "citeret_i_perioden": f"{r['fra']}–{r['til']}" if r["fra"] else None,
+            "eksempler": [{"jnr": ", ".join(c["jnr"] or []), "dato": _iso(c["dato"]), "uddrag": afkort(c["uddrag"], 240)}
+                          for c in r["citeret_i"]]}.items() if v not in (None, [], "")} for r in rows]
+        return {"antal_i_alt": len(res), "resultater": res,
+                "bemaerkning": "Sager, som afgørelserne i grafen henviser til, men som ikke selv findes i grafen "
+                               "(fx ældre afgørelser, der ikke er publiceret i databasen). " + PRINCIPIEL_NOTE}
+    niveau = _norm(niveau or "sandsynlig")
+    if niveau not in PRINCIPIEL_NIVEAUER:
+        raise _Hjaelp(f"Ukendt niveau '{niveau}'. Brug et af: {', '.join(PRINCIPIEL_NIVEAUER)} "
+                      "('sandsynlig' giver principielle + sandsynligt principielle).")
+    niveauer = PRINCIPIEL_NIVEAUER[:PRINCIPIEL_NIVEAUER.index(niveau) + 1]
+    p, beskr = _filters(lovomraade, emne, None, None, None, fra_dato, til_dato)
+    keys = None
+    if bestemmelse:
+        best, _ = _bestemmelse_keys(bestemmelse)
+        keys = [b["key"] for b in best]
+        beskr["bestemmelse"] = ", ".join(b["label"] for b in best)
+    rows = db.read(_PRINCIPIELLE, niveauer=niveauer, keys=keys, limit=limit, **p)
+    if not rows:
+        return _tom("Ingen principielle afgørelser matcher. Prøv niveau='mulig' eller færre filtre.", filtre=beskr)
+    res = []
+    for r in rows:
+        cit = sorted(r["citeret_i"], key=lambda c: str(c["dato"] or ""), reverse=True)[:2]
+        res.append(afg_kort(r, principiel_niveau=r["niveau"], principiel_score=r["score"],
+                            begrundelse=r["begrundelse"] or None,
+                            centrale_retsspoergsmaal=r["centrale"] or None,
+                            senest_brugt_som_praksis=[{"jnr": ", ".join(c["jnr"] or []), "dato": _iso(c["dato"]),
+                                                       "uddrag": afkort(c["uddrag"], 240)} for c in cit] or None))
+    out = {"antal_i_alt": rows[0]["total"], "viser": len(res), "niveauer": niveauer,
+           "sorteret_efter": "principiel_score (henvisninger, vægtet efter sammenhæng)", "resultater": res}
+    if beskr:
+        out["filtre"] = beskr
+    out["bemaerkning"] = PRINCIPIEL_NOTE
     return out

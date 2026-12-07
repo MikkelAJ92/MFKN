@@ -70,6 +70,8 @@ def main(argv: list[str] | None = None) -> int:
     lp.add_argument("--password", default=config.NEO4J_PASSWORD)
     lp.add_argument("--database", default=config.NEO4J_DATABASE)
 
+    sub.add_parser("principielle", help="principielle afgørelser ud fra henvisninger mellem sager (graf → graf); ingen API-kald")
+
     gg = sub.add_parser("gennemgang", help="HTML-gennemgangsark af analyserne (data/llm/gennemgang.html)")
     gg.add_argument("--ids", nargs="+", metavar="ID", help="kun disse afgørelser (default: alle gyldige analyser)")
     gg.add_argument("--ud", help="uddatafil")
@@ -113,6 +115,10 @@ def main(argv: list[str] | None = None) -> int:
         from .praksis.run import praksislinjer
         praksislinjer(min_udsagn=a.min_udsagn, model=a.model, mode="direkte" if a.direkte else "batch", yes=a.yes,
                       resume=a.resume, force=a.force, lokalt=True if a.lokalt_estimat else None)
+    if a.cmd == "principielle":
+        from .praksis.principiel import koer
+        koer()
+        return 0
     if a.cmd == "load-praksis":
         from .praksis.load import load_praksis
         print("Load-praksis:", load_praksis(uri=a.uri, user=a.user, password=a.password, database=a.database))

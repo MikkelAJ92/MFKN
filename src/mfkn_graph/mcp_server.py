@@ -263,6 +263,30 @@ def citerede_domme(dom: str | None = None, limit: int = 10) -> dict[str, Any]:
 
 
 @_tool
+def principielle_afgoerelser(
+    lovomraade: str | None = None,
+    emne: str | None = None,
+    bestemmelse: str | None = None,
+    niveau: str = "sandsynlig",
+    fra_dato: str | None = None,
+    til_dato: str | None = None,
+    limit: int = 10,
+    eksterne: bool = False,
+) -> dict[str, Any]:
+    """PRINCIPIELLE afgørelser: de sager, senere afgørelser bygger på. Rangeret efter hvor mange senere afgørelser der
+    henviser til sagen, vægtet efter sammenhæng (som præcedens i nævnets begrundelse > uden klar kontekst > partsindlæg;
+    henvisninger i samme sagsforløb tæller ikke), plus om sagen er afgjort af nævnet frem for formanden alene. Brug til
+    'hvad er de ledende afgørelser om screening', 'principielle sager om støj fra vindmøller', 'hvilke afgørelser
+    henviser nævnet oftest til'. Hvert resultat har begrundelse, centrale retsspørgsmål og nyeste brug som præcedens.
+
+    lovomraade, emne: se vokabular(). bestemmelse: fritekst som i praksis_for_bestemmelse ('mbl § 98').
+    niveau: 'principiel' (kun de stærkeste) | 'sandsynlig' (standard: principielle + sandsynlige) | 'mulig' (alle).
+    fra_dato/til_dato: afgørelsens dato. limit: 1-50 (standard 10).
+    eksterne=True: i stedet sager, der ofte henvises til, men som ikke selv findes i grafen (fx ældre, upublicerede)."""
+    return queries.principielle_afgoerelser(lovomraade, emne, bestemmelse, niveau, fra_dato, til_dato, limit, eksterne)
+
+
+@_tool
 def praksislinjer(
     bestemmelse: str | None = None,
     emne: str | None = None,

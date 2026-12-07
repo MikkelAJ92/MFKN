@@ -71,6 +71,7 @@ mfkn-graph analyse --alle --yes            # trin 1 (springer afgørelser med gy
 mfkn-graph praksislinjer                   # estimat for trin 2
 mfkn-graph praksislinjer --yes             # trin 2: grupperer, klyngedeler store grupper med embeddings, syntetiserer
 mfkn-graph load-praksis                    # data/llm → Neo4j, ingen API-kald
+mfkn-graph principielle                    # principielle afgørelser ud fra henvisninger mellem sager, ingen API-kald
 ```
 
 Trin 1 er inkrementelt (kun afgørelser uden analyse med samme prompt-version og model). Trin 2 genkører kun grupper, hvis
@@ -79,10 +80,25 @@ praksislinjer, og kan køres igen uden API-adgang (fx efter en ny dump). Det til
 `Praksislinje`, vektorindeksene `retsspoergsmaal_embedding` og `praksislinje_embedding` og fuldtekstindeksene
 `retsspoergsmaal_tekst` og `praksislinje_tekst`, og sætter `analyse_*`-properties på `Afgoerelse`. Eksisterende data slettes aldrig.
 
+`principielle` (praksis/principiel.py) læser `CITERER_AFGOERELSE` og retsspørgsmålenes henvisninger og
+- kobler henvisninger, der står med en anden variant af journalnummeret ('21/05337 og 21/05338') eller kun med dato, til
+  afgørelsen i korpus (journalnummer eller titelord i sætningen afgør tvivlstilfælde; ellers kobles ikke),
+- klassificerer hver henvisning ud fra sætningen og afsnittet: `praksis` (præcedens i nævnets begrundelse eller en
+  "Se …"-fodnote), `part` (en part henviser til sagen), `sagshistorik` (samme sagsforløb eller en senere afgørelse –
+  tælles ikke) eller `ukendt` (kanten får `kategori`),
+- scorer: vægtet antal senere afgørelser (praksis 1, ukendt 0,5, part 0,25) + 1,5 hvis afgjort af nævnet frem for
+  formanden alene + 1 ved praksisændring + 0,25 pr. praksislinje med fast praksis, hvor sagen er ledende (højst 8);
+  niveau `principiel` (vægtet ≥ 3), `sandsynlig` (≥ 1,5, eller nævnsbehandlet med ≥ 1, eller praksisændring),
+  `mulig` (≥ 1 eller nævnsbehandlet).
+Resultatet står på `Afgoerelse`/`ReferenceAfgoerelse` (`principiel_niveau`, `principiel_score`,
+`principiel_begrundelse`, `citeret_af*`, `citations_pagerank`) og i data/llm/principielle.json. Kildens eget felt
+`is_principle_ruling` er tomt for alle afgørelser, så markeringen er beregnet, ikke officiel. Kør efter `load-praksis`.
+
 ## 6. MCP
 
 Efter indlæsning svarer `praksislinjer`, `hent_praksislinje` og `soeg_retsspoergsmaal` (og `hent_afgoerelse` med en
-`analyse`-nøgle). Før indlæsning svarer de med en forklarende bemærkning. Genstart MCP-serveren efter indlæsning.
+`analyse`-nøgle). Efter `principielle` svarer `principielle_afgoerelser` (også `eksterne=True`: ofte citerede sager uden
+for grafen), og `hent_afgoerelse` får en `principiel`-nøgle. Før indlæsning svarer de med en forklarende bemærkning. Genstart MCP-serveren efter indlæsning.
 
 ## 7. Gem og gendan data (cloud-sessioner)
 
