@@ -6,7 +6,7 @@
   "key": "miljoevurdering",
   "klynge": 20
  },
- "antal_udsagn": 92,
+ "antal_udsagn": 96,
  "input_ids": [
   "5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs2",
   "7e242ee5-3575-40df-9681-5d8f33404da4#rs2",
@@ -21,13 +21,17 @@
   "1b8bce6c-fb78-49e9-a96e-8f8f8ee129d5#rs3",
   "44b568ae-687d-488b-8fbe-a14a3685c043#rs4",
   "936da993-220a-4c43-9d19-b6b4cb95bfa7#rs3",
+  "4bfb45c3-13f4-4017-82ed-9c21e68f3a44#rs1",
+  "762cc3bd-a46b-47ba-b102-576900864e82#rs3",
   "215e1da8-4828-4cf8-b88b-83b6437cc55b#rs5",
   "5339f816-0aff-4b87-b5c4-8bce0b6bf8cd#rs2",
   "87ce2fa5-f459-48a4-8aaa-4d78379d7210#rs1",
   "6e996ec7-8d69-4432-b493-25a48433c16b#rs2",
   "d3402efb-8930-405b-ac7f-b3758d01f4e4#rs4",
+  "d6f9daef-e478-42ac-82ee-56631fd57b9a#rs3",
   "9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs2",
   "ea10b6aa-ceaa-4eb3-8c01-5976b6b65412#rs1",
+  "d198bd4e-d642-4cf6-90ae-db9038177734#rs2",
   "82bdc001-f354-40b3-9568-d02e3ef7f31d#rs3",
   "439269c8-9a1e-499d-9e8b-2893c90e8953#rs1",
   "f9220bb6-e803-4a10-b9e8-2f3177f6d1e7#rs6",
@@ -101,39 +105,39 @@
   "fefd3ffa-f332-4231-b2c9-a0fe8e27fe67#rs3",
   "fefd3ffa-f332-4231-b2c9-a0fe8e27fe67#rs4"
  ],
- "input_hash": "d54a84d49089799a",
+ "input_hash": "823558d36d866af4",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_01839Zz1sK7yFxP3Y5GPqsRF",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 39462,
-  "output_tokens": 11554,
+  "input_tokens": 41050,
+  "output_tokens": 11292,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-08T06:57:01",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Afledte tilladelser når screeningsafgørelsen er ugyldig eller ophævet\",\"gaeldende_praksis\":\"Nævnet lægger fast til grund, at formålet med miljøvurderingsreglerne er at sikre en vurdering af miljøvirkningerne som grundlag for beslutningen om tilladelse. En sektortilladelse forudsætter derfor en gyldig stillingtagen efter miljøvurderingsreglerne [U19][U26][U45][U67][U81]. Screeningsafgørelsen anses for at indeholde de nødvendige rammer for vurderingen af, om tilladelsen kan meddeles, og for vilkårsfastsættelsen [U24][U40][U43][U52][U71]. Ophæves screeningsafgørelsen, eller lider den af en væsentlig retlig mangel, lider den afledte tilladelse i sig selv af en væsentlig retlig mangel og ophæves eller hjemvises. Det gælder miljøgodkendelser og tillæg efter miljøbeskyttelseslovens § 33 [U22][U24][U40][U43][U50][U53][U74][U81], § 19-tilladelser [U26], udledningstilladelser [U71], tilladelser efter kystbeskyttelsesloven [U19] og vandløbsloven [U52] samt vandindvindingstilladelser [U47][U59][U61][U67][U68][U70][U78][U83]. En ny tilladelse skal afvente ny screening og om nødvendigt miljøkonsekvensvurdering [U22][U40][U50][U52]. Det er uden betydning, om screeningen er ophævet i en tidligere afgørelse [U22][U50][U53] eller samme dag [U24][U43]. I enkelte sager har nævnet supplerende lagt vægt på, at tilladelsen indeholdt afværgevilkår, der krævede konsekvensvurdering [U45][U46][U47]. I én sag lagde nævnet vægt på, at tilladelsen ikke selv indeholdt en konkret vurdering af påvirkningen [U61]. Det kan tyde på, at en tilladelse med en selvstændig, fyldestgørende vurdering i princippet kan stå anderledes. Det er dog ikke afprøvet i udsagnene.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U26\",\"U40\",\"U45\",\"U67\",\"U81\"],\"stoettende\":[\"U19\",\"U22\",\"U24\",\"U43\",\"U46\",\"U47\",\"U50\",\"U52\",\"U53\",\"U59\",\"U61\",\"U68\",\"U70\",\"U71\",\"U74\",\"U78\",\"U83\"],\"afvigende\":[]},{\"titel\":\"Tilladelse meddelt uden forudgående screening af et screeningspligtigt projekt\",\"gaeldende_praksis\":\"Er et screeningspligtigt projekt ikke screenet, er det uafklaret, om det er miljøvurderingspligtigt. En miljøgodkendelse, et tillæg hertil eller en udledningstilladelse kan da ikke meddeles, før screening er gennemført. En tilladelse meddelt uden denne afklaring lider af en væsentlig retlig mangel [U27][U33][U72][U88]. Det gælder også, når myndigheden samtidig med tillægget har truffet en indirekte afgørelse om, at projektet ikke er omfattet [U33][U72]. Nævnet har lagt vægt på, at væsentlige skadelige indvirkninger ikke kunne udelukkes [U88]. En ny tilladelse skal afvente screeningsafgørelse og om nødvendigt miljøvurdering [U33][U72]. Linjen hænger tæt sammen med praksis om afledte tilladelser ved ugyldig screening.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U27\",\"U88\"],\"stoettende\":[\"U33\",\"U72\"],\"afvigende\":[]},{\"titel\":\"Planer: ophævelse af screeningsafgørelse og endelig planvedtagelse samt offentliggørelse før vedtagelse\",\"gaeldende_praksis\":\"En afgørelse om ikke at miljøvurdere skal offentligt bekendtgøres, og en eventuel miljøvurdering skal udarbejdes før planens endelige vedtagelse. Når nævnet ophæver eller hjemviser screeningsafgørelsen, ophæver det derfor som konsekvens også en allerede foretaget endelig vedtagelse af lokalplan og kommuneplantillæg [U4][U7][U8]. Manglende offentliggørelse af en begrundet screeningsafgørelse før vedtagelsen indgik sammen med manglende screening i en ophævelse [U12]. Alle afgørelser er truffet efter den dagældende lov om miljøvurdering af planer og programmer.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2013-2018 efter den dagældende lov om miljøvurdering af planer og programmer og er ikke bekræftet efter miljøvurderingsloven fra 2017.\",\"ledende\":[\"U7\",\"U8\"],\"stoettende\":[\"U4\",\"U12\"],\"afvigende\":[]},{\"titel\":\"Begrundelses- og formkrav til screeningsafgørelser og betydningen af formelle mangler\",\"gaeldende_praksis\":\"Der stilles ikke formkrav til, hvordan screeningen eller screeningsafgørelsen udformes. Vurderingerne kan fremgå af planredegørelse, screeningsskema eller andre beslutningsdokumenter [U5][U6], og et skema kan anses som et foreløbigt notat [U2]. Ved projekter kan afgørelsen begrundes ved henvisning til et vedlagt screeningsskema, supplerende information og bygherrens projektbeskrivelse [U56][U76][U79]. Afgørelsen skal dog fremtræde som en forklaring på resultatet. Den skal angive hovedårsagerne og de relevante kriterier i bilag 2 (planer, dagældende lov) eller bilag 6 (projekter) [U6][U23][U25]. En ren konklusion om, at der ikke er væsentlig påvirkning, uden angivelse af kriterier, faglige vurderinger og bestemmende hensyn, er en væsentlig mangel, der fører til ugyldighed. Det gælder også ved mindre planændringer [U6][U25]. Begrundelsespligten og væsentlighedsvurderingen er retlige spørgsmål, som nævnet prøver [U5][U25]. Andre formelle mangler fører ikke automatisk til ugyldighed, men vurderes konkret. Manglende henvisning til retsregler var ikke afgørende, når de relevante kriterier var inddraget [U1][U9]. Anvendelse af forkert hjemmel er ikke en væsentlig overtrædelse, når de korrekte bilag 6-kriterier reelt er anvendt (foreløbig vurdering) [U11]. Manglende samlet sammenfattende redegørelse var ikke afgørende, når oplysningerne forelå [U3]. Udslagsgivende er, om grundlaget for vurderingen reelt fremgår.\",\"udvikling\":\"Frem til 2016 angik praksis primært planscreening efter den dagældende lov med bilag 2 (2007-2014) [U1][U2][U5][U6][U9]. Efter miljøvurderingsloven fra 2017 knyttes kravene til § 21, stk. 2, og bilag 6 [U23][U25], og siden 2024 er det gentagne gange fastslået, at der ikke er formkrav [U56][U76][U79]. Ændringerne følger af lovskiftet; kernen – intet krav om samlet dokument, men krav om at grundlag og kriterier fremgår – er videreført.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U6\",\"U25\",\"U76\"],\"stoettende\":[\"U1\",\"U2\",\"U3\",\"U5\",\"U9\",\"U11\",\"U23\",\"U56\",\"U79\"],\"afvigende\":[]},{\"titel\":\"Intet krav om alternativer ved screening\",\"gaeldende_praksis\":\"Ved en screeningsafgørelse stilles der ikke krav om belysning af alternativer, hverken for projekter efter § 21 [U16][U29][U34] eller for planer og programmer efter § 10 [U21][U32][U38][U91]. Krav om vurdering af rimelige alternativer gælder alene miljørapporten, når der skal gennemføres miljøvurdering [U21][U32][U38]. Alternativer indgår ikke blandt kriterierne i bilag 3 [U91]. En klage over manglende alternativer rejser derfor ikke et retligt spørgsmål [U16]. At myndigheden ikke har fulgt en høringsparts forslag om en anden placering, er ikke en mangel, så længe høringssvaret er indgået i behandlingen [U34].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U34\",\"U91\",\"U16\"],\"stoettende\":[\"U21\",\"U29\",\"U32\",\"U38\"],\"afvigende\":[]},{\"titel\":\"Klageadgang og prøvelsens omfang ved screeningsafgørelser\",\"gaeldende_praksis\":\"Nævnet prøver kun retlige spørgsmål ved screeningsafgørelser, herunder lovfortolkning og forvaltningsretlige regler og grundsætninger. Myndighedens skønsmæssige afvejning, hensigtsmæssighed og rimelighed prøves ikke [U28][U44][U65]. Miljøvurderingsloven stiller alene krav til beslutningsgrundlag og procedurer, så spørgsmål om placering i OSD, fingerplan, lokalplan og grundvandsstrategi falder uden for prøvelsen [U28]. Nævnet kan begrænse prøvelsen til de forhold, der er klaget over [U44]. Er en plan udarbejdet efter en sektorlov uden klageadgang, kan afgørelsen om ikke at miljøvurdere påklages for retlige spørgsmål. Det gælder fx indsatsplaner, bekendtgørelser efter gødskningsloven og spildevandsplaner [U10][U20][U49][U84]. Prøvelsen omfatter også, om den endelige plan er ændret så meget, at den skal screenes på ny [U38]. Giver sektorloven klageadgang, som ved fredningsforslag, følges dennes regler [U92]. Det forudsætter en påklagelig afgørelse. Udsendelse af ansøgningsmateriale i høring er ikke en afgørelse [U89].\",\"udvikling\":\"Klageadgangen for planer uden sektorklageadgang fulgte i 2016 af den dagældende lovs § 16, stk. 2 [U10], og fra 2021 af miljøvurderingslovens § 48, stk. 3 [U20][U49][U84]; der er tale om et lovskift uden ændring af praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U44\",\"U49\",\"U65\",\"U89\"],\"stoettende\":[\"U10\",\"U20\",\"U28\",\"U38\",\"U84\",\"U92\"],\"afvigende\":[]},{\"titel\":\"Afværgeforanstaltninger og særkender i screeningen\",\"gaeldende_praksis\":\"Foranstaltninger, som bygherren selv har beskrevet i ansøgningen efter § 19, stk. 3, for at undgå eller forebygge væsentlige skadelige indvirkninger, kan indgå i screeningen. De skal da anføres i begrundelsen efter § 21, stk. 2 [U35][U77][U87]. Der er i så fald ikke tale om, at myndigheden fastsætter vilkår [U87]. Beskrivelsen skal være tilstrækkeligt konkret og specifik. At et mere detaljeret design- og tilladelsesgrundlag udarbejdes senere, er ikke i sig selv til hinder [U75]. Myndigheden kan derimod ikke selv stille vilkår eller krav om afværgeforanstaltninger, der ikke er beskrevet i ansøgningen. Det forskyder grænsen for væsentlig indvirkning, og er vilkår nødvendige, skal der træffes afgørelse om miljøvurderingspligt [U55]. En gravegrænse, som bygherren har foreslået af andre hensyn og som ikke er nævnt i afgørelsen, eller et ubegrundet vilkår i en samtidig tilladelse, kan ikke bære en afgørelse om ikke-pligt [U37]. Har bygherren ikke fremlagt en beskrivelse efter § 19, stk. 3, skal myndigheden ikke anføre særkender eller afværgeforanstaltninger [U80]. Udfaldet afhænger af, om foranstaltningerne stammer fra bygherrens ansøgning og er konkrete.\",\"udvikling\":\"I 2022 accepterede nævnet, at kommunen lagde vægt på, at krav ville blive fastsat i senere tilladelser, når de konkrete foranstaltninger fremgik af projektet [U35]. Fra 2024 er det præciseret, at myndigheden ikke selv kan fastsætte vilkår, og at foranstaltningerne skal være beskrevet af bygherren [U55][U87]; forskellen kan forklares ud fra sagernes fakta og udgør en præcisering snarere end en ændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U55\",\"U87\",\"U37\"],\"stoettende\":[\"U35\",\"U75\",\"U77\",\"U80\"],\"afvigende\":[]},{\"titel\":\"Screeningsafgørelsen er ikke en tilladelse\",\"gaeldende_praksis\":\"En screeningsafgørelse er ikke en tilladelse, men en forudsætning for lovlig påbegyndelse. Den erstatter ikke andre nødvendige tilladelser, fx dispensation efter naturbeskyttelseslovens § 3 [U18][U48]. Krav om overholdelse af grænser for fx støj og skyggekast kan stilles efter anden lovgivning. Der kræves derfor ikke typegodkendelse eller helt afstemte beregninger ved screeningen [U18]. Vilkår om driftstider kan ikke fastsættes i screeningsafgørelsen, men hører til sektortilladelsen, og overholdelse af de forudsatte driftsforhold er et tilsynsspørgsmål [U82].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U18\",\"U82\"],\"stoettende\":[\"U48\"],\"afvigende\":[]},{\"titel\":\"Udgangspunkt i faktiske lovlige aktiviteter ved screening af ændringer\",\"gaeldende_praksis\":\"Efter nævnets praksis tages der ved vurderingen efter miljøvurderingsloven udgangspunkt i de faktiske (lovlige) aktiviteter, ikke i et tidligere tilladt, men ikke udnyttet aktivitetsniveau [U57][U60][U73]. En screeningsafgørelse, der vurderer projektet som en reduktion i forhold til den tilladte mængde, er truffet på forkert grundlag og lider af en væsentlig retlig mangel, hvis projektet reelt er en stigning i forhold til de faktiske forhold. Det gælder vandindvinding [U57][U60] og antal flyoperationer [U73]. Afgørende er, at myndighedens vurdering af påvirkninger, fx af natur, arter, vandløb og støj, bygger på den fejlagtige sammenligning.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U73\",\"U57\"],\"stoettende\":[\"U60\"],\"afvigende\":[]},{\"titel\":\"Ophævelse af screeningsafgørelser, der ikke længere er aktuelle\",\"gaeldende_praksis\":\"Nævnet ophæver en påklaget screeningsafgørelse som ikke længere aktuel, når den ikke vil blive udnyttet. Det gælder, når bygherre har revideret projektet og bekræftet ikke at ville udnytte afgørelsen [U36], når ansøgningen er trukket tilbage og tilbagetrækningen bekræftet over for nævnet [U42], når ansøger oplyser, at afgørelserne ikke længere udnyttes [U54], og når myndigheden har oplyst, at der skal udarbejdes et nyt planforslag [U58]. Det samme gælder, når projektet ikke kan realiseres, fordi nævnet samtidig har nægtet nødvendig dispensation efter naturbeskyttelseslovens § 3 [U51]. Nævnet lægger vægt på bygherrens eller myndighedens bekræftelse over for nævnet. En ny aktivitet må afvente ny afgørelse [U54][U58].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U51\",\"U54\",\"U58\"],\"stoettende\":[\"U36\",\"U42\"],\"afvigende\":[]},{\"titel\":\"Oplysningsgrundlaget for screeningen og myndighedens spillerum\",\"gaeldende_praksis\":\"En screening er en foreløbig vurdering på grundlag af bygherrens oplysninger, allerede foreliggende viden og almene erfaringer. Der må accepteres et vist spillerum, mens behov for mere indgående undersøgelser taler for miljøvurderingspligt [U41][U65]. Det er ikke i sig selv en mangel, at myndigheden bygger på ansøgers oplysninger [U13], og bygherren kan indsende supplerende oplysninger efter ansøgningen [U85]. Nævnet tilsidesatte ikke en screening, der byggede på en opdateret og suppleret ansøgning frem for en ældre erklæring [U41]. Loven kræver ikke særlige metoder, fx visualiseringer eller lytteundersøgelser, når de anvendte metoder er egnede [U39][U66]. Er beskyttelsesbehovet for fx sårbart grundvand ukendt ved screeningen, er påvirkningen ikke tilstrækkeligt belyst [U17]. Kravet om skriftlig ansøgning fra bygherren i §§ 18-19 er et formkrav. En screeningsafgørelse truffet uden skriftlig ansøgning, på grundlag af et skema udfyldt af myndigheden og et møde, lider af en væsentlig retlig mangel [U69].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U41\",\"U65\",\"U69\"],\"stoettende\":[\"U13\",\"U17\",\"U39\",\"U66\",\"U85\"],\"afvigende\":[]},{\"titel\":\"Screening af fredningsforslag\",\"gaeldende_praksis\":\"Det er foreneligt med kompetencefordelingen i miljøvurderingsloven, at fredningsrejser tilvejebringer det faktiske grundlag for screeningen efter Miljøstyrelsens skrivelse af 22. maj 2018. Forudsætningen er, at fredningsnævnet indestår for oplysningerne og selvstændigt vurderer dem [U15][U62]. Nævnet har lagt vægt på, at klagen ikke gav anledning til at antage, at oplysningerne var mangelfulde [U15][U62]. Nævnet har ikke fundet grundlag for at tilsidesætte vurderinger af, at fredningsforslag ikke er miljøvurderingspligtige. Der er lagt vægt på, at forslaget alene muliggør naturpleje og øget rekreativ færdsel, på besigtigelse [U64] og på, at bestemmelserne tager hensyn til kulturmiljø og natur, fx ved krav om genplantning [U90].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U62\",\"U64\"],\"stoettende\":[\"U15\",\"U90\"],\"afvigende\":[]},{\"titel\":\"Offentliggørelse af screeningsafgørelser efter § 36\",\"gaeldende_praksis\":\"Der er ikke krav om, at selve screeningen offentliggøres. Offentliggørelse af screeningsafgørelsen på myndighedens hjemmeside opfylder kravet i miljøvurderingslovens § 36 [U14][U86]. Det gælder også, når offentliggørelsen sker samme dag eller få dage efter afgørelsen [U14][U86]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U86\",\"U14\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:32",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Afledte tilladelser og miljøgodkendelser, når screeningsafgørelsen ophæves eller er mangelfuld\",\"gaeldende_praksis\":\"Formålet med miljøvurderingsreglerne er, at miljøvirkningerne vurderes som grundlag for beslutningen om tilladelse. Derfor forudsætter en sektortilladelse en gyldig stillingtagen efter miljøvurderingsreglerne [U22][U30][U49][U85]. Nævnet anser screeningsafgørelsen for at indeholde de nødvendige rammer for vurderingen af, om tilladelse kan meddeles, og for vilkårsfastsættelsen [U28][U44][U47][U56][U75]. Ophæves screeningsafgørelsen, eller lider den af en væsentlig retlig mangel, er det uafklaret, om projektet kræver miljøvurdering. Den tilladelse eller godkendelse, der bygger på screeningen, lider da selv af en væsentlig retlig mangel og ophæves og hjemvises [U26][U54][U57][U78]. En ny tilladelse skal afvente ny screening og om nødvendigt miljøkonsekvensvurdering og § 25-tilladelse [U22][U26][U54]. Princippet anvendes bredt på tværs af sektorlove: kystbeskyttelsesloven [U22], miljøbeskyttelseslovens §§ 19, 28 og 33 [U30][U75][U85], vandløbsloven [U56] og vandforsyningslovens § 20 [U51][U63][U71][U72][U74][U82][U87]. Det gælder, uanset om screeningen er ophævet i en tidligere eller i samme afgørelse, og uanset om afgørelserne er truffet samtidig [U28][U30][U44][U54]. I enkelte sager har nævnet desuden fremhævet, at tilladelsen indeholdt vilkår, der var afværgeforanstaltninger og forudsatte en konsekvensvurdering [U49][U50][U51]. I en anden sag fremhævede nævnet, at tilladelsen ikke selv indeholdt en konkret vurdering af påvirkningen ved den ansøgte mængde [U65]. Disse forhold synes at være støttende momenter, ikke selvstændige betingelser, idet de fleste afgørelser lader screeningsmanglen alene være afgørende.\",\"udvikling\":\"Linjen ses fra 2021 [U22][U26][U28][U30] og er siden fulgt konsekvent frem til 2026 [U85][U87]. Udvidelsen til flere sektorlove, bl.a. vandindvindingstilladelser fra 2024 [U51] og udledningstilladelser i 2025 [U75], er en anvendelse af samme princip og ikke en praksisændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U30\",\"U28\",\"U49\",\"U65\",\"U85\"],\"stoettende\":[\"U22\",\"U26\",\"U44\",\"U47\",\"U50\",\"U51\",\"U54\",\"U56\",\"U57\",\"U63\",\"U71\",\"U72\",\"U74\",\"U75\",\"U78\",\"U82\",\"U87\"],\"afvigende\":[]},{\"titel\":\"Tilladelse meddelt uden forudgående screening af et screeningspligtigt projekt\",\"gaeldende_praksis\":\"Når et screeningspligtigt projekt ikke er screenet, er det uafklaret, om det er miljøvurderingspligtigt. En miljøgodkendelse kan da ikke meddeles, før screening er gennemført, og en godkendelse meddelt uden screening lider af en væsentlig retlig mangel [U31]. Det samme gælder et tillæg til en miljøgodkendelse, der er meddelt samtidig med en (indirekte) afgørelse om, at projektet ikke er screeningspligtigt eller ikke omfattet af loven [U37][U76]. Det gælder også en udledningstilladelse efter miljøbeskyttelseslovens § 28, når væsentlige skadelige indvirkninger ikke kan udelukkes [U92]. En ny tilladelse skal afvente screeningsafgørelse og om nødvendigt miljøvurdering [U37][U76]. Afgørende er, at projektet faktisk er screeningspligtigt, og at der ikke foreligger en stillingtagen efter miljøvurderingsreglerne.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U31\",\"U92\"],\"stoettende\":[\"U37\",\"U76\"],\"afvigende\":[]},{\"titel\":\"Planers endelige vedtagelse, når screeningsafgørelsen ophæves eller hjemvises\",\"gaeldende_praksis\":\"En afgørelse om ikke at miljøvurdere en plan skal offentligt bekendtgøres, og en eventuel miljøvurdering skal udarbejdes før planens endelige vedtagelse. Når nævnet ophæver eller hjemviser screeningsafgørelsen, ophæver det derfor som konsekvens også den endelige vedtagelse af lokalplan og kommuneplantillæg, hvis planen er vedtaget under klagesagen [U4][U7][U8]. Manglende offentliggørelse af en begrundet screeningsafgørelse før vedtagelsen indgik sammen med manglende screening i en ophævelse [U12]. Praksis bygger på få og ensartede afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne (2013-2018) er truffet efter den dagældende lov om miljøvurdering af planer og programmer, og praksis er ikke bekræftet efter miljøvurderingsloven fra 2017.\",\"ledende\":[\"U7\",\"U8\"],\"stoettende\":[\"U4\",\"U12\"],\"afvigende\":[]},{\"titel\":\"Krav til screeningsafgørelsens form og begrundelse og betydningen af formelle mangler\",\"gaeldende_praksis\":\"Der er ingen formkrav til screeningen eller screeningsafgørelsen, og der kræves ikke et samlet screeningsdokument [U5][U6][U60][U80][U83]. Vurderingen kan fremgå af planredegørelse, screeningsskema, projektbeskrivelse eller andre dokumenter, som afgørelsen henviser til eller vedlægger [U5][U60][U80]. Det er uden betydning, i hvilken form screeningen er foretaget, når alle relevante oplysninger er inddraget [U24]. Afgørelsen skal dog begrundes med hovedårsagerne og med henvisning til de relevante kriterier i bilag 6 (projekter) eller bilag 2/3 (planer) og skal fremtræde som en forklaring på resultatet [U27][U29]. Begrundelsespligten er et retligt spørgsmål, som nævnet prøver [U5][U29]. En afgørelse, der blot konkluderer, at der ikke er væsentlig påvirkning, uden at angive anvendte kriterier og faglige vurderinger, er ugyldig, også ved mindre planændringer [U6][U29]. Mindre formelle mangler fører derimod normalt ikke til ugyldighed, når kriterierne reelt er inddraget. Det gælder manglende eller forkert lovhenvisning [U1][U9][U21], afgørelse efter forkert hjemmel med anvendelse af de korrekte kriterier [U11] og en sammenfattende redegørelse, der ikke foreligger i én samlet form [U3]. Formuleringer i et screeningsskema om mulig væsentlig påvirkning kan læses som foreløbige notater, når myndighedens endelige vurdering fremgår [U2]. Afgørende er, om det af det samlede materiale fremgår, hvilke kriterier og faglige vurderinger afgørelsen bygger på.\",\"udvikling\":\"Frem til 2016 byggede praksis på den dagældende lov om miljøvurdering af planer og programmer og forvaltningslovens § 24 [U1][U5][U6]. Efter miljøvurderingsloven fra 2017 forankres begrundelseskravet i § 21, stk. 2, og bilag 6 [U27][U29]. Kravene er i substansen de samme, og der er tale om et lovskift, ikke en praksisændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U6\",\"U29\",\"U27\",\"U80\"],\"stoettende\":[\"U1\",\"U2\",\"U3\",\"U5\",\"U9\",\"U11\",\"U21\",\"U24\",\"U60\",\"U83\"],\"afvigende\":[]},{\"titel\":\"Afværgeforanstaltninger og vilkår i screeningsafgørelser\",\"gaeldende_praksis\":\"Foranstaltninger til at undgå eller forebygge væsentlige skadelige indvirkninger kan indgå i screeningen, hvis bygherren selv har beskrevet dem i ansøgningen efter § 19, stk. 3. De skal da anføres i begrundelsen efter § 21, stk. 2 [U81][U91]. Der er i så fald ikke tale om, at myndigheden fastsætter vilkår [U91]. Beskrivelsen skal være tilstrækkeligt konkret og specifik, men det er ikke afgørende, at et mere detaljeret design- og tilladelsesgrundlag først udarbejdes senere [U79]. Myndigheden kan derimod ikke selv stille vilkår eller krav om afværgeforanstaltninger, der ikke er beskrevet i ansøgningen, da det forskyder grænsen for væsentlig indvirkning. Er der behov for vilkår for at holde projektet under denne grænse, skal der træffes afgørelse om miljøvurderingspligt [U59]. En gravegrænse, der er foreslået af andre hensyn og ikke nævnt i afgørelsen, eller et vilkår i en samtidig tilladelse, kan ikke bære en screeningsafgørelse [U41]. Har bygherren ikke beskrevet særkender eller afværgeforanstaltninger, skal de ikke anføres [U84]. I en sag fra 2022 accepterede nævnet, at kommunen lagde vægt på, at krav ville blive fastsat i efterfølgende tilladelser [U39]. Her var foranstaltningerne dog beskrevet som en del af projektet (riste, LAR-anlæg), og afgørelsen kan derfor forenes med linjen.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U59\",\"U91\",\"U41\",\"U79\"],\"stoettende\":[\"U81\",\"U84\",\"U39\"],\"afvigende\":[]},{\"titel\":\"Screeningsafgørelsens karakter – ikke en tilladelse, og forholdet til anden regulering\",\"gaeldende_praksis\":\"En screeningsafgørelse er ikke en tilladelse, men en forudsætning for lovlig påbegyndelse, og den erstatter ikke andre tilladelser eller dispensationer, fx efter naturbeskyttelseslovens § 3 [U20][U52]. Der kan derfor ikke stilles vilkår i screeningsafgørelsen, fx om driftstider. Sådanne vilkår hører til sektortilladelsen, og overholdelse af de forudsatte driftsforhold er et tilsynsspørgsmål [U86]. Det kræves ikke, at der ved screeningen foreligger typegodkendelse eller helt afstemte støj- og skyggeberegninger, når grænser kan håndhæves efter anden lovgivning [U20].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U20\",\"U86\"],\"stoettende\":[\"U52\"],\"afvigende\":[]},{\"titel\":\"Ingen krav om alternativer ved screening\",\"gaeldende_praksis\":\"Ved screening af planer og programmer (§ 10) og projekter (§ 21) stilles der ikke krav om inddragelse eller belysning af alternativer, herunder alternative placeringer [U18][U25][U33][U36][U38][U42]. Vurdering af rimelige alternativer kræves kun i miljørapporten, når der skal gennemføres miljøvurdering [U25][U36][U42]. Alternativer indgår ikke blandt kriterierne i bilag 3 [U95]. En klage over manglende alternativer rejser derfor ikke et retligt spørgsmål, og nævnet har i et tilfælde afvist klagepunktet [U18]. Det er heller ikke en mangel, at myndigheden ikke har fulgt en høringsparts forslag om en anden placering, når høringssvaret er indgået i behandlingen [U38].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U18\",\"U38\",\"U95\"],\"stoettende\":[\"U25\",\"U33\",\"U36\",\"U42\"],\"afvigende\":[]},{\"titel\":\"Klageadgang og prøvelsens omfang ved screeningsafgørelser\",\"gaeldende_praksis\":\"Nævnet prøver kun retlige spørgsmål ved screeningsafgørelser, herunder lovfortolkning og forvaltningsretlige regler og grundsætninger. Det prøver ikke myndighedens skønsmæssige vurdering og afvejning eller hensigtsmæssighed [U32][U48][U69]. Nævnet kan begrænse prøvelsen til de forhold, der er klaget over [U48]. Miljøvurderingsloven stiller alene krav til grundlag og procedure, så placeringsspørgsmål og forholdet til fingerplan, lokalplan og grundvandsstrategi kan ikke behandles [U32]. Er en plan udarbejdet efter en lov uden klageadgang (vandforsyningsloven, gødskningsloven, spildevandsplaner efter miljøbeskyttelseslovens § 32), kan afgørelsen om ikke at miljøvurdere påklages for så vidt angår retlige spørgsmål [U10][U23][U53][U88]. Prøvelsen omfatter også, om den endelige plan er ændret så meget, at den skal screenes på ny [U42]. Screeningsafgørelser om fredningsforslag påklages efter naturbeskyttelseslovens klageregler [U96]. Det er en forudsætning for klage, at der er truffet en afgørelse. Udsendelse af ansøgningsmateriale i høring er ikke en påklagelig afgørelse [U93].\",\"udvikling\":\"Før 2017 byggede klageadgangen for planer på den dagældende lovs § 16, stk. 2 [U10], og efter 2017 på miljøvurderingslovens § 48, stk. 3 [U23][U53]. Der er tale om et lovskift uden ændring af praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U32\",\"U48\",\"U53\",\"U93\"],\"stoettende\":[\"U10\",\"U23\",\"U42\",\"U69\",\"U88\",\"U96\"],\"afvigende\":[]},{\"titel\":\"Referencegrundlaget ved screening af ændringer – faktiske lovlige aktiviteter\",\"gaeldende_praksis\":\"Efter nævnets praksis skal der ved vurderingen efter miljøvurderingsloven tages udgangspunkt i de faktiske (lovlige) aktiviteter, ikke i et tidligere tilladt, men ikke udnyttet, niveau [U61][U64][U77]. En screeningsafgørelse, der vurderer projektet som en reduktion i forhold til den tilladte mængde, men reelt indebærer en stigning i forhold til det faktiske niveau, er truffet på forkert grundlag og lider af en væsentlig retlig mangel. Det er tilfældet både for vandindvinding [U61][U64] og for flyoperationer og støj [U77]. Afgørende er, om myndighedens vurdering af påvirkningen af fx natur, bilag IV-arter, boringer eller naboer bygger på sammenligningen med det tilladte niveau.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U61\",\"U77\"],\"stoettende\":[\"U64\"],\"afvigende\":[]},{\"titel\":\"Screening af fredningsforslag – sagsrejsers rolle og prøvelsen af vurderingen\",\"gaeldende_praksis\":\"Det er foreneligt med kompetencefordelingen i miljøvurderingsloven, at sagsrejser, fx Danmarks Naturfredningsforening eller en kommune, efter Miljøstyrelsens skrivelse af 22. maj 2018 tilvejebringer det faktiske grundlag for screeningen af et fredningsforslag [U14][U17][U66]. Det forudsætter, at fredningsnævnet selvstændigt vurderer oplysningerne og indestår for deres rigtighed. Nævnet har lagt vægt på, at klagen ikke gav grund til at antage, at oplysningerne var mangelfulde eller urigtige [U17][U66]. Nævnet har ikke tilsidesat screeningsvurderinger af fredningsforslag, der alene muliggør naturpleje og øget rekreativ færdsel [U68], eller som ved fx krav om genplantning tager hensyn til kulturmiljø og natur [U94].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U17\",\"U66\"],\"stoettende\":[\"U14\",\"U68\",\"U94\"],\"afvigende\":[]},{\"titel\":\"Ophævelse af screeningsafgørelser, der ikke længere er aktuelle\",\"gaeldende_praksis\":\"Nævnet ophæver en påklaget screeningsafgørelse som ikke længere aktuel i flere situationer. Det gælder, når bygherre har revideret projektet og bekræftet ikke at ville udnytte afgørelsen [U40], når bygherre har trukket ansøgningen tilbage [U46], og når ansøger oplyser, at afgørelserne ikke længere udnyttes [U58]. Det gælder også, når myndigheden vil udarbejde et nyt planforslag [U62], og når projektet ikke kan realiseres, fordi dispensation efter naturbeskyttelseslovens § 3 er udelukket [U55]. Afgørende er en bekræftelse fra bygherre eller myndighed eller et forhold, der udelukker realisering. Nye projekter eller planer må herefter behandles på ny efter miljøvurderingsloven [U58][U62].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U40\",\"U55\",\"U62\"],\"stoettende\":[\"U46\",\"U58\"],\"afvigende\":[]},{\"titel\":\"Screeningens oplysningsgrundlag og myndighedens spillerum\",\"gaeldende_praksis\":\"En screening er en foreløbig vurdering på grundlag af bygherrens oplysninger, allerede foreliggende viden og almene erfaringer, hvor der må accepteres et vist spillerum. Behov for mere indgående undersøgelser taler for miljøvurderingspligt [U15][U45][U69]. Det er ikke en mangel i sig selv, at myndigheden bygger på ansøgers oplysninger [U13], eller at bygherren indsender supplerende oplysninger efter ansøgningen [U89]. Kravet om skriftlig ansøgning fra bygherren (§§ 18-19) er dog et formkrav. En screeningsafgørelse truffet uden skriftlig ansøgning lider af en væsentlig retlig mangel [U73]. Screeningen skal kun omfatte det ansøgte projekt [U15]. Der kræves ikke særlige metoder som visualiseringer, når påvirkningen er vurderet ud fra oplysninger om projektets udformning [U43]. Tilsvarende kræves ingen bestemte undersøgelsesmetoder i en miljøkonsekvensrapport, når de anvendte metoder er egnede [U70]. Kender myndigheden ikke de nødvendige beskyttelsesforanstaltninger, fx for sårbart grundvand, indikerer det, at påvirkningen ikke er tilstrækkeligt belyst [U19]. Nævnet tilsidesætter ikke en vurdering, når kriterierne er inddraget, berørte myndigheder hørt og der ikke er påvist konkrete mangler [U35].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U45\",\"U15\",\"U73\",\"U19\"],\"stoettende\":[\"U13\",\"U35\",\"U43\",\"U69\",\"U70\",\"U89\"],\"afvigende\":[]},{\"titel\":\"Offentliggørelse af screeningsafgørelser\",\"gaeldende_praksis\":\"Miljøvurderingsloven kræver ikke, at selve screeningen offentliggøres. Offentliggørelse af screeningsafgørelsen på myndighedens hjemmeside opfylder kravet i § 36 [U16][U90]. For planer skal en afgørelse om ikke at miljøvurdere offentliggøres med begrundelse og klagevejledning før planens endelige vedtagelse. Manglende offentliggørelse indgik i en ophævelse [U12].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U16\",\"U90\"],\"stoettende\":[\"U12\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Afledte tilladelser når screeningsafgørelsen er ugyldig eller ophævet",
-   "gaeldende_praksis": "Nævnet lægger fast til grund, at formålet med miljøvurderingsreglerne er at sikre en vurdering af miljøvirkningerne som grundlag for beslutningen om tilladelse. En sektortilladelse forudsætter derfor en gyldig stillingtagen efter miljøvurderingsreglerne [9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs2][4a592896-44e2-4eeb-85b6-90af213c18e6#rs3][5e3520dc-61ff-48e1-be16-f8056136c945#rs3][0b978d4b-ddd3-4982-b752-52da3c232793#rs2][881c44ac-0837-4b74-9d1b-89c4729f741c#rs2]. Screeningsafgørelsen anses for at indeholde de nødvendige rammer for vurderingen af, om tilladelsen kan meddeles, og for vilkårsfastsættelsen [54de65dc-8326-445a-9021-3f8fd23da8a3#rs1][78999eaf-4b94-4684-b06d-440fb71e9c0b#rs2][4ad2c6fc-2bf6-4df1-b8ab-0e687b5a3277#rs1][c110062f-0c4b-4f39-96e4-600e82d3b662#rs2][8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs3]. Ophæves screeningsafgørelsen, eller lider den af en væsentlig retlig mangel, lider den afledte tilladelse i sig selv af en væsentlig retlig mangel og ophæves eller hjemvises. Det gælder miljøgodkendelser og tillæg efter miljøbeskyttelseslovens § 33 [439269c8-9a1e-499d-9e8b-2893c90e8953#rs1][54de65dc-8326-445a-9021-3f8fd23da8a3#rs1][78999eaf-4b94-4684-b06d-440fb71e9c0b#rs2][4ad2c6fc-2bf6-4df1-b8ab-0e687b5a3277#rs1][09237bb2-5c3b-41a1-997b-d134d3d2adf9#rs1][c6b4ef84-b6d5-4ddc-b20c-fbc76ecbe63d#rs1][543afe92-3d31-41eb-9c17-362f3b609913#rs2][881c44ac-0837-4b74-9d1b-89c4729f741c#rs2], § 19-tilladelser [4a592896-44e2-4eeb-85b6-90af213c18e6#rs3], udledningstilladelser [8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs3], tilladelser efter kystbeskyttelsesloven [9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs2] og vandløbsloven [c110062f-0c4b-4f39-96e4-600e82d3b662#rs2] samt vandindvindingstilladelser [2ba88282-ae27-4528-882d-ec9bce7966ba#rs2][102c4bcc-3e6a-43ee-8817-4bfa0168806d#rs2][f5c80a87-5378-433c-9a3b-ceb3727c7475#rs2][0b978d4b-ddd3-4982-b752-52da3c232793#rs2][4e90e715-473b-4c0c-8cbb-8d370adea30f#rs2][a9fdf3f6-287b-498e-b905-4e7190a75577#rs3][fbc0dfbd-c00a-4eef-ad30-8284d315404d#rs3][70de5eee-077d-401c-b456-35a94ad22115#rs2]. En ny tilladelse skal afvente ny screening og om nødvendigt miljøkonsekvensvurdering [439269c8-9a1e-499d-9e8b-2893c90e8953#rs1][78999eaf-4b94-4684-b06d-440fb71e9c0b#rs2][09237bb2-5c3b-41a1-997b-d134d3d2adf9#rs1][c110062f-0c4b-4f39-96e4-600e82d3b662#rs2]. Det er uden betydning, om screeningen er ophævet i en tidligere afgørelse [439269c8-9a1e-499d-9e8b-2893c90e8953#rs1][09237bb2-5c3b-41a1-997b-d134d3d2adf9#rs1][c6b4ef84-b6d5-4ddc-b20c-fbc76ecbe63d#rs1] eller samme dag [54de65dc-8326-445a-9021-3f8fd23da8a3#rs1][4ad2c6fc-2bf6-4df1-b8ab-0e687b5a3277#rs1]. I enkelte sager har nævnet supplerende lagt vægt på, at tilladelsen indeholdt afværgevilkår, der krævede konsekvensvurdering [5e3520dc-61ff-48e1-be16-f8056136c945#rs3][ad18d8cf-1e2b-421e-bcba-835e555920e7#rs3][2ba88282-ae27-4528-882d-ec9bce7966ba#rs2]. I én sag lagde nævnet vægt på, at tilladelsen ikke selv indeholdt en konkret vurdering af påvirkningen [f5c80a87-5378-433c-9a3b-ceb3727c7475#rs2]. Det kan tyde på, at en tilladelse med en selvstændig, fyldestgørende vurdering i princippet kan stå anderledes. Det er dog ikke afprøvet i udsagnene.",
-   "udvikling": null,
+   "titel": "Afledte tilladelser og miljøgodkendelser, når screeningsafgørelsen ophæves eller er mangelfuld",
+   "gaeldende_praksis": "Formålet med miljøvurderingsreglerne er, at miljøvirkningerne vurderes som grundlag for beslutningen om tilladelse. Derfor forudsætter en sektortilladelse en gyldig stillingtagen efter miljøvurderingsreglerne [9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs2][4a592896-44e2-4eeb-85b6-90af213c18e6#rs3][5e3520dc-61ff-48e1-be16-f8056136c945#rs3][881c44ac-0837-4b74-9d1b-89c4729f741c#rs2]. Nævnet anser screeningsafgørelsen for at indeholde de nødvendige rammer for vurderingen af, om tilladelse kan meddeles, og for vilkårsfastsættelsen [54de65dc-8326-445a-9021-3f8fd23da8a3#rs1][78999eaf-4b94-4684-b06d-440fb71e9c0b#rs2][4ad2c6fc-2bf6-4df1-b8ab-0e687b5a3277#rs1][c110062f-0c4b-4f39-96e4-600e82d3b662#rs2][8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs3]. Ophæves screeningsafgørelsen, eller lider den af en væsentlig retlig mangel, er det uafklaret, om projektet kræver miljøvurdering. Den tilladelse eller godkendelse, der bygger på screeningen, lider da selv af en væsentlig retlig mangel og ophæves og hjemvises [439269c8-9a1e-499d-9e8b-2893c90e8953#rs1][09237bb2-5c3b-41a1-997b-d134d3d2adf9#rs1][c6b4ef84-b6d5-4ddc-b20c-fbc76ecbe63d#rs1][543afe92-3d31-41eb-9c17-362f3b609913#rs2]. En ny tilladelse skal afvente ny screening og om nødvendigt miljøkonsekvensvurdering og § 25-tilladelse [9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs2][439269c8-9a1e-499d-9e8b-2893c90e8953#rs1][09237bb2-5c3b-41a1-997b-d134d3d2adf9#rs1]. Princippet anvendes bredt på tværs af sektorlove: kystbeskyttelsesloven [9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs2], miljøbeskyttelseslovens §§ 19, 28 og 33 [4a592896-44e2-4eeb-85b6-90af213c18e6#rs3][8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs3][881c44ac-0837-4b74-9d1b-89c4729f741c#rs2], vandløbsloven [c110062f-0c4b-4f39-96e4-600e82d3b662#rs2] og vandforsyningslovens § 20 [2ba88282-ae27-4528-882d-ec9bce7966ba#rs2][102c4bcc-3e6a-43ee-8817-4bfa0168806d#rs2][0b978d4b-ddd3-4982-b752-52da3c232793#rs2][4e90e715-473b-4c0c-8cbb-8d370adea30f#rs2][a9fdf3f6-287b-498e-b905-4e7190a75577#rs3][fbc0dfbd-c00a-4eef-ad30-8284d315404d#rs3][70de5eee-077d-401c-b456-35a94ad22115#rs2]. Det gælder, uanset om screeningen er ophævet i en tidligere eller i samme afgørelse, og uanset om afgørelserne er truffet samtidig [54de65dc-8326-445a-9021-3f8fd23da8a3#rs1][4a592896-44e2-4eeb-85b6-90af213c18e6#rs3][78999eaf-4b94-4684-b06d-440fb71e9c0b#rs2][09237bb2-5c3b-41a1-997b-d134d3d2adf9#rs1]. I enkelte sager har nævnet desuden fremhævet, at tilladelsen indeholdt vilkår, der var afværgeforanstaltninger og forudsatte en konsekvensvurdering [5e3520dc-61ff-48e1-be16-f8056136c945#rs3][ad18d8cf-1e2b-421e-bcba-835e555920e7#rs3][2ba88282-ae27-4528-882d-ec9bce7966ba#rs2]. I en anden sag fremhævede nævnet, at tilladelsen ikke selv indeholdt en konkret vurdering af påvirkningen ved den ansøgte mængde [f5c80a87-5378-433c-9a3b-ceb3727c7475#rs2]. Disse forhold synes at være støttende momenter, ikke selvstændige betingelser, idet de fleste afgørelser lader screeningsmanglen alene være afgørende.",
+   "udvikling": "Linjen ses fra 2021 [9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs2][439269c8-9a1e-499d-9e8b-2893c90e8953#rs1][54de65dc-8326-445a-9021-3f8fd23da8a3#rs1][4a592896-44e2-4eeb-85b6-90af213c18e6#rs3] og er siden fulgt konsekvent frem til 2026 [881c44ac-0837-4b74-9d1b-89c4729f741c#rs2][70de5eee-077d-401c-b456-35a94ad22115#rs2]. Udvidelsen til flere sektorlove, bl.a. vandindvindingstilladelser fra 2024 [2ba88282-ae27-4528-882d-ec9bce7966ba#rs2] og udledningstilladelser i 2025 [8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs3], er en anvendelse af samme princip og ikke en praksisændring.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "4a592896-44e2-4eeb-85b6-90af213c18e6#rs3",
-    "78999eaf-4b94-4684-b06d-440fb71e9c0b#rs2",
+    "54de65dc-8326-445a-9021-3f8fd23da8a3#rs1",
     "5e3520dc-61ff-48e1-be16-f8056136c945#rs3",
-    "0b978d4b-ddd3-4982-b752-52da3c232793#rs2",
+    "f5c80a87-5378-433c-9a3b-ceb3727c7475#rs2",
     "881c44ac-0837-4b74-9d1b-89c4729f741c#rs2"
    ],
    "stoettende": [
     "9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs2",
     "439269c8-9a1e-499d-9e8b-2893c90e8953#rs1",
-    "54de65dc-8326-445a-9021-3f8fd23da8a3#rs1",
+    "78999eaf-4b94-4684-b06d-440fb71e9c0b#rs2",
     "4ad2c6fc-2bf6-4df1-b8ab-0e687b5a3277#rs1",
     "ad18d8cf-1e2b-421e-bcba-835e555920e7#rs3",
     "2ba88282-ae27-4528-882d-ec9bce7966ba#rs2",
@@ -141,7 +145,7 @@
     "c110062f-0c4b-4f39-96e4-600e82d3b662#rs2",
     "c6b4ef84-b6d5-4ddc-b20c-fbc76ecbe63d#rs1",
     "102c4bcc-3e6a-43ee-8817-4bfa0168806d#rs2",
-    "f5c80a87-5378-433c-9a3b-ceb3727c7475#rs2",
+    "0b978d4b-ddd3-4982-b752-52da3c232793#rs2",
     "4e90e715-473b-4c0c-8cbb-8d370adea30f#rs2",
     "a9fdf3f6-287b-498e-b905-4e7190a75577#rs3",
     "8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs3",
@@ -158,7 +162,7 @@
   },
   {
    "titel": "Tilladelse meddelt uden forudgående screening af et screeningspligtigt projekt",
-   "gaeldende_praksis": "Er et screeningspligtigt projekt ikke screenet, er det uafklaret, om det er miljøvurderingspligtigt. En miljøgodkendelse, et tillæg hertil eller en udledningstilladelse kan da ikke meddeles, før screening er gennemført. En tilladelse meddelt uden denne afklaring lider af en væsentlig retlig mangel [c0c22ca5-a018-4555-aea7-7423d9e1248a#rs3][f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs5][3b126a5d-ffa6-47f9-a419-85153a523d62#rs3][b853cec6-769f-43ef-aa2b-6ba2dcb054e4#rs3]. Det gælder også, når myndigheden samtidig med tillægget har truffet en indirekte afgørelse om, at projektet ikke er omfattet [f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs5][3b126a5d-ffa6-47f9-a419-85153a523d62#rs3]. Nævnet har lagt vægt på, at væsentlige skadelige indvirkninger ikke kunne udelukkes [b853cec6-769f-43ef-aa2b-6ba2dcb054e4#rs3]. En ny tilladelse skal afvente screeningsafgørelse og om nødvendigt miljøvurdering [f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs5][3b126a5d-ffa6-47f9-a419-85153a523d62#rs3]. Linjen hænger tæt sammen med praksis om afledte tilladelser ved ugyldig screening.",
+   "gaeldende_praksis": "Når et screeningspligtigt projekt ikke er screenet, er det uafklaret, om det er miljøvurderingspligtigt. En miljøgodkendelse kan da ikke meddeles, før screening er gennemført, og en godkendelse meddelt uden screening lider af en væsentlig retlig mangel [c0c22ca5-a018-4555-aea7-7423d9e1248a#rs3]. Det samme gælder et tillæg til en miljøgodkendelse, der er meddelt samtidig med en (indirekte) afgørelse om, at projektet ikke er screeningspligtigt eller ikke omfattet af loven [f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs5][3b126a5d-ffa6-47f9-a419-85153a523d62#rs3]. Det gælder også en udledningstilladelse efter miljøbeskyttelseslovens § 28, når væsentlige skadelige indvirkninger ikke kan udelukkes [b853cec6-769f-43ef-aa2b-6ba2dcb054e4#rs3]. En ny tilladelse skal afvente screeningsafgørelse og om nødvendigt miljøvurdering [f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs5][3b126a5d-ffa6-47f9-a419-85153a523d62#rs3]. Afgørende er, at projektet faktisk er screeningspligtigt, og at der ikke foreligger en stillingtagen efter miljøvurderingsreglerne.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -179,12 +183,12 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Planer: ophævelse af screeningsafgørelse og endelig planvedtagelse samt offentliggørelse før vedtagelse",
-   "gaeldende_praksis": "En afgørelse om ikke at miljøvurdere skal offentligt bekendtgøres, og en eventuel miljøvurdering skal udarbejdes før planens endelige vedtagelse. Når nævnet ophæver eller hjemviser screeningsafgørelsen, ophæver det derfor som konsekvens også en allerede foretaget endelig vedtagelse af lokalplan og kommuneplantillæg [8e2e473e-d733-4f74-b4f8-e3433fe3ed54#rs4][52630c02-ef9f-4134-8e7f-c0b1232858db#rs2][5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs3]. Manglende offentliggørelse af en begrundet screeningsafgørelse før vedtagelsen indgik sammen med manglende screening i en ophævelse [44b568ae-687d-488b-8fbe-a14a3685c043#rs4]. Alle afgørelser er truffet efter den dagældende lov om miljøvurdering af planer og programmer.",
+   "titel": "Planers endelige vedtagelse, når screeningsafgørelsen ophæves eller hjemvises",
+   "gaeldende_praksis": "En afgørelse om ikke at miljøvurdere en plan skal offentligt bekendtgøres, og en eventuel miljøvurdering skal udarbejdes før planens endelige vedtagelse. Når nævnet ophæver eller hjemviser screeningsafgørelsen, ophæver det derfor som konsekvens også den endelige vedtagelse af lokalplan og kommuneplantillæg, hvis planen er vedtaget under klagesagen [8e2e473e-d733-4f74-b4f8-e3433fe3ed54#rs4][52630c02-ef9f-4134-8e7f-c0b1232858db#rs2][5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs3]. Manglende offentliggørelse af en begrundet screeningsafgørelse før vedtagelsen indgik sammen med manglende screening i en ophævelse [44b568ae-687d-488b-8fbe-a14a3685c043#rs4]. Praksis bygger på få og ensartede afgørelser.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2013-2018 efter den dagældende lov om miljøvurdering af planer og programmer og er ikke bekræftet efter miljøvurderingsloven fra 2017.",
+   "aktualitet_begrundelse": "Afgørelserne (2013-2018) er truffet efter den dagældende lov om miljøvurdering af planer og programmer, og praksis er ikke bekræftet efter miljøvurderingsloven fra 2017.",
    "ledende": [
     "52630c02-ef9f-4134-8e7f-c0b1232858db#rs2",
     "5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs3"
@@ -204,15 +208,16 @@
    ]
   },
   {
-   "titel": "Begrundelses- og formkrav til screeningsafgørelser og betydningen af formelle mangler",
-   "gaeldende_praksis": "Der stilles ikke formkrav til, hvordan screeningen eller screeningsafgørelsen udformes. Vurderingerne kan fremgå af planredegørelse, screeningsskema eller andre beslutningsdokumenter [06b1184a-6c34-435e-bd46-18790253b320#rs3][52630c02-ef9f-4134-8e7f-c0b1232858db#rs1], og et skema kan anses som et foreløbigt notat [7e242ee5-3575-40df-9681-5d8f33404da4#rs2]. Ved projekter kan afgørelsen begrundes ved henvisning til et vedlagt screeningsskema, supplerende information og bygherrens projektbeskrivelse [34714364-05e9-48ec-b288-c80f2565ae43#rs3][7786c7e3-857a-4250-83e9-c16ec7149ffa#rs2][befd9403-eb0c-4b4d-8405-e2265c0358d9#rs2]. Afgørelsen skal dog fremtræde som en forklaring på resultatet. Den skal angive hovedårsagerne og de relevante kriterier i bilag 2 (planer, dagældende lov) eller bilag 6 (projekter) [52630c02-ef9f-4134-8e7f-c0b1232858db#rs1][f9220bb6-e803-4a10-b9e8-2f3177f6d1e7#rs6][4a592896-44e2-4eeb-85b6-90af213c18e6#rs1]. En ren konklusion om, at der ikke er væsentlig påvirkning, uden angivelse af kriterier, faglige vurderinger og bestemmende hensyn, er en væsentlig mangel, der fører til ugyldighed. Det gælder også ved mindre planændringer [52630c02-ef9f-4134-8e7f-c0b1232858db#rs1][4a592896-44e2-4eeb-85b6-90af213c18e6#rs1]. Begrundelsespligten og væsentlighedsvurderingen er retlige spørgsmål, som nævnet prøver [06b1184a-6c34-435e-bd46-18790253b320#rs3][4a592896-44e2-4eeb-85b6-90af213c18e6#rs1]. Andre formelle mangler fører ikke automatisk til ugyldighed, men vurderes konkret. Manglende henvisning til retsregler var ikke afgørende, når de relevante kriterier var inddraget [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs2][45293cd3-2f12-4b10-8360-29d15aec6e23#rs4]. Anvendelse af forkert hjemmel er ikke en væsentlig overtrædelse, når de korrekte bilag 6-kriterier reelt er anvendt (foreløbig vurdering) [1b8bce6c-fb78-49e9-a96e-8f8f8ee129d5#rs3]. Manglende samlet sammenfattende redegørelse var ikke afgørende, når oplysningerne forelå [0a002eed-c64d-45d3-acec-c80e6a872cd2#rs2]. Udslagsgivende er, om grundlaget for vurderingen reelt fremgår.",
-   "udvikling": "Frem til 2016 angik praksis primært planscreening efter den dagældende lov med bilag 2 (2007-2014) [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs2][7e242ee5-3575-40df-9681-5d8f33404da4#rs2][06b1184a-6c34-435e-bd46-18790253b320#rs3][52630c02-ef9f-4134-8e7f-c0b1232858db#rs1][45293cd3-2f12-4b10-8360-29d15aec6e23#rs4]. Efter miljøvurderingsloven fra 2017 knyttes kravene til § 21, stk. 2, og bilag 6 [f9220bb6-e803-4a10-b9e8-2f3177f6d1e7#rs6][4a592896-44e2-4eeb-85b6-90af213c18e6#rs1], og siden 2024 er det gentagne gange fastslået, at der ikke er formkrav [34714364-05e9-48ec-b288-c80f2565ae43#rs3][7786c7e3-857a-4250-83e9-c16ec7149ffa#rs2][befd9403-eb0c-4b4d-8405-e2265c0358d9#rs2]. Ændringerne følger af lovskiftet; kernen – intet krav om samlet dokument, men krav om at grundlag og kriterier fremgår – er videreført.",
+   "titel": "Krav til screeningsafgørelsens form og begrundelse og betydningen af formelle mangler",
+   "gaeldende_praksis": "Der er ingen formkrav til screeningen eller screeningsafgørelsen, og der kræves ikke et samlet screeningsdokument [06b1184a-6c34-435e-bd46-18790253b320#rs3][52630c02-ef9f-4134-8e7f-c0b1232858db#rs1][34714364-05e9-48ec-b288-c80f2565ae43#rs3][7786c7e3-857a-4250-83e9-c16ec7149ffa#rs2][befd9403-eb0c-4b4d-8405-e2265c0358d9#rs2]. Vurderingen kan fremgå af planredegørelse, screeningsskema, projektbeskrivelse eller andre dokumenter, som afgørelsen henviser til eller vedlægger [06b1184a-6c34-435e-bd46-18790253b320#rs3][34714364-05e9-48ec-b288-c80f2565ae43#rs3][7786c7e3-857a-4250-83e9-c16ec7149ffa#rs2]. Det er uden betydning, i hvilken form screeningen er foretaget, når alle relevante oplysninger er inddraget [d198bd4e-d642-4cf6-90ae-db9038177734#rs2]. Afgørelsen skal dog begrundes med hovedårsagerne og med henvisning til de relevante kriterier i bilag 6 (projekter) eller bilag 2/3 (planer) og skal fremtræde som en forklaring på resultatet [f9220bb6-e803-4a10-b9e8-2f3177f6d1e7#rs6][4a592896-44e2-4eeb-85b6-90af213c18e6#rs1]. Begrundelsespligten er et retligt spørgsmål, som nævnet prøver [06b1184a-6c34-435e-bd46-18790253b320#rs3][4a592896-44e2-4eeb-85b6-90af213c18e6#rs1]. En afgørelse, der blot konkluderer, at der ikke er væsentlig påvirkning, uden at angive anvendte kriterier og faglige vurderinger, er ugyldig, også ved mindre planændringer [52630c02-ef9f-4134-8e7f-c0b1232858db#rs1][4a592896-44e2-4eeb-85b6-90af213c18e6#rs1]. Mindre formelle mangler fører derimod normalt ikke til ugyldighed, når kriterierne reelt er inddraget. Det gælder manglende eller forkert lovhenvisning [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs2][45293cd3-2f12-4b10-8360-29d15aec6e23#rs4][d6f9daef-e478-42ac-82ee-56631fd57b9a#rs3], afgørelse efter forkert hjemmel med anvendelse af de korrekte kriterier [1b8bce6c-fb78-49e9-a96e-8f8f8ee129d5#rs3] og en sammenfattende redegørelse, der ikke foreligger i én samlet form [0a002eed-c64d-45d3-acec-c80e6a872cd2#rs2]. Formuleringer i et screeningsskema om mulig væsentlig påvirkning kan læses som foreløbige notater, når myndighedens endelige vurdering fremgår [7e242ee5-3575-40df-9681-5d8f33404da4#rs2]. Afgørende er, om det af det samlede materiale fremgår, hvilke kriterier og faglige vurderinger afgørelsen bygger på.",
+   "udvikling": "Frem til 2016 byggede praksis på den dagældende lov om miljøvurdering af planer og programmer og forvaltningslovens § 24 [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs2][06b1184a-6c34-435e-bd46-18790253b320#rs3][52630c02-ef9f-4134-8e7f-c0b1232858db#rs1]. Efter miljøvurderingsloven fra 2017 forankres begrundelseskravet i § 21, stk. 2, og bilag 6 [f9220bb6-e803-4a10-b9e8-2f3177f6d1e7#rs6][4a592896-44e2-4eeb-85b6-90af213c18e6#rs1]. Kravene er i substansen de samme, og der er tale om et lovskift, ikke en praksisændring.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "52630c02-ef9f-4134-8e7f-c0b1232858db#rs1",
     "4a592896-44e2-4eeb-85b6-90af213c18e6#rs1",
+    "f9220bb6-e803-4a10-b9e8-2f3177f6d1e7#rs6",
     "7786c7e3-857a-4250-83e9-c16ec7149ffa#rs2"
    ],
    "stoettende": [
@@ -222,7 +227,8 @@
     "06b1184a-6c34-435e-bd46-18790253b320#rs3",
     "45293cd3-2f12-4b10-8360-29d15aec6e23#rs4",
     "1b8bce6c-fb78-49e9-a96e-8f8f8ee129d5#rs3",
-    "f9220bb6-e803-4a10-b9e8-2f3177f6d1e7#rs6",
+    "d6f9daef-e478-42ac-82ee-56631fd57b9a#rs3",
+    "d198bd4e-d642-4cf6-90ae-db9038177734#rs2",
     "34714364-05e9-48ec-b288-c80f2565ae43#rs3",
     "befd9403-eb0c-4b4d-8405-e2265c0358d9#rs2"
    ],
@@ -234,86 +240,33 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Intet krav om alternativer ved screening",
-   "gaeldende_praksis": "Ved en screeningsafgørelse stilles der ikke krav om belysning af alternativer, hverken for projekter efter § 21 [87ce2fa5-f459-48a4-8aaa-4d78379d7210#rs1][41878763-87b8-48b1-8cea-a1b74b134fbf#rs7][07e66001-3a16-4022-a58b-63ccbdd6752f#rs2] eller for planer og programmer efter § 10 [82bdc001-f354-40b3-9568-d02e3ef7f31d#rs3][dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs6][e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs1][fefd3ffa-f332-4231-b2c9-a0fe8e27fe67#rs3]. Krav om vurdering af rimelige alternativer gælder alene miljørapporten, når der skal gennemføres miljøvurdering [82bdc001-f354-40b3-9568-d02e3ef7f31d#rs3][dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs6][e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs1]. Alternativer indgår ikke blandt kriterierne i bilag 3 [fefd3ffa-f332-4231-b2c9-a0fe8e27fe67#rs3]. En klage over manglende alternativer rejser derfor ikke et retligt spørgsmål [87ce2fa5-f459-48a4-8aaa-4d78379d7210#rs1]. At myndigheden ikke har fulgt en høringsparts forslag om en anden placering, er ikke en mangel, så længe høringssvaret er indgået i behandlingen [07e66001-3a16-4022-a58b-63ccbdd6752f#rs2].",
+   "titel": "Afværgeforanstaltninger og vilkår i screeningsafgørelser",
+   "gaeldende_praksis": "Foranstaltninger til at undgå eller forebygge væsentlige skadelige indvirkninger kan indgå i screeningen, hvis bygherren selv har beskrevet dem i ansøgningen efter § 19, stk. 3. De skal da anføres i begrundelsen efter § 21, stk. 2 [1dbfe47e-f28e-4c9b-b88b-0cc7bbe10169#rs9][a425970c-2ad7-49dd-b94a-027ef316afbb#rs6]. Der er i så fald ikke tale om, at myndigheden fastsætter vilkår [a425970c-2ad7-49dd-b94a-027ef316afbb#rs6]. Beskrivelsen skal være tilstrækkeligt konkret og specifik, men det er ikke afgørende, at et mere detaljeret design- og tilladelsesgrundlag først udarbejdes senere [cb82a716-7f23-4601-b9b5-a34e09dc0389#rs2]. Myndigheden kan derimod ikke selv stille vilkår eller krav om afværgeforanstaltninger, der ikke er beskrevet i ansøgningen, da det forskyder grænsen for væsentlig indvirkning. Er der behov for vilkår for at holde projektet under denne grænse, skal der træffes afgørelse om miljøvurderingspligt [41dd7e7a-f67d-43ae-a941-b09237530ed2#rs1]. En gravegrænse, der er foreslået af andre hensyn og ikke nævnt i afgørelsen, eller et vilkår i en samtidig tilladelse, kan ikke bære en screeningsafgørelse [877e18d5-a4cd-435d-ba10-1cd834fe7e09#rs2]. Har bygherren ikke beskrevet særkender eller afværgeforanstaltninger, skal de ikke anføres [befd9403-eb0c-4b4d-8405-e2265c0358d9#rs8]. I en sag fra 2022 accepterede nævnet, at kommunen lagde vægt på, at krav ville blive fastsat i efterfølgende tilladelser [7b131060-e601-4dd0-bf89-a1ceddf3361b#rs5]. Her var foranstaltningerne dog beskrevet som en del af projektet (riste, LAR-anlæg), og afgørelsen kan derfor forenes med linjen.",
    "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "07e66001-3a16-4022-a58b-63ccbdd6752f#rs2",
-    "fefd3ffa-f332-4231-b2c9-a0fe8e27fe67#rs3",
-    "87ce2fa5-f459-48a4-8aaa-4d78379d7210#rs1"
-   ],
-   "stoettende": [
-    "82bdc001-f354-40b3-9568-d02e3ef7f31d#rs3",
-    "41878763-87b8-48b1-8cea-a1b74b134fbf#rs7",
-    "dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs6",
-    "e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-edd7ba4e723e50c1be60-5",
-   "periode_fra": "2020-10-05",
-   "periode_til": "2026-11-05",
-   "senest_bekraeftet": "2026-11-05",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Klageadgang og prøvelsens omfang ved screeningsafgørelser",
-   "gaeldende_praksis": "Nævnet prøver kun retlige spørgsmål ved screeningsafgørelser, herunder lovfortolkning og forvaltningsretlige regler og grundsætninger. Myndighedens skønsmæssige afvejning, hensigtsmæssighed og rimelighed prøves ikke [41878763-87b8-48b1-8cea-a1b74b134fbf#rs1][6b8ec3a1-b36e-40e6-ad10-acf1dccc1251#rs3][9fc1dee4-578e-4934-8c27-475ae04419ec#rs8]. Miljøvurderingsloven stiller alene krav til beslutningsgrundlag og procedurer, så spørgsmål om placering i OSD, fingerplan, lokalplan og grundvandsstrategi falder uden for prøvelsen [41878763-87b8-48b1-8cea-a1b74b134fbf#rs1]. Nævnet kan begrænse prøvelsen til de forhold, der er klaget over [6b8ec3a1-b36e-40e6-ad10-acf1dccc1251#rs3]. Er en plan udarbejdet efter en sektorlov uden klageadgang, kan afgørelsen om ikke at miljøvurdere påklages for retlige spørgsmål. Det gælder fx indsatsplaner, bekendtgørelser efter gødskningsloven og spildevandsplaner [ae7ec5f2-910d-42cb-80e1-66b49a87ee8c#rs1][ea10b6aa-ceaa-4eb3-8c01-5976b6b65412#rs1][dc595285-4c55-4d97-9949-3ccc3bcce516#rs1][a07464ba-d878-4336-8988-29710ad07ba6#rs1]. Prøvelsen omfatter også, om den endelige plan er ændret så meget, at den skal screenes på ny [e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs1]. Giver sektorloven klageadgang, som ved fredningsforslag, følges dennes regler [fefd3ffa-f332-4231-b2c9-a0fe8e27fe67#rs4]. Det forudsætter en påklagelig afgørelse. Udsendelse af ansøgningsmateriale i høring er ikke en afgørelse [32b145cd-7f2f-4a56-84ed-bc41d04ae8a9#rs1].",
-   "udvikling": "Klageadgangen for planer uden sektorklageadgang fulgte i 2016 af den dagældende lovs § 16, stk. 2 [ae7ec5f2-910d-42cb-80e1-66b49a87ee8c#rs1], og fra 2021 af miljøvurderingslovens § 48, stk. 3 [ea10b6aa-ceaa-4eb3-8c01-5976b6b65412#rs1][dc595285-4c55-4d97-9949-3ccc3bcce516#rs1][a07464ba-d878-4336-8988-29710ad07ba6#rs1]; der er tale om et lovskift uden ændring af praksis.",
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "6b8ec3a1-b36e-40e6-ad10-acf1dccc1251#rs3",
-    "dc595285-4c55-4d97-9949-3ccc3bcce516#rs1",
-    "9fc1dee4-578e-4934-8c27-475ae04419ec#rs8",
-    "32b145cd-7f2f-4a56-84ed-bc41d04ae8a9#rs1"
-   ],
-   "stoettende": [
-    "ae7ec5f2-910d-42cb-80e1-66b49a87ee8c#rs1",
-    "ea10b6aa-ceaa-4eb3-8c01-5976b6b65412#rs1",
-    "41878763-87b8-48b1-8cea-a1b74b134fbf#rs1",
-    "e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs1",
-    "a07464ba-d878-4336-8988-29710ad07ba6#rs1",
-    "fefd3ffa-f332-4231-b2c9-a0fe8e27fe67#rs4"
-   ],
-   "afvigende": [],
-   "id": "pl-edd7ba4e723e50c1be60-6",
-   "periode_fra": "2016-08-08",
-   "periode_til": "2026-11-05",
-   "senest_bekraeftet": "2026-11-05",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Afværgeforanstaltninger og særkender i screeningen",
-   "gaeldende_praksis": "Foranstaltninger, som bygherren selv har beskrevet i ansøgningen efter § 19, stk. 3, for at undgå eller forebygge væsentlige skadelige indvirkninger, kan indgå i screeningen. De skal da anføres i begrundelsen efter § 21, stk. 2 [7b131060-e601-4dd0-bf89-a1ceddf3361b#rs5][1dbfe47e-f28e-4c9b-b88b-0cc7bbe10169#rs9][a425970c-2ad7-49dd-b94a-027ef316afbb#rs6]. Der er i så fald ikke tale om, at myndigheden fastsætter vilkår [a425970c-2ad7-49dd-b94a-027ef316afbb#rs6]. Beskrivelsen skal være tilstrækkeligt konkret og specifik. At et mere detaljeret design- og tilladelsesgrundlag udarbejdes senere, er ikke i sig selv til hinder [cb82a716-7f23-4601-b9b5-a34e09dc0389#rs2]. Myndigheden kan derimod ikke selv stille vilkår eller krav om afværgeforanstaltninger, der ikke er beskrevet i ansøgningen. Det forskyder grænsen for væsentlig indvirkning, og er vilkår nødvendige, skal der træffes afgørelse om miljøvurderingspligt [41dd7e7a-f67d-43ae-a941-b09237530ed2#rs1]. En gravegrænse, som bygherren har foreslået af andre hensyn og som ikke er nævnt i afgørelsen, eller et ubegrundet vilkår i en samtidig tilladelse, kan ikke bære en afgørelse om ikke-pligt [877e18d5-a4cd-435d-ba10-1cd834fe7e09#rs2]. Har bygherren ikke fremlagt en beskrivelse efter § 19, stk. 3, skal myndigheden ikke anføre særkender eller afværgeforanstaltninger [befd9403-eb0c-4b4d-8405-e2265c0358d9#rs8]. Udfaldet afhænger af, om foranstaltningerne stammer fra bygherrens ansøgning og er konkrete.",
-   "udvikling": "I 2022 accepterede nævnet, at kommunen lagde vægt på, at krav ville blive fastsat i senere tilladelser, når de konkrete foranstaltninger fremgik af projektet [7b131060-e601-4dd0-bf89-a1ceddf3361b#rs5]. Fra 2024 er det præciseret, at myndigheden ikke selv kan fastsætte vilkår, og at foranstaltningerne skal være beskrevet af bygherren [41dd7e7a-f67d-43ae-a941-b09237530ed2#rs1][a425970c-2ad7-49dd-b94a-027ef316afbb#rs6]; forskellen kan forklares ud fra sagernes fakta og udgør en præcisering snarere end en ændring.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "41dd7e7a-f67d-43ae-a941-b09237530ed2#rs1",
     "a425970c-2ad7-49dd-b94a-027ef316afbb#rs6",
-    "877e18d5-a4cd-435d-ba10-1cd834fe7e09#rs2"
+    "877e18d5-a4cd-435d-ba10-1cd834fe7e09#rs2",
+    "cb82a716-7f23-4601-b9b5-a34e09dc0389#rs2"
    ],
    "stoettende": [
-    "7b131060-e601-4dd0-bf89-a1ceddf3361b#rs5",
-    "cb82a716-7f23-4601-b9b5-a34e09dc0389#rs2",
     "1dbfe47e-f28e-4c9b-b88b-0cc7bbe10169#rs9",
-    "befd9403-eb0c-4b4d-8405-e2265c0358d9#rs8"
+    "befd9403-eb0c-4b4d-8405-e2265c0358d9#rs8",
+    "7b131060-e601-4dd0-bf89-a1ceddf3361b#rs5"
    ],
    "afvigende": [],
-   "id": "pl-edd7ba4e723e50c1be60-7",
+   "id": "pl-edd7ba4e723e50c1be60-5",
    "periode_fra": "2022-06-28",
    "periode_til": "2026-08-26",
    "senest_bekraeftet": "2026-08-26",
    "lovskift_efter": []
   },
   {
-   "titel": "Screeningsafgørelsen er ikke en tilladelse",
-   "gaeldende_praksis": "En screeningsafgørelse er ikke en tilladelse, men en forudsætning for lovlig påbegyndelse. Den erstatter ikke andre nødvendige tilladelser, fx dispensation efter naturbeskyttelseslovens § 3 [d3402efb-8930-405b-ac7f-b3758d01f4e4#rs4][7c03db57-79d9-49f6-acfc-3d08fee98fe0#rs4]. Krav om overholdelse af grænser for fx støj og skyggekast kan stilles efter anden lovgivning. Der kræves derfor ikke typegodkendelse eller helt afstemte beregninger ved screeningen [d3402efb-8930-405b-ac7f-b3758d01f4e4#rs4]. Vilkår om driftstider kan ikke fastsættes i screeningsafgørelsen, men hører til sektortilladelsen, og overholdelse af de forudsatte driftsforhold er et tilsynsspørgsmål [667437de-4bd5-4a1c-80a6-b2735942d598#rs5].",
+   "titel": "Screeningsafgørelsens karakter – ikke en tilladelse, og forholdet til anden regulering",
+   "gaeldende_praksis": "En screeningsafgørelse er ikke en tilladelse, men en forudsætning for lovlig påbegyndelse, og den erstatter ikke andre tilladelser eller dispensationer, fx efter naturbeskyttelseslovens § 3 [d3402efb-8930-405b-ac7f-b3758d01f4e4#rs4][7c03db57-79d9-49f6-acfc-3d08fee98fe0#rs4]. Der kan derfor ikke stilles vilkår i screeningsafgørelsen, fx om driftstider. Sådanne vilkår hører til sektortilladelsen, og overholdelse af de forudsatte driftsforhold er et tilsynsspørgsmål [667437de-4bd5-4a1c-80a6-b2735942d598#rs5]. Det kræves ikke, at der ved screeningen foreligger typegodkendelse eller helt afstemte støj- og skyggeberegninger, når grænser kan håndhæves efter anden lovgivning [d3402efb-8930-405b-ac7f-b3758d01f4e4#rs4].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -326,22 +279,75 @@
     "7c03db57-79d9-49f6-acfc-3d08fee98fe0#rs4"
    ],
    "afvigende": [],
-   "id": "pl-edd7ba4e723e50c1be60-8",
+   "id": "pl-edd7ba4e723e50c1be60-6",
    "periode_fra": "2020-11-20",
    "periode_til": "2026-06-10",
    "senest_bekraeftet": "2026-06-10",
    "lovskift_efter": []
   },
   {
-   "titel": "Udgangspunkt i faktiske lovlige aktiviteter ved screening af ændringer",
-   "gaeldende_praksis": "Efter nævnets praksis tages der ved vurderingen efter miljøvurderingsloven udgangspunkt i de faktiske (lovlige) aktiviteter, ikke i et tidligere tilladt, men ikke udnyttet aktivitetsniveau [b14c35cb-5c6f-43f0-ac20-58030b176053#rs1][f5c80a87-5378-433c-9a3b-ceb3727c7475#rs1][543afe92-3d31-41eb-9c17-362f3b609913#rs1]. En screeningsafgørelse, der vurderer projektet som en reduktion i forhold til den tilladte mængde, er truffet på forkert grundlag og lider af en væsentlig retlig mangel, hvis projektet reelt er en stigning i forhold til de faktiske forhold. Det gælder vandindvinding [b14c35cb-5c6f-43f0-ac20-58030b176053#rs1][f5c80a87-5378-433c-9a3b-ceb3727c7475#rs1] og antal flyoperationer [543afe92-3d31-41eb-9c17-362f3b609913#rs1]. Afgørende er, at myndighedens vurdering af påvirkninger, fx af natur, arter, vandløb og støj, bygger på den fejlagtige sammenligning.",
+   "titel": "Ingen krav om alternativer ved screening",
+   "gaeldende_praksis": "Ved screening af planer og programmer (§ 10) og projekter (§ 21) stilles der ikke krav om inddragelse eller belysning af alternativer, herunder alternative placeringer [87ce2fa5-f459-48a4-8aaa-4d78379d7210#rs1][82bdc001-f354-40b3-9568-d02e3ef7f31d#rs3][41878763-87b8-48b1-8cea-a1b74b134fbf#rs7][dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs6][07e66001-3a16-4022-a58b-63ccbdd6752f#rs2][e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs1]. Vurdering af rimelige alternativer kræves kun i miljørapporten, når der skal gennemføres miljøvurdering [82bdc001-f354-40b3-9568-d02e3ef7f31d#rs3][dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs6][e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs1]. Alternativer indgår ikke blandt kriterierne i bilag 3 [fefd3ffa-f332-4231-b2c9-a0fe8e27fe67#rs3]. En klage over manglende alternativer rejser derfor ikke et retligt spørgsmål, og nævnet har i et tilfælde afvist klagepunktet [87ce2fa5-f459-48a4-8aaa-4d78379d7210#rs1]. Det er heller ikke en mangel, at myndigheden ikke har fulgt en høringsparts forslag om en anden placering, når høringssvaret er indgået i behandlingen [07e66001-3a16-4022-a58b-63ccbdd6752f#rs2].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "87ce2fa5-f459-48a4-8aaa-4d78379d7210#rs1",
+    "07e66001-3a16-4022-a58b-63ccbdd6752f#rs2",
+    "fefd3ffa-f332-4231-b2c9-a0fe8e27fe67#rs3"
+   ],
+   "stoettende": [
+    "82bdc001-f354-40b3-9568-d02e3ef7f31d#rs3",
+    "41878763-87b8-48b1-8cea-a1b74b134fbf#rs7",
+    "dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs6",
+    "e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-edd7ba4e723e50c1be60-7",
+   "periode_fra": "2020-10-05",
+   "periode_til": "2026-11-05",
+   "senest_bekraeftet": "2026-11-05",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Klageadgang og prøvelsens omfang ved screeningsafgørelser",
+   "gaeldende_praksis": "Nævnet prøver kun retlige spørgsmål ved screeningsafgørelser, herunder lovfortolkning og forvaltningsretlige regler og grundsætninger. Det prøver ikke myndighedens skønsmæssige vurdering og afvejning eller hensigtsmæssighed [41878763-87b8-48b1-8cea-a1b74b134fbf#rs1][6b8ec3a1-b36e-40e6-ad10-acf1dccc1251#rs3][9fc1dee4-578e-4934-8c27-475ae04419ec#rs8]. Nævnet kan begrænse prøvelsen til de forhold, der er klaget over [6b8ec3a1-b36e-40e6-ad10-acf1dccc1251#rs3]. Miljøvurderingsloven stiller alene krav til grundlag og procedure, så placeringsspørgsmål og forholdet til fingerplan, lokalplan og grundvandsstrategi kan ikke behandles [41878763-87b8-48b1-8cea-a1b74b134fbf#rs1]. Er en plan udarbejdet efter en lov uden klageadgang (vandforsyningsloven, gødskningsloven, spildevandsplaner efter miljøbeskyttelseslovens § 32), kan afgørelsen om ikke at miljøvurdere påklages for så vidt angår retlige spørgsmål [ae7ec5f2-910d-42cb-80e1-66b49a87ee8c#rs1][ea10b6aa-ceaa-4eb3-8c01-5976b6b65412#rs1][dc595285-4c55-4d97-9949-3ccc3bcce516#rs1][a07464ba-d878-4336-8988-29710ad07ba6#rs1]. Prøvelsen omfatter også, om den endelige plan er ændret så meget, at den skal screenes på ny [e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs1]. Screeningsafgørelser om fredningsforslag påklages efter naturbeskyttelseslovens klageregler [fefd3ffa-f332-4231-b2c9-a0fe8e27fe67#rs4]. Det er en forudsætning for klage, at der er truffet en afgørelse. Udsendelse af ansøgningsmateriale i høring er ikke en påklagelig afgørelse [32b145cd-7f2f-4a56-84ed-bc41d04ae8a9#rs1].",
+   "udvikling": "Før 2017 byggede klageadgangen for planer på den dagældende lovs § 16, stk. 2 [ae7ec5f2-910d-42cb-80e1-66b49a87ee8c#rs1], og efter 2017 på miljøvurderingslovens § 48, stk. 3 [ea10b6aa-ceaa-4eb3-8c01-5976b6b65412#rs1][dc595285-4c55-4d97-9949-3ccc3bcce516#rs1]. Der er tale om et lovskift uden ændring af praksis.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "41878763-87b8-48b1-8cea-a1b74b134fbf#rs1",
+    "6b8ec3a1-b36e-40e6-ad10-acf1dccc1251#rs3",
+    "dc595285-4c55-4d97-9949-3ccc3bcce516#rs1",
+    "32b145cd-7f2f-4a56-84ed-bc41d04ae8a9#rs1"
+   ],
+   "stoettende": [
+    "ae7ec5f2-910d-42cb-80e1-66b49a87ee8c#rs1",
+    "ea10b6aa-ceaa-4eb3-8c01-5976b6b65412#rs1",
+    "e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs1",
+    "9fc1dee4-578e-4934-8c27-475ae04419ec#rs8",
+    "a07464ba-d878-4336-8988-29710ad07ba6#rs1",
+    "fefd3ffa-f332-4231-b2c9-a0fe8e27fe67#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-edd7ba4e723e50c1be60-8",
+   "periode_fra": "2016-08-08",
+   "periode_til": "2026-11-05",
+   "senest_bekraeftet": "2026-11-05",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Referencegrundlaget ved screening af ændringer – faktiske lovlige aktiviteter",
+   "gaeldende_praksis": "Efter nævnets praksis skal der ved vurderingen efter miljøvurderingsloven tages udgangspunkt i de faktiske (lovlige) aktiviteter, ikke i et tidligere tilladt, men ikke udnyttet, niveau [b14c35cb-5c6f-43f0-ac20-58030b176053#rs1][f5c80a87-5378-433c-9a3b-ceb3727c7475#rs1][543afe92-3d31-41eb-9c17-362f3b609913#rs1]. En screeningsafgørelse, der vurderer projektet som en reduktion i forhold til den tilladte mængde, men reelt indebærer en stigning i forhold til det faktiske niveau, er truffet på forkert grundlag og lider af en væsentlig retlig mangel. Det er tilfældet både for vandindvinding [b14c35cb-5c6f-43f0-ac20-58030b176053#rs1][f5c80a87-5378-433c-9a3b-ceb3727c7475#rs1] og for flyoperationer og støj [543afe92-3d31-41eb-9c17-362f3b609913#rs1]. Afgørende er, om myndighedens vurdering af påvirkningen af fx natur, bilag IV-arter, boringer eller naboer bygger på sammenligningen med det tilladte niveau.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "543afe92-3d31-41eb-9c17-362f3b609913#rs1",
-    "b14c35cb-5c6f-43f0-ac20-58030b176053#rs1"
+    "b14c35cb-5c6f-43f0-ac20-58030b176053#rs1",
+    "543afe92-3d31-41eb-9c17-362f3b609913#rs1"
    ],
    "stoettende": [
     "f5c80a87-5378-433c-9a3b-ceb3727c7475#rs1"
@@ -354,23 +360,46 @@
    "lovskift_efter": []
   },
   {
+   "titel": "Screening af fredningsforslag – sagsrejsers rolle og prøvelsen af vurderingen",
+   "gaeldende_praksis": "Det er foreneligt med kompetencefordelingen i miljøvurderingsloven, at sagsrejser, fx Danmarks Naturfredningsforening eller en kommune, efter Miljøstyrelsens skrivelse af 22. maj 2018 tilvejebringer det faktiske grundlag for screeningen af et fredningsforslag [4bfb45c3-13f4-4017-82ed-9c21e68f3a44#rs1][5339f816-0aff-4b87-b5c4-8bce0b6bf8cd#rs2][9ab09aad-4a5a-4bbe-bc71-14117b3bd754#rs1]. Det forudsætter, at fredningsnævnet selvstændigt vurderer oplysningerne og indestår for deres rigtighed. Nævnet har lagt vægt på, at klagen ikke gav grund til at antage, at oplysningerne var mangelfulde eller urigtige [5339f816-0aff-4b87-b5c4-8bce0b6bf8cd#rs2][9ab09aad-4a5a-4bbe-bc71-14117b3bd754#rs1]. Nævnet har ikke tilsidesat screeningsvurderinger af fredningsforslag, der alene muliggør naturpleje og øget rekreativ færdsel [bd4e68f9-bd31-4ce2-9880-1add9bc86515#rs2], eller som ved fx krav om genplantning tager hensyn til kulturmiljø og natur [fefd3ffa-f332-4231-b2c9-a0fe8e27fe67#rs2].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "5339f816-0aff-4b87-b5c4-8bce0b6bf8cd#rs2",
+    "9ab09aad-4a5a-4bbe-bc71-14117b3bd754#rs1"
+   ],
+   "stoettende": [
+    "4bfb45c3-13f4-4017-82ed-9c21e68f3a44#rs1",
+    "bd4e68f9-bd31-4ce2-9880-1add9bc86515#rs2",
+    "fefd3ffa-f332-4231-b2c9-a0fe8e27fe67#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-edd7ba4e723e50c1be60-10",
+   "periode_fra": "2020-06-23",
+   "periode_til": "2026-11-05",
+   "senest_bekraeftet": "2026-11-05",
+   "lovskift_efter": []
+  },
+  {
    "titel": "Ophævelse af screeningsafgørelser, der ikke længere er aktuelle",
-   "gaeldende_praksis": "Nævnet ophæver en påklaget screeningsafgørelse som ikke længere aktuel, når den ikke vil blive udnyttet. Det gælder, når bygherre har revideret projektet og bekræftet ikke at ville udnytte afgørelsen [7d70513f-c50f-4c6d-a768-776be8e7405e#rs1], når ansøgningen er trukket tilbage og tilbagetrækningen bekræftet over for nævnet [2bcc8e95-3a70-4197-a6dd-6489328e0b55#rs1], når ansøger oplyser, at afgørelserne ikke længere udnyttes [cab7e016-e02e-4f63-8a9d-7fe6c25d6d72#rs1], og når myndigheden har oplyst, at der skal udarbejdes et nyt planforslag [0c564815-1997-45cb-98db-a7c7cff9632e#rs1]. Det samme gælder, når projektet ikke kan realiseres, fordi nævnet samtidig har nægtet nødvendig dispensation efter naturbeskyttelseslovens § 3 [40cb5103-7673-41a0-8fb6-7584ad429545#rs1]. Nævnet lægger vægt på bygherrens eller myndighedens bekræftelse over for nævnet. En ny aktivitet må afvente ny afgørelse [cab7e016-e02e-4f63-8a9d-7fe6c25d6d72#rs1][0c564815-1997-45cb-98db-a7c7cff9632e#rs1].",
+   "gaeldende_praksis": "Nævnet ophæver en påklaget screeningsafgørelse som ikke længere aktuel i flere situationer. Det gælder, når bygherre har revideret projektet og bekræftet ikke at ville udnytte afgørelsen [7d70513f-c50f-4c6d-a768-776be8e7405e#rs1], når bygherre har trukket ansøgningen tilbage [2bcc8e95-3a70-4197-a6dd-6489328e0b55#rs1], og når ansøger oplyser, at afgørelserne ikke længere udnyttes [cab7e016-e02e-4f63-8a9d-7fe6c25d6d72#rs1]. Det gælder også, når myndigheden vil udarbejde et nyt planforslag [0c564815-1997-45cb-98db-a7c7cff9632e#rs1], og når projektet ikke kan realiseres, fordi dispensation efter naturbeskyttelseslovens § 3 er udelukket [40cb5103-7673-41a0-8fb6-7584ad429545#rs1]. Afgørende er en bekræftelse fra bygherre eller myndighed eller et forhold, der udelukker realisering. Nye projekter eller planer må herefter behandles på ny efter miljøvurderingsloven [cab7e016-e02e-4f63-8a9d-7fe6c25d6d72#rs1][0c564815-1997-45cb-98db-a7c7cff9632e#rs1].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
+    "7d70513f-c50f-4c6d-a768-776be8e7405e#rs1",
     "40cb5103-7673-41a0-8fb6-7584ad429545#rs1",
-    "cab7e016-e02e-4f63-8a9d-7fe6c25d6d72#rs1",
     "0c564815-1997-45cb-98db-a7c7cff9632e#rs1"
    ],
    "stoettende": [
-    "7d70513f-c50f-4c6d-a768-776be8e7405e#rs1",
-    "2bcc8e95-3a70-4197-a6dd-6489328e0b55#rs1"
+    "2bcc8e95-3a70-4197-a6dd-6489328e0b55#rs1",
+    "cab7e016-e02e-4f63-8a9d-7fe6c25d6d72#rs1"
    ],
    "afvigende": [],
-   "id": "pl-edd7ba4e723e50c1be60-10",
+   "id": "pl-edd7ba4e723e50c1be60-11",
    "periode_fra": "2022-10-27",
    "periode_til": "2024-12-12",
    "senest_bekraeftet": "2024-12-12",
@@ -379,68 +408,50 @@
    ]
   },
   {
-   "titel": "Oplysningsgrundlaget for screeningen og myndighedens spillerum",
-   "gaeldende_praksis": "En screening er en foreløbig vurdering på grundlag af bygherrens oplysninger, allerede foreliggende viden og almene erfaringer. Der må accepteres et vist spillerum, mens behov for mere indgående undersøgelser taler for miljøvurderingspligt [55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs5][9fc1dee4-578e-4934-8c27-475ae04419ec#rs8]. Det er ikke i sig selv en mangel, at myndigheden bygger på ansøgers oplysninger [936da993-220a-4c43-9d19-b6b4cb95bfa7#rs3], og bygherren kan indsende supplerende oplysninger efter ansøgningen [a425970c-2ad7-49dd-b94a-027ef316afbb#rs10]. Nævnet tilsidesatte ikke en screening, der byggede på en opdateret og suppleret ansøgning frem for en ældre erklæring [55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs5]. Loven kræver ikke særlige metoder, fx visualiseringer eller lytteundersøgelser, når de anvendte metoder er egnede [40d71360-3dcc-459a-b0d0-4aa5fa0b9f1d#rs10][40ed9f3f-094d-4751-9a87-770fe06747cb#rs2]. Er beskyttelsesbehovet for fx sårbart grundvand ukendt ved screeningen, er påvirkningen ikke tilstrækkeligt belyst [6e996ec7-8d69-4432-b493-25a48433c16b#rs2]. Kravet om skriftlig ansøgning fra bygherren i §§ 18-19 er et formkrav. En screeningsafgørelse truffet uden skriftlig ansøgning, på grundlag af et skema udfyldt af myndigheden og et møde, lider af en væsentlig retlig mangel [a9fdf3f6-287b-498e-b905-4e7190a75577#rs2].",
+   "titel": "Screeningens oplysningsgrundlag og myndighedens spillerum",
+   "gaeldende_praksis": "En screening er en foreløbig vurdering på grundlag af bygherrens oplysninger, allerede foreliggende viden og almene erfaringer, hvor der må accepteres et vist spillerum. Behov for mere indgående undersøgelser taler for miljøvurderingspligt [762cc3bd-a46b-47ba-b102-576900864e82#rs3][55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs5][9fc1dee4-578e-4934-8c27-475ae04419ec#rs8]. Det er ikke en mangel i sig selv, at myndigheden bygger på ansøgers oplysninger [936da993-220a-4c43-9d19-b6b4cb95bfa7#rs3], eller at bygherren indsender supplerende oplysninger efter ansøgningen [a425970c-2ad7-49dd-b94a-027ef316afbb#rs10]. Kravet om skriftlig ansøgning fra bygherren (§§ 18-19) er dog et formkrav. En screeningsafgørelse truffet uden skriftlig ansøgning lider af en væsentlig retlig mangel [a9fdf3f6-287b-498e-b905-4e7190a75577#rs2]. Screeningen skal kun omfatte det ansøgte projekt [762cc3bd-a46b-47ba-b102-576900864e82#rs3]. Der kræves ikke særlige metoder som visualiseringer, når påvirkningen er vurderet ud fra oplysninger om projektets udformning [40d71360-3dcc-459a-b0d0-4aa5fa0b9f1d#rs10]. Tilsvarende kræves ingen bestemte undersøgelsesmetoder i en miljøkonsekvensrapport, når de anvendte metoder er egnede [40ed9f3f-094d-4751-9a87-770fe06747cb#rs2]. Kender myndigheden ikke de nødvendige beskyttelsesforanstaltninger, fx for sårbart grundvand, indikerer det, at påvirkningen ikke er tilstrækkeligt belyst [6e996ec7-8d69-4432-b493-25a48433c16b#rs2]. Nævnet tilsidesætter ikke en vurdering, når kriterierne er inddraget, berørte myndigheder hørt og der ikke er påvist konkrete mangler [dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs5].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs5",
-    "9fc1dee4-578e-4934-8c27-475ae04419ec#rs8",
-    "a9fdf3f6-287b-498e-b905-4e7190a75577#rs2"
+    "762cc3bd-a46b-47ba-b102-576900864e82#rs3",
+    "a9fdf3f6-287b-498e-b905-4e7190a75577#rs2",
+    "6e996ec7-8d69-4432-b493-25a48433c16b#rs2"
    ],
    "stoettende": [
     "936da993-220a-4c43-9d19-b6b4cb95bfa7#rs3",
-    "6e996ec7-8d69-4432-b493-25a48433c16b#rs2",
+    "dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs5",
     "40d71360-3dcc-459a-b0d0-4aa5fa0b9f1d#rs10",
+    "9fc1dee4-578e-4934-8c27-475ae04419ec#rs8",
     "40ed9f3f-094d-4751-9a87-770fe06747cb#rs2",
     "a425970c-2ad7-49dd-b94a-027ef316afbb#rs10"
    ],
    "afvigende": [],
-   "id": "pl-edd7ba4e723e50c1be60-11",
+   "id": "pl-edd7ba4e723e50c1be60-12",
    "periode_fra": "2020-03-13",
    "periode_til": "2026-08-26",
    "senest_bekraeftet": "2026-08-26",
    "lovskift_efter": []
   },
   {
-   "titel": "Screening af fredningsforslag",
-   "gaeldende_praksis": "Det er foreneligt med kompetencefordelingen i miljøvurderingsloven, at fredningsrejser tilvejebringer det faktiske grundlag for screeningen efter Miljøstyrelsens skrivelse af 22. maj 2018. Forudsætningen er, at fredningsnævnet indestår for oplysningerne og selvstændigt vurderer dem [5339f816-0aff-4b87-b5c4-8bce0b6bf8cd#rs2][9ab09aad-4a5a-4bbe-bc71-14117b3bd754#rs1]. Nævnet har lagt vægt på, at klagen ikke gav anledning til at antage, at oplysningerne var mangelfulde [5339f816-0aff-4b87-b5c4-8bce0b6bf8cd#rs2][9ab09aad-4a5a-4bbe-bc71-14117b3bd754#rs1]. Nævnet har ikke fundet grundlag for at tilsidesætte vurderinger af, at fredningsforslag ikke er miljøvurderingspligtige. Der er lagt vægt på, at forslaget alene muliggør naturpleje og øget rekreativ færdsel, på besigtigelse [bd4e68f9-bd31-4ce2-9880-1add9bc86515#rs2] og på, at bestemmelserne tager hensyn til kulturmiljø og natur, fx ved krav om genplantning [fefd3ffa-f332-4231-b2c9-a0fe8e27fe67#rs2].",
+   "titel": "Offentliggørelse af screeningsafgørelser",
+   "gaeldende_praksis": "Miljøvurderingsloven kræver ikke, at selve screeningen offentliggøres. Offentliggørelse af screeningsafgørelsen på myndighedens hjemmeside opfylder kravet i § 36 [215e1da8-4828-4cf8-b88b-83b6437cc55b#rs5][a425970c-2ad7-49dd-b94a-027ef316afbb#rs4]. For planer skal en afgørelse om ikke at miljøvurdere offentliggøres med begrundelse og klagevejledning før planens endelige vedtagelse. Manglende offentliggørelse indgik i en ophævelse [44b568ae-687d-488b-8fbe-a14a3685c043#rs4].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "9ab09aad-4a5a-4bbe-bc71-14117b3bd754#rs1",
-    "bd4e68f9-bd31-4ce2-9880-1add9bc86515#rs2"
+    "215e1da8-4828-4cf8-b88b-83b6437cc55b#rs5",
+    "a425970c-2ad7-49dd-b94a-027ef316afbb#rs4"
    ],
    "stoettende": [
-    "5339f816-0aff-4b87-b5c4-8bce0b6bf8cd#rs2",
-    "fefd3ffa-f332-4231-b2c9-a0fe8e27fe67#rs2"
+    "44b568ae-687d-488b-8fbe-a14a3685c043#rs4"
    ],
-   "afvigende": [],
-   "id": "pl-edd7ba4e723e50c1be60-12",
-   "periode_fra": "2020-09-30",
-   "periode_til": "2026-11-05",
-   "senest_bekraeftet": "2026-11-05",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Offentliggørelse af screeningsafgørelser efter § 36",
-   "gaeldende_praksis": "Der er ikke krav om, at selve screeningen offentliggøres. Offentliggørelse af screeningsafgørelsen på myndighedens hjemmeside opfylder kravet i miljøvurderingslovens § 36 [215e1da8-4828-4cf8-b88b-83b6437cc55b#rs5][a425970c-2ad7-49dd-b94a-027ef316afbb#rs4]. Det gælder også, når offentliggørelsen sker samme dag eller få dage efter afgørelsen [215e1da8-4828-4cf8-b88b-83b6437cc55b#rs5][a425970c-2ad7-49dd-b94a-027ef316afbb#rs4]. Praksis er sparsom.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "a425970c-2ad7-49dd-b94a-027ef316afbb#rs4",
-    "215e1da8-4828-4cf8-b88b-83b6437cc55b#rs5"
-   ],
-   "stoettende": [],
    "afvigende": [],
    "id": "pl-edd7ba4e723e50c1be60-13",
-   "periode_fra": "2020-07-17",
+   "periode_fra": "2018-07-26",
    "periode_til": "2026-08-26",
    "senest_bekraeftet": "2026-08-26",
    "lovskift_efter": []

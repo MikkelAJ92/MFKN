@@ -6,10 +6,11 @@
   "key": "miljøgodkendelsesbekendtgørelsen § 6",
   "klynge": null
  },
- "antal_udsagn": 10,
+ "antal_udsagn": 11,
  "input_ids": [
   "8e38ad8e-00b1-421a-a9d9-aba85991dc14#rs1",
   "241f934a-cf84-4094-8db6-3651ac0bc827#rs1",
+  "b2da9f2a-af56-48fe-b574-386d2bf6db93#rs1",
   "3bf84dfd-6c24-4808-84e7-ec8a09ddb081#rs1",
   "96153bd2-004e-483b-91f9-622267166b5d#rs3",
   "5cbffbee-1bba-42b9-9d89-aa074f79be39#rs2",
@@ -19,38 +20,37 @@
   "b57c14a9-e465-4fee-ae60-05c06b7036ef#rs6",
   "2efd8b60-1dd1-437e-9618-462b27520efe#rs6"
  ],
- "input_hash": "1d5d3c8d36ecbe96",
+ "input_hash": "7032eaf60f116032",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 6803,
-  "output_tokens": 3842,
+  "input_tokens": 7517,
+  "output_tokens": 3651,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Oplysningsgrundlaget i sager om miljøgodkendelse – særligt krav til støjdokumentation\",\"gaeldende_praksis\":\"Godkendelsesmyndigheden skal efter officialprincippet sikre, at ansøgningsmaterialet har den nødvendige kvalitet og giver et retvisende billede af virksomhedens forurening, så der kan træffes en forsvarlig og lovlig afgørelse. Omfanget og detaljeringsgraden afhænger af den konkrete sag [1d1492be-0230-46be-ad5a-8ac66dc3079f#rs2] [5cbffbee-1bba-42b9-9d89-aa074f79be39#rs2]. For støj stiller nævnet konkrete krav. Skal ansøgningen indeholde en beregning som \\\"Miljømåling – ekstern støj\\\", skal dokumentationen opfylde kvalitetskravene til miljømålinger. Den skal bl.a. beskrive alle betydende støjkilder, driftstider, støjbelastningen i natperioden og baggrundsstøj. Væsentlige mangler herved er en væsentlig mangel ved godkendelsesgrundlaget [3bf84dfd-6c24-4808-84e7-ec8a09ddb081#rs1]. Alle beregningsforudsætninger skal dokumenteres. Afviger ansøger fra de generelle forudsætninger i Miljøstyrelsens vejledning, fx en lavere fuld gas-andel ved motorsportsbaner, skal det dokumenteres, at de ændrede forudsætninger er mere retvisende. Henvisning til uspecificerede målinger på andre anlæg er ikke nok [c144d7ec-cb98-4c7e-a581-031b48bd8c44#rs1]. Kan en aktivitet foregå på et større areal, skal myndigheden sandsynliggøre, at støjkildernes placering i kortlægningen er den mest belastende eller i øvrigt retvisende. Supplerende beregninger på et andet scenarie kan ikke bruges til sammenligning [f0dc2feb-a82c-4088-bd90-7382b213b632#rs1]. Den samlede støjpåvirkning skal omfatte intern kørsel, udendørs aktiviteter og virksomhedens egne adgangsveje [2efd8b60-1dd1-437e-9618-462b27520efe#rs6]. Det samme gælder støjkilder som skibes hjælpemaskineri [1d1492be-0230-46be-ad5a-8ac66dc3079f#rs2]. Når det ikke er sandsynliggjort, at støjgrænserne kan overholdes, lider afgørelsen af en væsentlig retlig mangel, og den ophæves og hjemvises [f0dc2feb-a82c-4088-bd90-7382b213b632#rs1] [2efd8b60-1dd1-437e-9618-462b27520efe#rs6]. Vilkårene skal svare til forudsætningerne i støjberegningen, fx antal operationer og fravær af natflyvning. Er det ikke tilfældet, kan nævnet selv tilpasse vilkårene, når parterne er enige om projekttilpasningen [b57c14a9-e465-4fee-ae60-05c06b7036ef#rs6]. Afgørende fakta er, om væsentlige støjkilder, driftsperioder eller arealer er udeladt, og om afvigende eller usikre forudsætninger er udokumenterede, fx \\\"formodentlig\\\" mest belastende placering. Hvor der foreligger en konkret og dækkende dokumentation, tilsidesætter nævnet ikke myndighedens vurdering af oplysningernes tilstrækkelighed [5cbffbee-1bba-42b9-9d89-aa074f79be39#rs2].\",\"udvikling\":\"Afgørelserne henviser til forskellige stykker i § 6 (stk. 4, 5 og 9) om ansøgningens indhold. Det afspejler ændrede bekendtgørelsesversioner og ikke en ændring i praksis. Kravene er anvendt konsistent fra 2021 til 2026.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"3bf84dfd-6c24-4808-84e7-ec8a09ddb081#rs1\",\"c144d7ec-cb98-4c7e-a581-031b48bd8c44#rs1\",\"f0dc2feb-a82c-4088-bd90-7382b213b632#rs1\",\"2efd8b60-1dd1-437e-9618-462b27520efe#rs6\"],\"stoettende\":[\"1d1492be-0230-46be-ad5a-8ac66dc3079f#rs2\",\"b57c14a9-e465-4fee-ae60-05c06b7036ef#rs6\",\"5cbffbee-1bba-42b9-9d89-aa074f79be39#rs2\"],\"afvigende\":[]},{\"titel\":\"Fordeling af godkendelses- og tilsynskompetence mellem kommune og stat\",\"gaeldende_praksis\":\"Nævnet har en særlig kompetence til at afgøre tvivl om, hvorvidt en listevirksomhed skal godkendes af kommunen eller staten, herunder om hoved- og bivirksomhed. Den omfatter ikke spørgsmålet om, hvem der er tilsynsmyndighed. Foreligger der ikke en påklagelig afgørelse, afviser nævnet at behandle en tvist om rette tilsynsmyndighed [8e38ad8e-00b1-421a-a9d9-aba85991dc14#rs1]. Har staten truffet en påklagelig afgørelse, har nævnet lagt til grund, at Miljøstyrelsen fører tilsyn med kommunalt ejede eller drevne deponeringsanlæg, også når de overgår til passiv tilstand. Tilsynet omfatter tilknyttede biaktiviteter, fx en omlasteplads, selv om kompetencen over disse ikke har udtrykkelig hjemmel men følger af et orienteringsbrev fra 2007. Nævnet betegnede det uklare grundlag som uheldigt og anerkendte kompetencen \\\"indtil videre\\\" [241f934a-cf84-4094-8db6-3651ac0bc827#rs1]. Praksis er sparsom og knytter sig til konkrete konstellationer.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"De to afgørelser er fra 2010 og 2012 og truffet under ældre bekendtgørelser og af Miljøklagenævnet/Natur- og Miljøklagenævnet, og nævnet betegnede selv grundlaget for biaktiviteterne som foreløbigt.\",\"ledende\":[\"241f934a-cf84-4094-8db6-3651ac0bc827#rs1\",\"8e38ad8e-00b1-421a-a9d9-aba85991dc14#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Godkendelse meddelt efter forkert listepunkt (bilag 2 i stedet for bilag 1)\",\"gaeldende_praksis\":\"Har myndigheden placeret aktiviteterne under et forkert listepunkt og meddelt godkendelse som bilag 2-virksomhed, selv om virksomheden er omfattet af bilag 1, er afgørelsen behæftet med en væsentlig retlig mangel og ophæves. Nævnet lagde vægt på, at de særlige krav til bilag 1-virksomheder ikke var varetaget. Det gælder krav til ansøgningsoplysninger, basistilstandsrapport, offentlighedsprocedure, vilkår, BAT-konklusioner og offentliggørelse [96153bd2-004e-483b-91f9-622267166b5d#rs3]. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"96153bd2-004e-483b-91f9-622267166b5d#rs3\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:32",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Krav til støjdokumentation i ansøgning om miljøgodkendelse og sammenhæng med vilkår\",\"gaeldende_praksis\":\"Godkendelsesmyndigheden skal sikre, at ansøgningsmaterialet har den nødvendige kvalitet og giver et retvisende billede af virksomhedens forurening, så der kan træffes en forsvarlig, lovlig og rigtig afgørelse. Omfanget og detaljeringsgraden afhænger af den konkrete sag [U7]. Skal ansøgningen indeholde en beregning af det samlede støjniveau som \\\"Miljømåling – ekstern støj\\\", skal dokumentationen opfylde kvalitetskravene til miljømålinger. Det betyder bl.a. beskrivelse af alle betydende støjkilder, driftstider, støjbelastningen i natperioden og baggrundsstøj. Væsentlige mangler herved er en væsentlig mangel ved godkendelsesgrundlaget [U4]. Alle beregningsforudsætninger skal dokumenteres. Fraviger ansøger de generelle forudsætninger i Miljøstyrelsens vejledning, fx en lavere fuld gas-andel for motorsportsbaner, skal det dokumenteres, at de ændrede forudsætninger giver en mere retvisende beregning. En henvisning til uspecificerede målinger på andre baner er ikke tilstrækkelig [U8]. Kan aktiviteten foregå på et større areal, skal myndigheden sandsynliggøre, at støjkildernes placering i kortlægningen er den mest belastende eller i øvrigt retvisende. Det er ikke nok, at placeringen 'formodentlig' er den mest belastende. Supplerende beregninger på et andet scenarie kan ikke bruges til at sammenligne placeringer [U9]. Støjvurderingen skal omfatte den samlede støjpåvirkning, herunder intern kørsel, udendørs aktiviteter og virksomhedens egne adgangsveje [U11]. Den skal også omfatte væsentlige kilder som skibes hjælpemaskineri [U7]. Er det ikke sandsynliggjort, at støjgrænserne kan overholdes, lider afgørelsen af en væsentlig retlig mangel og ophæves og hjemvises [U4][U8][U9][U11]. Omvendt skal vilkårene svare til de forudsætninger, støjberegningen bygger på, fx antal operationer og fravær af natflyvning. Nævnet kan selv ændre vilkårene, så de stemmer overens med forudsætningerne, i stedet for at ophæve [U10]. Afgørende for udfaldet er, om de udeladte eller udokumenterede forhold kan påvirke vurderingen af, om støjgrænserne overholdes. Det gælder især kilder tæt på naboer og beregnede niveauer tæt på grænseværdien [U8][U11].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U4\",\"U9\",\"U11\",\"U8\"],\"stoettende\":[\"U7\",\"U10\"],\"afvigende\":[]},{\"titel\":\"Myndighedens skøn over oplysningsgrundlagets tilstrækkelighed og behov for yderligere vilkår\",\"gaeldende_praksis\":\"Efter officialprincippet skal myndigheden sikre et tilstrækkeligt grundlag for afgørelsen, og omfanget afhænger af den konkrete sag. Ved tilslutningstilladelser er det kommunen, der afgør, hvilke oplysninger der skal foreligge. Nævnet tilsidesætter ikke kommunens vurdering, når der foreligger en række relevante oplysninger og dokumentation, fx situationsplan, procesbeskrivelse, tegninger og kloakskitse [U6]. Er virksomheden omfattet af standardvilkår, erstatter disse de krav, der ellers stilles, og der kan kun undtagelsesvis fastsættes yderligere vilkår. Dog skal der suppleres ved forurening, som standardvilkårene ikke regulerer. Nævner standardvilkårene ikke en forureningstype som væsentlig, og er der ingen dokumentation for, at aktiviteten giver den pågældende emission (her PCB fra flatning af biler), tilsidesætter nævnet ikke myndighedens vurdering af, at der ikke er anledning til målekrav eller yderligere vilkår [U3]. Praksis er sparsom og afhænger af den konkrete dokumentation. Den adskiller sig fra støjsagerne, hvor konkrete mangler i det fremlagte materiale fører til ophævelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U3\",\"U6\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Indplacering under forkert listepunkt (bilag 2 i stedet for bilag 1)\",\"gaeldende_praksis\":\"Har myndigheden indplaceret aktiviteterne under et forkert listepunkt og meddelt godkendelse som bilag 2-virksomhed, selv om virksomheden er omfattet af bilag 1, er afgørelsen behæftet med en væsentlig retlig mangel og ophæves. Nævnet lagde vægt på, at de særlige krav til bilag 1-virksomheder ikke var varetaget. Det gælder krav til ansøgningsoplysninger, basistilstandsrapport, offentlighedsprocedure, vilkår, BAT-konklusioner og offentliggørelse [U5]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U5\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Kompetencefordeling for tilsyn med listevirksomheder og nævnets kompetence i tvister herom\",\"gaeldende_praksis\":\"Nævnets særlige kompetence til at afgøre tvivl om, hvorvidt en listevirksomhed skal godkendes af kommunalbestyrelsen eller staten (herunder hoved- og bivirksomhed), omfatter ikke spørgsmål om, hvem der er tilsynsmyndighed. Uden en påklagelig afgørelse efter miljøbeskyttelseslovens § 91 afviser nævnet at behandle en sådan tvist [U1]. I en klagesag har nævnet lagt til grund, at Miljøstyrelsen efter godkendelsesbekendtgørelsens § 6, stk. 1, sammenholdt med miljøbeskyttelseslovens § 66, stk. 3, fører tilsyn med kommunalt ejede eller drevne deponeringsanlæg, også ved overgang til passiv tilstand. Tilsynet omfatter tilknyttede biaktiviteter som en omlasteplads. Det sidste har ikke udtrykkelig hjemmel, men følger af et orienteringsbrev fra 2007. Nævnet anerkendte ræsonnementet, men betegnede det uklare grundlag som uheldigt [U2]. Hvert af de to spørgsmål er kun belyst i én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2010 og 2012 og bygger dels på ældre bekendtgørelsesversioner, dels på et udtrykkeligt uklart og foreløbigt grundlag ('indtil videre').\",\"ledende\":[\"U2\",\"U1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Oplysningsgrundlaget i sager om miljøgodkendelse – særligt krav til støjdokumentation",
-   "gaeldende_praksis": "Godkendelsesmyndigheden skal efter officialprincippet sikre, at ansøgningsmaterialet har den nødvendige kvalitet og giver et retvisende billede af virksomhedens forurening, så der kan træffes en forsvarlig og lovlig afgørelse. Omfanget og detaljeringsgraden afhænger af den konkrete sag [1d1492be-0230-46be-ad5a-8ac66dc3079f#rs2] [5cbffbee-1bba-42b9-9d89-aa074f79be39#rs2]. For støj stiller nævnet konkrete krav. Skal ansøgningen indeholde en beregning som \"Miljømåling – ekstern støj\", skal dokumentationen opfylde kvalitetskravene til miljømålinger. Den skal bl.a. beskrive alle betydende støjkilder, driftstider, støjbelastningen i natperioden og baggrundsstøj. Væsentlige mangler herved er en væsentlig mangel ved godkendelsesgrundlaget [3bf84dfd-6c24-4808-84e7-ec8a09ddb081#rs1]. Alle beregningsforudsætninger skal dokumenteres. Afviger ansøger fra de generelle forudsætninger i Miljøstyrelsens vejledning, fx en lavere fuld gas-andel ved motorsportsbaner, skal det dokumenteres, at de ændrede forudsætninger er mere retvisende. Henvisning til uspecificerede målinger på andre anlæg er ikke nok [c144d7ec-cb98-4c7e-a581-031b48bd8c44#rs1]. Kan en aktivitet foregå på et større areal, skal myndigheden sandsynliggøre, at støjkildernes placering i kortlægningen er den mest belastende eller i øvrigt retvisende. Supplerende beregninger på et andet scenarie kan ikke bruges til sammenligning [f0dc2feb-a82c-4088-bd90-7382b213b632#rs1]. Den samlede støjpåvirkning skal omfatte intern kørsel, udendørs aktiviteter og virksomhedens egne adgangsveje [2efd8b60-1dd1-437e-9618-462b27520efe#rs6]. Det samme gælder støjkilder som skibes hjælpemaskineri [1d1492be-0230-46be-ad5a-8ac66dc3079f#rs2]. Når det ikke er sandsynliggjort, at støjgrænserne kan overholdes, lider afgørelsen af en væsentlig retlig mangel, og den ophæves og hjemvises [f0dc2feb-a82c-4088-bd90-7382b213b632#rs1] [2efd8b60-1dd1-437e-9618-462b27520efe#rs6]. Vilkårene skal svare til forudsætningerne i støjberegningen, fx antal operationer og fravær af natflyvning. Er det ikke tilfældet, kan nævnet selv tilpasse vilkårene, når parterne er enige om projekttilpasningen [b57c14a9-e465-4fee-ae60-05c06b7036ef#rs6]. Afgørende fakta er, om væsentlige støjkilder, driftsperioder eller arealer er udeladt, og om afvigende eller usikre forudsætninger er udokumenterede, fx \"formodentlig\" mest belastende placering. Hvor der foreligger en konkret og dækkende dokumentation, tilsidesætter nævnet ikke myndighedens vurdering af oplysningernes tilstrækkelighed [5cbffbee-1bba-42b9-9d89-aa074f79be39#rs2].",
-   "udvikling": "Afgørelserne henviser til forskellige stykker i § 6 (stk. 4, 5 og 9) om ansøgningens indhold. Det afspejler ændrede bekendtgørelsesversioner og ikke en ændring i praksis. Kravene er anvendt konsistent fra 2021 til 2026.",
+   "titel": "Krav til støjdokumentation i ansøgning om miljøgodkendelse og sammenhæng med vilkår",
+   "gaeldende_praksis": "Godkendelsesmyndigheden skal sikre, at ansøgningsmaterialet har den nødvendige kvalitet og giver et retvisende billede af virksomhedens forurening, så der kan træffes en forsvarlig, lovlig og rigtig afgørelse. Omfanget og detaljeringsgraden afhænger af den konkrete sag [1d1492be-0230-46be-ad5a-8ac66dc3079f#rs2]. Skal ansøgningen indeholde en beregning af det samlede støjniveau som \"Miljømåling – ekstern støj\", skal dokumentationen opfylde kvalitetskravene til miljømålinger. Det betyder bl.a. beskrivelse af alle betydende støjkilder, driftstider, støjbelastningen i natperioden og baggrundsstøj. Væsentlige mangler herved er en væsentlig mangel ved godkendelsesgrundlaget [3bf84dfd-6c24-4808-84e7-ec8a09ddb081#rs1]. Alle beregningsforudsætninger skal dokumenteres. Fraviger ansøger de generelle forudsætninger i Miljøstyrelsens vejledning, fx en lavere fuld gas-andel for motorsportsbaner, skal det dokumenteres, at de ændrede forudsætninger giver en mere retvisende beregning. En henvisning til uspecificerede målinger på andre baner er ikke tilstrækkelig [c144d7ec-cb98-4c7e-a581-031b48bd8c44#rs1]. Kan aktiviteten foregå på et større areal, skal myndigheden sandsynliggøre, at støjkildernes placering i kortlægningen er den mest belastende eller i øvrigt retvisende. Det er ikke nok, at placeringen 'formodentlig' er den mest belastende. Supplerende beregninger på et andet scenarie kan ikke bruges til at sammenligne placeringer [f0dc2feb-a82c-4088-bd90-7382b213b632#rs1]. Støjvurderingen skal omfatte den samlede støjpåvirkning, herunder intern kørsel, udendørs aktiviteter og virksomhedens egne adgangsveje [2efd8b60-1dd1-437e-9618-462b27520efe#rs6]. Den skal også omfatte væsentlige kilder som skibes hjælpemaskineri [1d1492be-0230-46be-ad5a-8ac66dc3079f#rs2]. Er det ikke sandsynliggjort, at støjgrænserne kan overholdes, lider afgørelsen af en væsentlig retlig mangel og ophæves og hjemvises [3bf84dfd-6c24-4808-84e7-ec8a09ddb081#rs1][c144d7ec-cb98-4c7e-a581-031b48bd8c44#rs1][f0dc2feb-a82c-4088-bd90-7382b213b632#rs1][2efd8b60-1dd1-437e-9618-462b27520efe#rs6]. Omvendt skal vilkårene svare til de forudsætninger, støjberegningen bygger på, fx antal operationer og fravær af natflyvning. Nævnet kan selv ændre vilkårene, så de stemmer overens med forudsætningerne, i stedet for at ophæve [b57c14a9-e465-4fee-ae60-05c06b7036ef#rs6]. Afgørende for udfaldet er, om de udeladte eller udokumenterede forhold kan påvirke vurderingen af, om støjgrænserne overholdes. Det gælder især kilder tæt på naboer og beregnede niveauer tæt på grænseværdien [c144d7ec-cb98-4c7e-a581-031b48bd8c44#rs1][2efd8b60-1dd1-437e-9618-462b27520efe#rs6].",
+   "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "3bf84dfd-6c24-4808-84e7-ec8a09ddb081#rs1",
-    "c144d7ec-cb98-4c7e-a581-031b48bd8c44#rs1",
     "f0dc2feb-a82c-4088-bd90-7382b213b632#rs1",
-    "2efd8b60-1dd1-437e-9618-462b27520efe#rs6"
+    "2efd8b60-1dd1-437e-9618-462b27520efe#rs6",
+    "c144d7ec-cb98-4c7e-a581-031b48bd8c44#rs1"
    ],
    "stoettende": [
     "1d1492be-0230-46be-ad5a-8ac66dc3079f#rs2",
-    "b57c14a9-e465-4fee-ae60-05c06b7036ef#rs6",
-    "5cbffbee-1bba-42b9-9d89-aa074f79be39#rs2"
+    "b57c14a9-e465-4fee-ae60-05c06b7036ef#rs6"
    ],
    "afvigende": [],
    "id": "pl-0b919cadef10c6522338-1",
@@ -60,27 +60,27 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Fordeling af godkendelses- og tilsynskompetence mellem kommune og stat",
-   "gaeldende_praksis": "Nævnet har en særlig kompetence til at afgøre tvivl om, hvorvidt en listevirksomhed skal godkendes af kommunen eller staten, herunder om hoved- og bivirksomhed. Den omfatter ikke spørgsmålet om, hvem der er tilsynsmyndighed. Foreligger der ikke en påklagelig afgørelse, afviser nævnet at behandle en tvist om rette tilsynsmyndighed [8e38ad8e-00b1-421a-a9d9-aba85991dc14#rs1]. Har staten truffet en påklagelig afgørelse, har nævnet lagt til grund, at Miljøstyrelsen fører tilsyn med kommunalt ejede eller drevne deponeringsanlæg, også når de overgår til passiv tilstand. Tilsynet omfatter tilknyttede biaktiviteter, fx en omlasteplads, selv om kompetencen over disse ikke har udtrykkelig hjemmel men følger af et orienteringsbrev fra 2007. Nævnet betegnede det uklare grundlag som uheldigt og anerkendte kompetencen \"indtil videre\" [241f934a-cf84-4094-8db6-3651ac0bc827#rs1]. Praksis er sparsom og knytter sig til konkrete konstellationer.",
+   "titel": "Myndighedens skøn over oplysningsgrundlagets tilstrækkelighed og behov for yderligere vilkår",
+   "gaeldende_praksis": "Efter officialprincippet skal myndigheden sikre et tilstrækkeligt grundlag for afgørelsen, og omfanget afhænger af den konkrete sag. Ved tilslutningstilladelser er det kommunen, der afgør, hvilke oplysninger der skal foreligge. Nævnet tilsidesætter ikke kommunens vurdering, når der foreligger en række relevante oplysninger og dokumentation, fx situationsplan, procesbeskrivelse, tegninger og kloakskitse [5cbffbee-1bba-42b9-9d89-aa074f79be39#rs2]. Er virksomheden omfattet af standardvilkår, erstatter disse de krav, der ellers stilles, og der kan kun undtagelsesvis fastsættes yderligere vilkår. Dog skal der suppleres ved forurening, som standardvilkårene ikke regulerer. Nævner standardvilkårene ikke en forureningstype som væsentlig, og er der ingen dokumentation for, at aktiviteten giver den pågældende emission (her PCB fra flatning af biler), tilsidesætter nævnet ikke myndighedens vurdering af, at der ikke er anledning til målekrav eller yderligere vilkår [b2da9f2a-af56-48fe-b574-386d2bf6db93#rs1]. Praksis er sparsom og afhænger af den konkrete dokumentation. Den adskiller sig fra støjsagerne, hvor konkrete mangler i det fremlagte materiale fører til ophævelse.",
    "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "De to afgørelser er fra 2010 og 2012 og truffet under ældre bekendtgørelser og af Miljøklagenævnet/Natur- og Miljøklagenævnet, og nævnet betegnede selv grundlaget for biaktiviteterne som foreløbigt.",
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
    "ledende": [
-    "241f934a-cf84-4094-8db6-3651ac0bc827#rs1",
-    "8e38ad8e-00b1-421a-a9d9-aba85991dc14#rs1"
+    "b2da9f2a-af56-48fe-b574-386d2bf6db93#rs1",
+    "5cbffbee-1bba-42b9-9d89-aa074f79be39#rs2"
    ],
    "stoettende": [],
    "afvigende": [],
    "id": "pl-0b919cadef10c6522338-2",
-   "periode_fra": "2010-05-25",
-   "periode_til": "2012-12-13",
-   "senest_bekraeftet": "2012-12-13",
+   "periode_fra": "2021-03-10",
+   "periode_til": "2022-02-16",
+   "senest_bekraeftet": "2022-02-16",
    "lovskift_efter": []
   },
   {
-   "titel": "Godkendelse meddelt efter forkert listepunkt (bilag 2 i stedet for bilag 1)",
-   "gaeldende_praksis": "Har myndigheden placeret aktiviteterne under et forkert listepunkt og meddelt godkendelse som bilag 2-virksomhed, selv om virksomheden er omfattet af bilag 1, er afgørelsen behæftet med en væsentlig retlig mangel og ophæves. Nævnet lagde vægt på, at de særlige krav til bilag 1-virksomheder ikke var varetaget. Det gælder krav til ansøgningsoplysninger, basistilstandsrapport, offentlighedsprocedure, vilkår, BAT-konklusioner og offentliggørelse [96153bd2-004e-483b-91f9-622267166b5d#rs3]. Linjen bygger på én afgørelse.",
+   "titel": "Indplacering under forkert listepunkt (bilag 2 i stedet for bilag 1)",
+   "gaeldende_praksis": "Har myndigheden indplaceret aktiviteterne under et forkert listepunkt og meddelt godkendelse som bilag 2-virksomhed, selv om virksomheden er omfattet af bilag 1, er afgørelsen behæftet med en væsentlig retlig mangel og ophæves. Nævnet lagde vægt på, at de særlige krav til bilag 1-virksomheder ikke var varetaget. Det gælder krav til ansøgningsoplysninger, basistilstandsrapport, offentlighedsprocedure, vilkår, BAT-konklusioner og offentliggørelse [96153bd2-004e-483b-91f9-622267166b5d#rs3]. Praksis bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
    "aktualitet": "gaeldende",
@@ -94,6 +94,25 @@
    "periode_fra": "2021-10-26",
    "periode_til": "2021-10-26",
    "senest_bekraeftet": "2021-10-26",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Kompetencefordeling for tilsyn med listevirksomheder og nævnets kompetence i tvister herom",
+   "gaeldende_praksis": "Nævnets særlige kompetence til at afgøre tvivl om, hvorvidt en listevirksomhed skal godkendes af kommunalbestyrelsen eller staten (herunder hoved- og bivirksomhed), omfatter ikke spørgsmål om, hvem der er tilsynsmyndighed. Uden en påklagelig afgørelse efter miljøbeskyttelseslovens § 91 afviser nævnet at behandle en sådan tvist [8e38ad8e-00b1-421a-a9d9-aba85991dc14#rs1]. I en klagesag har nævnet lagt til grund, at Miljøstyrelsen efter godkendelsesbekendtgørelsens § 6, stk. 1, sammenholdt med miljøbeskyttelseslovens § 66, stk. 3, fører tilsyn med kommunalt ejede eller drevne deponeringsanlæg, også ved overgang til passiv tilstand. Tilsynet omfatter tilknyttede biaktiviteter som en omlasteplads. Det sidste har ikke udtrykkelig hjemmel, men følger af et orienteringsbrev fra 2007. Nævnet anerkendte ræsonnementet, men betegnede det uklare grundlag som uheldigt [241f934a-cf84-4094-8db6-3651ac0bc827#rs1]. Hvert af de to spørgsmål er kun belyst i én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelserne er fra 2010 og 2012 og bygger dels på ældre bekendtgørelsesversioner, dels på et udtrykkeligt uklart og foreløbigt grundlag ('indtil videre').",
+   "ledende": [
+    "241f934a-cf84-4094-8db6-3651ac0bc827#rs1",
+    "8e38ad8e-00b1-421a-a9d9-aba85991dc14#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-0b919cadef10c6522338-4",
+   "periode_fra": "2010-05-25",
+   "periode_til": "2012-12-13",
+   "senest_bekraeftet": "2012-12-13",
    "lovskift_efter": []
   }
  ]

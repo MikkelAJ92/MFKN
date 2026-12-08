@@ -6,7 +6,7 @@
   "key": "habitatbekendtgørelsen § 6",
   "klynge": null
  },
- "antal_udsagn": 149,
+ "antal_udsagn": 151,
  "input_ids": [
   "aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs2",
   "96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2",
@@ -75,6 +75,8 @@
   "e451c7c3-3bcf-4aac-8cea-677cf1b6d960#rs2",
   "55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs2",
   "55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs3",
+  "71478f01-b1f7-4240-bf81-57bd2400513e#rs9",
+  "70054678-2d3b-4407-b697-784e00698726#rs3",
   "987b2759-19b4-4600-8f08-294d543a603a#rs2",
   "987b2759-19b4-4600-8f08-294d543a603a#rs3",
   "987b2759-19b4-4600-8f08-294d543a603a#rs4",
@@ -158,59 +160,24 @@
   "f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs6",
   "5e1a4a18-72ab-4f08-8a0e-04b6d36fb134#rs5"
  ],
- "input_hash": "292ddad26c875170",
+ "input_hash": "b865283de97058a6",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_016EDRac9R7x28FsdzjTr4jH",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 80939,
-  "output_tokens": 16494,
+  "input_tokens": 81748,
+  "output_tokens": 15704,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T18:13:50",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Pligt til at foretage væsentlighedsvurdering før afgørelsen, og vurderingen skal fremgå af afgørelsen\",\"gaeldende_praksis\":\"Før myndigheden træffer afgørelse om et projekt, skal den vurdere, om projektet alene eller sammen med andre planer og projekter kan påvirke et Natura 2000-område væsentligt. Kravet gælder ved miljøgodkendelse efter miljøbeskyttelseslovens § 33 [U23][U24][U25][U40][U74][U76], tilladelse til udledning efter § 28 [U18][U41], tilladelse efter § 19 [U78][U105] og § 25-tilladelser efter miljøvurderingsloven [U135][U136]. Vurderingen skal fremgå af selve afgørelsen og kan ikke udskydes til senere [U78][U105]. Mangler den, eller fremgår den hverken af afgørelsen eller af sagens øvrige oplysninger, lider afgørelsen af en væsentlig retlig mangel, og nævnet ophæver og hjemviser [U25][U40][U74][U105]. En mangelfuld væsentlighedsvurdering fører på samme måde til ophævelse, og en ny tilladelse må afvente en ny vurdering [U14]. Det er ikke nok, at afgørelsen alene beskriver afstanden til Natura 2000-områder [U76]. Nævnet kan inddrage manglen af egen drift, selv om der ikke er klaget over den [U78]. Kravet gælder også ved godkendelse af eksisterende drift [U1]. En afgørelse truffet alene på grundlag af en væsentlighedsvurdering, hvor der burde være lavet en konsekvensvurdering, er også mangelfuld [U3]. I én sag fra 2017 accepterede nævnet en vurdering, der først blev fremsendt under klagesagen, fordi Natura 2000-områderne lå 9-13 km væk [U22]. Den sag står alene.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U74\",\"U76\",\"U78\",\"U105\",\"U25\"],\"stoettende\":[\"U18\",\"U23\",\"U24\",\"U40\",\"U41\",\"U14\",\"U135\",\"U136\",\"U1\",\"U3\"],\"afvigende\":[\"U22\"]},{\"titel\":\"Udelukkelsestærsklen: konsekvensvurdering, når væsentlig påvirkning ikke kan udelukkes ud fra objektive kriterier\",\"gaeldende_praksis\":\"Kan det ikke på baggrund af objektive kriterier udelukkes, at et projekt eller en plan alene eller i kumulation kan påvirke et Natura 2000-område væsentligt, skal der laves en konsekvensvurdering. Hvor stor risikoen er, er uden betydning [U2][U3][U4]. Nævnet anvender forsigtighedsprincippet: tvivlen skal komme området til gode [U71][U87][U119][U125]. Et projekt anses for at kunne påvirke området væsentligt, hvis det risikerer at skade områdets bevaringsmålsætning [U43][U52][U109]. Vurderingen sker i to led. Det strider mod habitatreglerne at supplere et oplæg til væsentlighedsvurdering med efterfølgende undersøgelser og så lave en såkaldt endelig væsentlighedsvurdering; er der tvivl, kræves en konsekvensvurdering [U30]. Nævnet fortolker reglerne i lyset af hjertemuslingedommen [U5]. Det afgørende er, om det konkret ansøgte projekt på afgørelsestidspunktet kan påvirke området væsentligt. Tidligere tilkendegivelser fra myndigheder om, at en konsekvensvurdering er nødvendig, har ikke selvstændig betydning [U131]. BAT-rensning udelukker ikke i sig selv en væsentlig påvirkning [U11]. Udfaldet afhænger af, om spredningsveje er belyst, fx strømretninger, klapmetode og meteorologi [U71][U119], og af områdets følsomhed og prognoser.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U3\",\"U30\",\"U119\",\"U71\"],\"stoettende\":[\"U2\",\"U4\",\"U5\",\"U11\",\"U43\",\"U52\",\"U87\",\"U125\",\"U109\",\"U97\",\"U131\"],\"afvigende\":[]},{\"titel\":\"Integritetstesten i konsekvensvurderingen – vished uden rimelig videnskabelig tvivl\",\"gaeldende_praksis\":\"Tilladelse kan kun gives, hvis det ud fra et videnskabeligt synspunkt uden rimelig tvivl kan fastslås, at projektet ikke skader lokalitetens integritet [U2][U3][U7][U49][U99]. Vurderingen skal bygge på bedste videnskabelige viden og indeholde fuldstændige, præcise og endelige konstateringer. Den kan integreres i en VVM-redegørelse, hvis den forholder sig konkret til bevaringsmålsætningen [U7][U16]. Varig ødelæggelse af selv en mindre del af en naturtype på udpegningsgrundlaget er en skade på integriteten, uanset at arealet procentvis er lille [U49]. Det samme gælder hindring af ca. 21 % af en naturtypes potentielle udbredelse [U46]. Overholdes miljøkvalitetskravene ikke, kan skadelige effekter ikke udelukkes, især når bevaringsstatus allerede er truet [U7]. Påvirkninger konstateret for én art kan ikke uden videre overføres til en anden art [U47]. Direkte inddragelse af Natura 2000-arealer kan begrunde opsættende virkning af en klage [U48]. Den konsekvensvurdering, der konstaterer skade, er forudsætningen for en afvejning efter § 9. Den myndighed, der meddeler VVM-tilladelsen, er kompetent til en eventuel fravigelse [U17][U46]. Nævnet har godkendt vurderinger, der byggede på støjberegninger, arternes forekomst, eksisterende belastning og afstand [U99]. Det samme gælder vurderinger, hvor projektet ikke selv var årsag til udledningen og forbedrede fortyndingen [U100], og en worst case-betragtning med nedsivning [U118].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U49\",\"U7\",\"U2\"],\"stoettende\":[\"U3\",\"U16\",\"U46\",\"U47\",\"U48\",\"U99\",\"U100\",\"U118\",\"U17\"],\"afvigende\":[]},{\"titel\":\"Afværgeforanstaltninger kan ikke indgå i væsentlighedsvurderingen\",\"gaeldende_praksis\":\"Med henvisning til EU-Domstolens praksis kan foranstaltninger, der skal undgå eller reducere skadelige virkninger på et Natura 2000-område, ikke tages i betragtning ved væsentlighedsvurderingen. De kan først indgå i en konsekvensvurdering [U77][U85][U101][U108][U110][U134]. Bygger konklusionen om, at påvirkning kan udelukkes, på sådanne vilkår, er der en væsentlig retlig mangel [U85][U134]. At der tages hensyn til foranstaltningerne, forudsætter i sig selv, at væsentlig påvirkning anses for sandsynlig [U112][U120][U92]. En tilladelse med sådanne vilkår, der bygger på en mangelfuld screening, er ugyldig [U113]. Eksempler på afværgeforanstaltninger er vilkår om anlægsmetode for at undgå okker [U85], tidsbegrænsning af anlægsarbejder [U92][U134], gitterstørrelser [U108][U110], neddrosling af vandindvinding [U112] og styret underboring valgt for at skåne en naturtype [U138]. Elementer, der er standardkendetegn for alle projekter af samme type, er ikke omfattet [U138]. Det samme gælder normal tilrettelæggelse af anlægsarbejdet [U95] og standardvilkår [U128]. I en sag fra 2023 lagde nævnet dog vægt på vilkår om tankgård og tætte beholdere ved et biogasanlæg uden at drøfte afgrænsningen [U111].\",\"udvikling\":\"I 2013 accepterede nævnet en væsentlighedsvurdering, der byggede på tidsbegrænsning af anlægsarbejde uden for ynglesæsonen og randzoner mod habitatområdet [U5]. Fra 2021 [U77] og 2022 [U85] afviser nævnet konsekvent at inddrage afværgeforanstaltninger i væsentlighedsvurderingen med henvisning til EU-Domstolens praksis. Det er bekræftet frem til 2025-2026 [U134][U138]. I 2023 [U95] og 2026 [U138] blev det præciseret, at normal tilrettelæggelse og standardkendetegn ikke er afværgeforanstaltninger.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U85\",\"U112\",\"U134\",\"U138\"],\"stoettende\":[\"U77\",\"U92\",\"U101\",\"U108\",\"U110\",\"U113\",\"U120\",\"U95\",\"U97\",\"U148\",\"U128\"],\"afvigende\":[\"U5\",\"U111\"]},{\"titel\":\"Bestående virksomheder – fortsat drift som projekt, der skal habitatvurderes\",\"gaeldende_praksis\":\"Habitatbekendtgørelsens projektbegreb rækker ikke videre end direktivets. En miljøgodkendelse af en bestående virksomhed er dog et projekt, når myndigheden på ny skal tage stilling til, om og på hvilke vilkår aktiviteten kan fortsætte, og den samlede virksomhed ikke tidligere er habitatvurderet. Nævnet henviser til Waddenzee- og Stadt Papenburg-dommene, og det gælder også uden anlægsarbejder eller driftsændringer [U26][U35]. Vurderingen skal ske som for en nyetableret virksomhed på opdaterede data [U26]. Tidligere afgørelser, der kun vurderede en øget udledning, opfylder ikke kravet [U42][U35]. Kravet er gentaget for havbrug og akvakultur ved overgangen til miljøgodkendelse [U51][U55][U58][U62]. Eksisterende havbrug har ikke retskrav på godkendelse i kraft af en tidligere tilladelse, heller ikke når en tidligere rekursmyndighed fandt påvirkning ikke påvist. De skal i hvert fald væsentlighedsvurderes [U79][U82]. Vurderingen omfatter den samlede drift i kumulation, også med ældre projekter [U58][U62][U66]. Også ved godkendelse af eksisterende husdyrproduktion skal påvirkningen vurderes, uanset at udvidelsen skete før godkendelsespligten [U1].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U26\",\"U35\",\"U79\",\"U82\"],\"stoettende\":[\"U42\",\"U51\",\"U55\",\"U58\",\"U62\",\"U66\",\"U1\"],\"afvigende\":[]},{\"titel\":\"Næringsstofudledning fra havbrug og akvakultur til følsomme marine Natura 2000-områder\",\"gaeldende_praksis\":\"Ved havbrug og akvakulturanlæg har nævnet gennemgående fundet, at en væsentlig påvirkning ikke kunne udelukkes, og at der skulle laves en konsekvensvurdering i kumulation med andre planer og projekter [U27][U32][U36][U43][U52][U56][U59]. Nævnet lagde vægt på fire forhold: områdets følsomhed over for kvælstof og fosfor, ugunstige prognoser for marine naturtyper, at næringsstofbelastning er en trussel, som ikke er revurderet i nye Natura 2000-planer, og at strøm- eller spredningsberegninger viser, at udledningen kan føres ind i området [U43][U52][U56]. Afstanden har varieret fra beliggenhed i området [U59] til ca. 65 m-1,7 km [U43][U32][U27][U56]. En vurdering, der kun bygger på generelle betragtninger om strømforhold og afstande, er ikke tilstrækkelig konkret [U63].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U43\",\"U52\",\"U32\",\"U63\"],\"stoettende\":[\"U27\",\"U36\",\"U56\",\"U59\"],\"afvigende\":[]},{\"titel\":\"Vandplanlægning og vandkvalitetskriterier erstatter ikke en konkret habitatvurdering\",\"gaeldende_praksis\":\"At indsatser i vand- eller anden planlægning samlet set kan have positiv effekt på naturtyper og arter, er uden betydning for, om et projekts næringsstofbelastning alene eller i kumulation kan påvirke udpegningsgrundlaget væsentligt. Vandplanerne tilsidesætter ikke kravet om en konkret vurdering [U28][U33][U37][U44][U53][U57][U60][U63]. På samme måde fritager overholdelse af vandkvalitetskriterier ikke for en konkret væsentligheds- og eventuel konsekvensvurdering [U81][U84]. Praksis er udviklet i havbrugssager, men begrundelsen er generel.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U28\",\"U63\",\"U81\"],\"stoettende\":[\"U33\",\"U37\",\"U44\",\"U53\",\"U57\",\"U60\",\"U84\"],\"afvigende\":[]},{\"titel\":\"Kumulative virkninger i habitatvurderingen\",\"gaeldende_praksis\":\"Vurderingen skal omfatte projektet sammen med andre planer og projekter, herunder andre forureningskilder, ud fra områdets aktuelle tilstand og bevaringsmålsætning. Kravet gælder, selv om projektet i sig selv har en positiv virkning [U13]. Andre ejeres anlæg inden for modelområdet skal indgå, og det skal fremgå, hvordan de er indregnet i modelleringen [U29][U34][U38]. Ældre projekter og projekter uden for området skal også indgå, fx en ældre opstemning [U62][U66][U72]. Andre klaptilladelser på samme plads og baggrundstilstanden skal med [U72]. Ved øget kvælstofdeposition skal myndigheden inddrage andre kilder, tålegrænser og baggrundsbelastning [U103][U106]. En uvis fremtidig reduktion fra andre kilder kan ikke lægges til grund uden at vurdere den mellemliggende periode og øvrige kilder [U124]. Manglende kumulationsvurdering indgår ofte i nævnets begrundelse for ophævelse [U68][U74][U76]. Projekter, som der endnu ikke er igangsat planlægning for, skal ikke indgå [U133].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U13\",\"U72\",\"U103\",\"U133\"],\"stoettende\":[\"U29\",\"U34\",\"U38\",\"U62\",\"U66\",\"U106\",\"U124\",\"U74\",\"U76\",\"U68\"],\"afvigende\":[]},{\"titel\":\"Krav til datagrundlaget – opdaterede data, konkret projektgrundlag og alle påvirkningsveje\",\"gaeldende_praksis\":\"Vurderingen skal bygge på det endelige projekt. En habitatvurdering af en tidligere projektversion er ikke egnet som grundlag, hvis projektet er ændret [U10]. Alle aspekter, der kan påvirke lokaliteten, skal med, herunder udledte stofmængder og hydraulisk påvirkning [U11][U12]. Generelle litteraturdata kan bruges, hvis myndigheden begrunder, at de passer på det konkrete anlæg, og angiver forventede stoffer og mængder [U20]. Vurderingen skal bygge på opdaterede data og bedste videnskabelige viden. En ældre model uden worst case-scenarier, angivelse af usikkerheder og validering er utilstrækkelig, og målinger tæt på anlægget kan ikke selvstændigt udelukke påvirkning af et fjerntliggende område [U26][U80][U83]. Forudsætninger for risikovurderingen, fx mængden af tømiddel, skal fastsættes som vilkår [U45]. Tålegrænser og afskæringskriterier skal begrundes [U106]. Anlægsarbejdets tidsmæssige og geografiske udstrækning skal indgå, når der forventes forstyrrelse af en udpegningsart [U91]. Der er ikke krav om ny dataindsamling. Eksisterende oplysninger og tidligere vurderinger kan bruges, hvis de er dækkende og afspejler den bedste og nyeste tilgængelige viden, herunder udkast til Natura 2000-planer [U130]. Der er heller ikke krav om bestemte undersøgelsesmetoder, og DOF-data kan være tilstrækkelige [U94].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U80\",\"U130\",\"U20\"],\"stoettende\":[\"U83\",\"U10\",\"U11\",\"U12\",\"U45\",\"U91\",\"U106\",\"U94\",\"U26\"],\"afvigende\":[]},{\"titel\":\"Registrerede forekomster af udpegningsarter skal inddrages\",\"gaeldende_praksis\":\"Myndigheden skal tage højde for tilgængelige registreringer af arter på udpegningsgrundlaget i det berørte område, fx miljødata, fiskeplejeplaner, basisanalyser og artsdata. Det gælder også, når myndigheden forventer, at arterne først indvandrer efter et senere faunapassageprojekt [U107][U109][U146]. Lægger myndigheden til grund, at arterne ikke forekommer, er væsentlighedsvurderingen og dermed screeningsafgørelsen mangelfuld [U109][U146]. Det samme gælder, når myndigheden ikke har vurderet en spærrings betydning for migrerende udpegningsarter [U67]. At relevante fugletællinger ikke er inddraget, fører dog ikke automatisk til ophævelse. Nævnet prøver, om oplysningerne ville have ændret vurderingen, og lægger vægt på sæsonforekomst, afstand og eksisterende forstyrrelse [U129]. Praksis bygger på få sager.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U109\",\"U146\"],\"stoettende\":[\"U107\",\"U67\",\"U129\"],\"afvigende\":[]},{\"titel\":\"Vurdering af støjpåvirkning af fugle på udpegningsgrundlaget\",\"gaeldende_praksis\":\"En væsentlighedsvurdering, der primært består af konklusioner, er utilstrækkelig. Den skal bl.a. beskrive arternes forekomst, yngle- og rasteområder, støjfølsomhed, bevaringsmålsætning og prognose samt kumulativ støj [U68]. Vurderingen skal bygge på dokumentation for den konkrete støjudbredelse, også søværts, med angivelse af beregningsgrundlaget [U75][U77]. Myndigheden bør undersøge, om støj bør vægtes anderledes end dB(A), fx som dB(Z), fordi fugles hørelse ikke svarer til menneskers [U75][U77]. Skudstøj i dB(A)I kan ikke direkte sammenlignes med midlede dB(A)-niveauer [U70]. Nævnet har godkendt vurderinger, der byggede på støjberegninger, arternes forekomst og følsomhed, eksisterende støjbelastning og afstand til vigtige levesteder [U99][U128].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U68\",\"U75\"],\"stoettende\":[\"U70\",\"U77\",\"U99\",\"U128\"],\"afvigende\":[]},{\"titel\":\"Klapning af sediment i eller nær Natura 2000-områder\",\"gaeldende_praksis\":\"Ved klaptilladelser skal en væsentlig påvirkning med tilstrækkelig sikkerhed kunne udelukkes, og forsigtighedsprincippet spiller en central rolle [U71][U119][U125]. Klapmetode, meteorologi og strømforhold kan have stor betydning for spredningen. Er de ikke oplyst eller vurderet, eller indgår en relevant strømretning mod området ikke i spredningsberegningen, kan påvirkning ikke udelukkes [U71][U119]. Spredningsmodellen skal omfatte øvrige klaptilladelser på pladsen og baggrundstilstanden [U72]. Nævnet har selv ændret vilkår ved at begrænse klapning til den del af pladsen, der vender bort fra området [U73]. Nævnet har ikke tilsidesat vurderinger, der inddrog arternes levesteder, strøm og sedimentfaner, tidsbegrænsning uden varige forandringer og eksisterende forstyrrelse [U122][U126]. Det samme gælder vurderinger, der byggede på artsspecifik viden om marsvins hørefølsomhed [U125].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U71\",\"U119\",\"U125\"],\"stoettende\":[\"U72\",\"U73\",\"U122\",\"U126\"],\"afvigende\":[]},{\"titel\":\"Projekter uden for Natura 2000-områder og udpegningsarter uden for områderne\",\"gaeldende_praksis\":\"Kravet om væsentligheds- og konsekvensvurdering gælder også projekter og planer uden for Natura 2000-området, når de kan påvirke området eller arter på udpegningsgrundlaget, også når arterne befinder sig uden for området [U2][U69][U102][U104][U121][U143][U148]. Det gælder bl.a. ved § 25-tilladelser og miljøgodkendelser [U104][U105][U121][U128]. Vurderingen skal også omfatte projekter uden for området, der kan påvirke ind i det [U51][U55][U76]. En isoleret bestand af ikke-mobile arter uden for habitatområdet er ikke omfattet af habitatbeskyttelsen [U89].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U69\",\"U104\",\"U143\"],\"stoettende\":[\"U2\",\"U51\",\"U55\",\"U76\",\"U102\",\"U105\",\"U121\",\"U128\",\"U148\",\"U89\"],\"afvigende\":[]},{\"titel\":\"Nævnets prøvelse af myndighedens faglige væsentlighedsvurdering – afstand og konkrete forhold\",\"gaeldende_praksis\":\"Nævnet tilsidesætter som udgangspunkt ikke myndighedens faglige vurdering af, at væsentlig påvirkning kan udelukkes, når den er konkret og understøttet. Nævnet lægger især vægt på afstanden til Natura 2000-området [U8][U19][U21][U22][U39][U121][U142][U147]. Derudover lægger nævnet vægt på udpegningsgrundlaget sammenholdt med projektområdets karakter [U8][U21] og på spredningsveje, fx sænkningstragte, der ikke når ind i området [U86][U116]. Andre forhold er udvaskningsrisiko [U88], depositionsberegninger [U89][U144], DOF-data og feltundersøgelser [U87][U143][U148] og gennemgang af hver art på udpegningsgrundlaget [U144]. Afstand alene er ikke nok. En afgørelse, der kun beskriver afstanden, er mangelfuld [U76], og generelle betragtninger om strømforhold og afstande er ikke tilstrækkelig konkrete [U63]. Udfaldet afhænger derfor af, om afstanden er sat i forhold til konkrete påvirkningsveje og udpegningsarternes forekomst.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U8\",\"U21\",\"U116\",\"U147\"],\"stoettende\":[\"U4\",\"U19\",\"U22\",\"U39\",\"U86\",\"U87\",\"U88\",\"U111\",\"U121\",\"U142\",\"U143\",\"U144\",\"U145\",\"U148\",\"U89\"],\"afvigende\":[\"U63\",\"U76\"]},{\"titel\":\"Ingen formkrav til omfang, metode eller udtrykkelig gennemgang af alle udpegningsarter\",\"gaeldende_praksis\":\"Der gælder ikke noget krav om, at alle naturtyper og arter på udpegningsgrundlaget udtrykkeligt angives og vurderes i en væsentlighedsvurdering [U86][U117]. Der er ikke særlige krav til omfanget. Det er indholdet og ikke sidetallet, der afgør, om en konsekvensvurdering er nødvendig [U96][U98]. Der er heller ikke krav om bestemte undersøgelsesmetoder [U94]. Arter, der ikke er på udpegningsgrundlaget, skal ikke behandles i Natura 2000-vurderingen [U97][U139]. Nævnet har lagt positiv vægt på, at vurderingen gennemgik hver art i forhold til hvert delelement [U97][U139].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U117\",\"U96\",\"U94\"],\"stoettende\":[\"U86\",\"U98\",\"U97\",\"U139\"],\"afvigende\":[]},{\"titel\":\"Undtagelse for projekter direkte forbundet med eller nødvendige for områdets forvaltning\",\"gaeldende_praksis\":\"Projekter, der er direkte forbundet med eller nødvendige for forvaltningen af Natura 2000-området, er undtaget fra væsentligheds- og konsekvensvurdering. Det afhænger hovedsageligt af indgrebets karakter [U127]. Nævnet lægger vægt på, om projektet er i overensstemmelse med Natura 2000-planens mål og retningslinjer og fremmer udpegningsgrundlaget [U9][U15][U127]. Er en ny Natura 2000-plan trådt i kraft efter afgørelsen, inddrager nævnet både den tidligere og den nugældende plan [U9][U15]. Praksis omfatter få sager om naturgenopretning og naturpleje.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U127\",\"U15\"],\"stoettende\":[\"U9\"],\"afvigende\":[]},{\"titel\":\"Krav om habitatkonsekvensvurdering medfører pligt til miljøvurdering (VVM)\",\"gaeldende_praksis\":\"Konsekvensvurderinger efter VVM-reglerne og habitatreglerne skal ses i sammenhæng. Et projekt, der kan påvirke et Natura 2000-område så meget, at det forudsætter en konsekvensvurdering, antages at påvirke miljøet væsentligt og er derfor omfattet af krav om miljøvurdering og tilladelse [U31][U54][U61]. Linjen er bekræftet under miljøvurderingsloven [U54][U61].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U54\",\"U31\"],\"stoettende\":[\"U61\"],\"afvigende\":[]},{\"titel\":\"Habitatvurdering af planer – ingen udskydelse, men råderum ved overordnede planer\",\"gaeldende_praksis\":\"Planer skal habitatvurderes, og stillingtagen til påvirkning af udpegningsgrundlaget kan ikke udskydes til en senere indvindingstilladelse eller et senere projekt [U102][U149]. Afværgeforanstaltninger, der først skal fastsættes ved senere tilladelser, kan ikke indgå i planens væsentlighedsvurdering [U101]. Ved en overordnet plan, der skal realiseres gennem senere planer og tilladelser, har myndigheden efter omstændighederne et vist råderum med hensyn til, hvilke oplysninger der skal indhentes, og hvor detaljeret vurderingen skal være. Nævnet har ikke tilsidesat overordnede konsekvensvurderinger med beskrevne afværgeforanstaltninger og kumulative effekter [U140][U149]. Ved lokalplaner har nævnet ikke tilsidesat kommunens vurdering, når den var foretaget konkret [U4].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U102\",\"U149\"],\"stoettende\":[\"U101\",\"U140\",\"U4\"],\"afvigende\":[]},{\"titel\":\"Vindmølleprojekter – flagermus og fugle på udpegningsgrundlaget\",\"gaeldende_praksis\":\"Ved vindmølleprojekter lægger nævnet vægt på, om flagermusundersøgelser er gennemført efter Forvaltningsplanen for flagermus. Undersøgelserne behøver ikke dække alle dage i planens perioder [U114][U132]. Nævnet lægger også vægt på vilkår om driftsstop [U115][U132][U137]. For fugle lægger nævnet vægt på feltundersøgelser, forstyrrelseszoner baseret på erfaring og kollisionsberegninger sammenholdt med PBR, også kumulativt [U114]. En forsigtigt fastsat undvigelsesrate kan være tilstrækkelig [U137]. Disse sager angår integritetsvurderingen ved tilladelser med fastsatte vilkår. En væsentlighedsvurdering, der kun udelukker påvirkning under forudsætning af tidsbegrænset nedramning, er derimod mangelfuld [U134].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U114\",\"U132\"],\"stoettende\":[\"U115\",\"U137\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:32",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Tærsklen for konsekvensvurdering: objektive kriterier, forsigtighedsprincip og vurdering i to trin\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at der skal udarbejdes en konsekvensvurdering, hvis det på baggrund af objektive kriterier ikke kan udelukkes, at en plan eller et projekt alene eller sammen med andre planer og projekter kan påvirke et Natura 2000-område væsentligt [U2][U3][U4]. Det er uden betydning, hvor stor risikoen er [U2][U3]. Reglerne fortolkes i lyset af hjertemuslingedommen [U5] og med forsigtighedsprincippet som central rettesnor [U89][U121][U127]. Kan en risiko for skade på bevaringsmålsætningen ikke udelukkes, anses projektet for at kunne påvirke området væsentligt [U43][U52][U56][U59]. At et anlæg anses for BAT, udelukker ikke i sig selv en væsentlig påvirkning [U11]. Vurderingen sker i to trin. Det er ikke tilladt at supplere et oplæg til væsentlighedsvurdering med efterfølgende undersøgelser og derefter lave en såkaldt endelig væsentlighedsvurdering. Er der tvivl om væsentlig påvirkning, skal der laves en konsekvensvurdering [U30]. Er der kun foretaget en væsentlighedsvurdering, hvor en konsekvensvurdering var påkrævet, eller lider væsentlighedsvurderingen af væsentlige mangler, ophæves afgørelsen [U3][U14]. Det er indholdet og ikke omfanget af vurderingen, der afgør, om en konsekvensvurdering er nødvendig [U98][U100]. Tidligere tilkendegivelser fra myndigheder har ingen selvstændig betydning; det afgørende er det konkret ansøgte projekt på afgørelsestidspunktet [U133]. Udfaldet afhænger især af områdets følsomhed og bevaringsstatus, af om der er en spredningsvej ind i området, og af om grundlaget er tilstrækkeligt oplyst.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U3\",\"U30\",\"U43\"],\"stoettende\":[\"U2\",\"U4\",\"U5\",\"U11\",\"U14\",\"U52\",\"U56\",\"U59\",\"U89\",\"U98\",\"U100\",\"U121\",\"U127\",\"U133\"],\"afvigende\":[]},{\"titel\":\"Bestående virksomheder og løbende aktiviteter som projekt efter habitatreglerne\",\"gaeldende_praksis\":\"En miljøgodkendelse, hvor myndigheden på ny skal tage stilling til, om og på hvilke vilkår en bestående aktivitet kan fortsætte, er et projekt, der skal habitatvurderes, når den samlede virksomhed ikke tidligere er habitatvurderet. Nævnet bygger på Waddenzee- og Stadt Papenburg-dommene. Det gælder, selv om overgangen fra tilladelses- til godkendelsesordning ikke indebærer anlægsarbejder eller driftsændringer [U26][U35]. Den snævrere fortolkning af VVM-direktivets projektbegreb ændrer ikke herved [U26][U35]. Vurderingen skal ske som for en nyetableret virksomhed og bygge på opdaterede data [U26]. Tidligere afgørelser, der kun vurderede en øget udledning, opfylder ikke kravet [U42][U84]. Vurderingen skal omfatte den samlede virksomhed i kumulation med alle relevante, også ældre, planer og projekter [U51][U55][U58][U62]. Eksisterende havbrug har ikke retskrav på miljøgodkendelse i kraft af en tidligere havbrugstilladelse og skal i hvert fald væsentlighedsvurderes [U81][U84]. Nævnet har anvendt samme tankegang på en vandindvindingstilladelse ved en ældre opstemning, der ikke var habitatvurderet [U66]. Allerede i 2009 krævede nævnet, at en eksisterende husdyrproduktion blev vurderet ved godkendelse, uanset at udvidelsen var sket før godkendelsespligten [U1]. Praksis er især udviklet for havbrug.\",\"udvikling\":\"Linjen blev formuleret i 2018 med henvisning til EU-Domstolens praksis [U26][U35]. Den er gentaget i 2018-2019 [U42][U51][U55][U58][U62] og bekræftet og præciseret i 2022 med, at havbrugstilladelser ikke giver retskrav [U81][U84]. Der er ikke tale om en egentlig praksisændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U26\",\"U84\",\"U66\"],\"stoettende\":[\"U1\",\"U35\",\"U42\",\"U51\",\"U55\",\"U58\",\"U62\",\"U81\"],\"afvigende\":[]},{\"titel\":\"Havbrug og akvakultur: næringsstofudledning til næringsstoffølsomme marine Natura 2000-områder\",\"gaeldende_praksis\":\"Ved havbrug og akvakulturanlæg har nævnet konsekvent fundet, at en væsentlig påvirkning ikke kan udelukkes, og at der skal laves en konsekvensvurdering [U27][U32][U36][U43][U52][U56][U59]. Det gælder, når Natura 2000-området er følsomt over for kvælstof og fosfor, prognosen for de marine naturtyper er ugunstig, næringsstofbelastning er angivet som en trussel, og modellering eller strømforhold viser, at udledningen kan føres ind i området. Afstanden er ikke afgørende; sagerne spænder fra havbrug inde i området til havbrug ca. 1,7 km derfra. En vurdering, der alene bygger på generelle betragtninger om strømforhold og afstande, er ikke tilstrækkeligt konkret [U63]. Vurderingen skal bygge på opdaterede data og bedste videnskabelige viden. En ældre VVM-model uden worst case-scenarier, usikkerhedsangivelser og validering er ikke tilstrækkelig [U82][U85]. Egenkontrol og søsalatforsøg tæt på anlægget kan ikke selvstændigt udelukke påvirkning af et fjerntliggende område [U82][U85]. Myndigheden skal også forholde sig til ændringer i udpegningsgrundlaget [U82][U85].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U43\",\"U63\",\"U85\"],\"stoettende\":[\"U27\",\"U32\",\"U36\",\"U52\",\"U56\",\"U59\",\"U82\"],\"afvigende\":[]},{\"titel\":\"Vandplanlægning, vandkvalitetskriterier og kompenserende reduktioner erstatter ikke en konkret habitatvurdering\",\"gaeldende_praksis\":\"Det er uden betydning for væsentlighedsvurderingen, at indsatser i vand-, vandområde- eller regionplanlægningen samlet set kan have en positiv effekt på naturtyper og arter. Planernes indhold tilsidesætter ikke kravet om en konkret vurdering af, om projektets næringsstofbelastning alene eller i kumulation kan påvirke udpegningsgrundlaget væsentligt [U28][U33][U37][U44][U53][U57][U60][U63]. Det gælder også, når kommunen forventer, at vandområdeplanen vil sikre gunstig bevaringsstatus [U63]. At udledte stoffer overholder vandkvalitetskriterierne, fritager heller ikke for en konkret vurdering [U83][U86]. Et projekts mulige positive virkning i sig selv, fx ved nedlæggelse af et overløb, fritager ikke for en kumulativ vurdering [U13]. En vurdering, der bygger på en uvis fremtidig reduktion fra andre kilder uden at forholde sig til den mellemliggende periode og øvrige kilder, er utilstrækkelig [U126]. Praksis er overvejende udviklet i havbrugssager.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U28\",\"U63\",\"U83\",\"U126\"],\"stoettende\":[\"U13\",\"U33\",\"U37\",\"U44\",\"U53\",\"U57\",\"U60\",\"U86\"],\"afvigende\":[]},{\"titel\":\"Kumulation med andre planer og projekter\",\"gaeldende_praksis\":\"Vurderingen skal omfatte projektet i sig selv og i kumulation med andre planer og projekter, herunder ældre projekter og projekter uden for Natura 2000-området [U58][U62][U66][U74]. Andre ejeres anlæg inden for modelområdet skal indgå, og det skal fremgå, hvordan de indgår i modelleringen [U29][U34][U38]. Ved klapning skal øvrige klaptilladelser på samme plads, deres indhold af miljøfarlige stoffer og baggrundstilstanden inddrages [U74]. Ved øget kvælstofdeposition skal deposition fra andre kilder, tålegrænser og baggrundsbelastning inddrages [U105][U108]. Myndigheden skal redegøre for anvendte tålegrænser og afskæringskriterier [U108]. Manglende kumulativ vurdering er en væsentlig mangel [U13][U76][U126]. Et projekt, som der endnu ikke er igangsat planlægning for, skal ikke indgå [U135]. Afgørende er, om der findes andre kilder, der kan påvirke de samme udpegningsværdier, og om de er konkret behandlet.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U74\",\"U105\",\"U58\",\"U135\"],\"stoettende\":[\"U13\",\"U29\",\"U34\",\"U38\",\"U62\",\"U66\",\"U76\",\"U108\",\"U126\"],\"afvigende\":[]},{\"titel\":\"Afværgeforanstaltninger kan ikke indgå i væsentlighedsvurderingen\",\"gaeldende_praksis\":\"I overensstemmelse med EU-Domstolens praksis kan foranstaltninger, der skal undgå eller reducere et projekts skadelige virkninger på et Natura 2000-område, ikke tages i betragtning ved væsentlighedsvurderingen. De kan først indgå i en konsekvensvurdering [U87][U103][U110][U112][U114][U136]. Bygger konklusionen om ingen væsentlig påvirkning på sådanne vilkår, lider afgørelsen af en væsentlig retlig mangel, og der skal laves en konsekvensvurdering [U87][U114][U136]. At der tages hensyn til foranstaltningerne, forudsætter i sig selv, at en væsentlig påvirkning anses for sandsynlig [U114]. Vælger myndigheden at fastsætte sådanne vilkår, kræver det en konsekvensvurdering [U94][U122]. En tilhørende tilladelse med afværgevilkår er ligeledes ugyldig [U115]. Nævnet har som afværgeforanstaltninger anset bl.a. tidsbegrænsning af anlægsarbejde eller nedramning [U94][U136], vilkår mod samtidig grundvandssænkning [U87], gitterstørrelser ved indløb [U110][U112], neddrosling af vandindvinding [U114] og styret underboring valgt for at undgå en naturtype [U140]. Elementer, der er standardkendetegn for alle projekter af samme type, er ikke omfattet [U140]. Det gælder også normal tilrettelæggelse af anlægsarbejdet, fx hegnsætning i vinterperioden [U97]. Princippet er gentaget i sager, hvor påvirkning kunne udelukkes uden foranstaltninger [U99][U150][U79]. Grænsen mellem afværgeforanstaltning og standardelement beror på foranstaltningens formål og projektets karakter. I enkelte stadfæstede sager er der lagt vægt på vilkår om tankgård og tætte beholdere [U113] og om standardvilkår for lerduer [U130]. Det kan formentlig forklares med, at der var tale om sædvanlige standardkrav for anlægstypen, men det er ikke udtrykkeligt begrundet.\",\"udvikling\":\"I 2013 lagde nævnet uden videre vægt på tidsbegrænsning af anlægsarbejde uden for ynglesæsonen og randzoner i en væsentlighedsvurdering af en plan [U5]. Fra 2021 [U79] og navnlig 2022 [U87] har nævnet udtrykkeligt fulgt EU-Domstolens praksis om, at afværgeforanstaltninger ikke kan indgå. Det er bekræftet i 2023-2026 [U103][U110][U114][U136][U140], og i 2026 er der tilføjet en undtagelse for standardkendetegn [U140].\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U87\",\"U114\",\"U136\",\"U140\"],\"stoettende\":[\"U79\",\"U94\",\"U97\",\"U99\",\"U103\",\"U110\",\"U112\",\"U115\",\"U122\",\"U150\"],\"afvigende\":[\"U5\",\"U113\",\"U130\"]},{\"titel\":\"Habitatvurderingen skal foreligge før afgørelsen og fremgå af den\",\"gaeldende_praksis\":\"Før der træffes afgørelse, skal myndigheden vurdere, om projektet alene eller sammen med andre planer og projekter kan påvirke et Natura 2000-område væsentligt, og vurderingen skal fremgå af afgørelsen. Det gælder bl.a. miljøgodkendelse efter miljøbeskyttelseslovens § 33 [U23][U24][U25][U40][U76][U78], udledningstilladelse efter § 28 [U18][U41], tilladelse efter § 19 [U80][U107] og § 25-tilladelse [U137][U138]. Mangler vurderingen, eller angiver afgørelsen alene afstanden til Natura 2000-områder, er der tale om en væsentlig retlig mangel, og afgørelsen ophæves og hjemvises [U40][U76][U78][U107]. Vurderingen kan ikke udskydes, og nævnet kan inddrage forholdet af egen drift, selv om det ikke er påklaget [U80]. Vurderingen skal bygge på tidssvarende oplysninger [U69]. I sager om projekter langt fra Natura 2000-områder har nævnet dog accepteret en habitatvurdering, der først blev fremsendt under klagesagen [U22][U68]. Det synes forklaret ved, at påvirkning åbenbart kunne udelukkes på grund af afstanden.\",\"udvikling\":\"Kravet er fast fra 2017 [U23][U24][U25]. Fra 2021 betegner nævnet manglen udtrykkeligt som en væsentlig retlig mangel og fremhæver, at vurderingen ikke kan udskydes [U76][U80][U107]. Bestemmelsen om miljøgodkendelser i habitatbekendtgørelsen er flyttet fra § 7, stk. 7, nr. 6, til § 7, stk. 6, nr. 6. Det er alene en ændret paragrafnummerering og ikke en ændring af praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U76\",\"U80\",\"U107\",\"U78\"],\"stoettende\":[\"U18\",\"U23\",\"U24\",\"U25\",\"U40\",\"U41\",\"U69\",\"U137\",\"U138\"],\"afvigende\":[\"U22\",\"U68\"]},{\"titel\":\"Krav til vurderingsgrundlaget: konkret, dokumenteret og opdateret viden\",\"gaeldende_praksis\":\"Væsentlighedsvurderingen skal omfatte alle aspekter, der kan påvirke lokaliteten, fx hydraulisk påvirkning [U12] og de konkrete stoffer og mængder, der udledes [U11][U20][U45]. Den skal være begrundet og ikke blot bestå af konklusioner [U70]. Generelle litteraturdata kan bruges, hvis myndigheden redegør for, at de kan anvendes på det konkrete projekt [U20]. En vurdering af en tidligere projektversion er ikke egnet som grundlag [U10]. En forudsat mængde stof kræver vilkår herom [U45]. Vurderingen skal tage højde for foreliggende registreringer af arter på udpegningsgrundlaget; lægger myndigheden til grund, at arterne ikke forekommer, selv om data viser det modsatte, er vurderingen mangelfuld [U109][U111][U148]. Anlægsarbejdets tidsmæssige og geografiske udstrækning skal vurderes i forhold til artens levesteder [U93]. Ved støj skal den konkrete støjudbredelse dokumenteres, og det skal overvejes, om dB(A) er relevant for fugle [U72][U77]. Påvirkninger konstateret for én art kan ikke uden videre overføres til en anden [U47]. Der gælder dog ingen krav om bestemte undersøgelsesmetoder [U96] eller om ny dataindsamling. Eksisterende viden kan bruges, hvis den er dækkende og den bedste og nyeste tilgængelige, herunder udkast til Natura 2000-planer [U132]. Det er heller ikke et krav, at samtlige naturtyper og arter på udpegningsgrundlaget udtrykkeligt angives [U88][U119]. Manglende inddragelse af enkelte registreringer fører kun til ophævelse, hvis det kan ændre vurderingen [U131]. En konsekvensvurdering udarbejdet af bygherrens rådgiver kan godtages, når myndigheden selvstændigt har gennemgået den [U92].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U20\",\"U70\",\"U111\",\"U132\"],\"stoettende\":[\"U10\",\"U11\",\"U12\",\"U45\",\"U47\",\"U72\",\"U77\",\"U88\",\"U92\",\"U93\",\"U96\",\"U109\",\"U119\",\"U131\",\"U148\"],\"afvigende\":[]},{\"titel\":\"Klapning af havbundsmateriale i eller nær Natura 2000-områder\",\"gaeldende_praksis\":\"Ved klaptilladelser skal det med tilstrækkelig sikkerhed kunne udelukkes, at sedimentspredning påvirker naturtyper og arter på udpegningsgrundlaget væsentligt [U73][U121]. Indgår en relevant strømretning mod området ikke i spredningsberegningen, kan påvirkning ikke udelukkes [U73]. Det samme gælder, hvis klapmetode, meteorologiske forhold og strømforhold ikke er oplyst eller vurderet [U121]. Kumulation med andre klaptilladelser og baggrundstilstanden skal indgå [U74]. Nævnet har ændret vilkår og begrænset klapning til den del af pladsen, der vender bort fra området, når beregninger viste ubetydelig sedimentation [U75]. Vilkår, der skal reducere skadelige virkninger, forudsætter en konsekvensvurdering [U122]. Nævnet har ikke tilsidesat væsentlighedsvurderinger, der inddrog viden om arternes levesteder, strømforhold og sedimentfaner, når klapningen var tidsbegrænset uden varige forandringer og området i forvejen var forstyrret [U124][U128]. Det samme gælder, når skibsstøjens frekvens ikke rammer marsvins hørefølsomhed [U127]. Udfaldet afhænger af, om strøm- og spredningsforhold er konkret belyst.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U73\",\"U121\",\"U127\"],\"stoettende\":[\"U74\",\"U75\",\"U122\",\"U124\",\"U128\"],\"afvigende\":[]},{\"titel\":\"Nævnets prøvelse af væsentlighedsvurderinger: afstand, spredningsveje og artsforekomst\",\"gaeldende_praksis\":\"Nævnet tilsidesætter som udgangspunkt ikke myndighedens faglige vurdering af, at en væsentlig påvirkning kan udelukkes, når vurderingen er konkret og underbygget. Nævnet lægger navnlig vægt på afstanden til Natura 2000-området sammenholdt med udpegningsgrundlaget og projektområdets karakter [U8][U19][U21][U39][U144][U149]. Der lægges også vægt på, at der ikke er nogen spredningsvej, fx at sænkningstragte ikke når ind over området [U88][U118] eller at der ikke er risiko for grundvandsforurening [U90]. Endvidere tillægges det vægt, at arterne på udpegningsgrundlaget ikke forekommer i væsentligt omfang i projektområdet efter feltundersøgelser og DOF-data [U89][U96][U106][U123][U145][U150]. Har vurderingen gennemgået hver art og eventuelt kumulative påvirkninger, styrker det grundlaget [U97][U141][U146]. Afstand alene er ikke nok, hvis vurderingen ikke fremgår af afgørelsen (se linjen om formkrav). Ved nærtliggende eller følsomme områder kræves konkrete beregninger og data. Nævnet har også accepteret vurderinger af planer for campingplads og byudvikling [U4][U5], at der ikke sker merudledning [U125], og at et tankudslip kan tilbageholdes inden for volde [U143]. Ved væsentlige forekomster i vintermånederne kan tidspunktet for projektets aktiviteter gøre manglende registreringer uden betydning [U131].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U21\",\"U90\",\"U146\",\"U150\"],\"stoettende\":[\"U4\",\"U5\",\"U8\",\"U19\",\"U39\",\"U88\",\"U89\",\"U96\",\"U97\",\"U106\",\"U113\",\"U118\",\"U123\",\"U125\",\"U131\",\"U141\",\"U143\",\"U144\",\"U145\",\"U149\"],\"afvigende\":[]},{\"titel\":\"Rækkevidde: projekter uden for Natura 2000-området og arter, der er omfattet af vurderingen\",\"gaeldende_praksis\":\"Kravet om væsentligheds- og konsekvensvurdering gælder også for projekter og planer uden for Natura 2000-området, når de kan påvirke området eller arter på udpegningsgrundlaget [U2][U71][U104][U106][U123][U145][U150]. Det gælder også, når arterne befinder sig uden for området [U71]. Vurderingen omfatter kun arter og naturtyper på udpegningsgrundlaget. Arter, der ikke er på udpegningsgrundlaget, skal ikke behandles i Natura 2000-vurderingen [U99][U141]. En isoleret bestand af ikke-mobile arter uden for habitatområdet er ikke omfattet [U91]. Påvirkning af flora og fauna på en kyststrækning, der hverken ligger på ruteforløbet eller er Natura 2000-område, skal ikke indgå i en hurtigfærgegodkendelse [U64][U65].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U71\",\"U91\",\"U99\"],\"stoettende\":[\"U2\",\"U64\",\"U65\",\"U104\",\"U106\",\"U123\",\"U141\",\"U145\",\"U150\"],\"afvigende\":[]},{\"titel\":\"Konsekvensvurderingen og integritetstesten\",\"gaeldende_praksis\":\"Tilladelse kan kun gives, hvis det ud fra et videnskabeligt synspunkt uden rimelig tvivl kan fastslås, at projektet ikke skader områdets integritet [U2][U3][U7][U49][U101]. Vurderingen skal indeholde fuldstændige, præcise og endelige konstateringer på grundlag af bedste videnskabelige viden. Den kan integreres i en VVM-redegørelse, hvis den vurderes konkret i forhold til bevaringsmålsætningen [U7][U16]. Når miljøkvalitetskrav ikke overholdes, kan skadelige effekter ikke udelukkes [U7]. Varig ødelæggelse af selv en procentvis lille del af en naturtype på udpegningsgrundlaget er skade på integriteten [U49]. Hindring af ca. 21 % af en naturtypes potentielle udbredelse er væsentlig skade [U46]. Direkte inddragelse af Natura 2000-arealer kan begrunde opsættende virkning [U48]. Den myndighed, der meddeler VVM-tilladelsen, er kompetent til fravigelse efter § 9 og skal forinden indhente udtalelse [U17]. Nævnet har godkendt konsekvensvurderinger, der byggede på støjberegninger, artsforekomst og eksisterende belastning [U101], på konkrete fakta om fortynding og vandudskiftning [U102] og på worst case-betragtninger [U120]. Ved vindmøller har nævnet godkendt flagermusundersøgelser efter forvaltningsplanen, som ikke behøver dække alle dage, samt kollisionsberegninger med vilkår om driftsstop [U116][U117][U134][U139].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U49\",\"U7\",\"U101\",\"U46\"],\"stoettende\":[\"U2\",\"U3\",\"U16\",\"U17\",\"U47\",\"U48\",\"U102\",\"U116\",\"U117\",\"U120\",\"U134\",\"U139\"],\"afvigende\":[]},{\"titel\":\"Habitatvurdering af planer, herunder overordnede råstofplaner\",\"gaeldende_praksis\":\"Planer skal habitatvurderes, og myndigheden kan ikke udskyde stillingtagen til påvirkning af udpegningsgrundlaget til behandlingen af senere tilladelser [U104][U151]. Afværgeforanstaltninger, der først kan stilles som vilkår i en senere indvindingstilladelse, kan ikke indgå i væsentlighedsvurderingen [U103]. Ved overordnede planer, der skal realiseres gennem senere planer og tilladelser, indrømmes myndigheden et vist råderum med hensyn til detaljeringsgraden. Det gælder navnlig, når der er udarbejdet en konsekvensvurdering med beskrevne afværgeforanstaltninger [U142][U151]. Ved lokalplaner har nævnet ikke tilsidesat kommunens vurdering, når der forelå en konkret vurdering [U4]. Nævnet har også accepteret konkrete forholdsregler kombineret med redegørelse og formålsbestemmelse [U6].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U104\",\"U151\",\"U142\"],\"stoettende\":[\"U103\",\"U4\",\"U6\"],\"afvigende\":[]},{\"titel\":\"Projekter direkte forbundet med eller nødvendige for områdets forvaltning\",\"gaeldende_praksis\":\"Projekter, der er direkte forbundet med eller nødvendige for forvaltningen af Natura 2000-området, er undtaget fra kravet om væsentligheds- og konsekvensvurdering [U9][U15][U129]. Om det er tilfældet, afhænger hovedsageligt af indgrebets karakter [U129]. Nævnet lægger vægt på overensstemmelse med Natura 2000-planens mål og retningslinjer og på, at projektet fremmer udpegningsgrundlaget [U15][U129]. Er en ny Natura 2000-plan trådt i kraft efter afgørelsen, vurderes projektet i forhold til både den tidligere og den nugældende plan [U9][U15].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U129\",\"U15\"],\"stoettende\":[\"U9\"],\"afvigende\":[]},{\"titel\":\"Sammenhæng mellem krav om konsekvensvurdering og miljøvurderingspligt (VVM)\",\"gaeldende_praksis\":\"Et projekt, der kan påvirke et Natura 2000-område i en sådan grad, at det forudsætter en konsekvensvurdering efter habitatreglerne, må antages at påvirke miljøet væsentligt. Det er derfor omfattet af krav om miljøvurdering og tilladelse [U31][U54][U61]. Vurderingerne efter de to regelsæt ses i sammenhæng [U54][U61].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U54\",\"U31\"],\"stoettende\":[\"U61\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Pligt til at foretage væsentlighedsvurdering før afgørelsen, og vurderingen skal fremgå af afgørelsen",
-   "gaeldende_praksis": "Før myndigheden træffer afgørelse om et projekt, skal den vurdere, om projektet alene eller sammen med andre planer og projekter kan påvirke et Natura 2000-område væsentligt. Kravet gælder ved miljøgodkendelse efter miljøbeskyttelseslovens § 33 [8a96a572-1874-4222-ac20-09a94b723c1a#rs4][895db098-9fcc-4ba3-929d-692728a99b22#rs4][39852bfc-069f-4f68-959f-1491fb0a1957#rs1][9a9c2857-9fa4-4f70-a7a3-34db7b25fe02#rs3][f6def619-712a-4561-ad18-78e7d7036d88#rs1][8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2], tilladelse til udledning efter § 28 [7cad1a70-a597-41af-bd43-c8f2e1e2d1e3#rs4][c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs6], tilladelse efter § 19 [14cdf6a1-f831-4be1-a289-983b5f909ff1#rs1][0328c759-c0cf-464b-b99e-4153acf15748#rs1] og § 25-tilladelser efter miljøvurderingsloven [53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs3][8a5ac069-ddbb-40f2-9e88-3bb4000fca99#rs15]. Vurderingen skal fremgå af selve afgørelsen og kan ikke udskydes til senere [14cdf6a1-f831-4be1-a289-983b5f909ff1#rs1][0328c759-c0cf-464b-b99e-4153acf15748#rs1]. Mangler den, eller fremgår den hverken af afgørelsen eller af sagens øvrige oplysninger, lider afgørelsen af en væsentlig retlig mangel, og nævnet ophæver og hjemviser [39852bfc-069f-4f68-959f-1491fb0a1957#rs1][9a9c2857-9fa4-4f70-a7a3-34db7b25fe02#rs3][f6def619-712a-4561-ad18-78e7d7036d88#rs1][0328c759-c0cf-464b-b99e-4153acf15748#rs1]. En mangelfuld væsentlighedsvurdering fører på samme måde til ophævelse, og en ny tilladelse må afvente en ny vurdering [a7174018-9502-4ba6-a844-3cf9ea8497fe#rs5]. Det er ikke nok, at afgørelsen alene beskriver afstanden til Natura 2000-områder [8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2]. Nævnet kan inddrage manglen af egen drift, selv om der ikke er klaget over den [14cdf6a1-f831-4be1-a289-983b5f909ff1#rs1]. Kravet gælder også ved godkendelse af eksisterende drift [aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs2]. En afgørelse truffet alene på grundlag af en væsentlighedsvurdering, hvor der burde være lavet en konsekvensvurdering, er også mangelfuld [f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2]. I én sag fra 2017 accepterede nævnet en vurdering, der først blev fremsendt under klagesagen, fordi Natura 2000-områderne lå 9-13 km væk [50a28940-b727-4946-b625-ffaca4dbfb30#rs2]. Den sag står alene.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "f6def619-712a-4561-ad18-78e7d7036d88#rs1",
-    "8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2",
-    "14cdf6a1-f831-4be1-a289-983b5f909ff1#rs1",
-    "0328c759-c0cf-464b-b99e-4153acf15748#rs1",
-    "39852bfc-069f-4f68-959f-1491fb0a1957#rs1"
-   ],
-   "stoettende": [
-    "7cad1a70-a597-41af-bd43-c8f2e1e2d1e3#rs4",
-    "8a96a572-1874-4222-ac20-09a94b723c1a#rs4",
-    "895db098-9fcc-4ba3-929d-692728a99b22#rs4",
-    "9a9c2857-9fa4-4f70-a7a3-34db7b25fe02#rs3",
-    "c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs6",
-    "a7174018-9502-4ba6-a844-3cf9ea8497fe#rs5",
-    "53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs3",
-    "8a5ac069-ddbb-40f2-9e88-3bb4000fca99#rs15",
-    "aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs2",
-    "f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2"
-   ],
-   "afvigende": [
-    "50a28940-b727-4946-b625-ffaca4dbfb30#rs2"
-   ],
-   "id": "pl-257dd9c9e5d8f3fdca31-1",
-   "periode_fra": "2009-10-29",
-   "periode_til": "2025-12-17",
-   "senest_bekraeftet": "2025-12-17",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Udelukkelsestærsklen: konsekvensvurdering, når væsentlig påvirkning ikke kan udelukkes ud fra objektive kriterier",
-   "gaeldende_praksis": "Kan det ikke på baggrund af objektive kriterier udelukkes, at et projekt eller en plan alene eller i kumulation kan påvirke et Natura 2000-område væsentligt, skal der laves en konsekvensvurdering. Hvor stor risikoen er, er uden betydning [96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2][f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2][d79eab46-79ea-48a7-93da-5b615e331675#rs5]. Nævnet anvender forsigtighedsprincippet: tvivlen skal komme området til gode [88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs2][c4458aad-7069-49a1-8beb-017968a10db2#rs2][107b2e81-e3f7-4141-9d95-c14a23632b0c#rs1][f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs1]. Et projekt anses for at kunne påvirke området væsentligt, hvis det risikerer at skade områdets bevaringsmålsætning [0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs2][0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs2][ad18d8cf-1e2b-421e-bcba-835e555920e7#rs1]. Vurderingen sker i to led. Det strider mod habitatreglerne at supplere et oplæg til væsentlighedsvurdering med efterfølgende undersøgelser og så lave en såkaldt endelig væsentlighedsvurdering; er der tvivl, kræves en konsekvensvurdering [289930bf-9d22-4797-9743-19d90387f8dc#rs2]. Nævnet fortolker reglerne i lyset af hjertemuslingedommen [fbd27fe0-fad4-4898-9dab-857a5c421987#rs3]. Det afgørende er, om det konkret ansøgte projekt på afgørelsestidspunktet kan påvirke området væsentligt. Tidligere tilkendegivelser fra myndigheder om, at en konsekvensvurdering er nødvendig, har ikke selvstændig betydning [c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs5]. BAT-rensning udelukker ikke i sig selv en væsentlig påvirkning [a7174018-9502-4ba6-a844-3cf9ea8497fe#rs2]. Udfaldet afhænger af, om spredningsveje er belyst, fx strømretninger, klapmetode og meteorologi [88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs2][107b2e81-e3f7-4141-9d95-c14a23632b0c#rs1], og af områdets følsomhed og prognoser.",
+   "titel": "Tærsklen for konsekvensvurdering: objektive kriterier, forsigtighedsprincip og vurdering i to trin",
+   "gaeldende_praksis": "Nævnet lægger til grund, at der skal udarbejdes en konsekvensvurdering, hvis det på baggrund af objektive kriterier ikke kan udelukkes, at en plan eller et projekt alene eller sammen med andre planer og projekter kan påvirke et Natura 2000-område væsentligt [96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2][f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2][d79eab46-79ea-48a7-93da-5b615e331675#rs5]. Det er uden betydning, hvor stor risikoen er [96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2][f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2]. Reglerne fortolkes i lyset af hjertemuslingedommen [fbd27fe0-fad4-4898-9dab-857a5c421987#rs3] og med forsigtighedsprincippet som central rettesnor [c4458aad-7069-49a1-8beb-017968a10db2#rs2][107b2e81-e3f7-4141-9d95-c14a23632b0c#rs1][f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs1]. Kan en risiko for skade på bevaringsmålsætningen ikke udelukkes, anses projektet for at kunne påvirke området væsentligt [0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs2][0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs2][66c43108-3416-4453-859e-e945bc1f2491#rs2][4fd56739-bbee-4e6b-8b74-615e05435cb7#rs2]. At et anlæg anses for BAT, udelukker ikke i sig selv en væsentlig påvirkning [a7174018-9502-4ba6-a844-3cf9ea8497fe#rs2]. Vurderingen sker i to trin. Det er ikke tilladt at supplere et oplæg til væsentlighedsvurdering med efterfølgende undersøgelser og derefter lave en såkaldt endelig væsentlighedsvurdering. Er der tvivl om væsentlig påvirkning, skal der laves en konsekvensvurdering [289930bf-9d22-4797-9743-19d90387f8dc#rs2]. Er der kun foretaget en væsentlighedsvurdering, hvor en konsekvensvurdering var påkrævet, eller lider væsentlighedsvurderingen af væsentlige mangler, ophæves afgørelsen [f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2][a7174018-9502-4ba6-a844-3cf9ea8497fe#rs5]. Det er indholdet og ikke omfanget af vurderingen, der afgør, om en konsekvensvurdering er nødvendig [40d71360-3dcc-459a-b0d0-4aa5fa0b9f1d#rs7][717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs7]. Tidligere tilkendegivelser fra myndigheder har ingen selvstændig betydning; det afgørende er det konkret ansøgte projekt på afgørelsestidspunktet [c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs5]. Udfaldet afhænger især af områdets følsomhed og bevaringsstatus, af om der er en spredningsvej ind i området, og af om grundlaget er tilstrækkeligt oplyst.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -218,63 +185,153 @@
    "ledende": [
     "f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2",
     "289930bf-9d22-4797-9743-19d90387f8dc#rs2",
-    "107b2e81-e3f7-4141-9d95-c14a23632b0c#rs1",
-    "88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs2"
+    "0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs2"
    ],
    "stoettende": [
     "96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2",
     "d79eab46-79ea-48a7-93da-5b615e331675#rs5",
     "fbd27fe0-fad4-4898-9dab-857a5c421987#rs3",
     "a7174018-9502-4ba6-a844-3cf9ea8497fe#rs2",
-    "0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs2",
+    "a7174018-9502-4ba6-a844-3cf9ea8497fe#rs5",
     "0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs2",
+    "66c43108-3416-4453-859e-e945bc1f2491#rs2",
+    "4fd56739-bbee-4e6b-8b74-615e05435cb7#rs2",
     "c4458aad-7069-49a1-8beb-017968a10db2#rs2",
+    "40d71360-3dcc-459a-b0d0-4aa5fa0b9f1d#rs7",
+    "717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs7",
+    "107b2e81-e3f7-4141-9d95-c14a23632b0c#rs1",
     "f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs1",
-    "ad18d8cf-1e2b-421e-bcba-835e555920e7#rs1",
-    "717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs6",
     "c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs5"
    ],
    "afvigende": [],
-   "id": "pl-257dd9c9e5d8f3fdca31-2",
+   "id": "pl-257dd9c9e5d8f3fdca31-1",
    "periode_fra": "2011-11-04",
    "periode_til": "2025-11-05",
    "senest_bekraeftet": "2025-11-05",
    "lovskift_efter": []
   },
   {
-   "titel": "Integritetstesten i konsekvensvurderingen – vished uden rimelig videnskabelig tvivl",
-   "gaeldende_praksis": "Tilladelse kan kun gives, hvis det ud fra et videnskabeligt synspunkt uden rimelig tvivl kan fastslås, at projektet ikke skader lokalitetens integritet [96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2][f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2][b7f30b00-39ef-4086-b851-eb6e09acd26b#rs3][48544415-b60b-41d4-b17a-8b7b3d8890dd#rs2][22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs2]. Vurderingen skal bygge på bedste videnskabelige viden og indeholde fuldstændige, præcise og endelige konstateringer. Den kan integreres i en VVM-redegørelse, hvis den forholder sig konkret til bevaringsmålsætningen [b7f30b00-39ef-4086-b851-eb6e09acd26b#rs3][ddec8b65-9426-486b-94e2-6e90046618b2#rs6]. Varig ødelæggelse af selv en mindre del af en naturtype på udpegningsgrundlaget er en skade på integriteten, uanset at arealet procentvis er lille [48544415-b60b-41d4-b17a-8b7b3d8890dd#rs2]. Det samme gælder hindring af ca. 21 % af en naturtypes potentielle udbredelse [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs1]. Overholdes miljøkvalitetskravene ikke, kan skadelige effekter ikke udelukkes, især når bevaringsstatus allerede er truet [b7f30b00-39ef-4086-b851-eb6e09acd26b#rs3]. Påvirkninger konstateret for én art kan ikke uden videre overføres til en anden art [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs2]. Direkte inddragelse af Natura 2000-arealer kan begrunde opsættende virkning af en klage [d3661cfc-9113-4b65-a4d6-41ec73e59b29#rs3]. Den konsekvensvurdering, der konstaterer skade, er forudsætningen for en afvejning efter § 9. Den myndighed, der meddeler VVM-tilladelsen, er kompetent til en eventuel fravigelse [ddec8b65-9426-486b-94e2-6e90046618b2#rs7][17cac66f-895d-4a05-8cdd-8df07e06ad80#rs1]. Nævnet har godkendt vurderinger, der byggede på støjberegninger, arternes forekomst, eksisterende belastning og afstand [22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs2]. Det samme gælder vurderinger, hvor projektet ikke selv var årsag til udledningen og forbedrede fortyndingen [22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs3], og en worst case-betragtning med nedsivning [65a62dca-04eb-4c66-b204-b2f57dce7179#rs4].",
+   "titel": "Bestående virksomheder og løbende aktiviteter som projekt efter habitatreglerne",
+   "gaeldende_praksis": "En miljøgodkendelse, hvor myndigheden på ny skal tage stilling til, om og på hvilke vilkår en bestående aktivitet kan fortsætte, er et projekt, der skal habitatvurderes, når den samlede virksomhed ikke tidligere er habitatvurderet. Nævnet bygger på Waddenzee- og Stadt Papenburg-dommene. Det gælder, selv om overgangen fra tilladelses- til godkendelsesordning ikke indebærer anlægsarbejder eller driftsændringer [9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs2][4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs1]. Den snævrere fortolkning af VVM-direktivets projektbegreb ændrer ikke herved [9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs2][4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs1]. Vurderingen skal ske som for en nyetableret virksomhed og bygge på opdaterede data [9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs2]. Tidligere afgørelser, der kun vurderede en øget udledning, opfylder ikke kravet [0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs1][f9fb8535-e458-4402-8744-05a8e4450d46#rs1]. Vurderingen skal omfatte den samlede virksomhed i kumulation med alle relevante, også ældre, planer og projekter [0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs1][66c43108-3416-4453-859e-e945bc1f2491#rs1][4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1][aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1]. Eksisterende havbrug har ikke retskrav på miljøgodkendelse i kraft af en tidligere havbrugstilladelse og skal i hvert fald væsentlighedsvurderes [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs1][f9fb8535-e458-4402-8744-05a8e4450d46#rs1]. Nævnet har anvendt samme tankegang på en vandindvindingstilladelse ved en ældre opstemning, der ikke var habitatvurderet [55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs2]. Allerede i 2009 krævede nævnet, at en eksisterende husdyrproduktion blev vurderet ved godkendelse, uanset at udvidelsen var sket før godkendelsespligten [aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs2]. Praksis er især udviklet for havbrug.",
+   "udvikling": "Linjen blev formuleret i 2018 med henvisning til EU-Domstolens praksis [9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs2][4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs1]. Den er gentaget i 2018-2019 [0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs1][0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs1][66c43108-3416-4453-859e-e945bc1f2491#rs1][4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1][aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1] og bekræftet og præciseret i 2022 med, at havbrugstilladelser ikke giver retskrav [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs1][f9fb8535-e458-4402-8744-05a8e4450d46#rs1]. Der er ikke tale om en egentlig praksisændring.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs2",
+    "f9fb8535-e458-4402-8744-05a8e4450d46#rs1",
+    "55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs2"
+   ],
+   "stoettende": [
+    "aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs2",
+    "4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs1",
+    "0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs1",
+    "0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs1",
+    "66c43108-3416-4453-859e-e945bc1f2491#rs1",
+    "4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1",
+    "aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1",
+    "53227a29-5f0f-4b96-8ab7-f4480a71c798#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-257dd9c9e5d8f3fdca31-2",
+   "periode_fra": "2009-10-29",
+   "periode_til": "2022-08-18",
+   "senest_bekraeftet": "2022-08-18",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Havbrug og akvakultur: næringsstofudledning til næringsstoffølsomme marine Natura 2000-områder",
+   "gaeldende_praksis": "Ved havbrug og akvakulturanlæg har nævnet konsekvent fundet, at en væsentlig påvirkning ikke kan udelukkes, og at der skal laves en konsekvensvurdering [9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs3][47885188-438f-4828-89bc-d048a7ae0998#rs1][4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs3][0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs2][0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs2][66c43108-3416-4453-859e-e945bc1f2491#rs2][4fd56739-bbee-4e6b-8b74-615e05435cb7#rs2]. Det gælder, når Natura 2000-området er følsomt over for kvælstof og fosfor, prognosen for de marine naturtyper er ugunstig, næringsstofbelastning er angivet som en trussel, og modellering eller strømforhold viser, at udledningen kan føres ind i området. Afstanden er ikke afgørende; sagerne spænder fra havbrug inde i området til havbrug ca. 1,7 km derfra. En vurdering, der alene bygger på generelle betragtninger om strømforhold og afstande, er ikke tilstrækkeligt konkret [aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs2]. Vurderingen skal bygge på opdaterede data og bedste videnskabelige viden. En ældre VVM-model uden worst case-scenarier, usikkerhedsangivelser og validering er ikke tilstrækkelig [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs2][f9fb8535-e458-4402-8744-05a8e4450d46#rs2]. Egenkontrol og søsalatforsøg tæt på anlægget kan ikke selvstændigt udelukke påvirkning af et fjerntliggende område [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs2][f9fb8535-e458-4402-8744-05a8e4450d46#rs2]. Myndigheden skal også forholde sig til ændringer i udpegningsgrundlaget [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs2][f9fb8535-e458-4402-8744-05a8e4450d46#rs2].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "48544415-b60b-41d4-b17a-8b7b3d8890dd#rs2",
-    "b7f30b00-39ef-4086-b851-eb6e09acd26b#rs3",
-    "96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2"
+    "0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs2",
+    "aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs2",
+    "f9fb8535-e458-4402-8744-05a8e4450d46#rs2"
    ],
    "stoettende": [
-    "f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2",
-    "ddec8b65-9426-486b-94e2-6e90046618b2#rs6",
-    "17cac66f-895d-4a05-8cdd-8df07e06ad80#rs1",
-    "17cac66f-895d-4a05-8cdd-8df07e06ad80#rs2",
-    "d3661cfc-9113-4b65-a4d6-41ec73e59b29#rs3",
-    "22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs2",
-    "22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs3",
-    "65a62dca-04eb-4c66-b204-b2f57dce7179#rs4",
-    "ddec8b65-9426-486b-94e2-6e90046618b2#rs7"
+    "9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs3",
+    "47885188-438f-4828-89bc-d048a7ae0998#rs1",
+    "4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs3",
+    "0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs2",
+    "66c43108-3416-4453-859e-e945bc1f2491#rs2",
+    "4fd56739-bbee-4e6b-8b74-615e05435cb7#rs2",
+    "53227a29-5f0f-4b96-8ab7-f4480a71c798#rs2"
    ],
    "afvigende": [],
    "id": "pl-257dd9c9e5d8f3fdca31-3",
-   "periode_fra": "2011-11-04",
-   "periode_til": "2024-05-07",
-   "senest_bekraeftet": "2024-05-07",
+   "periode_fra": "2018-03-13",
+   "periode_til": "2022-08-18",
+   "senest_bekraeftet": "2022-08-18",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Vandplanlægning, vandkvalitetskriterier og kompenserende reduktioner erstatter ikke en konkret habitatvurdering",
+   "gaeldende_praksis": "Det er uden betydning for væsentlighedsvurderingen, at indsatser i vand-, vandområde- eller regionplanlægningen samlet set kan have en positiv effekt på naturtyper og arter. Planernes indhold tilsidesætter ikke kravet om en konkret vurdering af, om projektets næringsstofbelastning alene eller i kumulation kan påvirke udpegningsgrundlaget væsentligt [9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs4][47885188-438f-4828-89bc-d048a7ae0998#rs2][4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs4][0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs3][0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs3][66c43108-3416-4453-859e-e945bc1f2491#rs3][4fd56739-bbee-4e6b-8b74-615e05435cb7#rs3][aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs2]. Det gælder også, når kommunen forventer, at vandområdeplanen vil sikre gunstig bevaringsstatus [aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs2]. At udledte stoffer overholder vandkvalitetskriterierne, fritager heller ikke for en konkret vurdering [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs3][f9fb8535-e458-4402-8744-05a8e4450d46#rs3]. Et projekts mulige positive virkning i sig selv, fx ved nedlæggelse af et overløb, fritager ikke for en kumulativ vurdering [a7174018-9502-4ba6-a844-3cf9ea8497fe#rs4]. En vurdering, der bygger på en uvis fremtidig reduktion fra andre kilder uden at forholde sig til den mellemliggende periode og øvrige kilder, er utilstrækkelig [d78f8609-7ae3-4f37-9236-f0e752ba0fd3#rs1]. Praksis er overvejende udviklet i havbrugssager.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs4",
+    "aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs2",
+    "53227a29-5f0f-4b96-8ab7-f4480a71c798#rs3",
+    "d78f8609-7ae3-4f37-9236-f0e752ba0fd3#rs1"
+   ],
+   "stoettende": [
+    "a7174018-9502-4ba6-a844-3cf9ea8497fe#rs4",
+    "47885188-438f-4828-89bc-d048a7ae0998#rs2",
+    "4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs4",
+    "0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs3",
+    "0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs3",
+    "66c43108-3416-4453-859e-e945bc1f2491#rs3",
+    "4fd56739-bbee-4e6b-8b74-615e05435cb7#rs3",
+    "f9fb8535-e458-4402-8744-05a8e4450d46#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-257dd9c9e5d8f3fdca31-4",
+   "periode_fra": "2017-06-23",
+   "periode_til": "2024-12-18",
+   "senest_bekraeftet": "2024-12-18",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Kumulation med andre planer og projekter",
+   "gaeldende_praksis": "Vurderingen skal omfatte projektet i sig selv og i kumulation med andre planer og projekter, herunder ældre projekter og projekter uden for Natura 2000-området [4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1][aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1][55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs2][88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs3]. Andre ejeres anlæg inden for modelområdet skal indgå, og det skal fremgå, hvordan de indgår i modelleringen [9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs5][47885188-438f-4828-89bc-d048a7ae0998#rs4][4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs6]. Ved klapning skal øvrige klaptilladelser på samme plads, deres indhold af miljøfarlige stoffer og baggrundstilstanden inddrages [88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs3]. Ved øget kvælstofdeposition skal deposition fra andre kilder, tålegrænser og baggrundsbelastning inddrages [4fab157d-d835-4f97-af06-eb325e328da2#rs1][10b49860-9864-4b11-b7a2-4ee70d28ecf2#rs3]. Myndigheden skal redegøre for anvendte tålegrænser og afskæringskriterier [10b49860-9864-4b11-b7a2-4ee70d28ecf2#rs3]. Manglende kumulativ vurdering er en væsentlig mangel [a7174018-9502-4ba6-a844-3cf9ea8497fe#rs4][f6def619-712a-4561-ad18-78e7d7036d88#rs1][d78f8609-7ae3-4f37-9236-f0e752ba0fd3#rs1]. Et projekt, som der endnu ikke er igangsat planlægning for, skal ikke indgå [154db811-01b2-4212-8a21-6d0d4e45c2b3#rs2]. Afgørende er, om der findes andre kilder, der kan påvirke de samme udpegningsværdier, og om de er konkret behandlet.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs3",
+    "4fab157d-d835-4f97-af06-eb325e328da2#rs1",
+    "4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1",
+    "154db811-01b2-4212-8a21-6d0d4e45c2b3#rs2"
+   ],
+   "stoettende": [
+    "a7174018-9502-4ba6-a844-3cf9ea8497fe#rs4",
+    "9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs5",
+    "47885188-438f-4828-89bc-d048a7ae0998#rs4",
+    "4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs6",
+    "aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1",
+    "55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs2",
+    "f6def619-712a-4561-ad18-78e7d7036d88#rs1",
+    "10b49860-9864-4b11-b7a2-4ee70d28ecf2#rs3",
+    "d78f8609-7ae3-4f37-9236-f0e752ba0fd3#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-257dd9c9e5d8f3fdca31-5",
+   "periode_fra": "2017-06-23",
+   "periode_til": "2025-12-12",
+   "senest_bekraeftet": "2025-12-12",
    "lovskift_efter": []
   },
   {
    "titel": "Afværgeforanstaltninger kan ikke indgå i væsentlighedsvurderingen",
-   "gaeldende_praksis": "Med henvisning til EU-Domstolens praksis kan foranstaltninger, der skal undgå eller reducere skadelige virkninger på et Natura 2000-område, ikke tages i betragtning ved væsentlighedsvurderingen. De kan først indgå i en konsekvensvurdering [930dc929-4d66-4536-8377-c180361a9d8a#rs2][7db67338-63fa-4a45-8a10-3b04e0c25770#rs1][5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs2][5e3520dc-61ff-48e1-be16-f8056136c945#rs2][ad18d8cf-1e2b-421e-bcba-835e555920e7#rs2][53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs1]. Bygger konklusionen om, at påvirkning kan udelukkes, på sådanne vilkår, er der en væsentlig retlig mangel [7db67338-63fa-4a45-8a10-3b04e0c25770#rs1][53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs1]. At der tages hensyn til foranstaltningerne, forudsætter i sig selv, at væsentlig påvirkning anses for sandsynlig [2ba88282-ae27-4528-882d-ec9bce7966ba#rs1][107b2e81-e3f7-4141-9d95-c14a23632b0c#rs2][0e0bbaa5-32c3-4541-be05-2e9829bd58bb#rs4]. En tilladelse med sådanne vilkår, der bygger på en mangelfuld screening, er ugyldig [2ba88282-ae27-4528-882d-ec9bce7966ba#rs2]. Eksempler på afværgeforanstaltninger er vilkår om anlægsmetode for at undgå okker [7db67338-63fa-4a45-8a10-3b04e0c25770#rs1], tidsbegrænsning af anlægsarbejder [0e0bbaa5-32c3-4541-be05-2e9829bd58bb#rs4][53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs1], gitterstørrelser [5e3520dc-61ff-48e1-be16-f8056136c945#rs2][ad18d8cf-1e2b-421e-bcba-835e555920e7#rs2], neddrosling af vandindvinding [2ba88282-ae27-4528-882d-ec9bce7966ba#rs1] og styret underboring valgt for at skåne en naturtype [676f9df3-5a23-4af7-84e4-7eccb501af89#rs1]. Elementer, der er standardkendetegn for alle projekter af samme type, er ikke omfattet [676f9df3-5a23-4af7-84e4-7eccb501af89#rs1]. Det samme gælder normal tilrettelæggelse af anlægsarbejdet [40d71360-3dcc-459a-b0d0-4aa5fa0b9f1d#rs6] og standardvilkår [4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs5]. I en sag fra 2023 lagde nævnet dog vægt på vilkår om tankgård og tætte beholdere ved et biogasanlæg uden at drøfte afgrænsningen [ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs7].",
-   "udvikling": "I 2013 accepterede nævnet en væsentlighedsvurdering, der byggede på tidsbegrænsning af anlægsarbejde uden for ynglesæsonen og randzoner mod habitatområdet [fbd27fe0-fad4-4898-9dab-857a5c421987#rs3]. Fra 2021 [930dc929-4d66-4536-8377-c180361a9d8a#rs2] og 2022 [7db67338-63fa-4a45-8a10-3b04e0c25770#rs1] afviser nævnet konsekvent at inddrage afværgeforanstaltninger i væsentlighedsvurderingen med henvisning til EU-Domstolens praksis. Det er bekræftet frem til 2025-2026 [53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs1][676f9df3-5a23-4af7-84e4-7eccb501af89#rs1]. I 2023 [40d71360-3dcc-459a-b0d0-4aa5fa0b9f1d#rs6] og 2026 [676f9df3-5a23-4af7-84e4-7eccb501af89#rs1] blev det præciseret, at normal tilrettelæggelse og standardkendetegn ikke er afværgeforanstaltninger.",
+   "gaeldende_praksis": "I overensstemmelse med EU-Domstolens praksis kan foranstaltninger, der skal undgå eller reducere et projekts skadelige virkninger på et Natura 2000-område, ikke tages i betragtning ved væsentlighedsvurderingen. De kan først indgå i en konsekvensvurdering [7db67338-63fa-4a45-8a10-3b04e0c25770#rs1][5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs2][5e3520dc-61ff-48e1-be16-f8056136c945#rs2][ad18d8cf-1e2b-421e-bcba-835e555920e7#rs2][2ba88282-ae27-4528-882d-ec9bce7966ba#rs1][53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs1]. Bygger konklusionen om ingen væsentlig påvirkning på sådanne vilkår, lider afgørelsen af en væsentlig retlig mangel, og der skal laves en konsekvensvurdering [7db67338-63fa-4a45-8a10-3b04e0c25770#rs1][2ba88282-ae27-4528-882d-ec9bce7966ba#rs1][53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs1]. At der tages hensyn til foranstaltningerne, forudsætter i sig selv, at en væsentlig påvirkning anses for sandsynlig [2ba88282-ae27-4528-882d-ec9bce7966ba#rs1]. Vælger myndigheden at fastsætte sådanne vilkår, kræver det en konsekvensvurdering [0e0bbaa5-32c3-4541-be05-2e9829bd58bb#rs4][107b2e81-e3f7-4141-9d95-c14a23632b0c#rs2]. En tilhørende tilladelse med afværgevilkår er ligeledes ugyldig [2ba88282-ae27-4528-882d-ec9bce7966ba#rs2]. Nævnet har som afværgeforanstaltninger anset bl.a. tidsbegrænsning af anlægsarbejde eller nedramning [0e0bbaa5-32c3-4541-be05-2e9829bd58bb#rs4][53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs1], vilkår mod samtidig grundvandssænkning [7db67338-63fa-4a45-8a10-3b04e0c25770#rs1], gitterstørrelser ved indløb [5e3520dc-61ff-48e1-be16-f8056136c945#rs2][ad18d8cf-1e2b-421e-bcba-835e555920e7#rs2], neddrosling af vandindvinding [2ba88282-ae27-4528-882d-ec9bce7966ba#rs1] og styret underboring valgt for at undgå en naturtype [676f9df3-5a23-4af7-84e4-7eccb501af89#rs1]. Elementer, der er standardkendetegn for alle projekter af samme type, er ikke omfattet [676f9df3-5a23-4af7-84e4-7eccb501af89#rs1]. Det gælder også normal tilrettelæggelse af anlægsarbejdet, fx hegnsætning i vinterperioden [40d71360-3dcc-459a-b0d0-4aa5fa0b9f1d#rs6]. Princippet er gentaget i sager, hvor påvirkning kunne udelukkes uden foranstaltninger [717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs6][f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs6][930dc929-4d66-4536-8377-c180361a9d8a#rs2]. Grænsen mellem afværgeforanstaltning og standardelement beror på foranstaltningens formål og projektets karakter. I enkelte stadfæstede sager er der lagt vægt på vilkår om tankgård og tætte beholdere [ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs7] og om standardvilkår for lerduer [4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs5]. Det kan formentlig forklares med, at der var tale om sædvanlige standardkrav for anlægstypen, men det er ikke udtrykkeligt begrundet.",
+   "udvikling": "I 2013 lagde nævnet uden videre vægt på tidsbegrænsning af anlægsarbejde uden for ynglesæsonen og randzoner i en væsentlighedsvurdering af en plan [fbd27fe0-fad4-4898-9dab-857a5c421987#rs3]. Fra 2021 [930dc929-4d66-4536-8377-c180361a9d8a#rs2] og navnlig 2022 [7db67338-63fa-4a45-8a10-3b04e0c25770#rs1] har nævnet udtrykkeligt fulgt EU-Domstolens praksis om, at afværgeforanstaltninger ikke kan indgå. Det er bekræftet i 2023-2026 [5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs2][5e3520dc-61ff-48e1-be16-f8056136c945#rs2][2ba88282-ae27-4528-882d-ec9bce7966ba#rs1][53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs1][676f9df3-5a23-4af7-84e4-7eccb501af89#rs1], og i 2026 er der tilføjet en undtagelse for standardkendetegn [676f9df3-5a23-4af7-84e4-7eccb501af89#rs1].",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
@@ -287,221 +344,100 @@
    "stoettende": [
     "930dc929-4d66-4536-8377-c180361a9d8a#rs2",
     "0e0bbaa5-32c3-4541-be05-2e9829bd58bb#rs4",
+    "40d71360-3dcc-459a-b0d0-4aa5fa0b9f1d#rs6",
+    "717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs6",
     "5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs2",
     "5e3520dc-61ff-48e1-be16-f8056136c945#rs2",
     "ad18d8cf-1e2b-421e-bcba-835e555920e7#rs2",
     "2ba88282-ae27-4528-882d-ec9bce7966ba#rs2",
     "107b2e81-e3f7-4141-9d95-c14a23632b0c#rs2",
-    "40d71360-3dcc-459a-b0d0-4aa5fa0b9f1d#rs6",
-    "717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs6",
-    "f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs6",
-    "4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs5"
+    "f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs6"
    ],
    "afvigende": [
     "fbd27fe0-fad4-4898-9dab-857a5c421987#rs3",
-    "ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs7"
+    "ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs7",
+    "4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs5"
    ],
-   "id": "pl-257dd9c9e5d8f3fdca31-4",
+   "id": "pl-257dd9c9e5d8f3fdca31-6",
    "periode_fra": "2013-11-27",
    "periode_til": "2026-08-07",
    "senest_bekraeftet": "2026-08-07",
    "lovskift_efter": []
   },
   {
-   "titel": "Bestående virksomheder – fortsat drift som projekt, der skal habitatvurderes",
-   "gaeldende_praksis": "Habitatbekendtgørelsens projektbegreb rækker ikke videre end direktivets. En miljøgodkendelse af en bestående virksomhed er dog et projekt, når myndigheden på ny skal tage stilling til, om og på hvilke vilkår aktiviteten kan fortsætte, og den samlede virksomhed ikke tidligere er habitatvurderet. Nævnet henviser til Waddenzee- og Stadt Papenburg-dommene, og det gælder også uden anlægsarbejder eller driftsændringer [9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs2][4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs1]. Vurderingen skal ske som for en nyetableret virksomhed på opdaterede data [9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs2]. Tidligere afgørelser, der kun vurderede en øget udledning, opfylder ikke kravet [0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs1][4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs1]. Kravet er gentaget for havbrug og akvakultur ved overgangen til miljøgodkendelse [0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs1][66c43108-3416-4453-859e-e945bc1f2491#rs1][4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1][aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1]. Eksisterende havbrug har ikke retskrav på godkendelse i kraft af en tidligere tilladelse, heller ikke når en tidligere rekursmyndighed fandt påvirkning ikke påvist. De skal i hvert fald væsentlighedsvurderes [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs1][f9fb8535-e458-4402-8744-05a8e4450d46#rs1]. Vurderingen omfatter den samlede drift i kumulation, også med ældre projekter [4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1][aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1][55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs2]. Også ved godkendelse af eksisterende husdyrproduktion skal påvirkningen vurderes, uanset at udvidelsen skete før godkendelsespligten [aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs2].",
-   "udvikling": null,
+   "titel": "Habitatvurderingen skal foreligge før afgørelsen og fremgå af den",
+   "gaeldende_praksis": "Før der træffes afgørelse, skal myndigheden vurdere, om projektet alene eller sammen med andre planer og projekter kan påvirke et Natura 2000-område væsentligt, og vurderingen skal fremgå af afgørelsen. Det gælder bl.a. miljøgodkendelse efter miljøbeskyttelseslovens § 33 [8a96a572-1874-4222-ac20-09a94b723c1a#rs4][895db098-9fcc-4ba3-929d-692728a99b22#rs4][39852bfc-069f-4f68-959f-1491fb0a1957#rs1][9a9c2857-9fa4-4f70-a7a3-34db7b25fe02#rs3][f6def619-712a-4561-ad18-78e7d7036d88#rs1][8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2], udledningstilladelse efter § 28 [7cad1a70-a597-41af-bd43-c8f2e1e2d1e3#rs4][c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs6], tilladelse efter § 19 [14cdf6a1-f831-4be1-a289-983b5f909ff1#rs1][0328c759-c0cf-464b-b99e-4153acf15748#rs1] og § 25-tilladelse [53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs3][8a5ac069-ddbb-40f2-9e88-3bb4000fca99#rs15]. Mangler vurderingen, eller angiver afgørelsen alene afstanden til Natura 2000-områder, er der tale om en væsentlig retlig mangel, og afgørelsen ophæves og hjemvises [9a9c2857-9fa4-4f70-a7a3-34db7b25fe02#rs3][f6def619-712a-4561-ad18-78e7d7036d88#rs1][8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2][0328c759-c0cf-464b-b99e-4153acf15748#rs1]. Vurderingen kan ikke udskydes, og nævnet kan inddrage forholdet af egen drift, selv om det ikke er påklaget [14cdf6a1-f831-4be1-a289-983b5f909ff1#rs1]. Vurderingen skal bygge på tidssvarende oplysninger [70054678-2d3b-4407-b697-784e00698726#rs3]. I sager om projekter langt fra Natura 2000-områder har nævnet dog accepteret en habitatvurdering, der først blev fremsendt under klagesagen [50a28940-b727-4946-b625-ffaca4dbfb30#rs2][71478f01-b1f7-4240-bf81-57bd2400513e#rs9]. Det synes forklaret ved, at påvirkning åbenbart kunne udelukkes på grund af afstanden.",
+   "udvikling": "Kravet er fast fra 2017 [8a96a572-1874-4222-ac20-09a94b723c1a#rs4][895db098-9fcc-4ba3-929d-692728a99b22#rs4][39852bfc-069f-4f68-959f-1491fb0a1957#rs1]. Fra 2021 betegner nævnet manglen udtrykkeligt som en væsentlig retlig mangel og fremhæver, at vurderingen ikke kan udskydes [f6def619-712a-4561-ad18-78e7d7036d88#rs1][14cdf6a1-f831-4be1-a289-983b5f909ff1#rs1][0328c759-c0cf-464b-b99e-4153acf15748#rs1]. Bestemmelsen om miljøgodkendelser i habitatbekendtgørelsen er flyttet fra § 7, stk. 7, nr. 6, til § 7, stk. 6, nr. 6. Det er alene en ændret paragrafnummerering og ikke en ændring af praksis.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs2",
-    "4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs1",
-    "53227a29-5f0f-4b96-8ab7-f4480a71c798#rs1",
-    "f9fb8535-e458-4402-8744-05a8e4450d46#rs1"
-   ],
-   "stoettende": [
-    "0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs1",
-    "0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs1",
-    "66c43108-3416-4453-859e-e945bc1f2491#rs1",
-    "4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1",
-    "aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1",
-    "55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs2",
-    "aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-257dd9c9e5d8f3fdca31-5",
-   "periode_fra": "2009-10-29",
-   "periode_til": "2022-08-18",
-   "senest_bekraeftet": "2022-08-18",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Næringsstofudledning fra havbrug og akvakultur til følsomme marine Natura 2000-områder",
-   "gaeldende_praksis": "Ved havbrug og akvakulturanlæg har nævnet gennemgående fundet, at en væsentlig påvirkning ikke kunne udelukkes, og at der skulle laves en konsekvensvurdering i kumulation med andre planer og projekter [9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs3][47885188-438f-4828-89bc-d048a7ae0998#rs1][4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs3][0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs2][0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs2][66c43108-3416-4453-859e-e945bc1f2491#rs2][4fd56739-bbee-4e6b-8b74-615e05435cb7#rs2]. Nævnet lagde vægt på fire forhold: områdets følsomhed over for kvælstof og fosfor, ugunstige prognoser for marine naturtyper, at næringsstofbelastning er en trussel, som ikke er revurderet i nye Natura 2000-planer, og at strøm- eller spredningsberegninger viser, at udledningen kan føres ind i området [0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs2][0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs2][66c43108-3416-4453-859e-e945bc1f2491#rs2]. Afstanden har varieret fra beliggenhed i området [4fd56739-bbee-4e6b-8b74-615e05435cb7#rs2] til ca. 65 m-1,7 km [0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs2][47885188-438f-4828-89bc-d048a7ae0998#rs1][9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs3][66c43108-3416-4453-859e-e945bc1f2491#rs2]. En vurdering, der kun bygger på generelle betragtninger om strømforhold og afstande, er ikke tilstrækkelig konkret [aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs2].",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs2",
-    "0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs2",
-    "47885188-438f-4828-89bc-d048a7ae0998#rs1",
-    "aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs2"
-   ],
-   "stoettende": [
-    "9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs3",
-    "4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs3",
-    "66c43108-3416-4453-859e-e945bc1f2491#rs2",
-    "4fd56739-bbee-4e6b-8b74-615e05435cb7#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-257dd9c9e5d8f3fdca31-6",
-   "periode_fra": "2018-03-13",
-   "periode_til": "2019-10-01",
-   "senest_bekraeftet": "2019-10-01",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Vandplanlægning og vandkvalitetskriterier erstatter ikke en konkret habitatvurdering",
-   "gaeldende_praksis": "At indsatser i vand- eller anden planlægning samlet set kan have positiv effekt på naturtyper og arter, er uden betydning for, om et projekts næringsstofbelastning alene eller i kumulation kan påvirke udpegningsgrundlaget væsentligt. Vandplanerne tilsidesætter ikke kravet om en konkret vurdering [9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs4][47885188-438f-4828-89bc-d048a7ae0998#rs2][4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs4][0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs3][0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs3][66c43108-3416-4453-859e-e945bc1f2491#rs3][4fd56739-bbee-4e6b-8b74-615e05435cb7#rs3][aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs2]. På samme måde fritager overholdelse af vandkvalitetskriterier ikke for en konkret væsentligheds- og eventuel konsekvensvurdering [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs3][f9fb8535-e458-4402-8744-05a8e4450d46#rs3]. Praksis er udviklet i havbrugssager, men begrundelsen er generel.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs4",
-    "aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs2",
-    "53227a29-5f0f-4b96-8ab7-f4480a71c798#rs3"
-   ],
-   "stoettende": [
-    "47885188-438f-4828-89bc-d048a7ae0998#rs2",
-    "4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs4",
-    "0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs3",
-    "0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs3",
-    "66c43108-3416-4453-859e-e945bc1f2491#rs3",
-    "4fd56739-bbee-4e6b-8b74-615e05435cb7#rs3",
-    "f9fb8535-e458-4402-8744-05a8e4450d46#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-257dd9c9e5d8f3fdca31-7",
-   "periode_fra": "2018-03-13",
-   "periode_til": "2022-08-18",
-   "senest_bekraeftet": "2022-08-18",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Kumulative virkninger i habitatvurderingen",
-   "gaeldende_praksis": "Vurderingen skal omfatte projektet sammen med andre planer og projekter, herunder andre forureningskilder, ud fra områdets aktuelle tilstand og bevaringsmålsætning. Kravet gælder, selv om projektet i sig selv har en positiv virkning [a7174018-9502-4ba6-a844-3cf9ea8497fe#rs4]. Andre ejeres anlæg inden for modelområdet skal indgå, og det skal fremgå, hvordan de er indregnet i modelleringen [9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs5][47885188-438f-4828-89bc-d048a7ae0998#rs4][4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs6]. Ældre projekter og projekter uden for området skal også indgå, fx en ældre opstemning [aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1][55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs2][88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs3]. Andre klaptilladelser på samme plads og baggrundstilstanden skal med [88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs3]. Ved øget kvælstofdeposition skal myndigheden inddrage andre kilder, tålegrænser og baggrundsbelastning [4fab157d-d835-4f97-af06-eb325e328da2#rs1][10b49860-9864-4b11-b7a2-4ee70d28ecf2#rs3]. En uvis fremtidig reduktion fra andre kilder kan ikke lægges til grund uden at vurdere den mellemliggende periode og øvrige kilder [d78f8609-7ae3-4f37-9236-f0e752ba0fd3#rs1]. Manglende kumulationsvurdering indgår ofte i nævnets begrundelse for ophævelse [987b2759-19b4-4600-8f08-294d543a603a#rs2][f6def619-712a-4561-ad18-78e7d7036d88#rs1][8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2]. Projekter, som der endnu ikke er igangsat planlægning for, skal ikke indgå [154db811-01b2-4212-8a21-6d0d4e45c2b3#rs2].",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "a7174018-9502-4ba6-a844-3cf9ea8497fe#rs4",
-    "88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs3",
-    "4fab157d-d835-4f97-af06-eb325e328da2#rs1",
-    "154db811-01b2-4212-8a21-6d0d4e45c2b3#rs2"
-   ],
-   "stoettende": [
-    "9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs5",
-    "47885188-438f-4828-89bc-d048a7ae0998#rs4",
-    "4a88f4f0-32f7-47fd-aeec-4b9aa94a3095#rs6",
-    "aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1",
-    "55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs2",
-    "10b49860-9864-4b11-b7a2-4ee70d28ecf2#rs3",
-    "d78f8609-7ae3-4f37-9236-f0e752ba0fd3#rs1",
     "f6def619-712a-4561-ad18-78e7d7036d88#rs1",
-    "8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2",
-    "987b2759-19b4-4600-8f08-294d543a603a#rs2"
+    "14cdf6a1-f831-4be1-a289-983b5f909ff1#rs1",
+    "0328c759-c0cf-464b-b99e-4153acf15748#rs1",
+    "8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2"
    ],
-   "afvigende": [],
-   "id": "pl-257dd9c9e5d8f3fdca31-8",
-   "periode_fra": "2017-06-23",
-   "periode_til": "2025-12-12",
-   "senest_bekraeftet": "2025-12-12",
+   "stoettende": [
+    "7cad1a70-a597-41af-bd43-c8f2e1e2d1e3#rs4",
+    "8a96a572-1874-4222-ac20-09a94b723c1a#rs4",
+    "895db098-9fcc-4ba3-929d-692728a99b22#rs4",
+    "39852bfc-069f-4f68-959f-1491fb0a1957#rs1",
+    "9a9c2857-9fa4-4f70-a7a3-34db7b25fe02#rs3",
+    "c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs6",
+    "70054678-2d3b-4407-b697-784e00698726#rs3",
+    "53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs3",
+    "8a5ac069-ddbb-40f2-9e88-3bb4000fca99#rs15"
+   ],
+   "afvigende": [
+    "50a28940-b727-4946-b625-ffaca4dbfb30#rs2",
+    "71478f01-b1f7-4240-bf81-57bd2400513e#rs9"
+   ],
+   "id": "pl-257dd9c9e5d8f3fdca31-7",
+   "periode_fra": "2017-07-17",
+   "periode_til": "2025-12-17",
+   "senest_bekraeftet": "2025-12-17",
    "lovskift_efter": []
   },
   {
-   "titel": "Krav til datagrundlaget – opdaterede data, konkret projektgrundlag og alle påvirkningsveje",
-   "gaeldende_praksis": "Vurderingen skal bygge på det endelige projekt. En habitatvurdering af en tidligere projektversion er ikke egnet som grundlag, hvis projektet er ændret [a7174018-9502-4ba6-a844-3cf9ea8497fe#rs1]. Alle aspekter, der kan påvirke lokaliteten, skal med, herunder udledte stofmængder og hydraulisk påvirkning [a7174018-9502-4ba6-a844-3cf9ea8497fe#rs2][a7174018-9502-4ba6-a844-3cf9ea8497fe#rs3]. Generelle litteraturdata kan bruges, hvis myndigheden begrunder, at de passer på det konkrete anlæg, og angiver forventede stoffer og mængder [57fe8d0b-42a8-4ab1-8945-3086b5192e7f#rs1]. Vurderingen skal bygge på opdaterede data og bedste videnskabelige viden. En ældre model uden worst case-scenarier, angivelse af usikkerheder og validering er utilstrækkelig, og målinger tæt på anlægget kan ikke selvstændigt udelukke påvirkning af et fjerntliggende område [9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs2][53227a29-5f0f-4b96-8ab7-f4480a71c798#rs2][f9fb8535-e458-4402-8744-05a8e4450d46#rs2]. Forudsætninger for risikovurderingen, fx mængden af tømiddel, skal fastsættes som vilkår [7c7edb11-36f2-4804-9507-2990bc90dd7f#rs5]. Tålegrænser og afskæringskriterier skal begrundes [10b49860-9864-4b11-b7a2-4ee70d28ecf2#rs3]. Anlægsarbejdets tidsmæssige og geografiske udstrækning skal indgå, når der forventes forstyrrelse af en udpegningsart [0e0bbaa5-32c3-4541-be05-2e9829bd58bb#rs3]. Der er ikke krav om ny dataindsamling. Eksisterende oplysninger og tidligere vurderinger kan bruges, hvis de er dækkende og afspejler den bedste og nyeste tilgængelige viden, herunder udkast til Natura 2000-planer [c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs2]. Der er heller ikke krav om bestemte undersøgelsesmetoder, og DOF-data kan være tilstrækkelige [0e0bbaa5-32c3-4541-be05-2e9829bd58bb#rs6].",
+   "titel": "Krav til vurderingsgrundlaget: konkret, dokumenteret og opdateret viden",
+   "gaeldende_praksis": "Væsentlighedsvurderingen skal omfatte alle aspekter, der kan påvirke lokaliteten, fx hydraulisk påvirkning [a7174018-9502-4ba6-a844-3cf9ea8497fe#rs3] og de konkrete stoffer og mængder, der udledes [a7174018-9502-4ba6-a844-3cf9ea8497fe#rs2][57fe8d0b-42a8-4ab1-8945-3086b5192e7f#rs1][7c7edb11-36f2-4804-9507-2990bc90dd7f#rs5]. Den skal være begrundet og ikke blot bestå af konklusioner [987b2759-19b4-4600-8f08-294d543a603a#rs2]. Generelle litteraturdata kan bruges, hvis myndigheden redegør for, at de kan anvendes på det konkrete projekt [57fe8d0b-42a8-4ab1-8945-3086b5192e7f#rs1]. En vurdering af en tidligere projektversion er ikke egnet som grundlag [a7174018-9502-4ba6-a844-3cf9ea8497fe#rs1]. En forudsat mængde stof kræver vilkår herom [7c7edb11-36f2-4804-9507-2990bc90dd7f#rs5]. Vurderingen skal tage højde for foreliggende registreringer af arter på udpegningsgrundlaget; lægger myndigheden til grund, at arterne ikke forekommer, selv om data viser det modsatte, er vurderingen mangelfuld [5e3520dc-61ff-48e1-be16-f8056136c945#rs1][ad18d8cf-1e2b-421e-bcba-835e555920e7#rs1][70de5eee-077d-401c-b456-35a94ad22115#rs1]. Anlægsarbejdets tidsmæssige og geografiske udstrækning skal vurderes i forhold til artens levesteder [0e0bbaa5-32c3-4541-be05-2e9829bd58bb#rs3]. Ved støj skal den konkrete støjudbredelse dokumenteres, og det skal overvejes, om dB(A) er relevant for fugle [987b2759-19b4-4600-8f08-294d543a603a#rs4][3bf84dfd-6c24-4808-84e7-ec8a09ddb081#rs3]. Påvirkninger konstateret for én art kan ikke uden videre overføres til en anden [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs2]. Der gælder dog ingen krav om bestemte undersøgelsesmetoder [0e0bbaa5-32c3-4541-be05-2e9829bd58bb#rs6] eller om ny dataindsamling. Eksisterende viden kan bruges, hvis den er dækkende og den bedste og nyeste tilgængelige, herunder udkast til Natura 2000-planer [c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs2]. Det er heller ikke et krav, at samtlige naturtyper og arter på udpegningsgrundlaget udtrykkeligt angives [7db67338-63fa-4a45-8a10-3b04e0c25770#rs3][65a62dca-04eb-4c66-b204-b2f57dce7179#rs3]. Manglende inddragelse af enkelte registreringer fører kun til ophævelse, hvis det kan ændre vurderingen [c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs1]. En konsekvensvurdering udarbejdet af bygherrens rådgiver kan godtages, når myndigheden selvstændigt har gennemgået den [bc4708b3-1fd6-4d50-87a0-0b1d1df3f520#rs8].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "53227a29-5f0f-4b96-8ab7-f4480a71c798#rs2",
-    "c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs2",
-    "57fe8d0b-42a8-4ab1-8945-3086b5192e7f#rs1"
+    "57fe8d0b-42a8-4ab1-8945-3086b5192e7f#rs1",
+    "987b2759-19b4-4600-8f08-294d543a603a#rs2",
+    "ad18d8cf-1e2b-421e-bcba-835e555920e7#rs1",
+    "c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs2"
    ],
    "stoettende": [
-    "f9fb8535-e458-4402-8744-05a8e4450d46#rs2",
     "a7174018-9502-4ba6-a844-3cf9ea8497fe#rs1",
     "a7174018-9502-4ba6-a844-3cf9ea8497fe#rs2",
     "a7174018-9502-4ba6-a844-3cf9ea8497fe#rs3",
     "7c7edb11-36f2-4804-9507-2990bc90dd7f#rs5",
+    "17cac66f-895d-4a05-8cdd-8df07e06ad80#rs2",
+    "987b2759-19b4-4600-8f08-294d543a603a#rs4",
+    "3bf84dfd-6c24-4808-84e7-ec8a09ddb081#rs3",
+    "7db67338-63fa-4a45-8a10-3b04e0c25770#rs3",
+    "bc4708b3-1fd6-4d50-87a0-0b1d1df3f520#rs8",
     "0e0bbaa5-32c3-4541-be05-2e9829bd58bb#rs3",
-    "10b49860-9864-4b11-b7a2-4ee70d28ecf2#rs3",
     "0e0bbaa5-32c3-4541-be05-2e9829bd58bb#rs6",
-    "9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-257dd9c9e5d8f3fdca31-9",
-   "periode_fra": "2017-06-23",
-   "periode_til": "2025-11-05",
-   "senest_bekraeftet": "2025-11-05",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Registrerede forekomster af udpegningsarter skal inddrages",
-   "gaeldende_praksis": "Myndigheden skal tage højde for tilgængelige registreringer af arter på udpegningsgrundlaget i det berørte område, fx miljødata, fiskeplejeplaner, basisanalyser og artsdata. Det gælder også, når myndigheden forventer, at arterne først indvandrer efter et senere faunapassageprojekt [5e3520dc-61ff-48e1-be16-f8056136c945#rs1][ad18d8cf-1e2b-421e-bcba-835e555920e7#rs1][70de5eee-077d-401c-b456-35a94ad22115#rs1]. Lægger myndigheden til grund, at arterne ikke forekommer, er væsentlighedsvurderingen og dermed screeningsafgørelsen mangelfuld [ad18d8cf-1e2b-421e-bcba-835e555920e7#rs1][70de5eee-077d-401c-b456-35a94ad22115#rs1]. Det samme gælder, når myndigheden ikke har vurderet en spærrings betydning for migrerende udpegningsarter [55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs3]. At relevante fugletællinger ikke er inddraget, fører dog ikke automatisk til ophævelse. Nævnet prøver, om oplysningerne ville have ændret vurderingen, og lægger vægt på sæsonforekomst, afstand og eksisterende forstyrrelse [c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs1]. Praksis bygger på få sager.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "ad18d8cf-1e2b-421e-bcba-835e555920e7#rs1",
+    "5e3520dc-61ff-48e1-be16-f8056136c945#rs1",
+    "65a62dca-04eb-4c66-b204-b2f57dce7179#rs3",
+    "c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs1",
     "70de5eee-077d-401c-b456-35a94ad22115#rs1"
    ],
-   "stoettende": [
-    "5e3520dc-61ff-48e1-be16-f8056136c945#rs1",
-    "55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs3",
-    "c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs1"
-   ],
    "afvigende": [],
-   "id": "pl-257dd9c9e5d8f3fdca31-10",
-   "periode_fra": "2020-03-19",
+   "id": "pl-257dd9c9e5d8f3fdca31-8",
+   "periode_fra": "2017-06-23",
    "periode_til": "2026-06-29",
    "senest_bekraeftet": "2026-06-29",
    "lovskift_efter": []
   },
   {
-   "titel": "Vurdering af støjpåvirkning af fugle på udpegningsgrundlaget",
-   "gaeldende_praksis": "En væsentlighedsvurdering, der primært består af konklusioner, er utilstrækkelig. Den skal bl.a. beskrive arternes forekomst, yngle- og rasteområder, støjfølsomhed, bevaringsmålsætning og prognose samt kumulativ støj [987b2759-19b4-4600-8f08-294d543a603a#rs2]. Vurderingen skal bygge på dokumentation for den konkrete støjudbredelse, også søværts, med angivelse af beregningsgrundlaget [3bf84dfd-6c24-4808-84e7-ec8a09ddb081#rs3][930dc929-4d66-4536-8377-c180361a9d8a#rs2]. Myndigheden bør undersøge, om støj bør vægtes anderledes end dB(A), fx som dB(Z), fordi fugles hørelse ikke svarer til menneskers [3bf84dfd-6c24-4808-84e7-ec8a09ddb081#rs3][930dc929-4d66-4536-8377-c180361a9d8a#rs2]. Skudstøj i dB(A)I kan ikke direkte sammenlignes med midlede dB(A)-niveauer [987b2759-19b4-4600-8f08-294d543a603a#rs4]. Nævnet har godkendt vurderinger, der byggede på støjberegninger, arternes forekomst og følsomhed, eksisterende støjbelastning og afstand til vigtige levesteder [22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs2][4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs5].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "987b2759-19b4-4600-8f08-294d543a603a#rs2",
-    "3bf84dfd-6c24-4808-84e7-ec8a09ddb081#rs3"
-   ],
-   "stoettende": [
-    "987b2759-19b4-4600-8f08-294d543a603a#rs4",
-    "930dc929-4d66-4536-8377-c180361a9d8a#rs2",
-    "22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs2",
-    "4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs5"
-   ],
-   "afvigende": [],
-   "id": "pl-257dd9c9e5d8f3fdca31-11",
-   "periode_fra": "2021-06-23",
-   "periode_til": "2025-07-11",
-   "senest_bekraeftet": "2025-07-11",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Klapning af sediment i eller nær Natura 2000-områder",
-   "gaeldende_praksis": "Ved klaptilladelser skal en væsentlig påvirkning med tilstrækkelig sikkerhed kunne udelukkes, og forsigtighedsprincippet spiller en central rolle [88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs2][107b2e81-e3f7-4141-9d95-c14a23632b0c#rs1][f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs1]. Klapmetode, meteorologi og strømforhold kan have stor betydning for spredningen. Er de ikke oplyst eller vurderet, eller indgår en relevant strømretning mod området ikke i spredningsberegningen, kan påvirkning ikke udelukkes [88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs2][107b2e81-e3f7-4141-9d95-c14a23632b0c#rs1]. Spredningsmodellen skal omfatte øvrige klaptilladelser på pladsen og baggrundstilstanden [88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs3]. Nævnet har selv ændret vilkår ved at begrænse klapning til den del af pladsen, der vender bort fra området [88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs4]. Nævnet har ikke tilsidesat vurderinger, der inddrog arternes levesteder, strøm og sedimentfaner, tidsbegrænsning uden varige forandringer og eksisterende forstyrrelse [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs6][3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs6]. Det samme gælder vurderinger, der byggede på artsspecifik viden om marsvins hørefølsomhed [f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs1].",
+   "titel": "Klapning af havbundsmateriale i eller nær Natura 2000-områder",
+   "gaeldende_praksis": "Ved klaptilladelser skal det med tilstrækkelig sikkerhed kunne udelukkes, at sedimentspredning påvirker naturtyper og arter på udpegningsgrundlaget væsentligt [88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs2][107b2e81-e3f7-4141-9d95-c14a23632b0c#rs1]. Indgår en relevant strømretning mod området ikke i spredningsberegningen, kan påvirkning ikke udelukkes [88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs2]. Det samme gælder, hvis klapmetode, meteorologiske forhold og strømforhold ikke er oplyst eller vurderet [107b2e81-e3f7-4141-9d95-c14a23632b0c#rs1]. Kumulation med andre klaptilladelser og baggrundstilstanden skal indgå [88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs3]. Nævnet har ændret vilkår og begrænset klapning til den del af pladsen, der vender bort fra området, når beregninger viste ubetydelig sedimentation [88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs4]. Vilkår, der skal reducere skadelige virkninger, forudsætter en konsekvensvurdering [107b2e81-e3f7-4141-9d95-c14a23632b0c#rs2]. Nævnet har ikke tilsidesat væsentlighedsvurderinger, der inddrog viden om arternes levesteder, strømforhold og sedimentfaner, når klapningen var tidsbegrænset uden varige forandringer og området i forvejen var forstyrret [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs6][3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs6]. Det samme gælder, når skibsstøjens frekvens ikke rammer marsvins hørefølsomhed [f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs1]. Udfaldet afhænger af, om strøm- og spredningsforhold er konkret belyst.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -514,115 +450,150 @@
    "stoettende": [
     "88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs3",
     "88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs4",
+    "107b2e81-e3f7-4141-9d95-c14a23632b0c#rs2",
     "dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs6",
     "3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs6"
    ],
    "afvigende": [],
-   "id": "pl-257dd9c9e5d8f3fdca31-12",
+   "id": "pl-257dd9c9e5d8f3fdca31-9",
    "periode_fra": "2021-06-25",
    "periode_til": "2025-04-16",
    "senest_bekraeftet": "2025-04-16",
    "lovskift_efter": []
   },
   {
-   "titel": "Projekter uden for Natura 2000-områder og udpegningsarter uden for områderne",
-   "gaeldende_praksis": "Kravet om væsentligheds- og konsekvensvurdering gælder også projekter og planer uden for Natura 2000-området, når de kan påvirke området eller arter på udpegningsgrundlaget, også når arterne befinder sig uden for området [96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2][987b2759-19b4-4600-8f08-294d543a603a#rs3][5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs3][80139919-7776-4a73-8876-d19778b01f28#rs1][a8682b80-2b23-4d5a-91c2-133966f2d073#rs2][8e9eee53-d2ac-4c3c-a1bb-a5c5b5b1086d#rs4][f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs6]. Det gælder bl.a. ved § 25-tilladelser og miljøgodkendelser [80139919-7776-4a73-8876-d19778b01f28#rs1][0328c759-c0cf-464b-b99e-4153acf15748#rs1][a8682b80-2b23-4d5a-91c2-133966f2d073#rs2][4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs5]. Vurderingen skal også omfatte projekter uden for området, der kan påvirke ind i det [0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs1][66c43108-3416-4453-859e-e945bc1f2491#rs1][8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2]. En isoleret bestand af ikke-mobile arter uden for habitatområdet er ikke omfattet af habitatbeskyttelsen [bc4708b3-1fd6-4d50-87a0-0b1d1df3f520#rs6].",
+   "titel": "Nævnets prøvelse af væsentlighedsvurderinger: afstand, spredningsveje og artsforekomst",
+   "gaeldende_praksis": "Nævnet tilsidesætter som udgangspunkt ikke myndighedens faglige vurdering af, at en væsentlig påvirkning kan udelukkes, når vurderingen er konkret og underbygget. Nævnet lægger navnlig vægt på afstanden til Natura 2000-området sammenholdt med udpegningsgrundlaget og projektområdets karakter [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs1][1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs2][9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs2][77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs2][73a33a3c-5a57-4492-8366-dbc4e008d741#rs4][f4a50f20-dfa4-4603-90b9-51e46db0274f#rs4]. Der lægges også vægt på, at der ikke er nogen spredningsvej, fx at sænkningstragte ikke når ind over området [7db67338-63fa-4a45-8a10-3b04e0c25770#rs3][65a62dca-04eb-4c66-b204-b2f57dce7179#rs2] eller at der ikke er risiko for grundvandsforurening [5c58243c-618c-411b-993a-ee0cb5ebc320#rs4]. Endvidere tillægges det vægt, at arterne på udpegningsgrundlaget ikke forekommer i væsentligt omfang i projektområdet efter feltundersøgelser og DOF-data [c4458aad-7069-49a1-8beb-017968a10db2#rs2][0e0bbaa5-32c3-4541-be05-2e9829bd58bb#rs6][80139919-7776-4a73-8876-d19778b01f28#rs1][a8682b80-2b23-4d5a-91c2-133966f2d073#rs2][8e9eee53-d2ac-4c3c-a1bb-a5c5b5b1086d#rs4][f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs6]. Har vurderingen gennemgået hver art og eventuelt kumulative påvirkninger, styrker det grundlaget [40d71360-3dcc-459a-b0d0-4aa5fa0b9f1d#rs6][676f9df3-5a23-4af7-84e4-7eccb501af89#rs2][b062a24d-93db-49cc-91b9-d2c4c5947e04#rs6]. Afstand alene er ikke nok, hvis vurderingen ikke fremgår af afgørelsen (se linjen om formkrav). Ved nærtliggende eller følsomme områder kræves konkrete beregninger og data. Nævnet har også accepteret vurderinger af planer for campingplads og byudvikling [d79eab46-79ea-48a7-93da-5b615e331675#rs5][fbd27fe0-fad4-4898-9dab-857a5c421987#rs3], at der ikke sker merudledning [b7ebb50e-b2f7-4dab-b7f2-0e1a47915dbf#rs3], og at et tankudslip kan tilbageholdes inden for volde [21fba920-fbc4-430e-aa70-8ed3d7f84bcd#rs2]. Ved væsentlige forekomster i vintermånederne kan tidspunktet for projektets aktiviteter gøre manglende registreringer uden betydning [c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs1].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "987b2759-19b4-4600-8f08-294d543a603a#rs3",
-    "80139919-7776-4a73-8876-d19778b01f28#rs1",
-    "8e9eee53-d2ac-4c3c-a1bb-a5c5b5b1086d#rs4"
-   ],
-   "stoettende": [
-    "96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2",
-    "0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs1",
-    "66c43108-3416-4453-859e-e945bc1f2491#rs1",
-    "8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2",
-    "5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs3",
-    "0328c759-c0cf-464b-b99e-4153acf15748#rs1",
-    "a8682b80-2b23-4d5a-91c2-133966f2d073#rs2",
-    "4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs5",
-    "f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs6",
-    "bc4708b3-1fd6-4d50-87a0-0b1d1df3f520#rs6"
-   ],
-   "afvigende": [],
-   "id": "pl-257dd9c9e5d8f3fdca31-13",
-   "periode_fra": "2011-11-04",
-   "periode_til": "2026-08-07",
-   "senest_bekraeftet": "2026-08-07",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Nævnets prøvelse af myndighedens faglige væsentlighedsvurdering – afstand og konkrete forhold",
-   "gaeldende_praksis": "Nævnet tilsidesætter som udgangspunkt ikke myndighedens faglige vurdering af, at væsentlig påvirkning kan udelukkes, når den er konkret og understøttet. Nævnet lægger især vægt på afstanden til Natura 2000-området [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs1][1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs2][9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs2][50a28940-b727-4946-b625-ffaca4dbfb30#rs2][77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs2][a8682b80-2b23-4d5a-91c2-133966f2d073#rs2][73a33a3c-5a57-4492-8366-dbc4e008d741#rs4][f4a50f20-dfa4-4603-90b9-51e46db0274f#rs4]. Derudover lægger nævnet vægt på udpegningsgrundlaget sammenholdt med projektområdets karakter [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs1][9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs2] og på spredningsveje, fx sænkningstragte, der ikke når ind i området [7db67338-63fa-4a45-8a10-3b04e0c25770#rs3][65a62dca-04eb-4c66-b204-b2f57dce7179#rs2]. Andre forhold er udvaskningsrisiko [5c58243c-618c-411b-993a-ee0cb5ebc320#rs4], depositionsberegninger [bc4708b3-1fd6-4d50-87a0-0b1d1df3f520#rs6][b062a24d-93db-49cc-91b9-d2c4c5947e04#rs6], DOF-data og feltundersøgelser [c4458aad-7069-49a1-8beb-017968a10db2#rs2][8e9eee53-d2ac-4c3c-a1bb-a5c5b5b1086d#rs4][f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs6] og gennemgang af hver art på udpegningsgrundlaget [b062a24d-93db-49cc-91b9-d2c4c5947e04#rs6]. Afstand alene er ikke nok. En afgørelse, der kun beskriver afstanden, er mangelfuld [8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2], og generelle betragtninger om strømforhold og afstande er ikke tilstrækkelig konkrete [aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs2]. Udfaldet afhænger derfor af, om afstanden er sat i forhold til konkrete påvirkningsveje og udpegningsarternes forekomst.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs1",
     "9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs2",
-    "65a62dca-04eb-4c66-b204-b2f57dce7179#rs2",
-    "f4a50f20-dfa4-4603-90b9-51e46db0274f#rs4"
+    "5c58243c-618c-411b-993a-ee0cb5ebc320#rs4",
+    "b062a24d-93db-49cc-91b9-d2c4c5947e04#rs6",
+    "f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs6"
    ],
    "stoettende": [
     "d79eab46-79ea-48a7-93da-5b615e331675#rs5",
+    "fbd27fe0-fad4-4898-9dab-857a5c421987#rs3",
+    "ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs1",
     "1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs2",
-    "50a28940-b727-4946-b625-ffaca4dbfb30#rs2",
     "77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs2",
     "7db67338-63fa-4a45-8a10-3b04e0c25770#rs3",
     "c4458aad-7069-49a1-8beb-017968a10db2#rs2",
-    "5c58243c-618c-411b-993a-ee0cb5ebc320#rs4",
+    "0e0bbaa5-32c3-4541-be05-2e9829bd58bb#rs6",
+    "40d71360-3dcc-459a-b0d0-4aa5fa0b9f1d#rs6",
+    "80139919-7776-4a73-8876-d19778b01f28#rs1",
     "ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs7",
+    "65a62dca-04eb-4c66-b204-b2f57dce7179#rs2",
     "a8682b80-2b23-4d5a-91c2-133966f2d073#rs2",
+    "b7ebb50e-b2f7-4dab-b7f2-0e1a47915dbf#rs3",
+    "c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs1",
+    "676f9df3-5a23-4af7-84e4-7eccb501af89#rs2",
+    "21fba920-fbc4-430e-aa70-8ed3d7f84bcd#rs2",
     "73a33a3c-5a57-4492-8366-dbc4e008d741#rs4",
     "8e9eee53-d2ac-4c3c-a1bb-a5c5b5b1086d#rs4",
-    "b062a24d-93db-49cc-91b9-d2c4c5947e04#rs6",
-    "b650aeb0-ca3e-4f84-8d23-dd8bc3485c65#rs6",
-    "f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs6",
-    "bc4708b3-1fd6-4d50-87a0-0b1d1df3f520#rs6"
+    "f4a50f20-dfa4-4603-90b9-51e46db0274f#rs4"
    ],
-   "afvigende": [
-    "aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs2",
-    "8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2"
-   ],
-   "id": "pl-257dd9c9e5d8f3fdca31-14",
+   "afvigende": [],
+   "id": "pl-257dd9c9e5d8f3fdca31-10",
    "periode_fra": "2013-11-01",
    "periode_til": "2026-08-07",
    "senest_bekraeftet": "2026-08-07",
    "lovskift_efter": []
   },
   {
-   "titel": "Ingen formkrav til omfang, metode eller udtrykkelig gennemgang af alle udpegningsarter",
-   "gaeldende_praksis": "Der gælder ikke noget krav om, at alle naturtyper og arter på udpegningsgrundlaget udtrykkeligt angives og vurderes i en væsentlighedsvurdering [7db67338-63fa-4a45-8a10-3b04e0c25770#rs3][65a62dca-04eb-4c66-b204-b2f57dce7179#rs3]. Der er ikke særlige krav til omfanget. Det er indholdet og ikke sidetallet, der afgør, om en konsekvensvurdering er nødvendig [40d71360-3dcc-459a-b0d0-4aa5fa0b9f1d#rs7][717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs7]. Der er heller ikke krav om bestemte undersøgelsesmetoder [0e0bbaa5-32c3-4541-be05-2e9829bd58bb#rs6]. Arter, der ikke er på udpegningsgrundlaget, skal ikke behandles i Natura 2000-vurderingen [717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs6][676f9df3-5a23-4af7-84e4-7eccb501af89#rs2]. Nævnet har lagt positiv vægt på, at vurderingen gennemgik hver art i forhold til hvert delelement [717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs6][676f9df3-5a23-4af7-84e4-7eccb501af89#rs2].",
+   "titel": "Rækkevidde: projekter uden for Natura 2000-området og arter, der er omfattet af vurderingen",
+   "gaeldende_praksis": "Kravet om væsentligheds- og konsekvensvurdering gælder også for projekter og planer uden for Natura 2000-området, når de kan påvirke området eller arter på udpegningsgrundlaget [96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2][987b2759-19b4-4600-8f08-294d543a603a#rs3][5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs3][80139919-7776-4a73-8876-d19778b01f28#rs1][a8682b80-2b23-4d5a-91c2-133966f2d073#rs2][8e9eee53-d2ac-4c3c-a1bb-a5c5b5b1086d#rs4][f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs6]. Det gælder også, når arterne befinder sig uden for området [987b2759-19b4-4600-8f08-294d543a603a#rs3]. Vurderingen omfatter kun arter og naturtyper på udpegningsgrundlaget. Arter, der ikke er på udpegningsgrundlaget, skal ikke behandles i Natura 2000-vurderingen [717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs6][676f9df3-5a23-4af7-84e4-7eccb501af89#rs2]. En isoleret bestand af ikke-mobile arter uden for habitatområdet er ikke omfattet [bc4708b3-1fd6-4d50-87a0-0b1d1df3f520#rs6]. Påvirkning af flora og fauna på en kyststrækning, der hverken ligger på ruteforløbet eller er Natura 2000-område, skal ikke indgå i en hurtigfærgegodkendelse [81c5665d-e688-46bb-8eaf-acef400b5170#rs2][e451c7c3-3bcf-4aac-8cea-677cf1b6d960#rs2].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "987b2759-19b4-4600-8f08-294d543a603a#rs3",
+    "bc4708b3-1fd6-4d50-87a0-0b1d1df3f520#rs6",
+    "717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs6"
+   ],
+   "stoettende": [
+    "96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2",
+    "81c5665d-e688-46bb-8eaf-acef400b5170#rs2",
+    "e451c7c3-3bcf-4aac-8cea-677cf1b6d960#rs2",
+    "5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs3",
+    "80139919-7776-4a73-8876-d19778b01f28#rs1",
+    "a8682b80-2b23-4d5a-91c2-133966f2d073#rs2",
+    "676f9df3-5a23-4af7-84e4-7eccb501af89#rs2",
+    "8e9eee53-d2ac-4c3c-a1bb-a5c5b5b1086d#rs4",
+    "f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs6"
+   ],
+   "afvigende": [],
+   "id": "pl-257dd9c9e5d8f3fdca31-11",
+   "periode_fra": "2011-11-04",
+   "periode_til": "2026-08-07",
+   "senest_bekraeftet": "2026-08-07",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Konsekvensvurderingen og integritetstesten",
+   "gaeldende_praksis": "Tilladelse kan kun gives, hvis det ud fra et videnskabeligt synspunkt uden rimelig tvivl kan fastslås, at projektet ikke skader områdets integritet [96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2][f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2][b7f30b00-39ef-4086-b851-eb6e09acd26b#rs3][48544415-b60b-41d4-b17a-8b7b3d8890dd#rs2][22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs2]. Vurderingen skal indeholde fuldstændige, præcise og endelige konstateringer på grundlag af bedste videnskabelige viden. Den kan integreres i en VVM-redegørelse, hvis den vurderes konkret i forhold til bevaringsmålsætningen [b7f30b00-39ef-4086-b851-eb6e09acd26b#rs3][ddec8b65-9426-486b-94e2-6e90046618b2#rs6]. Når miljøkvalitetskrav ikke overholdes, kan skadelige effekter ikke udelukkes [b7f30b00-39ef-4086-b851-eb6e09acd26b#rs3]. Varig ødelæggelse af selv en procentvis lille del af en naturtype på udpegningsgrundlaget er skade på integriteten [48544415-b60b-41d4-b17a-8b7b3d8890dd#rs2]. Hindring af ca. 21 % af en naturtypes potentielle udbredelse er væsentlig skade [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs1]. Direkte inddragelse af Natura 2000-arealer kan begrunde opsættende virkning [d3661cfc-9113-4b65-a4d6-41ec73e59b29#rs3]. Den myndighed, der meddeler VVM-tilladelsen, er kompetent til fravigelse efter § 9 og skal forinden indhente udtalelse [ddec8b65-9426-486b-94e2-6e90046618b2#rs7]. Nævnet har godkendt konsekvensvurderinger, der byggede på støjberegninger, artsforekomst og eksisterende belastning [22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs2], på konkrete fakta om fortynding og vandudskiftning [22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs3] og på worst case-betragtninger [65a62dca-04eb-4c66-b204-b2f57dce7179#rs4]. Ved vindmøller har nævnet godkendt flagermusundersøgelser efter forvaltningsplanen, som ikke behøver dække alle dage, samt kollisionsberegninger med vilkår om driftsstop [a67d4756-ff66-472f-b0dc-ae0dc62130d1#rs3][70dbebf9-ec0d-4024-a2fa-f199f6d6cb9a#rs5][154db811-01b2-4212-8a21-6d0d4e45c2b3#rs1][8a5ac069-ddbb-40f2-9e88-3bb4000fca99#rs7].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "48544415-b60b-41d4-b17a-8b7b3d8890dd#rs2",
+    "b7f30b00-39ef-4086-b851-eb6e09acd26b#rs3",
+    "22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs2",
+    "17cac66f-895d-4a05-8cdd-8df07e06ad80#rs1"
+   ],
+   "stoettende": [
+    "96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2",
+    "f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2",
+    "ddec8b65-9426-486b-94e2-6e90046618b2#rs6",
+    "ddec8b65-9426-486b-94e2-6e90046618b2#rs7",
+    "17cac66f-895d-4a05-8cdd-8df07e06ad80#rs2",
+    "d3661cfc-9113-4b65-a4d6-41ec73e59b29#rs3",
+    "22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs3",
+    "a67d4756-ff66-472f-b0dc-ae0dc62130d1#rs3",
+    "70dbebf9-ec0d-4024-a2fa-f199f6d6cb9a#rs5",
+    "65a62dca-04eb-4c66-b204-b2f57dce7179#rs4",
+    "154db811-01b2-4212-8a21-6d0d4e45c2b3#rs1",
+    "8a5ac069-ddbb-40f2-9e88-3bb4000fca99#rs7"
+   ],
+   "afvigende": [],
+   "id": "pl-257dd9c9e5d8f3fdca31-12",
+   "periode_fra": "2011-11-04",
+   "periode_til": "2025-12-17",
+   "senest_bekraeftet": "2025-12-17",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Habitatvurdering af planer, herunder overordnede råstofplaner",
+   "gaeldende_praksis": "Planer skal habitatvurderes, og myndigheden kan ikke udskyde stillingtagen til påvirkning af udpegningsgrundlaget til behandlingen af senere tilladelser [5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs3][5e1a4a18-72ab-4f08-8a0e-04b6d36fb134#rs5]. Afværgeforanstaltninger, der først kan stilles som vilkår i en senere indvindingstilladelse, kan ikke indgå i væsentlighedsvurderingen [5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs2]. Ved overordnede planer, der skal realiseres gennem senere planer og tilladelser, indrømmes myndigheden et vist råderum med hensyn til detaljeringsgraden. Det gælder navnlig, når der er udarbejdet en konsekvensvurdering med beskrevne afværgeforanstaltninger [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs1][5e1a4a18-72ab-4f08-8a0e-04b6d36fb134#rs5]. Ved lokalplaner har nævnet ikke tilsidesat kommunens vurdering, når der forelå en konkret vurdering [d79eab46-79ea-48a7-93da-5b615e331675#rs5]. Nævnet har også accepteret konkrete forholdsregler kombineret med redegørelse og formålsbestemmelse [e969f109-4fde-45ca-8232-e605946b1b05#rs2].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "65a62dca-04eb-4c66-b204-b2f57dce7179#rs3",
-    "40d71360-3dcc-459a-b0d0-4aa5fa0b9f1d#rs7",
-    "0e0bbaa5-32c3-4541-be05-2e9829bd58bb#rs6"
+    "5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs3",
+    "5e1a4a18-72ab-4f08-8a0e-04b6d36fb134#rs5",
+    "4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs1"
    ],
    "stoettende": [
-    "7db67338-63fa-4a45-8a10-3b04e0c25770#rs3",
-    "717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs7",
-    "717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs6",
-    "676f9df3-5a23-4af7-84e4-7eccb501af89#rs2"
+    "5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs2",
+    "d79eab46-79ea-48a7-93da-5b615e331675#rs5",
+    "e969f109-4fde-45ca-8232-e605946b1b05#rs2"
    ],
    "afvigende": [],
-   "id": "pl-257dd9c9e5d8f3fdca31-15",
-   "periode_fra": "2022-09-02",
-   "periode_til": "2026-02-26",
-   "senest_bekraeftet": "2026-02-26",
+   "id": "pl-257dd9c9e5d8f3fdca31-13",
+   "periode_fra": "2013-11-01",
+   "periode_til": "2026-10-21",
+   "senest_bekraeftet": "2026-10-21",
    "lovskift_efter": []
   },
   {
-   "titel": "Undtagelse for projekter direkte forbundet med eller nødvendige for områdets forvaltning",
-   "gaeldende_praksis": "Projekter, der er direkte forbundet med eller nødvendige for forvaltningen af Natura 2000-området, er undtaget fra væsentligheds- og konsekvensvurdering. Det afhænger hovedsageligt af indgrebets karakter [3f396934-d97e-473f-87e7-7c946ec4f2ad#rs3]. Nævnet lægger vægt på, om projektet er i overensstemmelse med Natura 2000-planens mål og retningslinjer og fremmer udpegningsgrundlaget [3245098f-965f-48a2-bc40-0cdea8e6ecbf#rs4][d4eb58d7-6635-4de6-aab7-0da11f278a82#rs1][3f396934-d97e-473f-87e7-7c946ec4f2ad#rs3]. Er en ny Natura 2000-plan trådt i kraft efter afgørelsen, inddrager nævnet både den tidligere og den nugældende plan [3245098f-965f-48a2-bc40-0cdea8e6ecbf#rs4][d4eb58d7-6635-4de6-aab7-0da11f278a82#rs1]. Praksis omfatter få sager om naturgenopretning og naturpleje.",
+   "titel": "Projekter direkte forbundet med eller nødvendige for områdets forvaltning",
+   "gaeldende_praksis": "Projekter, der er direkte forbundet med eller nødvendige for forvaltningen af Natura 2000-området, er undtaget fra kravet om væsentligheds- og konsekvensvurdering [3245098f-965f-48a2-bc40-0cdea8e6ecbf#rs4][d4eb58d7-6635-4de6-aab7-0da11f278a82#rs1][3f396934-d97e-473f-87e7-7c946ec4f2ad#rs3]. Om det er tilfældet, afhænger hovedsageligt af indgrebets karakter [3f396934-d97e-473f-87e7-7c946ec4f2ad#rs3]. Nævnet lægger vægt på overensstemmelse med Natura 2000-planens mål og retningslinjer og på, at projektet fremmer udpegningsgrundlaget [d4eb58d7-6635-4de6-aab7-0da11f278a82#rs1][3f396934-d97e-473f-87e7-7c946ec4f2ad#rs3]. Er en ny Natura 2000-plan trådt i kraft efter afgørelsen, vurderes projektet i forhold til både den tidligere og den nugældende plan [3245098f-965f-48a2-bc40-0cdea8e6ecbf#rs4][d4eb58d7-6635-4de6-aab7-0da11f278a82#rs1].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -635,15 +606,15 @@
     "3245098f-965f-48a2-bc40-0cdea8e6ecbf#rs4"
    ],
    "afvigende": [],
-   "id": "pl-257dd9c9e5d8f3fdca31-16",
+   "id": "pl-257dd9c9e5d8f3fdca31-14",
    "periode_fra": "2017-05-31",
    "periode_til": "2025-06-25",
    "senest_bekraeftet": "2025-06-25",
    "lovskift_efter": []
   },
   {
-   "titel": "Krav om habitatkonsekvensvurdering medfører pligt til miljøvurdering (VVM)",
-   "gaeldende_praksis": "Konsekvensvurderinger efter VVM-reglerne og habitatreglerne skal ses i sammenhæng. Et projekt, der kan påvirke et Natura 2000-område så meget, at det forudsætter en konsekvensvurdering, antages at påvirke miljøet væsentligt og er derfor omfattet af krav om miljøvurdering og tilladelse [289930bf-9d22-4797-9743-19d90387f8dc#rs3][0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs5][4fd56739-bbee-4e6b-8b74-615e05435cb7#rs5]. Linjen er bekræftet under miljøvurderingsloven [0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs5][4fd56739-bbee-4e6b-8b74-615e05435cb7#rs5].",
+   "titel": "Sammenhæng mellem krav om konsekvensvurdering og miljøvurderingspligt (VVM)",
+   "gaeldende_praksis": "Et projekt, der kan påvirke et Natura 2000-område i en sådan grad, at det forudsætter en konsekvensvurdering efter habitatreglerne, må antages at påvirke miljøet væsentligt. Det er derfor omfattet af krav om miljøvurdering og tilladelse [289930bf-9d22-4797-9743-19d90387f8dc#rs3][0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs5][4fd56739-bbee-4e6b-8b74-615e05435cb7#rs5]. Vurderingerne efter de to regelsæt ses i sammenhæng [0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs5][4fd56739-bbee-4e6b-8b74-615e05435cb7#rs5].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -656,55 +627,10 @@
     "4fd56739-bbee-4e6b-8b74-615e05435cb7#rs5"
    ],
    "afvigende": [],
-   "id": "pl-257dd9c9e5d8f3fdca31-17",
+   "id": "pl-257dd9c9e5d8f3fdca31-15",
    "periode_fra": "2018-03-27",
    "periode_til": "2019-09-05",
    "senest_bekraeftet": "2019-09-05",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Habitatvurdering af planer – ingen udskydelse, men råderum ved overordnede planer",
-   "gaeldende_praksis": "Planer skal habitatvurderes, og stillingtagen til påvirkning af udpegningsgrundlaget kan ikke udskydes til en senere indvindingstilladelse eller et senere projekt [5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs3][5e1a4a18-72ab-4f08-8a0e-04b6d36fb134#rs5]. Afværgeforanstaltninger, der først skal fastsættes ved senere tilladelser, kan ikke indgå i planens væsentlighedsvurdering [5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs2]. Ved en overordnet plan, der skal realiseres gennem senere planer og tilladelser, har myndigheden efter omstændighederne et vist råderum med hensyn til, hvilke oplysninger der skal indhentes, og hvor detaljeret vurderingen skal være. Nævnet har ikke tilsidesat overordnede konsekvensvurderinger med beskrevne afværgeforanstaltninger og kumulative effekter [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs1][5e1a4a18-72ab-4f08-8a0e-04b6d36fb134#rs5]. Ved lokalplaner har nævnet ikke tilsidesat kommunens vurdering, når den var foretaget konkret [d79eab46-79ea-48a7-93da-5b615e331675#rs5].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs3",
-    "5e1a4a18-72ab-4f08-8a0e-04b6d36fb134#rs5"
-   ],
-   "stoettende": [
-    "5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs2",
-    "4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs1",
-    "d79eab46-79ea-48a7-93da-5b615e331675#rs5"
-   ],
-   "afvigende": [],
-   "id": "pl-257dd9c9e5d8f3fdca31-18",
-   "periode_fra": "2013-11-01",
-   "periode_til": "2026-10-21",
-   "senest_bekraeftet": "2026-10-21",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Vindmølleprojekter – flagermus og fugle på udpegningsgrundlaget",
-   "gaeldende_praksis": "Ved vindmølleprojekter lægger nævnet vægt på, om flagermusundersøgelser er gennemført efter Forvaltningsplanen for flagermus. Undersøgelserne behøver ikke dække alle dage i planens perioder [a67d4756-ff66-472f-b0dc-ae0dc62130d1#rs3][154db811-01b2-4212-8a21-6d0d4e45c2b3#rs1]. Nævnet lægger også vægt på vilkår om driftsstop [70dbebf9-ec0d-4024-a2fa-f199f6d6cb9a#rs5][154db811-01b2-4212-8a21-6d0d4e45c2b3#rs1][8a5ac069-ddbb-40f2-9e88-3bb4000fca99#rs7]. For fugle lægger nævnet vægt på feltundersøgelser, forstyrrelseszoner baseret på erfaring og kollisionsberegninger sammenholdt med PBR, også kumulativt [a67d4756-ff66-472f-b0dc-ae0dc62130d1#rs3]. En forsigtigt fastsat undvigelsesrate kan være tilstrækkelig [8a5ac069-ddbb-40f2-9e88-3bb4000fca99#rs7]. Disse sager angår integritetsvurderingen ved tilladelser med fastsatte vilkår. En væsentlighedsvurdering, der kun udelukker påvirkning under forudsætning af tidsbegrænset nedramning, er derimod mangelfuld [53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs1].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "a67d4756-ff66-472f-b0dc-ae0dc62130d1#rs3",
-    "154db811-01b2-4212-8a21-6d0d4e45c2b3#rs1"
-   ],
-   "stoettende": [
-    "70dbebf9-ec0d-4024-a2fa-f199f6d6cb9a#rs5",
-    "8a5ac069-ddbb-40f2-9e88-3bb4000fca99#rs7"
-   ],
-   "afvigende": [],
-   "id": "pl-257dd9c9e5d8f3fdca31-19",
-   "periode_fra": "2024-02-23",
-   "periode_til": "2025-12-17",
-   "senest_bekraeftet": "2025-12-17",
    "lovskift_efter": []
   }
  ]

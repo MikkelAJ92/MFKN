@@ -6,13 +6,14 @@
   "key": "miljøbeskyttelsesloven § 91",
   "klynge": 1
  },
- "antal_udsagn": 85,
+ "antal_udsagn": 86,
  "input_ids": [
   "d6ae0fd0-a6d9-4493-bf28-1b370db7bd9a#rs2",
   "32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1",
   "ebc25426-5d65-4502-970c-9997d8b8dcbc#rs5",
   "267c18fc-d332-44d8-a7cf-0203eada0963#rs1",
   "de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1",
+  "f4abcf9d-508d-4e51-b6f8-321a7d7be65e#rs1",
   "0815cfce-8b44-4d28-bd20-ade143d6f968#rs1",
   "8c6f2c0b-b872-48ea-a9c9-afee19e8a65c#rs1",
   "b0dd16c8-34e0-4b4e-8654-b93aba7ce1de#rs1",
@@ -94,52 +95,50 @@
   "a8e938e1-9a0f-4fb2-bb15-8a7b39f7da22#rs2",
   "e64c4cfa-f84c-49ca-9e23-1eb86d75a2ba#rs6"
  ],
- "input_hash": "306c351e6236fb0a",
+ "input_hash": "1607be53c51a2053",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 38411,
-  "output_tokens": 11658,
+  "input_tokens": 36521,
+  "output_tokens": 5170,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Erstatning ved forbud og påbud efter miljøbeskyttelseslovens § 24 og § 24 a (BNBO m.v.) hører under taksationsmyndighederne\",\"gaeldende_praksis\":\"Nævnet behandler ikke klager over erstatning i anledning af forbud eller påbud efter miljøbeskyttelseslovens § 24 og § 24 a. Erstatning for forbud eller påbud efter § 24 hører under taksationsmyndighederne efter §§ 61 og 63. Kommunens afgørelse om erstatningens størrelse ved forbud efter § 24 a, som træffes efter § 64 e, stk. 2, kan indbringes for taksationsmyndighederne efter § 64 e, stk. 3 [73dcaa33-9846-4865-9af9-104b493177ff#rs1] [551bb3c7-d8c9-4ee6-a205-dfd0b44d3d97#rs1] [845a2b70-9eb8-4f0f-b161-e86978916c3f#rs1] [e2befcc9-7ec0-4cec-902a-72aa50d0e622#rs1] [cbdf6b19-0c7e-4614-8c89-bd4910074376#rs1]. Det afgørende er klagens indhold. Angår klagen alene erstatningen og ikke selve forbuddet, afvises den [4658b553-2d6b-4ea0-bdc3-d81d62d2847a#rs1] [8df56dbc-48cc-48fd-bb38-57ef979a71ec#rs1] [b7b7968d-b0dd-465c-95ac-6ea04723703b#rs1]. Nævnet har desuden lagt vægt på, at klager har fået en rimelig frist til at fremføre klagepunkter om selve forbuddet uden at gøre det [a50b6c33-4572-4366-82ca-3962e8affc5a#rs1]. Angriber klagen også selve forbuddet, realitetsbehandler nævnet dette, men udskiller erstatningsklagepunkterne [c64d79e9-6f1d-4d5f-803e-ac473082a87b#rs2] [5d35ef96-2a81-48d6-90e7-973d5c0b6f49#rs1] [c088a284-a30a-41d5-9590-878cde69c2c6#rs1]. Afgrænsningen gælder bredt. Den omfatter kommunens tilbud om erstatning efter § 63 [3bba90d2-ba4f-4765-b3d1-553014bb8950#rs2] [095205af-0aae-463d-aa74-8c4739563f6b#rs2] og kommunens manglende tilbud om erstatning [07d1a18b-1ae9-4394-a3b0-be799ba3913b#rs2] [877ec5d9-63a5-4d78-997d-959f8004f2a5#rs2]. Den omfatter også indsigelser mod beregningen [0b60c518-7371-44fc-a249-338319660100#rs2] og spørgsmål om tilbagebetaling af erstatning ved forbuddets ophør [3635505c-6ef9-4828-834b-76618a6039f2#rs2] [23e400b1-67ef-409c-a101-d212132664cb#rs2]. Endelig omfatter den anbringender om EU-statsstøtte, som nævnet konsekvent anser for knyttet til erstatningsspørgsmålet og derfor ikke behandler [a39974fb-d39e-43e9-a315-ed7c810b7a5f#rs2] [2ec222d4-517f-4f6d-b576-4fb2cb4fcafb#rs2] [a5494b94-f1ab-48a2-83a8-4c0faa68bedc#rs2]. Spørgsmål om tinglysningsvilkår og tinglysningsafgift falder også uden for nævnets kompetence. Begrundelsen er, at § 24 ikke giver hjemmel til at pålægge lodsejeren udgiften, og at forholdene ikke var fastsat i den påklagede afgørelse [b7b7968d-b0dd-465c-95ac-6ea04723703b#rs2]. Praksis er meget omfattende og ensartet. Udfaldet afhænger alene af, om klagepunktet kan henføres til erstatningsspørgsmålet.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"a50b6c33-4572-4366-82ca-3962e8affc5a#rs1\",\"845a2b70-9eb8-4f0f-b161-e86978916c3f#rs1\",\"551bb3c7-d8c9-4ee6-a205-dfd0b44d3d97#rs1\",\"cbdf6b19-0c7e-4614-8c89-bd4910074376#rs1\",\"b7b7968d-b0dd-465c-95ac-6ea04723703b#rs1\",\"c64d79e9-6f1d-4d5f-803e-ac473082a87b#rs2\",\"3635505c-6ef9-4828-834b-76618a6039f2#rs2\",\"07d1a18b-1ae9-4394-a3b0-be799ba3913b#rs2\"],\"stoettende\":[\"73dcaa33-9846-4865-9af9-104b493177ff#rs1\",\"4658b553-2d6b-4ea0-bdc3-d81d62d2847a#rs1\",\"8df56dbc-48cc-48fd-bb38-57ef979a71ec#rs1\",\"fc0a6104-b87b-4219-b840-30f029c5afab#rs1\",\"e2befcc9-7ec0-4cec-902a-72aa50d0e622#rs1\",\"51d6f35f-f032-44b3-9aef-5b0ce3e90838#rs1\",\"a39974fb-d39e-43e9-a315-ed7c810b7a5f#rs2\",\"76a65729-e7c2-444a-9e6d-7dda78840fbf#rs1\",\"b7b7968d-b0dd-465c-95ac-6ea04723703b#rs2\",\"5d35ef96-2a81-48d6-90e7-973d5c0b6f49#rs1\",\"026f3b95-086a-4d99-b038-2c053052df98#rs1\",\"2ec222d4-517f-4f6d-b576-4fb2cb4fcafb#rs2\",\"5d660afe-9f5a-46fb-ab28-784e834388db#rs2\",\"e4db54fb-74d1-4773-a512-d14e884f64a6#rs2\",\"5985f4d6-ba44-4faa-a2b2-295c50fe6e60#rs2\",\"c9721c91-43f7-48c7-b231-61ecc8dee1be#rs2\",\"f149c5bb-a68a-4482-8a4d-e46bd0ee9179#rs3\",\"86fe5eac-2ea3-491e-8eb4-bf488b5506f9#rs2\",\"c5ccf6a2-4f7b-43f5-9dcb-47c56e52e1c4#rs2\",\"3bba90d2-ba4f-4765-b3d1-553014bb8950#rs2\",\"65d136e3-4f6a-4cb4-a15f-8533164adda3#rs2\",\"977c84a2-0a22-41e3-9366-74f031d284e6#rs2\",\"b46c80a4-2024-4a30-8f84-000383a6c2ff#rs2\",\"29a2287b-58a4-4944-a70f-faa304fe88c8#rs2\",\"0b60c518-7371-44fc-a249-338319660100#rs2\",\"266aba08-176e-47ce-b7dd-12d84ee8cc3c#rs2\",\"734ea998-713f-4bcd-b87f-1b8a207b7e13#rs2\",\"c4341796-5e9d-413b-b8a7-49aca040541a#rs2\",\"2ec63dcc-a643-4345-b3f7-70cd7aac54e6#rs2\",\"87961d66-8ae9-4a6f-9d71-996a609f89f9#rs2\",\"d31daea1-1080-4419-9a10-c2ed16a0da4b#rs2\",\"095205af-0aae-463d-aa74-8c4739563f6b#rs2\",\"a7ca2636-ea5e-47bb-94e9-1771c1a12ced#rs2\",\"86065a32-d27b-4324-b8c4-b71a6ca8d933#rs2\",\"994e2f26-a36d-4412-aa81-30c066ccd706#rs2\",\"3f63765a-45f7-4627-9a50-bb88d853fe27#rs2\",\"87654f95-aa90-4482-a913-20e49b7678d5#rs2\",\"17a7046a-5b9f-44bf-a932-81d21c7250e4#rs4\",\"da0a0174-c5c0-401e-9081-87c6eb4d1978#rs2\",\"8774c919-40fa-4b3f-92f5-b3ee2543c1bf#rs2\",\"816ecc01-5d44-4b1c-9dac-70c1e7a89943#rs2\",\"877ec5d9-63a5-4d78-997d-959f8004f2a5#rs2\",\"bd8499ea-fcce-4ba0-a4c8-f6646dda517a#rs2\",\"c437ef2c-16ab-49f8-b805-ddc17f95fde3#rs2\",\"34f7ef19-bfab-48b2-a135-58b3e595d941#rs1\",\"af304e31-e18e-49f0-8385-e6e552abbddc#rs2\",\"4b1044b4-ab57-4d50-a5a7-fa49213efa29#rs2\",\"c088a284-a30a-41d5-9590-878cde69c2c6#rs1\",\"bbeb7a6c-e551-44df-a70e-e6435722c4fb#rs4\",\"2bc6acf3-15fe-4cd6-92ec-c39ac57db833#rs2\",\"38e73e11-b321-43a2-9a2e-5b7394882006#rs1\",\"c4541852-4433-4651-8013-b8173614e087#rs2\",\"d5d37247-5bcf-4700-b54d-8b6bb09704ef#rs8\",\"25b445a9-72ff-47a8-bebd-23438dfcf294#rs2\",\"7445021e-4632-4232-bea7-578a527d7a56#rs2\",\"7e0c97cc-0c32-4118-95eb-4b59f3ecdf0a#rs1\",\"524996ba-6fdc-4719-9383-8839df8e4f06#rs2\",\"8409872c-bba9-4e9f-8911-ab44bb9888a5#rs2\",\"23e400b1-67ef-409c-a101-d212132664cb#rs2\",\"50bb766b-4b72-4f5f-949d-338a827c7031#rs1\",\"a5494b94-f1ab-48a2-83a8-4c0faa68bedc#rs2\",\"607e527b-d3b0-4d37-b619-5685eed4d39f#rs2\",\"c8f1b5b1-d58d-44cf-b77e-0d67390c157f#rs2\",\"a8e938e1-9a0f-4fb2-bb15-8a7b39f7da22#rs2\",\"e64c4cfa-f84c-49ca-9e23-1eb86d75a2ba#rs6\"],\"afvigende\":[]},{\"titel\":\"Erstatning ved ekspropriation og rådighedsindskrænkninger efter miljøbeskyttelsesloven ligger uden for nævnets kompetence\",\"gaeldende_praksis\":\"Ved klage over pålæg af rådighedsindskrænkninger efter § 26 a og over ekspropriation efter § 58 kan nævnet efterprøve, om indgrebet er lovligt. Erstatningen fastsættes derimod efter reglerne i lov om offentlige veje, jf. §§ 61 og 64 a, og ved uenighed af taksationsmyndighederne. En klage, der alene angår erstatningen eller udmålingen af den, afvises derfor [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1] [de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1]. Det gælder også spørgsmålet om, hvorvidt et bestemt tab, fx tabt turbinedrift, skal indgå i ekspropriationserstatningen [de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1]. Nævnet har ligeledes anført, at det ikke kan tage stilling til økonomiske spørgsmål ved gennemførelsen af en ekspropriation, som hører under Taksationskommissionen [ebc25426-5d65-4502-970c-9997d8b8dcbc#rs5]. Afgørende er, om klagen alene angår erstatningen og ikke selve indgrebets lovlighed. Nævnet har afvist, hvor klager har bekræftet, at klagen udelukkende angik erstatningen, eller ikke har uddybet andre klagepunkter [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1]. Linjen er i overensstemmelse med den senere omfattende praksis om erstatning ved forbud efter §§ 24 og 24 a.\",\"udvikling\":\"Afgørelsen fra 2011 blev truffet af Natur- og Miljøklagenævnet [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1], mens afgørelserne fra 2017 og 2020 er truffet af Miljø- og Fødevareklagenævnet [ebc25426-5d65-4502-970c-9997d8b8dcbc#rs5] [de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1]. Nævnsskiftet har ikke ændret afgrænsningen.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1\",\"32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1\"],\"stoettende\":[\"ebc25426-5d65-4502-970c-9997d8b8dcbc#rs5\"],\"afvigende\":[]},{\"titel\":\"Foreningers klageret – hovedformål og lokalafdelingers manglende selvstændige klageret (§ 100, stk. 2 og 4)\",\"gaeldende_praksis\":\"Landsdækkende foreninger og organisationer kan påklage afgørelser efter bl.a. miljøbeskyttelseslovens §§ 19, 28 og 33, hvis de efter deres vedtægter har beskyttelse af natur og miljø som hovedformål. Opfylder vedtægterne ikke dette krav, afvises klagen [8c6f2c0b-b872-48ea-a9c9-afee19e8a65c#rs1]. Lokale afdelinger af sådanne foreninger er ikke selvstændigt klageberettigede efter § 100, stk. 4, fordi klageretten tilkommer hovedorganisationen. En klage indgivet alene af en lokalafdeling afvises [267c18fc-d332-44d8-a7cf-0203eada0963#rs1] [b0dd16c8-34e0-4b4e-8654-b93aba7ce1de#rs1] [3e97ab31-5e74-4dcb-a7e9-8ee9ee3755f8#rs1] [e267c24c-19f8-4b29-a2e4-a70260949d1b#rs1]. Afgørende fakta er, hvem der har indgivet klagen, dvs. lokalafdeling eller hovedafdeling, og indholdet af foreningens vedtægter. Sagerne om lokalafdelinger har alle angået Danmarks Naturfredningsforenings lokalafdelinger og tilladelser til nedsivning eller tilslutning af overfladevand. Hovedformålskravet er kun belyst ved én afgørelse.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"e267c24c-19f8-4b29-a2e4-a70260949d1b#rs1\",\"267c18fc-d332-44d8-a7cf-0203eada0963#rs1\",\"8c6f2c0b-b872-48ea-a9c9-afee19e8a65c#rs1\"],\"stoettende\":[\"b0dd16c8-34e0-4b4e-8654-b93aba7ce1de#rs1\",\"3e97ab31-5e74-4dcb-a7e9-8ee9ee3755f8#rs1\"],\"afvigende\":[]},{\"titel\":\"Nævnets kompetence afgøres ud fra afgørelsens reelle hjemmel\",\"gaeldende_praksis\":\"Nævnets kompetence bedømmes ud fra den rette hjemmel for afgørelsen og ikke ud fra den hjemmel, myndigheden har angivet. I 1998 fandt nævnet, at en afgørelse meddelt som § 33-godkendelse rettelig hørte under § 19, stk. 1. Den kunne derfor ikke påklages videre til nævnet [d6ae0fd0-a6d9-4493-bf28-1b370db7bd9a#rs2]. I 2021 anså nævnet en kommunes henvisning til § 17, stk. 2, i et påbud om rottebekæmpelse for en fejl. Den reelle hjemmel var rottebekendtgørelsens § 10, og da afgørelser efter rottebekendtgørelsen ikke kan påklages, blev klagen afvist [0815cfce-8b44-4d28-bd20-ade143d6f968#rs1]. Afgørende er, hvad påbuddet eller afgørelsen reelt angår. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"0815cfce-8b44-4d28-bd20-ade143d6f968#rs1\"],\"stoettende\":[\"d6ae0fd0-a6d9-4493-bf28-1b370db7bd9a#rs2\"],\"afvigende\":[]},{\"titel\":\"Tilsynsanliggender ved forbud efter § 24 a kan ikke påklages til nævnet\",\"gaeldende_praksis\":\"Klagepunkter om påtaleberettigelse, betaling for tilsyn og bødens størrelse i forbindelse med et forbud efter § 24 a knytter sig til kommunens tilsyn. De kan ikke påklages til nævnet, og klager over kommunens tilsyn skal rettes til Ankestyrelsen [34f7ef19-bfab-48b2-a135-58b3e595d941#rs1] [38e73e11-b321-43a2-9a2e-5b7394882006#rs1] [50bb766b-4b72-4f5f-949d-338a827c7031#rs1]. Afgørende er, at kommunen er tilsynsmyndighed for forbuddet, og at klagepunkterne angår tilsynets udøvelse og ikke selve forbuddet. Afgørelserne er ensartede, men stammer fra samme sagskompleks i 2026.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"34f7ef19-bfab-48b2-a135-58b3e595d941#rs1\"],\"stoettende\":[\"38e73e11-b321-43a2-9a2e-5b7394882006#rs1\",\"50bb766b-4b72-4f5f-949d-338a827c7031#rs1\"],\"afvigende\":[]},{\"titel\":\"Varsling af forbud er ikke en påklagelig afgørelse\",\"gaeldende_praksis\":\"Det afgørende for, om der foreligger en afgørelse, er, om myndigheden har fastsat, hvad der er eller skal være gældende ret i det konkrete tilfælde. En varsling af forbud efter § 24, stk. 1, og § 24 a fastsætter ikke gældende ret. Den har ikke selvstændig retsvirkning for klager og afslutter ikke sagen. Den kan derfor ikke påklages efter § 91, stk. 1 [417c190a-0451-41df-933b-bef16fea8bab#rs1]. I sagen havde kommunen efterfølgende truffet forbudsafgørelser, som klager havde påklaget særskilt. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"417c190a-0451-41df-933b-bef16fea8bab#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Regioners klageret over Miljøstyrelsens afgørelser\",\"gaeldende_praksis\":\"Ifølge forarbejderne til § 98 har lovgiver taget stilling til, at regionerne ikke skal have en generel klageadgang over ministerens afgørelser efter miljøbeskyttelsesloven. § 98, stk. 2, tillægger alene kommunerne en sådan klageadgang. Regioner er derfor kun klageberettigede, hvis de har en individuel, væsentlig interesse i sagens udfald [1a90e3b9-6b37-4465-953d-4209a48df255#rs1]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"1a90e3b9-6b37-4465-953d-4209a48df255#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Nævnet prøver ikke lovbestemmelsers hensigtsmæssighed eller gyldighed\",\"gaeldende_praksis\":\"Nævnet har ikke kompetence til at tage stilling til loves hensigtsmæssighed og gyldighed. Det gælder også indsigelser om, at en bestemmelse som § 24 strider mod EU-retten [e64c4cfa-f84c-49ca-9e23-1eb86d75a2ba#rs6]. Udsagnet stammer fra én afgørelse og har supplerende vægt.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"e64c4cfa-f84c-49ca-9e23-1eb86d75a2ba#rs6\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:33",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Erstatning for forbud og påbud efter miljøbeskyttelseslovens §§ 24 og 24 a hører under taksationsmyndighederne\",\"gaeldende_praksis\":\"Nævnet har fast lagt til grund, at erstatning i anledning af forbud eller påbud efter § 24 afgøres af taksationsmyndighederne efter §§ 61 og 63, og at kommunens afgørelse om erstatningens størrelse ved forbud eller påbud efter § 24 a efter § 64 e, stk. 2 og 3, kan indbringes for taksationsmyndighederne og ikke for nævnet [U11][U12][U15][U16][U18][U19][U20][U21][U22][U24][U25]. Det gælder også, når kommunen kun har tilbudt erstatning efter § 63 eller slet ikke har tilbudt erstatning [U38][U40][U48][U52][U57][U62][U64], og når klagen angår beregningen af erstatningen [U43]. Det afgørende er klagens indhold. Angår klagen alene erstatningen og ikke selve forbuddet eller påbuddet, afvises den [U12][U16][U17][U18][U19][U22][U25]. Indgår erstatning som ét blandt flere klagepunkter, udskiller nævnet erstatningspunkterne, og sagen ender typisk med stadfæstelse eller ikke medhold for resten [U27][U35][U44][U77]. Nævnet har i den forbindelse lagt vægt på, at klager har haft en rimelig frist til at fremføre klagepunkter om selve forbuddet uden at gøre det [U17]. Nævnet anser en række tilknyttede indsigelser for at være en del af erstatningsspørgsmålet og behandler dem derfor heller ikke. Det gælder for det første indsigelser om, at erstatningen udgør EU-statsstøtte [U23][U28][U29][U31][U34][U47][U68][U73][U78][U83]. Det gælder for det andet spørgsmål om tilbagebetaling af erstatning ved forbuddets ophør [U66][U67][U71][U80]. Tinglysningsvilkår og betaling af tinglysningsafgift falder også uden for nævnets kompetence, når forholdene ikke er fastsat i den påklagede afgørelse, og § 24 ikke giver hjemmel til at pålægge lodsejeren udgiften [U26]. Endelig kan nævnet ikke tage stilling til lovbestemmelsers hensigtsmæssighed eller gyldighed, herunder i forhold til EU-retten [U86].\",\"udvikling\":\"Linjen er opstået med de mange BNBO-pesticidsager fra 2025 [U11] og er fulgt konsekvent i et stort antal afgørelser i 2026. Det samme princip om taksationsmyndighedernes kompetence kendes fra ekspropriationssager. Udsagnene viser ingen praksisændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U12\",\"U17\",\"U16\",\"U22\",\"U25\",\"U26\",\"U23\"],\"stoettende\":[\"U11\",\"U15\",\"U18\",\"U19\",\"U20\",\"U21\",\"U24\",\"U27\",\"U28\",\"U29\",\"U30\",\"U31\",\"U32\",\"U33\",\"U34\",\"U35\",\"U36\",\"U37\",\"U38\",\"U39\",\"U40\",\"U41\",\"U42\",\"U43\",\"U44\",\"U45\",\"U47\",\"U48\",\"U49\",\"U50\",\"U51\",\"U52\",\"U53\",\"U54\",\"U55\",\"U56\",\"U57\",\"U58\",\"U59\",\"U60\",\"U61\",\"U62\",\"U63\",\"U64\",\"U65\",\"U66\",\"U67\",\"U68\",\"U69\",\"U70\",\"U71\",\"U72\",\"U73\",\"U74\",\"U75\",\"U76\",\"U77\",\"U78\",\"U79\",\"U80\",\"U81\",\"U82\",\"U83\",\"U84\",\"U85\",\"U86\"],\"afvigende\":[]},{\"titel\":\"Erstatning ved ekspropriation og rådighedsindskrænkninger efter miljøbeskyttelsesloven\",\"gaeldende_praksis\":\"Nævnet kan efterprøve, om et pålæg af rådighedsindskrænkninger eller en ekspropriation er lovlig. Fastsættelsen af erstatning sker derimod efter reglerne i lov om offentlige veje, jf. § 64 a og § 61, og ved uenighed af taksationsmyndighederne [U2][U5]. En klage, der alene angår erstatningen, herunder om et bestemt tab som tabt turbinedrift skal indgå, ligger uden for nævnets kompetence og afvises [U2][U5]. Nævnet tager heller ikke stilling til økonomiske spørgsmål ved gennemførelsen af en ekspropriation; de hører under Taksationskommissionen [U3]. Afgørende er, om klagen angår selve indgrebets lovlighed eller kun erstatningen.\",\"udvikling\":\"Princippet er anvendt uændret af Natur- og Miljøklagenævnet i 2011 [U2] og af Miljø- og Fødevareklagenævnet i 2017 og 2020 [U3][U5]. Skiftet af nævn er ikke udtryk for en praksisændring.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Den nyeste ekspropriationssag er fra 2020, men samme princip er bekræftet i talrige erstatningssager efter §§ 24 og 24 a i 2025-2026.\",\"ledende\":[\"U5\",\"U2\"],\"stoettende\":[\"U3\"],\"afvigende\":[]},{\"titel\":\"Foreningers klageberettigelse efter § 100, stk. 2 og 4 – lokalafdelinger og hovedformål\",\"gaeldende_praksis\":\"Landsdækkende foreninger og organisationer kan påklage afgørelser efter lovens kapitel 3-5 og 9 a, fx efter §§ 19, 28 og 33, hvis de efter deres vedtægter har beskyttelse af natur og miljø som hovedformål [U4][U8]. Opfylder vedtægterne ikke dette krav, afvises klagen [U8]. Lokale afdelinger af sådanne foreninger er efter § 100, stk. 4, ikke selvstændigt klageberettigede, fordi klageretten tilkommer hovedafdelingen [U4][U6][U9][U14][U46]. En klage, der er indgivet og underskrevet alene af en lokalafdeling, afvises derfor [U6][U14][U46]. Det afgørende er, hvem der formelt har indgivet klagen; afgørelsestypen er uden betydning (nedsivning fra kunstgræsbaner, tilslutning af overfladevand, miljøgodkendelse og udledningstilladelse).\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U6\",\"U46\",\"U4\"],\"stoettende\":[\"U9\",\"U14\",\"U8\"],\"afvigende\":[]},{\"titel\":\"Klageadgangen bedømmes ud fra afgørelsens rette hjemmel\",\"gaeldende_praksis\":\"Nævnets kompetence afgøres ud fra den rette hjemmel for afgørelsen og ikke ud fra den hjemmel, myndigheden har angivet [U1][U7]. En afgørelse, der er meddelt som § 33-godkendelse, men rettelig hører under § 19, stk. 1, kunne ikke påklages videre til Miljøklagenævnet [U1]. Et påbud om rottebekæmpelse, hvor kommunen fejlagtigt har angivet § 17, stk. 2, som hjemmel, bedømmes efter rottebekendtgørelsen. Da afgørelser efter rottebekendtgørelsen ikke kan påklages, afvises klagen [U7]. Praksis er sparsom og afhænger af en konkret vurdering af, hvad afgørelsen reelt angår.\",\"udvikling\":\"Princippet er anvendt af Miljøklagenævnet i 1998 [U1] og gentaget af Miljø- og Fødevareklagenævnet i 2021 [U7]. Skiftet af nævn er ikke en praksisændring.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U7\",\"U1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Tilsynsanliggender ved forbud efter § 24 a kan ikke påklages til nævnet\",\"gaeldende_praksis\":\"Klagepunkter om påtaleberettigelse, betaling for tilsyn og bødestørrelse anser nævnet for knyttet til kommunens tilsyn, som kommunen udøver som tilsynsmyndighed for forbuddet. Sådanne forhold kan ikke påklages til nævnet; klager over kommunens tilsyn skal rettes til Ankestyrelsen [U65][U72][U81]. Praksis består af ensartede afgørelser fra 2026 i parallelle BNBO-sager.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U65\"],\"stoettende\":[\"U72\",\"U81\"],\"afvigende\":[]},{\"titel\":\"Regioners klageret over Miljøstyrelsens afgørelser\",\"gaeldende_praksis\":\"Ifølge forarbejderne til § 98 har lovgiver klart taget stilling til, at regionerne ikke skal have en generel klageadgang over ministerens afgørelser efter loven; § 98, stk. 2, tillægger udelukkende kommunerne denne adgang. En region har derfor kun klageret, hvis den har en individuel, væsentlig interesse i sagens udfald [U10]. Praksis beror på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U10\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Varsling af forbud er ikke en påklagelig afgørelse\",\"gaeldende_praksis\":\"Det afgørende for, om der foreligger en afgørelse, er, om myndigheden har fastsat, hvad der er eller skal være gældende ret i det konkrete tilfælde. En varsling af forbud efter § 24, stk. 1, og § 24 a, der ikke har selvstændig retsvirkning og ikke afslutter sagen, kan ikke påklages efter § 91, stk. 1 [U13]. I sagen var der senere truffet endelig forbudsafgørelse, som klager havde påklaget særskilt. Praksis beror på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U13\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Erstatning ved forbud og påbud efter miljøbeskyttelseslovens § 24 og § 24 a (BNBO m.v.) hører under taksationsmyndighederne",
-   "gaeldende_praksis": "Nævnet behandler ikke klager over erstatning i anledning af forbud eller påbud efter miljøbeskyttelseslovens § 24 og § 24 a. Erstatning for forbud eller påbud efter § 24 hører under taksationsmyndighederne efter §§ 61 og 63. Kommunens afgørelse om erstatningens størrelse ved forbud efter § 24 a, som træffes efter § 64 e, stk. 2, kan indbringes for taksationsmyndighederne efter § 64 e, stk. 3 [73dcaa33-9846-4865-9af9-104b493177ff#rs1] [551bb3c7-d8c9-4ee6-a205-dfd0b44d3d97#rs1] [845a2b70-9eb8-4f0f-b161-e86978916c3f#rs1] [e2befcc9-7ec0-4cec-902a-72aa50d0e622#rs1] [cbdf6b19-0c7e-4614-8c89-bd4910074376#rs1]. Det afgørende er klagens indhold. Angår klagen alene erstatningen og ikke selve forbuddet, afvises den [4658b553-2d6b-4ea0-bdc3-d81d62d2847a#rs1] [8df56dbc-48cc-48fd-bb38-57ef979a71ec#rs1] [b7b7968d-b0dd-465c-95ac-6ea04723703b#rs1]. Nævnet har desuden lagt vægt på, at klager har fået en rimelig frist til at fremføre klagepunkter om selve forbuddet uden at gøre det [a50b6c33-4572-4366-82ca-3962e8affc5a#rs1]. Angriber klagen også selve forbuddet, realitetsbehandler nævnet dette, men udskiller erstatningsklagepunkterne [c64d79e9-6f1d-4d5f-803e-ac473082a87b#rs2] [5d35ef96-2a81-48d6-90e7-973d5c0b6f49#rs1] [c088a284-a30a-41d5-9590-878cde69c2c6#rs1]. Afgrænsningen gælder bredt. Den omfatter kommunens tilbud om erstatning efter § 63 [3bba90d2-ba4f-4765-b3d1-553014bb8950#rs2] [095205af-0aae-463d-aa74-8c4739563f6b#rs2] og kommunens manglende tilbud om erstatning [07d1a18b-1ae9-4394-a3b0-be799ba3913b#rs2] [877ec5d9-63a5-4d78-997d-959f8004f2a5#rs2]. Den omfatter også indsigelser mod beregningen [0b60c518-7371-44fc-a249-338319660100#rs2] og spørgsmål om tilbagebetaling af erstatning ved forbuddets ophør [3635505c-6ef9-4828-834b-76618a6039f2#rs2] [23e400b1-67ef-409c-a101-d212132664cb#rs2]. Endelig omfatter den anbringender om EU-statsstøtte, som nævnet konsekvent anser for knyttet til erstatningsspørgsmålet og derfor ikke behandler [a39974fb-d39e-43e9-a315-ed7c810b7a5f#rs2] [2ec222d4-517f-4f6d-b576-4fb2cb4fcafb#rs2] [a5494b94-f1ab-48a2-83a8-4c0faa68bedc#rs2]. Spørgsmål om tinglysningsvilkår og tinglysningsafgift falder også uden for nævnets kompetence. Begrundelsen er, at § 24 ikke giver hjemmel til at pålægge lodsejeren udgiften, og at forholdene ikke var fastsat i den påklagede afgørelse [b7b7968d-b0dd-465c-95ac-6ea04723703b#rs2]. Praksis er meget omfattende og ensartet. Udfaldet afhænger alene af, om klagepunktet kan henføres til erstatningsspørgsmålet.",
-   "udvikling": null,
+   "titel": "Erstatning for forbud og påbud efter miljøbeskyttelseslovens §§ 24 og 24 a hører under taksationsmyndighederne",
+   "gaeldende_praksis": "Nævnet har fast lagt til grund, at erstatning i anledning af forbud eller påbud efter § 24 afgøres af taksationsmyndighederne efter §§ 61 og 63, og at kommunens afgørelse om erstatningens størrelse ved forbud eller påbud efter § 24 a efter § 64 e, stk. 2 og 3, kan indbringes for taksationsmyndighederne og ikke for nævnet [73dcaa33-9846-4865-9af9-104b493177ff#rs1][4658b553-2d6b-4ea0-bdc3-d81d62d2847a#rs1][551bb3c7-d8c9-4ee6-a205-dfd0b44d3d97#rs1][845a2b70-9eb8-4f0f-b161-e86978916c3f#rs1][8df56dbc-48cc-48fd-bb38-57ef979a71ec#rs1][fc0a6104-b87b-4219-b840-30f029c5afab#rs1][e2befcc9-7ec0-4cec-902a-72aa50d0e622#rs1][51d6f35f-f032-44b3-9aef-5b0ce3e90838#rs1][cbdf6b19-0c7e-4614-8c89-bd4910074376#rs1][76a65729-e7c2-444a-9e6d-7dda78840fbf#rs1][b7b7968d-b0dd-465c-95ac-6ea04723703b#rs1]. Det gælder også, når kommunen kun har tilbudt erstatning efter § 63 eller slet ikke har tilbudt erstatning [3bba90d2-ba4f-4765-b3d1-553014bb8950#rs2][977c84a2-0a22-41e3-9366-74f031d284e6#rs2][07d1a18b-1ae9-4394-a3b0-be799ba3913b#rs2][095205af-0aae-463d-aa74-8c4739563f6b#rs2][87654f95-aa90-4482-a913-20e49b7678d5#rs2][877ec5d9-63a5-4d78-997d-959f8004f2a5#rs2][c437ef2c-16ab-49f8-b805-ddc17f95fde3#rs2], og når klagen angår beregningen af erstatningen [0b60c518-7371-44fc-a249-338319660100#rs2]. Det afgørende er klagens indhold. Angår klagen alene erstatningen og ikke selve forbuddet eller påbuddet, afvises den [4658b553-2d6b-4ea0-bdc3-d81d62d2847a#rs1][845a2b70-9eb8-4f0f-b161-e86978916c3f#rs1][a50b6c33-4572-4366-82ca-3962e8affc5a#rs1][8df56dbc-48cc-48fd-bb38-57ef979a71ec#rs1][fc0a6104-b87b-4219-b840-30f029c5afab#rs1][cbdf6b19-0c7e-4614-8c89-bd4910074376#rs1][b7b7968d-b0dd-465c-95ac-6ea04723703b#rs1]. Indgår erstatning som ét blandt flere klagepunkter, udskiller nævnet erstatningspunkterne, og sagen ender typisk med stadfæstelse eller ikke medhold for resten [5d35ef96-2a81-48d6-90e7-973d5c0b6f49#rs1][f149c5bb-a68a-4482-8a4d-e46bd0ee9179#rs3][266aba08-176e-47ce-b7dd-12d84ee8cc3c#rs2][7e0c97cc-0c32-4118-95eb-4b59f3ecdf0a#rs1]. Nævnet har i den forbindelse lagt vægt på, at klager har haft en rimelig frist til at fremføre klagepunkter om selve forbuddet uden at gøre det [a50b6c33-4572-4366-82ca-3962e8affc5a#rs1]. Nævnet anser en række tilknyttede indsigelser for at være en del af erstatningsspørgsmålet og behandler dem derfor heller ikke. Det gælder for det første indsigelser om, at erstatningen udgør EU-statsstøtte [a39974fb-d39e-43e9-a315-ed7c810b7a5f#rs2][026f3b95-086a-4d99-b038-2c053052df98#rs1][2ec222d4-517f-4f6d-b576-4fb2cb4fcafb#rs2][c64d79e9-6f1d-4d5f-803e-ac473082a87b#rs2][c9721c91-43f7-48c7-b231-61ecc8dee1be#rs2][c4341796-5e9d-413b-b8a7-49aca040541a#rs2][4b1044b4-ab57-4d50-a5a7-fa49213efa29#rs2][c4541852-4433-4651-8013-b8173614e087#rs2][524996ba-6fdc-4719-9383-8839df8e4f06#rs2][607e527b-d3b0-4d37-b619-5685eed4d39f#rs2]. Det gælder for det andet spørgsmål om tilbagebetaling af erstatning ved forbuddets ophør [3635505c-6ef9-4828-834b-76618a6039f2#rs2][af304e31-e18e-49f0-8385-e6e552abbddc#rs2][2bc6acf3-15fe-4cd6-92ec-c39ac57db833#rs2][23e400b1-67ef-409c-a101-d212132664cb#rs2]. Tinglysningsvilkår og betaling af tinglysningsafgift falder også uden for nævnets kompetence, når forholdene ikke er fastsat i den påklagede afgørelse, og § 24 ikke giver hjemmel til at pålægge lodsejeren udgiften [b7b7968d-b0dd-465c-95ac-6ea04723703b#rs2]. Endelig kan nævnet ikke tage stilling til lovbestemmelsers hensigtsmæssighed eller gyldighed, herunder i forhold til EU-retten [e64c4cfa-f84c-49ca-9e23-1eb86d75a2ba#rs6].",
+   "udvikling": "Linjen er opstået med de mange BNBO-pesticidsager fra 2025 [73dcaa33-9846-4865-9af9-104b493177ff#rs1] og er fulgt konsekvent i et stort antal afgørelser i 2026. Det samme princip om taksationsmyndighedernes kompetence kendes fra ekspropriationssager. Udsagnene viser ingen praksisændring.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
+    "4658b553-2d6b-4ea0-bdc3-d81d62d2847a#rs1",
     "a50b6c33-4572-4366-82ca-3962e8affc5a#rs1",
     "845a2b70-9eb8-4f0f-b161-e86978916c3f#rs1",
-    "551bb3c7-d8c9-4ee6-a205-dfd0b44d3d97#rs1",
     "cbdf6b19-0c7e-4614-8c89-bd4910074376#rs1",
     "b7b7968d-b0dd-465c-95ac-6ea04723703b#rs1",
-    "c64d79e9-6f1d-4d5f-803e-ac473082a87b#rs2",
-    "3635505c-6ef9-4828-834b-76618a6039f2#rs2",
-    "07d1a18b-1ae9-4394-a3b0-be799ba3913b#rs2"
+    "b7b7968d-b0dd-465c-95ac-6ea04723703b#rs2",
+    "a39974fb-d39e-43e9-a315-ed7c810b7a5f#rs2"
    ],
    "stoettende": [
     "73dcaa33-9846-4865-9af9-104b493177ff#rs1",
-    "4658b553-2d6b-4ea0-bdc3-d81d62d2847a#rs1",
+    "551bb3c7-d8c9-4ee6-a205-dfd0b44d3d97#rs1",
     "8df56dbc-48cc-48fd-bb38-57ef979a71ec#rs1",
     "fc0a6104-b87b-4219-b840-30f029c5afab#rs1",
     "e2befcc9-7ec0-4cec-902a-72aa50d0e622#rs1",
     "51d6f35f-f032-44b3-9aef-5b0ce3e90838#rs1",
-    "a39974fb-d39e-43e9-a315-ed7c810b7a5f#rs2",
     "76a65729-e7c2-444a-9e6d-7dda78840fbf#rs1",
-    "b7b7968d-b0dd-465c-95ac-6ea04723703b#rs2",
     "5d35ef96-2a81-48d6-90e7-973d5c0b6f49#rs1",
     "026f3b95-086a-4d99-b038-2c053052df98#rs1",
     "2ec222d4-517f-4f6d-b576-4fb2cb4fcafb#rs2",
     "5d660afe-9f5a-46fb-ab28-784e834388db#rs2",
+    "c64d79e9-6f1d-4d5f-803e-ac473082a87b#rs2",
     "e4db54fb-74d1-4773-a512-d14e884f64a6#rs2",
     "5985f4d6-ba44-4faa-a2b2-295c50fe6e60#rs2",
     "c9721c91-43f7-48c7-b231-61ecc8dee1be#rs2",
@@ -155,6 +154,7 @@
     "266aba08-176e-47ce-b7dd-12d84ee8cc3c#rs2",
     "734ea998-713f-4bcd-b87f-1b8a207b7e13#rs2",
     "c4341796-5e9d-413b-b8a7-49aca040541a#rs2",
+    "07d1a18b-1ae9-4394-a3b0-be799ba3913b#rs2",
     "2ec63dcc-a643-4345-b3f7-70cd7aac54e6#rs2",
     "87961d66-8ae9-4a6f-9d71-996a609f89f9#rs2",
     "d31daea1-1080-4419-9a10-c2ed16a0da4b#rs2",
@@ -172,6 +172,7 @@
     "bd8499ea-fcce-4ba0-a4c8-f6646dda517a#rs2",
     "c437ef2c-16ab-49f8-b805-ddc17f95fde3#rs2",
     "34f7ef19-bfab-48b2-a135-58b3e595d941#rs1",
+    "3635505c-6ef9-4828-834b-76618a6039f2#rs2",
     "af304e31-e18e-49f0-8385-e6e552abbddc#rs2",
     "4b1044b4-ab57-4d50-a5a7-fa49213efa29#rs2",
     "c088a284-a30a-41d5-9590-878cde69c2c6#rs1",
@@ -201,12 +202,12 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Erstatning ved ekspropriation og rådighedsindskrænkninger efter miljøbeskyttelsesloven ligger uden for nævnets kompetence",
-   "gaeldende_praksis": "Ved klage over pålæg af rådighedsindskrænkninger efter § 26 a og over ekspropriation efter § 58 kan nævnet efterprøve, om indgrebet er lovligt. Erstatningen fastsættes derimod efter reglerne i lov om offentlige veje, jf. §§ 61 og 64 a, og ved uenighed af taksationsmyndighederne. En klage, der alene angår erstatningen eller udmålingen af den, afvises derfor [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1] [de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1]. Det gælder også spørgsmålet om, hvorvidt et bestemt tab, fx tabt turbinedrift, skal indgå i ekspropriationserstatningen [de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1]. Nævnet har ligeledes anført, at det ikke kan tage stilling til økonomiske spørgsmål ved gennemførelsen af en ekspropriation, som hører under Taksationskommissionen [ebc25426-5d65-4502-970c-9997d8b8dcbc#rs5]. Afgørende er, om klagen alene angår erstatningen og ikke selve indgrebets lovlighed. Nævnet har afvist, hvor klager har bekræftet, at klagen udelukkende angik erstatningen, eller ikke har uddybet andre klagepunkter [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1]. Linjen er i overensstemmelse med den senere omfattende praksis om erstatning ved forbud efter §§ 24 og 24 a.",
-   "udvikling": "Afgørelsen fra 2011 blev truffet af Natur- og Miljøklagenævnet [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1], mens afgørelserne fra 2017 og 2020 er truffet af Miljø- og Fødevareklagenævnet [ebc25426-5d65-4502-970c-9997d8b8dcbc#rs5] [de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1]. Nævnsskiftet har ikke ændret afgrænsningen.",
+   "titel": "Erstatning ved ekspropriation og rådighedsindskrænkninger efter miljøbeskyttelsesloven",
+   "gaeldende_praksis": "Nævnet kan efterprøve, om et pålæg af rådighedsindskrænkninger eller en ekspropriation er lovlig. Fastsættelsen af erstatning sker derimod efter reglerne i lov om offentlige veje, jf. § 64 a og § 61, og ved uenighed af taksationsmyndighederne [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1][de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1]. En klage, der alene angår erstatningen, herunder om et bestemt tab som tabt turbinedrift skal indgå, ligger uden for nævnets kompetence og afvises [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1][de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1]. Nævnet tager heller ikke stilling til økonomiske spørgsmål ved gennemførelsen af en ekspropriation; de hører under Taksationskommissionen [ebc25426-5d65-4502-970c-9997d8b8dcbc#rs5]. Afgørende er, om klagen angår selve indgrebets lovlighed eller kun erstatningen.",
+   "udvikling": "Princippet er anvendt uændret af Natur- og Miljøklagenævnet i 2011 [32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1] og af Miljø- og Fødevareklagenævnet i 2017 og 2020 [ebc25426-5d65-4502-970c-9997d8b8dcbc#rs5][de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1]. Skiftet af nævn er ikke udtryk for en praksisændring.",
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
+   "aktualitet_begrundelse": "Den nyeste ekspropriationssag er fra 2020, men samme princip er bekræftet i talrige erstatningssager efter §§ 24 og 24 a i 2025-2026.",
    "ledende": [
     "de7ee064-2a98-41d5-8c16-f06993ac1b24#rs1",
     "32f551fc-6d84-48bc-a723-43d9f33b7c07#rs1"
@@ -222,20 +223,21 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Foreningers klageret – hovedformål og lokalafdelingers manglende selvstændige klageret (§ 100, stk. 2 og 4)",
-   "gaeldende_praksis": "Landsdækkende foreninger og organisationer kan påklage afgørelser efter bl.a. miljøbeskyttelseslovens §§ 19, 28 og 33, hvis de efter deres vedtægter har beskyttelse af natur og miljø som hovedformål. Opfylder vedtægterne ikke dette krav, afvises klagen [8c6f2c0b-b872-48ea-a9c9-afee19e8a65c#rs1]. Lokale afdelinger af sådanne foreninger er ikke selvstændigt klageberettigede efter § 100, stk. 4, fordi klageretten tilkommer hovedorganisationen. En klage indgivet alene af en lokalafdeling afvises [267c18fc-d332-44d8-a7cf-0203eada0963#rs1] [b0dd16c8-34e0-4b4e-8654-b93aba7ce1de#rs1] [3e97ab31-5e74-4dcb-a7e9-8ee9ee3755f8#rs1] [e267c24c-19f8-4b29-a2e4-a70260949d1b#rs1]. Afgørende fakta er, hvem der har indgivet klagen, dvs. lokalafdeling eller hovedafdeling, og indholdet af foreningens vedtægter. Sagerne om lokalafdelinger har alle angået Danmarks Naturfredningsforenings lokalafdelinger og tilladelser til nedsivning eller tilslutning af overfladevand. Hovedformålskravet er kun belyst ved én afgørelse.",
+   "titel": "Foreningers klageberettigelse efter § 100, stk. 2 og 4 – lokalafdelinger og hovedformål",
+   "gaeldende_praksis": "Landsdækkende foreninger og organisationer kan påklage afgørelser efter lovens kapitel 3-5 og 9 a, fx efter §§ 19, 28 og 33, hvis de efter deres vedtægter har beskyttelse af natur og miljø som hovedformål [267c18fc-d332-44d8-a7cf-0203eada0963#rs1][8c6f2c0b-b872-48ea-a9c9-afee19e8a65c#rs1]. Opfylder vedtægterne ikke dette krav, afvises klagen [8c6f2c0b-b872-48ea-a9c9-afee19e8a65c#rs1]. Lokale afdelinger af sådanne foreninger er efter § 100, stk. 4, ikke selvstændigt klageberettigede, fordi klageretten tilkommer hovedafdelingen [267c18fc-d332-44d8-a7cf-0203eada0963#rs1][f4abcf9d-508d-4e51-b6f8-321a7d7be65e#rs1][b0dd16c8-34e0-4b4e-8654-b93aba7ce1de#rs1][3e97ab31-5e74-4dcb-a7e9-8ee9ee3755f8#rs1][e267c24c-19f8-4b29-a2e4-a70260949d1b#rs1]. En klage, der er indgivet og underskrevet alene af en lokalafdeling, afvises derfor [f4abcf9d-508d-4e51-b6f8-321a7d7be65e#rs1][3e97ab31-5e74-4dcb-a7e9-8ee9ee3755f8#rs1][e267c24c-19f8-4b29-a2e4-a70260949d1b#rs1]. Det afgørende er, hvem der formelt har indgivet klagen; afgørelsestypen er uden betydning (nedsivning fra kunstgræsbaner, tilslutning af overfladevand, miljøgodkendelse og udledningstilladelse).",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
+    "f4abcf9d-508d-4e51-b6f8-321a7d7be65e#rs1",
     "e267c24c-19f8-4b29-a2e4-a70260949d1b#rs1",
-    "267c18fc-d332-44d8-a7cf-0203eada0963#rs1",
-    "8c6f2c0b-b872-48ea-a9c9-afee19e8a65c#rs1"
+    "267c18fc-d332-44d8-a7cf-0203eada0963#rs1"
    ],
    "stoettende": [
     "b0dd16c8-34e0-4b4e-8654-b93aba7ce1de#rs1",
-    "3e97ab31-5e74-4dcb-a7e9-8ee9ee3755f8#rs1"
+    "3e97ab31-5e74-4dcb-a7e9-8ee9ee3755f8#rs1",
+    "8c6f2c0b-b872-48ea-a9c9-afee19e8a65c#rs1"
    ],
    "afvigende": [],
    "id": "pl-fc59028a89879239d611-3",
@@ -245,18 +247,17 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Nævnets kompetence afgøres ud fra afgørelsens reelle hjemmel",
-   "gaeldende_praksis": "Nævnets kompetence bedømmes ud fra den rette hjemmel for afgørelsen og ikke ud fra den hjemmel, myndigheden har angivet. I 1998 fandt nævnet, at en afgørelse meddelt som § 33-godkendelse rettelig hørte under § 19, stk. 1. Den kunne derfor ikke påklages videre til nævnet [d6ae0fd0-a6d9-4493-bf28-1b370db7bd9a#rs2]. I 2021 anså nævnet en kommunes henvisning til § 17, stk. 2, i et påbud om rottebekæmpelse for en fejl. Den reelle hjemmel var rottebekendtgørelsens § 10, og da afgørelser efter rottebekendtgørelsen ikke kan påklages, blev klagen afvist [0815cfce-8b44-4d28-bd20-ade143d6f968#rs1]. Afgørende er, hvad påbuddet eller afgørelsen reelt angår. Praksis er sparsom.",
-   "udvikling": null,
+   "titel": "Klageadgangen bedømmes ud fra afgørelsens rette hjemmel",
+   "gaeldende_praksis": "Nævnets kompetence afgøres ud fra den rette hjemmel for afgørelsen og ikke ud fra den hjemmel, myndigheden har angivet [d6ae0fd0-a6d9-4493-bf28-1b370db7bd9a#rs2][0815cfce-8b44-4d28-bd20-ade143d6f968#rs1]. En afgørelse, der er meddelt som § 33-godkendelse, men rettelig hører under § 19, stk. 1, kunne ikke påklages videre til Miljøklagenævnet [d6ae0fd0-a6d9-4493-bf28-1b370db7bd9a#rs2]. Et påbud om rottebekæmpelse, hvor kommunen fejlagtigt har angivet § 17, stk. 2, som hjemmel, bedømmes efter rottebekendtgørelsen. Da afgørelser efter rottebekendtgørelsen ikke kan påklages, afvises klagen [0815cfce-8b44-4d28-bd20-ade143d6f968#rs1]. Praksis er sparsom og afhænger af en konkret vurdering af, hvad afgørelsen reelt angår.",
+   "udvikling": "Princippet er anvendt af Miljøklagenævnet i 1998 [d6ae0fd0-a6d9-4493-bf28-1b370db7bd9a#rs2] og gentaget af Miljø- og Fødevareklagenævnet i 2021 [0815cfce-8b44-4d28-bd20-ade143d6f968#rs1]. Skiftet af nævn er ikke en praksisændring.",
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "0815cfce-8b44-4d28-bd20-ade143d6f968#rs1"
-   ],
-   "stoettende": [
+    "0815cfce-8b44-4d28-bd20-ade143d6f968#rs1",
     "d6ae0fd0-a6d9-4493-bf28-1b370db7bd9a#rs2"
    ],
+   "stoettende": [],
    "afvigende": [],
    "id": "pl-fc59028a89879239d611-4",
    "periode_fra": "1998-05-20",
@@ -266,7 +267,7 @@
   },
   {
    "titel": "Tilsynsanliggender ved forbud efter § 24 a kan ikke påklages til nævnet",
-   "gaeldende_praksis": "Klagepunkter om påtaleberettigelse, betaling for tilsyn og bødens størrelse i forbindelse med et forbud efter § 24 a knytter sig til kommunens tilsyn. De kan ikke påklages til nævnet, og klager over kommunens tilsyn skal rettes til Ankestyrelsen [34f7ef19-bfab-48b2-a135-58b3e595d941#rs1] [38e73e11-b321-43a2-9a2e-5b7394882006#rs1] [50bb766b-4b72-4f5f-949d-338a827c7031#rs1]. Afgørende er, at kommunen er tilsynsmyndighed for forbuddet, og at klagepunkterne angår tilsynets udøvelse og ikke selve forbuddet. Afgørelserne er ensartede, men stammer fra samme sagskompleks i 2026.",
+   "gaeldende_praksis": "Klagepunkter om påtaleberettigelse, betaling for tilsyn og bødestørrelse anser nævnet for knyttet til kommunens tilsyn, som kommunen udøver som tilsynsmyndighed for forbuddet. Sådanne forhold kan ikke påklages til nævnet; klager over kommunens tilsyn skal rettes til Ankestyrelsen [34f7ef19-bfab-48b2-a135-58b3e595d941#rs1][38e73e11-b321-43a2-9a2e-5b7394882006#rs1][50bb766b-4b72-4f5f-949d-338a827c7031#rs1]. Praksis består af ensartede afgørelser fra 2026 i parallelle BNBO-sager.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -286,26 +287,8 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Varsling af forbud er ikke en påklagelig afgørelse",
-   "gaeldende_praksis": "Det afgørende for, om der foreligger en afgørelse, er, om myndigheden har fastsat, hvad der er eller skal være gældende ret i det konkrete tilfælde. En varsling af forbud efter § 24, stk. 1, og § 24 a fastsætter ikke gældende ret. Den har ikke selvstændig retsvirkning for klager og afslutter ikke sagen. Den kan derfor ikke påklages efter § 91, stk. 1 [417c190a-0451-41df-933b-bef16fea8bab#rs1]. I sagen havde kommunen efterfølgende truffet forbudsafgørelser, som klager havde påklaget særskilt. Praksis bygger på én afgørelse.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "417c190a-0451-41df-933b-bef16fea8bab#rs1"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-fc59028a89879239d611-6",
-   "periode_fra": "2025-11-19",
-   "periode_til": "2025-11-19",
-   "senest_bekraeftet": "2025-11-19",
-   "lovskift_efter": []
-  },
-  {
    "titel": "Regioners klageret over Miljøstyrelsens afgørelser",
-   "gaeldende_praksis": "Ifølge forarbejderne til § 98 har lovgiver taget stilling til, at regionerne ikke skal have en generel klageadgang over ministerens afgørelser efter miljøbeskyttelsesloven. § 98, stk. 2, tillægger alene kommunerne en sådan klageadgang. Regioner er derfor kun klageberettigede, hvis de har en individuel, væsentlig interesse i sagens udfald [1a90e3b9-6b37-4465-953d-4209a48df255#rs1]. Praksis bygger på én afgørelse.",
+   "gaeldende_praksis": "Ifølge forarbejderne til § 98 har lovgiver klart taget stilling til, at regionerne ikke skal have en generel klageadgang over ministerens afgørelser efter loven; § 98, stk. 2, tillægger udelukkende kommunerne denne adgang. En region har derfor kun klageret, hvis den har en individuel, væsentlig interesse i sagens udfald [1a90e3b9-6b37-4465-953d-4209a48df255#rs1]. Praksis beror på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
    "aktualitet": "gaeldende",
@@ -315,28 +298,28 @@
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-fc59028a89879239d611-7",
+   "id": "pl-fc59028a89879239d611-6",
    "periode_fra": "2022-12-22",
    "periode_til": "2022-12-22",
    "senest_bekraeftet": "2022-12-22",
    "lovskift_efter": []
   },
   {
-   "titel": "Nævnet prøver ikke lovbestemmelsers hensigtsmæssighed eller gyldighed",
-   "gaeldende_praksis": "Nævnet har ikke kompetence til at tage stilling til loves hensigtsmæssighed og gyldighed. Det gælder også indsigelser om, at en bestemmelse som § 24 strider mod EU-retten [e64c4cfa-f84c-49ca-9e23-1eb86d75a2ba#rs6]. Udsagnet stammer fra én afgørelse og har supplerende vægt.",
+   "titel": "Varsling af forbud er ikke en påklagelig afgørelse",
+   "gaeldende_praksis": "Det afgørende for, om der foreligger en afgørelse, er, om myndigheden har fastsat, hvad der er eller skal være gældende ret i det konkrete tilfælde. En varsling af forbud efter § 24, stk. 1, og § 24 a, der ikke har selvstændig retsvirkning og ikke afslutter sagen, kan ikke påklages efter § 91, stk. 1 [417c190a-0451-41df-933b-bef16fea8bab#rs1]. I sagen var der senere truffet endelig forbudsafgørelse, som klager havde påklaget særskilt. Praksis beror på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "e64c4cfa-f84c-49ca-9e23-1eb86d75a2ba#rs6"
+    "417c190a-0451-41df-933b-bef16fea8bab#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-fc59028a89879239d611-8",
-   "periode_fra": "2026-11-09",
-   "periode_til": "2026-11-09",
-   "senest_bekraeftet": "2026-11-09",
+   "id": "pl-fc59028a89879239d611-7",
+   "periode_fra": "2025-11-19",
+   "periode_til": "2025-11-19",
+   "senest_bekraeftet": "2025-11-19",
    "lovskift_efter": []
   }
  ]

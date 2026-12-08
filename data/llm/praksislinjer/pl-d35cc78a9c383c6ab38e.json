@@ -6,7 +6,7 @@
   "key": "miljøbeskyttelsesloven § 33",
   "klynge": 8
  },
- "antal_udsagn": 118,
+ "antal_udsagn": 119,
  "input_ids": [
   "9137e57c-3219-451c-a0a4-9e9265d8286a#rs1",
   "bf67ad6c-1dbf-44ea-b70e-fa64000f3f5c#rs4",
@@ -119,6 +119,7 @@
   "4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1",
   "aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1",
   "888a7b0d-914e-4e3d-b907-61d7d85308e7#rs4",
+  "70054678-2d3b-4407-b697-784e00698726#rs3",
   "987b2759-19b4-4600-8f08-294d543a603a#rs2",
   "8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2",
   "13b694bf-699c-4735-a19a-5e48223a6bee#rs2",
@@ -127,307 +128,28 @@
   "4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs1",
   "4fab157d-d835-4f97-af06-eb325e328da2#rs1"
  ],
- "input_hash": "ca70fc6ffa612bbe",
+ "input_hash": "91ff555479418498",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 66162,
-  "output_tokens": 22704,
+  "input_tokens": 63354,
+  "output_tokens": 15826,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Habitatvurdering ved miljøgodkendelse – konsekvensvurdering, vished og forsigtighedsprincip\",\"gaeldende_praksis\":\"Før godkendelse efter § 33 skal habitatvurderingen bygge på kriterierne i habitatdirektivets artikel 6, stk. 3. Alle aspekter, der alene eller sammen med andre planer og projekter kan påvirke bevaringsmålsætningen væsentligt, skal identificeres ud fra den bedste videnskabelige viden [bc0e01da-34a5-4a1b-9191-25020da13350#rs2]. Kan en væsentlig påvirkning ikke udelukkes ud fra objektive kriterier, skal der laves en konsekvensvurdering. Hvor stor risikoen er, er uden betydning. Tilladelse kan kun gives, hvis det ud fra et videnskabeligt synspunkt uden rimelig tvivl kan fastslås, at områdets integritet ikke skades [96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2][f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2][6ec5a340-0ca9-426e-b513-9b6e19c6cf01#rs1][a4fd6854-e574-481c-b68f-e39e9760001a#rs1][3323cdb4-8505-475f-8cd0-31f3ec64bce4#rs3]. Det gælder også projekter uden for, men nær, området [bc0e01da-34a5-4a1b-9191-25020da13350#rs2][96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2]. Efter forsigtighedsprincippet skal videnskabelig tvivl, herunder begrænset eller usikker viden, komme Natura 2000-området til gode [dbfcb873-c3c0-4438-81e2-614462d1f408#rs1]. Vurderingen skal omfatte både direkte effekter af udledningen og projektets bidrag til den kumulative belastning [6ec5a340-0ca9-426e-b513-9b6e19c6cf01#rs1][a4fd6854-e574-481c-b68f-e39e9760001a#rs1]. Modelberegninger med gennemsnitsværdier for ét modelår er ikke i sig selv tilstrækkelige, når kortvarige og lokale påvirkninger kan give permanent skade. Modelresultater skal vurderes miljøfagligt med en vurdering af usikkerheden [89849a18-592e-41b2-96aa-27cd3e15db24#rs1]. En afgørelse truffet alene på grundlag af en væsentlighedsvurdering, hvor en konsekvensvurdering var påkrævet, ophæves [f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2][3323cdb4-8505-475f-8cd0-31f3ec64bce4#rs3]. Afgørende fakta er: nærhed til området, ugunstig bevaringsstatus for naturtyper og arter, eksisterende belastning (fx kviksølv, næringsstoffer), strømforhold samt artsspecifik sårbarhed (fx laksens passage og feromoner).\",\"udvikling\":\"Afgørelsen fra 2006 bygger på bekendtgørelse nr. 477/2003 [bc0e01da-34a5-4a1b-9191-25020da13350#rs2], de senere på habitatbekendtgørelsens § 7. Kravet om vished er det samme i begge perioder, så bekendtgørelsesskiftet har ikke ændret praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2\",\"dbfcb873-c3c0-4438-81e2-614462d1f408#rs1\",\"89849a18-592e-41b2-96aa-27cd3e15db24#rs1\",\"3323cdb4-8505-475f-8cd0-31f3ec64bce4#rs3\"],\"stoettende\":[\"bc0e01da-34a5-4a1b-9191-25020da13350#rs2\",\"f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2\",\"6ec5a340-0ca9-426e-b513-9b6e19c6cf01#rs1\",\"a4fd6854-e574-481c-b68f-e39e9760001a#rs1\"],\"afvigende\":[]},{\"titel\":\"Habitatvurderingens genstand – samlet projekt, referencegrundlag og kumulation\",\"gaeldende_praksis\":\"Vurderingen skal omfatte det samlede projekt, der godkendes, herunder den samlede udledning i ansøgt drift. Den kan ikke begrænses til de ansøgte ændringer eller til en eventuel øget påvirkning [3c9aed1d-4c99-482a-af14-852b7e331042#rs2][b5e1fea6-2543-4524-a77f-e12fc74e7335#rs3][00718abb-f773-461d-8f15-539c6a370bd1#rs4][0f6e0b25-49ed-42e5-8fa2-b19737c3e5d9#rs3][953004fa-61aa-4d28-84de-677f7eb381e1#rs3][1ea9cc06-7c6c-43a2-a7fe-45a94e62e90d#rs2][c0aca3fa-1723-43f3-bb87-62c79073f294#rs2][3ddbe276-3ea2-4b81-867b-bc8f965e8b5c#rs2]. Det gælder også ved godkendelse af bestående dambrug efter § 39, jf. § 33. En vurdering efter den ophævede 2003-regel, hvor man kun spørger, om den nuværende tilstand forringes eller forstyrrelser øges, er ikke tilstrækkelig [00718abb-f773-461d-8f15-539c6a370bd1#rs3][b5e1fea6-2543-4524-a77f-e12fc74e7335#rs3]. Ved udvidelser er referencen virksomhedens gældende retsgrundlag (den hidtidige godkendelse) og ikke en tidligere eller hypotetisk driftsform som traditionelt dambrug [1cb700c3-665b-475d-ae5e-219689ed3457#rs1][f52993be-ce24-432f-aea2-94e627400cd0#rs2]. Projektet skal først vurderes i sig selv og derefter i kumulation med andre planer og projekter. En samtidig nedlæggelse af et andet anlæg (foderflytning) fritager ikke for vurderingen af projektet i sig selv, men kan indgå i kumulationsvurderingen [e4e92066-2637-4ea9-b6d0-e2740497e70d#rs1][cccf8c83-d806-49c5-b9ce-9f3bc500b2b1#rs1][2d15fdee-2e12-4f72-b7ad-d0c6e2b648ff#rs1]. Her kan kun aktuelle reduktioner medregnes. Det gælder ikke anlæg, der har været ude af drift i flere år og kræver ny godkendelse [1c8776fd-db4d-4599-8592-4c1008e39de4#rs4]. Mangler en konkret vurdering af kumulation med andre planer og projekter, er det en væsentlig mangel, der fører til ophævelse [683cdd9f-68ef-48fa-b15e-b95e5eaed4b5#rs3][1c8776fd-db4d-4599-8592-4c1008e39de4#rs3]. Ved øget luftbåren kvælstofdeposition (NOx fra gasmotor) skal depositionen vurderes alene og i kumulation, med inddragelse af tålegrænser og baggrundsbelastning [4fab157d-d835-4f97-af06-eb325e328da2#rs1]. Praksis er især udviklet for dambrug, men anvendes også på biogasanlæg.\",\"udvikling\":\"Afgørelserne fra 2014 afviser vurderinger formuleret efter den ophævede bekendtgørelse nr. 477/2003 [0f6e0b25-49ed-42e5-8fa2-b19737c3e5d9#rs3][00718abb-f773-461d-8f15-539c6a370bd1#rs3]. Det følger af bekendtgørelsesskiftet i 2007 og er ikke en praksisændring. Ændrede paragrafnumre i habitatbekendtgørelsen (§ 8, stk. 7, nr. 6 / § 7, stk. 6, nr. 6) er heller ikke udtryk for ændret praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"cccf8c83-d806-49c5-b9ce-9f3bc500b2b1#rs1\",\"1cb700c3-665b-475d-ae5e-219689ed3457#rs1\",\"00718abb-f773-461d-8f15-539c6a370bd1#rs4\",\"1c8776fd-db4d-4599-8592-4c1008e39de4#rs4\",\"4fab157d-d835-4f97-af06-eb325e328da2#rs1\"],\"stoettende\":[\"f52993be-ce24-432f-aea2-94e627400cd0#rs2\",\"2d15fdee-2e12-4f72-b7ad-d0c6e2b648ff#rs1\",\"e4e92066-2637-4ea9-b6d0-e2740497e70d#rs1\",\"3c9aed1d-4c99-482a-af14-852b7e331042#rs2\",\"683cdd9f-68ef-48fa-b15e-b95e5eaed4b5#rs3\",\"1c8776fd-db4d-4599-8592-4c1008e39de4#rs3\",\"b5e1fea6-2543-4524-a77f-e12fc74e7335#rs3\",\"0f6e0b25-49ed-42e5-8fa2-b19737c3e5d9#rs3\",\"953004fa-61aa-4d28-84de-677f7eb381e1#rs3\",\"1ea9cc06-7c6c-43a2-a7fe-45a94e62e90d#rs2\",\"00718abb-f773-461d-8f15-539c6a370bd1#rs3\",\"c0aca3fa-1723-43f3-bb87-62c79073f294#rs2\",\"3ddbe276-3ea2-4b81-867b-bc8f965e8b5c#rs2\"],\"afvigende\":[]},{\"titel\":\"Krav til væsentlighedsvurderingens begrundelse og fremstilling – følger af mangler\",\"gaeldende_praksis\":\"Godkendelse efter § 33 er omfattet af habitatreglerne. Myndigheden skal foretage en konkret og begrundet væsentlighedsvurdering, og den skal fremgå af afgørelsen [8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2][987b2759-19b4-4600-8f08-294d543a603a#rs2]. Det skal udtrykkeligt fremgå, at der er foretaget en konkret væsentlighedsbedømmelse i forhold til udpegningsgrundlag og bevaringsmålsætning. En VVM-screening træder ikke uden videre i stedet herfor [b4b271bf-cb18-41de-afc1-c99bf1550525#rs2]. Følgende er ikke tilstrækkeligt: at henvise til afstanden til habitatområderne [3c9aed1d-4c99-482a-af14-852b7e331042#rs1][8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2], og at vurderingen primært består af konklusioner uden beskrivelse af udpegningsgrundlag, arternes forekomst, yngle- og rasteområder, støjfølsomhed, bevaringsstatus og kumulation [987b2759-19b4-4600-8f08-294d543a603a#rs2]. Lægger myndigheden til grund, at næringsstoffer omsættes, før de når området, skal det begrundes konkret [3c9aed1d-4c99-482a-af14-852b7e331042#rs1]. Vurderingen skal også omfatte Natura 2000-områder langt nedstrøms (ca. 15 km) i det vandløb, der udledes til [b65213cd-4c82-4d79-8dd8-0211f95cf722#rs1]. Efter fast praksis er en manglende konkret væsentlighedsvurdering så væsentlig en mangel, at afgørelsen ophæves [b4b271bf-cb18-41de-afc1-c99bf1550525#rs2][683cdd9f-68ef-48fa-b15e-b95e5eaed4b5#rs3][1c8776fd-db4d-4599-8592-4c1008e39de4#rs3]. Ved stor afstand (ca. 9-13 km) har nævnet dog ikke tilsidesat en vurdering, selv om den først blev fremsendt under klagesagen [50a28940-b727-4946-b625-ffaca4dbfb30#rs2]. Den afvigelse forklares af de konkrete afstandsforhold.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"b4b271bf-cb18-41de-afc1-c99bf1550525#rs2\",\"987b2759-19b4-4600-8f08-294d543a603a#rs2\",\"8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2\"],\"stoettende\":[\"b65213cd-4c82-4d79-8dd8-0211f95cf722#rs1\",\"3c9aed1d-4c99-482a-af14-852b7e331042#rs1\",\"683cdd9f-68ef-48fa-b15e-b95e5eaed4b5#rs3\",\"1c8776fd-db4d-4599-8592-4c1008e39de4#rs3\"],\"afvigende\":[\"50a28940-b727-4946-b625-ffaca4dbfb30#rs2\"]},{\"titel\":\"Habitatvurdering af bestående havbrug og akvakulturanlæg ved overgang til miljøgodkendelse\",\"gaeldende_praksis\":\"Kravet om habitatvurdering gælder også, når et bestående havbrug eller akvakulturanlæg miljøgodkendes efter overgangsreglen, hvis der ikke tidligere er foretaget en habitatvurdering af den samlede virksomhed i kumulation med alle øvrige relevante planer og projekter [0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs1][0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs1][66c43108-3416-4453-859e-e945bc1f2491#rs1][4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1][aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1]. Tidligere afgørelser, der kun vurderede en øget udledning, opfylder ikke kravet [0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs1]. Kumulationsvurderingen skal også omfatte ældre projekter [4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1][aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1]. Fortsat drift med udledning af næringsstoffer, der er egnet til at påvirke udpegningsgrundlaget, er et projekt i habitatdirektivets forstand. En tidligere havbrugstilladelse giver ikke retskrav på miljøgodkendelse, og det gælder også, selv om en tidligere rekursmyndighed ikke fandt påvirkning påvist. Ved overgangen skal der i hvert fald foretages en væsentlighedsvurdering [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs1][f9fb8535-e458-4402-8744-05a8e4450d46#rs1]. Ændret afgrænsning eller udvidet udpegningsgrundlag siden tidligere vurderinger indgår i begrundelsen.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs1\",\"53227a29-5f0f-4b96-8ab7-f4480a71c798#rs1\",\"f9fb8535-e458-4402-8744-05a8e4450d46#rs1\"],\"stoettende\":[\"0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs1\",\"66c43108-3416-4453-859e-e945bc1f2491#rs1\",\"4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1\",\"aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1\"],\"afvigende\":[]},{\"titel\":\"Bilag IV-arter – yngle- og rasteområder ved miljøgodkendelse\",\"gaeldende_praksis\":\"Godkendelse efter § 33 forudsætter, at det kan afvises, at projektet skader den økologiske funktionalitet af bilag IV-arters yngle- og rasteområder, og vurderingen skal fremgå af afgørelsen. Myndigheden skal angive de bilag IV-arter, der kan påvirkes. Arter, der både er på udpegningsgrundlaget og på bilag IV, skal vurderes efter begge regelsæt [3323cdb4-8505-475f-8cd0-31f3ec64bce4#rs4]. Et yngle- eller rasteområde forstås som en samling af lokaliteter med økologisk sammenhæng. Det afgørende er, om funktionaliteten kan opretholdes på mindst samme niveau [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs1]. Nævnet vurderer konkret ud fra arternes levestedskrav. Der lægges vægt på manglende registreringer på arealet, jordbundsforhold og drift samt på, at potentielle rasteområder ikke berøres [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs1]. For en motorsportsbane blev der desuden lagt vægt på placering uden om en sø og begrænset brug [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs4]. Praksis er sparsom og meget konkret.\",\"udvikling\":\"Bestemmelsen er flyttet fra habitatbekendtgørelsens § 11 (2014) til § 10 (2020, 2023). Det er et lovteknisk skift uden praksisændring.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"3323cdb4-8505-475f-8cd0-31f3ec64bce4#rs4\",\"4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs1\"],\"stoettende\":[\"888a7b0d-914e-4e3d-b907-61d7d85308e7#rs4\"],\"afvigende\":[]},{\"titel\":\"Husdyrbrug efter de før 2007 gældende regler – natur- og vandpåvirkning vurderet i amtets VVM-screening\",\"gaeldende_praksis\":\"I sager, der færdigbehandles efter reglerne før husdyrbrugloven, har nævnet ikke anfægtet praksis om, at påvirkningen af habitatområder, § 3-natur, vandområder og grundvand ikke vurderes selvstændigt i miljøgodkendelsen, når amtet (og evt. Naturklagenævnet) har vurderet den i VVM-screeningen eller -redegørelsen [e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs5][3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs2][eb262093-fd94-462d-9ac3-b60cab80eb3a#rs3][3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs2]. Det er afgørende, at screeningens væsentligste forudsætninger (fx foder, fytase, efterafgrøder, gødningstryk, fosforoverskud) samtidig er indeholdt i godkendelsens vilkår. Mangler de, indsætter nævnet supplerende vilkår [467ee650-0a96-40b1-b0be-5bf34193c7e5#rs4][04411eff-ba05-4c04-a958-ff2bb1933b9e#rs4][1f21fdfa-441c-4354-9a71-8b005fbb7fca#rs4][92363e84-68be-4a75-89c0-9950f5f6e53a#rs3][09096171-4ab4-47c4-ae06-a97150dce204#rs5][6267fdb2-4bed-4dd7-905e-4453b722ddad#rs7][af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs5][121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs4][3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs3]. Har amtet ikke foretaget vurderingen, skal kommunen selv foretage den. En godkendelse uden oplysninger om og vurdering af tilgrænsende natur- og Natura 2000-områder, herunder ammoniakpåvirkning, ophæves [f0e030fa-ded3-4d9f-ad04-c572bee3aa51#rs2][6066ff6b-47db-4c7b-a8c2-0b58330833e3#rs1]. Det gælder også ved førstegangsgodkendelse af en eksisterende produktion. Generelle vilkår er utilstrækkelige, hvor udvaskning kan true bevaringsmålsætninger [aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs2].\",\"udvikling\":\"Fra 2009 og frem præciseres det tydeligere, at screeningens forudsætninger skal være indarbejdet som vilkår [467ee650-0a96-40b1-b0be-5bf34193c7e5#rs4][92363e84-68be-4a75-89c0-9950f5f6e53a#rs3]. Tidligere blev der blot henvist til screeningen [e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs5]. Det er en præcisering, ikke et brud.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis angår alene overgangssager efter reglerne før husdyrbruglovens ikrafttræden 1. januar 2007, og den nyeste afgørelse er fra 2010.\",\"ledende\":[\"92363e84-68be-4a75-89c0-9950f5f6e53a#rs3\",\"121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs4\",\"f0e030fa-ded3-4d9f-ad04-c572bee3aa51#rs2\",\"6066ff6b-47db-4c7b-a8c2-0b58330833e3#rs1\"],\"stoettende\":[\"e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs5\",\"3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs2\",\"467ee650-0a96-40b1-b0be-5bf34193c7e5#rs4\",\"04411eff-ba05-4c04-a958-ff2bb1933b9e#rs4\",\"1f21fdfa-441c-4354-9a71-8b005fbb7fca#rs4\",\"eb262093-fd94-462d-9ac3-b60cab80eb3a#rs3\",\"09096171-4ab4-47c4-ae06-a97150dce204#rs5\",\"6267fdb2-4bed-4dd7-905e-4453b722ddad#rs7\",\"af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs5\",\"3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs2\",\"3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs3\",\"aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs2\"],\"afvigende\":[]},{\"titel\":\"Lugtgener fra husdyrbrug – vurdering efter FMK-metoden og landzonebetragtning\",\"gaeldende_praksis\":\"Nævnet lægger efter fast praksis FMK-metodens geneafstandsberegninger til grund. De er dog kun vejledende og udgør en del af beslutningsgrundlaget, og der foretages altid en samlet, konkret vurdering [7be69b35-7e94-4336-afd1-c6bb2120601d#rs1][16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs1][2bf7f32d-a356-4adb-b009-66bb6e8a6579#rs1][7db79edc-0e6b-444f-aabb-8e558917952a#rs3]. Landzonen er landbrugets erhvervsområde, og beboere dér må acceptere visse ulemper [2bf7f32d-a356-4adb-b009-66bb6e8a6579#rs1][7db79edc-0e6b-444f-aabb-8e558917952a#rs3][c7592f83-0998-42ef-bcf2-e14911bdb932#rs1][b4164999-8ece-4630-a83e-05c0d5890fb2#rs4]. Godkendelse gives typisk, når ingen boliger ligger inden for geneafstandene, eller når udvidelsen kun øger geneafstanden marginalt [e45805d7-875a-4133-9f29-0c33cbd2e5e6#rs1][724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs2][01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs1][467ee650-0a96-40b1-b0be-5bf34193c7e5#rs2]. Det samme gælder, når omlægningen reducerer emissionen [7db79edc-0e6b-444f-aabb-8e558917952a#rs3]. Ligger der allerede boliger inden for geneafstanden, er det afgørende, at lugtgenerne ikke øges i forhold til den lovlige drift [7e7cf583-7483-4f4f-94aa-29c75ac1bddb#rs2][1358ce78-ce3a-4b34-b423-21781a5a5f63#rs2]. Ellers skal der stilles tilstrækkelige vilkår, fx om lugtreduktion på mindst 30 % ved overskridelse af GK I for et boligområde [d7e6d7f6-c2e6-4f76-a022-1697f45f9eb3#rs3]. Er det ikke muligt, er et afslag berettiget, særlig når nudriften allerede giver væsentlige gener [7be69b35-7e94-4336-afd1-c6bb2120601d#rs1][16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs1]. Krav om tiltag skal være proportionale. Luftrensning blev ikke krævet, hvor billigere tiltag som forhøjede afkast reducerede generne [ea76c864-b46b-4bea-9d52-574fda67d46d#rs1]. I stedet kan der indsættes et vilkår om adgang til at kræve supplerende foranstaltninger [ea76c864-b46b-4bea-9d52-574fda67d46d#rs3]. Lugtvurderingen skal bygge på den ansøgte produktion og antal stipladser, ikke på et vilkår om dyrevægt, der ikke kan håndhæves [d7e6d7f6-c2e6-4f76-a022-1697f45f9eb3#rs2]. Et afslag begrundet i lugt skal være tilstrækkeligt oplyst og begrundet, herunder om stipladser, beregningsgrundlag og overvejede vilkår [9967112a-d6e1-41f8-a0a1-3821af127fab#rs2]. For ikke-godkendelsespligtige brug er påbud efter § 42 underlagt proportionalitet [c7592f83-0998-42ef-bcf2-e14911bdb932#rs1].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne (2007-2010) angår husdyrbrug godkendt efter miljøbeskyttelsesloven, som siden 2007 reguleres af husdyrbrugloven.\",\"ledende\":[\"7be69b35-7e94-4336-afd1-c6bb2120601d#rs1\",\"16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs1\",\"7e7cf583-7483-4f4f-94aa-29c75ac1bddb#rs2\",\"2bf7f32d-a356-4adb-b009-66bb6e8a6579#rs1\",\"9967112a-d6e1-41f8-a0a1-3821af127fab#rs2\"],\"stoettende\":[\"e45805d7-875a-4133-9f29-0c33cbd2e5e6#rs1\",\"467ee650-0a96-40b1-b0be-5bf34193c7e5#rs2\",\"d7e6d7f6-c2e6-4f76-a022-1697f45f9eb3#rs2\",\"d7e6d7f6-c2e6-4f76-a022-1697f45f9eb3#rs3\",\"724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs2\",\"01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs1\",\"1358ce78-ce3a-4b34-b423-21781a5a5f63#rs2\",\"7db79edc-0e6b-444f-aabb-8e558917952a#rs3\",\"ea76c864-b46b-4bea-9d52-574fda67d46d#rs1\",\"ea76c864-b46b-4bea-9d52-574fda67d46d#rs3\",\"c7592f83-0998-42ef-bcf2-e14911bdb932#rs1\",\"b4164999-8ece-4630-a83e-05c0d5890fb2#rs4\"],\"afvigende\":[]},{\"titel\":\"Lugtvilkår i husdyrgodkendelser – maksimalt antal dyr på stald, staldhygiejne og ingen emissionsgrænseværdier\",\"gaeldende_praksis\":\"Efter fast praksis skal der fastsættes vilkår om maksimalt antal dyr på stald ad gangen (stipladser), fordi antallet indgår som forudsætning for beregningen af geneafstanden. Et vilkår om årlig produktion alene er ikke tilstrækkeligt [e532c81a-74f7-4cb1-8dc7-2185b298958a#rs4][724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs3][121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs3][7db79edc-0e6b-444f-aabb-8e558917952a#rs4][eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs3][1358ce78-ce3a-4b34-b423-21781a5a5f63#rs2]. Godkendelsen bør også suppleres med vilkår om god staldhygiejne (tørre stier/sengebåse, rene dyr, fjernelse af støv og smuds, rene fodringsanlæg), fordi FMK-genekriterierne forudsætter god staldhygiejne. Det gælder også, når naboer ligger uden for geneafstanden [309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs2][eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs3][ea76c864-b46b-4bea-9d52-574fda67d46d#rs2][1214118d-17a8-4754-8d86-4c91b226f576#rs3][467ee650-0a96-40b1-b0be-5bf34193c7e5#rs2]. Nævnet fastsætter efter fast praksis ikke egentlige lugtemissionsgrænseværdier, fordi fastsættelse og kontrol er forbundet med for store usikkerheder og omkostninger [724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs2][121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs3].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis er fra 2007-2011 og vedrører godkendelser efter miljøbeskyttelsesloven fra før husdyrbruglovens ikrafttræden i 2007.\",\"ledende\":[\"121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs3\",\"eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs3\",\"ea76c864-b46b-4bea-9d52-574fda67d46d#rs2\"],\"stoettende\":[\"e532c81a-74f7-4cb1-8dc7-2185b298958a#rs4\",\"724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs3\",\"724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs2\",\"7db79edc-0e6b-444f-aabb-8e558917952a#rs4\",\"1358ce78-ce3a-4b34-b423-21781a5a5f63#rs2\",\"309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs2\",\"1214118d-17a8-4754-8d86-4c91b226f576#rs3\",\"467ee650-0a96-40b1-b0be-5bf34193c7e5#rs2\"],\"afvigende\":[]},{\"titel\":\"Skærpede vilkår om udbringning af husdyrgødning ud over de generelle regler\",\"gaeldende_praksis\":\"Husdyrgødningsbekendtgørelsens generelle regler er udgangspunktet. Vilkår i en miljøgodkendelse, der skærper reglerne om udbringning, kræver en begrundelse i særlige forhold. Det kan være forureningsforhold, der er typiske for større husdyrbrug, eller konkrete forhold i den enkelte sag [b01414ec-7bd6-4abc-b383-3f4cbc3b2381#rs1][e532c81a-74f7-4cb1-8dc7-2185b298958a#rs3][e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs2]. Almindelige skærpelser af hensyn til lugtgener for omboende, fx forbud på søn- og helligdage, udvidede forbudsdage, større afstande eller tidsbegrænsning, er ikke tilladt. Lugt fra udbringning imødegås med vilkår om overholdelse af reglerne og god landmandspraksis [b01414ec-7bd6-4abc-b383-3f4cbc3b2381#rs1][e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs2]. Ved hensyn til grundvand og vandløb lægges vægt på, om området er særligt nitratfølsomt, på screeningens vurdering af grundvandspåvirkningen og på, om vandområderne er højt målsatte [e532c81a-74f7-4cb1-8dc7-2185b298958a#rs3]. Særlige forhold, fx et areal op til en meget kvælstoffølsom habitatnaturtype med overskredet tålegrænse, kan begrunde vilkår om nedfældning, også mod ansøgers økonomiske hensyn [121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs5]. Et efterafgrødevilkår kan fastsættes som et selvstændigt minimumskrav, der også gælder, hvis de generelle regler lempes [e45805d7-875a-4133-9f29-0c33cbd2e5e6#rs2].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne (2005-2010) er truffet efter miljøbeskyttelsesloven, før husdyrbrugloven fra 2007 fik fuld virkning for husdyrbrug.\",\"ledende\":[\"b01414ec-7bd6-4abc-b383-3f4cbc3b2381#rs1\",\"e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs2\",\"121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs5\"],\"stoettende\":[\"e532c81a-74f7-4cb1-8dc7-2185b298958a#rs3\",\"e45805d7-875a-4133-9f29-0c33cbd2e5e6#rs2\"],\"afvigende\":[]},{\"titel\":\"Fodervilkår og fosforvilkår i husdyrgodkendelser\",\"gaeldende_praksis\":\"Nævnet stiller vilkår om foderoptimering, fordi den reducerer udledningen af fosfor og ammoniak. Vilkårene skal være præcise nok til at danne grundlag for effektiv kontrol [d68917bb-7b66-401d-8ec4-f864c59d62e2#rs3]. Der knyttes kontrolvilkår til fodervilkår, fx effektivitetskontrol, foderplaner eller slagteriafregninger. Fosforbalance dokumenteres ved opgørelse af tilført og fraført fosfor [d68917bb-7b66-401d-8ec4-f864c59d62e2#rs4]. Nævnet har suppleret med vilkår om fytase og fosforindhold i foder [988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs3]. Vilkår baseret på normtal og fosfortal er accepteret [309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs4]. Ved fosfortal over 4 fastsættes vilkår om fosforbalance [7e7cf583-7483-4f4f-94aa-29c75ac1bddb#rs5].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis er fra 2009-2010 og vedrører husdyrgodkendelser efter miljøbeskyttelsesloven før husdyrbruglovens regime.\",\"ledende\":[\"d68917bb-7b66-401d-8ec4-f864c59d62e2#rs3\",\"7e7cf583-7483-4f4f-94aa-29c75ac1bddb#rs5\"],\"stoettende\":[\"d68917bb-7b66-401d-8ec4-f864c59d62e2#rs4\",\"988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs3\",\"309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs4\"],\"afvigende\":[]},{\"titel\":\"Godkendelsespligt og anlægsbegreb for husdyrbrug\",\"gaeldende_praksis\":\"Godkendelsespligten afgøres ud fra den tilladte produktion. Overkapacitet i gylleopbevaring gør ikke i sig selv bruget godkendelsespligtigt [9137e57c-3219-451c-a0a4-9e9265d8286a#rs1]. Listepunktet om husdyrproduktion forudsætter, at der faktisk foregår husdyrproduktion, så en forsøgsgård er ikke omfattet [5bedd553-be95-4a63-9b33-ea1a1c67f87b#rs1]. Flere husdyranlæg anses kun for ét samlet anlæg, hvis der ud over driftsfællesskab og identitet på ejersiden er så kort afstand, at lugt- og støjforurening teknisk ikke kan adskilles [ba874388-536d-440c-a117-fa605a1295bd#rs1][b3ef63b6-25db-4d9f-a7ab-ce75a0467237#rs1][3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs1]. Følgende ændrer ikke dette: fælles gødningsregnskab, fælles CVR-nummer, fælles opgørelse af dyrehold [b3ef63b6-25db-4d9f-a7ab-ce75a0467237#rs1][3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs1] og fælles udbringningsarealer [ba874388-536d-440c-a117-fa605a1295bd#rs2]. Afstande på over 300 m til ca. 1,9 km har ført til selvstændig vurdering.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis (2002-2009) bygger på listebekendtgørelsens regler for husdyrbrug, som er afløst af husdyrbrugloven fra 2007.\",\"ledende\":[\"3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs1\",\"ba874388-536d-440c-a117-fa605a1295bd#rs1\"],\"stoettende\":[\"b3ef63b6-25db-4d9f-a7ab-ce75a0467237#rs1\",\"ba874388-536d-440c-a117-fa605a1295bd#rs2\",\"9137e57c-3219-451c-a0a4-9e9265d8286a#rs1\",\"5bedd553-be95-4a63-9b33-ea1a1c67f87b#rs1\"],\"afvigende\":[]},{\"titel\":\"Dambrug – fornyet vurdering af medicin, hjælpestoffer og fjernrecipient ved øget foderforbrug\",\"gaeldende_praksis\":\"Dambrugs anvendelse af medicin og hjælpestoffer er omfattet af godkendelseskravet. En godkendelse af øget foderforbrug bør indebære en fornyet vurdering af vilkårene herfor, herunder af overholdelse af ferske og marine miljøkvalitetskrav og af det mulige behandlingsomfang ved den udvidede produktion [b4b271bf-cb18-41de-afc1-c99bf1550525#rs5][c4624a9c-3fc8-4dd1-930c-749a65b2d24a#rs5]. Det skal også godtgøres, at hensynet til fjernrecipienten er tilgodeset. En godkendelse uden vurdering af betydningen for en fjernrecipient med uopfyldt målsætning hviler på et mangelfuldt grundlag [b4b271bf-cb18-41de-afc1-c99bf1550525#rs3].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på to afgørelser fra 2010-2011 og er ikke bekræftet senere.\",\"ledende\":[\"c4624a9c-3fc8-4dd1-930c-749a65b2d24a#rs5\",\"b4b271bf-cb18-41de-afc1-c99bf1550525#rs5\"],\"stoettende\":[\"b4b271bf-cb18-41de-afc1-c99bf1550525#rs3\"],\"afvigende\":[]},{\"titel\":\"Bedste tilgængelige teknik (BAT) ved miljøgodkendelse\",\"gaeldende_praksis\":\"Godkendelse forudsætter, at virksomheden har truffet de nødvendige foranstaltninger efter BAT og kan drives uden forurening, der er uforenelig med omgivelsernes sårbarhed [714ee881-47e5-4131-aaba-efbe4e31c94f#rs6]. Kravet gælder også, når en eksisterende produktion godkendes for første gang på grund af ændrede regler. Myndigheden skal orientere sig i BREF-dokumentet og redegøre for, i hvilket omfang virksomheden anvender teknikkerne. Mangler den redegørelse, ophæves godkendelsen [1be35053-fbca-4010-a228-e66761187c1c#rs1]. Vurderingen er samlet og konkret og ser på produktionsforhold og driftsanlæg [eb262093-fd94-462d-9ac3-b60cab80eb3a#rs1]. BAT efter BREF og vejledninger kan begrunde kontrolvilkår, fx årlig kontrol af tankgårdsbelægning [547512ea-d7e4-48ef-ac18-46f344ceece3#rs2]. Ellers prøver nævnet kommunens konkrete vurdering med en vis tilbageholdenhed [714ee881-47e5-4131-aaba-efbe4e31c94f#rs6].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2013.\",\"ledende\":[\"1be35053-fbca-4010-a228-e66761187c1c#rs1\",\"547512ea-d7e4-48ef-ac18-46f344ceece3#rs2\"],\"stoettende\":[\"eb262093-fd94-462d-9ac3-b60cab80eb3a#rs1\",\"714ee881-47e5-4131-aaba-efbe4e31c94f#rs6\"],\"afvigende\":[]},{\"titel\":\"Bestående (i)-mærket husdyrbrug – flytning af forurenende anlæg inden for 50 m af nabobeboelse\",\"gaeldende_praksis\":\"Godkendelsespligten for bestående virksomheder har til formål at underlægge dem samme krav som nye. Med henvisning til forbuddet mod forurenende anlæg inden for 50 m af nabobeboelse skulle plansilo og kalvehytter flyttes, da det kunne ske uden uforholdsmæssige omkostninger [87483227-d5f6-443e-b955-a46ce75444d8#rs2]. Ved genoptagelse ændrede dokumenterede flytningsomkostninger på ca. 650.000 kr. ikke afvejningen mellem driftshensyn og beskyttelse af naboer [923cf577-52f3-417a-87fd-06c4a243fa5a#rs2]. Praksis hviler på én konkret sag.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2009 og vedrører regler for husdyrbrug, der siden er afløst af husdyrbrugloven.\",\"ledende\":[\"87483227-d5f6-443e-b955-a46ce75444d8#rs2\"],\"stoettende\":[\"923cf577-52f3-417a-87fd-06c4a243fa5a#rs2\"],\"afvigende\":[]},{\"titel\":\"Biogasanlæg som biaktivitet på husdyrbrug\",\"gaeldende_praksis\":\"Husdyrbrugloven omfatter kun selve husdyrbruget, dvs. dyrehold, stalde og gødnings- og ensilageopbevaring. Et godkendelsespligtigt biogasanlæg som biaktivitet skal derfor godkendes efter miljøbeskyttelsesloven, men i sammenhæng med alle forurenende aktiviteter på husdyrbruget [38d14b21-0765-4200-933e-ba766744a10f#rs4]. Er lugtemissionen af samme karakter, vurderes biogasanlæggets lugt sammen med husdyrbrugets [0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs1].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på to afgørelser fra 2009 og 2015 og er ikke bekræftet senere.\",\"ledende\":[\"38d14b21-0765-4200-933e-ba766744a10f#rs4\"],\"stoettende\":[\"0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs1\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:32",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Godkendelsespligt for husdyrbrug – mindstegrænse, husdyrproduktion og anlægsbegrebet\",\"gaeldende_praksis\":\"Godkendelsespligten for et husdyrbrug afgøres ud fra den tilladte produktion i dyreenheder. At der opføres en gyllebeholder med overkapacitet i forhold til bedriftens størrelse, gør ikke i sig selv bedriften godkendelsespligtig; det er kommunen som tilsynsmyndighed, der skal påse, at den tilladte produktion ikke overskrides [U1]. Listepunktet om anlæg til husdyrproduktion forudsætter, at der faktisk foregår husdyrproduktion. En forsøgsgård med dyr er derfor ikke omfattet, uanset antallet af dyreenheder [U7]. Udgangspunktet er, at en produktion under mindstegrænsen ikke kræver godkendelse [U3]. Flere husdyranlæg anses kun for ét samlet anlæg, hvis der ud over driftsfællesskab og identitet på ejersiden er så kort afstand mellem bygningsanlæggene, at lugt- og støjforureningen teknisk ikke kan adskilles [U3][U13][U18]. Afgørende er afstanden. Ved afstande på over 300 m, 900–1.930 m og ca. 1,5 km har nævnet fundet, at forureningen kunne bedømmes særskilt [U3][U13][U18]. Fælles gødningsregnskab, fælles CVR-nummer og tidligere samlet opgørelse af dyreholdet ændrer ikke dette [U13][U18]. Det gør heller ikke fælles udbringningsarealer, fordi udbringning er generelt reguleret og ikke er et retligt kriterium for anlægsbegrebet [U4]. Der foreligger ingen sager, hvor anlæg er lagt sammen, så det er uafklaret, hvor kort afstanden skal være.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2009, og husdyrbrug reguleres efter husdyrbrugloven, der gælder fra 2007 [U17]. Praksis bygger således på det tidligere retsgrundlag.\",\"ledende\":[\"U18\",\"U3\"],\"stoettende\":[\"U13\",\"U4\",\"U1\",\"U7\"],\"afvigende\":[]},{\"titel\":\"Lugtgener fra husdyrbrug – FMK-geneafstande, landzone og konkret vurdering\",\"gaeldende_praksis\":\"Nævnet lægger beregninger efter FMK-metoden til grund ved vurderingen af væsentlige lugtgener. Beregningerne er dog kun vejledende og udgør en del af beslutningsgrundlaget, som altid suppleres af en konkret samlet vurdering [U28][U36][U55][U57]. Landzonen betragtes som landbrugets erhvervsområde, og beboere dér må tåle visse ulemper [U55][U57][U63]. Ligger der ingen boliger inden for geneafstandene, eller øges geneafstanden kun marginalt, godkendes udvidelsen typisk [U10][U23][U42][U44][U55]. Det samme gælder, når en omlægning reducerer emissionen, selv hvis en nabo ligger tæt på geneafstanden [U57]. Ligger naboer eller byzone allerede ved nudriften inden for geneafstanden, kan afslag opretholdes, når udvidelsen vil forværre generne [U28][U36]. Afgørende er da, om lugtgenerne øges i forhold til den eksisterende lovlige drift: øges lugtbidraget ikke væsentligt, er der ikke grundlag for yderligere krav [U65]. Overskrides genekriteriet for et boligområde, skal der stilles vilkår om lugtreduktion på mindst 30 % [U30]. Krav om luftrensning skal stå mål med effekten, når billigere tiltag som forhøjede afkast reducerer generne [U60]. Et afslag begrundet i lugt skal vurdere betydningen af antallet af stipladser, redegøre for geneafstandsberegningen og forholde sig konkret til naboindsigelser [U22]. Har et ikke-godkendelsespligtigt brug gennemført lugtreducerende tiltag, kan yderligere påbud efter § 42 være uproportionalt, selv om afstanden er kortere end geneafstanden [U63].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2007–2010 og angår sager efter miljøbeskyttelsesloven og FMK-vejledningen. Husdyrbrug reguleres siden 2007 af husdyrbrugloven.\",\"ledende\":[\"U28\",\"U36\",\"U65\",\"U55\"],\"stoettende\":[\"U10\",\"U22\",\"U23\",\"U30\",\"U42\",\"U44\",\"U48\",\"U57\",\"U60\",\"U63\"],\"afvigende\":[]},{\"titel\":\"Lugtvilkår i husdyrgodkendelser – stipladser, staldhygiejne og ingen emissionsgrænseværdier\",\"gaeldende_praksis\":\"Godkendelsen skal indeholde vilkår om det maksimale antal dyr på stald ad gangen (stipladser), fordi dette tal er forudsætningen for beregningen af geneafstanden. Et vilkår alene om årlig produktion er ikke tilstrækkeligt [U9][U43][U52][U58][U48][U56]. Vilkårene skal stemme med forudsætningerne for lugtberegningen. Et vilkår om maksimal dyrevægt, som ikke kan kontrolleres og ikke svarer til den ansøgte produktion, kan ikke bære lugtvurderingen [U29]. Nævnet supplerer efter fast praksis godkendelser med vilkår om god staldhygiejne, fordi FMK-genekriterierne forudsætter dette. Det gælder også, når naboer ligger uden for geneafstanden [U26][U56][U61][U76]. Egentlige lugtemissionsgrænseværdier fastsættes ikke, fordi fastsættelse og kontrol er for usikre eller for dyre [U42][U52]. Hvor et rensevilkår erstattes af afkastvilkår, kan der indsættes et vilkår om adgang til at kræve supplerende foranstaltninger ved væsentlige gener [U62].\",\"udvikling\":\"I 2007 angav nævnet, at vilkåret om produktionsomfang 'bør' angive antal dyr på stald [U9]. Fra 2010 betegnes kravet om stipladsvilkår og om staldhygiejne som nævnets faste praksis [U43][U52][U56][U58][U61]. Der er tale om en konsolidering, ikke en ændring af praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den seneste afgørelse er fra 2011, og afgørelserne angår miljøbeskyttelseslovens regulering af husdyrbrug før husdyrbrugloven fik fuld virkning.\",\"ledende\":[\"U52\",\"U43\",\"U61\",\"U76\"],\"stoettende\":[\"U9\",\"U26\",\"U29\",\"U42\",\"U48\",\"U56\",\"U58\",\"U62\"],\"afvigende\":[]},{\"titel\":\"Vilkår, der skærper generelle regler (udbringning af husdyrgødning m.v.)\",\"gaeldende_praksis\":\"Husdyrgødningsbekendtgørelsens generelle regler er udgangspunktet. Vilkår i en miljøgodkendelse, der skærper reglerne om udbringning, kræver særlige forhold. Det kan være forureningsforhold, der er typiske for større husdyrbrug, eller konkrete forhold i sagen [U5][U8][U14]. Almindelige begrænsninger af gener for omboende er ikke tilstrækkelige. Det gælder fx forbud på søn- og helligdage, udvidede forbudsdage, større afstand eller tidsbegrænsning, fordi generne er de samme uanset godkendelsespligt [U5][U14]. Lugt fra udbringning imødegås med vilkår om overholdelse af reglerne og god landmandspraksis [U14]. Hensyn til grundvand og vandløb begrunder ikke skærpelse, når arealerne ikke er særligt nitratfølsomme, screeningen ikke viser væsentlig påvirkning, og vandområderne ikke er højt målsatte [U8]. Derimod kan hensynet til en meget kvælstoffølsom habitatnaturtype begrunde et vilkår om nedfældning, også mod ansøgers økonomiske interesser [U54]. Algebelægninger er en æstetisk gene, som beboere i landzone må tåle. De begrunder ikke vilkår ud over BAT for ammoniak [U16]. Er generelle regler om bekæmpelsesmidler dækkende, er særvilkår som udgangspunkt unødvendige, men et vilkår om håndtering af marksprøjte er stadfæstet ud fra vejledningen [U12]. Et efterafgrødevilkår, der skal sikre en bestemt kvælstofudvaskning, kan formuleres som et selvstændigt minimumskrav, der også gælder, hvis de generelle regler lempes [U11].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2010, og retsgrundlaget for husdyrbrug er siden 2007 husdyrbrugloven.\",\"ledende\":[\"U5\",\"U14\",\"U8\"],\"stoettende\":[\"U16\",\"U54\",\"U12\",\"U11\"],\"afvigende\":[]},{\"titel\":\"Natur-, vand- og habitatvurdering i husdyrgodkendelser efter reglerne før 2007 – forholdet til amtets VVM-screening\",\"gaeldende_praksis\":\"I sager, der færdigbehandles efter de regler, der gjaldt før 1. januar 2007, foretages der ikke en selvstændig vurdering af påvirkningen af habitatområder, § 3-natur, vandområder og grundvand i miljøgodkendelsen, når amtet (og eventuelt Naturklagenævnet) allerede har vurderet påvirkningen i VVM-screeningen eller VVM-redegørelsen [U15][U19][U24][U39][U67]. Det er en betingelse, at screeningens væsentligste forudsætninger er indarbejdet som vilkår i godkendelsen [U24][U34][U41][U49]. Mangler de, indsætter nævnet supplerende vilkår, fx om fytase, proteinoptimeret foder, efterafgrøder, sædskifte og fosforoverskud [U25][U46][U47][U53][U68][U20]. Har amtet ikke foretaget vurderingen, skal kommunen selv gøre det i godkendelsen [U45]. En godkendelse uden oplysninger om og vurdering af påvirkningen af tilgrænsende natur- og Natura 2000-områder, herunder ammoniak og næringsstoffer, lider af væsentlige mangler. Det gælder også ved førstegangsgodkendelse af en eksisterende produktion [U33][U37][U45]. Generelt formulerede vilkår er ikke tilstrækkelige, hvor udvaskning kan true bevaringsmålsætningerne [U33].\",\"udvikling\":\"I 2008 opretholdt nævnet blot praksis om ikke at foretage selvstændige vurderinger i overgangssager [U15]. Fra 2009 knyttede nævnet afgørende vægt til, at screeningens forudsætninger fremgår af vilkårene [U24][U34][U41]. I 2010 blev dette betegnet som fast praksis [U47]. Samtidig præciserede nævnet, at kommunen selv skal vurdere, hvor amtet ikke har gjort det [U45]. Udviklingen er en præcisering af samme linje.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis er knyttet til overgangssager efter reglerne før 2007 og er senest anvendt i 2010.\",\"ledende\":[\"U24\",\"U41\",\"U45\",\"U53\"],\"stoettende\":[\"U15\",\"U19\",\"U20\",\"U25\",\"U33\",\"U34\",\"U37\",\"U39\",\"U46\",\"U47\",\"U49\",\"U67\",\"U68\"],\"afvigende\":[]},{\"titel\":\"Habitatvurdering forud for miljøgodkendelse – væsentlighedsvurdering, konsekvensvurdering og begrundelseskrav\",\"gaeldende_praksis\":\"Før der meddeles godkendelse efter § 33, skal myndigheden vurdere, om projektet alene eller sammen med andre planer og projekter kan påvirke et Natura 2000-område væsentligt. Det gælder også, når projektet ligger uden for området, fx nedstrøms eller i nærheden [U6][U73][U74][U114]. En væsentlig påvirkning skal kunne udelukkes på grundlag af objektive kriterier, og risikoens størrelse er uden betydning [U74][U75][U89]. Kan påvirkning ikke udelukkes, skal der foretages en konsekvensvurdering. Godkendelse forudsætter da, at det uden rimelig videnskabelig tvivl kan fastslås, at områdets integritet ikke skades. Videnskabelig tvivl skal efter forsigtighedsprincippet komme området til gode [U80][U81][U84][U101][U119]. Vurderingen skal være konkret og begrundet og fremgå af afgørelsen [U88][U101][U112][U114]. Følgende er ikke tilstrækkeligt: • en henvisning til afstand alene [U86][U114]; • en konklusion uden redegørelse for udpegningsgrundlag, artsforekomst, følsomhed, bevaringsmålsætning og kumulation [U113]; • en VVM-screening i stedet for habitatvurderingen [U69]. Modelberegninger baseret på gennemsnitsværdier skal vurderes miljøfagligt med usikkerhedsvurdering, fordi kortvarige og lokale påvirkninger også kan skade [U103]. Vurderingen skal bygge på tidssvarende oplysninger [U112] og omfatte relevante påvirkningsveje, fx luftbåren kvælstofdeposition i forhold til tålegrænser og baggrundsbelastning [U119]. Mangler en konkret vurdering, er det en væsentlig mangel, der fører til ophævelse [U69][U75][U88][U89][U114]. Én afgørelse fra 2017 opretholdt en vurdering, der først blev fremsendt under klagesagen, under henvisning til en afstand på 9–13 km [U105]. Det kan formentlig forklares ved den store afstand, men står i spænding til kravet om, at vurderingen skal fremgå af afgørelsen.\",\"udvikling\":\"Linjen er konsistent fra 2006 [U6] til 2023 [U119]. Habitatbekendtgørelsen er udskiftet flere gange: fra bekendtgørelse nr. 477/2003 til nr. 408/2007 og senere til versioner, hvor bestemmelsen om vurderingspligt står i § 6 i stedet for § 7. Paragrafskiftene udgør ikke en praksisændring. Fra 2014 og især i 2021 understreges, at vurderingen skal fremgå af selve afgørelsen og indeholde en redegørelse [U101][U112][U113][U114].\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U74\",\"U80\",\"U114\",\"U119\"],\"stoettende\":[\"U6\",\"U69\",\"U73\",\"U75\",\"U81\",\"U84\",\"U86\",\"U88\",\"U89\",\"U101\",\"U103\",\"U112\",\"U113\"],\"afvigende\":[\"U105\"]},{\"titel\":\"Habitatvurderingens genstand – det samlede projekt, referencegrundlag og kumulation\",\"gaeldende_praksis\":\"Habitatvurderingen ved en miljøgodkendelse skal omfatte det samlede projekt, der godkendes, herunder den samlede udledning af næringsstoffer i ansøgt drift. Den kan ikke begrænses til ændringerne eller til en eventuel øget påvirkning [U87][U92][U93][U94][U95][U97][U98][U99]. Det gælder også ved godkendelse af bestående dambrug efter § 39, jf. § 33. En vurdering af, om tilstanden forringes, eller om forstyrrelserne øges, svarer til den ophævede 2003-regel og opfylder ikke kravet [U92][U96]. Ved udvidelser er referencen virksomhedens gældende retsgrundlag (den hidtidige godkendelse), ikke en tidligere eller hypotetisk driftsform som traditionelt dambrug [U77][U78]. Projektet skal først vurderes i sig selv. En samtidig nedlæggelse af et andet anlæg (foderflytning) fritager ikke herfor, men kan indgå i kumulationsvurderingen [U82][U83][U85]. Kun aktuelle reduktioner kan medregnes. Reduktioner fra anlæg, der har været ude af drift i flere år og kræver ny godkendelse, kan ikke medregnes [U90]. Vurderingen skal også omfatte kumulation med andre planer og projekter [U82][U95][U98].\",\"udvikling\":\"Habitatbekendtgørelsen fra 2007 afløste 2003-reglen om 'forringelse og forstyrrelse'. I 2014 fastslog nævnet gentagne gange, at kommuner, der fortsat anvendte den gamle formulering, ikke opfyldte det nye krav [U93][U94][U96]. Det er en følge af lovskiftet, ikke en ændring af nævnets praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Dambrugssagerne er fra 2012–2014, men kravet om vurdering af den samlede virksomhed i kumulation er bekræftet i havbrugssager i 2018–2022 og i 2023 [U106][U117][U119].\",\"ledende\":[\"U83\",\"U85\",\"U97\",\"U77\"],\"stoettende\":[\"U78\",\"U82\",\"U87\",\"U90\",\"U92\",\"U93\",\"U94\",\"U95\",\"U96\",\"U98\",\"U99\"],\"afvigende\":[]},{\"titel\":\"Habitatvurdering af bestående havbrug og akvakulturanlæg ved overgang til miljøgodkendelse\",\"gaeldende_praksis\":\"Kravet om habitatvurdering gælder også ved miljøgodkendelse af en bestående havbrugs- eller akvakulturvirksomhed, medmindre der tidligere er foretaget en habitatvurdering af den samlede virksomhed i kumulation med alle øvrige relevante planer og projekter [U106][U107][U108][U109][U110][U117]. Tidligere afgørelser, der kun vurderede en øget udledning, opfylder ikke kravet [U106]. Det gør en VVM-redegørelse om et andet havbrug heller ikke [U117]. Fortsat drift med udledning af næringsstoffer, der er egnet til at påvirke udpegningsgrundlaget, er et projekt i habitatdirektivets forstand. Eksisterende havbrug har ikke retskrav på miljøgodkendelse i kraft af en tidligere havbrugstilladelse og skal mindst væsentlighedsvurderes. Det gælder, selv om en tidligere rekursmyndighed ikke har fundet påvirkning påvist [U116][U117]. Kumulationsvurderingen skal omfatte alle relevante projekter, også ældre projekter og projekter uden for området [U107][U109][U110]. Afgørende fakta er ændrede afgrænsninger og udvidede udpegningsgrundlag med næringsstoffølsomme naturtyper samt fraværet af en tidligere samlet vurdering [U116][U117].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U116\",\"U117\",\"U106\"],\"stoettende\":[\"U107\",\"U108\",\"U109\",\"U110\"],\"afvigende\":[]},{\"titel\":\"Bilag IV-arter – yngle- og rasteområder ved miljøgodkendelse\",\"gaeldende_praksis\":\"Godkendelse efter § 33 forudsætter, at det kan afvises, at projektet skader den økologiske funktionalitet af bilag IV-arters yngle- og rasteområder. Vurderingen skal fremgå af afgørelsen, og myndigheden skal angive de bilag IV-arter, der kan påvirkes. Arter, der både er på udpegningsgrundlaget og på bilag IV, vurderes efter begge regelsæt [U102]. Et yngle- eller rasteområde forstås som en samling af lokaliteter med økologisk sammenhæng. Det afgørende er, om funktionaliteten kan opretholdes på mindst samme niveau som hidtil [U118]. Nævnet vurderer konkret ud fra arternes levestedskrav og lægger vægt på: • fravær af registreringer på selve arealet, jordbundens beskaffenhed og årlig omlægning [U118]; • at potentielle rasteområder ikke berøres [U118]; • projektets udformning og begrænsede brug, fx at en bane føres uden om en sø [U111]. Praksis er sparsom og meget faktaafhængig.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U102\",\"U118\"],\"stoettende\":[\"U111\"],\"afvigende\":[]},{\"titel\":\"Dambrug – øget foderforbrug, medicin og hjælpestoffer samt fjernrecipient\",\"gaeldende_praksis\":\"Dambrugs anvendelse af medicin og hjælpestoffer er omfattet af kravet om miljøgodkendelse. Behandlingen af en ansøgning om øget foderforbrug bør omfatte en fornyet vurdering af vilkårene herfor. Det omfatter overholdelse af ferske og marine miljøkvalitetskrav og det mulige behandlingsomfang ved den udvidede produktion [U71][U72]. Det skal også godtgøres, at hensynet til fjernrecipienten er tilgodeset. En godkendelse uden vurdering af kvælstof, fosfor, medicin og hjælpestoffer i forhold til en fjernrecipient med uopfyldt målsætning hviler på et mangelfuldt grundlag [U70]. I sagerne var produktionen øget væsentligt, fx fra 186 til 312 tons foder årligt [U72].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2010–2011 og er ikke senere bekræftet i det foreliggende materiale.\",\"ledende\":[\"U72\",\"U71\"],\"stoettende\":[\"U70\"],\"afvigende\":[]},{\"titel\":\"Bedste tilgængelige teknik (BAT) som godkendelsesbetingelse\",\"gaeldende_praksis\":\"Godkendelse forudsætter, at virksomheden har truffet de nødvendige foranstaltninger efter bedste tilgængelige teknik og kan drives uden forurening, der er uforenelig med omgivelsernes sårbarhed [U79]. Kravet gælder også, når en eksisterende produktion skal godkendes første gang på grund af ændrede regler. Myndigheden skal orientere sig i BAT-oplysningerne, herunder BREF-dokumentet, og redegøre for, i hvilket omfang virksomheden anvender disse teknikker. En generel anbefaling om miljøstyring er ikke tilstrækkelig [U32]. Nævnet vurderer samlet produktionsforhold og driftsanlæg [U38]. Nævnet tilsidesætter ikke kommunens konkrete vurdering, når den er foretaget [U79]. Vilkår om årlig kontrol af tankgård og befæstelse er stadfæstet, fordi foranstaltningerne er BAT efter BREF, og kontrol er en forudsætning for deres funktion [U91].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2013.\",\"ledende\":[\"U32\"],\"stoettende\":[\"U38\",\"U79\",\"U91\"],\"afvigende\":[]},{\"titel\":\"Bestående husdyrbrug – flytning af anlæg tæt på nabobeboelse\",\"gaeldende_praksis\":\"Godkendelsespligten for bestående (i)-mærkede husdyrbrug har til formål at underlægge dem samme krav som nye virksomheder. Med henvisning til forbuddet mod forurenende anlæg inden for 50 m af nabobeboelse kan det kræves, at plansilo og kalvehytter flyttes, når det kan ske uden uforholdsmæssige omkostninger [U21]. Afvejningen sker mellem hensynet til driften og naboens beskyttelse. Dokumenterede flytningsomkostninger på ca. 650.000 kr. ændrede ikke afvejningen, mens selve stalden måtte blive liggende med driftsvilkår [U31]. Praksis stammer fra én sag, der blev genoptaget.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis stammer fra én sag fra 2009 og bygger på reglerne før husdyrbrugloven.\",\"ledende\":[\"U21\",\"U31\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Næringsstofvilkår – foder, normtal og fosforbalance\",\"gaeldende_praksis\":\"Nævnet accepterer vilkår baseret på normtal og fosfortal, fordi de indgår i grundlaget for den generelle regulering, og forudsætningen om korrekt fodring svarer til BAT [U27]. Foderoptimering reducerer udledningen af fosfor og ammoniak, og der kan derfor stilles fodervilkår, fx om fytase og fosforindhold [U20][U50]. Vilkårene skal være præcise nok til effektiv kontrol [U50]. Der knyttes kontrolvilkår til dem, fx foderplaner eller slagteriafregninger. Fosforbalance dokumenteres ved opgørelse af tilførte og fraførte mængder [U51]. Efter praksis fastsættes vilkår om fosforbalance, hvis fosfortallet på udbringningsarealerne er større end 4 [U66].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2009–2010 og angår husdyrbrug efter miljøbeskyttelsesloven før husdyrbrugloven.\",\"ledende\":[\"U27\",\"U66\",\"U50\"],\"stoettende\":[\"U20\",\"U51\"],\"afvigende\":[]},{\"titel\":\"Biogasanlæg som biaktivitet på husdyrbrug\",\"gaeldende_praksis\":\"Husdyrbrugloven omfatter kun dyreholdet med stalde og gødnings- og ensilageopbevaring. Et godkendelsespligtigt biogasanlæg skal godkendes efter miljøbeskyttelsesloven, men i sammenhæng med alle forurenende aktiviteter på husdyrbruget [U17]. Er lugtemissionerne af samme karakter som husdyrbrugets, vurderes biogasanlæggets lugt i sammenhæng med lugten fra husdyrbruget. Det svarer til praksis for udvidelser af listevirksomheder [U104].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på to afgørelser fra 2009 og 2015.\",\"ledende\":[\"U17\",\"U104\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Habitatvurdering ved miljøgodkendelse – konsekvensvurdering, vished og forsigtighedsprincip",
-   "gaeldende_praksis": "Før godkendelse efter § 33 skal habitatvurderingen bygge på kriterierne i habitatdirektivets artikel 6, stk. 3. Alle aspekter, der alene eller sammen med andre planer og projekter kan påvirke bevaringsmålsætningen væsentligt, skal identificeres ud fra den bedste videnskabelige viden [bc0e01da-34a5-4a1b-9191-25020da13350#rs2]. Kan en væsentlig påvirkning ikke udelukkes ud fra objektive kriterier, skal der laves en konsekvensvurdering. Hvor stor risikoen er, er uden betydning. Tilladelse kan kun gives, hvis det ud fra et videnskabeligt synspunkt uden rimelig tvivl kan fastslås, at områdets integritet ikke skades [96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2][f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2][6ec5a340-0ca9-426e-b513-9b6e19c6cf01#rs1][a4fd6854-e574-481c-b68f-e39e9760001a#rs1][3323cdb4-8505-475f-8cd0-31f3ec64bce4#rs3]. Det gælder også projekter uden for, men nær, området [bc0e01da-34a5-4a1b-9191-25020da13350#rs2][96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2]. Efter forsigtighedsprincippet skal videnskabelig tvivl, herunder begrænset eller usikker viden, komme Natura 2000-området til gode [dbfcb873-c3c0-4438-81e2-614462d1f408#rs1]. Vurderingen skal omfatte både direkte effekter af udledningen og projektets bidrag til den kumulative belastning [6ec5a340-0ca9-426e-b513-9b6e19c6cf01#rs1][a4fd6854-e574-481c-b68f-e39e9760001a#rs1]. Modelberegninger med gennemsnitsværdier for ét modelår er ikke i sig selv tilstrækkelige, når kortvarige og lokale påvirkninger kan give permanent skade. Modelresultater skal vurderes miljøfagligt med en vurdering af usikkerheden [89849a18-592e-41b2-96aa-27cd3e15db24#rs1]. En afgørelse truffet alene på grundlag af en væsentlighedsvurdering, hvor en konsekvensvurdering var påkrævet, ophæves [f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2][3323cdb4-8505-475f-8cd0-31f3ec64bce4#rs3]. Afgørende fakta er: nærhed til området, ugunstig bevaringsstatus for naturtyper og arter, eksisterende belastning (fx kviksølv, næringsstoffer), strømforhold samt artsspecifik sårbarhed (fx laksens passage og feromoner).",
-   "udvikling": "Afgørelsen fra 2006 bygger på bekendtgørelse nr. 477/2003 [bc0e01da-34a5-4a1b-9191-25020da13350#rs2], de senere på habitatbekendtgørelsens § 7. Kravet om vished er det samme i begge perioder, så bekendtgørelsesskiftet har ikke ændret praksis.",
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2",
-    "dbfcb873-c3c0-4438-81e2-614462d1f408#rs1",
-    "89849a18-592e-41b2-96aa-27cd3e15db24#rs1",
-    "3323cdb4-8505-475f-8cd0-31f3ec64bce4#rs3"
-   ],
-   "stoettende": [
-    "bc0e01da-34a5-4a1b-9191-25020da13350#rs2",
-    "f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2",
-    "6ec5a340-0ca9-426e-b513-9b6e19c6cf01#rs1",
-    "a4fd6854-e574-481c-b68f-e39e9760001a#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-d35cc78a9c383c6ab38e-1",
-   "periode_fra": "2006-04-06",
-   "periode_til": "2014-12-23",
-   "senest_bekraeftet": "2014-12-23",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Habitatvurderingens genstand – samlet projekt, referencegrundlag og kumulation",
-   "gaeldende_praksis": "Vurderingen skal omfatte det samlede projekt, der godkendes, herunder den samlede udledning i ansøgt drift. Den kan ikke begrænses til de ansøgte ændringer eller til en eventuel øget påvirkning [3c9aed1d-4c99-482a-af14-852b7e331042#rs2][b5e1fea6-2543-4524-a77f-e12fc74e7335#rs3][00718abb-f773-461d-8f15-539c6a370bd1#rs4][0f6e0b25-49ed-42e5-8fa2-b19737c3e5d9#rs3][953004fa-61aa-4d28-84de-677f7eb381e1#rs3][1ea9cc06-7c6c-43a2-a7fe-45a94e62e90d#rs2][c0aca3fa-1723-43f3-bb87-62c79073f294#rs2][3ddbe276-3ea2-4b81-867b-bc8f965e8b5c#rs2]. Det gælder også ved godkendelse af bestående dambrug efter § 39, jf. § 33. En vurdering efter den ophævede 2003-regel, hvor man kun spørger, om den nuværende tilstand forringes eller forstyrrelser øges, er ikke tilstrækkelig [00718abb-f773-461d-8f15-539c6a370bd1#rs3][b5e1fea6-2543-4524-a77f-e12fc74e7335#rs3]. Ved udvidelser er referencen virksomhedens gældende retsgrundlag (den hidtidige godkendelse) og ikke en tidligere eller hypotetisk driftsform som traditionelt dambrug [1cb700c3-665b-475d-ae5e-219689ed3457#rs1][f52993be-ce24-432f-aea2-94e627400cd0#rs2]. Projektet skal først vurderes i sig selv og derefter i kumulation med andre planer og projekter. En samtidig nedlæggelse af et andet anlæg (foderflytning) fritager ikke for vurderingen af projektet i sig selv, men kan indgå i kumulationsvurderingen [e4e92066-2637-4ea9-b6d0-e2740497e70d#rs1][cccf8c83-d806-49c5-b9ce-9f3bc500b2b1#rs1][2d15fdee-2e12-4f72-b7ad-d0c6e2b648ff#rs1]. Her kan kun aktuelle reduktioner medregnes. Det gælder ikke anlæg, der har været ude af drift i flere år og kræver ny godkendelse [1c8776fd-db4d-4599-8592-4c1008e39de4#rs4]. Mangler en konkret vurdering af kumulation med andre planer og projekter, er det en væsentlig mangel, der fører til ophævelse [683cdd9f-68ef-48fa-b15e-b95e5eaed4b5#rs3][1c8776fd-db4d-4599-8592-4c1008e39de4#rs3]. Ved øget luftbåren kvælstofdeposition (NOx fra gasmotor) skal depositionen vurderes alene og i kumulation, med inddragelse af tålegrænser og baggrundsbelastning [4fab157d-d835-4f97-af06-eb325e328da2#rs1]. Praksis er især udviklet for dambrug, men anvendes også på biogasanlæg.",
-   "udvikling": "Afgørelserne fra 2014 afviser vurderinger formuleret efter den ophævede bekendtgørelse nr. 477/2003 [0f6e0b25-49ed-42e5-8fa2-b19737c3e5d9#rs3][00718abb-f773-461d-8f15-539c6a370bd1#rs3]. Det følger af bekendtgørelsesskiftet i 2007 og er ikke en praksisændring. Ændrede paragrafnumre i habitatbekendtgørelsen (§ 8, stk. 7, nr. 6 / § 7, stk. 6, nr. 6) er heller ikke udtryk for ændret praksis.",
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "cccf8c83-d806-49c5-b9ce-9f3bc500b2b1#rs1",
-    "1cb700c3-665b-475d-ae5e-219689ed3457#rs1",
-    "00718abb-f773-461d-8f15-539c6a370bd1#rs4",
-    "1c8776fd-db4d-4599-8592-4c1008e39de4#rs4",
-    "4fab157d-d835-4f97-af06-eb325e328da2#rs1"
-   ],
-   "stoettende": [
-    "f52993be-ce24-432f-aea2-94e627400cd0#rs2",
-    "2d15fdee-2e12-4f72-b7ad-d0c6e2b648ff#rs1",
-    "e4e92066-2637-4ea9-b6d0-e2740497e70d#rs1",
-    "3c9aed1d-4c99-482a-af14-852b7e331042#rs2",
-    "683cdd9f-68ef-48fa-b15e-b95e5eaed4b5#rs3",
-    "1c8776fd-db4d-4599-8592-4c1008e39de4#rs3",
-    "b5e1fea6-2543-4524-a77f-e12fc74e7335#rs3",
-    "0f6e0b25-49ed-42e5-8fa2-b19737c3e5d9#rs3",
-    "953004fa-61aa-4d28-84de-677f7eb381e1#rs3",
-    "1ea9cc06-7c6c-43a2-a7fe-45a94e62e90d#rs2",
-    "00718abb-f773-461d-8f15-539c6a370bd1#rs3",
-    "c0aca3fa-1723-43f3-bb87-62c79073f294#rs2",
-    "3ddbe276-3ea2-4b81-867b-bc8f965e8b5c#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-d35cc78a9c383c6ab38e-2",
-   "periode_fra": "2012-08-09",
-   "periode_til": "2023-09-27",
-   "senest_bekraeftet": "2023-09-27",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Krav til væsentlighedsvurderingens begrundelse og fremstilling – følger af mangler",
-   "gaeldende_praksis": "Godkendelse efter § 33 er omfattet af habitatreglerne. Myndigheden skal foretage en konkret og begrundet væsentlighedsvurdering, og den skal fremgå af afgørelsen [8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2][987b2759-19b4-4600-8f08-294d543a603a#rs2]. Det skal udtrykkeligt fremgå, at der er foretaget en konkret væsentlighedsbedømmelse i forhold til udpegningsgrundlag og bevaringsmålsætning. En VVM-screening træder ikke uden videre i stedet herfor [b4b271bf-cb18-41de-afc1-c99bf1550525#rs2]. Følgende er ikke tilstrækkeligt: at henvise til afstanden til habitatområderne [3c9aed1d-4c99-482a-af14-852b7e331042#rs1][8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2], og at vurderingen primært består af konklusioner uden beskrivelse af udpegningsgrundlag, arternes forekomst, yngle- og rasteområder, støjfølsomhed, bevaringsstatus og kumulation [987b2759-19b4-4600-8f08-294d543a603a#rs2]. Lægger myndigheden til grund, at næringsstoffer omsættes, før de når området, skal det begrundes konkret [3c9aed1d-4c99-482a-af14-852b7e331042#rs1]. Vurderingen skal også omfatte Natura 2000-områder langt nedstrøms (ca. 15 km) i det vandløb, der udledes til [b65213cd-4c82-4d79-8dd8-0211f95cf722#rs1]. Efter fast praksis er en manglende konkret væsentlighedsvurdering så væsentlig en mangel, at afgørelsen ophæves [b4b271bf-cb18-41de-afc1-c99bf1550525#rs2][683cdd9f-68ef-48fa-b15e-b95e5eaed4b5#rs3][1c8776fd-db4d-4599-8592-4c1008e39de4#rs3]. Ved stor afstand (ca. 9-13 km) har nævnet dog ikke tilsidesat en vurdering, selv om den først blev fremsendt under klagesagen [50a28940-b727-4946-b625-ffaca4dbfb30#rs2]. Den afvigelse forklares af de konkrete afstandsforhold.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "b4b271bf-cb18-41de-afc1-c99bf1550525#rs2",
-    "987b2759-19b4-4600-8f08-294d543a603a#rs2",
-    "8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2"
-   ],
-   "stoettende": [
-    "b65213cd-4c82-4d79-8dd8-0211f95cf722#rs1",
-    "3c9aed1d-4c99-482a-af14-852b7e331042#rs1",
-    "683cdd9f-68ef-48fa-b15e-b95e5eaed4b5#rs3",
-    "1c8776fd-db4d-4599-8592-4c1008e39de4#rs3"
-   ],
-   "afvigende": [
-    "50a28940-b727-4946-b625-ffaca4dbfb30#rs2"
-   ],
-   "id": "pl-d35cc78a9c383c6ab38e-3",
-   "periode_fra": "2010-10-18",
-   "periode_til": "2021-12-08",
-   "senest_bekraeftet": "2021-12-08",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Habitatvurdering af bestående havbrug og akvakulturanlæg ved overgang til miljøgodkendelse",
-   "gaeldende_praksis": "Kravet om habitatvurdering gælder også, når et bestående havbrug eller akvakulturanlæg miljøgodkendes efter overgangsreglen, hvis der ikke tidligere er foretaget en habitatvurdering af den samlede virksomhed i kumulation med alle øvrige relevante planer og projekter [0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs1][0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs1][66c43108-3416-4453-859e-e945bc1f2491#rs1][4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1][aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1]. Tidligere afgørelser, der kun vurderede en øget udledning, opfylder ikke kravet [0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs1]. Kumulationsvurderingen skal også omfatte ældre projekter [4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1][aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1]. Fortsat drift med udledning af næringsstoffer, der er egnet til at påvirke udpegningsgrundlaget, er et projekt i habitatdirektivets forstand. En tidligere havbrugstilladelse giver ikke retskrav på miljøgodkendelse, og det gælder også, selv om en tidligere rekursmyndighed ikke fandt påvirkning påvist. Ved overgangen skal der i hvert fald foretages en væsentlighedsvurdering [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs1][f9fb8535-e458-4402-8744-05a8e4450d46#rs1]. Ændret afgrænsning eller udvidet udpegningsgrundlag siden tidligere vurderinger indgår i begrundelsen.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs1",
-    "53227a29-5f0f-4b96-8ab7-f4480a71c798#rs1",
-    "f9fb8535-e458-4402-8744-05a8e4450d46#rs1"
-   ],
-   "stoettende": [
-    "0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs1",
-    "66c43108-3416-4453-859e-e945bc1f2491#rs1",
-    "4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1",
-    "aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-d35cc78a9c383c6ab38e-4",
-   "periode_fra": "2018-09-13",
-   "periode_til": "2022-08-18",
-   "senest_bekraeftet": "2022-08-18",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Bilag IV-arter – yngle- og rasteområder ved miljøgodkendelse",
-   "gaeldende_praksis": "Godkendelse efter § 33 forudsætter, at det kan afvises, at projektet skader den økologiske funktionalitet af bilag IV-arters yngle- og rasteområder, og vurderingen skal fremgå af afgørelsen. Myndigheden skal angive de bilag IV-arter, der kan påvirkes. Arter, der både er på udpegningsgrundlaget og på bilag IV, skal vurderes efter begge regelsæt [3323cdb4-8505-475f-8cd0-31f3ec64bce4#rs4]. Et yngle- eller rasteområde forstås som en samling af lokaliteter med økologisk sammenhæng. Det afgørende er, om funktionaliteten kan opretholdes på mindst samme niveau [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs1]. Nævnet vurderer konkret ud fra arternes levestedskrav. Der lægges vægt på manglende registreringer på arealet, jordbundsforhold og drift samt på, at potentielle rasteområder ikke berøres [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs1]. For en motorsportsbane blev der desuden lagt vægt på placering uden om en sø og begrænset brug [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs4]. Praksis er sparsom og meget konkret.",
-   "udvikling": "Bestemmelsen er flyttet fra habitatbekendtgørelsens § 11 (2014) til § 10 (2020, 2023). Det er et lovteknisk skift uden praksisændring.",
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "3323cdb4-8505-475f-8cd0-31f3ec64bce4#rs4",
-    "4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs1"
-   ],
-   "stoettende": [
-    "888a7b0d-914e-4e3d-b907-61d7d85308e7#rs4"
-   ],
-   "afvigende": [],
-   "id": "pl-d35cc78a9c383c6ab38e-5",
-   "periode_fra": "2014-10-24",
-   "periode_til": "2023-06-28",
-   "senest_bekraeftet": "2023-06-28",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Husdyrbrug efter de før 2007 gældende regler – natur- og vandpåvirkning vurderet i amtets VVM-screening",
-   "gaeldende_praksis": "I sager, der færdigbehandles efter reglerne før husdyrbrugloven, har nævnet ikke anfægtet praksis om, at påvirkningen af habitatområder, § 3-natur, vandområder og grundvand ikke vurderes selvstændigt i miljøgodkendelsen, når amtet (og evt. Naturklagenævnet) har vurderet den i VVM-screeningen eller -redegørelsen [e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs5][3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs2][eb262093-fd94-462d-9ac3-b60cab80eb3a#rs3][3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs2]. Det er afgørende, at screeningens væsentligste forudsætninger (fx foder, fytase, efterafgrøder, gødningstryk, fosforoverskud) samtidig er indeholdt i godkendelsens vilkår. Mangler de, indsætter nævnet supplerende vilkår [467ee650-0a96-40b1-b0be-5bf34193c7e5#rs4][04411eff-ba05-4c04-a958-ff2bb1933b9e#rs4][1f21fdfa-441c-4354-9a71-8b005fbb7fca#rs4][92363e84-68be-4a75-89c0-9950f5f6e53a#rs3][09096171-4ab4-47c4-ae06-a97150dce204#rs5][6267fdb2-4bed-4dd7-905e-4453b722ddad#rs7][af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs5][121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs4][3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs3]. Har amtet ikke foretaget vurderingen, skal kommunen selv foretage den. En godkendelse uden oplysninger om og vurdering af tilgrænsende natur- og Natura 2000-områder, herunder ammoniakpåvirkning, ophæves [f0e030fa-ded3-4d9f-ad04-c572bee3aa51#rs2][6066ff6b-47db-4c7b-a8c2-0b58330833e3#rs1]. Det gælder også ved førstegangsgodkendelse af en eksisterende produktion. Generelle vilkår er utilstrækkelige, hvor udvaskning kan true bevaringsmålsætninger [aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs2].",
-   "udvikling": "Fra 2009 og frem præciseres det tydeligere, at screeningens forudsætninger skal være indarbejdet som vilkår [467ee650-0a96-40b1-b0be-5bf34193c7e5#rs4][92363e84-68be-4a75-89c0-9950f5f6e53a#rs3]. Tidligere blev der blot henvist til screeningen [e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs5]. Det er en præcisering, ikke et brud.",
-   "styrke": "fast_praksis",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis angår alene overgangssager efter reglerne før husdyrbruglovens ikrafttræden 1. januar 2007, og den nyeste afgørelse er fra 2010.",
-   "ledende": [
-    "92363e84-68be-4a75-89c0-9950f5f6e53a#rs3",
-    "121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs4",
-    "f0e030fa-ded3-4d9f-ad04-c572bee3aa51#rs2",
-    "6066ff6b-47db-4c7b-a8c2-0b58330833e3#rs1"
-   ],
-   "stoettende": [
-    "e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs5",
-    "3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs2",
-    "467ee650-0a96-40b1-b0be-5bf34193c7e5#rs4",
-    "04411eff-ba05-4c04-a958-ff2bb1933b9e#rs4",
-    "1f21fdfa-441c-4354-9a71-8b005fbb7fca#rs4",
-    "eb262093-fd94-462d-9ac3-b60cab80eb3a#rs3",
-    "09096171-4ab4-47c4-ae06-a97150dce204#rs5",
-    "6267fdb2-4bed-4dd7-905e-4453b722ddad#rs7",
-    "af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs5",
-    "3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs2",
-    "3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs3",
-    "aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-d35cc78a9c383c6ab38e-6",
-   "periode_fra": "2008-06-09",
-   "periode_til": "2010-10-14",
-   "senest_bekraeftet": "2010-10-14",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Lugtgener fra husdyrbrug – vurdering efter FMK-metoden og landzonebetragtning",
-   "gaeldende_praksis": "Nævnet lægger efter fast praksis FMK-metodens geneafstandsberegninger til grund. De er dog kun vejledende og udgør en del af beslutningsgrundlaget, og der foretages altid en samlet, konkret vurdering [7be69b35-7e94-4336-afd1-c6bb2120601d#rs1][16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs1][2bf7f32d-a356-4adb-b009-66bb6e8a6579#rs1][7db79edc-0e6b-444f-aabb-8e558917952a#rs3]. Landzonen er landbrugets erhvervsområde, og beboere dér må acceptere visse ulemper [2bf7f32d-a356-4adb-b009-66bb6e8a6579#rs1][7db79edc-0e6b-444f-aabb-8e558917952a#rs3][c7592f83-0998-42ef-bcf2-e14911bdb932#rs1][b4164999-8ece-4630-a83e-05c0d5890fb2#rs4]. Godkendelse gives typisk, når ingen boliger ligger inden for geneafstandene, eller når udvidelsen kun øger geneafstanden marginalt [e45805d7-875a-4133-9f29-0c33cbd2e5e6#rs1][724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs2][01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs1][467ee650-0a96-40b1-b0be-5bf34193c7e5#rs2]. Det samme gælder, når omlægningen reducerer emissionen [7db79edc-0e6b-444f-aabb-8e558917952a#rs3]. Ligger der allerede boliger inden for geneafstanden, er det afgørende, at lugtgenerne ikke øges i forhold til den lovlige drift [7e7cf583-7483-4f4f-94aa-29c75ac1bddb#rs2][1358ce78-ce3a-4b34-b423-21781a5a5f63#rs2]. Ellers skal der stilles tilstrækkelige vilkår, fx om lugtreduktion på mindst 30 % ved overskridelse af GK I for et boligområde [d7e6d7f6-c2e6-4f76-a022-1697f45f9eb3#rs3]. Er det ikke muligt, er et afslag berettiget, særlig når nudriften allerede giver væsentlige gener [7be69b35-7e94-4336-afd1-c6bb2120601d#rs1][16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs1]. Krav om tiltag skal være proportionale. Luftrensning blev ikke krævet, hvor billigere tiltag som forhøjede afkast reducerede generne [ea76c864-b46b-4bea-9d52-574fda67d46d#rs1]. I stedet kan der indsættes et vilkår om adgang til at kræve supplerende foranstaltninger [ea76c864-b46b-4bea-9d52-574fda67d46d#rs3]. Lugtvurderingen skal bygge på den ansøgte produktion og antal stipladser, ikke på et vilkår om dyrevægt, der ikke kan håndhæves [d7e6d7f6-c2e6-4f76-a022-1697f45f9eb3#rs2]. Et afslag begrundet i lugt skal være tilstrækkeligt oplyst og begrundet, herunder om stipladser, beregningsgrundlag og overvejede vilkår [9967112a-d6e1-41f8-a0a1-3821af127fab#rs2]. For ikke-godkendelsespligtige brug er påbud efter § 42 underlagt proportionalitet [c7592f83-0998-42ef-bcf2-e14911bdb932#rs1].",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne (2007-2010) angår husdyrbrug godkendt efter miljøbeskyttelsesloven, som siden 2007 reguleres af husdyrbrugloven.",
-   "ledende": [
-    "7be69b35-7e94-4336-afd1-c6bb2120601d#rs1",
-    "16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs1",
-    "7e7cf583-7483-4f4f-94aa-29c75ac1bddb#rs2",
-    "2bf7f32d-a356-4adb-b009-66bb6e8a6579#rs1",
-    "9967112a-d6e1-41f8-a0a1-3821af127fab#rs2"
-   ],
-   "stoettende": [
-    "e45805d7-875a-4133-9f29-0c33cbd2e5e6#rs1",
-    "467ee650-0a96-40b1-b0be-5bf34193c7e5#rs2",
-    "d7e6d7f6-c2e6-4f76-a022-1697f45f9eb3#rs2",
-    "d7e6d7f6-c2e6-4f76-a022-1697f45f9eb3#rs3",
-    "724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs2",
-    "01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs1",
-    "1358ce78-ce3a-4b34-b423-21781a5a5f63#rs2",
-    "7db79edc-0e6b-444f-aabb-8e558917952a#rs3",
-    "ea76c864-b46b-4bea-9d52-574fda67d46d#rs1",
-    "ea76c864-b46b-4bea-9d52-574fda67d46d#rs3",
-    "c7592f83-0998-42ef-bcf2-e14911bdb932#rs1",
-    "b4164999-8ece-4630-a83e-05c0d5890fb2#rs4"
-   ],
-   "afvigende": [],
-   "id": "pl-d35cc78a9c383c6ab38e-7",
-   "periode_fra": "2007-10-04",
-   "periode_til": "2010-07-12",
-   "senest_bekraeftet": "2010-07-12",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Lugtvilkår i husdyrgodkendelser – maksimalt antal dyr på stald, staldhygiejne og ingen emissionsgrænseværdier",
-   "gaeldende_praksis": "Efter fast praksis skal der fastsættes vilkår om maksimalt antal dyr på stald ad gangen (stipladser), fordi antallet indgår som forudsætning for beregningen af geneafstanden. Et vilkår om årlig produktion alene er ikke tilstrækkeligt [e532c81a-74f7-4cb1-8dc7-2185b298958a#rs4][724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs3][121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs3][7db79edc-0e6b-444f-aabb-8e558917952a#rs4][eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs3][1358ce78-ce3a-4b34-b423-21781a5a5f63#rs2]. Godkendelsen bør også suppleres med vilkår om god staldhygiejne (tørre stier/sengebåse, rene dyr, fjernelse af støv og smuds, rene fodringsanlæg), fordi FMK-genekriterierne forudsætter god staldhygiejne. Det gælder også, når naboer ligger uden for geneafstanden [309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs2][eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs3][ea76c864-b46b-4bea-9d52-574fda67d46d#rs2][1214118d-17a8-4754-8d86-4c91b226f576#rs3][467ee650-0a96-40b1-b0be-5bf34193c7e5#rs2]. Nævnet fastsætter efter fast praksis ikke egentlige lugtemissionsgrænseværdier, fordi fastsættelse og kontrol er forbundet med for store usikkerheder og omkostninger [724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs2][121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs3].",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis er fra 2007-2011 og vedrører godkendelser efter miljøbeskyttelsesloven fra før husdyrbruglovens ikrafttræden i 2007.",
-   "ledende": [
-    "121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs3",
-    "eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs3",
-    "ea76c864-b46b-4bea-9d52-574fda67d46d#rs2"
-   ],
-   "stoettende": [
-    "e532c81a-74f7-4cb1-8dc7-2185b298958a#rs4",
-    "724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs3",
-    "724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs2",
-    "7db79edc-0e6b-444f-aabb-8e558917952a#rs4",
-    "1358ce78-ce3a-4b34-b423-21781a5a5f63#rs2",
-    "309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs2",
-    "1214118d-17a8-4754-8d86-4c91b226f576#rs3",
-    "467ee650-0a96-40b1-b0be-5bf34193c7e5#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-d35cc78a9c383c6ab38e-8",
-   "periode_fra": "2007-05-09",
-   "periode_til": "2011-11-08",
-   "senest_bekraeftet": "2011-11-08",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Skærpede vilkår om udbringning af husdyrgødning ud over de generelle regler",
-   "gaeldende_praksis": "Husdyrgødningsbekendtgørelsens generelle regler er udgangspunktet. Vilkår i en miljøgodkendelse, der skærper reglerne om udbringning, kræver en begrundelse i særlige forhold. Det kan være forureningsforhold, der er typiske for større husdyrbrug, eller konkrete forhold i den enkelte sag [b01414ec-7bd6-4abc-b383-3f4cbc3b2381#rs1][e532c81a-74f7-4cb1-8dc7-2185b298958a#rs3][e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs2]. Almindelige skærpelser af hensyn til lugtgener for omboende, fx forbud på søn- og helligdage, udvidede forbudsdage, større afstande eller tidsbegrænsning, er ikke tilladt. Lugt fra udbringning imødegås med vilkår om overholdelse af reglerne og god landmandspraksis [b01414ec-7bd6-4abc-b383-3f4cbc3b2381#rs1][e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs2]. Ved hensyn til grundvand og vandløb lægges vægt på, om området er særligt nitratfølsomt, på screeningens vurdering af grundvandspåvirkningen og på, om vandområderne er højt målsatte [e532c81a-74f7-4cb1-8dc7-2185b298958a#rs3]. Særlige forhold, fx et areal op til en meget kvælstoffølsom habitatnaturtype med overskredet tålegrænse, kan begrunde vilkår om nedfældning, også mod ansøgers økonomiske hensyn [121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs5]. Et efterafgrødevilkår kan fastsættes som et selvstændigt minimumskrav, der også gælder, hvis de generelle regler lempes [e45805d7-875a-4133-9f29-0c33cbd2e5e6#rs2].",
+   "titel": "Godkendelsespligt for husdyrbrug – mindstegrænse, husdyrproduktion og anlægsbegrebet",
+   "gaeldende_praksis": "Godkendelsespligten for et husdyrbrug afgøres ud fra den tilladte produktion i dyreenheder. At der opføres en gyllebeholder med overkapacitet i forhold til bedriftens størrelse, gør ikke i sig selv bedriften godkendelsespligtig; det er kommunen som tilsynsmyndighed, der skal påse, at den tilladte produktion ikke overskrides [9137e57c-3219-451c-a0a4-9e9265d8286a#rs1]. Listepunktet om anlæg til husdyrproduktion forudsætter, at der faktisk foregår husdyrproduktion. En forsøgsgård med dyr er derfor ikke omfattet, uanset antallet af dyreenheder [5bedd553-be95-4a63-9b33-ea1a1c67f87b#rs1]. Udgangspunktet er, at en produktion under mindstegrænsen ikke kræver godkendelse [ba874388-536d-440c-a117-fa605a1295bd#rs1]. Flere husdyranlæg anses kun for ét samlet anlæg, hvis der ud over driftsfællesskab og identitet på ejersiden er så kort afstand mellem bygningsanlæggene, at lugt- og støjforureningen teknisk ikke kan adskilles [ba874388-536d-440c-a117-fa605a1295bd#rs1][b3ef63b6-25db-4d9f-a7ab-ce75a0467237#rs1][3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs1]. Afgørende er afstanden. Ved afstande på over 300 m, 900–1.930 m og ca. 1,5 km har nævnet fundet, at forureningen kunne bedømmes særskilt [ba874388-536d-440c-a117-fa605a1295bd#rs1][b3ef63b6-25db-4d9f-a7ab-ce75a0467237#rs1][3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs1]. Fælles gødningsregnskab, fælles CVR-nummer og tidligere samlet opgørelse af dyreholdet ændrer ikke dette [b3ef63b6-25db-4d9f-a7ab-ce75a0467237#rs1][3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs1]. Det gør heller ikke fælles udbringningsarealer, fordi udbringning er generelt reguleret og ikke er et retligt kriterium for anlægsbegrebet [ba874388-536d-440c-a117-fa605a1295bd#rs2]. Der foreligger ingen sager, hvor anlæg er lagt sammen, så det er uafklaret, hvor kort afstanden skal være.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne (2005-2010) er truffet efter miljøbeskyttelsesloven, før husdyrbrugloven fra 2007 fik fuld virkning for husdyrbrug.",
-   "ledende": [
-    "b01414ec-7bd6-4abc-b383-3f4cbc3b2381#rs1",
-    "e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs2",
-    "121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs5"
-   ],
-   "stoettende": [
-    "e532c81a-74f7-4cb1-8dc7-2185b298958a#rs3",
-    "e45805d7-875a-4133-9f29-0c33cbd2e5e6#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-d35cc78a9c383c6ab38e-9",
-   "periode_fra": "2005-09-20",
-   "periode_til": "2010-04-23",
-   "senest_bekraeftet": "2010-04-23",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Fodervilkår og fosforvilkår i husdyrgodkendelser",
-   "gaeldende_praksis": "Nævnet stiller vilkår om foderoptimering, fordi den reducerer udledningen af fosfor og ammoniak. Vilkårene skal være præcise nok til at danne grundlag for effektiv kontrol [d68917bb-7b66-401d-8ec4-f864c59d62e2#rs3]. Der knyttes kontrolvilkår til fodervilkår, fx effektivitetskontrol, foderplaner eller slagteriafregninger. Fosforbalance dokumenteres ved opgørelse af tilført og fraført fosfor [d68917bb-7b66-401d-8ec4-f864c59d62e2#rs4]. Nævnet har suppleret med vilkår om fytase og fosforindhold i foder [988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs3]. Vilkår baseret på normtal og fosfortal er accepteret [309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs4]. Ved fosfortal over 4 fastsættes vilkår om fosforbalance [7e7cf583-7483-4f4f-94aa-29c75ac1bddb#rs5].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis er fra 2009-2010 og vedrører husdyrgodkendelser efter miljøbeskyttelsesloven før husdyrbruglovens regime.",
-   "ledende": [
-    "d68917bb-7b66-401d-8ec4-f864c59d62e2#rs3",
-    "7e7cf583-7483-4f4f-94aa-29c75ac1bddb#rs5"
-   ],
-   "stoettende": [
-    "d68917bb-7b66-401d-8ec4-f864c59d62e2#rs4",
-    "988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs3",
-    "309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs4"
-   ],
-   "afvigende": [],
-   "id": "pl-d35cc78a9c383c6ab38e-10",
-   "periode_fra": "2009-04-23",
-   "periode_til": "2010-07-12",
-   "senest_bekraeftet": "2010-07-12",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Godkendelsespligt og anlægsbegreb for husdyrbrug",
-   "gaeldende_praksis": "Godkendelsespligten afgøres ud fra den tilladte produktion. Overkapacitet i gylleopbevaring gør ikke i sig selv bruget godkendelsespligtigt [9137e57c-3219-451c-a0a4-9e9265d8286a#rs1]. Listepunktet om husdyrproduktion forudsætter, at der faktisk foregår husdyrproduktion, så en forsøgsgård er ikke omfattet [5bedd553-be95-4a63-9b33-ea1a1c67f87b#rs1]. Flere husdyranlæg anses kun for ét samlet anlæg, hvis der ud over driftsfællesskab og identitet på ejersiden er så kort afstand, at lugt- og støjforurening teknisk ikke kan adskilles [ba874388-536d-440c-a117-fa605a1295bd#rs1][b3ef63b6-25db-4d9f-a7ab-ce75a0467237#rs1][3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs1]. Følgende ændrer ikke dette: fælles gødningsregnskab, fælles CVR-nummer, fælles opgørelse af dyrehold [b3ef63b6-25db-4d9f-a7ab-ce75a0467237#rs1][3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs1] og fælles udbringningsarealer [ba874388-536d-440c-a117-fa605a1295bd#rs2]. Afstande på over 300 m til ca. 1,9 km har ført til selvstændig vurdering.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis (2002-2009) bygger på listebekendtgørelsens regler for husdyrbrug, som er afløst af husdyrbrugloven fra 2007.",
+   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2009, og husdyrbrug reguleres efter husdyrbrugloven, der gælder fra 2007 [38d14b21-0765-4200-933e-ba766744a10f#rs4]. Praksis bygger således på det tidligere retsgrundlag.",
    "ledende": [
     "3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs1",
     "ba874388-536d-440c-a117-fa605a1295bd#rs1"
@@ -439,19 +161,267 @@
     "5bedd553-be95-4a63-9b33-ea1a1c67f87b#rs1"
    ],
    "afvigende": [],
-   "id": "pl-d35cc78a9c383c6ab38e-11",
+   "id": "pl-d35cc78a9c383c6ab38e-1",
    "periode_fra": "2002-07-12",
    "periode_til": "2009-04-23",
    "senest_bekraeftet": "2009-04-23",
+   "lovskift_efter": [
+    "2013-01-07: IE-direktivet gennemføres (lov nr. 446 af 23. maj 2012): ny godkendelses- og revurderingsordning for IE-virksomheder."
+   ]
+  },
+  {
+   "titel": "Lugtgener fra husdyrbrug – FMK-geneafstande, landzone og konkret vurdering",
+   "gaeldende_praksis": "Nævnet lægger beregninger efter FMK-metoden til grund ved vurderingen af væsentlige lugtgener. Beregningerne er dog kun vejledende og udgør en del af beslutningsgrundlaget, som altid suppleres af en konkret samlet vurdering [7be69b35-7e94-4336-afd1-c6bb2120601d#rs1][16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs1][2bf7f32d-a356-4adb-b009-66bb6e8a6579#rs1][7db79edc-0e6b-444f-aabb-8e558917952a#rs3]. Landzonen betragtes som landbrugets erhvervsområde, og beboere dér må tåle visse ulemper [2bf7f32d-a356-4adb-b009-66bb6e8a6579#rs1][7db79edc-0e6b-444f-aabb-8e558917952a#rs3][c7592f83-0998-42ef-bcf2-e14911bdb932#rs1]. Ligger der ingen boliger inden for geneafstandene, eller øges geneafstanden kun marginalt, godkendes udvidelsen typisk [e45805d7-875a-4133-9f29-0c33cbd2e5e6#rs1][467ee650-0a96-40b1-b0be-5bf34193c7e5#rs2][724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs2][01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs1][2bf7f32d-a356-4adb-b009-66bb6e8a6579#rs1]. Det samme gælder, når en omlægning reducerer emissionen, selv hvis en nabo ligger tæt på geneafstanden [7db79edc-0e6b-444f-aabb-8e558917952a#rs3]. Ligger naboer eller byzone allerede ved nudriften inden for geneafstanden, kan afslag opretholdes, når udvidelsen vil forværre generne [7be69b35-7e94-4336-afd1-c6bb2120601d#rs1][16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs1]. Afgørende er da, om lugtgenerne øges i forhold til den eksisterende lovlige drift: øges lugtbidraget ikke væsentligt, er der ikke grundlag for yderligere krav [7e7cf583-7483-4f4f-94aa-29c75ac1bddb#rs2]. Overskrides genekriteriet for et boligområde, skal der stilles vilkår om lugtreduktion på mindst 30 % [d7e6d7f6-c2e6-4f76-a022-1697f45f9eb3#rs3]. Krav om luftrensning skal stå mål med effekten, når billigere tiltag som forhøjede afkast reducerer generne [ea76c864-b46b-4bea-9d52-574fda67d46d#rs1]. Et afslag begrundet i lugt skal vurdere betydningen af antallet af stipladser, redegøre for geneafstandsberegningen og forholde sig konkret til naboindsigelser [9967112a-d6e1-41f8-a0a1-3821af127fab#rs2]. Har et ikke-godkendelsespligtigt brug gennemført lugtreducerende tiltag, kan yderligere påbud efter § 42 være uproportionalt, selv om afstanden er kortere end geneafstanden [c7592f83-0998-42ef-bcf2-e14911bdb932#rs1].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelserne er fra 2007–2010 og angår sager efter miljøbeskyttelsesloven og FMK-vejledningen. Husdyrbrug reguleres siden 2007 af husdyrbrugloven.",
+   "ledende": [
+    "7be69b35-7e94-4336-afd1-c6bb2120601d#rs1",
+    "16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs1",
+    "7e7cf583-7483-4f4f-94aa-29c75ac1bddb#rs2",
+    "2bf7f32d-a356-4adb-b009-66bb6e8a6579#rs1"
+   ],
+   "stoettende": [
+    "e45805d7-875a-4133-9f29-0c33cbd2e5e6#rs1",
+    "9967112a-d6e1-41f8-a0a1-3821af127fab#rs2",
+    "467ee650-0a96-40b1-b0be-5bf34193c7e5#rs2",
+    "d7e6d7f6-c2e6-4f76-a022-1697f45f9eb3#rs3",
+    "724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs2",
+    "01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs1",
+    "1358ce78-ce3a-4b34-b423-21781a5a5f63#rs2",
+    "7db79edc-0e6b-444f-aabb-8e558917952a#rs3",
+    "ea76c864-b46b-4bea-9d52-574fda67d46d#rs1",
+    "c7592f83-0998-42ef-bcf2-e14911bdb932#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-d35cc78a9c383c6ab38e-2",
+   "periode_fra": "2007-10-04",
+   "periode_til": "2010-07-12",
+   "senest_bekraeftet": "2010-07-12",
+   "lovskift_efter": [
+    "2013-01-07: IE-direktivet gennemføres (lov nr. 446 af 23. maj 2012): ny godkendelses- og revurderingsordning for IE-virksomheder."
+   ]
+  },
+  {
+   "titel": "Lugtvilkår i husdyrgodkendelser – stipladser, staldhygiejne og ingen emissionsgrænseværdier",
+   "gaeldende_praksis": "Godkendelsen skal indeholde vilkår om det maksimale antal dyr på stald ad gangen (stipladser), fordi dette tal er forudsætningen for beregningen af geneafstanden. Et vilkår alene om årlig produktion er ikke tilstrækkeligt [e532c81a-74f7-4cb1-8dc7-2185b298958a#rs4][724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs3][121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs3][7db79edc-0e6b-444f-aabb-8e558917952a#rs4][1358ce78-ce3a-4b34-b423-21781a5a5f63#rs2][eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs3]. Vilkårene skal stemme med forudsætningerne for lugtberegningen. Et vilkår om maksimal dyrevægt, som ikke kan kontrolleres og ikke svarer til den ansøgte produktion, kan ikke bære lugtvurderingen [d7e6d7f6-c2e6-4f76-a022-1697f45f9eb3#rs2]. Nævnet supplerer efter fast praksis godkendelser med vilkår om god staldhygiejne, fordi FMK-genekriterierne forudsætter dette. Det gælder også, når naboer ligger uden for geneafstanden [309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs2][eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs3][ea76c864-b46b-4bea-9d52-574fda67d46d#rs2][1214118d-17a8-4754-8d86-4c91b226f576#rs3]. Egentlige lugtemissionsgrænseværdier fastsættes ikke, fordi fastsættelse og kontrol er for usikre eller for dyre [724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs2][121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs3]. Hvor et rensevilkår erstattes af afkastvilkår, kan der indsættes et vilkår om adgang til at kræve supplerende foranstaltninger ved væsentlige gener [ea76c864-b46b-4bea-9d52-574fda67d46d#rs3].",
+   "udvikling": "I 2007 angav nævnet, at vilkåret om produktionsomfang 'bør' angive antal dyr på stald [e532c81a-74f7-4cb1-8dc7-2185b298958a#rs4]. Fra 2010 betegnes kravet om stipladsvilkår og om staldhygiejne som nævnets faste praksis [724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs3][121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs3][eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs3][7db79edc-0e6b-444f-aabb-8e558917952a#rs4][ea76c864-b46b-4bea-9d52-574fda67d46d#rs2]. Der er tale om en konsolidering, ikke en ændring af praksis.",
+   "styrke": "fast_praksis",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den seneste afgørelse er fra 2011, og afgørelserne angår miljøbeskyttelseslovens regulering af husdyrbrug før husdyrbrugloven fik fuld virkning.",
+   "ledende": [
+    "121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs3",
+    "724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs3",
+    "ea76c864-b46b-4bea-9d52-574fda67d46d#rs2",
+    "1214118d-17a8-4754-8d86-4c91b226f576#rs3"
+   ],
+   "stoettende": [
+    "e532c81a-74f7-4cb1-8dc7-2185b298958a#rs4",
+    "309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs2",
+    "d7e6d7f6-c2e6-4f76-a022-1697f45f9eb3#rs2",
+    "724c68e0-ddea-4ec5-ba07-0711c5e4c65c#rs2",
+    "1358ce78-ce3a-4b34-b423-21781a5a5f63#rs2",
+    "eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs3",
+    "7db79edc-0e6b-444f-aabb-8e558917952a#rs4",
+    "ea76c864-b46b-4bea-9d52-574fda67d46d#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-d35cc78a9c383c6ab38e-3",
+   "periode_fra": "2007-05-09",
+   "periode_til": "2011-11-08",
+   "senest_bekraeftet": "2011-11-08",
+   "lovskift_efter": [
+    "2013-01-07: IE-direktivet gennemføres (lov nr. 446 af 23. maj 2012): ny godkendelses- og revurderingsordning for IE-virksomheder."
+   ]
+  },
+  {
+   "titel": "Vilkår, der skærper generelle regler (udbringning af husdyrgødning m.v.)",
+   "gaeldende_praksis": "Husdyrgødningsbekendtgørelsens generelle regler er udgangspunktet. Vilkår i en miljøgodkendelse, der skærper reglerne om udbringning, kræver særlige forhold. Det kan være forureningsforhold, der er typiske for større husdyrbrug, eller konkrete forhold i sagen [b01414ec-7bd6-4abc-b383-3f4cbc3b2381#rs1][e532c81a-74f7-4cb1-8dc7-2185b298958a#rs3][e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs2]. Almindelige begrænsninger af gener for omboende er ikke tilstrækkelige. Det gælder fx forbud på søn- og helligdage, udvidede forbudsdage, større afstand eller tidsbegrænsning, fordi generne er de samme uanset godkendelsespligt [b01414ec-7bd6-4abc-b383-3f4cbc3b2381#rs1][e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs2]. Lugt fra udbringning imødegås med vilkår om overholdelse af reglerne og god landmandspraksis [e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs2]. Hensyn til grundvand og vandløb begrunder ikke skærpelse, når arealerne ikke er særligt nitratfølsomme, screeningen ikke viser væsentlig påvirkning, og vandområderne ikke er højt målsatte [e532c81a-74f7-4cb1-8dc7-2185b298958a#rs3]. Derimod kan hensynet til en meget kvælstoffølsom habitatnaturtype begrunde et vilkår om nedfældning, også mod ansøgers økonomiske interesser [121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs5]. Algebelægninger er en æstetisk gene, som beboere i landzone må tåle. De begrunder ikke vilkår ud over BAT for ammoniak [b4164999-8ece-4630-a83e-05c0d5890fb2#rs4]. Er generelle regler om bekæmpelsesmidler dækkende, er særvilkår som udgangspunkt unødvendige, men et vilkår om håndtering af marksprøjte er stadfæstet ud fra vejledningen [e45805d7-875a-4133-9f29-0c33cbd2e5e6#rs5]. Et efterafgrødevilkår, der skal sikre en bestemt kvælstofudvaskning, kan formuleres som et selvstændigt minimumskrav, der også gælder, hvis de generelle regler lempes [e45805d7-875a-4133-9f29-0c33cbd2e5e6#rs2].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2010, og retsgrundlaget for husdyrbrug er siden 2007 husdyrbrugloven.",
+   "ledende": [
+    "b01414ec-7bd6-4abc-b383-3f4cbc3b2381#rs1",
+    "e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs2",
+    "e532c81a-74f7-4cb1-8dc7-2185b298958a#rs3"
+   ],
+   "stoettende": [
+    "b4164999-8ece-4630-a83e-05c0d5890fb2#rs4",
+    "121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs5",
+    "e45805d7-875a-4133-9f29-0c33cbd2e5e6#rs5",
+    "e45805d7-875a-4133-9f29-0c33cbd2e5e6#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-d35cc78a9c383c6ab38e-4",
+   "periode_fra": "2005-09-20",
+   "periode_til": "2010-04-23",
+   "senest_bekraeftet": "2010-04-23",
+   "lovskift_efter": [
+    "2013-01-07: IE-direktivet gennemføres (lov nr. 446 af 23. maj 2012): ny godkendelses- og revurderingsordning for IE-virksomheder."
+   ]
+  },
+  {
+   "titel": "Natur-, vand- og habitatvurdering i husdyrgodkendelser efter reglerne før 2007 – forholdet til amtets VVM-screening",
+   "gaeldende_praksis": "I sager, der færdigbehandles efter de regler, der gjaldt før 1. januar 2007, foretages der ikke en selvstændig vurdering af påvirkningen af habitatområder, § 3-natur, vandområder og grundvand i miljøgodkendelsen, når amtet (og eventuelt Naturklagenævnet) allerede har vurderet påvirkningen i VVM-screeningen eller VVM-redegørelsen [e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs5][3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs2][467ee650-0a96-40b1-b0be-5bf34193c7e5#rs4][eb262093-fd94-462d-9ac3-b60cab80eb3a#rs3][3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs2]. Det er en betingelse, at screeningens væsentligste forudsætninger er indarbejdet som vilkår i godkendelsen [467ee650-0a96-40b1-b0be-5bf34193c7e5#rs4][1f21fdfa-441c-4354-9a71-8b005fbb7fca#rs4][92363e84-68be-4a75-89c0-9950f5f6e53a#rs3][af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs5]. Mangler de, indsætter nævnet supplerende vilkår, fx om fytase, proteinoptimeret foder, efterafgrøder, sædskifte og fosforoverskud [04411eff-ba05-4c04-a958-ff2bb1933b9e#rs4][09096171-4ab4-47c4-ae06-a97150dce204#rs5][6267fdb2-4bed-4dd7-905e-4453b722ddad#rs7][121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs4][3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs3][988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs3]. Har amtet ikke foretaget vurderingen, skal kommunen selv gøre det i godkendelsen [f0e030fa-ded3-4d9f-ad04-c572bee3aa51#rs2]. En godkendelse uden oplysninger om og vurdering af påvirkningen af tilgrænsende natur- og Natura 2000-områder, herunder ammoniak og næringsstoffer, lider af væsentlige mangler. Det gælder også ved førstegangsgodkendelse af en eksisterende produktion [aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs2][6066ff6b-47db-4c7b-a8c2-0b58330833e3#rs1][f0e030fa-ded3-4d9f-ad04-c572bee3aa51#rs2]. Generelt formulerede vilkår er ikke tilstrækkelige, hvor udvaskning kan true bevaringsmålsætningerne [aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs2].",
+   "udvikling": "I 2008 opretholdt nævnet blot praksis om ikke at foretage selvstændige vurderinger i overgangssager [e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs5]. Fra 2009 knyttede nævnet afgørende vægt til, at screeningens forudsætninger fremgår af vilkårene [467ee650-0a96-40b1-b0be-5bf34193c7e5#rs4][1f21fdfa-441c-4354-9a71-8b005fbb7fca#rs4][92363e84-68be-4a75-89c0-9950f5f6e53a#rs3]. I 2010 blev dette betegnet som fast praksis [6267fdb2-4bed-4dd7-905e-4453b722ddad#rs7]. Samtidig præciserede nævnet, at kommunen selv skal vurdere, hvor amtet ikke har gjort det [f0e030fa-ded3-4d9f-ad04-c572bee3aa51#rs2]. Udviklingen er en præcisering af samme linje.",
+   "styrke": "fast_praksis",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Praksis er knyttet til overgangssager efter reglerne før 2007 og er senest anvendt i 2010.",
+   "ledende": [
+    "467ee650-0a96-40b1-b0be-5bf34193c7e5#rs4",
+    "92363e84-68be-4a75-89c0-9950f5f6e53a#rs3",
+    "f0e030fa-ded3-4d9f-ad04-c572bee3aa51#rs2",
+    "121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs4"
+   ],
+   "stoettende": [
+    "e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs5",
+    "3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs2",
+    "988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs3",
+    "04411eff-ba05-4c04-a958-ff2bb1933b9e#rs4",
+    "aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs2",
+    "1f21fdfa-441c-4354-9a71-8b005fbb7fca#rs4",
+    "6066ff6b-47db-4c7b-a8c2-0b58330833e3#rs1",
+    "eb262093-fd94-462d-9ac3-b60cab80eb3a#rs3",
+    "09096171-4ab4-47c4-ae06-a97150dce204#rs5",
+    "6267fdb2-4bed-4dd7-905e-4453b722ddad#rs7",
+    "af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs5",
+    "3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs2",
+    "3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-d35cc78a9c383c6ab38e-5",
+   "periode_fra": "2008-06-09",
+   "periode_til": "2010-10-14",
+   "senest_bekraeftet": "2010-10-14",
+   "lovskift_efter": [
+    "2013-01-07: IE-direktivet gennemføres (lov nr. 446 af 23. maj 2012): ny godkendelses- og revurderingsordning for IE-virksomheder."
+   ]
+  },
+  {
+   "titel": "Habitatvurdering forud for miljøgodkendelse – væsentlighedsvurdering, konsekvensvurdering og begrundelseskrav",
+   "gaeldende_praksis": "Før der meddeles godkendelse efter § 33, skal myndigheden vurdere, om projektet alene eller sammen med andre planer og projekter kan påvirke et Natura 2000-område væsentligt. Det gælder også, når projektet ligger uden for området, fx nedstrøms eller i nærheden [bc0e01da-34a5-4a1b-9191-25020da13350#rs2][b65213cd-4c82-4d79-8dd8-0211f95cf722#rs1][96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2][8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2]. En væsentlig påvirkning skal kunne udelukkes på grundlag af objektive kriterier, og risikoens størrelse er uden betydning [96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2][f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2][1c8776fd-db4d-4599-8592-4c1008e39de4#rs3]. Kan påvirkning ikke udelukkes, skal der foretages en konsekvensvurdering. Godkendelse forudsætter da, at det uden rimelig videnskabelig tvivl kan fastslås, at områdets integritet ikke skades. Videnskabelig tvivl skal efter forsigtighedsprincippet komme området til gode [6ec5a340-0ca9-426e-b513-9b6e19c6cf01#rs1][a4fd6854-e574-481c-b68f-e39e9760001a#rs1][dbfcb873-c3c0-4438-81e2-614462d1f408#rs1][3323cdb4-8505-475f-8cd0-31f3ec64bce4#rs3][4fab157d-d835-4f97-af06-eb325e328da2#rs1]. Vurderingen skal være konkret og begrundet og fremgå af afgørelsen [683cdd9f-68ef-48fa-b15e-b95e5eaed4b5#rs3][3323cdb4-8505-475f-8cd0-31f3ec64bce4#rs3][70054678-2d3b-4407-b697-784e00698726#rs3][8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2]. Følgende er ikke tilstrækkeligt: • en henvisning til afstand alene [3c9aed1d-4c99-482a-af14-852b7e331042#rs1][8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2]; • en konklusion uden redegørelse for udpegningsgrundlag, artsforekomst, følsomhed, bevaringsmålsætning og kumulation [987b2759-19b4-4600-8f08-294d543a603a#rs2]; • en VVM-screening i stedet for habitatvurderingen [b4b271bf-cb18-41de-afc1-c99bf1550525#rs2]. Modelberegninger baseret på gennemsnitsværdier skal vurderes miljøfagligt med usikkerhedsvurdering, fordi kortvarige og lokale påvirkninger også kan skade [89849a18-592e-41b2-96aa-27cd3e15db24#rs1]. Vurderingen skal bygge på tidssvarende oplysninger [70054678-2d3b-4407-b697-784e00698726#rs3] og omfatte relevante påvirkningsveje, fx luftbåren kvælstofdeposition i forhold til tålegrænser og baggrundsbelastning [4fab157d-d835-4f97-af06-eb325e328da2#rs1]. Mangler en konkret vurdering, er det en væsentlig mangel, der fører til ophævelse [b4b271bf-cb18-41de-afc1-c99bf1550525#rs2][f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2][683cdd9f-68ef-48fa-b15e-b95e5eaed4b5#rs3][1c8776fd-db4d-4599-8592-4c1008e39de4#rs3][8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2]. Én afgørelse fra 2017 opretholdt en vurdering, der først blev fremsendt under klagesagen, under henvisning til en afstand på 9–13 km [50a28940-b727-4946-b625-ffaca4dbfb30#rs2]. Det kan formentlig forklares ved den store afstand, men står i spænding til kravet om, at vurderingen skal fremgå af afgørelsen.",
+   "udvikling": "Linjen er konsistent fra 2006 [bc0e01da-34a5-4a1b-9191-25020da13350#rs2] til 2023 [4fab157d-d835-4f97-af06-eb325e328da2#rs1]. Habitatbekendtgørelsen er udskiftet flere gange: fra bekendtgørelse nr. 477/2003 til nr. 408/2007 og senere til versioner, hvor bestemmelsen om vurderingspligt står i § 6 i stedet for § 7. Paragrafskiftene udgør ikke en praksisændring. Fra 2014 og især i 2021 understreges, at vurderingen skal fremgå af selve afgørelsen og indeholde en redegørelse [3323cdb4-8505-475f-8cd0-31f3ec64bce4#rs3][70054678-2d3b-4407-b697-784e00698726#rs3][987b2759-19b4-4600-8f08-294d543a603a#rs2][8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2].",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "96c4b134-5ec9-4a26-b03d-c3da3b3780d0#rs2",
+    "6ec5a340-0ca9-426e-b513-9b6e19c6cf01#rs1",
+    "8125cb0b-bab6-4a1a-bb85-316e2a6418fa#rs2",
+    "4fab157d-d835-4f97-af06-eb325e328da2#rs1"
+   ],
+   "stoettende": [
+    "bc0e01da-34a5-4a1b-9191-25020da13350#rs2",
+    "b4b271bf-cb18-41de-afc1-c99bf1550525#rs2",
+    "b65213cd-4c82-4d79-8dd8-0211f95cf722#rs1",
+    "f138099c-2cf9-4161-bcff-7740bf0ab2f7#rs2",
+    "a4fd6854-e574-481c-b68f-e39e9760001a#rs1",
+    "dbfcb873-c3c0-4438-81e2-614462d1f408#rs1",
+    "3c9aed1d-4c99-482a-af14-852b7e331042#rs1",
+    "683cdd9f-68ef-48fa-b15e-b95e5eaed4b5#rs3",
+    "1c8776fd-db4d-4599-8592-4c1008e39de4#rs3",
+    "3323cdb4-8505-475f-8cd0-31f3ec64bce4#rs3",
+    "89849a18-592e-41b2-96aa-27cd3e15db24#rs1",
+    "70054678-2d3b-4407-b697-784e00698726#rs3",
+    "987b2759-19b4-4600-8f08-294d543a603a#rs2"
+   ],
+   "afvigende": [
+    "50a28940-b727-4946-b625-ffaca4dbfb30#rs2"
+   ],
+   "id": "pl-d35cc78a9c383c6ab38e-6",
+   "periode_fra": "2006-04-06",
+   "periode_til": "2023-09-27",
+   "senest_bekraeftet": "2023-09-27",
    "lovskift_efter": []
   },
   {
-   "titel": "Dambrug – fornyet vurdering af medicin, hjælpestoffer og fjernrecipient ved øget foderforbrug",
-   "gaeldende_praksis": "Dambrugs anvendelse af medicin og hjælpestoffer er omfattet af godkendelseskravet. En godkendelse af øget foderforbrug bør indebære en fornyet vurdering af vilkårene herfor, herunder af overholdelse af ferske og marine miljøkvalitetskrav og af det mulige behandlingsomfang ved den udvidede produktion [b4b271bf-cb18-41de-afc1-c99bf1550525#rs5][c4624a9c-3fc8-4dd1-930c-749a65b2d24a#rs5]. Det skal også godtgøres, at hensynet til fjernrecipienten er tilgodeset. En godkendelse uden vurdering af betydningen for en fjernrecipient med uopfyldt målsætning hviler på et mangelfuldt grundlag [b4b271bf-cb18-41de-afc1-c99bf1550525#rs3].",
+   "titel": "Habitatvurderingens genstand – det samlede projekt, referencegrundlag og kumulation",
+   "gaeldende_praksis": "Habitatvurderingen ved en miljøgodkendelse skal omfatte det samlede projekt, der godkendes, herunder den samlede udledning af næringsstoffer i ansøgt drift. Den kan ikke begrænses til ændringerne eller til en eventuel øget påvirkning [3c9aed1d-4c99-482a-af14-852b7e331042#rs2][b5e1fea6-2543-4524-a77f-e12fc74e7335#rs3][0f6e0b25-49ed-42e5-8fa2-b19737c3e5d9#rs3][953004fa-61aa-4d28-84de-677f7eb381e1#rs3][1ea9cc06-7c6c-43a2-a7fe-45a94e62e90d#rs2][00718abb-f773-461d-8f15-539c6a370bd1#rs4][c0aca3fa-1723-43f3-bb87-62c79073f294#rs2][3ddbe276-3ea2-4b81-867b-bc8f965e8b5c#rs2]. Det gælder også ved godkendelse af bestående dambrug efter § 39, jf. § 33. En vurdering af, om tilstanden forringes, eller om forstyrrelserne øges, svarer til den ophævede 2003-regel og opfylder ikke kravet [b5e1fea6-2543-4524-a77f-e12fc74e7335#rs3][00718abb-f773-461d-8f15-539c6a370bd1#rs3]. Ved udvidelser er referencen virksomhedens gældende retsgrundlag (den hidtidige godkendelse), ikke en tidligere eller hypotetisk driftsform som traditionelt dambrug [1cb700c3-665b-475d-ae5e-219689ed3457#rs1][f52993be-ce24-432f-aea2-94e627400cd0#rs2]. Projektet skal først vurderes i sig selv. En samtidig nedlæggelse af et andet anlæg (foderflytning) fritager ikke herfor, men kan indgå i kumulationsvurderingen [2d15fdee-2e12-4f72-b7ad-d0c6e2b648ff#rs1][cccf8c83-d806-49c5-b9ce-9f3bc500b2b1#rs1][e4e92066-2637-4ea9-b6d0-e2740497e70d#rs1]. Kun aktuelle reduktioner kan medregnes. Reduktioner fra anlæg, der har været ude af drift i flere år og kræver ny godkendelse, kan ikke medregnes [1c8776fd-db4d-4599-8592-4c1008e39de4#rs4]. Vurderingen skal også omfatte kumulation med andre planer og projekter [2d15fdee-2e12-4f72-b7ad-d0c6e2b648ff#rs1][1ea9cc06-7c6c-43a2-a7fe-45a94e62e90d#rs2][c0aca3fa-1723-43f3-bb87-62c79073f294#rs2].",
+   "udvikling": "Habitatbekendtgørelsen fra 2007 afløste 2003-reglen om 'forringelse og forstyrrelse'. I 2014 fastslog nævnet gentagne gange, at kommuner, der fortsat anvendte den gamle formulering, ikke opfyldte det nye krav [0f6e0b25-49ed-42e5-8fa2-b19737c3e5d9#rs3][953004fa-61aa-4d28-84de-677f7eb381e1#rs3][00718abb-f773-461d-8f15-539c6a370bd1#rs3]. Det er en følge af lovskiftet, ikke en ændring af nævnets praksis.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Dambrugssagerne er fra 2012–2014, men kravet om vurdering af den samlede virksomhed i kumulation er bekræftet i havbrugssager i 2018–2022 og i 2023 [0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs1][f9fb8535-e458-4402-8744-05a8e4450d46#rs1][4fab157d-d835-4f97-af06-eb325e328da2#rs1].",
+   "ledende": [
+    "cccf8c83-d806-49c5-b9ce-9f3bc500b2b1#rs1",
+    "e4e92066-2637-4ea9-b6d0-e2740497e70d#rs1",
+    "00718abb-f773-461d-8f15-539c6a370bd1#rs4",
+    "1cb700c3-665b-475d-ae5e-219689ed3457#rs1"
+   ],
+   "stoettende": [
+    "f52993be-ce24-432f-aea2-94e627400cd0#rs2",
+    "2d15fdee-2e12-4f72-b7ad-d0c6e2b648ff#rs1",
+    "3c9aed1d-4c99-482a-af14-852b7e331042#rs2",
+    "1c8776fd-db4d-4599-8592-4c1008e39de4#rs4",
+    "b5e1fea6-2543-4524-a77f-e12fc74e7335#rs3",
+    "0f6e0b25-49ed-42e5-8fa2-b19737c3e5d9#rs3",
+    "953004fa-61aa-4d28-84de-677f7eb381e1#rs3",
+    "1ea9cc06-7c6c-43a2-a7fe-45a94e62e90d#rs2",
+    "00718abb-f773-461d-8f15-539c6a370bd1#rs3",
+    "c0aca3fa-1723-43f3-bb87-62c79073f294#rs2",
+    "3ddbe276-3ea2-4b81-867b-bc8f965e8b5c#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-d35cc78a9c383c6ab38e-7",
+   "periode_fra": "2012-08-09",
+   "periode_til": "2014-09-30",
+   "senest_bekraeftet": "2014-09-30",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Habitatvurdering af bestående havbrug og akvakulturanlæg ved overgang til miljøgodkendelse",
+   "gaeldende_praksis": "Kravet om habitatvurdering gælder også ved miljøgodkendelse af en bestående havbrugs- eller akvakulturvirksomhed, medmindre der tidligere er foretaget en habitatvurdering af den samlede virksomhed i kumulation med alle øvrige relevante planer og projekter [0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs1][0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs1][66c43108-3416-4453-859e-e945bc1f2491#rs1][4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1][aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1][f9fb8535-e458-4402-8744-05a8e4450d46#rs1]. Tidligere afgørelser, der kun vurderede en øget udledning, opfylder ikke kravet [0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs1]. Det gør en VVM-redegørelse om et andet havbrug heller ikke [f9fb8535-e458-4402-8744-05a8e4450d46#rs1]. Fortsat drift med udledning af næringsstoffer, der er egnet til at påvirke udpegningsgrundlaget, er et projekt i habitatdirektivets forstand. Eksisterende havbrug har ikke retskrav på miljøgodkendelse i kraft af en tidligere havbrugstilladelse og skal mindst væsentlighedsvurderes. Det gælder, selv om en tidligere rekursmyndighed ikke har fundet påvirkning påvist [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs1][f9fb8535-e458-4402-8744-05a8e4450d46#rs1]. Kumulationsvurderingen skal omfatte alle relevante projekter, også ældre projekter og projekter uden for området [0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs1][4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1][aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1]. Afgørende fakta er ændrede afgrænsninger og udvidede udpegningsgrundlag med næringsstoffølsomme naturtyper samt fraværet af en tidligere samlet vurdering [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs1][f9fb8535-e458-4402-8744-05a8e4450d46#rs1].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "53227a29-5f0f-4b96-8ab7-f4480a71c798#rs1",
+    "f9fb8535-e458-4402-8744-05a8e4450d46#rs1",
+    "0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs1"
+   ],
+   "stoettende": [
+    "0d7003be-5d7a-4148-9a2b-1b3eada80eb1#rs1",
+    "66c43108-3416-4453-859e-e945bc1f2491#rs1",
+    "4fd56739-bbee-4e6b-8b74-615e05435cb7#rs1",
+    "aa4b0b7d-88d4-4964-90ea-bc9abe8be493#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-d35cc78a9c383c6ab38e-8",
+   "periode_fra": "2018-09-13",
+   "periode_til": "2022-08-18",
+   "senest_bekraeftet": "2022-08-18",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Bilag IV-arter – yngle- og rasteområder ved miljøgodkendelse",
+   "gaeldende_praksis": "Godkendelse efter § 33 forudsætter, at det kan afvises, at projektet skader den økologiske funktionalitet af bilag IV-arters yngle- og rasteområder. Vurderingen skal fremgå af afgørelsen, og myndigheden skal angive de bilag IV-arter, der kan påvirkes. Arter, der både er på udpegningsgrundlaget og på bilag IV, vurderes efter begge regelsæt [3323cdb4-8505-475f-8cd0-31f3ec64bce4#rs4]. Et yngle- eller rasteområde forstås som en samling af lokaliteter med økologisk sammenhæng. Det afgørende er, om funktionaliteten kan opretholdes på mindst samme niveau som hidtil [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs1]. Nævnet vurderer konkret ud fra arternes levestedskrav og lægger vægt på: • fravær af registreringer på selve arealet, jordbundens beskaffenhed og årlig omlægning [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs1]; • at potentielle rasteområder ikke berøres [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs1]; • projektets udformning og begrænsede brug, fx at en bane føres uden om en sø [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs4]. Praksis er sparsom og meget faktaafhængig.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "3323cdb4-8505-475f-8cd0-31f3ec64bce4#rs4",
+    "4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs1"
+   ],
+   "stoettende": [
+    "888a7b0d-914e-4e3d-b907-61d7d85308e7#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-d35cc78a9c383c6ab38e-9",
+   "periode_fra": "2014-10-24",
+   "periode_til": "2023-06-28",
+   "senest_bekraeftet": "2023-06-28",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Dambrug – øget foderforbrug, medicin og hjælpestoffer samt fjernrecipient",
+   "gaeldende_praksis": "Dambrugs anvendelse af medicin og hjælpestoffer er omfattet af kravet om miljøgodkendelse. Behandlingen af en ansøgning om øget foderforbrug bør omfatte en fornyet vurdering af vilkårene herfor. Det omfatter overholdelse af ferske og marine miljøkvalitetskrav og det mulige behandlingsomfang ved den udvidede produktion [b4b271bf-cb18-41de-afc1-c99bf1550525#rs5][c4624a9c-3fc8-4dd1-930c-749a65b2d24a#rs5]. Det skal også godtgøres, at hensynet til fjernrecipienten er tilgodeset. En godkendelse uden vurdering af kvælstof, fosfor, medicin og hjælpestoffer i forhold til en fjernrecipient med uopfyldt målsætning hviler på et mangelfuldt grundlag [b4b271bf-cb18-41de-afc1-c99bf1550525#rs3]. I sagerne var produktionen øget væsentligt, fx fra 186 til 312 tons foder årligt [c4624a9c-3fc8-4dd1-930c-749a65b2d24a#rs5].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på to afgørelser fra 2010-2011 og er ikke bekræftet senere.",
+   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2010–2011 og er ikke senere bekræftet i det foreliggende materiale.",
    "ledende": [
     "c4624a9c-3fc8-4dd1-930c-749a65b2d24a#rs5",
     "b4b271bf-cb18-41de-afc1-c99bf1550525#rs5"
@@ -460,69 +430,96 @@
     "b4b271bf-cb18-41de-afc1-c99bf1550525#rs3"
    ],
    "afvigende": [],
-   "id": "pl-d35cc78a9c383c6ab38e-12",
+   "id": "pl-d35cc78a9c383c6ab38e-10",
    "periode_fra": "2010-10-18",
    "periode_til": "2011-04-07",
    "senest_bekraeftet": "2011-04-07",
-   "lovskift_efter": []
+   "lovskift_efter": [
+    "2013-01-07: IE-direktivet gennemføres (lov nr. 446 af 23. maj 2012): ny godkendelses- og revurderingsordning for IE-virksomheder."
+   ]
   },
   {
-   "titel": "Bedste tilgængelige teknik (BAT) ved miljøgodkendelse",
-   "gaeldende_praksis": "Godkendelse forudsætter, at virksomheden har truffet de nødvendige foranstaltninger efter BAT og kan drives uden forurening, der er uforenelig med omgivelsernes sårbarhed [714ee881-47e5-4131-aaba-efbe4e31c94f#rs6]. Kravet gælder også, når en eksisterende produktion godkendes for første gang på grund af ændrede regler. Myndigheden skal orientere sig i BREF-dokumentet og redegøre for, i hvilket omfang virksomheden anvender teknikkerne. Mangler den redegørelse, ophæves godkendelsen [1be35053-fbca-4010-a228-e66761187c1c#rs1]. Vurderingen er samlet og konkret og ser på produktionsforhold og driftsanlæg [eb262093-fd94-462d-9ac3-b60cab80eb3a#rs1]. BAT efter BREF og vejledninger kan begrunde kontrolvilkår, fx årlig kontrol af tankgårdsbelægning [547512ea-d7e4-48ef-ac18-46f344ceece3#rs2]. Ellers prøver nævnet kommunens konkrete vurdering med en vis tilbageholdenhed [714ee881-47e5-4131-aaba-efbe4e31c94f#rs6].",
+   "titel": "Bedste tilgængelige teknik (BAT) som godkendelsesbetingelse",
+   "gaeldende_praksis": "Godkendelse forudsætter, at virksomheden har truffet de nødvendige foranstaltninger efter bedste tilgængelige teknik og kan drives uden forurening, der er uforenelig med omgivelsernes sårbarhed [714ee881-47e5-4131-aaba-efbe4e31c94f#rs6]. Kravet gælder også, når en eksisterende produktion skal godkendes første gang på grund af ændrede regler. Myndigheden skal orientere sig i BAT-oplysningerne, herunder BREF-dokumentet, og redegøre for, i hvilket omfang virksomheden anvender disse teknikker. En generel anbefaling om miljøstyring er ikke tilstrækkelig [1be35053-fbca-4010-a228-e66761187c1c#rs1]. Nævnet vurderer samlet produktionsforhold og driftsanlæg [eb262093-fd94-462d-9ac3-b60cab80eb3a#rs1]. Nævnet tilsidesætter ikke kommunens konkrete vurdering, når den er foretaget [714ee881-47e5-4131-aaba-efbe4e31c94f#rs6]. Vilkår om årlig kontrol af tankgård og befæstelse er stadfæstet, fordi foranstaltningerne er BAT efter BREF, og kontrol er en forudsætning for deres funktion [547512ea-d7e4-48ef-ac18-46f344ceece3#rs2].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
    "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2013.",
    "ledende": [
-    "1be35053-fbca-4010-a228-e66761187c1c#rs1",
-    "547512ea-d7e4-48ef-ac18-46f344ceece3#rs2"
+    "1be35053-fbca-4010-a228-e66761187c1c#rs1"
    ],
    "stoettende": [
     "eb262093-fd94-462d-9ac3-b60cab80eb3a#rs1",
-    "714ee881-47e5-4131-aaba-efbe4e31c94f#rs6"
+    "714ee881-47e5-4131-aaba-efbe4e31c94f#rs6",
+    "547512ea-d7e4-48ef-ac18-46f344ceece3#rs2"
    ],
    "afvigende": [],
-   "id": "pl-d35cc78a9c383c6ab38e-13",
+   "id": "pl-d35cc78a9c383c6ab38e-11",
    "periode_fra": "2009-10-29",
    "periode_til": "2013-09-27",
    "senest_bekraeftet": "2013-09-27",
    "lovskift_efter": []
   },
   {
-   "titel": "Bestående (i)-mærket husdyrbrug – flytning af forurenende anlæg inden for 50 m af nabobeboelse",
-   "gaeldende_praksis": "Godkendelsespligten for bestående virksomheder har til formål at underlægge dem samme krav som nye. Med henvisning til forbuddet mod forurenende anlæg inden for 50 m af nabobeboelse skulle plansilo og kalvehytter flyttes, da det kunne ske uden uforholdsmæssige omkostninger [87483227-d5f6-443e-b955-a46ce75444d8#rs2]. Ved genoptagelse ændrede dokumenterede flytningsomkostninger på ca. 650.000 kr. ikke afvejningen mellem driftshensyn og beskyttelse af naboer [923cf577-52f3-417a-87fd-06c4a243fa5a#rs2]. Praksis hviler på én konkret sag.",
+   "titel": "Bestående husdyrbrug – flytning af anlæg tæt på nabobeboelse",
+   "gaeldende_praksis": "Godkendelsespligten for bestående (i)-mærkede husdyrbrug har til formål at underlægge dem samme krav som nye virksomheder. Med henvisning til forbuddet mod forurenende anlæg inden for 50 m af nabobeboelse kan det kræves, at plansilo og kalvehytter flyttes, når det kan ske uden uforholdsmæssige omkostninger [87483227-d5f6-443e-b955-a46ce75444d8#rs2]. Afvejningen sker mellem hensynet til driften og naboens beskyttelse. Dokumenterede flytningsomkostninger på ca. 650.000 kr. ændrede ikke afvejningen, mens selve stalden måtte blive liggende med driftsvilkår [923cf577-52f3-417a-87fd-06c4a243fa5a#rs2]. Praksis stammer fra én sag, der blev genoptaget.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2009 og vedrører regler for husdyrbrug, der siden er afløst af husdyrbrugloven.",
+   "aktualitet_begrundelse": "Praksis stammer fra én sag fra 2009 og bygger på reglerne før husdyrbrugloven.",
    "ledende": [
-    "87483227-d5f6-443e-b955-a46ce75444d8#rs2"
-   ],
-   "stoettende": [
+    "87483227-d5f6-443e-b955-a46ce75444d8#rs2",
     "923cf577-52f3-417a-87fd-06c4a243fa5a#rs2"
    ],
+   "stoettende": [],
    "afvigende": [],
-   "id": "pl-d35cc78a9c383c6ab38e-14",
+   "id": "pl-d35cc78a9c383c6ab38e-12",
    "periode_fra": "2009-05-30",
    "periode_til": "2009-10-01",
    "senest_bekraeftet": "2009-10-01",
-   "lovskift_efter": []
+   "lovskift_efter": [
+    "2013-01-07: IE-direktivet gennemføres (lov nr. 446 af 23. maj 2012): ny godkendelses- og revurderingsordning for IE-virksomheder."
+   ]
   },
   {
-   "titel": "Biogasanlæg som biaktivitet på husdyrbrug",
-   "gaeldende_praksis": "Husdyrbrugloven omfatter kun selve husdyrbruget, dvs. dyrehold, stalde og gødnings- og ensilageopbevaring. Et godkendelsespligtigt biogasanlæg som biaktivitet skal derfor godkendes efter miljøbeskyttelsesloven, men i sammenhæng med alle forurenende aktiviteter på husdyrbruget [38d14b21-0765-4200-933e-ba766744a10f#rs4]. Er lugtemissionen af samme karakter, vurderes biogasanlæggets lugt sammen med husdyrbrugets [0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs1].",
+   "titel": "Næringsstofvilkår – foder, normtal og fosforbalance",
+   "gaeldende_praksis": "Nævnet accepterer vilkår baseret på normtal og fosfortal, fordi de indgår i grundlaget for den generelle regulering, og forudsætningen om korrekt fodring svarer til BAT [309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs4]. Foderoptimering reducerer udledningen af fosfor og ammoniak, og der kan derfor stilles fodervilkår, fx om fytase og fosforindhold [988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs3][d68917bb-7b66-401d-8ec4-f864c59d62e2#rs3]. Vilkårene skal være præcise nok til effektiv kontrol [d68917bb-7b66-401d-8ec4-f864c59d62e2#rs3]. Der knyttes kontrolvilkår til dem, fx foderplaner eller slagteriafregninger. Fosforbalance dokumenteres ved opgørelse af tilførte og fraførte mængder [d68917bb-7b66-401d-8ec4-f864c59d62e2#rs4]. Efter praksis fastsættes vilkår om fosforbalance, hvis fosfortallet på udbringningsarealerne er større end 4 [7e7cf583-7483-4f4f-94aa-29c75ac1bddb#rs5].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på to afgørelser fra 2009 og 2015 og er ikke bekræftet senere.",
+   "aktualitet_begrundelse": "Afgørelserne er fra 2009–2010 og angår husdyrbrug efter miljøbeskyttelsesloven før husdyrbrugloven.",
    "ledende": [
-    "38d14b21-0765-4200-933e-ba766744a10f#rs4"
+    "309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs4",
+    "7e7cf583-7483-4f4f-94aa-29c75ac1bddb#rs5",
+    "d68917bb-7b66-401d-8ec4-f864c59d62e2#rs3"
    ],
    "stoettende": [
-    "0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs1"
+    "988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs3",
+    "d68917bb-7b66-401d-8ec4-f864c59d62e2#rs4"
    ],
    "afvigende": [],
-   "id": "pl-d35cc78a9c383c6ab38e-15",
+   "id": "pl-d35cc78a9c383c6ab38e-13",
+   "periode_fra": "2009-04-23",
+   "periode_til": "2010-07-12",
+   "senest_bekraeftet": "2010-07-12",
+   "lovskift_efter": [
+    "2013-01-07: IE-direktivet gennemføres (lov nr. 446 af 23. maj 2012): ny godkendelses- og revurderingsordning for IE-virksomheder."
+   ]
+  },
+  {
+   "titel": "Biogasanlæg som biaktivitet på husdyrbrug",
+   "gaeldende_praksis": "Husdyrbrugloven omfatter kun dyreholdet med stalde og gødnings- og ensilageopbevaring. Et godkendelsespligtigt biogasanlæg skal godkendes efter miljøbeskyttelsesloven, men i sammenhæng med alle forurenende aktiviteter på husdyrbruget [38d14b21-0765-4200-933e-ba766744a10f#rs4]. Er lugtemissionerne af samme karakter som husdyrbrugets, vurderes biogasanlæggets lugt i sammenhæng med lugten fra husdyrbruget. Det svarer til praksis for udvidelser af listevirksomheder [0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs1].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Praksis bygger på to afgørelser fra 2009 og 2015.",
+   "ledende": [
+    "38d14b21-0765-4200-933e-ba766744a10f#rs4",
+    "0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-d35cc78a9c383c6ab38e-14",
    "periode_fra": "2009-03-09",
    "periode_til": "2015-04-14",
    "senest_bekraeftet": "2015-04-14",

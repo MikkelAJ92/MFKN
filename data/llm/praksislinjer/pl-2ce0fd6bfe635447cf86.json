@@ -6,7 +6,7 @@
   "key": "miljøbeskyttelsesloven § 33",
   "klynge": 6
  },
- "antal_udsagn": 108,
+ "antal_udsagn": 110,
  "input_ids": [
   "d09cce59-7fc5-466a-a392-2f6c646427b6#rs4",
   "c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs2",
@@ -95,6 +95,8 @@
   "d591a2d5-16cb-45df-be10-4fe782f8aa46#rs1",
   "d919bc28-dbb4-4165-a658-6807e393faad#rs1",
   "d919bc28-dbb4-4165-a658-6807e393faad#rs2",
+  "c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs2",
+  "2766e700-a096-4715-b65a-62baea24c492#rs2",
   "6427bedd-11a6-4b14-80e1-4c934d19d0f3#rs2",
   "0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2",
   "0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs3",
@@ -117,25 +119,25 @@
   "0e1b66ea-6a2b-4ec8-9365-4bd904755c6a#rs2",
   "26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs6"
  ],
- "input_hash": "fffc6493ffa0d401",
+ "input_hash": "81fdf699225eb845",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 56588,
-  "output_tokens": 22597,
+  "input_tokens": 55089,
+  "output_tokens": 16146,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Oplysningsgrundlaget for lugt – emissionsdata og OML-beregninger som grundlag for godkendelse\",\"gaeldende_praksis\":\"Godkendelsesmyndigheden skal sikre, at ansøgningsmaterialet har den nødvendige kvalitet og giver et retvisende billede af virksomhedens lugtforurening. Omfanget afhænger af den konkrete sag [bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3] [38f6f13c-4b39-4079-bf4a-bce96d6ef78b#rs1] [b053632d-d915-4aed-98a6-d04411550961#rs2]. Det er ikke nok at fastsætte lugtimmissionsgrænser som vilkår, hvis det ikke ved beregning, som hovedregel efter OML-modellen, er sandsynliggjort, at de kan overholdes [b053632d-d915-4aed-98a6-d04411550961#rs2] [d591a2d5-16cb-45df-be10-4fe782f8aa46#rs1]. OML-beregninger er kun pålidelige, hvis inputdata afspejler den maksimale lugtemission ved normal maksimal drift, hvis afkastdata er korrekte, og hvis forholdene ligger inden for modellens egnethed. Der stilles skærpede krav, når et tidligere afprøvningsanlæg skal godkendes permanent [bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3]. En beregning, der selv viser overskridelser, eller hvis emissionsforudsætninger ikke er redegjort for, er en væsentlig retlig mangel [38f6f13c-4b39-4079-bf4a-bce96d6ef78b#rs1]. Ved udvidelse af en lugtbelastende virksomhed kan der kræves emissionsmåling af den eksisterende virksomhed, når der ikke er målt, og klager tyder på, at vilkårene ikke overholdes [51dfe16b-0b4e-4736-a2bf-1b68a04756db#rs1]. Lugtbidrag fra stalde og biogasanlæg på samme husdyrbrug skal kumuleres [38d14b21-0765-4200-933e-ba766744a10f#rs2]. Myndigheden må ikke uden undersøgelse lægge til grund, at der ikke sker væsentlig lugtemission, når det er oplyst, at der med mellemrum udsendes lugt [ceef7ca2-7072-4703-b26e-764f87037a85#rs2]. Det skal være dokumenteret, at den påtænkte rensning (fx et biofilter med diskontinuert tilførsel) kan sikre overholdelse; henvisning til uspecificerede filtre på andre anlæg er ikke nok [e9a78b05-af6d-407a-9736-05eecbde86b8#rs1]. Godkendelsen bør begrænses til den kapacitet og det råvaregrundlag, som lugtmålingerne dækker [b3237df2-09c4-4bfb-8111-a90006a03e33#rs5]. Omvendt tilsidesætter nævnet ikke myndighedens vurdering, når OML-beregningerne omfatter alle væsentlige kilder og afkast, bygger på konservative data med korrektion for terræn og bygninger, anvender en tilstrækkelig beregningsradius og viser overholdelse med margen, eventuelt suppleret med målevilkår [c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs4] [fee8f0de-21cd-4523-ba5f-57ff31c505ed#rs2] [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs2] [1df561fb-23d1-4cde-a57e-c1f132431abe#rs4]. Mangler der vilkår om luftmængder og afkasthøjder, kan nævnet selv fastsætte dem [1df561fb-23d1-4cde-a57e-c1f132431abe#rs4]. Udfaldet afhænger af beregningernes kvalitet og margen, af om der er klager over eksisterende gener, og af afstanden til boliger.\",\"udvikling\":\"Kravet om et tilstrækkeligt oplysningsgrundlag er gennemgående fra 2008 [51dfe16b-0b4e-4736-a2bf-1b68a04756db#rs1]. Fra 2015 formulerer nævnet det som et generelt krav om materiale af nødvendig kvalitet, der giver et retvisende billede [bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3], og formuleringen er gentaget i 2022 og 2023 med henvisning til godkendelsesbekendtgørelsens § 19 og § 22 [38f6f13c-4b39-4079-bf4a-bce96d6ef78b#rs1] [b053632d-d915-4aed-98a6-d04411550961#rs2]. Det er en præcisering og ikke en ændring af praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3\",\"b053632d-d915-4aed-98a6-d04411550961#rs2\",\"38f6f13c-4b39-4079-bf4a-bce96d6ef78b#rs1\",\"c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs4\",\"51dfe16b-0b4e-4736-a2bf-1b68a04756db#rs1\"],\"stoettende\":[\"ceef7ca2-7072-4703-b26e-764f87037a85#rs2\",\"38d14b21-0765-4200-933e-ba766744a10f#rs2\",\"e9a78b05-af6d-407a-9736-05eecbde86b8#rs1\",\"d591a2d5-16cb-45df-be10-4fe782f8aa46#rs1\",\"fee8f0de-21cd-4523-ba5f-57ff31c505ed#rs2\",\"b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs2\",\"1df561fb-23d1-4cde-a57e-c1f132431abe#rs4\",\"b3237df2-09c4-4bfb-8111-a90006a03e33#rs5\"],\"afvigende\":[]},{\"titel\":\"Lugtgrænsens niveau og målested – boligområder og det åbne land\",\"gaeldende_praksis\":\"Nævnet tager udgangspunkt i lugtvejledningens interval på 5-10 LE/m3. Det har i en del år været nævnets praksis at fastsætte 5 LE/m3 i boligområder og 10 LE/m3 andre steder, med mulig lempelse i industriområder og det åbne land [cb9c5720-1b08-44c2-9226-f421269d287a#rs4] [04172496-8896-4b8a-8064-1bdae48a1a9d#rs2]. En stramning til 5-6 LE i overensstemmelse med vejledningen blev stadfæstet [a4e4a765-ca85-4543-b2c5-6196e7ed0bc4#rs3]. 5 LE/m3 ved boligområder er også lagt til grund i senere sager [fee8f0de-21cd-4523-ba5f-57ff31c505ed#rs2] [c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs4]. Belaster en ny lugtkilde et tilstødende boligområde med mere end 5 LE, kan virksomheden pålægges at redegøre for de tekniske og økonomiske muligheder for at nå ned på 5 LE med henblik på en senere skærpelse [cb9c5720-1b08-44c2-9226-f421269d287a#rs4]. Fastsættes 5 LE/m3 i blandede bolig- og erhvervsområder, kræver det en begrundelse [bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3]. For virksomheder i det åbne land skal lugtgrænsen efter den sædvanlige fortolkning af vejledningerne gælde ved nærmeste boliger og boligområder og ikke ved skel. Vilkår om overholdelse uden for skel er ændret i overensstemmelse hermed [53685314-1a13-44b8-a576-7657ff21ff84#rs2] [544a6ae7-9178-4bc0-be09-3aaa5ad0446d#rs2]. Spørgsmålet om målested bygger dog kun på to afgørelser.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Niveauet på 5 LE/m3 ved boligområder er senest lagt til grund i 2025, mens målestedet i det åbne land senest er bekræftet i 2013.\",\"ledende\":[\"cb9c5720-1b08-44c2-9226-f421269d287a#rs4\",\"544a6ae7-9178-4bc0-be09-3aaa5ad0446d#rs2\",\"53685314-1a13-44b8-a576-7657ff21ff84#rs2\"],\"stoettende\":[\"04172496-8896-4b8a-8064-1bdae48a1a9d#rs2\",\"a4e4a765-ca85-4543-b2c5-6196e7ed0bc4#rs3\",\"fee8f0de-21cd-4523-ba5f-57ff31c505ed#rs2\",\"c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs4\",\"bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3\"],\"afvigende\":[]},{\"titel\":\"Lugtvilkårets form – grænseværdi, generelt genevilkår eller intet lugtvilkår\",\"gaeldende_praksis\":\"Det afhænger af kildetypen og af afstanden til omboende, om der skal fastsættes en objektiv lugtgrænseværdi. En lugtgrænseværdi er kun meningsfuld, hvor lugten udsendes gennem et fast afkast fra et indesluttet anlæg. En mere permanent godkendelse af et åbent anlæg tæt på boliger kan derfor forudsætte indeslutning, rensning og afkast [0c7bcf91-537b-4acb-a226-f8bf9ea15836#rs4]. For diffuse kilder og fladekilder, fx deponeringsanlæg, kræves hverken lugtmåling eller lugtgrænseværdier, så længe der ikke findes en anerkendt målemetode [e6e0264b-23f6-4294-8f7a-0509c5300434#rs1]. Der bør dog tilføjes et generelt vilkår om, at anlægget ikke må give væsentlige lugtgener uden for anlægget, så tilsynsmyndigheden kan stille yderligere krav [e6e0264b-23f6-4294-8f7a-0509c5300434#rs3] [7e80eb42-f51d-4ba8-8a5c-394b3056619a#rs2]. Vilkår om diffuse kilder til lugt og støv anses for velbegrundede, fordi problemerne er vanskelige at lokalisere på forhånd [b73b20e8-d70c-469b-8fab-17d656fc9b61#rs3]. Et vilkår, hvor myndigheden forbeholder sig ret til at fastsætte lugtvilkår ved væsentlige gener, er efter en konkret vurdering af omgivelserne anset for tilstrækkeligt ved et gårdbiogasanlæg [04172496-8896-4b8a-8064-1bdae48a1a9d#rs2]. Ved anlæg, der erfaringsmæssigt giver betydelige gener tæt på boliger, fx håndtering af madaffald, er et generelt genekriterium derimod ikke tilstrækkeligt [d591a2d5-16cb-45df-be10-4fe782f8aa46#rs1]. Et lugtgrænsevilkår kan være overflødigt, når beregninger viser et ubetydeligt bidrag ved nærmeste bolig, eller når anlægget er lukket med undertryk, har en beskeden lugtkilde og ligger langt fra boliger. Præstationsmåling kan da begrænses til tilsynsmyndighedens behov [0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs5] [7f773f64-47e0-4982-9b8f-271e1a4eca6f#rs3]. De afgørende faktorer er kildens karakter (fast afkast eller diffus kilde), afstanden til boliger og erfaringerne med genetypen.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"e6e0264b-23f6-4294-8f7a-0509c5300434#rs1\",\"e6e0264b-23f6-4294-8f7a-0509c5300434#rs3\",\"d591a2d5-16cb-45df-be10-4fe782f8aa46#rs1\",\"0c7bcf91-537b-4acb-a226-f8bf9ea15836#rs4\",\"0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs5\"],\"stoettende\":[\"04172496-8896-4b8a-8064-1bdae48a1a9d#rs2\",\"7e80eb42-f51d-4ba8-8a5c-394b3056619a#rs2\",\"b73b20e8-d70c-469b-8fab-17d656fc9b61#rs3\",\"7f773f64-47e0-4982-9b8f-271e1a4eca6f#rs3\",\"e6e0264b-23f6-4294-8f7a-0509c5300434#rs2\"],\"afvigende\":[]},{\"titel\":\"Slamlagre nær boliger – afslag og lugtforebyggende vilkår\",\"gaeldende_praksis\":\"Kan et godkendelsespligtigt slamlager ikke drives uden væsentlige gener for de omboende, herunder fra til- og frakørsel, skal der gives afslag. Det gælder navnlig ved placering tæt ved en landsby, hvor lugt- og støjgener erfaringsmæssigt er vanskelige at undgå [fd001173-fc1a-4b41-b7c8-be36330b98f7#rs1]. Godkendes lageret, lægger nævnet vægt på beliggenhed og størrelse. Der kan kræves frist for overdækning, faste tidsrum for intern håndtering og lukkede lagerhaller [b05e402a-1471-436a-989b-f1306a62fbeb#rs5]. Overdækning med befugtet snittet halm, der virker som biofilter, kombineret med et generelt vilkår mod væsentlige lugtgener anses for tilstrækkeligt [7e80eb42-f51d-4ba8-8a5c-394b3056619a#rs2]. Virksomheden kan i overensstemmelse med standardvilkåret vælge mellem fast og tæt overdækning, når valget kombineres med egenkontrol [2e65a926-3d35-46d3-b558-ab8d18c6d6e3#rs2]. Udfaldet afhænger af afstanden til beboelse og af lagerets omfang.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse på området er fra 2012.\",\"ledende\":[\"fd001173-fc1a-4b41-b7c8-be36330b98f7#rs1\",\"b05e402a-1471-436a-989b-f1306a62fbeb#rs5\"],\"stoettende\":[\"7e80eb42-f51d-4ba8-8a5c-394b3056619a#rs2\",\"2e65a926-3d35-46d3-b558-ab8d18c6d6e3#rs2\"],\"afvigende\":[]},{\"titel\":\"Godkendelsespligt ved ændring eller udvidelse af godkendt listevirksomhed (§ 33, stk. 1, 2. pkt.)\",\"gaeldende_praksis\":\"En ændring eller udvidelse af en listevirksomhed, der medfører forøget forurening, udløser godkendelsespligt. Loven fastsætter ikke en nedre grænse, men efter nævnets praksis findes der en [4a1c4a16-1bf3-4cd6-b4a8-003f0148eccc#rs2]. Forurening omfatter også den potentielle risiko ved håndtering og opbevaring af stoffer samt gener fra til- og frakørsel. Etablering af et nyt forurenende anlæg på en bestående listevirksomhed antages at være godkendelsespligtig [26f83b46-1230-4907-861c-c150d781fef9#rs2]. Erstatning af et fyldmateriale, som godkendelsen forudsatte, med forurenende slagge er en godkendelsespligtig ændring, uanset at modelberegninger viser overholdelse. Vurderingen skal ske i en egentlig godkendelsesbehandling [8cd89903-68a7-426d-b3d1-4180aa236d21#rs4]. Flere støjkilder, øget støjemission og ændrede til- og frakørselsforhold er tilstrækkeligt [4a1c4a16-1bf3-4cd6-b4a8-003f0148eccc#rs2]. Aktiviteter, der ikke er dækket af godkendelsen, fx oplag og sortering på en losseplads ud over deponering eller nye affaldstyper uden for positivlisten, kræver selvstændig eller fornyet godkendelse [a73dd568-5a90-4981-b680-40203ffd66f2#rs1] [e9471457-223c-42a4-9bb5-2f9087f87595#rs2]. Omvendt indebærer større reaktortanke med uændret tilladt årlig biomassemængde ikke en godkendelse af øget kapacitet [c27311aa-91d1-4009-b944-3c3684bcca48#rs3]. Et tillæg, der alene øger modtagne affaldsmængder med uændrede driftsforhold, er i overensstemmelse med § 33, når beregninger viser overholdelse af grænseværdierne [26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs6]. Tæt forbundne ejendomme med fælles drift og teknisk uadskillelig forurening kan være én virksomhed. Af hensyn til ejernes gode tro blev en godkendelse dog ikke ophævet, og spørgsmålet blev henvist til senere udvidelser [b7dcc398-d050-48cb-b404-96065c123b81#rs2]. Det afgørende er, om ændringen ligger uden for det, godkendelsen forudsætter, og om den reelt øger forureningen eller risikoen for forurening.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Praksis er bekræftet for listevirksomheder i 2023-2024; for husdyrbrug angik afgørelserne fra 2004 og 2007 forhold, hvor husdyrbrugloven nu er relevant.\",\"ledende\":[\"4a1c4a16-1bf3-4cd6-b4a8-003f0148eccc#rs2\",\"8cd89903-68a7-426d-b3d1-4180aa236d21#rs4\",\"26f83b46-1230-4907-861c-c150d781fef9#rs2\"],\"stoettende\":[\"a73dd568-5a90-4981-b680-40203ffd66f2#rs1\",\"e9471457-223c-42a4-9bb5-2f9087f87595#rs2\",\"c27311aa-91d1-4009-b944-3c3684bcca48#rs3\",\"26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs6\",\"b7dcc398-d050-48cb-b404-96065c123b81#rs2\"],\"afvigende\":[]},{\"titel\":\"Indplacering under listepunkter og anlægsbegrebet\",\"gaeldende_praksis\":\"Godkendelsespligt forudsætter, at aktiviteten er omfattet af et listepunkt. Flishugning af træstammer og oplag af flis og piller fra almindelige vegetabilske produkter er ikke omfattet. Er produkterne fremstillet af træaffald, kan oplaget derimod sidestilles med affaldsoplag under K 212 [8ecb9d92-f1b8-410d-adc7-e1cd11fbcdc2#rs2]. Opfyldning og udjævning af en vejrabat med en større jordmængde er et anlæg, og godkendelsespligten afhænger da af, om jorden er affald [1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs2]. Biogasanlæg er biologisk behandling af ikke-farligt affald (nyttiggørelse eller en blanding af nyttiggørelse og bortskaffelse) og skal ved en ansøgt kapacitet over 75 tons/dag indplaceres på bilag 1, punkt 5.3.b.i [96153bd2-004e-483b-91f9-622267166b5d#rs2]. Oplag, omlastning og sortering af ikke-farligt affald på en losseplads er godkendelsespligtigt efter K 212 ved overskridelse af kapacitetsgrænserne [a73dd568-5a90-4981-b680-40203ffd66f2#rs1]. Nævnet har uden nærmere begrundelse tiltrådt, at et lager for afgasset gylle hører under K 213 [1dc54c95-7376-4078-abfb-19afa13a460c#rs1]. Afgørelserne er konkrete og vedrører forskellige listepunkter.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"96153bd2-004e-483b-91f9-622267166b5d#rs2\",\"8ecb9d92-f1b8-410d-adc7-e1cd11fbcdc2#rs2\",\"1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs2\"],\"stoettende\":[\"a73dd568-5a90-4981-b680-40203ffd66f2#rs1\",\"1dc54c95-7376-4078-abfb-19afa13a460c#rs1\"],\"afvigende\":[]},{\"titel\":\"Nyttiggørelse eller deponering ved anlæg af affald (K 206)\",\"gaeldende_praksis\":\"Efter nævnets praksis er der reelt tale om deponering og ikke nyttiggørelse, hvis der til et anlæg anvendes mere affald end nødvendigt til anlæggets formål, fx støjafskærmning [8afb3d81-b5da-4a4c-98d7-03064f300093#rs1] [1b421ce8-0023-42b5-8d9b-43332b26f790#rs1]. Jordvolde blev ikke anset for nyttiggørelse, da det ikke var dokumenteret, at de kunne opfylde det angivne læ-formål. Kommunen havde inddraget viden fra tilsyn, og ansøger havde trods anmodning ikke dokumenteret behovet [8afb3d81-b5da-4a4c-98d7-03064f300093#rs1]. Anvendelse af slagge og flyveaske som bundsikring i en ensilageplads blev anset for nyttiggørelse, fordi restprodukterne erstattede andet tilkørt materiale, ellers skulle bortskaffes, og projektet ikke var overdimensioneret [1b421ce8-0023-42b5-8d9b-43332b26f790#rs1]. Det afgørende er, om formålet er dokumenteret, om dimensioneringen er nødvendig, og om affaldet erstatter andet materiale.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"8afb3d81-b5da-4a4c-98d7-03064f300093#rs1\",\"1b421ce8-0023-42b5-8d9b-43332b26f790#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Forsøgsanlæg og tidsbegrænsede godkendelser\",\"gaeldende_praksis\":\"Kapitel 5 udelukker ikke, at forsøgsprojekter i tilfælde med helt særlige hensyn vurderes lempeligere med hensyn til de oplysninger, der skal tilvejebringes. Nævnet har lagt vægt på et erkendt forskningsbehov, medvirken af offentlige forskningsinstitutioner, en kort tidsbegrænsning og på, at der ikke på forhånd var taget stilling til permanent drift. For sædvanlig permanent produktion er der ikke grundlag herfor [c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs2]. Et anlæg dimensioneret til at behandle størstedelen af et husdyrbrugs årsproduktion, med en luftemission svarende til normal drift, kan ikke godkendes som pilotprojekt efter Miljøstyrelsens retningslinjer uden emissionsvilkår til luft [d8065aa9-40b8-45e6-8452-d530aff71e3a#rs1]. En godkendelse kan i særlige tilfælde tidsbegrænses med begrundelse. Endnu en tidsbegrænsning blev godtaget, når lugtmålinger kun dokumenterede overholdelse ved lavere kapacitet og et begrænset råvaregrundlag [b3237df2-09c4-4bfb-8111-a90006a03e33#rs4]. Ved permanent godkendelse efter afprøvning stilles der endnu større krav til grundlaget [bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3]. Det afgørende er anlæggets reelle omfang og formål og dokumentationens dækning.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Spørgsmålet om lempelse for forsøgsanlæg bygger på afgørelser fra 1999 og 2010, men tidsbegrænsning er bekræftet i 2017.\",\"ledende\":[\"c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs2\",\"d8065aa9-40b8-45e6-8452-d530aff71e3a#rs1\",\"b3237df2-09c4-4bfb-8111-a90006a03e33#rs4\"],\"stoettende\":[\"bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3\"],\"afvigende\":[]},{\"titel\":\"Bedste tilgængelige teknik (BAT) som målestok for godkendelse og emissionsgrænser\",\"gaeldende_praksis\":\"Godkendelse må ikke meddeles, medmindre virksomheden forebygger og begrænser forureningen ved anvendelse af BAT [2f364f20-67a2-46a3-adf2-026be34ee889#rs3] [0c6cb829-5a4b-476a-b16f-8254b9557911#rs2]. Nævnet bruger BREF-dokumenter og BAT-konklusioner som målestok. Rensning kræves ikke, hvor den efter BREF-dokumentet kun er BAT ved processer, virksomheden ikke anvender [32ed0a3d-1c32-4a8a-940b-dfb050788820#rs1]. Valg mellem ligeværdige BAT-teknikker kan godtages, når risikoen er håndteret, fx ved et godkendt sikkerhedsdokument [db107aa3-8fb9-4cf8-9c84-06985780cef6#rs2]. En emissionsgrænse kan lempes efter grundige undersøgelser af reduktionsmulighederne, når den nye værdi stadig ligger i den lave ende af BAT-niveauet [04a341c8-ea14-464a-a963-1f2250d75c0b#rs2]. Det gælder ikke, hvis emissionen ligger uden for BAT-niveauet [04a341c8-ea14-464a-a963-1f2250d75c0b#rs3]. Afslag på lempelse kan opretholdes, når de gældende værdier ligger inden for BAT-AEL-intervallerne [1fa0948b-a535-4d36-9371-32b1fa8b5806#rs2], eller når vilkåret følger et BAT-krav som klart fastlagt maksimal oplagringstid [0e1b66ea-6a2b-4ec8-9365-4bd904755c6a#rs2]. BAT-konklusioner anvendes efter deres ordlyd, også på aktiviteter som skibslastning ved et raffinaderi, og deres krav skal lægges til grund [248c05f2-5fe7-418d-8c44-e6ed9a0cd54b#rs1]. Opfyldelse af en BAT-konklusion om inddæmning forudsætter, at indretningen reelt virker under de konkrete jord- og grundvandsforhold [33619770-8208-4275-97a2-e8ce182b66a9#rs2]. Vilkår om en bestemt teknologi eller generelle krav om mindst mulig forurening bør undgås; vilkår bør fastsættes som emissionsgrænser, der afspejler BAT [45d577fc-cc4f-43cd-96b7-1aa6f8bc73b6#rs5]. Tiltag, som ansøger frivilligt tilbyder, kan dog fastsættes som vilkår [b4164999-8ece-4630-a83e-05c0d5890fb2#rs2].\",\"udvikling\":\"Frem til 2013 anvendte nævnet BREF-dokumenter som vejledende målestok [32ed0a3d-1c32-4a8a-940b-dfb050788820#rs1] [04a341c8-ea14-464a-a963-1f2250d75c0b#rs2]. Fra 2018 henviser afgørelserne til bindende BAT-konklusioner og BAT-AEL via godkendelsesbekendtgørelsens § 24 [248c05f2-5fe7-418d-8c44-e6ed9a0cd54b#rs1] [1fa0948b-a535-4d36-9371-32b1fa8b5806#rs2] [0e1b66ea-6a2b-4ec8-9365-4bd904755c6a#rs2]. Ændringen følger af regelgrundlaget og er ikke en ændring i nævnets praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"2f364f20-67a2-46a3-adf2-026be34ee889#rs3\",\"04a341c8-ea14-464a-a963-1f2250d75c0b#rs2\",\"248c05f2-5fe7-418d-8c44-e6ed9a0cd54b#rs1\",\"1fa0948b-a535-4d36-9371-32b1fa8b5806#rs2\",\"45d577fc-cc4f-43cd-96b7-1aa6f8bc73b6#rs5\"],\"stoettende\":[\"32ed0a3d-1c32-4a8a-940b-dfb050788820#rs1\",\"db107aa3-8fb9-4cf8-9c84-06985780cef6#rs2\",\"04a341c8-ea14-464a-a963-1f2250d75c0b#rs3\",\"33619770-8208-4275-97a2-e8ce182b66a9#rs2\",\"0e1b66ea-6a2b-4ec8-9365-4bd904755c6a#rs2\",\"0c6cb829-5a4b-476a-b16f-8254b9557911#rs2\",\"b4164999-8ece-4630-a83e-05c0d5890fb2#rs2\"],\"afvigende\":[]},{\"titel\":\"Støv og diffuse emissioner – regulering ved drifts- og indretningsvilkår\",\"gaeldende_praksis\":\"Der findes ikke vejledende grænseværdier for diffuse emissioner, og de reguleres derfor ved krav til drift og indretning [a6985606-4cdf-42f2-a0af-26e43315f61f#rs1]. Nævnet anser typisk et vilkår om, at der ikke må forekomme væsentlige støvgener, kombineret med krav om fejning, rengøring, befugtning eller sprinkling og afskærmning, for tilstrækkeligt [c7dd53df-f3cc-4ae9-acac-8822801a6c7d#rs2] [41c04b88-8e75-4e02-9307-d917e9e868da#rs2] [d919bc28-dbb4-4165-a658-6807e393faad#rs1]. Det gælder også, hvor der ikke findes gængse målemetoder for vindbåren spredning [41c04b88-8e75-4e02-9307-d917e9e868da#rs2]. Eksisterende støvvilkår kan være tilstrækkelige ved en udvidelse [e9bfaddf-e96e-41ed-bb4f-aa0562c423fb#rs4] [8d656d53-a951-46c6-bf5d-f66c5b4d69ca#rs2]. Vilkår om at håndtere aske uden spredning kan overholdes ved hensigtsmæssig drift [9c2ec38e-beaa-4735-81dc-b11421a8ada1#rs5]. Vilkår om diffuse kilder er velbegrundede, fordi de giver tilsynet mulighed for at gribe ind [b73b20e8-d70c-469b-8fab-17d656fc9b61#rs3]. Nævnet supplerer vilkårene, hvor stoffernes farlighed eller praksis taler for det. Der er krævet driftsjournal for rengøring ved PCB- og dioxinholdigt støv [a6985606-4cdf-42f2-a0af-26e43315f61f#rs1], lastning via tragt/rør, når fremgangsmåden allerede var beskrevet [d919bc28-dbb4-4165-a658-6807e393faad#rs2], og fremsendelse af asbestundersøgelser før flytning af jord samt hurtig afdækning [36f8cb92-c838-4e3c-845f-ae3158a11bfd#rs3]. Lavt forventet indhold af forurenende stoffer og våde metoder, der begrænser støvspredning, kan begrunde, at særskilt overvågning ikke er nødvendig [d919bc28-dbb4-4165-a658-6807e393faad#rs1] [c57ba538-1253-44bc-8055-440fa10c3e1d#rs2]. Ved punktkilder lægges vægt på standardvilkår og overholdelse af B-værdier [cb9c5720-1b08-44c2-9226-f421269d287a#rs1].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"a6985606-4cdf-42f2-a0af-26e43315f61f#rs1\",\"d919bc28-dbb4-4165-a658-6807e393faad#rs1\",\"41c04b88-8e75-4e02-9307-d917e9e868da#rs2\",\"36f8cb92-c838-4e3c-845f-ae3158a11bfd#rs3\"],\"stoettende\":[\"c7dd53df-f3cc-4ae9-acac-8822801a6c7d#rs2\",\"e9bfaddf-e96e-41ed-bb4f-aa0562c423fb#rs4\",\"9c2ec38e-beaa-4735-81dc-b11421a8ada1#rs5\",\"b73b20e8-d70c-469b-8fab-17d656fc9b61#rs3\",\"d919bc28-dbb4-4165-a658-6807e393faad#rs2\",\"8d656d53-a951-46c6-bf5d-f66c5b4d69ca#rs2\",\"cb9c5720-1b08-44c2-9226-f421269d287a#rs1\",\"c57ba538-1253-44bc-8055-440fa10c3e1d#rs2\"],\"afvigende\":[]},{\"titel\":\"Affaldsforbrænding af nye eller risikobetonede affaldsfraktioner\",\"gaeldende_praksis\":\"Ved godkendelse af forbrænding af nye eller risikobetonede fraktioner skal myndigheden belyse, hvordan anlægget sikrer effektiv destruktion og håndtering af skadelige stoffer. Det omfatter temperatur- og opholdstidskrav, støttebrændere og eventuel fravigelse [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2] samt betydningen for slaggens kvalitet [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs3]. Nævnet tilsidesætter ikke Miljøstyrelsens faglige vurdering, når emissionsgrænserne ikke lempes, når fuldskalaforsøg og præstationskontrol viser lave emissioner, og når der er vilkår om maksimalt stofindhold, modtagekontrol og indfyringsandel, og anlægget opfylder de tekniske krav [6427bedd-11a6-4b14-80e1-4c934d19d0f3#rs2]. En begrænset forsøgsafbrænding kan være tilstrækkeligt grundlag, hvis affaldet er repræsentativt og målingerne er pålidelige [8a1e61f6-f86b-4893-96c8-f83764f9e0d6#rs3]. En beskeden mængde ekstra dioxinkilder kan optages på positivlisten, når dioxinfilter og præstationskontrol sikrer overholdelse [17ef68c3-1f2c-43b5-b758-93be3e22b6dc#rs1]. Kan det ikke udelukkes, at risikoaffald overskrider 1 % halogenerede organiske forbindelser, skal grænsen sikres ved vilkår [4875a939-28ce-4dda-8ee4-6bc8127e25df#rs2]. Der skal desuden foretages emissionsmålinger under netop afbrænding af risikoaffaldet [4875a939-28ce-4dda-8ee4-6bc8127e25df#rs3]. Egenkontrol bør principielt omfatte al forurening, og der kan kræves dioxinmålinger ved en betydelig mulig udledning [d09cce59-7fc5-466a-a392-2f6c646427b6#rs4]. De forskellige udfald i de to sager fra 2021 om shredderaffald forklares af, om myndigheden havde forholdt sig til støttebrændernes effekt.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"6427bedd-11a6-4b14-80e1-4c934d19d0f3#rs2\",\"0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2\",\"4875a939-28ce-4dda-8ee4-6bc8127e25df#rs2\"],\"stoettende\":[\"4875a939-28ce-4dda-8ee4-6bc8127e25df#rs1\",\"4875a939-28ce-4dda-8ee4-6bc8127e25df#rs3\",\"8a1e61f6-f86b-4893-96c8-f83764f9e0d6#rs3\",\"17ef68c3-1f2c-43b5-b758-93be3e22b6dc#rs1\",\"0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs3\",\"d09cce59-7fc5-466a-a392-2f6c646427b6#rs4\"],\"afvigende\":[]},{\"titel\":\"Standardvilkårs bindende virkning, fravigelse og supplering\",\"gaeldende_praksis\":\"Er en listevirksomhed omfattet af standardvilkår, skal myndigheden fastsætte vilkår i overensstemmelse med dem, og nævnet efterprøver, om vilkårene svarer hertil med de nødvendige undtagelser [972edf08-7e2d-4394-9bed-e880058bcf9b#rs1]. Standardvilkår anses som udgangspunkt for tilstrækkelige, også mod partikelflugt og lugt. Nævnet lægger vægt på, at tilsynsmyndigheden kan gribe ind, hvis gener alligevel opstår [972edf08-7e2d-4394-9bed-e880058bcf9b#rs2] [cb9c5720-1b08-44c2-9226-f421269d287a#rs1] [d919bc28-dbb4-4165-a658-6807e393faad#rs1]. Den valgfrihed, standardvilkårene giver, fx mellem overdækningstyper, respekteres, når den kombineres med egenkontrol [2e65a926-3d35-46d3-b558-ab8d18c6d6e3#rs2]. En emissionsgrænse i et standardvilkår kan fraviges, hvor den reelle anvendelse er meget begrænset og kontrolleres ved journalføring [75d6a060-2755-4c7b-8f49-5f4a754201eb#rs1]. Er virksomheden ikke omfattet af standardvilkårene, kan de bruges som rettesnor [1dc54c95-7376-4078-abfb-19afa13a460c#rs2]. For affaldstyper, der ikke er nævnt i standardvilkårenes anvendelsesområde, fx lettere forurenet jord på genbrugspladser, kan der fastsættes særskilte vilkår [032bcb08-161a-4f8a-b1d0-ac9a763d30a5#rs1] [0ed874bf-48ad-4fa2-8070-c0ad4db1bad7#rs1] [77effcd0-90b2-4b00-a74e-6db6c1b03d5f#rs1] [d1cfc364-92e6-4383-bfa0-79965b4fbbc0#rs1]. De fire sidstnævnte udsagn er fra samme dato, bygger på ikke-verificerede citater og bør tillægges begrænset selvstændig vægt.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"972edf08-7e2d-4394-9bed-e880058bcf9b#rs1\",\"972edf08-7e2d-4394-9bed-e880058bcf9b#rs2\",\"75d6a060-2755-4c7b-8f49-5f4a754201eb#rs1\",\"1dc54c95-7376-4078-abfb-19afa13a460c#rs2\"],\"stoettende\":[\"2e65a926-3d35-46d3-b558-ab8d18c6d6e3#rs2\",\"cb9c5720-1b08-44c2-9226-f421269d287a#rs1\",\"d919bc28-dbb4-4165-a658-6807e393faad#rs1\",\"032bcb08-161a-4f8a-b1d0-ac9a763d30a5#rs1\",\"0ed874bf-48ad-4fa2-8070-c0ad4db1bad7#rs1\",\"77effcd0-90b2-4b00-a74e-6db6c1b03d5f#rs1\",\"d1cfc364-92e6-4383-bfa0-79965b4fbbc0#rs1\"],\"afvigende\":[]},{\"titel\":\"Vilkår der sikrer vurderingens forudsætninger og egnet dokumentation\",\"gaeldende_praksis\":\"Nævnet fastsætter vilkår, der sikrer de driftsforudsætninger, som myndighedens vurdering bygger på. Det gælder fx begrænset samtidig drift forudsat i OML-beregninger [128011c0-15b9-4d33-9e17-9e3774571c33#rs2], staldteknik forudsat i ammoniakberegninger [92363e84-68be-4a75-89c0-9950f5f6e53a#rs5] og membraner og inspektion, der holder gasmængden under risikobekendtgørelsens tærskel [7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs2]. Har en virksomhed kapacitet over risikobekendtgørelsens tærskel, kan der fastsættes et vilkår om mængdebegrænsning [031f1a03-8900-4b68-b922-72b0103927c3#rs1]. Halmens beskyttelse mod nedbør er sikret ved vilkår, fordi fugtigheden påvirker emissionerne [1deb563f-c10a-4fd3-8a52-ed6b87e7198d#rs2]. Dokumentationsvilkår skal kunne dokumentere overholdelse af det vilkår, de knytter sig til [d68917bb-7b66-401d-8ec4-f864c59d62e2#rs1]. Driftsvilkår bør kunne kontrolleres, fx ved journalføring [a6985606-4cdf-42f2-a0af-26e43315f61f#rs1]. Krav, der allerede følger af bindende regler, skal ikke gentages som vilkår, men håndhæves direkte [37b4a108-12ee-43ae-9214-69b0d6b34a4f#rs1].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"128011c0-15b9-4d33-9e17-9e3774571c33#rs2\",\"7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs2\",\"d68917bb-7b66-401d-8ec4-f864c59d62e2#rs1\"],\"stoettende\":[\"92363e84-68be-4a75-89c0-9950f5f6e53a#rs5\",\"031f1a03-8900-4b68-b922-72b0103927c3#rs1\",\"1deb563f-c10a-4fd3-8a52-ed6b87e7198d#rs2\",\"a6985606-4cdf-42f2-a0af-26e43315f61f#rs1\",\"37b4a108-12ee-43ae-9214-69b0d6b34a4f#rs1\"],\"afvigende\":[]},{\"titel\":\"Plangrundlagets betydning for godkendelsesvilkår\",\"gaeldende_praksis\":\"Vilkår i en miljøgodkendelse skal være i overensstemmelse med lokalplanens krav, fx om afskærmning af affaldsbehandling i halbygning [0730bd90-f5e4-403a-8342-4c76901c5e70#rs2]. En ændring, der medfører forøget forurening i strid med kommuneplanen, kan kun godkendes med særlige grunde anført i afgørelsen. Nævnet har accepteret en tidsbegrænset lempelse af en støjgrænse i et erhvervs- og industriområde efter en proportionalitetsvurdering af teknisk-økonomiske forhold og alternative placeringer [f21e7bc8-717c-49a9-af40-c052d11383a6#rs6]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"f21e7bc8-717c-49a9-af40-c052d11383a6#rs6\",\"0730bd90-f5e4-403a-8342-4c76901c5e70#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Opsættende virkning af klager over miljøgodkendelser\",\"gaeldende_praksis\":\"Hovedreglen er, at en klage over en godkendelse ikke har opsættende virkning. Fravigelse kræver særlige forhold, fx at det er åbenbart, at udnyttelse i klageperioden kan medføre meget væsentlige miljøproblemer. Nævnet lægger vægt på risikoen for uoprettelig skade eller skade, der kun kan genoprettes over lang tid eller ved en større indsats [47317755-0cea-46ec-abdf-4706c2b6d2d5#rs1] [6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2]. Der er lagt vægt på, at støv fra aktiviteter af begrænset omfang sjældent giver sådan skade, at der er vilkår mod støv og udvaskning [6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2], og at et tillæg angår en aktivitet, der allerede foregår, med grænseværdier, der bringes på niveau med jord, der kan bruges frit, eller reduceres [47317755-0cea-46ec-abdf-4706c2b6d2d5#rs1].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"47317755-0cea-46ec-abdf-4706c2b6d2d5#rs1\",\"6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:32",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Lugt – krav til oplysningsgrundlag og dokumentation (OML-beregninger) ved godkendelse\",\"gaeldende_praksis\":\"Godkendelsesmyndigheden skal have det fornødne materiale til at vurdere virksomhedens lugtemission. Den skal herunder kunne vurdere, om det er sandsynligt, at lugtvilkårene kan overholdes [U9]. Materialet skal have den nødvendige kvalitet og give et retvisende billede af forureningen [U76][U96][U99]. Som hovedregel sker vurderingen efter lugt- og luftvejledningen med beregninger efter OML-modellen [U99]. OML-beregninger er kun pålidelige, hvis inputdata afspejler den maksimale lugtemission under normal maksimal drift, afkastdata er korrekte, og forholdene ligger inden for modellens egnethed [U76]. Det er ikke nok at fastsætte lugtimmissionsgrænser som vilkår, når overholdelse ikke er sandsynliggjort ved beregning [U99]. En beregning, der ikke understøtter myndighedens vurdering, eller hvis emissionsforudsætninger ikke er redegjort for, er en væsentlig retlig mangel [U96]. Nævnet har ophævet eller hjemvist godkendelser i følgende situationer: der var ikke målt lugt, selv om klager tydede på problemer med at overholde vilkårene [U9]; lugt fra biogasanlæg og stalde var ikke vurderet kumuleret [U16]; oplyst periodisk lugt var ikke undersøgt [U24]; et biofilters egnethed var ikke dokumenteret [U36]; et anlæg til madaffald med erfaringsmæssigt betydelige gener var kun reguleret ved et generelt genekriterium uden spredningsberegning [U85]. Omvendt tilsidesætter nævnet ikke myndighedens vurdering, når der foreligger dokumentation af god kvalitet. Det gælder fx en OML-beregning med hensyn til terræn, overholdelse med god margen og vilkår om løbende målinger [U46], konservative emissionsdata, hvor alle væsentlige kilder er identificeret [U70], og beregninger, der omfatter alle afkast i en tilstrækkelig beregningsradius [U107]. Mangler der vilkår om luftmængder og afkasthøjder, kan nævnet selv fastsætte dem [U84]. Udfaldet afhænger af, om der overhovedet foreligger beregninger, af deres kvalitet og forudsætninger, af anlæggets lugtpotentiale og af indikationer på eksisterende gener.\",\"udvikling\":\"Kravene har været de samme fra de tidlige hjemvisninger i 2008-2009 [U9][U16][U24] til de nyere afgørelser i 2015-2025 [U76][U96][U99][U107]. I de nyere afgørelser er hjemlen angivet som godkendelsesbekendtgørelsens bestemmelser om ansøgningens kvalitet og vilkår om lugt (§ 19, § 21/22 pkt. 9). Det skyldes nye bekendtgørelser og paragrafnumre og er ikke en ændring af nævnets praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U76\",\"U99\",\"U96\",\"U107\"],\"stoettende\":[\"U9\",\"U16\",\"U24\",\"U36\",\"U46\",\"U70\",\"U84\",\"U85\"],\"afvigende\":[]},{\"titel\":\"Lugtgrænsers niveau og målepunkt\",\"gaeldende_praksis\":\"For virksomheder i det åbne land fastsættes lugtgrænser efter den sædvanlige fortolkning af vejledningerne ved nærmeste boliger og boligområder og ikke ved virksomhedens skel. Nævnet har to gange ændret vilkår, der var knyttet til skel [U26][U60]. For boligområder har nævnet i en del år fastsat 5 LE inden for lugtvejledningens interval på 5-10 LE [U35]. Belaster en ny lugtkilde et tilstødende boligområde med mere end 5 LE, kan virksomheden pålægges at redegøre for mulighederne for at nedbringe belastningen [U35]. En stramning til 5-6 LE i overensstemmelse med vejledningen er stadfæstet [U57]. Udgangspunktet er 5 LE/m3 i byområder og 10 LE/m3 andre steder, med mulig lempelse i industriområder og åbent land [U43]. Praksis om målepunktet bygger på to afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Målepunktsspørgsmålet er senest bekræftet i 2013, og 5 LE-niveauet for boligområder anvendes fortsat i nyere sager.\",\"ledende\":[\"U60\",\"U35\"],\"stoettende\":[\"U26\",\"U57\"],\"afvigende\":[]},{\"titel\":\"Generelle genevilkår og regulering af diffuse lugtkilder\",\"gaeldende_praksis\":\"Hvor lugt kommer fra diffuse kilder eller fladekilder, kræver nævnet ikke lugtmåling eller lugtgrænseværdier, så længe der ikke findes en objektiv målemetode. Det gælder fx deponeringsanlæg, og nævnet har her støttet sig på sin tidligere praksis [U71][U72]. I stedet bør der fastsættes et generelt vilkår om, at anlægget ikke må give væsentlige lugtgener uden for området, så tilsynsmyndigheden kan stille yderligere krav [U73][U48]. Vilkår om diffuse kilder er velbegrundede, fordi problemerne er vanskelige at lokalisere på forhånd [U17]. Et vilkår, hvor myndigheden forbeholder sig at fastsætte lugtvilkår ved væsentlige gener, kan efter en konkret vurdering af omgivelserne være tilstrækkeligt [U43]. Det samme gælder, når en lugtgrænse er overflødig, fordi lugtbidraget er beskedent og afstanden til boliger stor [U74][U75]. Er generne derimod nærliggende, kræver nævnet mere: Ved beliggenhed tæt på boliger kræves konkrete driftsvilkår om overdækningsfrister, håndteringstider og lukkede haller [U44]. En permanent godkendelse af et åbent anlæg tæt på boliger forudsætter objektive lugtvilkår og dermed indeslutning og afkast [U32]. Er lugtomfanget usikkert ved oplag af let fordærveligt affald, skal myndigheden sikre sig ved driftsvilkår og kan ikke henvise til senere afhjælpning [U88]. Afgørende er lugtpotentialet, afstanden til boliger og om emissionen kan måles.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U73\",\"U71\",\"U88\",\"U32\"],\"stoettende\":[\"U17\",\"U43\",\"U44\",\"U48\",\"U72\",\"U74\",\"U75\"],\"afvigende\":[]},{\"titel\":\"Støv og diffuse emissioner – regulering ved drifts- og indretningsvilkår\",\"gaeldende_praksis\":\"Findes der ikke vejledende grænseværdier for diffuse emissioner, reguleres de ved krav til drift og indretning. Driftsvilkår bør suppleres med krav om journalføring, så de kan kontrolleres [U83]. Nævnet anser typisk et vilkår om, at der ikke må opstå (væsentlige) støvgener, for tilstrækkeligt, når det kombineres med konkrete foranstaltninger som fejning, befugtning/sprinkling, afskærmning og rengøring [U65][U55][U86]. Det gælder også, når der ikke findes gængse målemetoder for vindbåren spredning [U55]. Nævnet kan tilføje vilkår om en fremgangsmåde, der allerede er beskrevet i godkendelsen, fx lastning via tragt/rør [U87]. Ved særlig risiko, som asbest i jord, kræves, at virksomhedens forudgående undersøgelse sendes til tilsynsmyndigheden [U51]. Vilkår i overensstemmelse med standardvilkår, hvor B-værdierne overholdes, er tilstrækkelige [U34]. Det samme gælder eksisterende støvvilkår ved en udvidelse [U50], askehåndtering uden spredning [U49] og standardvilkår for oplag af RDF, hvor tilsynsmyndigheden kan gribe ind [U78]. Stoffernes karakter og forventede indhold indgår i vurderingen [U86][U51].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U83\",\"U86\",\"U55\"],\"stoettende\":[\"U34\",\"U49\",\"U50\",\"U51\",\"U65\",\"U78\",\"U87\"],\"afvigende\":[]},{\"titel\":\"Bedste tilgængelige teknik (BAT) som målestok for godkendelse og vilkår\",\"gaeldende_praksis\":\"Godkendelse må ikke meddeles, medmindre forureningen forebygges og begrænses ved bedste tilgængelige teknik [U13][U38]. Fx er fuldspaltegulv i slagtesvinestalde ikke BAT [U13]. Ansøgerens frivillige tiltag kan under konkrete omstændigheder fastsættes som vilkår som BAT [U11]. Nævnet har brugt BREF-dokumenter som målestok: Rensning af syrebadsluft er kun BAT ved opvarmede eller koncentrerede syrebade [U39]. Både ren og vandig ammoniak ved SCR er BAT [U37]. En lempet emissionsgrænse kan tiltrædes, når den ligger i den lave ende af BAT-niveauet efter grundige reduktionsforsøg [U63], men ikke når emissionen ligger uden for BAT-niveauet [U64]. Vilkår skal som udgangspunkt være emissionsgrænseværdier, der afspejler BAT. Vilkår om en bestemt teknologi eller om 'mindst mulig forurening' bør undgås [U58]. BAT-konklusioner er bindende for vilkårsfastsættelsen. Det gælder også aktiviteter, som konklusionerne beskriver uden at være kerneaktiviteten, fx dampgenvinding ved lastning af skibe med krav om 95 % [U81]. En konklusion om inddæmning skal opfyldes reelt efter lokalitetens forhold [U105]. Myndigheden kan afslå lempelser, når de gældende værdier ligger inden for BAT-AEL [U102], og når et vilkår om maksimal oplagringstid følger af BAT-konklusionerne [U109]. Findes der ingen grænseværdier eller anbefalinger, fastsættes værdierne konkret, fx på niveau med prøvningsresultater [U52].\",\"udvikling\":\"Frem til ca. 2013 brugte nævnet BREF-dokumenterne som vejledende målestok [U39][U37][U63]. Fra 2018 lægges bindende BAT-konklusioner til grund efter godkendelsesbekendtgørelsens § 24 [U81][U102][U105][U109]. Ændringen følger af den EU-retlige og bekendtgørelsesmæssige regelændring og ikke af en ændring i nævnets tilgang.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U81\",\"U105\",\"U63\",\"U13\"],\"stoettende\":[\"U11\",\"U37\",\"U38\",\"U39\",\"U52\",\"U58\",\"U64\",\"U102\",\"U109\"],\"afvigende\":[]},{\"titel\":\"Affaldsforbrænding – nye affaldsfraktioner, emissionskontrol og vilkår\",\"gaeldende_praksis\":\"Nævnet godkender medforbrænding af nye affaldsfraktioner og tilsidesætter ikke myndighedens faglige vurdering, når følgende er opfyldt: emissionsgrænseværdierne lempes ikke; fuldskalaforsøg eller præstationskontrol viser ingen væsentlig stigning; der er vilkår om maksimalt stofindhold, modtagekontrol og maksimal indfyringsandel; og ovnlinjen opfylder kravene til temperatur, opholdstid, støttebrændere og røggasrensning [U89][U90]. Resultater fra en begrænset forsøgsafbrænding kan danne grundlag, når affaldet er repræsentativt og målingerne er akkrediterede [U59]. Optagelse af PCB-holdigt affald under grænsen for farligt affald på positivlisten er godtaget, fordi dioxinfilter og præstationskontrol sikrer grænseværdien [U68]. Godkendelsen skal ophæves og hjemvises, hvis myndigheden ikke har forholdt sig til manglende støttebrændere eller til fravigelsesmuligheden [U91], eller ikke har belyst betydningen for slaggens kvalitet [U92]. Kan det ikke udelukkes, at risikoaffald overstiger 1 % halogenerede forbindelser, skal grænsen sikres ved vilkår [U22]. Emissionsmålinger skal også ske under afbrænding af den relevante affaldstype [U23]. Allerede i 1999 krævede nævnet egenkontrol, der giver et troværdigt billede af hele forureningen, herunder dioxinmålinger [U1]. Et vilkår om automatisk indfyringsstop er tilstrækkeligt, når affaldet ligger under grænsen for halogenerede forbindelser [U21].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U90\",\"U91\",\"U22\"],\"stoettende\":[\"U1\",\"U21\",\"U23\",\"U59\",\"U68\",\"U89\",\"U92\"],\"afvigende\":[]},{\"titel\":\"Godkendelsespligt ved ændring eller udvidelse af godkendt listevirksomhed\",\"gaeldende_praksis\":\"En ændring, der indebærer forøget forurening, udløser godkendelsespligt efter § 33, stk. 1, 2. pkt. Forurening omfatter også den potentielle risiko ved håndtering og opbevaring samt gener fra til- og frakørsel. Fx er etablering af nye gyllebeholdere med en tredobling af kapaciteten godkendelsespligtig [U6]. Det samme gælder udskiftning af forudsat uforurenet fyldmateriale med forurenet slagge, uanset at modelberegninger viser overholdelse [U3]. Bestemmelsen fastsætter ingen nedre grænse, men efter nævnets praksis findes der en sådan. Den er overskredet, når flere støjkilder og ændret til- og frakørsel ændrer støjbilledet for boliger [U100]. En affaldstype uden for den godkendte positivliste bør afklares ved fornyet ansøgning (tilkendegivelse) [U5]. Tæt sammenknyttede ejendomme med fælles drift kan være én virksomhed. Nævnet har dog af hensyn til god tro ladet spørgsmålet afgøre ved senere udvidelser [U4]. Større reaktortanke med uændret tilladt biomassemængde indebærer ikke øget kapacitet [U104]. Afgørende er, om der tilføres nye forurenende anlæg, materialer eller kilder, og om forureningsbilledet reelt ændres.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U100\",\"U6\",\"U3\"],\"stoettende\":[\"U4\",\"U5\",\"U104\"],\"afvigende\":[]},{\"titel\":\"Listepunktindplacering og anlægsbegreb\",\"gaeldende_praksis\":\"Nævnet efterprøver konkret, hvilket listepunkt en aktivitet hører under. Et biogasanlæg med ansøgt kapacitet over 75 tons om dagen er biologisk behandling af ikke-farligt affald og skal indplaceres på bilag 1 under listepunkt 5.3.b.i [U93]. Oplagring, omlastning og sortering af ikke-farligt affald på en losseplads er ikke dækket af godkendelsen til deponering og er selvstændigt godkendelsespligtig efter K 212, når kapacitetsgrænsen er overskredet [U47]. Flishugning og oplag af flis og piller af træstammer, der ikke er affald, er ikke omfattet af et listepunkt. Er produkterne fremstillet af træaffald, sidestilles oplaget med affaldsoplag under K 212 [U66]. Opfyldning af en vejrabat med en større jordmængde er et anlæg, og godkendelsespligten afhænger så af, om jorden er affald [U101]. Opbevaring af afgasset gylle fra et biogasanlæg er tiltrådt indplaceret under K 213 uden nærmere begrundelse [U19]. Afgørelserne knytter sig til forskellige listepunkter, så praksis er konkret og afhænger af aktivitetens art og af, om materialet er affald.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U93\",\"U47\",\"U101\"],\"stoettende\":[\"U19\",\"U66\"],\"afvigende\":[]},{\"titel\":\"Nyttiggørelse eller deponering ved anlæg med affald (K 206)\",\"gaeldende_praksis\":\"Efter nævnets praksis er der reelt tale om deponering og ikke nyttiggørelse, hvis et anlæg bruger mere affald end nødvendigt til sit formål [U106][U108]. Jordvolde af affald blev ikke anset for nyttiggørelse, fordi det ikke var dokumenteret, at de kunne opfylde det angivne læ-formål. Kommunen havde inddraget viden fra tilsynsbesøg, og ansøgeren havde trods anmodning ikke dokumenteret behovet [U106]. Omvendt blev slagge og flyveaske som bundsikring i en ensilageplads anset for nyttiggørelse. Restprodukterne erstattede andet tilkørt materiale, de skulle ellers bortskaffes, og anlægget var ikke dimensioneret større end nødvendigt [U108]. Afgørende er den dokumenterede funktion og dimensionering.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U106\",\"U108\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Vilkår der sikrer vurderingens forudsætninger og egnede dokumentationsvilkår\",\"gaeldende_praksis\":\"Nævnet gør væsentlige forudsætninger for myndighedens vurdering til vilkår. Det gælder fx begrænset samtidig drift, som OML-beregninger bygger på [U45], og den staldteknik, som beregningen af ammoniakpåvirkning af § 3-natur forudsatte [U25]. Det gælder også gastætte membraner og periodisk inspektion, når den oplagrede gasmængde ligger lige under risikobekendtgørelsens tærskel [U98]. Har virksomheden kapacitet over tærsklen, kan der fastsættes et vilkår om mængdebegrænsning under tærsklen [U33]. Nævnet har ligeledes tilføjet vilkår om halmens beskyttelse mod nedbør, fordi fugt påvirker emissionerne [U53], og om lastning via tragt/rør, som allerede var beskrevet i godkendelsen [U87]. Dokumentationsvilkår skal være egnede til at dokumentere overholdelse af det vilkår, de knytter sig til. Modelberegninger af sædskifte kan ikke dokumentere staldens ammoniakemission [U31].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U45\",\"U98\",\"U31\"],\"stoettende\":[\"U25\",\"U33\",\"U53\",\"U87\"],\"afvigende\":[]},{\"titel\":\"Standardvilkår – bundethed, fravigelse og supplerende vilkår\",\"gaeldende_praksis\":\"Er en listevirksomhed omfattet af standardvilkår, skal myndigheden fastsætte vilkår i overensstemmelse med dem. Nævnet efterprøver, om vilkårene svarer til standardvilkårene med de nødvendige undtagelser [U77]. Standardvilkårets valgfrihed mellem fast og tæt overdækning af en slambeholder skal respekteres, når den kombineres med egenkontrol [U14]. Fravigelse af en emissionsgrænse for gasoliefyring er tiltrådt, hvor gasolie kun bruges i meget begrænset omfang og forbruget journalføres [U56]. Er virksomheden ikke omfattet, kan standardvilkårene bruges som rettesnor, og nævnet kan tilføje manglende vilkår [U20]. Affald, der ikke er nævnt i standardvilkårenes anvendelsesområde, kan reguleres med særskilte vilkår efter godkendelsesbekendtgørelsens § 15, stk. 1. Det gælder fx lettere forurenet jord på en genbrugsplads [U27][U28][U29][U30]. Disse udsagn stammer formentlig fra samme afgørelse og bygger på ikke-verificerede citater. Krav, der følger direkte af bindende regler som slambekendtgørelsen, skal ikke gentages som vilkår, men håndhæves direkte [U67].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse på linjen er fra 2016, og standardvilkårsbekendtgørelsen er siden udstedt på ny (nr. 1474 af 12. december 2017).\",\"ledende\":[\"U77\",\"U56\",\"U20\"],\"stoettende\":[\"U14\",\"U27\",\"U28\",\"U29\",\"U30\",\"U67\"],\"afvigende\":[]},{\"titel\":\"Forsøgsanlæg og tidsbegrænsede godkendelser\",\"gaeldende_praksis\":\"Ved forsøgsprojekter kan der i tilfælde med helt særlige hensyn ske en lempeligere vurdering af kravene til oplysninger. Det forudsætter bl.a. et erkendt forskningsbehov, medvirken fra forskningsinstitutioner og en kort tidsbegrænsning uden forhåndsstillingtagen til permanent drift. For sædvanlig permanent produktion er der ikke grundlag for lempelse [U2]. Et anlæg, hvis luftemission svarer til håndtering af en normal årsproduktion, kan efter Miljøstyrelsens retningslinjer ikke godkendes midlertidigt som forsøgsanlæg uden emissionsvilkår [U41]. En godkendelse kan i særlige tilfælde tidsbegrænses igen, når målinger kun dokumenterer overholdelse af lugtgrænser ved lavere kapacitet og visse råvarer [U79]. Godkendelsen bør begrænses til det dokumenterede, men nævnet har undladt ændring, når den faktiske kapacitet svarede hertil og godkendelsen snart udløb [U80].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2017, og forsøgsanlægsretningslinjerne, som praksis støtter sig på, er fra 1987.\",\"ledende\":[\"U41\",\"U79\"],\"stoettende\":[\"U2\",\"U80\"],\"afvigende\":[]},{\"titel\":\"Placering, plangrundlag og afslag på grund af gener\",\"gaeldende_praksis\":\"Kan en godkendelsespligtig virksomhed ikke drives på stedet uden væsentlige gener for de omboende, herunder fra til- og frakørsel, skal der gives afslag. Det gælder fx slamlagre nær en landsby, hvor lugt og støj erfaringsmæssigt er vanskelige at undgå [U15]. Vilkår skal være i overensstemmelse med lokalplanens krav. Udendørs sortering og oplag af affald kan derfor ikke tillades, hvor lokalplanen kræver afskærmning i halbygning [U95]. En ændring med forøget forurening i strid med kommuneplanen kræver særlige grunde. En begrænset lempelse af støjgrænsen mod et erhvervsområde er tiltrådt efter en proportionalitetsvurdering af alternativer og aktivitetens tidsbegrænsning [U94]. Praksis er sparsom og meget afhængig af konkrete forhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U15\",\"U95\"],\"stoettende\":[\"U94\"],\"afvigende\":[]},{\"titel\":\"Opsættende virkning af klager over miljøgodkendelser\",\"gaeldende_praksis\":\"Efter nævnets praksis kræver det særlige forhold at fravige hovedreglen om, at en klage over en godkendelse ikke har opsættende virkning. Det kan fx være, hvis det er åbenbart, at udnyttelse i klageperioden kan medføre meget væsentlige miljøproblemer. Nævnet lægger vægt på risikoen for uoprettelig skade eller skade, der kun kan genoprettes over lang tid eller ved større indsats [U103][U97]. Opsættende virkning er afslået, hvor der var vilkår mod væsentlige støvgener og mod nedsivning og udvaskning [U97]. Det er også afslået, hvor et tillæg angik en aktivitet, der allerede foregik, og ændrede grænseværdier enten svarede til kriteriet for frit anvendelig jord eller blev skærpet [U103].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U103\"],\"stoettende\":[\"U97\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Oplysningsgrundlaget for lugt – emissionsdata og OML-beregninger som grundlag for godkendelse",
-   "gaeldende_praksis": "Godkendelsesmyndigheden skal sikre, at ansøgningsmaterialet har den nødvendige kvalitet og giver et retvisende billede af virksomhedens lugtforurening. Omfanget afhænger af den konkrete sag [bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3] [38f6f13c-4b39-4079-bf4a-bce96d6ef78b#rs1] [b053632d-d915-4aed-98a6-d04411550961#rs2]. Det er ikke nok at fastsætte lugtimmissionsgrænser som vilkår, hvis det ikke ved beregning, som hovedregel efter OML-modellen, er sandsynliggjort, at de kan overholdes [b053632d-d915-4aed-98a6-d04411550961#rs2] [d591a2d5-16cb-45df-be10-4fe782f8aa46#rs1]. OML-beregninger er kun pålidelige, hvis inputdata afspejler den maksimale lugtemission ved normal maksimal drift, hvis afkastdata er korrekte, og hvis forholdene ligger inden for modellens egnethed. Der stilles skærpede krav, når et tidligere afprøvningsanlæg skal godkendes permanent [bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3]. En beregning, der selv viser overskridelser, eller hvis emissionsforudsætninger ikke er redegjort for, er en væsentlig retlig mangel [38f6f13c-4b39-4079-bf4a-bce96d6ef78b#rs1]. Ved udvidelse af en lugtbelastende virksomhed kan der kræves emissionsmåling af den eksisterende virksomhed, når der ikke er målt, og klager tyder på, at vilkårene ikke overholdes [51dfe16b-0b4e-4736-a2bf-1b68a04756db#rs1]. Lugtbidrag fra stalde og biogasanlæg på samme husdyrbrug skal kumuleres [38d14b21-0765-4200-933e-ba766744a10f#rs2]. Myndigheden må ikke uden undersøgelse lægge til grund, at der ikke sker væsentlig lugtemission, når det er oplyst, at der med mellemrum udsendes lugt [ceef7ca2-7072-4703-b26e-764f87037a85#rs2]. Det skal være dokumenteret, at den påtænkte rensning (fx et biofilter med diskontinuert tilførsel) kan sikre overholdelse; henvisning til uspecificerede filtre på andre anlæg er ikke nok [e9a78b05-af6d-407a-9736-05eecbde86b8#rs1]. Godkendelsen bør begrænses til den kapacitet og det råvaregrundlag, som lugtmålingerne dækker [b3237df2-09c4-4bfb-8111-a90006a03e33#rs5]. Omvendt tilsidesætter nævnet ikke myndighedens vurdering, når OML-beregningerne omfatter alle væsentlige kilder og afkast, bygger på konservative data med korrektion for terræn og bygninger, anvender en tilstrækkelig beregningsradius og viser overholdelse med margen, eventuelt suppleret med målevilkår [c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs4] [fee8f0de-21cd-4523-ba5f-57ff31c505ed#rs2] [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs2] [1df561fb-23d1-4cde-a57e-c1f132431abe#rs4]. Mangler der vilkår om luftmængder og afkasthøjder, kan nævnet selv fastsætte dem [1df561fb-23d1-4cde-a57e-c1f132431abe#rs4]. Udfaldet afhænger af beregningernes kvalitet og margen, af om der er klager over eksisterende gener, og af afstanden til boliger.",
-   "udvikling": "Kravet om et tilstrækkeligt oplysningsgrundlag er gennemgående fra 2008 [51dfe16b-0b4e-4736-a2bf-1b68a04756db#rs1]. Fra 2015 formulerer nævnet det som et generelt krav om materiale af nødvendig kvalitet, der giver et retvisende billede [bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3], og formuleringen er gentaget i 2022 og 2023 med henvisning til godkendelsesbekendtgørelsens § 19 og § 22 [38f6f13c-4b39-4079-bf4a-bce96d6ef78b#rs1] [b053632d-d915-4aed-98a6-d04411550961#rs2]. Det er en præcisering og ikke en ændring af praksis.",
+   "titel": "Lugt – krav til oplysningsgrundlag og dokumentation (OML-beregninger) ved godkendelse",
+   "gaeldende_praksis": "Godkendelsesmyndigheden skal have det fornødne materiale til at vurdere virksomhedens lugtemission. Den skal herunder kunne vurdere, om det er sandsynligt, at lugtvilkårene kan overholdes [51dfe16b-0b4e-4736-a2bf-1b68a04756db#rs1]. Materialet skal have den nødvendige kvalitet og give et retvisende billede af forureningen [bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3][38f6f13c-4b39-4079-bf4a-bce96d6ef78b#rs1][b053632d-d915-4aed-98a6-d04411550961#rs2]. Som hovedregel sker vurderingen efter lugt- og luftvejledningen med beregninger efter OML-modellen [b053632d-d915-4aed-98a6-d04411550961#rs2]. OML-beregninger er kun pålidelige, hvis inputdata afspejler den maksimale lugtemission under normal maksimal drift, afkastdata er korrekte, og forholdene ligger inden for modellens egnethed [bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3]. Det er ikke nok at fastsætte lugtimmissionsgrænser som vilkår, når overholdelse ikke er sandsynliggjort ved beregning [b053632d-d915-4aed-98a6-d04411550961#rs2]. En beregning, der ikke understøtter myndighedens vurdering, eller hvis emissionsforudsætninger ikke er redegjort for, er en væsentlig retlig mangel [38f6f13c-4b39-4079-bf4a-bce96d6ef78b#rs1]. Nævnet har ophævet eller hjemvist godkendelser i følgende situationer: der var ikke målt lugt, selv om klager tydede på problemer med at overholde vilkårene [51dfe16b-0b4e-4736-a2bf-1b68a04756db#rs1]; lugt fra biogasanlæg og stalde var ikke vurderet kumuleret [38d14b21-0765-4200-933e-ba766744a10f#rs2]; oplyst periodisk lugt var ikke undersøgt [ceef7ca2-7072-4703-b26e-764f87037a85#rs2]; et biofilters egnethed var ikke dokumenteret [e9a78b05-af6d-407a-9736-05eecbde86b8#rs1]; et anlæg til madaffald med erfaringsmæssigt betydelige gener var kun reguleret ved et generelt genekriterium uden spredningsberegning [d591a2d5-16cb-45df-be10-4fe782f8aa46#rs1]. Omvendt tilsidesætter nævnet ikke myndighedens vurdering, når der foreligger dokumentation af god kvalitet. Det gælder fx en OML-beregning med hensyn til terræn, overholdelse med god margen og vilkår om løbende målinger [fee8f0de-21cd-4523-ba5f-57ff31c505ed#rs2], konservative emissionsdata, hvor alle væsentlige kilder er identificeret [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs2], og beregninger, der omfatter alle afkast i en tilstrækkelig beregningsradius [c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs4]. Mangler der vilkår om luftmængder og afkasthøjder, kan nævnet selv fastsætte dem [1df561fb-23d1-4cde-a57e-c1f132431abe#rs4]. Udfaldet afhænger af, om der overhovedet foreligger beregninger, af deres kvalitet og forudsætninger, af anlæggets lugtpotentiale og af indikationer på eksisterende gener.",
+   "udvikling": "Kravene har været de samme fra de tidlige hjemvisninger i 2008-2009 [51dfe16b-0b4e-4736-a2bf-1b68a04756db#rs1][38d14b21-0765-4200-933e-ba766744a10f#rs2][ceef7ca2-7072-4703-b26e-764f87037a85#rs2] til de nyere afgørelser i 2015-2025 [bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3][38f6f13c-4b39-4079-bf4a-bce96d6ef78b#rs1][b053632d-d915-4aed-98a6-d04411550961#rs2][c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs4]. I de nyere afgørelser er hjemlen angivet som godkendelsesbekendtgørelsens bestemmelser om ansøgningens kvalitet og vilkår om lugt (§ 19, § 21/22 pkt. 9). Det skyldes nye bekendtgørelser og paragrafnumre og er ikke en ændring af nævnets praksis.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
@@ -143,18 +145,17 @@
     "bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3",
     "b053632d-d915-4aed-98a6-d04411550961#rs2",
     "38f6f13c-4b39-4079-bf4a-bce96d6ef78b#rs1",
-    "c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs4",
-    "51dfe16b-0b4e-4736-a2bf-1b68a04756db#rs1"
+    "c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs4"
    ],
    "stoettende": [
-    "ceef7ca2-7072-4703-b26e-764f87037a85#rs2",
+    "51dfe16b-0b4e-4736-a2bf-1b68a04756db#rs1",
     "38d14b21-0765-4200-933e-ba766744a10f#rs2",
+    "ceef7ca2-7072-4703-b26e-764f87037a85#rs2",
     "e9a78b05-af6d-407a-9736-05eecbde86b8#rs1",
-    "d591a2d5-16cb-45df-be10-4fe782f8aa46#rs1",
     "fee8f0de-21cd-4523-ba5f-57ff31c505ed#rs2",
     "b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs2",
     "1df561fb-23d1-4cde-a57e-c1f132431abe#rs4",
-    "b3237df2-09c4-4bfb-8111-a90006a03e33#rs5"
+    "d591a2d5-16cb-45df-be10-4fe782f8aa46#rs1"
    ],
    "afvigende": [],
    "id": "pl-2ce0fd6bfe635447cf86-1",
@@ -164,204 +165,59 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Lugtgrænsens niveau og målested – boligområder og det åbne land",
-   "gaeldende_praksis": "Nævnet tager udgangspunkt i lugtvejledningens interval på 5-10 LE/m3. Det har i en del år været nævnets praksis at fastsætte 5 LE/m3 i boligområder og 10 LE/m3 andre steder, med mulig lempelse i industriområder og det åbne land [cb9c5720-1b08-44c2-9226-f421269d287a#rs4] [04172496-8896-4b8a-8064-1bdae48a1a9d#rs2]. En stramning til 5-6 LE i overensstemmelse med vejledningen blev stadfæstet [a4e4a765-ca85-4543-b2c5-6196e7ed0bc4#rs3]. 5 LE/m3 ved boligområder er også lagt til grund i senere sager [fee8f0de-21cd-4523-ba5f-57ff31c505ed#rs2] [c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs4]. Belaster en ny lugtkilde et tilstødende boligområde med mere end 5 LE, kan virksomheden pålægges at redegøre for de tekniske og økonomiske muligheder for at nå ned på 5 LE med henblik på en senere skærpelse [cb9c5720-1b08-44c2-9226-f421269d287a#rs4]. Fastsættes 5 LE/m3 i blandede bolig- og erhvervsområder, kræver det en begrundelse [bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3]. For virksomheder i det åbne land skal lugtgrænsen efter den sædvanlige fortolkning af vejledningerne gælde ved nærmeste boliger og boligområder og ikke ved skel. Vilkår om overholdelse uden for skel er ændret i overensstemmelse hermed [53685314-1a13-44b8-a576-7657ff21ff84#rs2] [544a6ae7-9178-4bc0-be09-3aaa5ad0446d#rs2]. Spørgsmålet om målested bygger dog kun på to afgørelser.",
+   "titel": "Lugtgrænsers niveau og målepunkt",
+   "gaeldende_praksis": "For virksomheder i det åbne land fastsættes lugtgrænser efter den sædvanlige fortolkning af vejledningerne ved nærmeste boliger og boligområder og ikke ved virksomhedens skel. Nævnet har to gange ændret vilkår, der var knyttet til skel [53685314-1a13-44b8-a576-7657ff21ff84#rs2][544a6ae7-9178-4bc0-be09-3aaa5ad0446d#rs2]. For boligområder har nævnet i en del år fastsat 5 LE inden for lugtvejledningens interval på 5-10 LE [cb9c5720-1b08-44c2-9226-f421269d287a#rs4]. Belaster en ny lugtkilde et tilstødende boligområde med mere end 5 LE, kan virksomheden pålægges at redegøre for mulighederne for at nedbringe belastningen [cb9c5720-1b08-44c2-9226-f421269d287a#rs4]. En stramning til 5-6 LE i overensstemmelse med vejledningen er stadfæstet [a4e4a765-ca85-4543-b2c5-6196e7ed0bc4#rs3]. Udgangspunktet er 5 LE/m3 i byområder og 10 LE/m3 andre steder, med mulig lempelse i industriområder og åbent land [04172496-8896-4b8a-8064-1bdae48a1a9d#rs2]. Praksis om målepunktet bygger på to afgørelser.",
    "udvikling": null,
-   "styrke": "fast_praksis",
+   "styrke": "begyndende",
    "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Niveauet på 5 LE/m3 ved boligområder er senest lagt til grund i 2025, mens målestedet i det åbne land senest er bekræftet i 2013.",
+   "aktualitet_begrundelse": "Målepunktsspørgsmålet er senest bekræftet i 2013, og 5 LE-niveauet for boligområder anvendes fortsat i nyere sager.",
    "ledende": [
-    "cb9c5720-1b08-44c2-9226-f421269d287a#rs4",
     "544a6ae7-9178-4bc0-be09-3aaa5ad0446d#rs2",
-    "53685314-1a13-44b8-a576-7657ff21ff84#rs2"
+    "cb9c5720-1b08-44c2-9226-f421269d287a#rs4"
    ],
    "stoettende": [
-    "04172496-8896-4b8a-8064-1bdae48a1a9d#rs2",
-    "a4e4a765-ca85-4543-b2c5-6196e7ed0bc4#rs3",
-    "fee8f0de-21cd-4523-ba5f-57ff31c505ed#rs2",
-    "c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs4",
-    "bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3"
+    "53685314-1a13-44b8-a576-7657ff21ff84#rs2",
+    "a4e4a765-ca85-4543-b2c5-6196e7ed0bc4#rs3"
    ],
    "afvigende": [],
    "id": "pl-2ce0fd6bfe635447cf86-2",
    "periode_fra": "2010-01-21",
-   "periode_til": "2025-12-08",
-   "senest_bekraeftet": "2025-12-08",
+   "periode_til": "2013-07-12",
+   "senest_bekraeftet": "2013-07-12",
    "lovskift_efter": []
   },
   {
-   "titel": "Lugtvilkårets form – grænseværdi, generelt genevilkår eller intet lugtvilkår",
-   "gaeldende_praksis": "Det afhænger af kildetypen og af afstanden til omboende, om der skal fastsættes en objektiv lugtgrænseværdi. En lugtgrænseværdi er kun meningsfuld, hvor lugten udsendes gennem et fast afkast fra et indesluttet anlæg. En mere permanent godkendelse af et åbent anlæg tæt på boliger kan derfor forudsætte indeslutning, rensning og afkast [0c7bcf91-537b-4acb-a226-f8bf9ea15836#rs4]. For diffuse kilder og fladekilder, fx deponeringsanlæg, kræves hverken lugtmåling eller lugtgrænseværdier, så længe der ikke findes en anerkendt målemetode [e6e0264b-23f6-4294-8f7a-0509c5300434#rs1]. Der bør dog tilføjes et generelt vilkår om, at anlægget ikke må give væsentlige lugtgener uden for anlægget, så tilsynsmyndigheden kan stille yderligere krav [e6e0264b-23f6-4294-8f7a-0509c5300434#rs3] [7e80eb42-f51d-4ba8-8a5c-394b3056619a#rs2]. Vilkår om diffuse kilder til lugt og støv anses for velbegrundede, fordi problemerne er vanskelige at lokalisere på forhånd [b73b20e8-d70c-469b-8fab-17d656fc9b61#rs3]. Et vilkår, hvor myndigheden forbeholder sig ret til at fastsætte lugtvilkår ved væsentlige gener, er efter en konkret vurdering af omgivelserne anset for tilstrækkeligt ved et gårdbiogasanlæg [04172496-8896-4b8a-8064-1bdae48a1a9d#rs2]. Ved anlæg, der erfaringsmæssigt giver betydelige gener tæt på boliger, fx håndtering af madaffald, er et generelt genekriterium derimod ikke tilstrækkeligt [d591a2d5-16cb-45df-be10-4fe782f8aa46#rs1]. Et lugtgrænsevilkår kan være overflødigt, når beregninger viser et ubetydeligt bidrag ved nærmeste bolig, eller når anlægget er lukket med undertryk, har en beskeden lugtkilde og ligger langt fra boliger. Præstationsmåling kan da begrænses til tilsynsmyndighedens behov [0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs5] [7f773f64-47e0-4982-9b8f-271e1a4eca6f#rs3]. De afgørende faktorer er kildens karakter (fast afkast eller diffus kilde), afstanden til boliger og erfaringerne med genetypen.",
+   "titel": "Generelle genevilkår og regulering af diffuse lugtkilder",
+   "gaeldende_praksis": "Hvor lugt kommer fra diffuse kilder eller fladekilder, kræver nævnet ikke lugtmåling eller lugtgrænseværdier, så længe der ikke findes en objektiv målemetode. Det gælder fx deponeringsanlæg, og nævnet har her støttet sig på sin tidligere praksis [e6e0264b-23f6-4294-8f7a-0509c5300434#rs1][e6e0264b-23f6-4294-8f7a-0509c5300434#rs2]. I stedet bør der fastsættes et generelt vilkår om, at anlægget ikke må give væsentlige lugtgener uden for området, så tilsynsmyndigheden kan stille yderligere krav [e6e0264b-23f6-4294-8f7a-0509c5300434#rs3][7e80eb42-f51d-4ba8-8a5c-394b3056619a#rs2]. Vilkår om diffuse kilder er velbegrundede, fordi problemerne er vanskelige at lokalisere på forhånd [b73b20e8-d70c-469b-8fab-17d656fc9b61#rs3]. Et vilkår, hvor myndigheden forbeholder sig at fastsætte lugtvilkår ved væsentlige gener, kan efter en konkret vurdering af omgivelserne være tilstrækkeligt [04172496-8896-4b8a-8064-1bdae48a1a9d#rs2]. Det samme gælder, når en lugtgrænse er overflødig, fordi lugtbidraget er beskedent og afstanden til boliger stor [0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs5][7f773f64-47e0-4982-9b8f-271e1a4eca6f#rs3]. Er generne derimod nærliggende, kræver nævnet mere: Ved beliggenhed tæt på boliger kræves konkrete driftsvilkår om overdækningsfrister, håndteringstider og lukkede haller [b05e402a-1471-436a-989b-f1306a62fbeb#rs5]. En permanent godkendelse af et åbent anlæg tæt på boliger forudsætter objektive lugtvilkår og dermed indeslutning og afkast [0c7bcf91-537b-4acb-a226-f8bf9ea15836#rs4]. Er lugtomfanget usikkert ved oplag af let fordærveligt affald, skal myndigheden sikre sig ved driftsvilkår og kan ikke henvise til senere afhjælpning [c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs2]. Afgørende er lugtpotentialet, afstanden til boliger og om emissionen kan måles.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "e6e0264b-23f6-4294-8f7a-0509c5300434#rs1",
     "e6e0264b-23f6-4294-8f7a-0509c5300434#rs3",
-    "d591a2d5-16cb-45df-be10-4fe782f8aa46#rs1",
-    "0c7bcf91-537b-4acb-a226-f8bf9ea15836#rs4",
-    "0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs5"
+    "e6e0264b-23f6-4294-8f7a-0509c5300434#rs1",
+    "c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs2",
+    "0c7bcf91-537b-4acb-a226-f8bf9ea15836#rs4"
    ],
    "stoettende": [
-    "04172496-8896-4b8a-8064-1bdae48a1a9d#rs2",
-    "7e80eb42-f51d-4ba8-8a5c-394b3056619a#rs2",
     "b73b20e8-d70c-469b-8fab-17d656fc9b61#rs3",
-    "7f773f64-47e0-4982-9b8f-271e1a4eca6f#rs3",
-    "e6e0264b-23f6-4294-8f7a-0509c5300434#rs2"
+    "04172496-8896-4b8a-8064-1bdae48a1a9d#rs2",
+    "b05e402a-1471-436a-989b-f1306a62fbeb#rs5",
+    "7e80eb42-f51d-4ba8-8a5c-394b3056619a#rs2",
+    "e6e0264b-23f6-4294-8f7a-0509c5300434#rs2",
+    "0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs5",
+    "7f773f64-47e0-4982-9b8f-271e1a4eca6f#rs3"
    ],
    "afvigende": [],
    "id": "pl-2ce0fd6bfe635447cf86-3",
    "periode_fra": "2009-08-11",
-   "periode_til": "2020-08-31",
-   "senest_bekraeftet": "2020-08-31",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Slamlagre nær boliger – afslag og lugtforebyggende vilkår",
-   "gaeldende_praksis": "Kan et godkendelsespligtigt slamlager ikke drives uden væsentlige gener for de omboende, herunder fra til- og frakørsel, skal der gives afslag. Det gælder navnlig ved placering tæt ved en landsby, hvor lugt- og støjgener erfaringsmæssigt er vanskelige at undgå [fd001173-fc1a-4b41-b7c8-be36330b98f7#rs1]. Godkendes lageret, lægger nævnet vægt på beliggenhed og størrelse. Der kan kræves frist for overdækning, faste tidsrum for intern håndtering og lukkede lagerhaller [b05e402a-1471-436a-989b-f1306a62fbeb#rs5]. Overdækning med befugtet snittet halm, der virker som biofilter, kombineret med et generelt vilkår mod væsentlige lugtgener anses for tilstrækkeligt [7e80eb42-f51d-4ba8-8a5c-394b3056619a#rs2]. Virksomheden kan i overensstemmelse med standardvilkåret vælge mellem fast og tæt overdækning, når valget kombineres med egenkontrol [2e65a926-3d35-46d3-b558-ab8d18c6d6e3#rs2]. Udfaldet afhænger af afstanden til beboelse og af lagerets omfang.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse på området er fra 2012.",
-   "ledende": [
-    "fd001173-fc1a-4b41-b7c8-be36330b98f7#rs1",
-    "b05e402a-1471-436a-989b-f1306a62fbeb#rs5"
-   ],
-   "stoettende": [
-    "7e80eb42-f51d-4ba8-8a5c-394b3056619a#rs2",
-    "2e65a926-3d35-46d3-b558-ab8d18c6d6e3#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-2ce0fd6bfe635447cf86-4",
-   "periode_fra": "2008-11-06",
-   "periode_til": "2012-04-23",
-   "senest_bekraeftet": "2012-04-23",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Godkendelsespligt ved ændring eller udvidelse af godkendt listevirksomhed (§ 33, stk. 1, 2. pkt.)",
-   "gaeldende_praksis": "En ændring eller udvidelse af en listevirksomhed, der medfører forøget forurening, udløser godkendelsespligt. Loven fastsætter ikke en nedre grænse, men efter nævnets praksis findes der en [4a1c4a16-1bf3-4cd6-b4a8-003f0148eccc#rs2]. Forurening omfatter også den potentielle risiko ved håndtering og opbevaring af stoffer samt gener fra til- og frakørsel. Etablering af et nyt forurenende anlæg på en bestående listevirksomhed antages at være godkendelsespligtig [26f83b46-1230-4907-861c-c150d781fef9#rs2]. Erstatning af et fyldmateriale, som godkendelsen forudsatte, med forurenende slagge er en godkendelsespligtig ændring, uanset at modelberegninger viser overholdelse. Vurderingen skal ske i en egentlig godkendelsesbehandling [8cd89903-68a7-426d-b3d1-4180aa236d21#rs4]. Flere støjkilder, øget støjemission og ændrede til- og frakørselsforhold er tilstrækkeligt [4a1c4a16-1bf3-4cd6-b4a8-003f0148eccc#rs2]. Aktiviteter, der ikke er dækket af godkendelsen, fx oplag og sortering på en losseplads ud over deponering eller nye affaldstyper uden for positivlisten, kræver selvstændig eller fornyet godkendelse [a73dd568-5a90-4981-b680-40203ffd66f2#rs1] [e9471457-223c-42a4-9bb5-2f9087f87595#rs2]. Omvendt indebærer større reaktortanke med uændret tilladt årlig biomassemængde ikke en godkendelse af øget kapacitet [c27311aa-91d1-4009-b944-3c3684bcca48#rs3]. Et tillæg, der alene øger modtagne affaldsmængder med uændrede driftsforhold, er i overensstemmelse med § 33, når beregninger viser overholdelse af grænseværdierne [26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs6]. Tæt forbundne ejendomme med fælles drift og teknisk uadskillelig forurening kan være én virksomhed. Af hensyn til ejernes gode tro blev en godkendelse dog ikke ophævet, og spørgsmålet blev henvist til senere udvidelser [b7dcc398-d050-48cb-b404-96065c123b81#rs2]. Det afgørende er, om ændringen ligger uden for det, godkendelsen forudsætter, og om den reelt øger forureningen eller risikoen for forurening.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Praksis er bekræftet for listevirksomheder i 2023-2024; for husdyrbrug angik afgørelserne fra 2004 og 2007 forhold, hvor husdyrbrugloven nu er relevant.",
-   "ledende": [
-    "4a1c4a16-1bf3-4cd6-b4a8-003f0148eccc#rs2",
-    "8cd89903-68a7-426d-b3d1-4180aa236d21#rs4",
-    "26f83b46-1230-4907-861c-c150d781fef9#rs2"
-   ],
-   "stoettende": [
-    "a73dd568-5a90-4981-b680-40203ffd66f2#rs1",
-    "e9471457-223c-42a4-9bb5-2f9087f87595#rs2",
-    "c27311aa-91d1-4009-b944-3c3684bcca48#rs3",
-    "26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs6",
-    "b7dcc398-d050-48cb-b404-96065c123b81#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-2ce0fd6bfe635447cf86-5",
-   "periode_fra": "2002-06-26",
-   "periode_til": "2026-08-27",
-   "senest_bekraeftet": "2026-08-27",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Indplacering under listepunkter og anlægsbegrebet",
-   "gaeldende_praksis": "Godkendelsespligt forudsætter, at aktiviteten er omfattet af et listepunkt. Flishugning af træstammer og oplag af flis og piller fra almindelige vegetabilske produkter er ikke omfattet. Er produkterne fremstillet af træaffald, kan oplaget derimod sidestilles med affaldsoplag under K 212 [8ecb9d92-f1b8-410d-adc7-e1cd11fbcdc2#rs2]. Opfyldning og udjævning af en vejrabat med en større jordmængde er et anlæg, og godkendelsespligten afhænger da af, om jorden er affald [1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs2]. Biogasanlæg er biologisk behandling af ikke-farligt affald (nyttiggørelse eller en blanding af nyttiggørelse og bortskaffelse) og skal ved en ansøgt kapacitet over 75 tons/dag indplaceres på bilag 1, punkt 5.3.b.i [96153bd2-004e-483b-91f9-622267166b5d#rs2]. Oplag, omlastning og sortering af ikke-farligt affald på en losseplads er godkendelsespligtigt efter K 212 ved overskridelse af kapacitetsgrænserne [a73dd568-5a90-4981-b680-40203ffd66f2#rs1]. Nævnet har uden nærmere begrundelse tiltrådt, at et lager for afgasset gylle hører under K 213 [1dc54c95-7376-4078-abfb-19afa13a460c#rs1]. Afgørelserne er konkrete og vedrører forskellige listepunkter.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "96153bd2-004e-483b-91f9-622267166b5d#rs2",
-    "8ecb9d92-f1b8-410d-adc7-e1cd11fbcdc2#rs2",
-    "1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs2"
-   ],
-   "stoettende": [
-    "a73dd568-5a90-4981-b680-40203ffd66f2#rs1",
-    "1dc54c95-7376-4078-abfb-19afa13a460c#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-2ce0fd6bfe635447cf86-6",
-   "periode_fra": "2009-09-02",
-   "periode_til": "2024-01-29",
-   "senest_bekraeftet": "2024-01-29",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Nyttiggørelse eller deponering ved anlæg af affald (K 206)",
-   "gaeldende_praksis": "Efter nævnets praksis er der reelt tale om deponering og ikke nyttiggørelse, hvis der til et anlæg anvendes mere affald end nødvendigt til anlæggets formål, fx støjafskærmning [8afb3d81-b5da-4a4c-98d7-03064f300093#rs1] [1b421ce8-0023-42b5-8d9b-43332b26f790#rs1]. Jordvolde blev ikke anset for nyttiggørelse, da det ikke var dokumenteret, at de kunne opfylde det angivne læ-formål. Kommunen havde inddraget viden fra tilsyn, og ansøger havde trods anmodning ikke dokumenteret behovet [8afb3d81-b5da-4a4c-98d7-03064f300093#rs1]. Anvendelse af slagge og flyveaske som bundsikring i en ensilageplads blev anset for nyttiggørelse, fordi restprodukterne erstattede andet tilkørt materiale, ellers skulle bortskaffes, og projektet ikke var overdimensioneret [1b421ce8-0023-42b5-8d9b-43332b26f790#rs1]. Det afgørende er, om formålet er dokumenteret, om dimensioneringen er nødvendig, og om affaldet erstatter andet materiale.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "8afb3d81-b5da-4a4c-98d7-03064f300093#rs1",
-    "1b421ce8-0023-42b5-8d9b-43332b26f790#rs1"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-2ce0fd6bfe635447cf86-7",
-   "periode_fra": "2025-06-27",
-   "periode_til": "2026-02-04",
-   "senest_bekraeftet": "2026-02-04",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Forsøgsanlæg og tidsbegrænsede godkendelser",
-   "gaeldende_praksis": "Kapitel 5 udelukker ikke, at forsøgsprojekter i tilfælde med helt særlige hensyn vurderes lempeligere med hensyn til de oplysninger, der skal tilvejebringes. Nævnet har lagt vægt på et erkendt forskningsbehov, medvirken af offentlige forskningsinstitutioner, en kort tidsbegrænsning og på, at der ikke på forhånd var taget stilling til permanent drift. For sædvanlig permanent produktion er der ikke grundlag herfor [c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs2]. Et anlæg dimensioneret til at behandle størstedelen af et husdyrbrugs årsproduktion, med en luftemission svarende til normal drift, kan ikke godkendes som pilotprojekt efter Miljøstyrelsens retningslinjer uden emissionsvilkår til luft [d8065aa9-40b8-45e6-8452-d530aff71e3a#rs1]. En godkendelse kan i særlige tilfælde tidsbegrænses med begrundelse. Endnu en tidsbegrænsning blev godtaget, når lugtmålinger kun dokumenterede overholdelse ved lavere kapacitet og et begrænset råvaregrundlag [b3237df2-09c4-4bfb-8111-a90006a03e33#rs4]. Ved permanent godkendelse efter afprøvning stilles der endnu større krav til grundlaget [bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3]. Det afgørende er anlæggets reelle omfang og formål og dokumentationens dækning.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Spørgsmålet om lempelse for forsøgsanlæg bygger på afgørelser fra 1999 og 2010, men tidsbegrænsning er bekræftet i 2017.",
-   "ledende": [
-    "c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs2",
-    "d8065aa9-40b8-45e6-8452-d530aff71e3a#rs1",
-    "b3237df2-09c4-4bfb-8111-a90006a03e33#rs4"
-   ],
-   "stoettende": [
-    "bb9bc6de-cce9-456b-af4d-63ba293766b2#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-2ce0fd6bfe635447cf86-8",
-   "periode_fra": "1999-11-11",
-   "periode_til": "2017-12-21",
-   "senest_bekraeftet": "2017-12-21",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Bedste tilgængelige teknik (BAT) som målestok for godkendelse og emissionsgrænser",
-   "gaeldende_praksis": "Godkendelse må ikke meddeles, medmindre virksomheden forebygger og begrænser forureningen ved anvendelse af BAT [2f364f20-67a2-46a3-adf2-026be34ee889#rs3] [0c6cb829-5a4b-476a-b16f-8254b9557911#rs2]. Nævnet bruger BREF-dokumenter og BAT-konklusioner som målestok. Rensning kræves ikke, hvor den efter BREF-dokumentet kun er BAT ved processer, virksomheden ikke anvender [32ed0a3d-1c32-4a8a-940b-dfb050788820#rs1]. Valg mellem ligeværdige BAT-teknikker kan godtages, når risikoen er håndteret, fx ved et godkendt sikkerhedsdokument [db107aa3-8fb9-4cf8-9c84-06985780cef6#rs2]. En emissionsgrænse kan lempes efter grundige undersøgelser af reduktionsmulighederne, når den nye værdi stadig ligger i den lave ende af BAT-niveauet [04a341c8-ea14-464a-a963-1f2250d75c0b#rs2]. Det gælder ikke, hvis emissionen ligger uden for BAT-niveauet [04a341c8-ea14-464a-a963-1f2250d75c0b#rs3]. Afslag på lempelse kan opretholdes, når de gældende værdier ligger inden for BAT-AEL-intervallerne [1fa0948b-a535-4d36-9371-32b1fa8b5806#rs2], eller når vilkåret følger et BAT-krav som klart fastlagt maksimal oplagringstid [0e1b66ea-6a2b-4ec8-9365-4bd904755c6a#rs2]. BAT-konklusioner anvendes efter deres ordlyd, også på aktiviteter som skibslastning ved et raffinaderi, og deres krav skal lægges til grund [248c05f2-5fe7-418d-8c44-e6ed9a0cd54b#rs1]. Opfyldelse af en BAT-konklusion om inddæmning forudsætter, at indretningen reelt virker under de konkrete jord- og grundvandsforhold [33619770-8208-4275-97a2-e8ce182b66a9#rs2]. Vilkår om en bestemt teknologi eller generelle krav om mindst mulig forurening bør undgås; vilkår bør fastsættes som emissionsgrænser, der afspejler BAT [45d577fc-cc4f-43cd-96b7-1aa6f8bc73b6#rs5]. Tiltag, som ansøger frivilligt tilbyder, kan dog fastsættes som vilkår [b4164999-8ece-4630-a83e-05c0d5890fb2#rs2].",
-   "udvikling": "Frem til 2013 anvendte nævnet BREF-dokumenter som vejledende målestok [32ed0a3d-1c32-4a8a-940b-dfb050788820#rs1] [04a341c8-ea14-464a-a963-1f2250d75c0b#rs2]. Fra 2018 henviser afgørelserne til bindende BAT-konklusioner og BAT-AEL via godkendelsesbekendtgørelsens § 24 [248c05f2-5fe7-418d-8c44-e6ed9a0cd54b#rs1] [1fa0948b-a535-4d36-9371-32b1fa8b5806#rs2] [0e1b66ea-6a2b-4ec8-9365-4bd904755c6a#rs2]. Ændringen følger af regelgrundlaget og er ikke en ændring i nævnets praksis.",
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "2f364f20-67a2-46a3-adf2-026be34ee889#rs3",
-    "04a341c8-ea14-464a-a963-1f2250d75c0b#rs2",
-    "248c05f2-5fe7-418d-8c44-e6ed9a0cd54b#rs1",
-    "1fa0948b-a535-4d36-9371-32b1fa8b5806#rs2",
-    "45d577fc-cc4f-43cd-96b7-1aa6f8bc73b6#rs5"
-   ],
-   "stoettende": [
-    "32ed0a3d-1c32-4a8a-940b-dfb050788820#rs1",
-    "db107aa3-8fb9-4cf8-9c84-06985780cef6#rs2",
-    "04a341c8-ea14-464a-a963-1f2250d75c0b#rs3",
-    "33619770-8208-4275-97a2-e8ce182b66a9#rs2",
-    "0e1b66ea-6a2b-4ec8-9365-4bd904755c6a#rs2",
-    "0c6cb829-5a4b-476a-b16f-8254b9557911#rs2",
-    "b4164999-8ece-4630-a83e-05c0d5890fb2#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-2ce0fd6bfe635447cf86-9",
-   "periode_fra": "2008-08-01",
-   "periode_til": "2026-05-12",
-   "senest_bekraeftet": "2026-05-12",
+   "periode_til": "2021-01-29",
+   "senest_bekraeftet": "2021-01-29",
    "lovskift_efter": []
   },
   {
    "titel": "Støv og diffuse emissioner – regulering ved drifts- og indretningsvilkår",
-   "gaeldende_praksis": "Der findes ikke vejledende grænseværdier for diffuse emissioner, og de reguleres derfor ved krav til drift og indretning [a6985606-4cdf-42f2-a0af-26e43315f61f#rs1]. Nævnet anser typisk et vilkår om, at der ikke må forekomme væsentlige støvgener, kombineret med krav om fejning, rengøring, befugtning eller sprinkling og afskærmning, for tilstrækkeligt [c7dd53df-f3cc-4ae9-acac-8822801a6c7d#rs2] [41c04b88-8e75-4e02-9307-d917e9e868da#rs2] [d919bc28-dbb4-4165-a658-6807e393faad#rs1]. Det gælder også, hvor der ikke findes gængse målemetoder for vindbåren spredning [41c04b88-8e75-4e02-9307-d917e9e868da#rs2]. Eksisterende støvvilkår kan være tilstrækkelige ved en udvidelse [e9bfaddf-e96e-41ed-bb4f-aa0562c423fb#rs4] [8d656d53-a951-46c6-bf5d-f66c5b4d69ca#rs2]. Vilkår om at håndtere aske uden spredning kan overholdes ved hensigtsmæssig drift [9c2ec38e-beaa-4735-81dc-b11421a8ada1#rs5]. Vilkår om diffuse kilder er velbegrundede, fordi de giver tilsynet mulighed for at gribe ind [b73b20e8-d70c-469b-8fab-17d656fc9b61#rs3]. Nævnet supplerer vilkårene, hvor stoffernes farlighed eller praksis taler for det. Der er krævet driftsjournal for rengøring ved PCB- og dioxinholdigt støv [a6985606-4cdf-42f2-a0af-26e43315f61f#rs1], lastning via tragt/rør, når fremgangsmåden allerede var beskrevet [d919bc28-dbb4-4165-a658-6807e393faad#rs2], og fremsendelse af asbestundersøgelser før flytning af jord samt hurtig afdækning [36f8cb92-c838-4e3c-845f-ae3158a11bfd#rs3]. Lavt forventet indhold af forurenende stoffer og våde metoder, der begrænser støvspredning, kan begrunde, at særskilt overvågning ikke er nødvendig [d919bc28-dbb4-4165-a658-6807e393faad#rs1] [c57ba538-1253-44bc-8055-440fa10c3e1d#rs2]. Ved punktkilder lægges vægt på standardvilkår og overholdelse af B-værdier [cb9c5720-1b08-44c2-9226-f421269d287a#rs1].",
+   "gaeldende_praksis": "Findes der ikke vejledende grænseværdier for diffuse emissioner, reguleres de ved krav til drift og indretning. Driftsvilkår bør suppleres med krav om journalføring, så de kan kontrolleres [a6985606-4cdf-42f2-a0af-26e43315f61f#rs1]. Nævnet anser typisk et vilkår om, at der ikke må opstå (væsentlige) støvgener, for tilstrækkeligt, når det kombineres med konkrete foranstaltninger som fejning, befugtning/sprinkling, afskærmning og rengøring [c7dd53df-f3cc-4ae9-acac-8822801a6c7d#rs2][41c04b88-8e75-4e02-9307-d917e9e868da#rs2][d919bc28-dbb4-4165-a658-6807e393faad#rs1]. Det gælder også, når der ikke findes gængse målemetoder for vindbåren spredning [41c04b88-8e75-4e02-9307-d917e9e868da#rs2]. Nævnet kan tilføje vilkår om en fremgangsmåde, der allerede er beskrevet i godkendelsen, fx lastning via tragt/rør [d919bc28-dbb4-4165-a658-6807e393faad#rs2]. Ved særlig risiko, som asbest i jord, kræves, at virksomhedens forudgående undersøgelse sendes til tilsynsmyndigheden [36f8cb92-c838-4e3c-845f-ae3158a11bfd#rs3]. Vilkår i overensstemmelse med standardvilkår, hvor B-værdierne overholdes, er tilstrækkelige [cb9c5720-1b08-44c2-9226-f421269d287a#rs1]. Det samme gælder eksisterende støvvilkår ved en udvidelse [e9bfaddf-e96e-41ed-bb4f-aa0562c423fb#rs4], askehåndtering uden spredning [9c2ec38e-beaa-4735-81dc-b11421a8ada1#rs5] og standardvilkår for oplag af RDF, hvor tilsynsmyndigheden kan gribe ind [972edf08-7e2d-4394-9bed-e880058bcf9b#rs2]. Stoffernes karakter og forventede indhold indgår i vurderingen [d919bc28-dbb4-4165-a658-6807e393faad#rs1][36f8cb92-c838-4e3c-845f-ae3158a11bfd#rs3].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -369,29 +225,58 @@
    "ledende": [
     "a6985606-4cdf-42f2-a0af-26e43315f61f#rs1",
     "d919bc28-dbb4-4165-a658-6807e393faad#rs1",
-    "41c04b88-8e75-4e02-9307-d917e9e868da#rs2",
-    "36f8cb92-c838-4e3c-845f-ae3158a11bfd#rs3"
+    "41c04b88-8e75-4e02-9307-d917e9e868da#rs2"
    ],
    "stoettende": [
-    "c7dd53df-f3cc-4ae9-acac-8822801a6c7d#rs2",
-    "e9bfaddf-e96e-41ed-bb4f-aa0562c423fb#rs4",
-    "9c2ec38e-beaa-4735-81dc-b11421a8ada1#rs5",
-    "b73b20e8-d70c-469b-8fab-17d656fc9b61#rs3",
-    "d919bc28-dbb4-4165-a658-6807e393faad#rs2",
-    "8d656d53-a951-46c6-bf5d-f66c5b4d69ca#rs2",
     "cb9c5720-1b08-44c2-9226-f421269d287a#rs1",
-    "c57ba538-1253-44bc-8055-440fa10c3e1d#rs2"
+    "9c2ec38e-beaa-4735-81dc-b11421a8ada1#rs5",
+    "e9bfaddf-e96e-41ed-bb4f-aa0562c423fb#rs4",
+    "36f8cb92-c838-4e3c-845f-ae3158a11bfd#rs3",
+    "c7dd53df-f3cc-4ae9-acac-8822801a6c7d#rs2",
+    "972edf08-7e2d-4394-9bed-e880058bcf9b#rs2",
+    "d919bc28-dbb4-4165-a658-6807e393faad#rs2"
    ],
    "afvigende": [],
-   "id": "pl-2ce0fd6bfe635447cf86-10",
-   "periode_fra": "2008-01-18",
+   "id": "pl-2ce0fd6bfe635447cf86-4",
+   "periode_fra": "2010-06-30",
    "periode_til": "2020-11-05",
    "senest_bekraeftet": "2020-11-05",
    "lovskift_efter": []
   },
   {
-   "titel": "Affaldsforbrænding af nye eller risikobetonede affaldsfraktioner",
-   "gaeldende_praksis": "Ved godkendelse af forbrænding af nye eller risikobetonede fraktioner skal myndigheden belyse, hvordan anlægget sikrer effektiv destruktion og håndtering af skadelige stoffer. Det omfatter temperatur- og opholdstidskrav, støttebrændere og eventuel fravigelse [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2] samt betydningen for slaggens kvalitet [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs3]. Nævnet tilsidesætter ikke Miljøstyrelsens faglige vurdering, når emissionsgrænserne ikke lempes, når fuldskalaforsøg og præstationskontrol viser lave emissioner, og når der er vilkår om maksimalt stofindhold, modtagekontrol og indfyringsandel, og anlægget opfylder de tekniske krav [6427bedd-11a6-4b14-80e1-4c934d19d0f3#rs2]. En begrænset forsøgsafbrænding kan være tilstrækkeligt grundlag, hvis affaldet er repræsentativt og målingerne er pålidelige [8a1e61f6-f86b-4893-96c8-f83764f9e0d6#rs3]. En beskeden mængde ekstra dioxinkilder kan optages på positivlisten, når dioxinfilter og præstationskontrol sikrer overholdelse [17ef68c3-1f2c-43b5-b758-93be3e22b6dc#rs1]. Kan det ikke udelukkes, at risikoaffald overskrider 1 % halogenerede organiske forbindelser, skal grænsen sikres ved vilkår [4875a939-28ce-4dda-8ee4-6bc8127e25df#rs2]. Der skal desuden foretages emissionsmålinger under netop afbrænding af risikoaffaldet [4875a939-28ce-4dda-8ee4-6bc8127e25df#rs3]. Egenkontrol bør principielt omfatte al forurening, og der kan kræves dioxinmålinger ved en betydelig mulig udledning [d09cce59-7fc5-466a-a392-2f6c646427b6#rs4]. De forskellige udfald i de to sager fra 2021 om shredderaffald forklares af, om myndigheden havde forholdt sig til støttebrændernes effekt.",
+   "titel": "Bedste tilgængelige teknik (BAT) som målestok for godkendelse og vilkår",
+   "gaeldende_praksis": "Godkendelse må ikke meddeles, medmindre forureningen forebygges og begrænses ved bedste tilgængelige teknik [2f364f20-67a2-46a3-adf2-026be34ee889#rs3][0c6cb829-5a4b-476a-b16f-8254b9557911#rs2]. Fx er fuldspaltegulv i slagtesvinestalde ikke BAT [2f364f20-67a2-46a3-adf2-026be34ee889#rs3]. Ansøgerens frivillige tiltag kan under konkrete omstændigheder fastsættes som vilkår som BAT [b4164999-8ece-4630-a83e-05c0d5890fb2#rs2]. Nævnet har brugt BREF-dokumenter som målestok: Rensning af syrebadsluft er kun BAT ved opvarmede eller koncentrerede syrebade [32ed0a3d-1c32-4a8a-940b-dfb050788820#rs1]. Både ren og vandig ammoniak ved SCR er BAT [db107aa3-8fb9-4cf8-9c84-06985780cef6#rs2]. En lempet emissionsgrænse kan tiltrædes, når den ligger i den lave ende af BAT-niveauet efter grundige reduktionsforsøg [04a341c8-ea14-464a-a963-1f2250d75c0b#rs2], men ikke når emissionen ligger uden for BAT-niveauet [04a341c8-ea14-464a-a963-1f2250d75c0b#rs3]. Vilkår skal som udgangspunkt være emissionsgrænseværdier, der afspejler BAT. Vilkår om en bestemt teknologi eller om 'mindst mulig forurening' bør undgås [45d577fc-cc4f-43cd-96b7-1aa6f8bc73b6#rs5]. BAT-konklusioner er bindende for vilkårsfastsættelsen. Det gælder også aktiviteter, som konklusionerne beskriver uden at være kerneaktiviteten, fx dampgenvinding ved lastning af skibe med krav om 95 % [248c05f2-5fe7-418d-8c44-e6ed9a0cd54b#rs1]. En konklusion om inddæmning skal opfyldes reelt efter lokalitetens forhold [33619770-8208-4275-97a2-e8ce182b66a9#rs2]. Myndigheden kan afslå lempelser, når de gældende værdier ligger inden for BAT-AEL [1fa0948b-a535-4d36-9371-32b1fa8b5806#rs2], og når et vilkår om maksimal oplagringstid følger af BAT-konklusionerne [0e1b66ea-6a2b-4ec8-9365-4bd904755c6a#rs2]. Findes der ingen grænseværdier eller anbefalinger, fastsættes værdierne konkret, fx på niveau med prøvningsresultater [1deb563f-c10a-4fd3-8a52-ed6b87e7198d#rs1].",
+   "udvikling": "Frem til ca. 2013 brugte nævnet BREF-dokumenterne som vejledende målestok [32ed0a3d-1c32-4a8a-940b-dfb050788820#rs1][db107aa3-8fb9-4cf8-9c84-06985780cef6#rs2][04a341c8-ea14-464a-a963-1f2250d75c0b#rs2]. Fra 2018 lægges bindende BAT-konklusioner til grund efter godkendelsesbekendtgørelsens § 24 [248c05f2-5fe7-418d-8c44-e6ed9a0cd54b#rs1][1fa0948b-a535-4d36-9371-32b1fa8b5806#rs2][33619770-8208-4275-97a2-e8ce182b66a9#rs2][0e1b66ea-6a2b-4ec8-9365-4bd904755c6a#rs2]. Ændringen følger af den EU-retlige og bekendtgørelsesmæssige regelændring og ikke af en ændring i nævnets tilgang.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "248c05f2-5fe7-418d-8c44-e6ed9a0cd54b#rs1",
+    "33619770-8208-4275-97a2-e8ce182b66a9#rs2",
+    "04a341c8-ea14-464a-a963-1f2250d75c0b#rs2",
+    "2f364f20-67a2-46a3-adf2-026be34ee889#rs3"
+   ],
+   "stoettende": [
+    "b4164999-8ece-4630-a83e-05c0d5890fb2#rs2",
+    "db107aa3-8fb9-4cf8-9c84-06985780cef6#rs2",
+    "0c6cb829-5a4b-476a-b16f-8254b9557911#rs2",
+    "32ed0a3d-1c32-4a8a-940b-dfb050788820#rs1",
+    "1deb563f-c10a-4fd3-8a52-ed6b87e7198d#rs1",
+    "45d577fc-cc4f-43cd-96b7-1aa6f8bc73b6#rs5",
+    "04a341c8-ea14-464a-a963-1f2250d75c0b#rs3",
+    "1fa0948b-a535-4d36-9371-32b1fa8b5806#rs2",
+    "0e1b66ea-6a2b-4ec8-9365-4bd904755c6a#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-2ce0fd6bfe635447cf86-5",
+   "periode_fra": "2008-08-01",
+   "periode_til": "2026-05-12",
+   "senest_bekraeftet": "2026-05-12",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Affaldsforbrænding – nye affaldsfraktioner, emissionskontrol og vilkår",
+   "gaeldende_praksis": "Nævnet godkender medforbrænding af nye affaldsfraktioner og tilsidesætter ikke myndighedens faglige vurdering, når følgende er opfyldt: emissionsgrænseværdierne lempes ikke; fuldskalaforsøg eller præstationskontrol viser ingen væsentlig stigning; der er vilkår om maksimalt stofindhold, modtagekontrol og maksimal indfyringsandel; og ovnlinjen opfylder kravene til temperatur, opholdstid, støttebrændere og røggasrensning [2766e700-a096-4715-b65a-62baea24c492#rs2][6427bedd-11a6-4b14-80e1-4c934d19d0f3#rs2]. Resultater fra en begrænset forsøgsafbrænding kan danne grundlag, når affaldet er repræsentativt og målingerne er akkrediterede [8a1e61f6-f86b-4893-96c8-f83764f9e0d6#rs3]. Optagelse af PCB-holdigt affald under grænsen for farligt affald på positivlisten er godtaget, fordi dioxinfilter og præstationskontrol sikrer grænseværdien [17ef68c3-1f2c-43b5-b758-93be3e22b6dc#rs1]. Godkendelsen skal ophæves og hjemvises, hvis myndigheden ikke har forholdt sig til manglende støttebrændere eller til fravigelsesmuligheden [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2], eller ikke har belyst betydningen for slaggens kvalitet [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs3]. Kan det ikke udelukkes, at risikoaffald overstiger 1 % halogenerede forbindelser, skal grænsen sikres ved vilkår [4875a939-28ce-4dda-8ee4-6bc8127e25df#rs2]. Emissionsmålinger skal også ske under afbrænding af den relevante affaldstype [4875a939-28ce-4dda-8ee4-6bc8127e25df#rs3]. Allerede i 1999 krævede nævnet egenkontrol, der giver et troværdigt billede af hele forureningen, herunder dioxinmålinger [d09cce59-7fc5-466a-a392-2f6c646427b6#rs4]. Et vilkår om automatisk indfyringsstop er tilstrækkeligt, når affaldet ligger under grænsen for halogenerede forbindelser [4875a939-28ce-4dda-8ee4-6bc8127e25df#rs1].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -402,52 +287,90 @@
     "4875a939-28ce-4dda-8ee4-6bc8127e25df#rs2"
    ],
    "stoettende": [
+    "d09cce59-7fc5-466a-a392-2f6c646427b6#rs4",
     "4875a939-28ce-4dda-8ee4-6bc8127e25df#rs1",
     "4875a939-28ce-4dda-8ee4-6bc8127e25df#rs3",
     "8a1e61f6-f86b-4893-96c8-f83764f9e0d6#rs3",
     "17ef68c3-1f2c-43b5-b758-93be3e22b6dc#rs1",
-    "0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs3",
-    "d09cce59-7fc5-466a-a392-2f6c646427b6#rs4"
+    "2766e700-a096-4715-b65a-62baea24c492#rs2",
+    "0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs3"
    ],
    "afvigende": [],
-   "id": "pl-2ce0fd6bfe635447cf86-11",
+   "id": "pl-2ce0fd6bfe635447cf86-6",
    "periode_fra": "1999-09-21",
    "periode_til": "2021-03-26",
    "senest_bekraeftet": "2021-03-26",
    "lovskift_efter": []
   },
   {
-   "titel": "Standardvilkårs bindende virkning, fravigelse og supplering",
-   "gaeldende_praksis": "Er en listevirksomhed omfattet af standardvilkår, skal myndigheden fastsætte vilkår i overensstemmelse med dem, og nævnet efterprøver, om vilkårene svarer hertil med de nødvendige undtagelser [972edf08-7e2d-4394-9bed-e880058bcf9b#rs1]. Standardvilkår anses som udgangspunkt for tilstrækkelige, også mod partikelflugt og lugt. Nævnet lægger vægt på, at tilsynsmyndigheden kan gribe ind, hvis gener alligevel opstår [972edf08-7e2d-4394-9bed-e880058bcf9b#rs2] [cb9c5720-1b08-44c2-9226-f421269d287a#rs1] [d919bc28-dbb4-4165-a658-6807e393faad#rs1]. Den valgfrihed, standardvilkårene giver, fx mellem overdækningstyper, respekteres, når den kombineres med egenkontrol [2e65a926-3d35-46d3-b558-ab8d18c6d6e3#rs2]. En emissionsgrænse i et standardvilkår kan fraviges, hvor den reelle anvendelse er meget begrænset og kontrolleres ved journalføring [75d6a060-2755-4c7b-8f49-5f4a754201eb#rs1]. Er virksomheden ikke omfattet af standardvilkårene, kan de bruges som rettesnor [1dc54c95-7376-4078-abfb-19afa13a460c#rs2]. For affaldstyper, der ikke er nævnt i standardvilkårenes anvendelsesområde, fx lettere forurenet jord på genbrugspladser, kan der fastsættes særskilte vilkår [032bcb08-161a-4f8a-b1d0-ac9a763d30a5#rs1] [0ed874bf-48ad-4fa2-8070-c0ad4db1bad7#rs1] [77effcd0-90b2-4b00-a74e-6db6c1b03d5f#rs1] [d1cfc364-92e6-4383-bfa0-79965b4fbbc0#rs1]. De fire sidstnævnte udsagn er fra samme dato, bygger på ikke-verificerede citater og bør tillægges begrænset selvstændig vægt.",
+   "titel": "Godkendelsespligt ved ændring eller udvidelse af godkendt listevirksomhed",
+   "gaeldende_praksis": "En ændring, der indebærer forøget forurening, udløser godkendelsespligt efter § 33, stk. 1, 2. pkt. Forurening omfatter også den potentielle risiko ved håndtering og opbevaring samt gener fra til- og frakørsel. Fx er etablering af nye gyllebeholdere med en tredobling af kapaciteten godkendelsespligtig [26f83b46-1230-4907-861c-c150d781fef9#rs2]. Det samme gælder udskiftning af forudsat uforurenet fyldmateriale med forurenet slagge, uanset at modelberegninger viser overholdelse [8cd89903-68a7-426d-b3d1-4180aa236d21#rs4]. Bestemmelsen fastsætter ingen nedre grænse, men efter nævnets praksis findes der en sådan. Den er overskredet, når flere støjkilder og ændret til- og frakørsel ændrer støjbilledet for boliger [4a1c4a16-1bf3-4cd6-b4a8-003f0148eccc#rs2]. En affaldstype uden for den godkendte positivliste bør afklares ved fornyet ansøgning (tilkendegivelse) [e9471457-223c-42a4-9bb5-2f9087f87595#rs2]. Tæt sammenknyttede ejendomme med fælles drift kan være én virksomhed. Nævnet har dog af hensyn til god tro ladet spørgsmålet afgøre ved senere udvidelser [b7dcc398-d050-48cb-b404-96065c123b81#rs2]. Større reaktortanke med uændret tilladt biomassemængde indebærer ikke øget kapacitet [c27311aa-91d1-4009-b944-3c3684bcca48#rs3]. Afgørende er, om der tilføres nye forurenende anlæg, materialer eller kilder, og om forureningsbilledet reelt ændres.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "972edf08-7e2d-4394-9bed-e880058bcf9b#rs1",
-    "972edf08-7e2d-4394-9bed-e880058bcf9b#rs2",
-    "75d6a060-2755-4c7b-8f49-5f4a754201eb#rs1",
-    "1dc54c95-7376-4078-abfb-19afa13a460c#rs2"
+    "4a1c4a16-1bf3-4cd6-b4a8-003f0148eccc#rs2",
+    "26f83b46-1230-4907-861c-c150d781fef9#rs2",
+    "8cd89903-68a7-426d-b3d1-4180aa236d21#rs4"
    ],
    "stoettende": [
-    "2e65a926-3d35-46d3-b558-ab8d18c6d6e3#rs2",
-    "cb9c5720-1b08-44c2-9226-f421269d287a#rs1",
-    "d919bc28-dbb4-4165-a658-6807e393faad#rs1",
-    "032bcb08-161a-4f8a-b1d0-ac9a763d30a5#rs1",
-    "0ed874bf-48ad-4fa2-8070-c0ad4db1bad7#rs1",
-    "77effcd0-90b2-4b00-a74e-6db6c1b03d5f#rs1",
-    "d1cfc364-92e6-4383-bfa0-79965b4fbbc0#rs1"
+    "b7dcc398-d050-48cb-b404-96065c123b81#rs2",
+    "e9471457-223c-42a4-9bb5-2f9087f87595#rs2",
+    "c27311aa-91d1-4009-b944-3c3684bcca48#rs3"
    ],
    "afvigende": [],
-   "id": "pl-2ce0fd6bfe635447cf86-12",
-   "periode_fra": "2008-11-06",
-   "periode_til": "2020-11-05",
-   "senest_bekraeftet": "2020-11-05",
+   "id": "pl-2ce0fd6bfe635447cf86-7",
+   "periode_fra": "2002-06-26",
+   "periode_til": "2024-12-19",
+   "senest_bekraeftet": "2024-12-19",
    "lovskift_efter": []
   },
   {
-   "titel": "Vilkår der sikrer vurderingens forudsætninger og egnet dokumentation",
-   "gaeldende_praksis": "Nævnet fastsætter vilkår, der sikrer de driftsforudsætninger, som myndighedens vurdering bygger på. Det gælder fx begrænset samtidig drift forudsat i OML-beregninger [128011c0-15b9-4d33-9e17-9e3774571c33#rs2], staldteknik forudsat i ammoniakberegninger [92363e84-68be-4a75-89c0-9950f5f6e53a#rs5] og membraner og inspektion, der holder gasmængden under risikobekendtgørelsens tærskel [7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs2]. Har en virksomhed kapacitet over risikobekendtgørelsens tærskel, kan der fastsættes et vilkår om mængdebegrænsning [031f1a03-8900-4b68-b922-72b0103927c3#rs1]. Halmens beskyttelse mod nedbør er sikret ved vilkår, fordi fugtigheden påvirker emissionerne [1deb563f-c10a-4fd3-8a52-ed6b87e7198d#rs2]. Dokumentationsvilkår skal kunne dokumentere overholdelse af det vilkår, de knytter sig til [d68917bb-7b66-401d-8ec4-f864c59d62e2#rs1]. Driftsvilkår bør kunne kontrolleres, fx ved journalføring [a6985606-4cdf-42f2-a0af-26e43315f61f#rs1]. Krav, der allerede følger af bindende regler, skal ikke gentages som vilkår, men håndhæves direkte [37b4a108-12ee-43ae-9214-69b0d6b34a4f#rs1].",
+   "titel": "Listepunktindplacering og anlægsbegreb",
+   "gaeldende_praksis": "Nævnet efterprøver konkret, hvilket listepunkt en aktivitet hører under. Et biogasanlæg med ansøgt kapacitet over 75 tons om dagen er biologisk behandling af ikke-farligt affald og skal indplaceres på bilag 1 under listepunkt 5.3.b.i [96153bd2-004e-483b-91f9-622267166b5d#rs2]. Oplagring, omlastning og sortering af ikke-farligt affald på en losseplads er ikke dækket af godkendelsen til deponering og er selvstændigt godkendelsespligtig efter K 212, når kapacitetsgrænsen er overskredet [a73dd568-5a90-4981-b680-40203ffd66f2#rs1]. Flishugning og oplag af flis og piller af træstammer, der ikke er affald, er ikke omfattet af et listepunkt. Er produkterne fremstillet af træaffald, sidestilles oplaget med affaldsoplag under K 212 [8ecb9d92-f1b8-410d-adc7-e1cd11fbcdc2#rs2]. Opfyldning af en vejrabat med en større jordmængde er et anlæg, og godkendelsespligten afhænger så af, om jorden er affald [1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs2]. Opbevaring af afgasset gylle fra et biogasanlæg er tiltrådt indplaceret under K 213 uden nærmere begrundelse [1dc54c95-7376-4078-abfb-19afa13a460c#rs1]. Afgørelserne knytter sig til forskellige listepunkter, så praksis er konkret og afhænger af aktivitetens art og af, om materialet er affald.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "96153bd2-004e-483b-91f9-622267166b5d#rs2",
+    "a73dd568-5a90-4981-b680-40203ffd66f2#rs1",
+    "1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs2"
+   ],
+   "stoettende": [
+    "1dc54c95-7376-4078-abfb-19afa13a460c#rs1",
+    "8ecb9d92-f1b8-410d-adc7-e1cd11fbcdc2#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-2ce0fd6bfe635447cf86-8",
+   "periode_fra": "2009-09-02",
+   "periode_til": "2024-01-29",
+   "senest_bekraeftet": "2024-01-29",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Nyttiggørelse eller deponering ved anlæg med affald (K 206)",
+   "gaeldende_praksis": "Efter nævnets praksis er der reelt tale om deponering og ikke nyttiggørelse, hvis et anlæg bruger mere affald end nødvendigt til sit formål [8afb3d81-b5da-4a4c-98d7-03064f300093#rs1][1b421ce8-0023-42b5-8d9b-43332b26f790#rs1]. Jordvolde af affald blev ikke anset for nyttiggørelse, fordi det ikke var dokumenteret, at de kunne opfylde det angivne læ-formål. Kommunen havde inddraget viden fra tilsynsbesøg, og ansøgeren havde trods anmodning ikke dokumenteret behovet [8afb3d81-b5da-4a4c-98d7-03064f300093#rs1]. Omvendt blev slagge og flyveaske som bundsikring i en ensilageplads anset for nyttiggørelse. Restprodukterne erstattede andet tilkørt materiale, de skulle ellers bortskaffes, og anlægget var ikke dimensioneret større end nødvendigt [1b421ce8-0023-42b5-8d9b-43332b26f790#rs1]. Afgørende er den dokumenterede funktion og dimensionering.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "8afb3d81-b5da-4a4c-98d7-03064f300093#rs1",
+    "1b421ce8-0023-42b5-8d9b-43332b26f790#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-2ce0fd6bfe635447cf86-9",
+   "periode_fra": "2025-06-27",
+   "periode_til": "2026-02-04",
+   "senest_bekraeftet": "2026-02-04",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Vilkår der sikrer vurderingens forudsætninger og egnede dokumentationsvilkår",
+   "gaeldende_praksis": "Nævnet gør væsentlige forudsætninger for myndighedens vurdering til vilkår. Det gælder fx begrænset samtidig drift, som OML-beregninger bygger på [128011c0-15b9-4d33-9e17-9e3774571c33#rs2], og den staldteknik, som beregningen af ammoniakpåvirkning af § 3-natur forudsatte [92363e84-68be-4a75-89c0-9950f5f6e53a#rs5]. Det gælder også gastætte membraner og periodisk inspektion, når den oplagrede gasmængde ligger lige under risikobekendtgørelsens tærskel [7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs2]. Har virksomheden kapacitet over tærsklen, kan der fastsættes et vilkår om mængdebegrænsning under tærsklen [031f1a03-8900-4b68-b922-72b0103927c3#rs1]. Nævnet har ligeledes tilføjet vilkår om halmens beskyttelse mod nedbør, fordi fugt påvirker emissionerne [1deb563f-c10a-4fd3-8a52-ed6b87e7198d#rs2], og om lastning via tragt/rør, som allerede var beskrevet i godkendelsen [d919bc28-dbb4-4165-a658-6807e393faad#rs2]. Dokumentationsvilkår skal være egnede til at dokumentere overholdelse af det vilkår, de knytter sig til. Modelberegninger af sædskifte kan ikke dokumentere staldens ammoniakemission [d68917bb-7b66-401d-8ec4-f864c59d62e2#rs1].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -461,49 +384,100 @@
     "92363e84-68be-4a75-89c0-9950f5f6e53a#rs5",
     "031f1a03-8900-4b68-b922-72b0103927c3#rs1",
     "1deb563f-c10a-4fd3-8a52-ed6b87e7198d#rs2",
-    "a6985606-4cdf-42f2-a0af-26e43315f61f#rs1",
-    "37b4a108-12ee-43ae-9214-69b0d6b34a4f#rs1"
+    "d919bc28-dbb4-4165-a658-6807e393faad#rs2"
    ],
    "afvigende": [],
-   "id": "pl-2ce0fd6bfe635447cf86-13",
+   "id": "pl-2ce0fd6bfe635447cf86-10",
    "periode_fra": "2009-12-21",
    "periode_til": "2022-11-13",
    "senest_bekraeftet": "2022-11-13",
    "lovskift_efter": []
   },
   {
-   "titel": "Plangrundlagets betydning for godkendelsesvilkår",
-   "gaeldende_praksis": "Vilkår i en miljøgodkendelse skal være i overensstemmelse med lokalplanens krav, fx om afskærmning af affaldsbehandling i halbygning [0730bd90-f5e4-403a-8342-4c76901c5e70#rs2]. En ændring, der medfører forøget forurening i strid med kommuneplanen, kan kun godkendes med særlige grunde anført i afgørelsen. Nævnet har accepteret en tidsbegrænset lempelse af en støjgrænse i et erhvervs- og industriområde efter en proportionalitetsvurdering af teknisk-økonomiske forhold og alternative placeringer [f21e7bc8-717c-49a9-af40-c052d11383a6#rs6]. Praksis er sparsom.",
+   "titel": "Standardvilkår – bundethed, fravigelse og supplerende vilkår",
+   "gaeldende_praksis": "Er en listevirksomhed omfattet af standardvilkår, skal myndigheden fastsætte vilkår i overensstemmelse med dem. Nævnet efterprøver, om vilkårene svarer til standardvilkårene med de nødvendige undtagelser [972edf08-7e2d-4394-9bed-e880058bcf9b#rs1]. Standardvilkårets valgfrihed mellem fast og tæt overdækning af en slambeholder skal respekteres, når den kombineres med egenkontrol [2e65a926-3d35-46d3-b558-ab8d18c6d6e3#rs2]. Fravigelse af en emissionsgrænse for gasoliefyring er tiltrådt, hvor gasolie kun bruges i meget begrænset omfang og forbruget journalføres [75d6a060-2755-4c7b-8f49-5f4a754201eb#rs1]. Er virksomheden ikke omfattet, kan standardvilkårene bruges som rettesnor, og nævnet kan tilføje manglende vilkår [1dc54c95-7376-4078-abfb-19afa13a460c#rs2]. Affald, der ikke er nævnt i standardvilkårenes anvendelsesområde, kan reguleres med særskilte vilkår efter godkendelsesbekendtgørelsens § 15, stk. 1. Det gælder fx lettere forurenet jord på en genbrugsplads [032bcb08-161a-4f8a-b1d0-ac9a763d30a5#rs1][0ed874bf-48ad-4fa2-8070-c0ad4db1bad7#rs1][77effcd0-90b2-4b00-a74e-6db6c1b03d5f#rs1][d1cfc364-92e6-4383-bfa0-79965b4fbbc0#rs1]. Disse udsagn stammer formentlig fra samme afgørelse og bygger på ikke-verificerede citater. Krav, der følger direkte af bindende regler som slambekendtgørelsen, skal ikke gentages som vilkår, men håndhæves direkte [37b4a108-12ee-43ae-9214-69b0d6b34a4f#rs1].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse på linjen er fra 2016, og standardvilkårsbekendtgørelsen er siden udstedt på ny (nr. 1474 af 12. december 2017).",
+   "ledende": [
+    "972edf08-7e2d-4394-9bed-e880058bcf9b#rs1",
+    "75d6a060-2755-4c7b-8f49-5f4a754201eb#rs1",
+    "1dc54c95-7376-4078-abfb-19afa13a460c#rs2"
+   ],
+   "stoettende": [
+    "2e65a926-3d35-46d3-b558-ab8d18c6d6e3#rs2",
+    "032bcb08-161a-4f8a-b1d0-ac9a763d30a5#rs1",
+    "0ed874bf-48ad-4fa2-8070-c0ad4db1bad7#rs1",
+    "77effcd0-90b2-4b00-a74e-6db6c1b03d5f#rs1",
+    "d1cfc364-92e6-4383-bfa0-79965b4fbbc0#rs1",
+    "37b4a108-12ee-43ae-9214-69b0d6b34a4f#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-2ce0fd6bfe635447cf86-11",
+   "periode_fra": "2008-11-06",
+   "periode_til": "2016-01-25",
+   "senest_bekraeftet": "2016-01-25",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Forsøgsanlæg og tidsbegrænsede godkendelser",
+   "gaeldende_praksis": "Ved forsøgsprojekter kan der i tilfælde med helt særlige hensyn ske en lempeligere vurdering af kravene til oplysninger. Det forudsætter bl.a. et erkendt forskningsbehov, medvirken fra forskningsinstitutioner og en kort tidsbegrænsning uden forhåndsstillingtagen til permanent drift. For sædvanlig permanent produktion er der ikke grundlag for lempelse [c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs2]. Et anlæg, hvis luftemission svarer til håndtering af en normal årsproduktion, kan efter Miljøstyrelsens retningslinjer ikke godkendes midlertidigt som forsøgsanlæg uden emissionsvilkår [d8065aa9-40b8-45e6-8452-d530aff71e3a#rs1]. En godkendelse kan i særlige tilfælde tidsbegrænses igen, når målinger kun dokumenterer overholdelse af lugtgrænser ved lavere kapacitet og visse råvarer [b3237df2-09c4-4bfb-8111-a90006a03e33#rs4]. Godkendelsen bør begrænses til det dokumenterede, men nævnet har undladt ændring, når den faktiske kapacitet svarede hertil og godkendelsen snart udløb [b3237df2-09c4-4bfb-8111-a90006a03e33#rs5].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2017, og forsøgsanlægsretningslinjerne, som praksis støtter sig på, er fra 1987.",
+   "ledende": [
+    "d8065aa9-40b8-45e6-8452-d530aff71e3a#rs1",
+    "b3237df2-09c4-4bfb-8111-a90006a03e33#rs4"
+   ],
+   "stoettende": [
+    "c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs2",
+    "b3237df2-09c4-4bfb-8111-a90006a03e33#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-2ce0fd6bfe635447cf86-12",
+   "periode_fra": "1999-11-11",
+   "periode_til": "2017-12-21",
+   "senest_bekraeftet": "2017-12-21",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Placering, plangrundlag og afslag på grund af gener",
+   "gaeldende_praksis": "Kan en godkendelsespligtig virksomhed ikke drives på stedet uden væsentlige gener for de omboende, herunder fra til- og frakørsel, skal der gives afslag. Det gælder fx slamlagre nær en landsby, hvor lugt og støj erfaringsmæssigt er vanskelige at undgå [fd001173-fc1a-4b41-b7c8-be36330b98f7#rs1]. Vilkår skal være i overensstemmelse med lokalplanens krav. Udendørs sortering og oplag af affald kan derfor ikke tillades, hvor lokalplanen kræver afskærmning i halbygning [0730bd90-f5e4-403a-8342-4c76901c5e70#rs2]. En ændring med forøget forurening i strid med kommuneplanen kræver særlige grunde. En begrænset lempelse af støjgrænsen mod et erhvervsområde er tiltrådt efter en proportionalitetsvurdering af alternativer og aktivitetens tidsbegrænsning [f21e7bc8-717c-49a9-af40-c052d11383a6#rs6]. Praksis er sparsom og meget afhængig af konkrete forhold.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "f21e7bc8-717c-49a9-af40-c052d11383a6#rs6",
+    "fd001173-fc1a-4b41-b7c8-be36330b98f7#rs1",
     "0730bd90-f5e4-403a-8342-4c76901c5e70#rs2"
    ],
-   "stoettende": [],
+   "stoettende": [
+    "f21e7bc8-717c-49a9-af40-c052d11383a6#rs6"
+   ],
    "afvigende": [],
-   "id": "pl-2ce0fd6bfe635447cf86-14",
-   "periode_fra": "2021-11-05",
+   "id": "pl-2ce0fd6bfe635447cf86-13",
+   "periode_fra": "2008-11-07",
    "periode_til": "2021-12-09",
    "senest_bekraeftet": "2021-12-09",
    "lovskift_efter": []
   },
   {
    "titel": "Opsættende virkning af klager over miljøgodkendelser",
-   "gaeldende_praksis": "Hovedreglen er, at en klage over en godkendelse ikke har opsættende virkning. Fravigelse kræver særlige forhold, fx at det er åbenbart, at udnyttelse i klageperioden kan medføre meget væsentlige miljøproblemer. Nævnet lægger vægt på risikoen for uoprettelig skade eller skade, der kun kan genoprettes over lang tid eller ved en større indsats [47317755-0cea-46ec-abdf-4706c2b6d2d5#rs1] [6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2]. Der er lagt vægt på, at støv fra aktiviteter af begrænset omfang sjældent giver sådan skade, at der er vilkår mod støv og udvaskning [6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2], og at et tillæg angår en aktivitet, der allerede foregår, med grænseværdier, der bringes på niveau med jord, der kan bruges frit, eller reduceres [47317755-0cea-46ec-abdf-4706c2b6d2d5#rs1].",
+   "gaeldende_praksis": "Efter nævnets praksis kræver det særlige forhold at fravige hovedreglen om, at en klage over en godkendelse ikke har opsættende virkning. Det kan fx være, hvis det er åbenbart, at udnyttelse i klageperioden kan medføre meget væsentlige miljøproblemer. Nævnet lægger vægt på risikoen for uoprettelig skade eller skade, der kun kan genoprettes over lang tid eller ved større indsats [47317755-0cea-46ec-abdf-4706c2b6d2d5#rs1][6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2]. Opsættende virkning er afslået, hvor der var vilkår mod væsentlige støvgener og mod nedsivning og udvaskning [6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2]. Det er også afslået, hvor et tillæg angik en aktivitet, der allerede foregik, og ændrede grænseværdier enten svarede til kriteriet for frit anvendelig jord eller blev skærpet [47317755-0cea-46ec-abdf-4706c2b6d2d5#rs1].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "47317755-0cea-46ec-abdf-4706c2b6d2d5#rs1",
+    "47317755-0cea-46ec-abdf-4706c2b6d2d5#rs1"
+   ],
+   "stoettende": [
     "6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2"
    ],
-   "stoettende": [],
    "afvigende": [],
-   "id": "pl-2ce0fd6bfe635447cf86-15",
+   "id": "pl-2ce0fd6bfe635447cf86-14",
    "periode_fra": "2022-11-11",
    "periode_til": "2024-10-24",
    "senest_bekraeftet": "2024-10-24",

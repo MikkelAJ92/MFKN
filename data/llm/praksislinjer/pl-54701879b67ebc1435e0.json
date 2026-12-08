@@ -6,7 +6,7 @@
   "key": "støj",
   "klynge": 2
  },
- "antal_udsagn": 122,
+ "antal_udsagn": 124,
  "input_ids": [
   "aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs4",
   "aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs5",
@@ -99,8 +99,10 @@
   "aca7ad73-6939-431d-9bec-6ae29c242e87#rs1",
   "7adbdb34-6963-4ca5-beb7-276918b13ea8#rs2",
   "239b6b52-98d8-4764-9fb1-214382c8062e#rs6",
+  "6d70ee1b-e904-4ae7-ae00-d13081b7654b#rs3",
   "21367075-0081-4d1a-b88f-6942f0995ffb#rs13",
   "f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs3",
+  "d6f9daef-e478-42ac-82ee-56631fd57b9a#rs5",
   "e095d380-6d40-488b-b087-39b26f0ca405#rs8",
   "f9220bb6-e803-4a10-b9e8-2f3177f6d1e7#rs7",
   "5be25c9a-816c-4ce1-b5f9-78b863f6efa3#rs1",
@@ -131,41 +133,39 @@
   "e11ca208-baf3-4e61-b653-de9e849c055b#rs5",
   "a425970c-2ad7-49dd-b94a-027ef316afbb#rs1"
  ],
- "input_hash": "c0a060b56970452c",
+ "input_hash": "5de23da1f03a762f",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_016EDRac9R7x28FsdzjTr4jH",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 35846,
-  "output_tokens": 12293,
+  "input_tokens": 36629,
+  "output_tokens": 11522,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T18:13:50",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Klager over kommunens tilsyn og sagsbehandling ligger uden for nævnets kompetence\",\"gaeldende_praksis\":\"Nævnet behandler ikke klager over, hvordan den lokale miljømyndighed udøver sit tilsyn. Det gælder spørgsmål om tilstrækkeligt tilsyn [U11][U48], om vilkår i en gældende godkendelse eller tilladelse overholdes [U51][U61][U113], og om virksomhedens faktiske drift svarer til ansøgningsmaterialet eller de driftsforhold, der er lagt til grund [U41][U107]. Det gælder også, om forhold forudsat i en tidligere afgørelse er gennemført, fx en støjvold [U84], kontrolstøjmålinger [U93] og den måde, støjmålinger er foretaget på under tilsyn [U36]. Klager over kommunens almindelige sagsbehandling, herunder sagsbehandlingstid, hører heller ikke under nævnet [U32][U33][U101]. Det samme gælder klager over Miljøstyrelsens sagsbehandlingstid [U17] og spørgsmål om inhabilitet hos et kommunalt udvalgsmedlem [U13]. I en klagesag om en godkendelse prøver nævnet alene godkendelsens indhold og vilkår, og tilsynsrelaterede klagepunkter udskilles [U19][U51][U74][U75][U121]. Kan den underliggende tilsynssag ikke påklages, kan nævnet heller ikke tage stilling til partsstatus i den [U30], og tilsynsspørgsmål falder generelt uden for nævnets kompetence [U29][U69]. Nævnet henviser klageren til det kommunale tilsyn, som efter kommunestyrelsesloven selv beslutter, om der skal rejses en tilsynssag [U114][U118]. Praksis er ensartet og afhænger ikke af konkrete fakta; det afgørende er alene, om klagepunktet angår tilsyn og håndhævelse frem for afgørelsens indhold.\",\"udvikling\":\"Den instans, nævnet henviser til, har skiftet med den kommunale tilsynsstruktur: statsamtmanden i 2006 [U19], statsforvaltningen i 2010–2016 [U32][U33][U36][U41][U48][U69] og Ankestyrelsen fra 2017 [U74][U75][U101][U107][U113][U114][U118][U121]. Der er tale om en institutionel ændring og ikke om en ændring i nævnets praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U32\",\"U48\",\"U114\",\"U118\"],\"stoettende\":[\"U11\",\"U13\",\"U17\",\"U19\",\"U29\",\"U30\",\"U33\",\"U36\",\"U41\",\"U51\",\"U61\",\"U69\",\"U74\",\"U75\",\"U84\",\"U93\",\"U101\",\"U107\",\"U113\",\"U121\"],\"afvigende\":[]},{\"titel\":\"Prøvelsen afgrænses af den påklagede afgørelse\",\"gaeldende_praksis\":\"Nævnet tager alene stilling til den påklagede afgørelse. Klagepunkter om forhold, som afgørelsen ikke omhandler eller regulerer, behandles ikke [U72][U80]. Eksempler er aktiviteter, som en godkendelse ikke omfatter [U5], fremtidige arrangementer ved en afgørelse om ét arrangement [U6], støj fra anlægsfasen og ekspropriation [U80], nedsivning af overfladevand [U85], lugt og anden støj uden for et støjpåbud [U55], en byggesag [U87] og potentielle fremtidige projekter ved screening [U88]. Tidligere eller selvstændige afgørelser prøves ikke under en klage over en senere afgørelse: en tidligere godkendelse, som underinstansen afviste at realitetsbehandle [U12], virksomhedens oprindelige etablering ved klage over et tillæg [U108] og en afgørelse om ikke VVM-pligt, som der ikke er klaget selvstændigt over [U115]. Vilkår, der indholdsmæssigt er overført uændret fra en tidligere godkendelse, prøves ikke ved revurdering, selv om ordlyden er præciseret [U116]. Efterfølgende ændringer på virksomheden indgår heller ikke [U56]. Nævnet tager stilling til det ansøgte projekt og den valgte placering, ikke til alternativer, som klageren anviser [U39]. Klagens genstand fastlægges ud fra klagens formulering [U102]. Udfaldet afhænger af, hvad den påklagede afgørelse konkret regulerer.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U72\",\"U80\",\"U115\",\"U116\"],\"stoettende\":[\"U5\",\"U6\",\"U12\",\"U39\",\"U55\",\"U56\",\"U85\",\"U87\",\"U88\",\"U102\",\"U108\"],\"afvigende\":[]},{\"titel\":\"Krav om en påklagelig førsteinstansafgørelse\",\"gaeldende_praksis\":\"Nævnet er klageinstans for administrative afgørelser og kan ikke tage stilling til et spørgsmål, før førsteinstansen har truffet afgørelse om det [U49]. Har kommunen igangsat, men ikke afsluttet, behandlingen af en henvendelse om gener, foretager nævnet sig ikke yderligere [U27]. Klagepunkter om gener, som den påklagede afgørelse ikke angår, kan ikke behandles, når kommunen endnu ikke har truffet afgørelse om dem [U106]. Et spørgsmål om et områdes status, som kommunen ikke har afgjort, henvises til kommunens fornyede behandling [U34]. En kommunes udtalelse til statsforvaltningen i en tilsynssag er ikke en afgørelse [U28]. Det samme gælder, når klagen ikke angiver, hvilken afgørelse der klages over [U77]. Omvendt anså nævnet kommunens breve for afgørelser, når kommunen med dem endeligt havde tilkendegivet, at den ikke ville gribe ind over for virksomheden i anledning af støjklagerne [U86]. Det afgørende er, om myndigheden endeligt har taget stilling over for klageren.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U49\",\"U27\",\"U28\",\"U86\"],\"stoettende\":[\"U34\",\"U77\",\"U106\"],\"afvigende\":[]},{\"titel\":\"Ejendomsværdiforringelse og erstatning ligger uden for nævnets kompetence\",\"gaeldende_praksis\":\"Nævnet tager ikke stilling til erstatningsspørgsmål. Sådanne spørgsmål henvises til domstolene efter almindelige erstatningsretlige regler [U4][U82][U91][U109]. Ejendomsværdiforringelse hos omboende er ikke et kriterium ved godkendelse af et husdyrbrug [U31] og indgår heller ikke i sager efter miljøbeskyttelsesloven [U82][U91][U109]. I VVM-sager er klagepunkter om værditab, om erstatningsansvar for helbredsskader og om projektets hensigtsmæssighed ikke retlige spørgsmål, som nævnet kan behandle [U81][U92]. Det samme gælder erstatning for drænskader og fravigelse af gæsteprincippet ved en § 25-tilladelse [U94]. Praksis er ensartet og uafhængig af konkrete fakta.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U82\",\"U92\",\"U109\"],\"stoettende\":[\"U4\",\"U31\",\"U81\",\"U91\",\"U94\"],\"afvigende\":[]},{\"titel\":\"Klagepunkter efter planloven og anden lovgivning uden for nævnets kompetence\",\"gaeldende_praksis\":\"Nævnet behandler ikke klagepunkter om plangrundlaget, lokalplaner, lokalplandispensationer eller miljørapporter til lokalplaner. Disse hører under Planklagenævnet [U81][U98][U99][U103][U112][U117][U119][U121]. Sådanne klagepunkter oversendes normalt til Planklagenævnet [U112][U119]. Har klageren allerede klaget dertil, videresendes klagen dog ikke [U99]. Allerede i 1999 afviste nævnet at tage stilling til et samlet planlægningsmæssigt grundlag for placering af anlæg og til forhold reguleret af slambekendtgørelsen [U8]. Forhold efter vandforsyningsloven [U11] og byggeloven [U57] kan heller ikke inddrages. En fejlagtig klagevejledning giver ikke nævnet kompetence; nævnet beder i stedet om videresendelse til den kompetente instans [U57]. I sager efter miljøbeskyttelsesloven inddrages kun forhold, som loven regulerer; derfor blev lysgener ikke behandlet [U79]. Nævnet kan heller ikke pålægge andre myndigheder, fx Arbejdstilsynet, at foretage vurderinger [U100].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U99\",\"U117\",\"U119\",\"U57\"],\"stoettende\":[\"U8\",\"U11\",\"U79\",\"U81\",\"U98\",\"U100\",\"U103\",\"U112\",\"U121\"],\"afvigende\":[]},{\"titel\":\"Genoptagelse af afsluttede klagesager\",\"gaeldende_praksis\":\"Nævnet genoptager en afsluttet sag i tre tilfælde: (1) når der er fremkommet nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald, (2) når der er sket en væsentlig ændring i retsgrundlaget med tilbagevirkende kraft, eller (3) når der er begået væsentlige sagsbehandlingsfejl [U38][U53][U68][U76][U105]. En tidligere formulering lagde vægt på retlige mangler eller relevante nye oplysninger med væsentlig betydning for udfaldet [U43]. Der genoptages ikke, når anmodningen gentager synspunkter, der allerede indgik i afgørelsen [U14][U46], eller alene indeholder argumenter uden nye faktiske oplysninger [U43][U47]. Det samme gælder, når den påberåbte rapport allerede var indsendt [U38] eller bygger på samme erfaringsgrundlag som den oprindelige vurdering [U89]. Nye oplysninger skal gøre det muligt at vurdere, hvilken anden afgørelse der skulle være truffet, og økonomiske konsekvenser er ikke tilstrækkelige [U37]. Oplysninger om senere ændrede forhold på virksomheden er ikke nye oplysninger om de oprindelige forhold [U111]. Der genoptages heller ikke, når en genoptagelse ikke kan føre til et strengere resultat [U52], når den tidligere godkendelse er ophævet ved en ny [U76], eller når der alene er tale om en fejlagtig bekendtgørelseshenvisning [U53] eller en indsigelse mod generelle konsekvenser af en konkret afgørelse [U105]. Nævnet kan lægge en tilsynsmyndigheds redegørelse til grund frem for klagerens egne iagttagelser [U35]. Bedømmelsen er konkret og drejer sig om, hvorvidt de nye oplysninger har væsentlig betydning for udfaldet.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U53\",\"U68\",\"U89\",\"U105\",\"U111\"],\"stoettende\":[\"U14\",\"U35\",\"U37\",\"U38\",\"U43\",\"U46\",\"U47\",\"U52\",\"U76\"],\"afvigende\":[]},{\"titel\":\"Bortfald af klagesager ved manglende aktualitet\",\"gaeldende_praksis\":\"Har en påklaget afgørelse mistet sin aktualitet, foretager nævnet sig ikke yderligere og tager ikke stilling til klagepunkterne. Det gælder, når den støjende aktivitet er ophørt [U40], når alle aktiviteter omfattet af påbuddet er gennemført [U59], og når et tidsbegrænset påbud er udløbet [U64]. Det gælder også, når et påbud er erstattet af et nyt [U120], og når påbuddet bygger på en beslutning, som nævnet har fundet ugyldig [U60]. En efterfølgende afgørelse, der alene ændrer et påklaget påbud, bortfalder, når nævnet ændrer det oprindelige påbud [U58]. Er reguleringen ved lov afløst af anden regulering, gør hverken en tilkendegivelse om mulige fremtidige ændringer eller Århuskonventionen klagen aktuel [U65][U66]. Det afgørende er, om afgørelsen fortsat har retsvirkning for parterne.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U40\",\"U59\",\"U120\",\"U66\"],\"stoettende\":[\"U58\",\"U60\",\"U64\",\"U65\"],\"afvigende\":[]},{\"titel\":\"Valg og nye vurderinger tilkommer førsteinstansen\",\"gaeldende_praksis\":\"Nævnet overlader i almindelighed nye vurderinger til førsteinstansen, så klageadgangen bevares. Det gælder vurderinger på grundlag af nye ansøgninger, et fornyet oplysningsgrundlag eller ny plan. Findes der flere mulige støjdæmpende tiltag, skal førsteinstansen vælge mellem dem; nævnet ophæver og hjemviser derfor frem for selv at fastsætte vilkår [U78]. En verserende klagesag kunne ikke begrunde, at klageinstansen realitetsbehandlede en senere afgørelse uden klageberettiget klager, da det tilkommer førsteinstansen at vurdere nye ansøgninger [U10]. Verserende klager hindrer heller ikke myndigheden i at afgøre nye ansøgninger [U70]. Afviger oplysninger i en klage fra underinstansens grundlag, er det underinstansen, der tager stilling til en fornyet vurdering [U15]. Det gælder også betydningen af en planretningslinje vedtaget efter hjemvisning [U18], revision af en udledningstilladelse efter udløbet retsbeskyttelse [U21] og senere ændringer på virksomheden [U111]. Hvor langt princippet rækker, afhænger af, om der skal foretages valg eller nye skøn.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U78\",\"U10\",\"U111\"],\"stoettende\":[\"U15\",\"U18\",\"U21\",\"U70\"],\"afvigende\":[]},{\"titel\":\"Inddragelse af oplysninger fremkommet efter den påklagede afgørelse\",\"gaeldende_praksis\":\"Nævnets prøvelse omfatter både retlige og faktiske spørgsmål. Nævnet kan derfor inddrage nye oplysninger, der er fremkommet efter den påklagede afgørelse, fx en støjrapport indsendt under klagesagen [U97]. Det kan også inddrage kontrolmålinger foretaget efter vilkår i den godkendelse, der er under behandling, da myndigheden skal forhåndsvurdere, om vilkårene kan overholdes [U44]. Derimod tager nævnet ikke stilling til efterfølgende fysiske ændringer på virksomheden [U56]. Sådanne ændringer skal vurderes af godkendelsesmyndigheden [U111]. Skillelinjen går mellem nye oplysninger om det godkendte projekt og ændringer af projektet. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U44\",\"U97\"],\"stoettende\":[\"U56\",\"U111\"],\"afvigende\":[]},{\"titel\":\"Klagefrist og rettidighed\",\"gaeldende_praksis\":\"En klage modtaget efter fristens udløb afvises [U26][U62]. Klagefristen begynder ikke at løbe over for klageren, hvis afgørelsen ikke er offentliggjort selvstændigt, og klageren ikke er gjort bekendt med klagemuligheden. Det gælder også, selv om afgørelsen er omtalt andetsteds [U3]. Fristen løber heller ikke, før klagerens repræsentant er underrettet, selv om adressatvirksomheden har fået afgørelsen [U9]. En klage indgivet til den påklagede myndighed kan efter et enkelt, ikke citatverificeret udsagn anses for rettidig, når klagevejledningen ikke angiver fristens længde [U20]. Klageren bærer risikoen for forsinkelse eller bortkomst ved fremsendelse pr. e-mail, herunder ved skrivefejl i adressen. Nævnet lagde her vægt på, at klagevejledningen var korrekt [U22][U23]. En klage indgivet rettidigt i klageportalen til den forkerte klageinstans og derefter til nævnet inden for en fastsat frist anses for rettidig, og fristen afskærer ikke supplerende indlæg [U90]. Hvert delspørgsmål bygger kun på én til to afgørelser, og udfaldet afhænger af underretningen og klagevejledningens kvalitet.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Reglerne om risiko ved e-mailfremsendelse bygger på afgørelser fra 2007–2008, før klageportalen, som indgår i en afgørelse fra 2020; den seneste afgørelse i linjen er fra 2020.\",\"ledende\":[\"U3\",\"U23\",\"U90\"],\"stoettende\":[\"U9\",\"U20\",\"U22\",\"U26\",\"U62\"],\"afvigende\":[]},{\"titel\":\"Klagers retlige interesse i manglende høring af andre\",\"gaeldende_praksis\":\"En klager, der selv er blevet partshørt, har ikke den fornødne retlige interesse i at få prøvet, om myndigheden burde have hørt andre naboer eller omboende. Klagepunktet afvises fra realitetsbehandling [U96][U104]. Allerede i 2005 foretog nævnet sig ikke videre, når de pågældende tredjemænd ikke selv havde klaget, og klageren ikke repræsenterede dem [U16]. Det afgørende er, at klageren selv er hørt og ikke repræsenterer de øvrige.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U104\",\"U96\"],\"stoettende\":[\"U16\"],\"afvigende\":[]},{\"titel\":\"Sagsbehandlingsmangler og påbuds og godkendelsers gyldighed\",\"gaeldende_praksis\":\"Har myndigheden dokumenteret, at et partshørings- eller varslingsbrev er afsendt, og er der ikke grundlag for at betvivle, at det er kommet frem, anses høringen for foretaget [U50][U83]. Ved den vurdering lagde nævnet vægt på, at brevet ikke var kommet retur, og at der ikke var uregelmæssigheder i postomdelingen. En mindre unøjagtighed i postnummerbetegnelsen var uden betydning [U83]. Mangelfuld behandling af en aktindsigtsanmodning medførte ikke ugyldighed, da fuld aktindsigt var givet, og klageren havde kunnet udtale sig under klagesagen [U63]. Redaktionelle fejl og uklarheder af underordnet betydning krævede ikke rettelse og fornyet høring [U71]. Nævnet har understreget, at begrundelsen skal fremgå af selve afgørelsen, og at det påhviler myndigheden at indhente nødvendige oplysninger fra omboende [U54]. Udfaldet afhænger af, om manglen konkret har haft betydning for parten eller er blevet afhjulpet.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U83\",\"U63\"],\"stoettende\":[\"U50\",\"U54\",\"U71\"],\"afvigende\":[]},{\"titel\":\"Ny frist for efterkommelse af påbud efter klagebehandling\",\"gaeldende_praksis\":\"Ved stadfæstelse af et påbud kan nævnet udskyde eller fastsætte nye frister for efterkommelse. Det skete under hensyn til en lang klagesagsbehandling [U42], og når klagen havde haft opsættende virkning, i den konkrete sag med 1 måned fra nævnets afgørelse [U73]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U73\"],\"stoettende\":[\"U42\"],\"afvigende\":[]},{\"titel\":\"VVM-redegørelsens behandling af foreslåede alternativer\",\"gaeldende_praksis\":\"Alternative forslag modtaget i den indledende offentlighedsfase skal behandles i VVM-redegørelsen. Det er ikke tilstrækkeligt at nævne dem og afvise dem ud fra en helhedsvurdering med en kort bemærkning om, at de ikke løser problemet [U2]. Krav blev anset for opfyldt, når alternativerne var refereret og belyst i redegørelsen [U1]. Praksis bygger på afgørelser af samme dato efter bekendtgørelsen af 17.12.91.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger alene på afgørelser fra 1994 efter bekendtgørelsen af 17.12.91, og retsgrundlaget for miljøvurdering kan siden være ændret.\",\"ledende\":[\"U2\"],\"stoettende\":[\"U1\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:33",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Klager over kommunens tilsyn og sagsbehandling falder uden for nævnets kompetence\",\"gaeldende_praksis\":\"Nævnet behandler ikke klager over den måde, tilsynsmyndigheden udøver sin tilsynspligt på. Det gælder både om tilsynet er tilstrækkeligt eller behæftet med fejl [U11, U48, U120], om virksomheden overholder vilkår i en gældende godkendelse eller de driftsforhold, der er forudsat i ansøgning eller støjrapport [U41, U51, U61, U109], og om forudsatte foranstaltninger som en støjvold er gennemført [U84]. Det samme gælder gennemførelsen af kontrolstøjmålinger [U36, U94] og kommunens håndhævelse af vilkår i en § 25-tilladelse [U115]. I en klagesag om en godkendelse, et tillæg eller et påbud tager nævnet derfor alene stilling til afgørelsens indhold og vilkår [U19, U51, U69, U74, U75]. Klager over kommunens generelle sagsbehandling, herunder sagsbehandlingstid, henvises ligeledes til den myndighed, der fører tilsyn med kommunerne [U32, U33, U103]. Det samme gælder spørgsmål om inhabilitet i et kommunalt udvalg [U13]. Kan den underliggende tilsynssag ikke påklages, kan nævnet heller ikke tage stilling til et spørgsmål om partsstatus i den [U30]. Klager over Miljøstyrelsens sagsbehandlingstid blev henvist til Miljøministeriets departement [U17]. Det afgørende er, om klagepunktet angår tilsyn og håndhævelse frem for selve den påklagede afgørelse. Dette er indarbejdet praksis, som gentages uden nærmere begrundelse.\",\"udvikling\":\"Henvisningsinstansen har ændret sig med tilsynsstrukturen, uden at nævnets praksis er ændret. I 2006 blev der henvist til statsamtmanden [U19]. I 2009–2016 blev der henvist til statsforvaltningen [U32, U33, U36, U41, U48, U69]. Fra 2017 henvises der til Ankestyrelsen efter kommunestyrelsesloven [U74, U75, U103, U109, U115, U116, U120, U123].\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U48\",\"U32\",\"U120\",\"U116\",\"U109\"],\"stoettende\":[\"U11\",\"U19\",\"U29\",\"U33\",\"U36\",\"U41\",\"U51\",\"U61\",\"U69\",\"U74\",\"U75\",\"U84\",\"U94\",\"U103\",\"U115\",\"U123\",\"U17\",\"U13\",\"U30\"],\"afvigende\":[]},{\"titel\":\"Betingelser for genoptagelse af afsluttede klagesager\",\"gaeldende_praksis\":\"Nævnet genoptager en afsluttet sag i tre tilfælde: når der fremkommer nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald; når der er væsentlige nye retlige forhold, dvs. en ændring af retsgrundlaget med tilbagevirkende kraft; eller når der er begået væsentlige sagsbehandlingsfejl [U38, U43, U53, U68, U76, U107]. Synspunkter, der allerede indgik i den oprindelige afgørelse, begrunder ikke genoptagelse [U14, U46]. Det samme gælder materiale, der allerede var indsendt [U38], og argumenter uden nye faktiske oplysninger [U43, U47]. En nyere rapport, der bygger på samme erfaringsgrundlag som den oprindelige vurdering, er heller ikke tilstrækkelig [U89]. Nye oplysninger skal gøre det muligt at vurdere, hvilken anden afgørelse nævnet skulle have truffet. Økonomiske konsekvenser ændrer ikke herved [U37]. Oplysninger om senere ændrede forhold på virksomheden er ikke nye oplysninger om de oprindelige forhold og må vurderes af godkendelsesmyndigheden [U113]. Indsigelser mod påståede generelle konsekvenser af en konkret afgørelse udgør ikke en fejl [U107]. En fejlagtig henvisning til et bekendtgørelsesnummer førte heller ikke til genoptagelse [U53]. Genoptagelse afvises også, hvor den ikke kan føre til et strengere resultat end det allerede gældende [U52], eller hvor den tidligere godkendelse er ophævet ved en ny, stadfæstet godkendelse [U76]. Ved vurderingen af nye faktiske oplysninger kan nævnet lægge en myndigheds tilsynsredegørelse til grund frem for klagernes egne iagttagelser [U35].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U43\",\"U68\",\"U89\",\"U113\",\"U107\"],\"stoettende\":[\"U14\",\"U35\",\"U37\",\"U38\",\"U46\",\"U47\",\"U52\",\"U53\",\"U76\"],\"afvigende\":[]},{\"titel\":\"Prøvelsen afgrænses af den påklagede afgørelses indhold\",\"gaeldende_praksis\":\"Nævnet behandler kun klagepunkter om forhold, som den påklagede afgørelse regulerer [U72, U80]. Klagepunkter om aktiviteter uden for en godkendelse afvises, fx anden skydning [U5], støj fra anlægsfasen eller ekspropriation [U80], nedsivning af overfladevand [U85] og lugt eller anden støj, der ikke er omfattet af et støjpåbud [U55]. Det samme gælder ønsker om forbud mod fremtidige arrangementer [U6], fremtidige projekter ved screening [U88] og forhold vedrørende en byggesag [U87]. Ved klage over et tillæg prøves ikke virksomhedens oprindelige etablering [U110]. Indsigelser mod tidligere selvstændige afgørelser kræver selvstændig, rettidig klage. Det gælder både VVM-afgørelser [U117] og afgørelser, som underinstansen afviste som for sent påklaget [U12]. Overførte, uændrede vilkår prøves ikke ved en revurdering, heller ikke hvis ordlyden alene er præciseret [U118]. Nævnet tager stilling til det ansøgte projekt og den valgte placering, ikke til alternativer anvist af klager [U39]. Klagens genstand fastlægges ud fra klagens formulering [U104]. Efter miljøbeskyttelsesloven inddrages kun forhold, som loven regulerer, og derfor ikke lysgener [U79]. Inden for den påklagede afgørelse kan nævnet dog prøve vilkår, som ikke er specifikt påklaget, når de har væsentlig miljømæssig betydning [U7].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U72\",\"U80\",\"U110\",\"U117\",\"U118\"],\"stoettende\":[\"U5\",\"U6\",\"U12\",\"U39\",\"U55\",\"U79\",\"U85\",\"U87\",\"U88\",\"U104\",\"U7\"],\"afvigende\":[]},{\"titel\":\"Krav om en påklagelig førsteinstansafgørelse\",\"gaeldende_praksis\":\"Nævnet er klageinstans for afgørelser truffet i første instans og kan ikke tage stilling til et spørgsmål, før kommunen har truffet afgørelse om det [U49]. Har kommunen igangsat, men ikke afsluttet, behandlingen af en henvendelse om gener, foreligger der ingen påklagelig afgørelse [U27, U108]. Det samme gælder spørgsmål, som kommunen ikke har afgjort, fx et områdes planmæssige status. Sådanne spørgsmål henvises til kommunens fornyede behandling [U34]. En kommunes udtalelse til statsforvaltningen i en verserende tilsynssag er ikke en afgørelse [U28]. Det afgørende er, om myndigheden har truffet en endelig stillingtagen. Breve, hvor kommunen endeligt tilkendegiver, at den ikke vil gribe ind over for støj, er afgørelser i forvaltningsretlig forstand [U86]. Fremgår det ikke af klagen, hvilken afgørelse der klages over, foretager nævnet sig ikke yderligere [U77].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U49\",\"U27\",\"U28\",\"U86\"],\"stoettende\":[\"U34\",\"U77\",\"U108\"],\"afvigende\":[]},{\"titel\":\"Forhold reguleret af anden lovgivning – planlov, byggelov m.v.\",\"gaeldende_praksis\":\"Klagepunkter om plangrundlaget, herunder lokalplaners gyldighed, dispensationer fra lokalplaner, lokalplaner med miljørapport og støjberegning forud for lokalplanvedtagelse, ligger uden for nævnets kompetence og hører under Planklagenævnet [U81, U100, U101, U105, U114, U119, U121, U123]. Nævnet oversender sådanne klagepunkter til Planklagenævnet [U114, U121]. Har klager allerede selv klaget dertil, videresendes klagepunkterne dog ikke [U101]. Tidligere afviste nævnet på samme måde at tage stilling til et samlet planlægningsmæssigt grundlag for placering af anlæg [U8]. Nævnet behandler heller ikke forhold efter vandforsyningsloven [U11] eller byggelovgivningen. En fejlagtig klagevejledning til nævnet giver ikke kompetence, og klagen videresendes til den rette instans [U57]. Nævnet kan ikke pålægge Arbejdstilsynet at foretage vurderinger [U102].\",\"udvikling\":\"Henvisningen til Planklagenævnet ses i udsagnene fra 2019 og frem [U81, U100]. Det afspejler den institutionelle placering af plansager og ikke en ændring af nævnets praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U100\",\"U101\",\"U114\",\"U121\",\"U57\"],\"stoettende\":[\"U8\",\"U11\",\"U81\",\"U102\",\"U105\",\"U119\",\"U123\"],\"afvigende\":[]},{\"titel\":\"Værdiforringelse og erstatning ligger uden for nævnets prøvelse\",\"gaeldende_praksis\":\"Ejendomsværdiforringelse er ikke et kriterium ved vurderingen af en godkendelse, og nævnet behandler ikke klagepunkter herom [U31, U82, U91, U111]. Det gælder også i VVM- og miljøvurderingssager, hvor værditab, erstatningsansvar for helbredsskader og et projekts hensigtsmæssighed ikke er retlige spørgsmål, nævnet kan prøve [U81, U93]. Erstatningskrav må rejses ved domstolene efter almindelige erstatningsretlige regler [U4, U82, U93, U111]. Tilsvarende kan forhold, som miljøvurderingsloven ikke regulerer, fx gæsteprincippet og erstatningsperiode for drænskader, ikke prøves under en klage over en § 25-tilladelse [U96].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U82\",\"U93\",\"U111\"],\"stoettende\":[\"U4\",\"U31\",\"U81\",\"U91\",\"U96\"],\"afvigende\":[]},{\"titel\":\"Klagesager, der har mistet aktualitet\",\"gaeldende_praksis\":\"Har den påklagede afgørelse ikke længere aktualitet, foretager nævnet sig ikke yderligere eller betragter sagen som bortfaldet uden at tage stilling til klagepunkterne. Det gælder, når den midlertidige støjende aktivitet er ophørt [U40], når alle aktiviteter omfattet af påbuddet er gennemført [U59], og når et tidsbegrænset strakspåbud er udløbet [U64]. Det gælder også, når påbuddet er erstattet af et nyt påbud [U122], eller når det bygger på en beslutning, som nævnet har fundet ugyldig [U60]. En efterfølgende afgørelse, der alene ændrer et påklaget påbud, bortfalder, når nævnet ændrer det oprindelige påbud [U58]. Er reguleringen afløst ved lov, gør hverken en ministers tilkendegivelse om mulige fremtidige ændringer eller Århuskonventionen klagen aktuel. En lovgivningsmæssig fravigelse af miljøbeskyttelsesloven udvider heller ikke nævnets kompetence [U65, U66].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U40\",\"U59\",\"U122\",\"U64\"],\"stoettende\":[\"U58\",\"U60\",\"U65\",\"U66\"],\"afvigende\":[]},{\"titel\":\"Klagefrist og rettidighed\",\"gaeldende_praksis\":\"Klager indgivet efter klagefristens udløb afvises [U26, U62]. Klageren bærer risikoen for forsinkelse eller bortkomst ved fremsendelse pr. e-mail [U22]. Det gælder også, når en skrivefejl i adressen bevirker, at klagen først når frem efter fristen, når afgørelsen havde korrekt klagevejledning [U23]. Fristen løber derimod ikke, når en VVM-afgørelse ikke er offentliggjort selvstændigt, og klageren ikke er gjort bekendt med klagemuligheden [U3]. Fristen løber heller ikke, før klagerens repræsentant i sagen er underrettet [U9]. En klage, der er indgivet rettidigt i klageportalen til den forkerte klageinstans og herefter til nævnet inden for en fastsat frist, er rettidig. Fristen afskærer ikke supplerende indlæg [U90]. Om mangelfuld klagevejledning og klager, der ikke er videresendt af underinstansen, foreligger kun et udsagn med uverificeret citat [U20]. Udfaldet afhænger af, om fejlen ligger hos klageren eller hos myndigheden, herunder om klagevejledningen var korrekt.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U23\",\"U22\",\"U3\",\"U90\"],\"stoettende\":[\"U9\",\"U26\",\"U62\",\"U20\"],\"afvigende\":[]},{\"titel\":\"Klagers retlige interesse i manglende høring af andre\",\"gaeldende_praksis\":\"En klager, der selv er blevet partshørt, har ikke den fornødne retlige interesse i at få efterprøvet, om andre naboer eller omboende burde have været hørt. Klagepunktet afvises fra realitetsbehandling [U98, U106]. Tilsvarende foretog nævnet sig ikke videre i en klage over manglende høring af institutioner, som ikke selv havde klaget, og som klageren ikke repræsenterede [U16]. Det afgørende er, at klageren selv er hørt og ikke repræsenterer de andre.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U106\",\"U98\"],\"stoettende\":[\"U16\"],\"afvigende\":[]},{\"titel\":\"Partshøring – dokumentation for afsendelse\",\"gaeldende_praksis\":\"Har myndigheden dokumenteret, at et varslings- eller høringsbrev er sendt til parten, og er der ikke grundlag for at betvivle, at det er kommet frem, anses partshøringen for foretaget. Påbuddet eller afgørelsen er da ikke ugyldig [U50, U83]. Nævnet har lagt vægt på, at brevet ikke kom retur, og at der ikke var oplysninger om uregelmæssigheder i postomdelingen. En mindre unøjagtighed i postnummerbetegnelsen var uden betydning [U83]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U83\",\"U50\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Formelle fejl og deres betydning for afgørelsens gyldighed\",\"gaeldende_praksis\":\"Formelle fejl fører kun til ugyldighed, hvis de er væsentlige. Mangelfuld behandling af aktindsigtsanmodninger medførte ikke ugyldighed, når fuld aktindsigt senere var givet, og klager havde kunnet udtale sig under klagesagen [U63]. Redaktionelle fejl og uklarheder af underordnet betydning krævede ikke rettelse og fornyet høring [U71]. Henvisning til en afløst bekendtgørelse var uvæsentlig, når reguleringen var videreført [U95]. En fejlagtig henvisning til et bekendtgørelsesnummer begrundede heller ikke genoptagelse [U53]. En konsultents ansvarsfraskrivelse i bilag til en VVM-redegørelse gør ikke redegørelsen ugyldig, da myndigheden må stå inde for indholdet [U92]. Myndigheden har ikke pligt til at besvare eller imødekomme høringsindsigelser [U112]. Nævnet har dog påpeget, at begrundelsen skal fremgå af selve afgørelsen, og at det er myndighedens ansvar at oplyse sagen, herunder over for omboende [U54]. Afgørende er, om fejlen har kunnet påvirke afgørelsens indhold eller klagerens varetagelse af sine interesser.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U63\",\"U71\",\"U95\"],\"stoettende\":[\"U53\",\"U92\",\"U112\",\"U54\"],\"afvigende\":[]},{\"titel\":\"Spørgsmål, der overlades til førsteinstansen\",\"gaeldende_praksis\":\"Det tilkommer som udgangspunkt førsteinstansen at tage stilling til, om nye ansøgninger eller et fornyet oplysningsgrundlag kan begrunde en ny afgørelse. En verserende klagesag giver ikke nævnet adgang til at realitetsbehandle en senere afgørelse uden klageberettiget klager [U10]. Foreligger der flere mulige støjdæmpende tiltag, skal førsteinstansen vælge mellem dem, så klageadgangen bevares. Nævnet ophæver og hjemviser derfor i stedet for selv at fastsætte vilkår [U78]. Ved afvisning eller hjemvisning overlades det til underinstansen at vurdere nye faktiske oplysninger [U15], senere vedtagne planretningslinjer [U18] og revision af en udledningstilladelse, hvis retsbeskyttelse er udløbet [U21]. Det samme gælder spørgsmål, som kommunen ikke har afgjort [U34], og senere ændringer på virksomheden [U113]. Verserende klager er ikke til hinder for, at myndigheden afgør nye ansøgninger fra samme virksomhed [U70].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U78\",\"U10\",\"U113\"],\"stoettende\":[\"U15\",\"U18\",\"U21\",\"U34\",\"U70\"],\"afvigende\":[]},{\"titel\":\"Inddragelse af oplysninger fremkommet efter den påklagede afgørelse\",\"gaeldende_praksis\":\"Nævnets prøvelse omfatter både retlige og faktiske spørgsmål. Nævnet kan derfor inddrage nye oplysninger om det påklagede projekt, der er fremkommet efter afgørelsen. Det gælder fx kontrolstøjmålinger foretaget efter vilkår i den godkendelse, der er under behandling [U44], og en senere udarbejdet støjrapport [U99]. Nævnet tager derimod ikke stilling til efterfølgende ændringer på virksomheden, der ikke er omfattet af den påklagede afgørelse [U56]. Sådanne ændringer må vurderes af godkendelsesmyndigheden [U113]. Afgrænsningen beror på, om oplysningerne belyser det påklagede projekt eller angår nye, ændrede forhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U44\",\"U99\"],\"stoettende\":[\"U56\",\"U113\"],\"afvigende\":[]},{\"titel\":\"VVM-redegørelsens behandling af alternativer\",\"gaeldende_praksis\":\"Alternative forslag fra den indledende offentlighedsfase skal behandles i VVM-redegørelsen. Det er ikke nok at nævne dem og afvise dem ud fra en helhedsvurdering med en kort bemærkning om, at de ikke løser problemet [U2]. En redegørelse, hvor alternativerne var refereret og belyst, opfyldte kravene [U1]. Praksis bygger på afgørelser efter bekendtgørelsen af 17.12.91. Det er ikke det samme spørgsmål som nævnets egen prøvelse, der tager udgangspunkt i det ansøgte projekt og ikke i alternativer anvist af klager [U39].\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Udsagnene stammer fra 1994 og bygger på bekendtgørelsen af 17.12.91, og der foreligger ingen nyere bekræftelse under den senere miljøvurderingsregulering.\",\"ledende\":[\"U2\"],\"stoettende\":[\"U1\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Klager over kommunens tilsyn og sagsbehandling ligger uden for nævnets kompetence",
-   "gaeldende_praksis": "Nævnet behandler ikke klager over, hvordan den lokale miljømyndighed udøver sit tilsyn. Det gælder spørgsmål om tilstrækkeligt tilsyn [e42b4690-fa89-4501-9614-64bdee2f0138#rs12][ae080e69-6979-489e-a1fc-c5af790615f6#rs2], om vilkår i en gældende godkendelse eller tilladelse overholdes [dc69de14-98c3-49bc-8a52-c13969e7dbb7#rs1][ee8ed82a-d92a-4ee5-997f-ad4110e096fb#rs7][4263a4ce-fd74-42d1-9810-9c6b68118554#rs4], og om virksomhedens faktiske drift svarer til ansøgningsmaterialet eller de driftsforhold, der er lagt til grund [026f4a76-b1d7-4bda-baae-6109350dc8b8#rs2][3571b85e-1bbe-456a-beba-fb9dd03b5869#rs5]. Det gælder også, om forhold forudsat i en tidligere afgørelse er gennemført, fx en støjvold [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs9], kontrolstøjmålinger [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs3] og den måde, støjmålinger er foretaget på under tilsyn [58c0e6cb-b481-4516-aaba-fce20aac73b6#rs2]. Klager over kommunens almindelige sagsbehandling, herunder sagsbehandlingstid, hører heller ikke under nævnet [ee5e77c2-2b03-4116-a27e-7b7ecc7a48fb#rs3][f2491331-6a95-494b-a0b4-b1549e5e00f2#rs3][9ca1ca7a-1faa-446a-a297-ed00363370ac#rs2]. Det samme gælder klager over Miljøstyrelsens sagsbehandlingstid [1410f44d-f00a-4cce-9c42-4767d818b378#rs2] og spørgsmål om inhabilitet hos et kommunalt udvalgsmedlem [7758a95e-9171-4105-b527-4d29fff441c0#rs2]. I en klagesag om en godkendelse prøver nævnet alene godkendelsens indhold og vilkår, og tilsynsrelaterede klagepunkter udskilles [e619c536-b09a-40da-b0dc-f583700d069c#rs2][dc69de14-98c3-49bc-8a52-c13969e7dbb7#rs1][27448a08-fae1-4a6d-acd8-d1a5f27d9b37#rs8][6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs8][e11ca208-baf3-4e61-b653-de9e849c055b#rs5]. Kan den underliggende tilsynssag ikke påklages, kan nævnet heller ikke tage stilling til partsstatus i den [b9a7b151-b9b3-4afd-9778-306d29b614e7#rs2], og tilsynsspørgsmål falder generelt uden for nævnets kompetence [1b5a3d9b-9e7c-4319-967e-03a0c0136aed#rs2][0ffa9abf-4580-44c5-88ce-c8c620ef393b#rs4]. Nævnet henviser klageren til det kommunale tilsyn, som efter kommunestyrelsesloven selv beslutter, om der skal rejses en tilsynssag [6b99cc8b-b7d0-46f1-b54e-cd9e099b57dc#rs2][a63cf180-3e51-4ada-a79a-5101b6956ae9#rs7]. Praksis er ensartet og afhænger ikke af konkrete fakta; det afgørende er alene, om klagepunktet angår tilsyn og håndhævelse frem for afgørelsens indhold.",
-   "udvikling": "Den instans, nævnet henviser til, har skiftet med den kommunale tilsynsstruktur: statsamtmanden i 2006 [e619c536-b09a-40da-b0dc-f583700d069c#rs2], statsforvaltningen i 2010–2016 [ee5e77c2-2b03-4116-a27e-7b7ecc7a48fb#rs3][f2491331-6a95-494b-a0b4-b1549e5e00f2#rs3][58c0e6cb-b481-4516-aaba-fce20aac73b6#rs2][026f4a76-b1d7-4bda-baae-6109350dc8b8#rs2][ae080e69-6979-489e-a1fc-c5af790615f6#rs2][0ffa9abf-4580-44c5-88ce-c8c620ef393b#rs4] og Ankestyrelsen fra 2017 [27448a08-fae1-4a6d-acd8-d1a5f27d9b37#rs8][6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs8][9ca1ca7a-1faa-446a-a297-ed00363370ac#rs2][3571b85e-1bbe-456a-beba-fb9dd03b5869#rs5][4263a4ce-fd74-42d1-9810-9c6b68118554#rs4][6b99cc8b-b7d0-46f1-b54e-cd9e099b57dc#rs2][a63cf180-3e51-4ada-a79a-5101b6956ae9#rs7][e11ca208-baf3-4e61-b653-de9e849c055b#rs5]. Der er tale om en institutionel ændring og ikke om en ændring i nævnets praksis.",
+   "titel": "Klager over kommunens tilsyn og sagsbehandling falder uden for nævnets kompetence",
+   "gaeldende_praksis": "Nævnet behandler ikke klager over den måde, tilsynsmyndigheden udøver sin tilsynspligt på. Det gælder både om tilsynet er tilstrækkeligt eller behæftet med fejl [e42b4690-fa89-4501-9614-64bdee2f0138#rs12, ae080e69-6979-489e-a1fc-c5af790615f6#rs2, a63cf180-3e51-4ada-a79a-5101b6956ae9#rs7], om virksomheden overholder vilkår i en gældende godkendelse eller de driftsforhold, der er forudsat i ansøgning eller støjrapport [026f4a76-b1d7-4bda-baae-6109350dc8b8#rs2, dc69de14-98c3-49bc-8a52-c13969e7dbb7#rs1, ee8ed82a-d92a-4ee5-997f-ad4110e096fb#rs7, 3571b85e-1bbe-456a-beba-fb9dd03b5869#rs5], og om forudsatte foranstaltninger som en støjvold er gennemført [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs9]. Det samme gælder gennemførelsen af kontrolstøjmålinger [58c0e6cb-b481-4516-aaba-fce20aac73b6#rs2, f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs3] og kommunens håndhævelse af vilkår i en § 25-tilladelse [4263a4ce-fd74-42d1-9810-9c6b68118554#rs4]. I en klagesag om en godkendelse, et tillæg eller et påbud tager nævnet derfor alene stilling til afgørelsens indhold og vilkår [e619c536-b09a-40da-b0dc-f583700d069c#rs2, dc69de14-98c3-49bc-8a52-c13969e7dbb7#rs1, 0ffa9abf-4580-44c5-88ce-c8c620ef393b#rs4, 27448a08-fae1-4a6d-acd8-d1a5f27d9b37#rs8, 6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs8]. Klager over kommunens generelle sagsbehandling, herunder sagsbehandlingstid, henvises ligeledes til den myndighed, der fører tilsyn med kommunerne [ee5e77c2-2b03-4116-a27e-7b7ecc7a48fb#rs3, f2491331-6a95-494b-a0b4-b1549e5e00f2#rs3, 9ca1ca7a-1faa-446a-a297-ed00363370ac#rs2]. Det samme gælder spørgsmål om inhabilitet i et kommunalt udvalg [7758a95e-9171-4105-b527-4d29fff441c0#rs2]. Kan den underliggende tilsynssag ikke påklages, kan nævnet heller ikke tage stilling til et spørgsmål om partsstatus i den [b9a7b151-b9b3-4afd-9778-306d29b614e7#rs2]. Klager over Miljøstyrelsens sagsbehandlingstid blev henvist til Miljøministeriets departement [1410f44d-f00a-4cce-9c42-4767d818b378#rs2]. Det afgørende er, om klagepunktet angår tilsyn og håndhævelse frem for selve den påklagede afgørelse. Dette er indarbejdet praksis, som gentages uden nærmere begrundelse.",
+   "udvikling": "Henvisningsinstansen har ændret sig med tilsynsstrukturen, uden at nævnets praksis er ændret. I 2006 blev der henvist til statsamtmanden [e619c536-b09a-40da-b0dc-f583700d069c#rs2]. I 2009–2016 blev der henvist til statsforvaltningen [ee5e77c2-2b03-4116-a27e-7b7ecc7a48fb#rs3, f2491331-6a95-494b-a0b4-b1549e5e00f2#rs3, 58c0e6cb-b481-4516-aaba-fce20aac73b6#rs2, 026f4a76-b1d7-4bda-baae-6109350dc8b8#rs2, ae080e69-6979-489e-a1fc-c5af790615f6#rs2, 0ffa9abf-4580-44c5-88ce-c8c620ef393b#rs4]. Fra 2017 henvises der til Ankestyrelsen efter kommunestyrelsesloven [27448a08-fae1-4a6d-acd8-d1a5f27d9b37#rs8, 6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs8, 9ca1ca7a-1faa-446a-a297-ed00363370ac#rs2, 3571b85e-1bbe-456a-beba-fb9dd03b5869#rs5, 4263a4ce-fd74-42d1-9810-9c6b68118554#rs4, 6b99cc8b-b7d0-46f1-b54e-cd9e099b57dc#rs2, a63cf180-3e51-4ada-a79a-5101b6956ae9#rs7, e11ca208-baf3-4e61-b653-de9e849c055b#rs5].",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "ee5e77c2-2b03-4116-a27e-7b7ecc7a48fb#rs3",
     "ae080e69-6979-489e-a1fc-c5af790615f6#rs2",
+    "ee5e77c2-2b03-4116-a27e-7b7ecc7a48fb#rs3",
+    "a63cf180-3e51-4ada-a79a-5101b6956ae9#rs7",
     "6b99cc8b-b7d0-46f1-b54e-cd9e099b57dc#rs2",
-    "a63cf180-3e51-4ada-a79a-5101b6956ae9#rs7"
+    "3571b85e-1bbe-456a-beba-fb9dd03b5869#rs5"
    ],
    "stoettende": [
     "e42b4690-fa89-4501-9614-64bdee2f0138#rs12",
-    "7758a95e-9171-4105-b527-4d29fff441c0#rs2",
-    "1410f44d-f00a-4cce-9c42-4767d818b378#rs2",
     "e619c536-b09a-40da-b0dc-f583700d069c#rs2",
     "1b5a3d9b-9e7c-4319-967e-03a0c0136aed#rs2",
-    "b9a7b151-b9b3-4afd-9778-306d29b614e7#rs2",
     "f2491331-6a95-494b-a0b4-b1549e5e00f2#rs3",
     "58c0e6cb-b481-4516-aaba-fce20aac73b6#rs2",
     "026f4a76-b1d7-4bda-baae-6109350dc8b8#rs2",
@@ -177,9 +177,11 @@
     "888a7b0d-914e-4e3d-b907-61d7d85308e7#rs9",
     "f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs3",
     "9ca1ca7a-1faa-446a-a297-ed00363370ac#rs2",
-    "3571b85e-1bbe-456a-beba-fb9dd03b5869#rs5",
     "4263a4ce-fd74-42d1-9810-9c6b68118554#rs4",
-    "e11ca208-baf3-4e61-b653-de9e849c055b#rs5"
+    "e11ca208-baf3-4e61-b653-de9e849c055b#rs5",
+    "1410f44d-f00a-4cce-9c42-4767d818b378#rs2",
+    "7758a95e-9171-4105-b527-4d29fff441c0#rs2",
+    "b9a7b151-b9b3-4afd-9778-306d29b614e7#rs2"
    ],
    "afvigende": [],
    "id": "pl-54701879b67ebc1435e0-1",
@@ -189,8 +191,40 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Prøvelsen afgrænses af den påklagede afgørelse",
-   "gaeldende_praksis": "Nævnet tager alene stilling til den påklagede afgørelse. Klagepunkter om forhold, som afgørelsen ikke omhandler eller regulerer, behandles ikke [624970b5-a136-4c9c-9542-8313304ecec1#rs7][623de56d-35e0-41c3-b2a3-c4f431cad724#rs5]. Eksempler er aktiviteter, som en godkendelse ikke omfatter [5ad258fe-9522-48d1-86da-f5406db0f643#rs2], fremtidige arrangementer ved en afgørelse om ét arrangement [4bffc6c4-f5ec-4c4f-8326-1eea4e3ce837#rs2], støj fra anlægsfasen og ekspropriation [623de56d-35e0-41c3-b2a3-c4f431cad724#rs5], nedsivning af overfladevand [61e66c4e-1822-49cc-9ec0-5d15fb4c3011#rs6], lugt og anden støj uden for et støjpåbud [ba110c8c-d94f-489e-a0da-eb048e432f58#rs3], en byggesag [08e2d04d-3767-4e13-a173-1725d53c7068#rs6] og potentielle fremtidige projekter ved screening [42f3a3ae-ba07-49c0-b00f-781fa1c4262a#rs4]. Tidligere eller selvstændige afgørelser prøves ikke under en klage over en senere afgørelse: en tidligere godkendelse, som underinstansen afviste at realitetsbehandle [a7ddaa7a-64d3-46b0-b142-f6eb6d7c2087#rs2], virksomhedens oprindelige etablering ved klage over et tillæg [acaaf4c6-93ff-49ce-898f-c4ae661488b7#rs3] og en afgørelse om ikke VVM-pligt, som der ikke er klaget selvstændigt over [7a55794d-77d5-4d7f-bb3d-16bf99e687ac#rs3]. Vilkår, der indholdsmæssigt er overført uændret fra en tidligere godkendelse, prøves ikke ved revurdering, selv om ordlyden er præciseret [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs8]. Efterfølgende ændringer på virksomheden indgår heller ikke [f7234c29-e18e-4c85-abed-f65cbb8ddb54#rs5]. Nævnet tager stilling til det ansøgte projekt og den valgte placering, ikke til alternativer, som klageren anviser [3879e675-3848-445c-bc52-bc60a27869fb#rs4]. Klagens genstand fastlægges ud fra klagens formulering [b883aac6-62c3-46c0-8afe-924d6911b8f6#rs2]. Udfaldet afhænger af, hvad den påklagede afgørelse konkret regulerer.",
+   "titel": "Betingelser for genoptagelse af afsluttede klagesager",
+   "gaeldende_praksis": "Nævnet genoptager en afsluttet sag i tre tilfælde: når der fremkommer nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald; når der er væsentlige nye retlige forhold, dvs. en ændring af retsgrundlaget med tilbagevirkende kraft; eller når der er begået væsentlige sagsbehandlingsfejl [f2de819b-fb8e-41cc-b76d-49f99bbf1734#rs1, 419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs1, e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs1, 8b339064-0bcb-48e1-9080-48170714bcd6#rs1, 77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs12, a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs1]. Synspunkter, der allerede indgik i den oprindelige afgørelse, begrunder ikke genoptagelse [cf7d50cc-8e9c-4965-a7c6-833b234c5e8e#rs1, 6195a3ca-f5e6-4a2b-ac07-6fff0b8d3fce#rs2]. Det samme gælder materiale, der allerede var indsendt [f2de819b-fb8e-41cc-b76d-49f99bbf1734#rs1], og argumenter uden nye faktiske oplysninger [419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs1, ae080e69-6979-489e-a1fc-c5af790615f6#rs1]. En nyere rapport, der bygger på samme erfaringsgrundlag som den oprindelige vurdering, er heller ikke tilstrækkelig [aca7ad73-6939-431d-9bec-6ae29c242e87#rs1]. Nye oplysninger skal gøre det muligt at vurdere, hvilken anden afgørelse nævnet skulle have truffet. Økonomiske konsekvenser ændrer ikke herved [64dfd85d-7e41-4979-93f9-949be0b1c055#rs1]. Oplysninger om senere ændrede forhold på virksomheden er ikke nye oplysninger om de oprindelige forhold og må vurderes af godkendelsesmyndigheden [039d9d53-baa8-4925-944c-60c4c4e36762#rs1]. Indsigelser mod påståede generelle konsekvenser af en konkret afgørelse udgør ikke en fejl [a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs1]. En fejlagtig henvisning til et bekendtgørelsesnummer førte heller ikke til genoptagelse [e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs1]. Genoptagelse afvises også, hvor den ikke kan føre til et strengere resultat end det allerede gældende [c696284b-f071-483e-a2ec-1492cba63966#rs2], eller hvor den tidligere godkendelse er ophævet ved en ny, stadfæstet godkendelse [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs12]. Ved vurderingen af nye faktiske oplysninger kan nævnet lægge en myndigheds tilsynsredegørelse til grund frem for klagernes egne iagttagelser [9c07bbb7-cd21-45c8-8458-0de330269050#rs2].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs1",
+    "8b339064-0bcb-48e1-9080-48170714bcd6#rs1",
+    "aca7ad73-6939-431d-9bec-6ae29c242e87#rs1",
+    "039d9d53-baa8-4925-944c-60c4c4e36762#rs1",
+    "a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs1"
+   ],
+   "stoettende": [
+    "cf7d50cc-8e9c-4965-a7c6-833b234c5e8e#rs1",
+    "9c07bbb7-cd21-45c8-8458-0de330269050#rs2",
+    "64dfd85d-7e41-4979-93f9-949be0b1c055#rs1",
+    "f2de819b-fb8e-41cc-b76d-49f99bbf1734#rs1",
+    "6195a3ca-f5e6-4a2b-ac07-6fff0b8d3fce#rs2",
+    "ae080e69-6979-489e-a1fc-c5af790615f6#rs1",
+    "c696284b-f071-483e-a2ec-1492cba63966#rs2",
+    "e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs1",
+    "77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs12"
+   ],
+   "afvigende": [],
+   "id": "pl-54701879b67ebc1435e0-2",
+   "periode_fra": "2001-10-05",
+   "periode_til": "2023-12-11",
+   "senest_bekraeftet": "2023-12-11",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Prøvelsen afgrænses af den påklagede afgørelses indhold",
+   "gaeldende_praksis": "Nævnet behandler kun klagepunkter om forhold, som den påklagede afgørelse regulerer [624970b5-a136-4c9c-9542-8313304ecec1#rs7, 623de56d-35e0-41c3-b2a3-c4f431cad724#rs5]. Klagepunkter om aktiviteter uden for en godkendelse afvises, fx anden skydning [5ad258fe-9522-48d1-86da-f5406db0f643#rs2], støj fra anlægsfasen eller ekspropriation [623de56d-35e0-41c3-b2a3-c4f431cad724#rs5], nedsivning af overfladevand [61e66c4e-1822-49cc-9ec0-5d15fb4c3011#rs6] og lugt eller anden støj, der ikke er omfattet af et støjpåbud [ba110c8c-d94f-489e-a0da-eb048e432f58#rs3]. Det samme gælder ønsker om forbud mod fremtidige arrangementer [4bffc6c4-f5ec-4c4f-8326-1eea4e3ce837#rs2], fremtidige projekter ved screening [42f3a3ae-ba07-49c0-b00f-781fa1c4262a#rs4] og forhold vedrørende en byggesag [08e2d04d-3767-4e13-a173-1725d53c7068#rs6]. Ved klage over et tillæg prøves ikke virksomhedens oprindelige etablering [acaaf4c6-93ff-49ce-898f-c4ae661488b7#rs3]. Indsigelser mod tidligere selvstændige afgørelser kræver selvstændig, rettidig klage. Det gælder både VVM-afgørelser [7a55794d-77d5-4d7f-bb3d-16bf99e687ac#rs3] og afgørelser, som underinstansen afviste som for sent påklaget [a7ddaa7a-64d3-46b0-b142-f6eb6d7c2087#rs2]. Overførte, uændrede vilkår prøves ikke ved en revurdering, heller ikke hvis ordlyden alene er præciseret [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs8]. Nævnet tager stilling til det ansøgte projekt og den valgte placering, ikke til alternativer anvist af klager [3879e675-3848-445c-bc52-bc60a27869fb#rs4]. Klagens genstand fastlægges ud fra klagens formulering [b883aac6-62c3-46c0-8afe-924d6911b8f6#rs2]. Efter miljøbeskyttelsesloven inddrages kun forhold, som loven regulerer, og derfor ikke lysgener [623de56d-35e0-41c3-b2a3-c4f431cad724#rs3]. Inden for den påklagede afgørelse kan nævnet dog prøve vilkår, som ikke er specifikt påklaget, når de har væsentlig miljømæssig betydning [d09cce59-7fc5-466a-a392-2f6c646427b6#rs3].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -198,6 +232,7 @@
    "ledende": [
     "624970b5-a136-4c9c-9542-8313304ecec1#rs7",
     "623de56d-35e0-41c3-b2a3-c4f431cad724#rs5",
+    "acaaf4c6-93ff-49ce-898f-c4ae661488b7#rs3",
     "7a55794d-77d5-4d7f-bb3d-16bf99e687ac#rs3",
     "304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs8"
    ],
@@ -207,15 +242,15 @@
     "a7ddaa7a-64d3-46b0-b142-f6eb6d7c2087#rs2",
     "3879e675-3848-445c-bc52-bc60a27869fb#rs4",
     "ba110c8c-d94f-489e-a0da-eb048e432f58#rs3",
-    "f7234c29-e18e-4c85-abed-f65cbb8ddb54#rs5",
+    "623de56d-35e0-41c3-b2a3-c4f431cad724#rs3",
     "61e66c4e-1822-49cc-9ec0-5d15fb4c3011#rs6",
     "08e2d04d-3767-4e13-a173-1725d53c7068#rs6",
     "42f3a3ae-ba07-49c0-b00f-781fa1c4262a#rs4",
     "b883aac6-62c3-46c0-8afe-924d6911b8f6#rs2",
-    "acaaf4c6-93ff-49ce-898f-c4ae661488b7#rs3"
+    "d09cce59-7fc5-466a-a392-2f6c646427b6#rs3"
    ],
    "afvigende": [],
-   "id": "pl-54701879b67ebc1435e0-2",
+   "id": "pl-54701879b67ebc1435e0-3",
    "periode_fra": "1998-10-07",
    "periode_til": "2025-09-09",
    "senest_bekraeftet": "2025-09-09",
@@ -223,7 +258,7 @@
   },
   {
    "titel": "Krav om en påklagelig førsteinstansafgørelse",
-   "gaeldende_praksis": "Nævnet er klageinstans for administrative afgørelser og kan ikke tage stilling til et spørgsmål, før førsteinstansen har truffet afgørelse om det [ae080e69-6979-489e-a1fc-c5af790615f6#rs3]. Har kommunen igangsat, men ikke afsluttet, behandlingen af en henvendelse om gener, foretager nævnet sig ikke yderligere [a525e433-9a21-40e8-95f3-4be3e9e6cc52#rs2]. Klagepunkter om gener, som den påklagede afgørelse ikke angår, kan ikke behandles, når kommunen endnu ikke har truffet afgørelse om dem [95610104-9bcb-4e73-8daa-efbcf5fcfe0b#rs2]. Et spørgsmål om et områdes status, som kommunen ikke har afgjort, henvises til kommunens fornyede behandling [921faa67-43d3-4c3d-9e4d-5360b83fbd2a#rs3]. En kommunes udtalelse til statsforvaltningen i en tilsynssag er ikke en afgørelse [1b5a3d9b-9e7c-4319-967e-03a0c0136aed#rs1]. Det samme gælder, når klagen ikke angiver, hvilken afgørelse der klages over [04048a06-d1f7-4ab6-be67-c125875ed29d#rs2]. Omvendt anså nævnet kommunens breve for afgørelser, når kommunen med dem endeligt havde tilkendegivet, at den ikke ville gribe ind over for virksomheden i anledning af støjklagerne [cc496273-59bd-4684-a3d4-b9abe1504f48#rs1]. Det afgørende er, om myndigheden endeligt har taget stilling over for klageren.",
+   "gaeldende_praksis": "Nævnet er klageinstans for afgørelser truffet i første instans og kan ikke tage stilling til et spørgsmål, før kommunen har truffet afgørelse om det [ae080e69-6979-489e-a1fc-c5af790615f6#rs3]. Har kommunen igangsat, men ikke afsluttet, behandlingen af en henvendelse om gener, foreligger der ingen påklagelig afgørelse [a525e433-9a21-40e8-95f3-4be3e9e6cc52#rs2, 95610104-9bcb-4e73-8daa-efbcf5fcfe0b#rs2]. Det samme gælder spørgsmål, som kommunen ikke har afgjort, fx et områdes planmæssige status. Sådanne spørgsmål henvises til kommunens fornyede behandling [921faa67-43d3-4c3d-9e4d-5360b83fbd2a#rs3]. En kommunes udtalelse til statsforvaltningen i en verserende tilsynssag er ikke en afgørelse [1b5a3d9b-9e7c-4319-967e-03a0c0136aed#rs1]. Det afgørende er, om myndigheden har truffet en endelig stillingtagen. Breve, hvor kommunen endeligt tilkendegiver, at den ikke vil gribe ind over for støj, er afgørelser i forvaltningsretlig forstand [cc496273-59bd-4684-a3d4-b9abe1504f48#rs1]. Fremgår det ikke af klagen, hvilken afgørelse der klages over, foretager nævnet sig ikke yderligere [04048a06-d1f7-4ab6-be67-c125875ed29d#rs2].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -240,15 +275,45 @@
     "95610104-9bcb-4e73-8daa-efbcf5fcfe0b#rs2"
    ],
    "afvigende": [],
-   "id": "pl-54701879b67ebc1435e0-3",
+   "id": "pl-54701879b67ebc1435e0-4",
    "periode_fra": "2009-07-09",
    "periode_til": "2022-08-25",
    "senest_bekraeftet": "2022-08-25",
    "lovskift_efter": []
   },
   {
-   "titel": "Ejendomsværdiforringelse og erstatning ligger uden for nævnets kompetence",
-   "gaeldende_praksis": "Nævnet tager ikke stilling til erstatningsspørgsmål. Sådanne spørgsmål henvises til domstolene efter almindelige erstatningsretlige regler [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs8][d7f0e63a-6c0f-4e4e-8d0c-f003784997e4#rs3][239b6b52-98d8-4764-9fb1-214382c8062e#rs6][091df2cb-4ef5-4d17-a999-4ba86198b350#rs6]. Ejendomsværdiforringelse hos omboende er ikke et kriterium ved godkendelse af et husdyrbrug [cc78db63-bfb0-4aca-b1ff-3c77a8776c22#rs4] og indgår heller ikke i sager efter miljøbeskyttelsesloven [d7f0e63a-6c0f-4e4e-8d0c-f003784997e4#rs3][239b6b52-98d8-4764-9fb1-214382c8062e#rs6][091df2cb-4ef5-4d17-a999-4ba86198b350#rs6]. I VVM-sager er klagepunkter om værditab, om erstatningsansvar for helbredsskader og om projektets hensigtsmæssighed ikke retlige spørgsmål, som nævnet kan behandle [bab1a8d9-f503-447e-a81b-657141c1d983#rs9][21367075-0081-4d1a-b88f-6942f0995ffb#rs13]. Det samme gælder erstatning for drænskader og fravigelse af gæsteprincippet ved en § 25-tilladelse [e095d380-6d40-488b-b087-39b26f0ca405#rs8]. Praksis er ensartet og uafhængig af konkrete fakta.",
+   "titel": "Forhold reguleret af anden lovgivning – planlov, byggelov m.v.",
+   "gaeldende_praksis": "Klagepunkter om plangrundlaget, herunder lokalplaners gyldighed, dispensationer fra lokalplaner, lokalplaner med miljørapport og støjberegning forud for lokalplanvedtagelse, ligger uden for nævnets kompetence og hører under Planklagenævnet [bab1a8d9-f503-447e-a81b-657141c1d983#rs9, 15940718-f654-4162-9095-f1129fa068a4#rs4, 73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs14, ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs3, 4263a4ce-fd74-42d1-9810-9c6b68118554#rs13, f0dc2feb-a82c-4088-bd90-7382b213b632#rs3, 1dbfe47e-f28e-4c9b-b88b-0cc7bbe10169#rs4, e11ca208-baf3-4e61-b653-de9e849c055b#rs5]. Nævnet oversender sådanne klagepunkter til Planklagenævnet [4263a4ce-fd74-42d1-9810-9c6b68118554#rs13, 1dbfe47e-f28e-4c9b-b88b-0cc7bbe10169#rs4]. Har klager allerede selv klaget dertil, videresendes klagepunkterne dog ikke [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs14]. Tidligere afviste nævnet på samme måde at tage stilling til et samlet planlægningsmæssigt grundlag for placering af anlæg [be1d0478-0b09-4e4d-8905-8df0e60e165a#rs2]. Nævnet behandler heller ikke forhold efter vandforsyningsloven [e42b4690-fa89-4501-9614-64bdee2f0138#rs12] eller byggelovgivningen. En fejlagtig klagevejledning til nævnet giver ikke kompetence, og klagen videresendes til den rette instans [15e86dd2-9d3a-423c-a1dc-c534b7188e47#rs1]. Nævnet kan ikke pålægge Arbejdstilsynet at foretage vurderinger [2df9fcfe-9fac-47ce-8f3b-54b281883d7a#rs5].",
+   "udvikling": "Henvisningen til Planklagenævnet ses i udsagnene fra 2019 og frem [bab1a8d9-f503-447e-a81b-657141c1d983#rs9, 15940718-f654-4162-9095-f1129fa068a4#rs4]. Det afspejler den institutionelle placering af plansager og ikke en ændring af nævnets praksis.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "15940718-f654-4162-9095-f1129fa068a4#rs4",
+    "73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs14",
+    "4263a4ce-fd74-42d1-9810-9c6b68118554#rs13",
+    "1dbfe47e-f28e-4c9b-b88b-0cc7bbe10169#rs4",
+    "15e86dd2-9d3a-423c-a1dc-c534b7188e47#rs1"
+   ],
+   "stoettende": [
+    "be1d0478-0b09-4e4d-8905-8df0e60e165a#rs2",
+    "e42b4690-fa89-4501-9614-64bdee2f0138#rs12",
+    "bab1a8d9-f503-447e-a81b-657141c1d983#rs9",
+    "2df9fcfe-9fac-47ce-8f3b-54b281883d7a#rs5",
+    "ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs3",
+    "f0dc2feb-a82c-4088-bd90-7382b213b632#rs3",
+    "e11ca208-baf3-4e61-b653-de9e849c055b#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-54701879b67ebc1435e0-5",
+   "periode_fra": "1999-10-20",
+   "periode_til": "2026-06-12",
+   "senest_bekraeftet": "2026-06-12",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Værdiforringelse og erstatning ligger uden for nævnets prøvelse",
+   "gaeldende_praksis": "Ejendomsværdiforringelse er ikke et kriterium ved vurderingen af en godkendelse, og nævnet behandler ikke klagepunkter herom [cc78db63-bfb0-4aca-b1ff-3c77a8776c22#rs4, d7f0e63a-6c0f-4e4e-8d0c-f003784997e4#rs3, 239b6b52-98d8-4764-9fb1-214382c8062e#rs6, 091df2cb-4ef5-4d17-a999-4ba86198b350#rs6]. Det gælder også i VVM- og miljøvurderingssager, hvor værditab, erstatningsansvar for helbredsskader og et projekts hensigtsmæssighed ikke er retlige spørgsmål, nævnet kan prøve [bab1a8d9-f503-447e-a81b-657141c1d983#rs9, 21367075-0081-4d1a-b88f-6942f0995ffb#rs13]. Erstatningskrav må rejses ved domstolene efter almindelige erstatningsretlige regler [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs8, d7f0e63a-6c0f-4e4e-8d0c-f003784997e4#rs3, 21367075-0081-4d1a-b88f-6942f0995ffb#rs13, 091df2cb-4ef5-4d17-a999-4ba86198b350#rs6]. Tilsvarende kan forhold, som miljøvurderingsloven ikke regulerer, fx gæsteprincippet og erstatningsperiode for drænskader, ikke prøves under en klage over en § 25-tilladelse [e095d380-6d40-488b-b087-39b26f0ca405#rs8].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -266,78 +331,15 @@
     "e095d380-6d40-488b-b087-39b26f0ca405#rs8"
    ],
    "afvigende": [],
-   "id": "pl-54701879b67ebc1435e0-4",
+   "id": "pl-54701879b67ebc1435e0-6",
    "periode_fra": "1998-01-08",
    "periode_til": "2023-04-30",
    "senest_bekraeftet": "2023-04-30",
    "lovskift_efter": []
   },
   {
-   "titel": "Klagepunkter efter planloven og anden lovgivning uden for nævnets kompetence",
-   "gaeldende_praksis": "Nævnet behandler ikke klagepunkter om plangrundlaget, lokalplaner, lokalplandispensationer eller miljørapporter til lokalplaner. Disse hører under Planklagenævnet [bab1a8d9-f503-447e-a81b-657141c1d983#rs9][15940718-f654-4162-9095-f1129fa068a4#rs4][73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs14][ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs3][4263a4ce-fd74-42d1-9810-9c6b68118554#rs13][f0dc2feb-a82c-4088-bd90-7382b213b632#rs3][1dbfe47e-f28e-4c9b-b88b-0cc7bbe10169#rs4][e11ca208-baf3-4e61-b653-de9e849c055b#rs5]. Sådanne klagepunkter oversendes normalt til Planklagenævnet [4263a4ce-fd74-42d1-9810-9c6b68118554#rs13][1dbfe47e-f28e-4c9b-b88b-0cc7bbe10169#rs4]. Har klageren allerede klaget dertil, videresendes klagen dog ikke [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs14]. Allerede i 1999 afviste nævnet at tage stilling til et samlet planlægningsmæssigt grundlag for placering af anlæg og til forhold reguleret af slambekendtgørelsen [be1d0478-0b09-4e4d-8905-8df0e60e165a#rs2]. Forhold efter vandforsyningsloven [e42b4690-fa89-4501-9614-64bdee2f0138#rs12] og byggeloven [15e86dd2-9d3a-423c-a1dc-c534b7188e47#rs1] kan heller ikke inddrages. En fejlagtig klagevejledning giver ikke nævnet kompetence; nævnet beder i stedet om videresendelse til den kompetente instans [15e86dd2-9d3a-423c-a1dc-c534b7188e47#rs1]. I sager efter miljøbeskyttelsesloven inddrages kun forhold, som loven regulerer; derfor blev lysgener ikke behandlet [623de56d-35e0-41c3-b2a3-c4f431cad724#rs3]. Nævnet kan heller ikke pålægge andre myndigheder, fx Arbejdstilsynet, at foretage vurderinger [2df9fcfe-9fac-47ce-8f3b-54b281883d7a#rs5].",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs14",
-    "f0dc2feb-a82c-4088-bd90-7382b213b632#rs3",
-    "1dbfe47e-f28e-4c9b-b88b-0cc7bbe10169#rs4",
-    "15e86dd2-9d3a-423c-a1dc-c534b7188e47#rs1"
-   ],
-   "stoettende": [
-    "be1d0478-0b09-4e4d-8905-8df0e60e165a#rs2",
-    "e42b4690-fa89-4501-9614-64bdee2f0138#rs12",
-    "623de56d-35e0-41c3-b2a3-c4f431cad724#rs3",
-    "bab1a8d9-f503-447e-a81b-657141c1d983#rs9",
-    "15940718-f654-4162-9095-f1129fa068a4#rs4",
-    "2df9fcfe-9fac-47ce-8f3b-54b281883d7a#rs5",
-    "ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs3",
-    "4263a4ce-fd74-42d1-9810-9c6b68118554#rs13",
-    "e11ca208-baf3-4e61-b653-de9e849c055b#rs5"
-   ],
-   "afvigende": [],
-   "id": "pl-54701879b67ebc1435e0-5",
-   "periode_fra": "1999-10-20",
-   "periode_til": "2026-06-12",
-   "senest_bekraeftet": "2026-06-12",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Genoptagelse af afsluttede klagesager",
-   "gaeldende_praksis": "Nævnet genoptager en afsluttet sag i tre tilfælde: (1) når der er fremkommet nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald, (2) når der er sket en væsentlig ændring i retsgrundlaget med tilbagevirkende kraft, eller (3) når der er begået væsentlige sagsbehandlingsfejl [f2de819b-fb8e-41cc-b76d-49f99bbf1734#rs1][e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs1][8b339064-0bcb-48e1-9080-48170714bcd6#rs1][77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs12][a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs1]. En tidligere formulering lagde vægt på retlige mangler eller relevante nye oplysninger med væsentlig betydning for udfaldet [419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs1]. Der genoptages ikke, når anmodningen gentager synspunkter, der allerede indgik i afgørelsen [cf7d50cc-8e9c-4965-a7c6-833b234c5e8e#rs1][6195a3ca-f5e6-4a2b-ac07-6fff0b8d3fce#rs2], eller alene indeholder argumenter uden nye faktiske oplysninger [419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs1][ae080e69-6979-489e-a1fc-c5af790615f6#rs1]. Det samme gælder, når den påberåbte rapport allerede var indsendt [f2de819b-fb8e-41cc-b76d-49f99bbf1734#rs1] eller bygger på samme erfaringsgrundlag som den oprindelige vurdering [aca7ad73-6939-431d-9bec-6ae29c242e87#rs1]. Nye oplysninger skal gøre det muligt at vurdere, hvilken anden afgørelse der skulle være truffet, og økonomiske konsekvenser er ikke tilstrækkelige [64dfd85d-7e41-4979-93f9-949be0b1c055#rs1]. Oplysninger om senere ændrede forhold på virksomheden er ikke nye oplysninger om de oprindelige forhold [039d9d53-baa8-4925-944c-60c4c4e36762#rs1]. Der genoptages heller ikke, når en genoptagelse ikke kan føre til et strengere resultat [c696284b-f071-483e-a2ec-1492cba63966#rs2], når den tidligere godkendelse er ophævet ved en ny [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs12], eller når der alene er tale om en fejlagtig bekendtgørelseshenvisning [e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs1] eller en indsigelse mod generelle konsekvenser af en konkret afgørelse [a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs1]. Nævnet kan lægge en tilsynsmyndigheds redegørelse til grund frem for klagerens egne iagttagelser [9c07bbb7-cd21-45c8-8458-0de330269050#rs2]. Bedømmelsen er konkret og drejer sig om, hvorvidt de nye oplysninger har væsentlig betydning for udfaldet.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs1",
-    "8b339064-0bcb-48e1-9080-48170714bcd6#rs1",
-    "aca7ad73-6939-431d-9bec-6ae29c242e87#rs1",
-    "a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs1",
-    "039d9d53-baa8-4925-944c-60c4c4e36762#rs1"
-   ],
-   "stoettende": [
-    "cf7d50cc-8e9c-4965-a7c6-833b234c5e8e#rs1",
-    "9c07bbb7-cd21-45c8-8458-0de330269050#rs2",
-    "64dfd85d-7e41-4979-93f9-949be0b1c055#rs1",
-    "f2de819b-fb8e-41cc-b76d-49f99bbf1734#rs1",
-    "419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs1",
-    "6195a3ca-f5e6-4a2b-ac07-6fff0b8d3fce#rs2",
-    "ae080e69-6979-489e-a1fc-c5af790615f6#rs1",
-    "c696284b-f071-483e-a2ec-1492cba63966#rs2",
-    "77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs12"
-   ],
-   "afvigende": [],
-   "id": "pl-54701879b67ebc1435e0-6",
-   "periode_fra": "2001-10-05",
-   "periode_til": "2023-12-11",
-   "senest_bekraeftet": "2023-12-11",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Bortfald af klagesager ved manglende aktualitet",
-   "gaeldende_praksis": "Har en påklaget afgørelse mistet sin aktualitet, foretager nævnet sig ikke yderligere og tager ikke stilling til klagepunkterne. Det gælder, når den støjende aktivitet er ophørt [905a8058-0bb1-4e2a-a718-1e3f9007ed9a#rs1], når alle aktiviteter omfattet af påbuddet er gennemført [ac1864b1-3335-4ff5-80f6-ec1556271ff7#rs10], og når et tidsbegrænset påbud er udløbet [9aa4a76e-f823-445e-b4f5-78056c6f9014#rs8]. Det gælder også, når et påbud er erstattet af et nyt [9ee1ccf3-eaf2-45aa-bcc6-cd9896450ed8#rs4], og når påbuddet bygger på en beslutning, som nævnet har fundet ugyldig [68e0a05c-d934-43e0-bcfa-df63800004af#rs1]. En efterfølgende afgørelse, der alene ændrer et påklaget påbud, bortfalder, når nævnet ændrer det oprindelige påbud [d29d015c-cddd-4ee9-9821-38c33d20b863#rs5]. Er reguleringen ved lov afløst af anden regulering, gør hverken en tilkendegivelse om mulige fremtidige ændringer eller Århuskonventionen klagen aktuel [1e05135b-33e1-47c4-80db-23457d298236#rs2][1e05135b-33e1-47c4-80db-23457d298236#rs3]. Det afgørende er, om afgørelsen fortsat har retsvirkning for parterne.",
+   "titel": "Klagesager, der har mistet aktualitet",
+   "gaeldende_praksis": "Har den påklagede afgørelse ikke længere aktualitet, foretager nævnet sig ikke yderligere eller betragter sagen som bortfaldet uden at tage stilling til klagepunkterne. Det gælder, når den midlertidige støjende aktivitet er ophørt [905a8058-0bb1-4e2a-a718-1e3f9007ed9a#rs1], når alle aktiviteter omfattet af påbuddet er gennemført [ac1864b1-3335-4ff5-80f6-ec1556271ff7#rs10], og når et tidsbegrænset strakspåbud er udløbet [9aa4a76e-f823-445e-b4f5-78056c6f9014#rs8]. Det gælder også, når påbuddet er erstattet af et nyt påbud [9ee1ccf3-eaf2-45aa-bcc6-cd9896450ed8#rs4], eller når det bygger på en beslutning, som nævnet har fundet ugyldig [68e0a05c-d934-43e0-bcfa-df63800004af#rs1]. En efterfølgende afgørelse, der alene ændrer et påklaget påbud, bortfalder, når nævnet ændrer det oprindelige påbud [d29d015c-cddd-4ee9-9821-38c33d20b863#rs5]. Er reguleringen afløst ved lov, gør hverken en ministers tilkendegivelse om mulige fremtidige ændringer eller Århuskonventionen klagen aktuel. En lovgivningsmæssig fravigelse af miljøbeskyttelsesloven udvider heller ikke nævnets kompetence [1e05135b-33e1-47c4-80db-23457d298236#rs2, 1e05135b-33e1-47c4-80db-23457d298236#rs3].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -346,13 +348,13 @@
     "905a8058-0bb1-4e2a-a718-1e3f9007ed9a#rs1",
     "ac1864b1-3335-4ff5-80f6-ec1556271ff7#rs10",
     "9ee1ccf3-eaf2-45aa-bcc6-cd9896450ed8#rs4",
-    "1e05135b-33e1-47c4-80db-23457d298236#rs3"
+    "9aa4a76e-f823-445e-b4f5-78056c6f9014#rs8"
    ],
    "stoettende": [
     "d29d015c-cddd-4ee9-9821-38c33d20b863#rs5",
     "68e0a05c-d934-43e0-bcfa-df63800004af#rs1",
-    "9aa4a76e-f823-445e-b4f5-78056c6f9014#rs8",
-    "1e05135b-33e1-47c4-80db-23457d298236#rs2"
+    "1e05135b-33e1-47c4-80db-23457d298236#rs2",
+    "1e05135b-33e1-47c4-80db-23457d298236#rs3"
    ],
    "afvigende": [],
    "id": "pl-54701879b67ebc1435e0-7",
@@ -362,8 +364,99 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Valg og nye vurderinger tilkommer førsteinstansen",
-   "gaeldende_praksis": "Nævnet overlader i almindelighed nye vurderinger til førsteinstansen, så klageadgangen bevares. Det gælder vurderinger på grundlag af nye ansøgninger, et fornyet oplysningsgrundlag eller ny plan. Findes der flere mulige støjdæmpende tiltag, skal førsteinstansen vælge mellem dem; nævnet ophæver og hjemviser derfor frem for selv at fastsætte vilkår [23a52cda-37d2-444f-9f12-4b43f47514dc#rs4]. En verserende klagesag kunne ikke begrunde, at klageinstansen realitetsbehandlede en senere afgørelse uden klageberettiget klager, da det tilkommer førsteinstansen at vurdere nye ansøgninger [700e6b0d-507f-4f40-856a-c92c50f94ddf#rs2]. Verserende klager hindrer heller ikke myndigheden i at afgøre nye ansøgninger [c707a386-9ed9-402f-ab1f-7577b9874e74#rs5]. Afviger oplysninger i en klage fra underinstansens grundlag, er det underinstansen, der tager stilling til en fornyet vurdering [a845559b-6a22-4cd1-9e66-652609d7bc8d#rs3]. Det gælder også betydningen af en planretningslinje vedtaget efter hjemvisning [a9071c4f-98af-458f-82bc-575834116b8c#rs3], revision af en udledningstilladelse efter udløbet retsbeskyttelse [5a9d0320-e581-4849-a69b-ac58ff97f19b#rs7] og senere ændringer på virksomheden [039d9d53-baa8-4925-944c-60c4c4e36762#rs1]. Hvor langt princippet rækker, afhænger af, om der skal foretages valg eller nye skøn.",
+   "titel": "Klagefrist og rettidighed",
+   "gaeldende_praksis": "Klager indgivet efter klagefristens udløb afvises [a525e433-9a21-40e8-95f3-4be3e9e6cc52#rs1, 47bc6098-b927-4495-826f-bc0c5a7db872#rs3]. Klageren bærer risikoen for forsinkelse eller bortkomst ved fremsendelse pr. e-mail [66c614f9-a985-47f7-a4c7-5ae21747ea38#rs2]. Det gælder også, når en skrivefejl i adressen bevirker, at klagen først når frem efter fristen, når afgørelsen havde korrekt klagevejledning [3607c8c2-dce1-40e0-87d3-5ff3187672eb#rs1]. Fristen løber derimod ikke, når en VVM-afgørelse ikke er offentliggjort selvstændigt, og klageren ikke er gjort bekendt med klagemuligheden [645e039f-d81a-4b58-9487-8b767ab0c4b3#rs1]. Fristen løber heller ikke, før klagerens repræsentant i sagen er underrettet [5c67af3d-2f73-409b-86fa-9ffb9b19891d#rs1]. En klage, der er indgivet rettidigt i klageportalen til den forkerte klageinstans og herefter til nævnet inden for en fastsat frist, er rettidig. Fristen afskærer ikke supplerende indlæg [7adbdb34-6963-4ca5-beb7-276918b13ea8#rs2]. Om mangelfuld klagevejledning og klager, der ikke er videresendt af underinstansen, foreligger kun et udsagn med uverificeret citat [7cd4d793-bb8b-45d6-be9b-57f0f70343f9#rs1]. Udfaldet afhænger af, om fejlen ligger hos klageren eller hos myndigheden, herunder om klagevejledningen var korrekt.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "3607c8c2-dce1-40e0-87d3-5ff3187672eb#rs1",
+    "66c614f9-a985-47f7-a4c7-5ae21747ea38#rs2",
+    "645e039f-d81a-4b58-9487-8b767ab0c4b3#rs1",
+    "7adbdb34-6963-4ca5-beb7-276918b13ea8#rs2"
+   ],
+   "stoettende": [
+    "5c67af3d-2f73-409b-86fa-9ffb9b19891d#rs1",
+    "a525e433-9a21-40e8-95f3-4be3e9e6cc52#rs1",
+    "47bc6098-b927-4495-826f-bc0c5a7db872#rs3",
+    "7cd4d793-bb8b-45d6-be9b-57f0f70343f9#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-54701879b67ebc1435e0-8",
+   "periode_fra": "1995-09-21",
+   "periode_til": "2020-11-09",
+   "senest_bekraeftet": "2020-11-09",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Klagers retlige interesse i manglende høring af andre",
+   "gaeldende_praksis": "En klager, der selv er blevet partshørt, har ikke den fornødne retlige interesse i at få efterprøvet, om andre naboer eller omboende burde have været hørt. Klagepunktet afvises fra realitetsbehandling [5be25c9a-816c-4ce1-b5f9-78b863f6efa3#rs1, a5764411-7869-4946-9216-43b9fd4225c4#rs1]. Tilsvarende foretog nævnet sig ikke videre i en klage over manglende høring af institutioner, som ikke selv havde klaget, og som klageren ikke repræsenterede [3e2bc10a-99ac-492a-856a-96460ef0b03d#rs6]. Det afgørende er, at klageren selv er hørt og ikke repræsenterer de andre.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "a5764411-7869-4946-9216-43b9fd4225c4#rs1",
+    "5be25c9a-816c-4ce1-b5f9-78b863f6efa3#rs1"
+   ],
+   "stoettende": [
+    "3e2bc10a-99ac-492a-856a-96460ef0b03d#rs6"
+   ],
+   "afvigende": [],
+   "id": "pl-54701879b67ebc1435e0-9",
+   "periode_fra": "2005-08-11",
+   "periode_til": "2022-06-15",
+   "senest_bekraeftet": "2022-06-15",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Partshøring – dokumentation for afsendelse",
+   "gaeldende_praksis": "Har myndigheden dokumenteret, at et varslings- eller høringsbrev er sendt til parten, og er der ikke grundlag for at betvivle, at det er kommet frem, anses partshøringen for foretaget. Påbuddet eller afgørelsen er da ikke ugyldig [a1786511-1073-4ea1-879d-480cbd04492a#rs1, 888a7b0d-914e-4e3d-b907-61d7d85308e7#rs1]. Nævnet har lagt vægt på, at brevet ikke kom retur, og at der ikke var oplysninger om uregelmæssigheder i postomdelingen. En mindre unøjagtighed i postnummerbetegnelsen var uden betydning [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs1]. Praksis er sparsom.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "888a7b0d-914e-4e3d-b907-61d7d85308e7#rs1",
+    "a1786511-1073-4ea1-879d-480cbd04492a#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-54701879b67ebc1435e0-10",
+   "periode_fra": "2012-01-17",
+   "periode_til": "2020-02-20",
+   "senest_bekraeftet": "2020-02-20",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Formelle fejl og deres betydning for afgørelsens gyldighed",
+   "gaeldende_praksis": "Formelle fejl fører kun til ugyldighed, hvis de er væsentlige. Mangelfuld behandling af aktindsigtsanmodninger medførte ikke ugyldighed, når fuld aktindsigt senere var givet, og klager havde kunnet udtale sig under klagesagen [9aa4a76e-f823-445e-b4f5-78056c6f9014#rs7]. Redaktionelle fejl og uklarheder af underordnet betydning krævede ikke rettelse og fornyet høring [c707a386-9ed9-402f-ab1f-7577b9874e74#rs6]. Henvisning til en afløst bekendtgørelse var uvæsentlig, når reguleringen var videreført [d6f9daef-e478-42ac-82ee-56631fd57b9a#rs5]. En fejlagtig henvisning til et bekendtgørelsesnummer begrundede heller ikke genoptagelse [e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs1]. En konsultents ansvarsfraskrivelse i bilag til en VVM-redegørelse gør ikke redegørelsen ugyldig, da myndigheden må stå inde for indholdet [6d70ee1b-e904-4ae7-ae00-d13081b7654b#rs3]. Myndigheden har ikke pligt til at besvare eller imødekomme høringsindsigelser [14bd87dd-3828-4da9-a903-db5cd612d0d5#rs2]. Nævnet har dog påpeget, at begrundelsen skal fremgå af selve afgørelsen, og at det er myndighedens ansvar at oplyse sagen, herunder over for omboende [f346b3b9-0ea0-459e-8770-064c66788e79#rs3]. Afgørende er, om fejlen har kunnet påvirke afgørelsens indhold eller klagerens varetagelse af sine interesser.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "9aa4a76e-f823-445e-b4f5-78056c6f9014#rs7",
+    "c707a386-9ed9-402f-ab1f-7577b9874e74#rs6",
+    "d6f9daef-e478-42ac-82ee-56631fd57b9a#rs5"
+   ],
+   "stoettende": [
+    "e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs1",
+    "6d70ee1b-e904-4ae7-ae00-d13081b7654b#rs3",
+    "14bd87dd-3828-4da9-a903-db5cd612d0d5#rs2",
+    "f346b3b9-0ea0-459e-8770-064c66788e79#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-54701879b67ebc1435e0-11",
+   "periode_fra": "2013-01-31",
+   "periode_til": "2023-10-31",
+   "senest_bekraeftet": "2023-10-31",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Spørgsmål, der overlades til førsteinstansen",
+   "gaeldende_praksis": "Det tilkommer som udgangspunkt førsteinstansen at tage stilling til, om nye ansøgninger eller et fornyet oplysningsgrundlag kan begrunde en ny afgørelse. En verserende klagesag giver ikke nævnet adgang til at realitetsbehandle en senere afgørelse uden klageberettiget klager [700e6b0d-507f-4f40-856a-c92c50f94ddf#rs2]. Foreligger der flere mulige støjdæmpende tiltag, skal førsteinstansen vælge mellem dem, så klageadgangen bevares. Nævnet ophæver og hjemviser derfor i stedet for selv at fastsætte vilkår [23a52cda-37d2-444f-9f12-4b43f47514dc#rs4]. Ved afvisning eller hjemvisning overlades det til underinstansen at vurdere nye faktiske oplysninger [a845559b-6a22-4cd1-9e66-652609d7bc8d#rs3], senere vedtagne planretningslinjer [a9071c4f-98af-458f-82bc-575834116b8c#rs3] og revision af en udledningstilladelse, hvis retsbeskyttelse er udløbet [5a9d0320-e581-4849-a69b-ac58ff97f19b#rs7]. Det samme gælder spørgsmål, som kommunen ikke har afgjort [921faa67-43d3-4c3d-9e4d-5360b83fbd2a#rs3], og senere ændringer på virksomheden [039d9d53-baa8-4925-944c-60c4c4e36762#rs1]. Verserende klager er ikke til hinder for, at myndigheden afgør nye ansøgninger fra samme virksomhed [c707a386-9ed9-402f-ab1f-7577b9874e74#rs5].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -377,10 +470,11 @@
     "a845559b-6a22-4cd1-9e66-652609d7bc8d#rs3",
     "a9071c4f-98af-458f-82bc-575834116b8c#rs3",
     "5a9d0320-e581-4849-a69b-ac58ff97f19b#rs7",
+    "921faa67-43d3-4c3d-9e4d-5360b83fbd2a#rs3",
     "c707a386-9ed9-402f-ab1f-7577b9874e74#rs5"
    ],
    "afvigende": [],
-   "id": "pl-54701879b67ebc1435e0-8",
+   "id": "pl-54701879b67ebc1435e0-12",
    "periode_fra": "1999-12-03",
    "periode_til": "2023-12-11",
    "senest_bekraeftet": "2023-12-11",
@@ -388,7 +482,7 @@
   },
   {
    "titel": "Inddragelse af oplysninger fremkommet efter den påklagede afgørelse",
-   "gaeldende_praksis": "Nævnets prøvelse omfatter både retlige og faktiske spørgsmål. Nævnet kan derfor inddrage nye oplysninger, der er fremkommet efter den påklagede afgørelse, fx en støjrapport indsendt under klagesagen [15940718-f654-4162-9095-f1129fa068a4#rs2]. Det kan også inddrage kontrolmålinger foretaget efter vilkår i den godkendelse, der er under behandling, da myndigheden skal forhåndsvurdere, om vilkårene kan overholdes [419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs2]. Derimod tager nævnet ikke stilling til efterfølgende fysiske ændringer på virksomheden [f7234c29-e18e-4c85-abed-f65cbb8ddb54#rs5]. Sådanne ændringer skal vurderes af godkendelsesmyndigheden [039d9d53-baa8-4925-944c-60c4c4e36762#rs1]. Skillelinjen går mellem nye oplysninger om det godkendte projekt og ændringer af projektet. Praksis er sparsom.",
+   "gaeldende_praksis": "Nævnets prøvelse omfatter både retlige og faktiske spørgsmål. Nævnet kan derfor inddrage nye oplysninger om det påklagede projekt, der er fremkommet efter afgørelsen. Det gælder fx kontrolstøjmålinger foretaget efter vilkår i den godkendelse, der er under behandling [419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs2], og en senere udarbejdet støjrapport [15940718-f654-4162-9095-f1129fa068a4#rs2]. Nævnet tager derimod ikke stilling til efterfølgende ændringer på virksomheden, der ikke er omfattet af den påklagede afgørelse [f7234c29-e18e-4c85-abed-f65cbb8ddb54#rs5]. Sådanne ændringer må vurderes af godkendelsesmyndigheden [039d9d53-baa8-4925-944c-60c4c4e36762#rs1]. Afgrænsningen beror på, om oplysningerne belyser det påklagede projekt eller angår nye, ændrede forhold.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -402,109 +496,19 @@
     "039d9d53-baa8-4925-944c-60c4c4e36762#rs1"
    ],
    "afvigende": [],
-   "id": "pl-54701879b67ebc1435e0-9",
+   "id": "pl-54701879b67ebc1435e0-13",
    "periode_fra": "2011-08-15",
    "periode_til": "2023-12-11",
    "senest_bekraeftet": "2023-12-11",
    "lovskift_efter": []
   },
   {
-   "titel": "Klagefrist og rettidighed",
-   "gaeldende_praksis": "En klage modtaget efter fristens udløb afvises [a525e433-9a21-40e8-95f3-4be3e9e6cc52#rs1][47bc6098-b927-4495-826f-bc0c5a7db872#rs3]. Klagefristen begynder ikke at løbe over for klageren, hvis afgørelsen ikke er offentliggjort selvstændigt, og klageren ikke er gjort bekendt med klagemuligheden. Det gælder også, selv om afgørelsen er omtalt andetsteds [645e039f-d81a-4b58-9487-8b767ab0c4b3#rs1]. Fristen løber heller ikke, før klagerens repræsentant er underrettet, selv om adressatvirksomheden har fået afgørelsen [5c67af3d-2f73-409b-86fa-9ffb9b19891d#rs1]. En klage indgivet til den påklagede myndighed kan efter et enkelt, ikke citatverificeret udsagn anses for rettidig, når klagevejledningen ikke angiver fristens længde [7cd4d793-bb8b-45d6-be9b-57f0f70343f9#rs1]. Klageren bærer risikoen for forsinkelse eller bortkomst ved fremsendelse pr. e-mail, herunder ved skrivefejl i adressen. Nævnet lagde her vægt på, at klagevejledningen var korrekt [66c614f9-a985-47f7-a4c7-5ae21747ea38#rs2][3607c8c2-dce1-40e0-87d3-5ff3187672eb#rs1]. En klage indgivet rettidigt i klageportalen til den forkerte klageinstans og derefter til nævnet inden for en fastsat frist anses for rettidig, og fristen afskærer ikke supplerende indlæg [7adbdb34-6963-4ca5-beb7-276918b13ea8#rs2]. Hvert delspørgsmål bygger kun på én til to afgørelser, og udfaldet afhænger af underretningen og klagevejledningens kvalitet.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Reglerne om risiko ved e-mailfremsendelse bygger på afgørelser fra 2007–2008, før klageportalen, som indgår i en afgørelse fra 2020; den seneste afgørelse i linjen er fra 2020.",
-   "ledende": [
-    "645e039f-d81a-4b58-9487-8b767ab0c4b3#rs1",
-    "3607c8c2-dce1-40e0-87d3-5ff3187672eb#rs1",
-    "7adbdb34-6963-4ca5-beb7-276918b13ea8#rs2"
-   ],
-   "stoettende": [
-    "5c67af3d-2f73-409b-86fa-9ffb9b19891d#rs1",
-    "7cd4d793-bb8b-45d6-be9b-57f0f70343f9#rs1",
-    "66c614f9-a985-47f7-a4c7-5ae21747ea38#rs2",
-    "a525e433-9a21-40e8-95f3-4be3e9e6cc52#rs1",
-    "47bc6098-b927-4495-826f-bc0c5a7db872#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-54701879b67ebc1435e0-10",
-   "periode_fra": "1995-09-21",
-   "periode_til": "2020-11-09",
-   "senest_bekraeftet": "2020-11-09",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Klagers retlige interesse i manglende høring af andre",
-   "gaeldende_praksis": "En klager, der selv er blevet partshørt, har ikke den fornødne retlige interesse i at få prøvet, om myndigheden burde have hørt andre naboer eller omboende. Klagepunktet afvises fra realitetsbehandling [5be25c9a-816c-4ce1-b5f9-78b863f6efa3#rs1][a5764411-7869-4946-9216-43b9fd4225c4#rs1]. Allerede i 2005 foretog nævnet sig ikke videre, når de pågældende tredjemænd ikke selv havde klaget, og klageren ikke repræsenterede dem [3e2bc10a-99ac-492a-856a-96460ef0b03d#rs6]. Det afgørende er, at klageren selv er hørt og ikke repræsenterer de øvrige.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "a5764411-7869-4946-9216-43b9fd4225c4#rs1",
-    "5be25c9a-816c-4ce1-b5f9-78b863f6efa3#rs1"
-   ],
-   "stoettende": [
-    "3e2bc10a-99ac-492a-856a-96460ef0b03d#rs6"
-   ],
-   "afvigende": [],
-   "id": "pl-54701879b67ebc1435e0-11",
-   "periode_fra": "2005-08-11",
-   "periode_til": "2022-06-15",
-   "senest_bekraeftet": "2022-06-15",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Sagsbehandlingsmangler og påbuds og godkendelsers gyldighed",
-   "gaeldende_praksis": "Har myndigheden dokumenteret, at et partshørings- eller varslingsbrev er afsendt, og er der ikke grundlag for at betvivle, at det er kommet frem, anses høringen for foretaget [a1786511-1073-4ea1-879d-480cbd04492a#rs1][888a7b0d-914e-4e3d-b907-61d7d85308e7#rs1]. Ved den vurdering lagde nævnet vægt på, at brevet ikke var kommet retur, og at der ikke var uregelmæssigheder i postomdelingen. En mindre unøjagtighed i postnummerbetegnelsen var uden betydning [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs1]. Mangelfuld behandling af en aktindsigtsanmodning medførte ikke ugyldighed, da fuld aktindsigt var givet, og klageren havde kunnet udtale sig under klagesagen [9aa4a76e-f823-445e-b4f5-78056c6f9014#rs7]. Redaktionelle fejl og uklarheder af underordnet betydning krævede ikke rettelse og fornyet høring [c707a386-9ed9-402f-ab1f-7577b9874e74#rs6]. Nævnet har understreget, at begrundelsen skal fremgå af selve afgørelsen, og at det påhviler myndigheden at indhente nødvendige oplysninger fra omboende [f346b3b9-0ea0-459e-8770-064c66788e79#rs3]. Udfaldet afhænger af, om manglen konkret har haft betydning for parten eller er blevet afhjulpet.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "888a7b0d-914e-4e3d-b907-61d7d85308e7#rs1",
-    "9aa4a76e-f823-445e-b4f5-78056c6f9014#rs7"
-   ],
-   "stoettende": [
-    "a1786511-1073-4ea1-879d-480cbd04492a#rs1",
-    "f346b3b9-0ea0-459e-8770-064c66788e79#rs3",
-    "c707a386-9ed9-402f-ab1f-7577b9874e74#rs6"
-   ],
-   "afvigende": [],
-   "id": "pl-54701879b67ebc1435e0-12",
-   "periode_fra": "2012-01-17",
-   "periode_til": "2020-02-20",
-   "senest_bekraeftet": "2020-02-20",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Ny frist for efterkommelse af påbud efter klagebehandling",
-   "gaeldende_praksis": "Ved stadfæstelse af et påbud kan nævnet udskyde eller fastsætte nye frister for efterkommelse. Det skete under hensyn til en lang klagesagsbehandling [faeb53d7-f584-498f-b4d5-c8a29fbc98a2#rs5], og når klagen havde haft opsættende virkning, i den konkrete sag med 1 måned fra nævnets afgørelse [9da764b9-fe31-40f5-951a-860d8e9885b5#rs3]. Praksis er sparsom.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "9da764b9-fe31-40f5-951a-860d8e9885b5#rs3"
-   ],
-   "stoettende": [
-    "faeb53d7-f584-498f-b4d5-c8a29fbc98a2#rs5"
-   ],
-   "afvigende": [],
-   "id": "pl-54701879b67ebc1435e0-13",
-   "periode_fra": "2011-05-06",
-   "periode_til": "2017-12-12",
-   "senest_bekraeftet": "2017-12-12",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "VVM-redegørelsens behandling af foreslåede alternativer",
-   "gaeldende_praksis": "Alternative forslag modtaget i den indledende offentlighedsfase skal behandles i VVM-redegørelsen. Det er ikke tilstrækkeligt at nævne dem og afvise dem ud fra en helhedsvurdering med en kort bemærkning om, at de ikke løser problemet [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs5]. Krav blev anset for opfyldt, når alternativerne var refereret og belyst i redegørelsen [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs4]. Praksis bygger på afgørelser af samme dato efter bekendtgørelsen af 17.12.91.",
+   "titel": "VVM-redegørelsens behandling af alternativer",
+   "gaeldende_praksis": "Alternative forslag fra den indledende offentlighedsfase skal behandles i VVM-redegørelsen. Det er ikke nok at nævne dem og afvise dem ud fra en helhedsvurdering med en kort bemærkning om, at de ikke løser problemet [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs5]. En redegørelse, hvor alternativerne var refereret og belyst, opfyldte kravene [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs4]. Praksis bygger på afgørelser efter bekendtgørelsen af 17.12.91. Det er ikke det samme spørgsmål som nævnets egen prøvelse, der tager udgangspunkt i det ansøgte projekt og ikke i alternativer anvist af klager [3879e675-3848-445c-bc52-bc60a27869fb#rs4].",
    "udvikling": null,
    "styrke": "enkeltstaaende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger alene på afgørelser fra 1994 efter bekendtgørelsen af 17.12.91, og retsgrundlaget for miljøvurdering kan siden være ændret.",
+   "aktualitet_begrundelse": "Udsagnene stammer fra 1994 og bygger på bekendtgørelsen af 17.12.91, og der foreligger ingen nyere bekræftelse under den senere miljøvurderingsregulering.",
    "ledende": [
     "aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs5"
    ],

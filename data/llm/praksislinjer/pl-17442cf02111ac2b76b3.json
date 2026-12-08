@@ -6,7 +6,7 @@
   "key": "industri/virksomhed (listevirksomhed)",
   "klynge": 5
  },
- "antal_udsagn": 88,
+ "antal_udsagn": 89,
  "input_ids": [
   "0f3a16ad-361e-4bfa-b189-e578c293ac0c#rs2",
   "e977dccd-2913-4fa2-b0c7-e252e858d6c9#rs2",
@@ -82,6 +82,7 @@
   "3841b514-326a-4c78-b291-f8ded9a1f379#rs2",
   "08e2d04d-3767-4e13-a173-1725d53c7068#rs6",
   "1ef4b90b-9344-43f2-bfe5-63495b10cbbf#rs1",
+  "3c178cb2-007b-48b6-8587-937c0b643e55#rs4",
   "bb4b5726-9733-444e-bc36-d2c62a38d321#rs1",
   "15940718-f654-4162-9095-f1129fa068a4#rs2",
   "a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs1",
@@ -97,39 +98,39 @@
   "8aae775d-0b8b-47e9-89fb-4087d00f8462#rs3",
   "0c72e4d3-d953-42f3-8a19-267aae05b222#rs1"
  ],
- "input_hash": "cde5454d59db0ac0",
+ "input_hash": "a950a27171954148",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 32221,
-  "output_tokens": 13709,
+  "input_tokens": 30119,
+  "output_tokens": 10749,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Genoptagelse af afgjorte klagesager — betingelser\",\"gaeldende_praksis\":\"Nævnet genoptager kun en afgjort klagesag, når der er fremkommet nye faktiske oplysninger af væsentlig betydning, når der er begået væsentlige sagsbehandlingsfejl (retlige mangler), eller når der foreligger væsentlige nye retlige forhold, fx domstolsunderkendelse eller ændring med tilbagevirkende kraft [8b339064-0bcb-48e1-9080-48170714bcd6#rs1] [3546c1be-9399-467c-9671-b4d776689462#rs1] [c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1] [8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1]. Nye oplysninger skal have så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald [8b339064-0bcb-48e1-9080-48170714bcd6#rs1] [bb4b5726-9733-444e-bc36-d2c62a38d321#rs1]. Det kan efter omstændighederne indgå, om den sene fremkomst af oplysningerne er undskyldelig [adbd6cd2-8b4e-476e-8b98-0a02728ab610#rs1]. Følgende har ikke været nok: uenighed i nævnets vurdering, beregningsgrundlag eller proportionalitetsvurdering [1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs1] [8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1] [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs1]; en underinstans' anden retsopfattelse [c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1]; generelle påstande om forkert grundlag eller overskridelse af grænseværdier [e5fe356f-8486-41fb-a2fa-0c9356bf8f26#rs1] [3db88134-c80b-4730-b2c7-6aae5393947d#rs1] [6499f0a6-fa50-4f3b-bd36-e799720864dc#rs2]; oplysninger og forhold, der allerede indgik i sagen, også når de blot præciseres [bb4b5726-9733-444e-bc36-d2c62a38d321#rs1] [9431ed66-f410-45d4-9c02-edec5691a727#rs1] [0c72e4d3-d953-42f3-8a19-267aae05b222#rs1] [13def150-ebcc-4b61-8f76-7ed69d5ed1df#rs1] [3841b514-326a-4c78-b291-f8ded9a1f379#rs1]. Det samme gælder økonomiske konsekvenser, når de allerede er vurderet eller ikke gør det muligt at se, hvilken anden afgørelse der skulle træffes [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs1] [64dfd85d-7e41-4979-93f9-949be0b1c055#rs1]. Heller ikke forhold, der ikke kan inddrages efter miljøbeskyttelsesloven, fx erstatningsansvar, kan begrunde genoptagelse [3841b514-326a-4c78-b291-f8ded9a1f379#rs1]. Oplysninger om senere ændrede forhold på virksomheden er ikke nye oplysninger om de oprindelige forhold; de hører under godkendelsesmyndigheden [039d9d53-baa8-4925-944c-60c4c4e36762#rs1]. Fejl fører kun til genoptagelse, hvis de har haft betydning for udfaldet. Det gælder fx ikke formelle fejl, skrivefejl, en upræcis beskrivelse af sagens genstand eller manglende partshøring, der ikke kunne have tilført væsentlige oplysninger [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs4] [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs3] [3546c1be-9399-467c-9671-b4d776689462#rs1] [b35188b2-3e41-4407-bb55-d8517b54c8c0#rs2]. Indsigelser mod generelle konsekvenser af en konkret afgørelse er heller ikke en fejl [a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs1]. Virksomheden bærer selv risikoen, når et høringsudkast er sendt til produktionsadressen og først når hovedkontoret for sent [2b675d1b-21d9-4442-8075-11ebbd7dc3db#rs1]. Samme betingelser anvendes på bortfaldne sager [ae080e69-6979-489e-a1fc-c5af790615f6#rs1]. Ved afslag tilbagebetales klagegebyret ikke [3841b514-326a-4c78-b291-f8ded9a1f379#rs2], og nævnet tager ikke stilling til en samtidig anmodning om opsættende virkning [8aae775d-0b8b-47e9-89fb-4087d00f8462#rs3]. Et enkelt, ikke citatverificeret udsagn viser, at nævnet kan vælge at behandle nye oplysninger, når en part sandsynliggør ikke at have modtaget nævnets forhåndsvurdering [923cf577-52f3-417a-87fd-06c4a243fa5a#rs1].\",\"udvikling\":\"I 2010–2011 formulerede nævnet betingelserne som retlige mangler eller relevante nye faktiske oplysninger med væsentlig betydning for udfaldet [e5fe356f-8486-41fb-a2fa-0c9356bf8f26#rs1] [419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs1] [1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs1]. Fra 2014 bruges formuleringen 'vis sandsynlighed for et andet udfald', og nye retlige forhold (tilbagevirkende kraft, domstolsunderkendelse) er nævnt udtrykkeligt [8b339064-0bcb-48e1-9080-48170714bcd6#rs1] [3546c1be-9399-467c-9671-b4d776689462#rs1] [c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1]. Der er tale om en sproglig præcisering og ikke en reel stramning eller lempelse; udfaldene er de samme gennem hele perioden.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"8b339064-0bcb-48e1-9080-48170714bcd6#rs1\",\"3546c1be-9399-467c-9671-b4d776689462#rs1\",\"c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1\",\"039d9d53-baa8-4925-944c-60c4c4e36762#rs1\",\"4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs1\",\"e5fe356f-8486-41fb-a2fa-0c9356bf8f26#rs1\"],\"stoettende\":[\"6499f0a6-fa50-4f3b-bd36-e799720864dc#rs2\",\"2b675d1b-21d9-4442-8075-11ebbd7dc3db#rs1\",\"2b675d1b-21d9-4442-8075-11ebbd7dc3db#rs2\",\"64dfd85d-7e41-4979-93f9-949be0b1c055#rs1\",\"3db88134-c80b-4730-b2c7-6aae5393947d#rs1\",\"adbd6cd2-8b4e-476e-8b98-0a02728ab610#rs1\",\"419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs1\",\"6195a3ca-f5e6-4a2b-ac07-6fff0b8d3fce#rs2\",\"1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs1\",\"ae080e69-6979-489e-a1fc-c5af790615f6#rs1\",\"b35188b2-3e41-4407-bb55-d8517b54c8c0#rs2\",\"3841b514-326a-4c78-b291-f8ded9a1f379#rs1\",\"3841b514-326a-4c78-b291-f8ded9a1f379#rs2\",\"1ef4b90b-9344-43f2-bfe5-63495b10cbbf#rs1\",\"bb4b5726-9733-444e-bc36-d2c62a38d321#rs1\",\"a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs1\",\"13def150-ebcc-4b61-8f76-7ed69d5ed1df#rs1\",\"9431ed66-f410-45d4-9c02-edec5691a727#rs1\",\"4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs3\",\"4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs4\",\"8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1\",\"8aae775d-0b8b-47e9-89fb-4087d00f8462#rs3\",\"0c72e4d3-d953-42f3-8a19-267aae05b222#rs1\",\"923cf577-52f3-417a-87fd-06c4a243fa5a#rs1\"],\"afvigende\":[]},{\"titel\":\"Hjemvisning eller nævnets egen afgørelse ved væsentlige mangler\",\"gaeldende_praksis\":\"Ved væsentlige mangler ved ansøgningen eller førsteinstansens afgørelse kan klagemyndigheden enten give mulighed for afhjælpning eller ophæve afgørelsen, eventuelt med hjemvisning. Valget beror på en konkret vurdering [0f3a16ad-361e-4bfa-b189-e578c293ac0c#rs2] [e977dccd-2913-4fa2-b0c7-e252e858d6c9#rs2]. Af hensyn til parternes rekursmuligheder bør afgørelsen i almindelighed overlades til førsteinstansen, når grundlaget er eller bør ændres væsentligt [e977dccd-2913-4fa2-b0c7-e252e858d6c9#rs2]. Nævnet hjemviser frem for selv at rette fejlen, når rettelsen reelt ville gøre nævnet til første instans. Det er sket ved manglende behandling af væsentlige delelementer [8f418d19-c6f9-402e-b2e5-16e3578f2822#rs3], ved behandling efter forkert lovgrundlag [51fab21a-0f90-4b00-9f67-0283273a2918#rs3] og ved mangelfuld BAT- og naturvurdering, hvor reparation med supplerende vilkår blev afvist [2ba9867a-59e5-4f17-b706-7bd180005f0c#rs3]. Der hjemvises også, når der efter sagens indbringelse er opstået et nyt oplysningsgrundlag, som den nye førsteinstans bør tage stilling til [d1454f66-8ea1-42ee-8b0f-5b75c26f80c8#rs2]. Omvendt kan nævnet selv ændre et vilkår, når der foreligger et konkret og tiltrædeligt formuleringsforslag [fba08c77-0cad-404c-b49c-038ab045ee45#rs4]. Udfaldet afhænger af, hvor omfattende manglen er, og om der foreligger et færdigt grundlag for en ændring. Praksis bygger på relativt få sager.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse i udvalget er fra 2013, men intet tyder på, at praksis er ændret.\",\"ledende\":[\"e977dccd-2913-4fa2-b0c7-e252e858d6c9#rs2\",\"8f418d19-c6f9-402e-b2e5-16e3578f2822#rs3\",\"fba08c77-0cad-404c-b49c-038ab045ee45#rs4\",\"d1454f66-8ea1-42ee-8b0f-5b75c26f80c8#rs2\"],\"stoettende\":[\"0f3a16ad-361e-4bfa-b189-e578c293ac0c#rs2\",\"2ba9867a-59e5-4f17-b706-7bd180005f0c#rs3\",\"51fab21a-0f90-4b00-9f67-0283273a2918#rs3\"],\"afvigende\":[]},{\"titel\":\"Klagesagens genstand — afgrænsning til den påklagede afgørelse\",\"gaeldende_praksis\":\"Nævnet tager kun stilling til den påklagede afgørelse. Det omfatter ikke senere ansøgte ændringer [1214118d-17a8-4754-8d86-4c91b226f576#rs6], efterfølgende ændringer på virksomheden [f7234c29-e18e-4c85-abed-f65cbb8ddb54#rs5] eller indholdet af verserende ansøgninger og kommunens sagsbehandlingstid [8d217cab-d540-4898-be83-2e5b17f06de9#rs5]. Det omfatter heller ikke forhold under andre retsområder, fx byggesager [08e2d04d-3767-4e13-a173-1725d53c7068#rs6], eller vilkår i en tidligere, allerede prøvet godkendelse, når klagen angår et afslag på revurdering [895c1983-0b04-4ed5-a072-0285c1b67856#rs2]. Spørgsmål, som underinstansen ikke har truffet afgørelse om eller ikke har vurderet endeligt, afgør nævnet ikke [921faa67-43d3-4c3d-9e4d-5360b83fbd2a#rs3] [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs5] [3042ec41-77d9-4983-a88f-fa99ab64e3d5#rs1]. Nævnet kan begrænse prøvelsen til det påklagede element [484171d0-045c-4b60-bc5c-97f6dbf06f87#rs2]. Indsigelser fra en ansøger, der ikke har klaget, og som fremsættes længe efter klagefristen, giver ikke anledning til at anfægte afgørelsen [eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs5]. Det tilkommer førsteinstansen at tage stilling til nye ansøgninger, nye oplysninger og ændrede forhold. Det gælder også efter nævnets afvisning, og førsteinstansens afgørelse kan derefter påklages efter de almindelige regler [700e6b0d-507f-4f40-856a-c92c50f94ddf#rs2] [7ad88b9a-2c80-4b25-9024-ce812381326a#rs3] [07f40536-a11d-44c6-b7f5-46338f5ebd51#rs2] [a845559b-6a22-4cd1-9e66-652609d7bc8d#rs3]. Verserende klager er ikke til hinder for, at myndigheden behandler nye ansøgninger fra samme virksomhed [c707a386-9ed9-402f-ab1f-7577b9874e74#rs5]. Spørgsmål om overholdelse og fortolkning af vilkår henvises til tilsynsmyndigheden [e9bfaddf-e96e-41ed-bb4f-aa0562c423fb#rs2] [11a25960-4802-40e8-b3b7-29635468bb93#rs3].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"8d217cab-d540-4898-be83-2e5b17f06de9#rs5\",\"700e6b0d-507f-4f40-856a-c92c50f94ddf#rs2\",\"895c1983-0b04-4ed5-a072-0285c1b67856#rs2\",\"c707a386-9ed9-402f-ab1f-7577b9874e74#rs5\",\"3042ec41-77d9-4983-a88f-fa99ab64e3d5#rs1\"],\"stoettende\":[\"1214118d-17a8-4754-8d86-4c91b226f576#rs6\",\"f7234c29-e18e-4c85-abed-f65cbb8ddb54#rs5\",\"08e2d04d-3767-4e13-a173-1725d53c7068#rs6\",\"921faa67-43d3-4c3d-9e4d-5360b83fbd2a#rs3\",\"3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs5\",\"484171d0-045c-4b60-bc5c-97f6dbf06f87#rs2\",\"eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs5\",\"7ad88b9a-2c80-4b25-9024-ce812381326a#rs3\",\"07f40536-a11d-44c6-b7f5-46338f5ebd51#rs2\",\"a845559b-6a22-4cd1-9e66-652609d7bc8d#rs3\",\"e9bfaddf-e96e-41ed-bb4f-aa0562c423fb#rs2\",\"11a25960-4802-40e8-b3b7-29635468bb93#rs3\"],\"afvigende\":[]},{\"titel\":\"Sagsbehandlingsfejl (partshøring, annoncering, høringsfrist) — væsentlighedsvurdering\",\"gaeldende_praksis\":\"Sagsbehandlingsfejl fører kun til ophævelse, hjemvisning eller ugyldighed, hvis de har haft væsentlig betydning for afgørelsen. Manglende høring af virksomheden førte til ophævelse og hjemvisning, hvor høringen ville have tilført faktiske oplysninger, der kunne ændre afgørelsens indhold [9b221a83-b945-4541-9abe-3f1ae2a488ad#rs2]. Manglende høring eller orientering har derimod ikke haft betydning i disse tilfælde: oplysningerne var uvæsentlige [7270cba6-4993-412d-ae22-1b9136ac39cb#rs8]; ændringerne var af mindre betydning for klager; indlægget indeholdt ikke nye væsentlige oplysninger [bc0e01da-34a5-4a1b-9191-25020da13350#rs8]; høringen kunne ikke have ændret en afvisning [b35188b2-3e41-4407-bb55-d8517b54c8c0#rs2]. Annonceringsfejl fører ikke til hjemvisning, når det klart fremgik af akterne, at forholdet ville blive vurderet, og klagerne har haft lejlighed til at udtale sig [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs7] [e86c6ebb-7fce-4ff9-8e83-671357227e24#rs7]. En ualmindelig kort høringsfrist kan afhjælpes ved, at parten får sine synspunkter frem under klagesagen [c082f2e9-69c5-4231-9389-a4787d28d2d8#rs2]. Redaktionelle fejl af underordnet betydning kræver ikke rettelse og fornyet høring [c707a386-9ed9-402f-ab1f-7577b9874e74#rs6]. Det er heller ikke en fejl, at en indstilling er udarbejdet før et møde med parterne, når myndigheden kendte deres synspunkter [ba874388-536d-440c-a117-fa605a1295bd#rs4], eller at indsigelser er forelagt i bilag frem for i indstillingen [ba874388-536d-440c-a117-fa605a1295bd#rs6]. En klager kan ikke påberåbe sig manglende høring af tredjemænd, som klageren ikke repræsenterer [3e2bc10a-99ac-492a-856a-96460ef0b03d#rs6]. Afgørende er, om fejlen konkret kan have påvirket afgørelsens indhold.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"9b221a83-b945-4541-9abe-3f1ae2a488ad#rs2\",\"bc0e01da-34a5-4a1b-9191-25020da13350#rs8\",\"e86c6ebb-7fce-4ff9-8e83-671357227e24#rs7\",\"b35188b2-3e41-4407-bb55-d8517b54c8c0#rs2\"],\"stoettende\":[\"7270cba6-4993-412d-ae22-1b9136ac39cb#rs8\",\"60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs7\",\"c082f2e9-69c5-4231-9389-a4787d28d2d8#rs2\",\"c707a386-9ed9-402f-ab1f-7577b9874e74#rs6\",\"ba874388-536d-440c-a117-fa605a1295bd#rs4\",\"ba874388-536d-440c-a117-fa605a1295bd#rs6\",\"3e2bc10a-99ac-492a-856a-96460ef0b03d#rs6\"],\"afvigende\":[]},{\"titel\":\"Oplysningsgrundlaget i klagesagen — inddragelse og bedømmelse af dokumentation\",\"gaeldende_praksis\":\"Nævnets prøvelse omfatter både retlige og faktiske spørgsmål. Nævnet kan derfor inddrage nye oplysninger og supplerende beregninger, der er fremkommet efter den påklagede afgørelse, når de belyser det påklagede forhold [15940718-f654-4162-9095-f1129fa068a4#rs2] [28373758-1f5f-4a71-9022-8627774d5179#rs5]. Dette skal adskilles fra oplysninger om senere ændrede projekter, som nævnet ikke prøver. Dokumentation vurderes konkret og afvises ikke alene på grund af ophavet. Det gælder undersøgelser bestilt af en interesseorganisation og udført af en uafhængig, godkendt institution [dbcef863-c6b5-4fdc-8715-341d313949f5#rs3] og målinger fra virksomheden selv udført af en akkrediteret virksomhed; det påhviler virksomheden at tilvejebringe og betale oplysningerne [09d73878-695b-4018-af51-bab774c7aa21#rs3]. En risikovurdering, der bygger på forsøg, som ikke er forelagt myndigheden, kan ikke accepteres [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs3]. Myndigheden kan afgøre sagen uden at afvente igangværende studier, der ikke kan afhjælpe andre afgørende mangler [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs4]. Nævnet indhenter ikke yderligere oplysninger, heller ikke klassificerede, når sagen kan afgøres på det foreliggende grundlag, eller når oplysningerne er uden betydning [17d309fc-398b-44ff-ad71-bdb847c6d1dc#rs5] [3897521f-c322-4d99-8122-f6664aff1989#rs2]. Praksis afhænger i høj grad af de konkrete forhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"15940718-f654-4162-9095-f1129fa068a4#rs2\",\"dbcef863-c6b5-4fdc-8715-341d313949f5#rs3\",\"3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs3\"],\"stoettende\":[\"28373758-1f5f-4a71-9022-8627774d5179#rs5\",\"09d73878-695b-4018-af51-bab774c7aa21#rs3\",\"3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs4\",\"17d309fc-398b-44ff-ad71-bdb847c6d1dc#rs5\",\"3897521f-c322-4d99-8122-f6664aff1989#rs2\"],\"afvigende\":[]},{\"titel\":\"Bortfald og uaktualitet af klagesager\",\"gaeldende_praksis\":\"Det er en forudsætning for at behandle en klage, at klageberettigelsen og klagesagen til stadighed er aktuel. En klage fra et amt, der siden er nedlagt, færdigbehandles ikke [6267fdb2-4bed-4dd7-905e-4453b722ddad#rs1]. Klager anses for uaktuelle, når virksomheden er nedlagt [1b18eb8c-ff4b-47a1-a93d-fa17d9c69fbb#rs1], når påbuddet bygger på en beslutning, som nævnet har fundet ugyldig [68e0a05c-d934-43e0-bcfa-df63800004af#rs1], og når det påklagede planforslag er bortfaldet [f491890a-41b4-4df7-9ed1-e98b57bba9ae#rs2]. En blot påtænkt og ikke anmeldt lukning er derimod ikke til hinder for en afgørelse [25aedfda-b723-435a-8dbf-68677e4578f8#rs8]. Bortfald efter tilbagekaldelse kan normalt næppe påklages. Er tilbagekaldelserne gensidigt betingede og ledsaget af tilkendegivelser om sagens videre behandling, kræves en formel afgørelse, som kan påklages. En tilbagekaldelse har ikke retsvirkning, hvis klagemyndigheden i stedet realitetsbehandler sagen i strid med forudsætningerne, og klageren har protesteret, før afgørelsen kom frem [5e25a77a-86e3-4b33-896d-4716a30b5e77#rs1] [5e25a77a-86e3-4b33-896d-4716a30b5e77#rs4]. Afgørende er, om sagens grundlag faktisk er bortfaldet.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Den nyeste bekræftelse er fra 2017, og intet tyder på en ændring.\",\"ledende\":[\"6267fdb2-4bed-4dd7-905e-4453b722ddad#rs1\",\"68e0a05c-d934-43e0-bcfa-df63800004af#rs1\",\"5e25a77a-86e3-4b33-896d-4716a30b5e77#rs4\"],\"stoettende\":[\"1b18eb8c-ff4b-47a1-a93d-fa17d9c69fbb#rs1\",\"f491890a-41b4-4df7-9ed1-e98b57bba9ae#rs2\",\"25aedfda-b723-435a-8dbf-68677e4578f8#rs8\",\"5e25a77a-86e3-4b33-896d-4716a30b5e77#rs1\"],\"afvigende\":[]},{\"titel\":\"Klagefrist og rettidig indgivelse\",\"gaeldende_praksis\":\"Klagen skal være kommet frem til den myndighed, der er anført i klagevejledningen, inden fristens udløb. Klager bærer risikoen for fx skrivefejl i en e-mailadresse, navnlig når klagevejledningen var korrekt [3607c8c2-dce1-40e0-87d3-5ff3187672eb#rs1]. En klage indgivet efter fristen afvises [00723df8-175d-4ca0-9695-1631a343cfa0#rs2]. Afgørelsen bør sendes til den, der må anses for klagerens repræsentant, og fristen løber ikke fra et tidligere tidspunkt end repræsentantens underretning [5c67af3d-2f73-409b-86fa-9ffb9b19891d#rs1]. Er der ikke fremsendt fuldmagter, anses repræsentanten selv for klager [194dd65f-c45e-4046-aab3-3c2dae315282#rs1]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"De centrale udsagn om fristberegning er fra 1999–2008, og der foreligger ikke nyere bekræftelser i udvalget.\",\"ledende\":[\"3607c8c2-dce1-40e0-87d3-5ff3187672eb#rs1\",\"5c67af3d-2f73-409b-86fa-9ffb9b19891d#rs1\"],\"stoettende\":[\"00723df8-175d-4ca0-9695-1631a343cfa0#rs2\",\"194dd65f-c45e-4046-aab3-3c2dae315282#rs1\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:32",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Genoptagelse af afgjorte klagesager – betingelser\",\"gaeldende_praksis\":\"Nævnet genoptager kun en afgjort klagesag, hvis en af tre betingelser er opfyldt. Den første er nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald. Den anden er væsentlige fejl ved sagsbehandlingen eller retlige mangler. Den tredje er væsentlige nye retlige forhold, fx domstolsunderkendelse eller ændring med tilbagevirkende kraft [U42#][U62][U64][U82][U87]. Den samme kerne går igen i en lang række afgørelser [U32][U34][U43][U45][U46][U50][U71][U74][U76][U78][U79][U81].\\n\\nFølgende begrunder ikke genoptagelse:\\n- Uenighed i nævnets vurdering eller retsopfattelse, også når den kommer fra den underinstans, hvis afgørelse er ophævet [U82][U87][U89].\\n- Uenighed i nævnets beregningsgrundlag uden nye faktiske oplysninger [U50].\\n- Uenighed i nævnets proportionalitetsvurdering [U84].\\n- Generelle påstande om forkert grundlag eller om overskridelse af grænseværdier [U42].\\n- Indsigelser mod generelle konsekvenser af en afgørelse, der kun er truffet konkret [U78].\\n\\nOplysninger tæller ikke som nye i disse tilfælde:\\n- De forelå allerede ved den oprindelige behandling [U76].\\n- De er kun en præcisering af allerede indgåede oplysninger [U89].\\n- De angår forhold, nævnet allerede har taget stilling til, fx økonomiske konsekvenser [U81][U84][U71].\\n- De gør det ikke muligt at vurdere, hvilken anden afgørelse der skulle være truffet [U39].\\n- De angår senere ændrede forhold på virksomheden, som ikke var omfattet af det godkendte projekt; sådanne ændringer hører under godkendelsesmyndigheden [U80].\\n- De angår forhold, der ikke kan inddrages efter den anvendte lov, fx erstatningsansvar [U71].\\n\\nFejl skal have haft betydning for udfaldet. Formelle fejl begrunder ikke genoptagelse [U86][U85]. Det gælder også en upræcis beskrivelse af sagens genstand, når resultatet ville være det samme [U64]. Manglende partshøring vurderes ud fra, om høringen kunne have tilført væsentlige nye oplysninger [U69]. Kommer et høringsudkast sent frem, fordi virksomheden har ladet det sende til produktionsadressen, bærer virksomheden selv risikoen [U33].\\n\\nDet kan indgå i vurderingen, om den sene fremkomst af oplysninger er undskyldelig [U45]. Nævnet har i et tilfælde behandlet nye oplysninger, hvor en part sandsynliggjorde ikke at have modtaget forhåndsvurderingen; dette udsagn bygger dog på et ikke-verificeret citat [U30]. Det samme gælder for anmodning om genoptagelse af en bortfaldet sag [U51]. Udfaldet afhænger i praksis af, om anmoderen fremlægger reelt nye og væsentlige faktiske oplysninger.\",\"udvikling\":\"Formuleringen har ændret sig, men indholdet er det samme. I 2010–2011 talte nævnet om retlige mangler eller relevante nye faktiske oplysninger af væsentlig betydning [U42][U43][U46][U50]. Fra 2014–2016 bruger nævnet en tredelt formulering med 'vis sandsynlighed for et andet udfald', væsentlige sagsbehandlingsfejl og væsentlige nye retlige forhold [U62][U64]. Fra 2020 og frem lyder den 'fejl ved sagens behandling, nye faktiske oplysninger af væsentlig betydning eller nye retlige forhold' [U71][U78][U87]. Der er ikke tale om en egentlig praksisændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U42\",\"U62\",\"U64\",\"U82\",\"U87\",\"U80\",\"U84\"],\"stoettende\":[\"U32\",\"U34\",\"U39\",\"U43\",\"U45\",\"U46\",\"U49\",\"U50\",\"U51\",\"U69\",\"U71\",\"U74\",\"U76\",\"U78\",\"U79\",\"U81\",\"U85\",\"U86\",\"U89\",\"U33\",\"U30\"],\"afvigende\":[]},{\"titel\":\"Sagsbehandlingsfejl og partshøring – krav om væsentlighed for ugyldighed/hjemvisning\",\"gaeldende_praksis\":\"Mangler ved partshøring og anden sagsbehandling fører kun til ophævelse eller hjemvisning, hvis de har haft væsentlig betydning for afgørelsens indhold.\\n\\nNår fejlen har ført til ophævelse:\\n- Manglende høring af virksomheden over en klage og supplerende oplysninger førte til ophævelse og hjemvisning. Høringen ville have tilført faktiske oplysninger, uden hvilke den trufne afgørelse ikke kunne træffes [U5].\\n\\nNår fejlen ikke har ført til ugyldighed:\\n- Manglende høring over oplysninger uden væsentlig betydning [U9].\\n- Manglende orientering om en besigtigelse, der kun førte til mindre betydende ændringer, og manglende høring over et indlæg uden nye væsentlige faktiske oplysninger. Nævnet fandt dog, at det havde været rigtigst at sende referatet [U19].\\n- Annonceringsfejl, når det klart fremgik af sagens akter, at forholdet ville blive vurderet, og klagerne havde haft lejlighed til at udtale sig [U28][U29].\\n- En ualmindelig kort høringsfrist, hvor partens interesser blev sikret under klagesagen [U52].\\n- Redaktionelle fejl af underordnet betydning [U66].\\n- En indstilling udarbejdet før et møde med parterne, når parternes synspunkter var kendt [U13], og forelæggelse af indsigelser i bilag frem for i selve indstillingen [U14].\\n\\nEn klager kan ikke påberåbe sig manglende høring af tredjemænd, som ikke selv har klaget, og som klageren ikke repræsenterer [U15]. Samme væsentlighedstest anvendes, når manglende høring påberåbes som grund til genoptagelse [U69].\\n\\nAfgørende er, om fejlen kunne have ændret oplysningsgrundlaget eller resultatet, og om parten har fået lejlighed til at udtale sig på andet tidspunkt, herunder under klagesagen.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U5\",\"U19\",\"U28\",\"U52\"],\"stoettende\":[\"U9\",\"U13\",\"U14\",\"U15\",\"U29\",\"U66\",\"U69\"],\"afvigende\":[]},{\"titel\":\"Hjemvisning frem for selv at rette førsteinstansens afgørelse\",\"gaeldende_praksis\":\"Ved væsentlige mangler ved ansøgningen eller førsteinstansens afgørelse har klagemyndigheden flere muligheder, og valget beror på en konkret vurdering [U1][U2]:\\n- åbne for afhjælpning,\\n- ophæve afgørelsen, eller\\n- ophæve og hjemvise sagen.\\n\\nAf hensyn til parternes rekursmuligheder bør afgørelsen i almindelighed overlades til førsteinstansen, når grundlaget er eller bør ændres væsentligt. Det kan være hensigtsmæssigt at overlade det til ansøgeren at indsende en ændret ansøgning [U2].\\n\\nNævnet hjemviser frem for selv at rette i disse tilfælde:\\n- Rettelsen ville få karakter af en førsteinstansafgørelse [U54].\\n- Afgørelsen er så mangelfuld, at supplerende vilkår ikke kan reparere den, fx ved mangler om BAT og natur [U31].\\n- Revurderingen er foretaget efter forkert lovgrundlag [U41] (ikke-verificeret citat).\\n- Der efter sagens indbringelse foreligger et nyt oplysningsgrundlag, og myndighedernes undersøgelser ikke er afsluttet [U24].\\n\\nNævnet tager heller ikke stilling til spørgsmål, som kommunen ikke har afgjort, men overlader dem til den fornyede behandling [U38].\\n\\nOmvendt har nævnet selv ændret et vilkår, når en konkret og tiltrædelig vilkårsformulering forelå fra klageren [U22]. Afgørende er, hvor omfattende og selvstændig en vurdering rettelsen kræver.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse i linjen er fra 2013, og praksis er ikke bekræftet senere i udsagnene.\",\"ledende\":[\"U2\",\"U54\",\"U31\",\"U24\"],\"stoettende\":[\"U1\",\"U22\",\"U41\",\"U38\"],\"afvigende\":[]},{\"titel\":\"Prøvelsens afgrænsning til den påklagede afgørelse\",\"gaeldende_praksis\":\"Nævnet tager alene stilling til den påklagede afgørelse og de deri meddelte vilkår [U63][U56].\\n\\nNævnet prøver derfor ikke:\\n- senere ansøgte ændringer, som skal rettes til kommunen [U48],\\n- efterfølgende ændringer på virksomheden [U56],\\n- hvilke oplysninger en verserende ansøgning skal indeholde, eller kommunens sagsbehandlingstid [U63],\\n- forhold i en byggesag uden for nævnets kompetence [U73],\\n- spørgsmål, underinstansen ikke har afgjort, fx et aktivstofs klassificering, når kun middelets omklassificering var påklaget [U8],\\n- dokumentation, som underinstansen ikke har vurderet endeligt [U18].\\n\\nNævnet kan begrænse prøvelsen til de påklagede elementer [U58]. Klagepunkter om vilkår i en tidligere, allerede prøvet godkendelse kan ikke behandles under en klage over afslag på revurdering [U83]. Nævnet behandler ikke klager over aktindsigt i sager, hvor hovedafgørelsen ikke kan påklages til nævnet [U25].\\n\\nOverholdelse og fortolkning af vilkår henvises til tilsynsmyndigheden [U53][U36]. Indsigelser fra en ansøger, der ikke har klaget, og som fremsættes længe efter klagefristen, anfægter ikke kommunens beregninger [U37]. Har kommunen ikke modtaget yderligere klager, foretager nævnet sig ikke mere [U59].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U63\",\"U56\",\"U58\",\"U83\"],\"stoettende\":[\"U8\",\"U18\",\"U25\",\"U36\",\"U37\",\"U48\",\"U53\",\"U59\",\"U73\"],\"afvigende\":[]},{\"titel\":\"Nye oplysninger og ændrede forhold efter førsteinstansens afgørelse\",\"gaeldende_praksis\":\"Ændrede forhold og nye oplysninger, der afviger fra underinstansens grundlag, skal som udgangspunkt forelægges førsteinstansen. Førsteinstansen tager stilling til, om de begrunder genoptagelse eller fornyet vurdering, og dens afgørelse herom kan påklages efter de almindelige regler [U3][U4][U10].\\n\\nDet tilkommer i almindelighed godkendelsesmyndigheden at tage stilling til nye ansøgninger og et fornyet oplysningsgrundlag. En verserende klagesag om én vilkårsændring begrunder derfor ikke, at nævnet realitetsbehandler en senere afgørelse uden en klageberettiget klager [U7]. Omvendt er verserende klager ikke til hinder for, at myndigheden afgør nye ansøgninger fra samme virksomhed [U65]. Senere fysiske ændringer på virksomheden vurderes af godkendelsesmyndigheden [U80].\\n\\nNævnets prøvelse omfatter dog både retlige og faktiske spørgsmål. Nævnet kan inddrage dokumentation om det godkendte projekt, der er fremkommet under klagesagen [U77], fx supplerende støjberegninger [U61].\\n\\nSkellet går mellem nye oplysninger om det påklagede projekt, som nævnet kan inddrage, og nye forhold eller ændringer, som førsteinstansen skal vurdere.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U7\",\"U10\",\"U80\",\"U77\"],\"stoettende\":[\"U3\",\"U4\",\"U61\",\"U65\"],\"afvigende\":[]},{\"titel\":\"Bortfald af klagesager ved manglende aktualitet\",\"gaeldende_praksis\":\"Det er en forudsætning for klagebehandling, at klageberettigelsen til stadighed er aktuel, og at parten kan varetage sine interesser. En klage fra et amt, der siden er nedlagt, færdigbehandles derfor ikke [U35].\\n\\nKlagesagen anses også for uaktuel i disse tilfælde:\\n- Den virksomhed, et påbud vedrører, er nedlagt [U47].\\n- Påbuddet bygger på en beslutning, som nævnet har fundet ugyldig [U57].\\n- Det påklagede planforslag og planens vedtagelse er bortfaldet [U68].\\n\\nEn ny afgørelse kan påklages efter de almindelige regler [U68].\\n\\nEn blot påtænkt, men ikke anmeldt, lukning af virksomheden fører derimod ikke til, at sagen opgives. Her traf nævnet afgørelse af hensyn til afklaring for parterne [U55]. Afgørende er, om det påklagede forhold faktisk er bortfaldet.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U35\",\"U47\",\"U57\",\"U68\"],\"stoettende\":[\"U55\"],\"afvigende\":[]},{\"titel\":\"Betinget tilbagekaldelse af klager og bortfaldsmeddelelser\",\"gaeldende_praksis\":\"En meddelelse om bortfald efter tilbagekaldelse af klager kan i almindelighed næppe påklages. Der gælder dog en undtagelse, når tilbagekaldelserne er gensidigt betingede og ledsaget af tilkendegivelser om sagens videre behandling. I så fald kræver bortfaldet en formel afgørelse med retsvirkning fra meddelelsen til parterne, og den kan påklages [U11].\\n\\nHar klagemyndigheden i stedet realitetsbehandlet sagen i strid med tilbagekaldelsens forudsætninger, og er klagerens protest kommet frem før afgørelsen, kan tilbagekaldelsen ikke tillægges forvaltningsretlige retsvirkninger [U12]. Praksis bygger på én sag.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger alene på en afgørelse fra 2004.\",\"ledende\":[\"U11\",\"U12\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klagefrist og repræsentation af klagere\",\"gaeldende_praksis\":\"Afsenderen bærer risikoen for, at klagen når frem til den myndighed, der er anført i klagevejledningen, inden fristens udløb. Det gælder også ved skrivefejl i en e-mailadresse, når klagevejledningen var korrekt [U26]. En klage indgivet efter fristens udløb er for sent indgivet [U23].\\n\\nEn afgørelse bør sendes til den, der må opfattes som klagerens repræsentant. Klagefristen løber ikke fra et tidligere tidspunkt, blot fordi adressatvirksomheden er underrettet [U6]. Har en repræsentant ikke fremsendt fuldmagter, anses repræsentanten selv for klager [U70].\\n\\nPraksis er sparsom og knytter sig til konkrete forhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Udsagnene om klagefristens beregning er fra 1999–2008, og kun spørgsmålet om repræsentation er bekræftet i 2020.\",\"ledende\":[\"U26\",\"U6\"],\"stoettende\":[\"U23\",\"U70\"],\"afvigende\":[]},{\"titel\":\"Oplysningsgrundlag og bevisvurdering i klagesagen\",\"gaeldende_praksis\":\"Det påhviler virksomheden at fremskaffe og betale de fornødne oplysninger. Målinger fra en akkrediteret, uafhængig virksomhed kan lægges til grund [U44]. En undersøgelse bestilt af en interesseorganisation og indsendt af en part kan som udgangspunkt også indgå, når den er udført af en uafhængig, godkendt organisation. Repræsentativiteten vurderes konkret [U67].\\n\\nEn risikovurdering, der bygger på forsøg, som myndigheden ikke har fået forelagt, kan ikke accepteres som dokumentation [U16]. Myndigheden kan træffe afgørelse uden at afvente igangværende studier, som ikke vil kunne afhjælpe andre afgørende mangler [U17].\\n\\nNævnet indhenter ikke yderligere oplysninger, herunder klassificerede, når sagen kan afgøres på det foreliggende grundlag, eller når oplysningerne er uden betydning [U20][U21]. Ved risikovurdering af kolonne 3-virksomheder har nævnet tilsluttet sig risikomyndighedernes fælles vurdering [U40].\\n\\nPraksis er spredt over forskellige delspørgsmål.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U44\",\"U67\",\"U16\"],\"stoettende\":[\"U17\",\"U20\",\"U21\",\"U40\"],\"afvigende\":[]},{\"titel\":\"Opsættende virkning ved realitetsbehandling eller afslag på genoptagelse\",\"gaeldende_praksis\":\"Når nævnet realitetsbehandler sagen, tager det ikke særskilt stilling til underinstansens afgørelse om at nægte klagen opsættende virkning [U60]. Når nævnet afslår genoptagelse, forholder det sig heller ikke til en samtidig anmodning om opsættende virkning [U88]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U60\",\"U88\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Genoptagelse af afgjorte klagesager — betingelser",
-   "gaeldende_praksis": "Nævnet genoptager kun en afgjort klagesag, når der er fremkommet nye faktiske oplysninger af væsentlig betydning, når der er begået væsentlige sagsbehandlingsfejl (retlige mangler), eller når der foreligger væsentlige nye retlige forhold, fx domstolsunderkendelse eller ændring med tilbagevirkende kraft [8b339064-0bcb-48e1-9080-48170714bcd6#rs1] [3546c1be-9399-467c-9671-b4d776689462#rs1] [c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1] [8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1]. Nye oplysninger skal have så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald [8b339064-0bcb-48e1-9080-48170714bcd6#rs1] [bb4b5726-9733-444e-bc36-d2c62a38d321#rs1]. Det kan efter omstændighederne indgå, om den sene fremkomst af oplysningerne er undskyldelig [adbd6cd2-8b4e-476e-8b98-0a02728ab610#rs1]. Følgende har ikke været nok: uenighed i nævnets vurdering, beregningsgrundlag eller proportionalitetsvurdering [1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs1] [8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1] [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs1]; en underinstans' anden retsopfattelse [c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1]; generelle påstande om forkert grundlag eller overskridelse af grænseværdier [e5fe356f-8486-41fb-a2fa-0c9356bf8f26#rs1] [3db88134-c80b-4730-b2c7-6aae5393947d#rs1] [6499f0a6-fa50-4f3b-bd36-e799720864dc#rs2]; oplysninger og forhold, der allerede indgik i sagen, også når de blot præciseres [bb4b5726-9733-444e-bc36-d2c62a38d321#rs1] [9431ed66-f410-45d4-9c02-edec5691a727#rs1] [0c72e4d3-d953-42f3-8a19-267aae05b222#rs1] [13def150-ebcc-4b61-8f76-7ed69d5ed1df#rs1] [3841b514-326a-4c78-b291-f8ded9a1f379#rs1]. Det samme gælder økonomiske konsekvenser, når de allerede er vurderet eller ikke gør det muligt at se, hvilken anden afgørelse der skulle træffes [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs1] [64dfd85d-7e41-4979-93f9-949be0b1c055#rs1]. Heller ikke forhold, der ikke kan inddrages efter miljøbeskyttelsesloven, fx erstatningsansvar, kan begrunde genoptagelse [3841b514-326a-4c78-b291-f8ded9a1f379#rs1]. Oplysninger om senere ændrede forhold på virksomheden er ikke nye oplysninger om de oprindelige forhold; de hører under godkendelsesmyndigheden [039d9d53-baa8-4925-944c-60c4c4e36762#rs1]. Fejl fører kun til genoptagelse, hvis de har haft betydning for udfaldet. Det gælder fx ikke formelle fejl, skrivefejl, en upræcis beskrivelse af sagens genstand eller manglende partshøring, der ikke kunne have tilført væsentlige oplysninger [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs4] [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs3] [3546c1be-9399-467c-9671-b4d776689462#rs1] [b35188b2-3e41-4407-bb55-d8517b54c8c0#rs2]. Indsigelser mod generelle konsekvenser af en konkret afgørelse er heller ikke en fejl [a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs1]. Virksomheden bærer selv risikoen, når et høringsudkast er sendt til produktionsadressen og først når hovedkontoret for sent [2b675d1b-21d9-4442-8075-11ebbd7dc3db#rs1]. Samme betingelser anvendes på bortfaldne sager [ae080e69-6979-489e-a1fc-c5af790615f6#rs1]. Ved afslag tilbagebetales klagegebyret ikke [3841b514-326a-4c78-b291-f8ded9a1f379#rs2], og nævnet tager ikke stilling til en samtidig anmodning om opsættende virkning [8aae775d-0b8b-47e9-89fb-4087d00f8462#rs3]. Et enkelt, ikke citatverificeret udsagn viser, at nævnet kan vælge at behandle nye oplysninger, når en part sandsynliggør ikke at have modtaget nævnets forhåndsvurdering [923cf577-52f3-417a-87fd-06c4a243fa5a#rs1].",
-   "udvikling": "I 2010–2011 formulerede nævnet betingelserne som retlige mangler eller relevante nye faktiske oplysninger med væsentlig betydning for udfaldet [e5fe356f-8486-41fb-a2fa-0c9356bf8f26#rs1] [419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs1] [1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs1]. Fra 2014 bruges formuleringen 'vis sandsynlighed for et andet udfald', og nye retlige forhold (tilbagevirkende kraft, domstolsunderkendelse) er nævnt udtrykkeligt [8b339064-0bcb-48e1-9080-48170714bcd6#rs1] [3546c1be-9399-467c-9671-b4d776689462#rs1] [c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1]. Der er tale om en sproglig præcisering og ikke en reel stramning eller lempelse; udfaldene er de samme gennem hele perioden.",
+   "titel": "Genoptagelse af afgjorte klagesager – betingelser",
+   "gaeldende_praksis": "Nævnet genoptager kun en afgjort klagesag, hvis en af tre betingelser er opfyldt. Den første er nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald. Den anden er væsentlige fejl ved sagsbehandlingen eller retlige mangler. Den tredje er væsentlige nye retlige forhold, fx domstolsunderkendelse eller ændring med tilbagevirkende kraft [e5fe356f-8486-41fb-a2fa-0c9356bf8f26#rs1#][8b339064-0bcb-48e1-9080-48170714bcd6#rs1][3546c1be-9399-467c-9671-b4d776689462#rs1][c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1][8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1]. Den samme kerne går igen i en lang række afgørelser [6499f0a6-fa50-4f3b-bd36-e799720864dc#rs2][2b675d1b-21d9-4442-8075-11ebbd7dc3db#rs2][3db88134-c80b-4730-b2c7-6aae5393947d#rs1][adbd6cd2-8b4e-476e-8b98-0a02728ab610#rs1][419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs1][1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs1][3841b514-326a-4c78-b291-f8ded9a1f379#rs1][1ef4b90b-9344-43f2-bfe5-63495b10cbbf#rs1][bb4b5726-9733-444e-bc36-d2c62a38d321#rs1][a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs1][13def150-ebcc-4b61-8f76-7ed69d5ed1df#rs1][9431ed66-f410-45d4-9c02-edec5691a727#rs1].\n\nFølgende begrunder ikke genoptagelse:\n- Uenighed i nævnets vurdering eller retsopfattelse, også når den kommer fra den underinstans, hvis afgørelse er ophævet [c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1][8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1][0c72e4d3-d953-42f3-8a19-267aae05b222#rs1].\n- Uenighed i nævnets beregningsgrundlag uden nye faktiske oplysninger [1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs1].\n- Uenighed i nævnets proportionalitetsvurdering [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs1].\n- Generelle påstande om forkert grundlag eller om overskridelse af grænseværdier [e5fe356f-8486-41fb-a2fa-0c9356bf8f26#rs1].\n- Indsigelser mod generelle konsekvenser af en afgørelse, der kun er truffet konkret [a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs1].\n\nOplysninger tæller ikke som nye i disse tilfælde:\n- De forelå allerede ved den oprindelige behandling [bb4b5726-9733-444e-bc36-d2c62a38d321#rs1].\n- De er kun en præcisering af allerede indgåede oplysninger [0c72e4d3-d953-42f3-8a19-267aae05b222#rs1].\n- De angår forhold, nævnet allerede har taget stilling til, fx økonomiske konsekvenser [9431ed66-f410-45d4-9c02-edec5691a727#rs1][4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs1][3841b514-326a-4c78-b291-f8ded9a1f379#rs1].\n- De gør det ikke muligt at vurdere, hvilken anden afgørelse der skulle være truffet [64dfd85d-7e41-4979-93f9-949be0b1c055#rs1].\n- De angår senere ændrede forhold på virksomheden, som ikke var omfattet af det godkendte projekt; sådanne ændringer hører under godkendelsesmyndigheden [039d9d53-baa8-4925-944c-60c4c4e36762#rs1].\n- De angår forhold, der ikke kan inddrages efter den anvendte lov, fx erstatningsansvar [3841b514-326a-4c78-b291-f8ded9a1f379#rs1].\n\nFejl skal have haft betydning for udfaldet. Formelle fejl begrunder ikke genoptagelse [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs4][4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs3]. Det gælder også en upræcis beskrivelse af sagens genstand, når resultatet ville være det samme [3546c1be-9399-467c-9671-b4d776689462#rs1]. Manglende partshøring vurderes ud fra, om høringen kunne have tilført væsentlige nye oplysninger [b35188b2-3e41-4407-bb55-d8517b54c8c0#rs2]. Kommer et høringsudkast sent frem, fordi virksomheden har ladet det sende til produktionsadressen, bærer virksomheden selv risikoen [2b675d1b-21d9-4442-8075-11ebbd7dc3db#rs1].\n\nDet kan indgå i vurderingen, om den sene fremkomst af oplysninger er undskyldelig [adbd6cd2-8b4e-476e-8b98-0a02728ab610#rs1]. Nævnet har i et tilfælde behandlet nye oplysninger, hvor en part sandsynliggjorde ikke at have modtaget forhåndsvurderingen; dette udsagn bygger dog på et ikke-verificeret citat [923cf577-52f3-417a-87fd-06c4a243fa5a#rs1]. Det samme gælder for anmodning om genoptagelse af en bortfaldet sag [ae080e69-6979-489e-a1fc-c5af790615f6#rs1]. Udfaldet afhænger i praksis af, om anmoderen fremlægger reelt nye og væsentlige faktiske oplysninger.",
+   "udvikling": "Formuleringen har ændret sig, men indholdet er det samme. I 2010–2011 talte nævnet om retlige mangler eller relevante nye faktiske oplysninger af væsentlig betydning [e5fe356f-8486-41fb-a2fa-0c9356bf8f26#rs1][3db88134-c80b-4730-b2c7-6aae5393947d#rs1][419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs1][1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs1]. Fra 2014–2016 bruger nævnet en tredelt formulering med 'vis sandsynlighed for et andet udfald', væsentlige sagsbehandlingsfejl og væsentlige nye retlige forhold [8b339064-0bcb-48e1-9080-48170714bcd6#rs1][3546c1be-9399-467c-9671-b4d776689462#rs1]. Fra 2020 og frem lyder den 'fejl ved sagens behandling, nye faktiske oplysninger af væsentlig betydning eller nye retlige forhold' [3841b514-326a-4c78-b291-f8ded9a1f379#rs1][a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs1][8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1]. Der er ikke tale om en egentlig praksisændring.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
+    "e5fe356f-8486-41fb-a2fa-0c9356bf8f26#rs1",
     "8b339064-0bcb-48e1-9080-48170714bcd6#rs1",
     "3546c1be-9399-467c-9671-b4d776689462#rs1",
     "c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1",
+    "8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1",
     "039d9d53-baa8-4925-944c-60c4c4e36762#rs1",
-    "4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs1",
-    "e5fe356f-8486-41fb-a2fa-0c9356bf8f26#rs1"
+    "4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs1"
    ],
    "stoettende": [
     "6499f0a6-fa50-4f3b-bd36-e799720864dc#rs2",
-    "2b675d1b-21d9-4442-8075-11ebbd7dc3db#rs1",
     "2b675d1b-21d9-4442-8075-11ebbd7dc3db#rs2",
     "64dfd85d-7e41-4979-93f9-949be0b1c055#rs1",
     "3db88134-c80b-4730-b2c7-6aae5393947d#rs1",
@@ -140,7 +141,6 @@
     "ae080e69-6979-489e-a1fc-c5af790615f6#rs1",
     "b35188b2-3e41-4407-bb55-d8517b54c8c0#rs2",
     "3841b514-326a-4c78-b291-f8ded9a1f379#rs1",
-    "3841b514-326a-4c78-b291-f8ded9a1f379#rs2",
     "1ef4b90b-9344-43f2-bfe5-63495b10cbbf#rs1",
     "bb4b5726-9733-444e-bc36-d2c62a38d321#rs1",
     "a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs1",
@@ -148,9 +148,8 @@
     "9431ed66-f410-45d4-9c02-edec5691a727#rs1",
     "4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs3",
     "4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs4",
-    "8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1",
-    "8aae775d-0b8b-47e9-89fb-4087d00f8462#rs3",
     "0c72e4d3-d953-42f3-8a19-267aae05b222#rs1",
+    "2b675d1b-21d9-4442-8075-11ebbd7dc3db#rs1",
     "923cf577-52f3-417a-87fd-06c4a243fa5a#rs1"
    ],
    "afvigende": [],
@@ -161,68 +160,8 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Hjemvisning eller nævnets egen afgørelse ved væsentlige mangler",
-   "gaeldende_praksis": "Ved væsentlige mangler ved ansøgningen eller førsteinstansens afgørelse kan klagemyndigheden enten give mulighed for afhjælpning eller ophæve afgørelsen, eventuelt med hjemvisning. Valget beror på en konkret vurdering [0f3a16ad-361e-4bfa-b189-e578c293ac0c#rs2] [e977dccd-2913-4fa2-b0c7-e252e858d6c9#rs2]. Af hensyn til parternes rekursmuligheder bør afgørelsen i almindelighed overlades til førsteinstansen, når grundlaget er eller bør ændres væsentligt [e977dccd-2913-4fa2-b0c7-e252e858d6c9#rs2]. Nævnet hjemviser frem for selv at rette fejlen, når rettelsen reelt ville gøre nævnet til første instans. Det er sket ved manglende behandling af væsentlige delelementer [8f418d19-c6f9-402e-b2e5-16e3578f2822#rs3], ved behandling efter forkert lovgrundlag [51fab21a-0f90-4b00-9f67-0283273a2918#rs3] og ved mangelfuld BAT- og naturvurdering, hvor reparation med supplerende vilkår blev afvist [2ba9867a-59e5-4f17-b706-7bd180005f0c#rs3]. Der hjemvises også, når der efter sagens indbringelse er opstået et nyt oplysningsgrundlag, som den nye førsteinstans bør tage stilling til [d1454f66-8ea1-42ee-8b0f-5b75c26f80c8#rs2]. Omvendt kan nævnet selv ændre et vilkår, når der foreligger et konkret og tiltrædeligt formuleringsforslag [fba08c77-0cad-404c-b49c-038ab045ee45#rs4]. Udfaldet afhænger af, hvor omfattende manglen er, og om der foreligger et færdigt grundlag for en ændring. Praksis bygger på relativt få sager.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Den nyeste afgørelse i udvalget er fra 2013, men intet tyder på, at praksis er ændret.",
-   "ledende": [
-    "e977dccd-2913-4fa2-b0c7-e252e858d6c9#rs2",
-    "8f418d19-c6f9-402e-b2e5-16e3578f2822#rs3",
-    "fba08c77-0cad-404c-b49c-038ab045ee45#rs4",
-    "d1454f66-8ea1-42ee-8b0f-5b75c26f80c8#rs2"
-   ],
-   "stoettende": [
-    "0f3a16ad-361e-4bfa-b189-e578c293ac0c#rs2",
-    "2ba9867a-59e5-4f17-b706-7bd180005f0c#rs3",
-    "51fab21a-0f90-4b00-9f67-0283273a2918#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-17442cf02111ac2b76b3-2",
-   "periode_fra": "1998-02-06",
-   "periode_til": "2013-05-15",
-   "senest_bekraeftet": "2013-05-15",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Klagesagens genstand — afgrænsning til den påklagede afgørelse",
-   "gaeldende_praksis": "Nævnet tager kun stilling til den påklagede afgørelse. Det omfatter ikke senere ansøgte ændringer [1214118d-17a8-4754-8d86-4c91b226f576#rs6], efterfølgende ændringer på virksomheden [f7234c29-e18e-4c85-abed-f65cbb8ddb54#rs5] eller indholdet af verserende ansøgninger og kommunens sagsbehandlingstid [8d217cab-d540-4898-be83-2e5b17f06de9#rs5]. Det omfatter heller ikke forhold under andre retsområder, fx byggesager [08e2d04d-3767-4e13-a173-1725d53c7068#rs6], eller vilkår i en tidligere, allerede prøvet godkendelse, når klagen angår et afslag på revurdering [895c1983-0b04-4ed5-a072-0285c1b67856#rs2]. Spørgsmål, som underinstansen ikke har truffet afgørelse om eller ikke har vurderet endeligt, afgør nævnet ikke [921faa67-43d3-4c3d-9e4d-5360b83fbd2a#rs3] [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs5] [3042ec41-77d9-4983-a88f-fa99ab64e3d5#rs1]. Nævnet kan begrænse prøvelsen til det påklagede element [484171d0-045c-4b60-bc5c-97f6dbf06f87#rs2]. Indsigelser fra en ansøger, der ikke har klaget, og som fremsættes længe efter klagefristen, giver ikke anledning til at anfægte afgørelsen [eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs5]. Det tilkommer førsteinstansen at tage stilling til nye ansøgninger, nye oplysninger og ændrede forhold. Det gælder også efter nævnets afvisning, og førsteinstansens afgørelse kan derefter påklages efter de almindelige regler [700e6b0d-507f-4f40-856a-c92c50f94ddf#rs2] [7ad88b9a-2c80-4b25-9024-ce812381326a#rs3] [07f40536-a11d-44c6-b7f5-46338f5ebd51#rs2] [a845559b-6a22-4cd1-9e66-652609d7bc8d#rs3]. Verserende klager er ikke til hinder for, at myndigheden behandler nye ansøgninger fra samme virksomhed [c707a386-9ed9-402f-ab1f-7577b9874e74#rs5]. Spørgsmål om overholdelse og fortolkning af vilkår henvises til tilsynsmyndigheden [e9bfaddf-e96e-41ed-bb4f-aa0562c423fb#rs2] [11a25960-4802-40e8-b3b7-29635468bb93#rs3].",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "8d217cab-d540-4898-be83-2e5b17f06de9#rs5",
-    "700e6b0d-507f-4f40-856a-c92c50f94ddf#rs2",
-    "895c1983-0b04-4ed5-a072-0285c1b67856#rs2",
-    "c707a386-9ed9-402f-ab1f-7577b9874e74#rs5",
-    "3042ec41-77d9-4983-a88f-fa99ab64e3d5#rs1"
-   ],
-   "stoettende": [
-    "1214118d-17a8-4754-8d86-4c91b226f576#rs6",
-    "f7234c29-e18e-4c85-abed-f65cbb8ddb54#rs5",
-    "08e2d04d-3767-4e13-a173-1725d53c7068#rs6",
-    "921faa67-43d3-4c3d-9e4d-5360b83fbd2a#rs3",
-    "3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs5",
-    "484171d0-045c-4b60-bc5c-97f6dbf06f87#rs2",
-    "eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs5",
-    "7ad88b9a-2c80-4b25-9024-ce812381326a#rs3",
-    "07f40536-a11d-44c6-b7f5-46338f5ebd51#rs2",
-    "a845559b-6a22-4cd1-9e66-652609d7bc8d#rs3",
-    "e9bfaddf-e96e-41ed-bb4f-aa0562c423fb#rs2",
-    "11a25960-4802-40e8-b3b7-29635468bb93#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-17442cf02111ac2b76b3-3",
-   "periode_fra": "1998-09-18",
-   "periode_til": "2025-09-15",
-   "senest_bekraeftet": "2025-09-15",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Sagsbehandlingsfejl (partshøring, annoncering, høringsfrist) — væsentlighedsvurdering",
-   "gaeldende_praksis": "Sagsbehandlingsfejl fører kun til ophævelse, hjemvisning eller ugyldighed, hvis de har haft væsentlig betydning for afgørelsen. Manglende høring af virksomheden førte til ophævelse og hjemvisning, hvor høringen ville have tilført faktiske oplysninger, der kunne ændre afgørelsens indhold [9b221a83-b945-4541-9abe-3f1ae2a488ad#rs2]. Manglende høring eller orientering har derimod ikke haft betydning i disse tilfælde: oplysningerne var uvæsentlige [7270cba6-4993-412d-ae22-1b9136ac39cb#rs8]; ændringerne var af mindre betydning for klager; indlægget indeholdt ikke nye væsentlige oplysninger [bc0e01da-34a5-4a1b-9191-25020da13350#rs8]; høringen kunne ikke have ændret en afvisning [b35188b2-3e41-4407-bb55-d8517b54c8c0#rs2]. Annonceringsfejl fører ikke til hjemvisning, når det klart fremgik af akterne, at forholdet ville blive vurderet, og klagerne har haft lejlighed til at udtale sig [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs7] [e86c6ebb-7fce-4ff9-8e83-671357227e24#rs7]. En ualmindelig kort høringsfrist kan afhjælpes ved, at parten får sine synspunkter frem under klagesagen [c082f2e9-69c5-4231-9389-a4787d28d2d8#rs2]. Redaktionelle fejl af underordnet betydning kræver ikke rettelse og fornyet høring [c707a386-9ed9-402f-ab1f-7577b9874e74#rs6]. Det er heller ikke en fejl, at en indstilling er udarbejdet før et møde med parterne, når myndigheden kendte deres synspunkter [ba874388-536d-440c-a117-fa605a1295bd#rs4], eller at indsigelser er forelagt i bilag frem for i indstillingen [ba874388-536d-440c-a117-fa605a1295bd#rs6]. En klager kan ikke påberåbe sig manglende høring af tredjemænd, som klageren ikke repræsenterer [3e2bc10a-99ac-492a-856a-96460ef0b03d#rs6]. Afgørende er, om fejlen konkret kan have påvirket afgørelsens indhold.",
+   "titel": "Sagsbehandlingsfejl og partshøring – krav om væsentlighed for ugyldighed/hjemvisning",
+   "gaeldende_praksis": "Mangler ved partshøring og anden sagsbehandling fører kun til ophævelse eller hjemvisning, hvis de har haft væsentlig betydning for afgørelsens indhold.\n\nNår fejlen har ført til ophævelse:\n- Manglende høring af virksomheden over en klage og supplerende oplysninger førte til ophævelse og hjemvisning. Høringen ville have tilført faktiske oplysninger, uden hvilke den trufne afgørelse ikke kunne træffes [9b221a83-b945-4541-9abe-3f1ae2a488ad#rs2].\n\nNår fejlen ikke har ført til ugyldighed:\n- Manglende høring over oplysninger uden væsentlig betydning [7270cba6-4993-412d-ae22-1b9136ac39cb#rs8].\n- Manglende orientering om en besigtigelse, der kun førte til mindre betydende ændringer, og manglende høring over et indlæg uden nye væsentlige faktiske oplysninger. Nævnet fandt dog, at det havde været rigtigst at sende referatet [bc0e01da-34a5-4a1b-9191-25020da13350#rs8].\n- Annonceringsfejl, når det klart fremgik af sagens akter, at forholdet ville blive vurderet, og klagerne havde haft lejlighed til at udtale sig [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs7][e86c6ebb-7fce-4ff9-8e83-671357227e24#rs7].\n- En ualmindelig kort høringsfrist, hvor partens interesser blev sikret under klagesagen [c082f2e9-69c5-4231-9389-a4787d28d2d8#rs2].\n- Redaktionelle fejl af underordnet betydning [c707a386-9ed9-402f-ab1f-7577b9874e74#rs6].\n- En indstilling udarbejdet før et møde med parterne, når parternes synspunkter var kendt [ba874388-536d-440c-a117-fa605a1295bd#rs4], og forelæggelse af indsigelser i bilag frem for i selve indstillingen [ba874388-536d-440c-a117-fa605a1295bd#rs6].\n\nEn klager kan ikke påberåbe sig manglende høring af tredjemænd, som ikke selv har klaget, og som klageren ikke repræsenterer [3e2bc10a-99ac-492a-856a-96460ef0b03d#rs6]. Samme væsentlighedstest anvendes, når manglende høring påberåbes som grund til genoptagelse [b35188b2-3e41-4407-bb55-d8517b54c8c0#rs2].\n\nAfgørende er, om fejlen kunne have ændret oplysningsgrundlaget eller resultatet, og om parten har fået lejlighed til at udtale sig på andet tidspunkt, herunder under klagesagen.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -230,83 +169,157 @@
    "ledende": [
     "9b221a83-b945-4541-9abe-3f1ae2a488ad#rs2",
     "bc0e01da-34a5-4a1b-9191-25020da13350#rs8",
-    "e86c6ebb-7fce-4ff9-8e83-671357227e24#rs7",
-    "b35188b2-3e41-4407-bb55-d8517b54c8c0#rs2"
+    "60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs7",
+    "c082f2e9-69c5-4231-9389-a4787d28d2d8#rs2"
    ],
    "stoettende": [
     "7270cba6-4993-412d-ae22-1b9136ac39cb#rs8",
-    "60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs7",
-    "c082f2e9-69c5-4231-9389-a4787d28d2d8#rs2",
-    "c707a386-9ed9-402f-ab1f-7577b9874e74#rs6",
     "ba874388-536d-440c-a117-fa605a1295bd#rs4",
     "ba874388-536d-440c-a117-fa605a1295bd#rs6",
-    "3e2bc10a-99ac-492a-856a-96460ef0b03d#rs6"
+    "3e2bc10a-99ac-492a-856a-96460ef0b03d#rs6",
+    "e86c6ebb-7fce-4ff9-8e83-671357227e24#rs7",
+    "c707a386-9ed9-402f-ab1f-7577b9874e74#rs6",
+    "b35188b2-3e41-4407-bb55-d8517b54c8c0#rs2"
    ],
    "afvigende": [],
-   "id": "pl-17442cf02111ac2b76b3-4",
+   "id": "pl-17442cf02111ac2b76b3-2",
    "periode_fra": "1999-09-28",
    "periode_til": "2019-12-13",
    "senest_bekraeftet": "2019-12-13",
    "lovskift_efter": []
   },
   {
-   "titel": "Oplysningsgrundlaget i klagesagen — inddragelse og bedømmelse af dokumentation",
-   "gaeldende_praksis": "Nævnets prøvelse omfatter både retlige og faktiske spørgsmål. Nævnet kan derfor inddrage nye oplysninger og supplerende beregninger, der er fremkommet efter den påklagede afgørelse, når de belyser det påklagede forhold [15940718-f654-4162-9095-f1129fa068a4#rs2] [28373758-1f5f-4a71-9022-8627774d5179#rs5]. Dette skal adskilles fra oplysninger om senere ændrede projekter, som nævnet ikke prøver. Dokumentation vurderes konkret og afvises ikke alene på grund af ophavet. Det gælder undersøgelser bestilt af en interesseorganisation og udført af en uafhængig, godkendt institution [dbcef863-c6b5-4fdc-8715-341d313949f5#rs3] og målinger fra virksomheden selv udført af en akkrediteret virksomhed; det påhviler virksomheden at tilvejebringe og betale oplysningerne [09d73878-695b-4018-af51-bab774c7aa21#rs3]. En risikovurdering, der bygger på forsøg, som ikke er forelagt myndigheden, kan ikke accepteres [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs3]. Myndigheden kan afgøre sagen uden at afvente igangværende studier, der ikke kan afhjælpe andre afgørende mangler [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs4]. Nævnet indhenter ikke yderligere oplysninger, heller ikke klassificerede, når sagen kan afgøres på det foreliggende grundlag, eller når oplysningerne er uden betydning [17d309fc-398b-44ff-ad71-bdb847c6d1dc#rs5] [3897521f-c322-4d99-8122-f6664aff1989#rs2]. Praksis afhænger i høj grad af de konkrete forhold.",
+   "titel": "Hjemvisning frem for selv at rette førsteinstansens afgørelse",
+   "gaeldende_praksis": "Ved væsentlige mangler ved ansøgningen eller førsteinstansens afgørelse har klagemyndigheden flere muligheder, og valget beror på en konkret vurdering [0f3a16ad-361e-4bfa-b189-e578c293ac0c#rs2][e977dccd-2913-4fa2-b0c7-e252e858d6c9#rs2]:\n- åbne for afhjælpning,\n- ophæve afgørelsen, eller\n- ophæve og hjemvise sagen.\n\nAf hensyn til parternes rekursmuligheder bør afgørelsen i almindelighed overlades til førsteinstansen, når grundlaget er eller bør ændres væsentligt. Det kan være hensigtsmæssigt at overlade det til ansøgeren at indsende en ændret ansøgning [e977dccd-2913-4fa2-b0c7-e252e858d6c9#rs2].\n\nNævnet hjemviser frem for selv at rette i disse tilfælde:\n- Rettelsen ville få karakter af en førsteinstansafgørelse [8f418d19-c6f9-402e-b2e5-16e3578f2822#rs3].\n- Afgørelsen er så mangelfuld, at supplerende vilkår ikke kan reparere den, fx ved mangler om BAT og natur [2ba9867a-59e5-4f17-b706-7bd180005f0c#rs3].\n- Revurderingen er foretaget efter forkert lovgrundlag [51fab21a-0f90-4b00-9f67-0283273a2918#rs3] (ikke-verificeret citat).\n- Der efter sagens indbringelse foreligger et nyt oplysningsgrundlag, og myndighedernes undersøgelser ikke er afsluttet [d1454f66-8ea1-42ee-8b0f-5b75c26f80c8#rs2].\n\nNævnet tager heller ikke stilling til spørgsmål, som kommunen ikke har afgjort, men overlader dem til den fornyede behandling [921faa67-43d3-4c3d-9e4d-5360b83fbd2a#rs3].\n\nOmvendt har nævnet selv ændret et vilkår, når en konkret og tiltrædelig vilkårsformulering forelå fra klageren [fba08c77-0cad-404c-b49c-038ab045ee45#rs4]. Afgørende er, hvor omfattende og selvstændig en vurdering rettelsen kræver.",
    "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse i linjen er fra 2013, og praksis er ikke bekræftet senere i udsagnene.",
    "ledende": [
-    "15940718-f654-4162-9095-f1129fa068a4#rs2",
-    "dbcef863-c6b5-4fdc-8715-341d313949f5#rs3",
-    "3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs3"
+    "e977dccd-2913-4fa2-b0c7-e252e858d6c9#rs2",
+    "8f418d19-c6f9-402e-b2e5-16e3578f2822#rs3",
+    "2ba9867a-59e5-4f17-b706-7bd180005f0c#rs3",
+    "d1454f66-8ea1-42ee-8b0f-5b75c26f80c8#rs2"
    ],
    "stoettende": [
-    "28373758-1f5f-4a71-9022-8627774d5179#rs5",
-    "09d73878-695b-4018-af51-bab774c7aa21#rs3",
-    "3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs4",
-    "17d309fc-398b-44ff-ad71-bdb847c6d1dc#rs5",
-    "3897521f-c322-4d99-8122-f6664aff1989#rs2"
+    "0f3a16ad-361e-4bfa-b189-e578c293ac0c#rs2",
+    "fba08c77-0cad-404c-b49c-038ab045ee45#rs4",
+    "51fab21a-0f90-4b00-9f67-0283273a2918#rs3",
+    "921faa67-43d3-4c3d-9e4d-5360b83fbd2a#rs3"
    ],
    "afvigende": [],
-   "id": "pl-17442cf02111ac2b76b3-5",
-   "periode_fra": "2006-03-29",
-   "periode_til": "2021-12-20",
-   "senest_bekraeftet": "2021-12-20",
+   "id": "pl-17442cf02111ac2b76b3-3",
+   "periode_fra": "1998-02-06",
+   "periode_til": "2013-05-15",
+   "senest_bekraeftet": "2013-05-15",
    "lovskift_efter": []
   },
   {
-   "titel": "Bortfald og uaktualitet af klagesager",
-   "gaeldende_praksis": "Det er en forudsætning for at behandle en klage, at klageberettigelsen og klagesagen til stadighed er aktuel. En klage fra et amt, der siden er nedlagt, færdigbehandles ikke [6267fdb2-4bed-4dd7-905e-4453b722ddad#rs1]. Klager anses for uaktuelle, når virksomheden er nedlagt [1b18eb8c-ff4b-47a1-a93d-fa17d9c69fbb#rs1], når påbuddet bygger på en beslutning, som nævnet har fundet ugyldig [68e0a05c-d934-43e0-bcfa-df63800004af#rs1], og når det påklagede planforslag er bortfaldet [f491890a-41b4-4df7-9ed1-e98b57bba9ae#rs2]. En blot påtænkt og ikke anmeldt lukning er derimod ikke til hinder for en afgørelse [25aedfda-b723-435a-8dbf-68677e4578f8#rs8]. Bortfald efter tilbagekaldelse kan normalt næppe påklages. Er tilbagekaldelserne gensidigt betingede og ledsaget af tilkendegivelser om sagens videre behandling, kræves en formel afgørelse, som kan påklages. En tilbagekaldelse har ikke retsvirkning, hvis klagemyndigheden i stedet realitetsbehandler sagen i strid med forudsætningerne, og klageren har protesteret, før afgørelsen kom frem [5e25a77a-86e3-4b33-896d-4716a30b5e77#rs1] [5e25a77a-86e3-4b33-896d-4716a30b5e77#rs4]. Afgørende er, om sagens grundlag faktisk er bortfaldet.",
+   "titel": "Prøvelsens afgrænsning til den påklagede afgørelse",
+   "gaeldende_praksis": "Nævnet tager alene stilling til den påklagede afgørelse og de deri meddelte vilkår [8d217cab-d540-4898-be83-2e5b17f06de9#rs5][f7234c29-e18e-4c85-abed-f65cbb8ddb54#rs5].\n\nNævnet prøver derfor ikke:\n- senere ansøgte ændringer, som skal rettes til kommunen [1214118d-17a8-4754-8d86-4c91b226f576#rs6],\n- efterfølgende ændringer på virksomheden [f7234c29-e18e-4c85-abed-f65cbb8ddb54#rs5],\n- hvilke oplysninger en verserende ansøgning skal indeholde, eller kommunens sagsbehandlingstid [8d217cab-d540-4898-be83-2e5b17f06de9#rs5],\n- forhold i en byggesag uden for nævnets kompetence [08e2d04d-3767-4e13-a173-1725d53c7068#rs6],\n- spørgsmål, underinstansen ikke har afgjort, fx et aktivstofs klassificering, når kun middelets omklassificering var påklaget [3042ec41-77d9-4983-a88f-fa99ab64e3d5#rs1],\n- dokumentation, som underinstansen ikke har vurderet endeligt [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs5].\n\nNævnet kan begrænse prøvelsen til de påklagede elementer [484171d0-045c-4b60-bc5c-97f6dbf06f87#rs2]. Klagepunkter om vilkår i en tidligere, allerede prøvet godkendelse kan ikke behandles under en klage over afslag på revurdering [895c1983-0b04-4ed5-a072-0285c1b67856#rs2]. Nævnet behandler ikke klager over aktindsigt i sager, hvor hovedafgørelsen ikke kan påklages til nævnet [a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs2].\n\nOverholdelse og fortolkning af vilkår henvises til tilsynsmyndigheden [e9bfaddf-e96e-41ed-bb4f-aa0562c423fb#rs2][11a25960-4802-40e8-b3b7-29635468bb93#rs3]. Indsigelser fra en ansøger, der ikke har klaget, og som fremsættes længe efter klagefristen, anfægter ikke kommunens beregninger [eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs5]. Har kommunen ikke modtaget yderligere klager, foretager nævnet sig ikke mere [2d5a4531-7e92-40d5-98f9-e4c4a6eb2a78#rs2].",
    "udvikling": null,
-   "styrke": "begyndende",
+   "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Den nyeste bekræftelse er fra 2017, og intet tyder på en ændring.",
+   "aktualitet_begrundelse": null,
    "ledende": [
-    "6267fdb2-4bed-4dd7-905e-4453b722ddad#rs1",
-    "68e0a05c-d934-43e0-bcfa-df63800004af#rs1",
-    "5e25a77a-86e3-4b33-896d-4716a30b5e77#rs4"
+    "8d217cab-d540-4898-be83-2e5b17f06de9#rs5",
+    "f7234c29-e18e-4c85-abed-f65cbb8ddb54#rs5",
+    "484171d0-045c-4b60-bc5c-97f6dbf06f87#rs2",
+    "895c1983-0b04-4ed5-a072-0285c1b67856#rs2"
    ],
    "stoettende": [
+    "3042ec41-77d9-4983-a88f-fa99ab64e3d5#rs1",
+    "3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs5",
+    "a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs2",
+    "11a25960-4802-40e8-b3b7-29635468bb93#rs3",
+    "eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs5",
+    "1214118d-17a8-4754-8d86-4c91b226f576#rs6",
+    "e9bfaddf-e96e-41ed-bb4f-aa0562c423fb#rs2",
+    "2d5a4531-7e92-40d5-98f9-e4c4a6eb2a78#rs2",
+    "08e2d04d-3767-4e13-a173-1725d53c7068#rs6"
+   ],
+   "afvigende": [],
+   "id": "pl-17442cf02111ac2b76b3-4",
+   "periode_fra": "2003-01-13",
+   "periode_til": "2025-09-15",
+   "senest_bekraeftet": "2025-09-15",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Nye oplysninger og ændrede forhold efter førsteinstansens afgørelse",
+   "gaeldende_praksis": "Ændrede forhold og nye oplysninger, der afviger fra underinstansens grundlag, skal som udgangspunkt forelægges førsteinstansen. Førsteinstansen tager stilling til, om de begrunder genoptagelse eller fornyet vurdering, og dens afgørelse herom kan påklages efter de almindelige regler [7ad88b9a-2c80-4b25-9024-ce812381326a#rs3][07f40536-a11d-44c6-b7f5-46338f5ebd51#rs2][a845559b-6a22-4cd1-9e66-652609d7bc8d#rs3].\n\nDet tilkommer i almindelighed godkendelsesmyndigheden at tage stilling til nye ansøgninger og et fornyet oplysningsgrundlag. En verserende klagesag om én vilkårsændring begrunder derfor ikke, at nævnet realitetsbehandler en senere afgørelse uden en klageberettiget klager [700e6b0d-507f-4f40-856a-c92c50f94ddf#rs2]. Omvendt er verserende klager ikke til hinder for, at myndigheden afgør nye ansøgninger fra samme virksomhed [c707a386-9ed9-402f-ab1f-7577b9874e74#rs5]. Senere fysiske ændringer på virksomheden vurderes af godkendelsesmyndigheden [039d9d53-baa8-4925-944c-60c4c4e36762#rs1].\n\nNævnets prøvelse omfatter dog både retlige og faktiske spørgsmål. Nævnet kan inddrage dokumentation om det godkendte projekt, der er fremkommet under klagesagen [15940718-f654-4162-9095-f1129fa068a4#rs2], fx supplerende støjberegninger [28373758-1f5f-4a71-9022-8627774d5179#rs5].\n\nSkellet går mellem nye oplysninger om det påklagede projekt, som nævnet kan inddrage, og nye forhold eller ændringer, som førsteinstansen skal vurdere.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "700e6b0d-507f-4f40-856a-c92c50f94ddf#rs2",
+    "a845559b-6a22-4cd1-9e66-652609d7bc8d#rs3",
+    "039d9d53-baa8-4925-944c-60c4c4e36762#rs1",
+    "15940718-f654-4162-9095-f1129fa068a4#rs2"
+   ],
+   "stoettende": [
+    "7ad88b9a-2c80-4b25-9024-ce812381326a#rs3",
+    "07f40536-a11d-44c6-b7f5-46338f5ebd51#rs2",
+    "28373758-1f5f-4a71-9022-8627774d5179#rs5",
+    "c707a386-9ed9-402f-ab1f-7577b9874e74#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-17442cf02111ac2b76b3-5",
+   "periode_fra": "1998-09-18",
+   "periode_til": "2023-12-11",
+   "senest_bekraeftet": "2023-12-11",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Bortfald af klagesager ved manglende aktualitet",
+   "gaeldende_praksis": "Det er en forudsætning for klagebehandling, at klageberettigelsen til stadighed er aktuel, og at parten kan varetage sine interesser. En klage fra et amt, der siden er nedlagt, færdigbehandles derfor ikke [6267fdb2-4bed-4dd7-905e-4453b722ddad#rs1].\n\nKlagesagen anses også for uaktuel i disse tilfælde:\n- Den virksomhed, et påbud vedrører, er nedlagt [1b18eb8c-ff4b-47a1-a93d-fa17d9c69fbb#rs1].\n- Påbuddet bygger på en beslutning, som nævnet har fundet ugyldig [68e0a05c-d934-43e0-bcfa-df63800004af#rs1].\n- Det påklagede planforslag og planens vedtagelse er bortfaldet [f491890a-41b4-4df7-9ed1-e98b57bba9ae#rs2].\n\nEn ny afgørelse kan påklages efter de almindelige regler [f491890a-41b4-4df7-9ed1-e98b57bba9ae#rs2].\n\nEn blot påtænkt, men ikke anmeldt, lukning af virksomheden fører derimod ikke til, at sagen opgives. Her traf nævnet afgørelse af hensyn til afklaring for parterne [25aedfda-b723-435a-8dbf-68677e4578f8#rs8]. Afgørende er, om det påklagede forhold faktisk er bortfaldet.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "6267fdb2-4bed-4dd7-905e-4453b722ddad#rs1",
     "1b18eb8c-ff4b-47a1-a93d-fa17d9c69fbb#rs1",
-    "f491890a-41b4-4df7-9ed1-e98b57bba9ae#rs2",
-    "25aedfda-b723-435a-8dbf-68677e4578f8#rs8",
-    "5e25a77a-86e3-4b33-896d-4716a30b5e77#rs1"
+    "68e0a05c-d934-43e0-bcfa-df63800004af#rs1",
+    "f491890a-41b4-4df7-9ed1-e98b57bba9ae#rs2"
+   ],
+   "stoettende": [
+    "25aedfda-b723-435a-8dbf-68677e4578f8#rs8"
    ],
    "afvigende": [],
    "id": "pl-17442cf02111ac2b76b3-6",
-   "periode_fra": "2004-06-02",
+   "periode_fra": "2010-03-08",
    "periode_til": "2017-01-27",
    "senest_bekraeftet": "2017-01-27",
    "lovskift_efter": []
   },
   {
-   "titel": "Klagefrist og rettidig indgivelse",
-   "gaeldende_praksis": "Klagen skal være kommet frem til den myndighed, der er anført i klagevejledningen, inden fristens udløb. Klager bærer risikoen for fx skrivefejl i en e-mailadresse, navnlig når klagevejledningen var korrekt [3607c8c2-dce1-40e0-87d3-5ff3187672eb#rs1]. En klage indgivet efter fristen afvises [00723df8-175d-4ca0-9695-1631a343cfa0#rs2]. Afgørelsen bør sendes til den, der må anses for klagerens repræsentant, og fristen løber ikke fra et tidligere tidspunkt end repræsentantens underretning [5c67af3d-2f73-409b-86fa-9ffb9b19891d#rs1]. Er der ikke fremsendt fuldmagter, anses repræsentanten selv for klager [194dd65f-c45e-4046-aab3-3c2dae315282#rs1]. Praksis er sparsom.",
+   "titel": "Betinget tilbagekaldelse af klager og bortfaldsmeddelelser",
+   "gaeldende_praksis": "En meddelelse om bortfald efter tilbagekaldelse af klager kan i almindelighed næppe påklages. Der gælder dog en undtagelse, når tilbagekaldelserne er gensidigt betingede og ledsaget af tilkendegivelser om sagens videre behandling. I så fald kræver bortfaldet en formel afgørelse med retsvirkning fra meddelelsen til parterne, og den kan påklages [5e25a77a-86e3-4b33-896d-4716a30b5e77#rs1].\n\nHar klagemyndigheden i stedet realitetsbehandlet sagen i strid med tilbagekaldelsens forudsætninger, og er klagerens protest kommet frem før afgørelsen, kan tilbagekaldelsen ikke tillægges forvaltningsretlige retsvirkninger [5e25a77a-86e3-4b33-896d-4716a30b5e77#rs4]. Praksis bygger på én sag.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Praksis bygger alene på en afgørelse fra 2004.",
+   "ledende": [
+    "5e25a77a-86e3-4b33-896d-4716a30b5e77#rs1",
+    "5e25a77a-86e3-4b33-896d-4716a30b5e77#rs4"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-17442cf02111ac2b76b3-7",
+   "periode_fra": "2004-06-02",
+   "periode_til": "2004-06-02",
+   "senest_bekraeftet": "2004-06-02",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Klagefrist og repræsentation af klagere",
+   "gaeldende_praksis": "Afsenderen bærer risikoen for, at klagen når frem til den myndighed, der er anført i klagevejledningen, inden fristens udløb. Det gælder også ved skrivefejl i en e-mailadresse, når klagevejledningen var korrekt [3607c8c2-dce1-40e0-87d3-5ff3187672eb#rs1]. En klage indgivet efter fristens udløb er for sent indgivet [00723df8-175d-4ca0-9695-1631a343cfa0#rs2].\n\nEn afgørelse bør sendes til den, der må opfattes som klagerens repræsentant. Klagefristen løber ikke fra et tidligere tidspunkt, blot fordi adressatvirksomheden er underrettet [5c67af3d-2f73-409b-86fa-9ffb9b19891d#rs1]. Har en repræsentant ikke fremsendt fuldmagter, anses repræsentanten selv for klager [194dd65f-c45e-4046-aab3-3c2dae315282#rs1].\n\nPraksis er sparsom og knytter sig til konkrete forhold.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "De centrale udsagn om fristberegning er fra 1999–2008, og der foreligger ikke nyere bekræftelser i udvalget.",
+   "aktualitet_begrundelse": "Udsagnene om klagefristens beregning er fra 1999–2008, og kun spørgsmålet om repræsentation er bekræftet i 2020.",
    "ledende": [
     "3607c8c2-dce1-40e0-87d3-5ff3187672eb#rs1",
     "5c67af3d-2f73-409b-86fa-9ffb9b19891d#rs1"
@@ -316,10 +329,54 @@
     "194dd65f-c45e-4046-aab3-3c2dae315282#rs1"
    ],
    "afvigende": [],
-   "id": "pl-17442cf02111ac2b76b3-7",
+   "id": "pl-17442cf02111ac2b76b3-8",
    "periode_fra": "1999-11-26",
    "periode_til": "2020-02-17",
    "senest_bekraeftet": "2020-02-17",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Oplysningsgrundlag og bevisvurdering i klagesagen",
+   "gaeldende_praksis": "Det påhviler virksomheden at fremskaffe og betale de fornødne oplysninger. Målinger fra en akkrediteret, uafhængig virksomhed kan lægges til grund [09d73878-695b-4018-af51-bab774c7aa21#rs3]. En undersøgelse bestilt af en interesseorganisation og indsendt af en part kan som udgangspunkt også indgå, når den er udført af en uafhængig, godkendt organisation. Repræsentativiteten vurderes konkret [dbcef863-c6b5-4fdc-8715-341d313949f5#rs3].\n\nEn risikovurdering, der bygger på forsøg, som myndigheden ikke har fået forelagt, kan ikke accepteres som dokumentation [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs3]. Myndigheden kan træffe afgørelse uden at afvente igangværende studier, som ikke vil kunne afhjælpe andre afgørende mangler [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs4].\n\nNævnet indhenter ikke yderligere oplysninger, herunder klassificerede, når sagen kan afgøres på det foreliggende grundlag, eller når oplysningerne er uden betydning [17d309fc-398b-44ff-ad71-bdb847c6d1dc#rs5][3897521f-c322-4d99-8122-f6664aff1989#rs2]. Ved risikovurdering af kolonne 3-virksomheder har nævnet tilsluttet sig risikomyndighedernes fælles vurdering [b4f488b7-b58c-4841-b7d2-b82b15dac176#rs2].\n\nPraksis er spredt over forskellige delspørgsmål.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "09d73878-695b-4018-af51-bab774c7aa21#rs3",
+    "dbcef863-c6b5-4fdc-8715-341d313949f5#rs3",
+    "3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs3"
+   ],
+   "stoettende": [
+    "3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs4",
+    "17d309fc-398b-44ff-ad71-bdb847c6d1dc#rs5",
+    "3897521f-c322-4d99-8122-f6664aff1989#rs2",
+    "b4f488b7-b58c-4841-b7d2-b82b15dac176#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-17442cf02111ac2b76b3-9",
+   "periode_fra": "2006-03-29",
+   "periode_til": "2017-01-04",
+   "senest_bekraeftet": "2017-01-04",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Opsættende virkning ved realitetsbehandling eller afslag på genoptagelse",
+   "gaeldende_praksis": "Når nævnet realitetsbehandler sagen, tager det ikke særskilt stilling til underinstansens afgørelse om at nægte klagen opsættende virkning [c4cf69e6-185f-4e20-9c10-b9c3fef2a8c4#rs4]. Når nævnet afslår genoptagelse, forholder det sig heller ikke til en samtidig anmodning om opsættende virkning [8aae775d-0b8b-47e9-89fb-4087d00f8462#rs3]. Praksis er sparsom.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "c4cf69e6-185f-4e20-9c10-b9c3fef2a8c4#rs4",
+    "8aae775d-0b8b-47e9-89fb-4087d00f8462#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-17442cf02111ac2b76b3-10",
+   "periode_fra": "2014-10-06",
+   "periode_til": "2026-10-27",
+   "senest_bekraeftet": "2026-10-27",
    "lovskift_efter": []
   }
  ]

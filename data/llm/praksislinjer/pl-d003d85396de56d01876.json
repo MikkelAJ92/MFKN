@@ -6,7 +6,7 @@
   "key": "husdyrbrug/biogas",
   "klynge": 4
  },
- "antal_udsagn": 81,
+ "antal_udsagn": 84,
  "input_ids": [
   "7270cba6-4993-412d-ae22-1b9136ac39cb#rs5",
   "b7dcc398-d050-48cb-b404-96065c123b81#rs3",
@@ -84,34 +84,37 @@
   "38b1bc00-0fa5-4f45-bfe7-5505c12d39c6#rs3",
   "4056ff5b-d175-4ad6-96d4-c86b7837a00f#rs4",
   "c4138ebe-aac8-405c-9052-f91756407209#rs3",
+  "71478f01-b1f7-4240-bf81-57bd2400513e#rs4",
+  "71478f01-b1f7-4240-bf81-57bd2400513e#rs7",
+  "c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs3",
   "cd1cf5a9-89d0-4d83-8af7-a504fa131331#rs3",
   "4fab157d-d835-4f97-af06-eb325e328da2#rs3",
   "ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs6",
   "15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4",
   "c27311aa-91d1-4009-b944-3c3684bcca48#rs6"
  ],
- "input_hash": "e599bd3907e3f341",
+ "input_hash": "5d4f299b201ba9b8",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 32011,
-  "output_tokens": 19813,
+  "input_tokens": 30693,
+  "output_tokens": 12373,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Ingen numeriske lugtemissionsgrænseværdier i miljøgodkendelser af husdyrbrug\",\"gaeldende_praksis\":\"Nævnet stiller ikke egentlige lugtemissionsgrænseværdier i miljøgodkendelser af husdyrbrug, heller ikke når klager eller organisationer kræver præcise og kontrollerbare grænseværdier, fx baseret på OML-beregninger [467ee650-0a96-40b1-b0be-5bf34193c7e5#rs3][1be35053-fbca-4010-a228-e66761187c1c#rs6][d48d29d8-2f55-4557-8e00-eaaa0767d01d#rs4][01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs2][eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs4]. I stedet vurderes lugtgener ud fra geneafstande beregnet efter FMK-vejledningen, som nævnet anser for velegnede til at afgøre, om der opstår væsentlige lugtgener [467ee650-0a96-40b1-b0be-5bf34193c7e5#rs3][eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs4]. Ligger nærmeste nabo væsentligt uden for den beregnede geneafstand, er der heller ikke grundlag for krav om OML-beregninger eller lugtgrænseværdier [9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs2]. Allerede i 2003 fastholdt nævnet et generelt genevilkår om, at lugtgener uden for egen grund ikke må være ikke-uvæsentlige, frem for en numerisk grænseværdi. Begrundelsen var, at fastsættelse og kontrol af en numerisk værdi var forbundet med for store usikkerheder og/eller uforholdsmæssige omkostninger, og at landzonen er landbrugets erhvervsområde [7270cba6-4993-412d-ae22-1b9136ac39cb#rs5].\",\"udvikling\":\"Afgørelsen fra 2003 byggede på vejledning nr. 4/1997 [7270cba6-4993-412d-ae22-1b9136ac39cb#rs5]. I 2009-2010 anvendte nævnet bekendtgørelse nr. 294/2009 og fastslog udtrykkeligt, at praksis var videreført under den nye husdyrbruglovgivning [467ee650-0a96-40b1-b0be-5bf34193c7e5#rs3][eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs4]. Lovskiftet medførte altså ikke en ændring af praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis er bekræftet under bekendtgørelse nr. 294/2009, men den nyeste afgørelse er fra 2010.\",\"ledende\":[\"eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs4\",\"467ee650-0a96-40b1-b0be-5bf34193c7e5#rs3\",\"7270cba6-4993-412d-ae22-1b9136ac39cb#rs5\"],\"stoettende\":[\"1be35053-fbca-4010-a228-e66761187c1c#rs6\",\"d48d29d8-2f55-4557-8e00-eaaa0767d01d#rs4\",\"01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs2\",\"9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs2\"],\"afvigende\":[]},{\"titel\":\"Vurdering af væsentlige lugtgener fra husdyrbrug — geneafstande som målestok og landzonens tålegrænse\",\"gaeldende_praksis\":\"Nævnet bruger beregnede geneafstande som den centrale målestok for, om et husdyrbrug giver væsentlige lugtgener. Ligger nærmeste nabobolig uden for de beregnede FMK-geneafstande, eller er alle geneafstande overholdt, finder nævnet som udgangspunkt ikke væsentlige gener [2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs2][2db9b843-d420-4332-908b-857fee925a5c#rs3][1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6]. FMK-beregninger er egnede til vurderingen trods metodens usikkerheder [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs2]. Genekriteriet over for enkeltboliger skal kun overholdes ved selve nabobebyggelsen, ikke i haven [afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs7]. Lugtcentrum fastlægges skønsmæssigt ud fra bygningsmassen og dyrenes fordeling [799740dc-0fa2-4dae-8418-28c096096c1e#rs1]. Naboer i landzone, som er landbrugets erhvervsområde, må tåle visse lugtgener [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs1]. Er naboejendommen en landbrugsejendom, tillægges det betydelig vægt, at beboerne må tåle et højere lugtniveau [799740dc-0fa2-4dae-8418-28c096096c1e#rs1]. Rekreative områder som golfbaner kan som udgangspunkt ikke opnå bedre beskyttelse end boliger i landzone [2db9b843-d420-4332-908b-857fee925a5c#rs4]. Vurderingen er samlet og konkret. Nævnet har også lagt vægt på den fremherskende vindretning, på at lugtcentrum flyttes væk fra boliger og på fravær af naboklager [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2]. Ifølge et ikke-verificeret udsagn er manglende overholdelse af geneafstandene ikke i sig selv til hinder for godkendelse, når forøgelsen er beskeden, og der er skærpede vilkår og adgang til at kræve foranstaltninger [e996303e-e020-4839-9beb-31ffdb2b386c#rs2]. Omvendt er der givet afslag, når emissionen øges væsentligt, flere naboer ligger inden for geneafstanden, og generne ikke kan begrænses tilstrækkeligt ved vilkår inden for det økonomisk og driftsmæssigt begrundede [297f6877-267e-444d-ad3b-9cc84d5ee048#rs3]. Ligger et brug meget tæt på naboer, kan kommunen kræve lugtberegninger ud fra den værst tænkelige belastning [01924c86-3774-46ba-a2c0-77835d54a476#rs1].\",\"udvikling\":\"I 2004 brugte nævnet afstandskravene i vejledning nr. 4/1997 som målestok, med halvering for boliger i det åbne land [b7dcc398-d050-48cb-b404-96065c123b81#rs3]. Fra 2009 er målestokken FMK-metodens geneafstande, fx [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs2][2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs2]. Skiftet følger af nyt vejlednings- og regelgrundlag. Den bærende tilgang er uændret: beregnede afstande som målestok og en lavere beskyttelse i landzone.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2004-2010 og er ikke bekræftet i nyere afgørelser i materialet.\",\"ledende\":[\"a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs1\",\"2db9b843-d420-4332-908b-857fee925a5c#rs3\",\"297f6877-267e-444d-ad3b-9cc84d5ee048#rs3\",\"799740dc-0fa2-4dae-8418-28c096096c1e#rs1\"],\"stoettende\":[\"b7dcc398-d050-48cb-b404-96065c123b81#rs3\",\"a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs2\",\"2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs2\",\"2db9b843-d420-4332-908b-857fee925a5c#rs4\",\"1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6\",\"afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs7\",\"ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2\",\"01924c86-3774-46ba-a2c0-77835d54a476#rs1\",\"e996303e-e020-4839-9beb-31ffdb2b386c#rs2\"],\"afvigende\":[]},{\"titel\":\"Krav om dokumentation for lugtreducerende tiltag og konkret vurdering af vilkårs effekt\",\"gaeldende_praksis\":\"Lugtreducerende tiltag tillægges kun betydning, hvis effekten er dokumenteret. Kommunen kan lægge afgørende vægt på FMK-geneafstandene og se bort fra ansøgers forslag uden at sætte skøn under regel, når den konkret har vurderet forslagene og ikke fundet dem dokumenteret ud fra afprøvede og anerkendte metoder [5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs4]. På den baggrund har nævnet afvist at tillægge en lavere lugtemission eller effekt til:\\n- naturligt ventilerede stalde [16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs2]\\n- gylleseparering [add053ef-ad42-4bc2-b30c-08e4ae111dad#rs2]\\n- gyllekøling [799740dc-0fa2-4dae-8418-28c096096c1e#rs1]\\n\\nEn manglende vurdering af et planlagt læbælte førte ikke til ophævelse, fordi effekten er meget usikker og ikke ville have ændret resultatet [16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs3]. Tiltag, der allerede indgår i den tekniske vurdering, kan ikke føre til et andet resultat [297f6877-267e-444d-ad3b-9cc84d5ee048#rs2]. Miljøkryds kan efter praksis tilskrives en effekt svarende til 40 % forøgelse af afkasthastigheden i OML-beregninger [38b1bc00-0fa5-4f45-bfe7-5505c12d39c6#rs3].\\n\\nOmvendt skal myndigheden selv konkret vurdere effekten af et lugtvilkår. At en teknik generelt virker begrænsende, er ikke tilstrækkeligt, og fx forhøjede afkast skal vurderes ved OML-beregning [bf12f25e-23fb-4840-80dc-6cdab45deda8#rs4]. Et vilkår om uændret lugtemission ved udvidelse kræver redegørelse for, hvordan det kan overholdes [bf12f25e-23fb-4840-80dc-6cdab45deda8#rs3]. Dokumenteret viden, fx om at lugtemissionen stiger med temperaturen, kan bære et vilkår om drift af luftrensning i sommerhalvåret [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs4].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Hovedparten af afgørelserne er fra 2007-2010, og den nyeste bekræftelse fra 2017 angår alene miljøkryds.\",\"ledende\":[\"5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs4\",\"bf12f25e-23fb-4840-80dc-6cdab45deda8#rs4\",\"16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs2\"],\"stoettende\":[\"bf12f25e-23fb-4840-80dc-6cdab45deda8#rs3\",\"add053ef-ad42-4bc2-b30c-08e4ae111dad#rs2\",\"799740dc-0fa2-4dae-8418-28c096096c1e#rs1\",\"16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs3\",\"297f6877-267e-444d-ad3b-9cc84d5ee048#rs2\",\"a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs4\",\"38b1bc00-0fa5-4f45-bfe7-5505c12d39c6#rs3\"],\"afvigende\":[]},{\"titel\":\"Vilkår der sikrer forudsætningerne for lugtvurderingen — staldhygiejne og maksimalt antal dyr/stipladser\",\"gaeldende_praksis\":\"FMK-vejledningens genekriterier forudsætter god staldhygiejne. Bygger lugtvurderingen på FMK-metoden, supplerer nævnet derfor godkendelsen med et vilkår om staldhygiejne, hvis det mangler [694df634-779b-4e4e-bb6a-cd89045a6b47#rs6][ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2]. Vilkåret kan omfatte vask af staldafsnit og ventilationsanlæg, tørre stier og foderarealer, rene dyr og rene fodringssystemer [5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs9]. Når lugtvurderingen er baseret på det maksimale antal dyr i stalden ad gangen, bør der efter praksis stilles vilkår om dette antal, herunder antal bokse og stipladser for de enkelte dyretyper [2db9b843-d420-4332-908b-857fee925a5c#rs3][a7c36af4-53fa-4c52-98bc-17b342acd717#rs4].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Alle afgørelser er fra 2009-2010 og bygger på FMK-vejledningen.\",\"ledende\":[\"5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs9\",\"ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2\",\"2db9b843-d420-4332-908b-857fee925a5c#rs3\"],\"stoettende\":[\"694df634-779b-4e4e-bb6a-cd89045a6b47#rs6\",\"a7c36af4-53fa-4c52-98bc-17b342acd717#rs4\"],\"afvigende\":[]},{\"titel\":\"Præcise, håndhævelige og realistiske lugtvilkår samt adgang til senere indgreb\",\"gaeldende_praksis\":\"Lugtvilkår skal være konkrete og så præcise, at de kan håndhæves. Upræcise vilkår skal erstattes af konkrete vilkår, fx om staldhygiejne og tidspunkter for omrøring af gylle [1cf1d4a3-5881-4b05-90d1-98e63f782663#rs3][c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs3]. Det gælder vilkår om renholdelse, generel hensyntagen til vindretning og tidspunkt eller blot \\\"god hygiejne\\\". For at sikre et effektivt tilsyn bør der stilles vilkår om, at virksomheden ikke må give lugt- eller støvgener, som efter tilsynsmyndighedens vurdering er væsentlige [c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs3]. Vilkår kan også give kommunen adgang til at stille yderligere krav ved væsentlige gener [cb783583-ee6a-4336-ac8e-cd807d29b7e6#rs4]. Et vilkår om lugtundersøgelser højst én gang årligt, sammenholdt med et vilkår om påbud om lugtbegrænsning, er accepteret som led i egenkontrollen [5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs7]. Et eksisterende generelt vilkår mod væsentlige lugtgener kan begrunde, at konkrete krav afventer fx flytning af andre lugtkilder [87483227-d5f6-443e-b955-a46ce75444d8#rs4]. Der må ikke stilles vilkår, som ikke med rimelig sandsynlighed kan efterkommes [bf12f25e-23fb-4840-80dc-6cdab45deda8#rs3].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2007-2010, og nyere bekræftelser for husdyrbrug foreligger ikke i materialet.\",\"ledende\":[\"c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs3\",\"1cf1d4a3-5881-4b05-90d1-98e63f782663#rs3\",\"5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs7\"],\"stoettende\":[\"cb783583-ee6a-4336-ac8e-cd807d29b7e6#rs4\",\"87483227-d5f6-443e-b955-a46ce75444d8#rs4\",\"bf12f25e-23fb-4840-80dc-6cdab45deda8#rs3\"],\"afvigende\":[]},{\"titel\":\"Samlet eller særskilt vurdering af lugt fra flere anlæg og virksomheder\",\"gaeldende_praksis\":\"Lugt fra forskellige husdyrejendomme bedømmes ikke under ét, medmindre der foreligger driftsfællesskab eller fælles ejer [add053ef-ad42-4bc2-b30c-08e4ae111dad#rs3]. Selv ved samme ejer og driftsfællesskab anses anlæggene kun som ét samlet anlæg, hvis bygningerne ligger så tæt, at lugt- og støjforurening teknisk ikke kan adskilles. Ved ca. 1,5 km afstand vurderes de særskilt, uanset fælles CVR-nummer eller tidligere samlet opgivet dyrehold [988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs1]. For biogasanlæg gælder efter lugtvejledningen, at bidrag fra samme virksomhed adderes, mens bidrag fra forskellige virksomheder som udgangspunkt behandles uafhængigt. Addition er kun relevant for virksomheder af samme art med lugt af samme karakter [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs2].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Praksis bygger på få afgørelser fra 2009 og 2015.\",\"ledende\":[\"988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs1\",\"f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs2\"],\"stoettende\":[\"add053ef-ad42-4bc2-b30c-08e4ae111dad#rs3\"],\"afvigende\":[]},{\"titel\":\"Ingen bindende afstandskrav mellem biogasanlæg og boliger i planlægningen\",\"gaeldende_praksis\":\"Der er ikke fastsat bindende krav til afstanden mellem biogasanlæg og beboelse. Følgende er alene vejledende anbefalinger og hjælperedskaber, som kommunen kan vælge at anvende [e7377c8c-727b-4885-bac1-52078d050497#rs1][930f40a8-5574-4094-bda8-b17e3743c0b0#rs5][1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs3][7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs1]:\\n- Miljøstyrelsens virksomhedsklassifikation i Håndbog om Miljø og Planlægning (miljøklasse 7, 500 m)\\n- de vejledende afstande på 500/300 m fra Biogassekretariatet/biogasrejseholdet\\n\\nDen nødvendige afstand afhænger af anlæggets indretning og af vilkårene i miljøgodkendelsen og vurderes konkret [e7377c8c-727b-4885-bac1-52078d050497#rs1][7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs1]. En nedklassificering, fx fra miljøklasse 7 til 6, må bygge på, at de faktiske forureningsforhold er bedre end normalt for branchen. Nævnet har accepteret dette, hvor der var tale om:\\n- indendørs aflæsning og oplag\\n- skærpede vilkår ud over standardvilkårene\\n- afstande på over 400 m til boligområder [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs8]\\n\\nDet har også betydning, at virksomheden var kendt i planlægningssituationen [7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs1].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Praksis er konsistent i fem afgørelser fra 2014-2015, men ikke bekræftet senere i materialet.\",\"ledende\":[\"f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs8\",\"7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs1\",\"e7377c8c-727b-4885-bac1-52078d050497#rs1\"],\"stoettende\":[\"930f40a8-5574-4094-bda8-b17e3743c0b0#rs5\",\"1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs3\"],\"afvigende\":[]},{\"titel\":\"Planlægningsmæssigt relevant begrundelse for lokalplan til biogasanlæg\",\"gaeldende_praksis\":\"En lokalplan for et biogasanlæg skal have en planlægningsmæssigt relevant begrundelse og må ikke bygge på usaglige hensyn [e7377c8c-727b-4885-bac1-52078d050497#rs2][1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs2]. Kravet er opfyldt, når placeringen begrundes i fx områdets husdyrtæthed og koncentration af fødevarevirksomheder som biomassekilder [e7377c8c-727b-4885-bac1-52078d050497#rs2]. Det samme gælder husdyrgrundlag, natur- og landskabsinteresser, tilkørselsforhold og nabohensyn [1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs2]. Uden oplysninger, der tyder på usaglige hensyn, tilsidesætter nævnet ikke planen.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"To afgørelser fra 2014-2015 under planloven.\",\"ledende\":[\"1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs2\",\"e7377c8c-727b-4885-bac1-52078d050497#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Lugt fra biogasanlæg og slamlagre — standardvilkår og kommunens skøn\",\"gaeldende_praksis\":\"Nævnet tilsidesætter som udgangspunkt ikke kommunens vurdering af lugt fra biogasanlæg og slamlagre, når vilkårene følger standardvilkårene og Miljøstyrelsens vejledninger, og lugtkilder er identificeret og afhjulpet [9c7a9156-4c1c-48af-afd3-8167b59be074#rs1]. Nævnet har desuden lagt vægt på, at anlægget lå i et område lokalplanlagt til netop et sådant anlæg [9c7a9156-4c1c-48af-afd3-8167b59be074#rs1]. Standardvilkårene giver mulighed for udendørs, overdækket opbevaring af ikke kraftigt lugtende biomasse som energiafgrøder, ensilage og dybstrøelse (ikke hønsemøg). Biomassens art er her afgørende [7f773f64-47e0-4982-9b8f-271e1a4eca6f#rs2]. Ved lagring af stabiliseret spildevandsslam anses standardvilkår, suppleret med generelle lugtvilkår og adgang til indgriben, for tilstrækkelige, selv om slammets sammensætning ikke kendes [1f47877c-ab51-4739-95c1-9404f23a7ebf#rs5][17239f9d-a16f-4fb7-9b47-8890ecaf2848#rs2]. Nævnet har lagt vægt på stabilisering, indendørs lagring eller overdækning og den erfaringsmæssigt begrænsede lugtafgivelse. Er kommunens vurdering underbygget, fx af en konsulentredegørelse, tilsidesættes den ikke [75d6a060-2755-4c7b-8f49-5f4a754201eb#rs3][1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs9].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2012-2016 og bygger på standardvilkårsbekendtgørelsen.\",\"ledende\":[\"9c7a9156-4c1c-48af-afd3-8167b59be074#rs1\",\"7f773f64-47e0-4982-9b8f-271e1a4eca6f#rs2\",\"1f47877c-ab51-4739-95c1-9404f23a7ebf#rs5\"],\"stoettende\":[\"17239f9d-a16f-4fb7-9b47-8890ecaf2848#rs2\",\"75d6a060-2755-4c7b-8f49-5f4a754201eb#rs3\",\"1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs9\"],\"afvigende\":[]},{\"titel\":\"OML-beregninger og diffuse lugtkilder ved biogasanlæg\",\"gaeldende_praksis\":\"Diffuse lugtkilder, fx et planlager, indgår ikke i OML-beregningen til dimensionering af afkast. Begrundelsen er, at kontrol ikke kan foretages ved repræsentative luftprøver i mangel af standardiserede metoder [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs6][ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs6][15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4]. Diffuse emissioner reguleres i stedet ved krav til drift og indretning, fx undertryk, indkapsling, vedligehold og begrænset udendørs oplag [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs6]. De kontrolleres ved tilsyn, hvor det vurderes, om de giver væsentlige gener uden for virksomhedens område [15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4]. OML-beregningen tager udgangspunkt i lugtcentrum ved afkastet, ikke i afstanden til anlæggets nærmeste del [15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4]. Beregninger på ét års meteorologiske data kan ikke uden videre tages for pålydende for så vidt angår den geografiske fordeling, medmindre de fysiske forhold viser, at høje værdier kun kan forekomme i én retning. Viser beregningerne overskridelser i relevante retninger ind i områder med den pågældende lugtgrænse, er afkasthøjden utilstrækkelig, og nævnet kan selv ændre vilkåret [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs7]. Viser OML-beregninger, at lugtkravene overholdes med stor margin, tilsidesættes kommunens vurdering ikke [930f40a8-5574-4094-bda8-b17e3743c0b0#rs13].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs6\",\"15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4\",\"f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs7\"],\"stoettende\":[\"ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs6\",\"930f40a8-5574-4094-bda8-b17e3743c0b0#rs13\"],\"afvigende\":[]},{\"titel\":\"Beskyttelse af jord, grundvand og overfladevand ved biogasanlæg og slamlagre — standardvilkår\",\"gaeldende_praksis\":\"Nævnet anser standardvilkårene tilpasset de konkrete forhold for tilstrækkelige til at udelukke risiko for forurening under normale omstændigheder. Det gælder forebyggende vilkår mod udslip fra tankudstyr og opsamling af spild i et system med reservoir uden afløb, også ved et nærliggende rørlagt vandløb [9c7a9156-4c1c-48af-afd3-8167b59be074#rs3]. Det gælder ligeledes i udkanten af et område med særlige drikkevandsinteresser. Her henvises placeringsspørgsmålet til VVM-behandlingen [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs7]. Om udledning af overfladevand har nævnet lagt vægt på:\\n- separat afledning fra belastede arealer\\n- forsinkelsesbassin med sandfang og afspærringsventil\\n- volde mod overløb [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs9]\\n\\nVilkår om frihøjde, tømning inden overløb og opsamling af spild efter standardvilkårene anses for tilstrækkelige ved nedbør [17239f9d-a16f-4fb7-9b47-8890ecaf2848#rs3]. Det påhviler tilsynsmyndigheden at påse, at anlæg etableres som forudsat [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs9].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2014-2016.\",\"ledende\":[\"b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs9\",\"9c7a9156-4c1c-48af-afd3-8167b59be074#rs3\"],\"stoettende\":[\"b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs7\",\"17239f9d-a16f-4fb7-9b47-8890ecaf2848#rs3\"],\"afvigende\":[]},{\"titel\":\"Miljøgodkendelsens rækkevidde — forhold der er reguleret andetsteds\",\"gaeldende_praksis\":\"En miljøgodkendelse kan kun regulere de forureningsmæssige forhold ved driften af selve det godkendte anlæg. Følgende kan derfor ikke reguleres ved vilkår:\\n- håndtering af restprodukter fra et biogasanlæg, efter at de har forladt anlægget; dette varetages af reglerne om husdyrgødning og affald til jordbrugsformål [376ca8b9-238d-4443-85e5-b5341712b331#rs5]\\n- udbringning af gylle, der er underlagt generelle regler, i en lokaliseringsgodkendelse til et husdyrbrug [1ca7bf15-30c0-468f-89cc-3b5ec88a7255#rs4]\\n- forebyggelse af brand- og eksplosionsrisici, som ligger uden for miljøbeskyttelseslovens rammer [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs4]\\n\\nDerimod kan der stilles vilkår om omrøring og pumpning ved gyllebeholderen, som hører til de faste anlæg [1ca7bf15-30c0-468f-89cc-3b5ec88a7255#rs4]. Håndtering af overfladevand er omfattet af generel regulering og er et tilsynsspørgsmål, og supplerende vilkår herom skal begrundes [4fab157d-d835-4f97-af06-eb325e328da2#rs3].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"376ca8b9-238d-4443-85e5-b5341712b331#rs5\",\"f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs4\",\"4fab157d-d835-4f97-af06-eb325e328da2#rs3\"],\"stoettende\":[\"1ca7bf15-30c0-468f-89cc-3b5ec88a7255#rs4\"],\"afvigende\":[]},{\"titel\":\"Screening af biogasanlæg efter VVM-/miljøvurderingsreglerne\",\"gaeldende_praksis\":\"Biogasanlæg er screeningspligtige, og manglende screening, fx af påvirkning af naturtyper, kan føre til ophævelse [38d14b21-0765-4200-933e-ba766744a10f#rs3]. En screening er en foreløbig vurdering med et vist spillerum. Den skal kunne træffes hurtigt på grundlag af foreliggende oplysninger og almene erfaringer, og behov for mere indgående undersøgelser taler for en egentlig miljøvurdering [4056ff5b-d175-4ad6-96d4-c86b7837a00f#rs4]. Nævnet tilsidesætter ikke kommunens faglige vurdering, når kommunen har vurderet den kumulative påvirkning med tilknyttet husdyrbrug for lugt, støj og trafik [4056ff5b-d175-4ad6-96d4-c86b7837a00f#rs4]. En kapacitetsforøgelse kan screenes som udvidelse af et eksisterende anlæg, når dette er vurderet i en tidligere screening af en større udvidelse [c4138ebe-aac8-405c-9052-f91756407209#rs3].\",\"udvikling\":\"Afgørelsen fra 2009 byggede på den dagældende samlebekendtgørelses bilag 2 [38d14b21-0765-4200-933e-ba766744a10f#rs3]. Afgørelserne fra 2018 byggede på bekendtgørelse nr. 957/2016 [4056ff5b-d175-4ad6-96d4-c86b7837a00f#rs4][c4138ebe-aac8-405c-9052-f91756407209#rs3]. Ændringerne følger af lovskift og er ikke praksisændringer.\",\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"De centrale afgørelser er fra før miljøvurderingsloven, og den eneste nyere afgørelse (2022) angår kun anlæggets betegnelse.\",\"ledende\":[\"4056ff5b-d175-4ad6-96d4-c86b7837a00f#rs4\"],\"stoettende\":[\"38d14b21-0765-4200-933e-ba766744a10f#rs3\",\"c4138ebe-aac8-405c-9052-f91756407209#rs3\"],\"afvigende\":[]},{\"titel\":\"Betegnelsen gårdbiogasanlæg eller fællesbiogasanlæg er uden selvstændig betydning\",\"gaeldende_praksis\":\"Om et biogasanlæg betegnes som gårdanlæg eller fællesanlæg, har ikke i sig selv betydning efter miljøvurderingsreglerne eller miljøbeskyttelsesloven. Efter miljøvurderingsloven vurderes det konkrete anlæg efter bilag 6 på grundlag af dets forventede miljøpåvirkninger, herunder trafik [cd1cf5a9-89d0-4d83-8af7-a504fa131331#rs3]. Efter godkendelsesbekendtgørelsen vurderes det på grundlag af biomasseindtaget og de forventede påvirkninger [c27311aa-91d1-4009-b944-3c3684bcca48#rs6].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"c27311aa-91d1-4009-b944-3c3684bcca48#rs6\",\"cd1cf5a9-89d0-4d83-8af7-a504fa131331#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Emissionsgrænseværdier for halmfyr under 1 MW\",\"gaeldende_praksis\":\"Luftvejledningen fastsætter kun emissionsgrænser for halmfyr på 1 MW og derover. Nævnet har derfor fundet, at der savnes retningslinjer for mindre anlæg, og at der indtil sådanne foreligger ikke kan fastsættes relevante emissionsgrænseværdier for halmfyr under 1 MW [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs6][e86c6ebb-7fce-4ff9-8e83-671357227e24#rs6].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på to afgørelser fra 2009 og er udtrykkeligt betinget af, at der indtil videre ikke findes retningslinjer.\",\"ledende\":[\"60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs6\"],\"stoettende\":[\"e86c6ebb-7fce-4ff9-8e83-671357227e24#rs6\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:32",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Ingen numeriske lugtemissionsgrænseværdier i miljøgodkendelser af husdyrbrug\",\"gaeldende_praksis\":\"Nævnet fastsætter ikke egentlige lugtemissionsgrænseværdier i miljøgodkendelser af husdyrbrug, heller ikke når klager eller DN kræver præcise og kontrollerbare grænseværdier baseret på OML-beregninger [U16][U27][U29][U37][U42]. Lugtgener vurderes i stedet ud fra geneafstande beregnet efter FMK-vejledningen, som nævnet anser for velegnede til at vurdere, om der opstår væsentlige lugtgener [U16][U37][U42]. Ligger nærmeste nabo væsentligt uden for den beregnede geneafstand, er der heller ikke grundlag for krav om OML-beregninger eller lugtgrænseværdier [U34]. Allerede i 2003 afviste nævnet at erstatte et generelt genevilkår med en numerisk lugtgrænseværdi, fordi fastsættelse og kontrol ville være forbundet med for store usikkerheder og/eller uforholdsmæssige omkostninger; et generelt genevilkår blev anset for hensigtsmæssigt, og det indgik, at landzonen er landbrugets erhvervsområde [U1].\",\"udvikling\":\"Begrundelsen har flyttet sig: I 2003 blev afvisningen begrundet i usikkerhed og omkostninger ved måling og kontrol under vejledning nr. 4/1997 [U1]. I 2009-2010 begrundes den med, at FMK-geneafstande er velegnede, og nævnet anfører udtrykkeligt, at praksis er videreført under den nye husdyrbruglovgivning og bek. nr. 294/2009 [U16][U27][U29][U42]. Der er tale om videreførelse af samme resultat på nyt retsgrundlag, ikke en praksisændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis er bekræftet efter husdyrbruglovgivningen af 2009, men den nyeste afgørelse er fra 2010.\",\"ledende\":[\"U42\",\"U16\",\"U1\"],\"stoettende\":[\"U27\",\"U29\",\"U37\",\"U34\"],\"afvigende\":[]},{\"titel\":\"Vurdering af væsentlige lugtgener fra husdyrbrug ud fra beregnede geneafstande\",\"gaeldende_praksis\":\"Nævnet bruger de efter FMK-metoden beregnede lugtgeneafstande som målestok og finder som udgangspunkt ikke væsentlige lugtgener, når nærmeste nabobolig ligger uden for afstanden [U14][U23][U34][U40]. FMK-beregninger anses trods usikkerhederne for egnede til at indgå i vurderingen [U9]. Kommunen kan lægge afgørende vægt på FMK-geneafstandene uden at sætte skøn under regel, når den konkret har vurderet ansøgers lugtreducerende forslag og fundet dem udokumenterede [U45]. Genekriteriet over for enkeltboliger skal kun overholdes ved selve boligen og ikke i haven [U41]. Lugtcentrum fastlægges skønsmæssigt ud fra bygningsmassen og dyrenes fordeling [U43]. Nabobeboelser i landzone og især landbrugsejendomme må tåle mere lugt end andre [U8][U43], og rekreative områder som golfbaner får som udgangspunkt ikke bedre beskyttelse end boliger i landzone [U24]. At geneafstandene ikke overholdes, er ikke i sig selv til hinder for godkendelse. Der er lagt vægt på, hvor meget afstandene øges, på skærpede vilkår og på adgang til at kræve lugtbegrænsning ved klager [U18] (citatet kunne ikke verificeres). Omvendt blev afslag stadfæstet, hvor lugtemissionen steg væsentligt, flere naboer lå inden for geneafstanden, og generne ikke kunne begrænses ved vilkår inden for det økonomisk og driftsmæssigt begrundede [U26]. Ved udvidelser med luftrensning har nævnet lagt vægt på geneafstanden fra den nye stald med rensning, og på at generne fra det eksisterende anlæg ikke øges [U8]. I en samlet vurdering kan også vindretning, flytning af lugtcentrum og fravær af naboklager indgå [U36]. Udfaldet afhænger især af afstanden fra nabobolig til lugtcentrum sammenholdt med geneafstanden og af naboens zonestatus.\",\"udvikling\":\"I 2004 vurderede nævnet lugt ud fra de vejledende afstandskrav i vejledning nr. 4/1997, med halvering for boliger i det åbne land [U2]. Fra 2009 er målestokken geneafstande efter FMK-metoden [U9][U14][U23]. Skiftet følger af ny vejledning og ny husdyrbrugsregulering og er ikke en selvstændig ændring af nævnets tilgang; afstand og landzonestatus er fortsat de bærende momenter.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2010.\",\"ledende\":[\"U14\",\"U23\",\"U45\",\"U8\"],\"stoettende\":[\"U2\",\"U9\",\"U18\",\"U26\",\"U34\",\"U36\",\"U40\",\"U41\",\"U43\",\"U24\"],\"afvigende\":[]},{\"titel\":\"Udformning af lugtvilkår i husdyrgodkendelser – staldhygiejne, præcision og produktionsomfang\",\"gaeldende_praksis\":\"FMK-vejledningens genekriterier forudsætter god staldhygiejne. Nævnet supplerer derfor efter praksis godkendelser med et vilkår herom, når lugtvurderingen bygger på FMK-metoden [U17][U36][U47]. Vilkåret kan omfatte vask af staldafsnit og ventilationsanlæg, tørre stier og foderarealer, rene dyr og rene fodringssystemer [U47]. Lugtvilkår skal være konkrete og håndhævelige. Upræcise vilkår om renholdelse, om hensyn til vindretning og tidspunkt eller om at opretholde god hygiejne erstattes af konkrete vilkår, fx om staldhygiejne og tidspunkter for omrøring af gylle [U22][U32]. For at muliggøre tilsyn bør der også være et vilkår om, at virksomheden ikke må give lugt- eller støvgener, som tilsynsmyndigheden vurderer som væsentlige [U32]. Bygger lugtvurderingen på det maksimale antal dyr i stalden, stilles der vilkår om dette antal eller om det maksimale antal bokse og stipladser [U23][U33]. Vilkår, der giver kommunen adgang til at kræve yderligere foranstaltninger eller lugtundersøgelser højst én gang årligt sammen med påbud om lugtbegrænsning, er accepteret [U11][U46]. Et eksisterende generelt genevilkår kan begrunde, at der ikke stilles yderligere konkrete krav, fx mens andre lugtkilder flyttes [U13].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne ligger i 2009-2010, og der foreligger ingen nyere bekræftelse.\",\"ledende\":[\"U47\",\"U22\",\"U32\",\"U33\"],\"stoettende\":[\"U17\",\"U36\",\"U23\",\"U11\",\"U13\",\"U46\"],\"afvigende\":[]},{\"titel\":\"Dokumentation for lugtreducerende teknik og for at vilkår kan overholdes\",\"gaeldende_praksis\":\"Der bør ikke fastsættes vilkår, som ikke med rimelig sandsynlighed kan efterkommes. Et vilkår om uændret lugtemission ved en udvidelse kræver derfor en redegørelse for, hvordan emissionen kan fastholdes [U3]. Den generelle effekt af en teknik er ikke nok til at begrunde et vilkår. Myndigheden skal vurdere effekten konkret, fx ved en OML-beregning på grundlag af kildestyrke, luftmængde og afkasthøjde [U4]. Omvendt tillægges lugtreducerende tiltag uden dokumenteret effekt ikke betydning. Det gælder gylleseparering [U20], naturlig ventilation [U30], gyllekøling [U43] og tiltag baseret på udenlandske undersøgelser [U45]. Effekten af læbælter er så usikker, at en manglende vurdering ikke førte til ophævelse [U31]. Tiltag, der allerede indgår i den tekniske vurdering, kan ikke føre til et andet resultat [U25]. Faglig dokumentation for, at lugtemissionen stiger med temperaturen, bar et vilkår om luftrensning i sommerhalvåret [U10]. Miljøkryds kan efter praksis tilskrives en effekt svarende til 40 % forøgelse af afkasthastigheden lige over afkastet [U74]. Afgørende er, om effekten er dokumenteret ved afprøvede og anerkendte metoder.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Hovedparten af afgørelserne er fra 2007-2010; den seneste bekræftelse fra 2017 angår alene miljøkryds.\",\"ledende\":[\"U45\",\"U4\",\"U3\",\"U30\"],\"stoettende\":[\"U10\",\"U20\",\"U25\",\"U31\",\"U43\",\"U74\"],\"afvigende\":[]},{\"titel\":\"Emissionsgrænseværdier for halmfyr under 1 MW på husdyrbrug\",\"gaeldende_praksis\":\"Luftvejledningen fastsætter kun emissionsgrænser for halmfyr på 1 MW og derover. Indtil der foreligger retningslinjer for mindre anlæg, kan der efter nævnets opfattelse ikke fastsættes relevante emissionsgrænseværdier for halmfyr under 1 MW [U15][U19]. Ved klager over røg- og lugtgener har nævnet i stedet formuleret vilkåret, så kommunen kan stille yderligere krav, hvis anlægget efter kommunens vurdering giver væsentlige lugt- og røggener [U11].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2009 og på daværende Luftvejledning.\",\"ledende\":[\"U15\",\"U19\"],\"stoettende\":[\"U11\"],\"afvigende\":[]},{\"titel\":\"Samlet eller særskilt vurdering af lugt fra flere anlæg og virksomheder\",\"gaeldende_praksis\":\"Flere husdyranlæg anses kun som ét samlet anlæg, hvis de har samme ejer og driftsfællesskab og bygningerne ligger så tæt, at lugt- og støjforurening teknisk ikke kan adskilles. Ved ca. 1,5 km afstand vurderes de særskilt, uanset fælles CVR-nummer og driftsfællesskab [U12]. Lugt fra andre husdyrbrug i området vurderes ikke under ét med det ansøgte, når der ikke er oplyst driftsfællesskab eller fælles ejer [U21]. For virksomheder efter lugtvejledningen adderes kun lugtbidrag fra samme virksomhed. Bidrag fra forskellige virksomheder behandles som udgangspunkt uafhængigt, og addition er kun relevant for virksomheder af samme art med lugt af samme karakter. Et biogasanlæg dimensionerer derfor afkast ud fra egne kilder [U67].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Seneste bekræftelse er fra 2015 og angår biogas; husdyrdelen bygger på afgørelser fra 2009.\",\"ledende\":[\"U12\",\"U21\",\"U67\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Vejledende afstande mellem biogasanlæg og boliger er ikke bindende\",\"gaeldende_praksis\":\"Der er ikke fastsat bindende krav til afstanden mellem biogasanlæg og beboelse. Følgende er alene anbefalinger, som kommunen kan vælge at bruge: miljøklasse 7 med 500 m til boligområder i Håndbog om Miljø og Planlægning, Biogassekretariatets vejledende 500/300 m og Biogasrejseholdets 300 m [U54][U57][U62][U71]. Virksomhedsklassifikationen er et vejledende planlægningsværktøj. Konkrete krav, herunder til afstand til naboer, fastsættes i miljøgodkendelsen [U65]. Den nødvendige afstand afhænger af anlæggets indretning og vilkår og vurderes konkret af kommunen [U54]. En lavere afstand eller nedklassificering fra miljøklasse 7 til 6 kan accepteres, når de faktiske forureningsforhold er bedre end normalt for branchen. Nævnet har lagt vægt på indendørs håndtering af biomasse, skærpede vilkår ud over standardvilkårene og konkrete afstande til boliger [U71], og på at virksomheden var kendt og der kan stilles krav til indretning og drift [U65].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Konsistent praksis 2014-2015; der er ikke angivet noget senere lovskift.\",\"ledende\":[\"U65\",\"U71\",\"U54\"],\"stoettende\":[\"U57\",\"U62\"],\"afvigende\":[]},{\"titel\":\"Saglig planlægningsmæssig begrundelse for lokalplan til biogasanlæg\",\"gaeldende_praksis\":\"En lokalplan for et biogasanlæg skal have en planlægningsmæssigt relevant begrundelse og må ikke bygge på usaglige hensyn. Kravet er opfyldt, når placeringen begrundes i fx husdyrtæthed og nærhed til biomasse fra fødevarevirksomheder [U55] eller i husdyrgrundlag, natur- og landskabsinteresser, tilkørselsforhold og nabohensyn efter kommuneplanens retningslinjer [U61]. Uden oplysninger, der tyder på usaglige hensyn, får klagerne ikke medhold [U55][U61].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U55\",\"U61\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"OML-beregning og diffuse lugtkilder ved biogas- og lignende anlæg\",\"gaeldende_praksis\":\"Diffuse lugtemissioner reguleres gennem krav til drift og indretning, fx undertryk, indkapsling, vedligehold og begrænsning af udendørs oplag. De indgår ikke i de OML-beregninger, der dimensionerer afkast [U69][U82][U83]. Diffuse kilder som et planlager kontrolleres ved tilsynsmyndighedens vurdering af, om virksomheden giver væsentlige lugtgener uden for sit område. Kontrol ved repræsentative luftprøver er ikke mulig, da der ikke findes standardiserede metoder, og et vilkår om sådanne prøver førte til hjemvisning [U79][U83]. OML-beregningen foretages ud fra lugtcentrum ved afkastet og ikke ud fra afstanden til anlæggets nærmeste del [U83]. Bygger OML-beregninger på ét års meteorologiske data, kan den geografiske fordeling af koncentrationerne ikke uden videre tages for pålydende, medmindre de fysiske forhold begrænser høje værdier til én retning. Viser beregningerne overskridelser i relevante retninger ind i områder med den pågældende lugtgrænse, er afkasthøjden utilstrækkelig, og nævnet kan selv ændre vilkåret [U70]. Viser OML-beregninger, at lugtkravene overholdes med stor margin, tilsidesættes kommunens vurdering ikke, selv om diffus lugt ikke er vurderet særskilt [U56].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U69\",\"U70\",\"U83\"],\"stoettende\":[\"U56\",\"U79\",\"U82\"],\"afvigende\":[]},{\"titel\":\"Standardvilkår som tilstrækkelig regulering af lugt og jord-/vandbeskyttelse ved biogasanlæg og slamlagre\",\"gaeldende_praksis\":\"Følger vilkårene standardvilkårene tilpasset den konkrete aktivitet, lægger nævnet som udgangspunkt til grund, at driften ikke giver væsentlige lugtgener eller risiko for forurening, og tilsidesætter ikke kommunens vurdering [U51][U72][U78]. For biogasanlæg har nævnet lagt vægt på lokalplanlægning til netop sådan et anlæg, grænseværdier efter Miljøstyrelsens vejledninger og identificerede og afhjulpne lugt- og støjkilder [U51]. Udendørs, overdækket opbevaring af ikke kraftigt lugtende fast biomasse kan tillades efter standardvilkår 6 og 8. Det gælder energiafgrøder og dybstrøelse, men ikke hønsemøg [U64]. For slamlagre er det ikke et problem, at slammets sammensætning er ukendt, når slammet er stabiliseret, lagres indendørs eller overdækket, og der er adgang til indgriben efter lugtvilkår [U49][U72]. Standardvilkår om forebyggelse af udslip og om opsamling af spild i systemer uden afløb udelukker under normale omstændigheder forurening af vandløb, jord og grundvand. Det gælder også i udkanten af OSD-område, hvor placeringen i øvrigt henvises til VVM-behandlingen [U52][U59]. Vilkår om frihøjde, tømning og opsamling af spild er tilsvarende tilstrækkelige ved nedbør [U73]. Det samme gælder afvanding med separat afledning, forsinkelsesbassin og volde [U60]. Tilsynsmyndigheden skal påse, at forudsætningerne opfyldes [U60]. Kommunens lugtvurdering i VVM-redegørelsen tilsidesættes ikke, når krav om overdækning er indskrevet i godkendelsen [U63].\",\"udvikling\":\"Standardvilkårene er anvendt efter bek. nr. 486/2012 og senere bek. nr. 682/2014 med nye afsnitsnumre. Det er et lovskift uden ændring af nævnets tilgang.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U64\",\"U49\",\"U51\",\"U78\"],\"stoettende\":[\"U52\",\"U59\",\"U60\",\"U72\",\"U73\",\"U63\"],\"afvigende\":[]},{\"titel\":\"Grænser for, hvad en miljøgodkendelse kan regulere\",\"gaeldende_praksis\":\"En miljøgodkendelse kan ikke regulere håndteringen af produkter og restprodukter, efter at de har forladt anlægget. Kvaliteten af udbragte restprodukter varetages af reglerne om husdyrgødning og affald til jordbrugsformål [U6]. En lokaliseringsgodkendelse regulerer kun de faste anlæg og ikke udbringning af gylle. Der kan dog stilles vilkår om omrøring og pumpning ved gyllebeholderen [U28]. Brand- og eksplosionsrisici ligger uden for miljøbeskyttelseslovens rammer og kan ikke reguleres ved vilkår [U68]. Håndtering af overfladevand er omfattet af generel regulering og et tilsynsspørgsmål, og supplerende vilkår herom skal begrundes [U81].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U6\",\"U28\",\"U68\",\"U81\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Screening og kategorisering af biogasanlæg\",\"gaeldende_praksis\":\"Biogasanlæg omfattet af bilaget til VVM-reglerne skal screenes, og manglende screening har ført til ophævelse [U7]. En screening er en foreløbig vurdering, hvor et vist spillerum accepteres, og den kan træffes ret hurtigt på grundlag af foreliggende oplysninger. Behov for mere indgående undersøgelser taler for en VVM-vurdering. Nævnet tilsidesætter ikke kommunens faglige vurdering, når den har vurderet den kumulative påvirkning fra lugt, støj og trafik med et tilknyttet husdyrbrug [U75]. En kapacitetsforøgelse kan screenes som udvidelse af et eksisterende anlæg, når en tidligere screening har vurderet en større udvidelse sådan [U76]. Om anlægget betegnes gårdbiogasanlæg eller fællesanlæg, har ikke i sig selv betydning efter hverken miljøvurderingsreglerne eller miljøbeskyttelsesloven. Anlægget vurderes konkret ud fra biomasseindtag og forventede miljøpåvirkninger, herunder trafik [U80][U84].\",\"udvikling\":\"Retsgrundlaget er skiftet fra den dagældende samlebekendtgørelse (2009, [U7]) til bek. nr. 957/2016 (2018, [U75][U76]) og miljøvurderingsloven (2022, [U80]). Skiftene er lovskift; udsagnene viser ingen ændring i nævnets tilgang.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U75\",\"U80\",\"U84\"],\"stoettende\":[\"U7\",\"U76\"],\"afvigende\":[]},{\"titel\":\"Naboers klageberettigelse og konsekvensområdet for lugt\",\"gaeldende_praksis\":\"Naboer, der bor uden for konsekvensområdet for lugt beregnet efter FMK-metoden, er efter nævnets egen angivelse af fast praksis ikke klageberettigede. En fælles klage realitetsbehandles dog, når hovedparten af klagerne bor inden for konsekvensområdet [U38]. Praksis er kun belyst ved én afgørelse i materialet.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Bygger på én afgørelse fra 2010.\",\"ledende\":[\"U38\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
    "titel": "Ingen numeriske lugtemissionsgrænseværdier i miljøgodkendelser af husdyrbrug",
-   "gaeldende_praksis": "Nævnet stiller ikke egentlige lugtemissionsgrænseværdier i miljøgodkendelser af husdyrbrug, heller ikke når klager eller organisationer kræver præcise og kontrollerbare grænseværdier, fx baseret på OML-beregninger [467ee650-0a96-40b1-b0be-5bf34193c7e5#rs3][1be35053-fbca-4010-a228-e66761187c1c#rs6][d48d29d8-2f55-4557-8e00-eaaa0767d01d#rs4][01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs2][eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs4]. I stedet vurderes lugtgener ud fra geneafstande beregnet efter FMK-vejledningen, som nævnet anser for velegnede til at afgøre, om der opstår væsentlige lugtgener [467ee650-0a96-40b1-b0be-5bf34193c7e5#rs3][eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs4]. Ligger nærmeste nabo væsentligt uden for den beregnede geneafstand, er der heller ikke grundlag for krav om OML-beregninger eller lugtgrænseværdier [9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs2]. Allerede i 2003 fastholdt nævnet et generelt genevilkår om, at lugtgener uden for egen grund ikke må være ikke-uvæsentlige, frem for en numerisk grænseværdi. Begrundelsen var, at fastsættelse og kontrol af en numerisk værdi var forbundet med for store usikkerheder og/eller uforholdsmæssige omkostninger, og at landzonen er landbrugets erhvervsområde [7270cba6-4993-412d-ae22-1b9136ac39cb#rs5].",
-   "udvikling": "Afgørelsen fra 2003 byggede på vejledning nr. 4/1997 [7270cba6-4993-412d-ae22-1b9136ac39cb#rs5]. I 2009-2010 anvendte nævnet bekendtgørelse nr. 294/2009 og fastslog udtrykkeligt, at praksis var videreført under den nye husdyrbruglovgivning [467ee650-0a96-40b1-b0be-5bf34193c7e5#rs3][eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs4]. Lovskiftet medførte altså ikke en ændring af praksis.",
+   "gaeldende_praksis": "Nævnet fastsætter ikke egentlige lugtemissionsgrænseværdier i miljøgodkendelser af husdyrbrug, heller ikke når klager eller DN kræver præcise og kontrollerbare grænseværdier baseret på OML-beregninger [467ee650-0a96-40b1-b0be-5bf34193c7e5#rs3][1be35053-fbca-4010-a228-e66761187c1c#rs6][d48d29d8-2f55-4557-8e00-eaaa0767d01d#rs4][01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs2][eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs4]. Lugtgener vurderes i stedet ud fra geneafstande beregnet efter FMK-vejledningen, som nævnet anser for velegnede til at vurdere, om der opstår væsentlige lugtgener [467ee650-0a96-40b1-b0be-5bf34193c7e5#rs3][01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs2][eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs4]. Ligger nærmeste nabo væsentligt uden for den beregnede geneafstand, er der heller ikke grundlag for krav om OML-beregninger eller lugtgrænseværdier [9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs2]. Allerede i 2003 afviste nævnet at erstatte et generelt genevilkår med en numerisk lugtgrænseværdi, fordi fastsættelse og kontrol ville være forbundet med for store usikkerheder og/eller uforholdsmæssige omkostninger; et generelt genevilkår blev anset for hensigtsmæssigt, og det indgik, at landzonen er landbrugets erhvervsområde [7270cba6-4993-412d-ae22-1b9136ac39cb#rs5].",
+   "udvikling": "Begrundelsen har flyttet sig: I 2003 blev afvisningen begrundet i usikkerhed og omkostninger ved måling og kontrol under vejledning nr. 4/1997 [7270cba6-4993-412d-ae22-1b9136ac39cb#rs5]. I 2009-2010 begrundes den med, at FMK-geneafstande er velegnede, og nævnet anfører udtrykkeligt, at praksis er videreført under den nye husdyrbruglovgivning og bek. nr. 294/2009 [467ee650-0a96-40b1-b0be-5bf34193c7e5#rs3][1be35053-fbca-4010-a228-e66761187c1c#rs6][d48d29d8-2f55-4557-8e00-eaaa0767d01d#rs4][eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs4]. Der er tale om videreførelse af samme resultat på nyt retsgrundlag, ikke en praksisændring.",
    "styrke": "fast_praksis",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis er bekræftet under bekendtgørelse nr. 294/2009, men den nyeste afgørelse er fra 2010.",
+   "aktualitet_begrundelse": "Praksis er bekræftet efter husdyrbruglovgivningen af 2009, men den nyeste afgørelse er fra 2010.",
    "ledende": [
     "eb0c180f-6666-4c78-9ccb-67ca9f68190f#rs4",
     "467ee650-0a96-40b1-b0be-5bf34193c7e5#rs3",
@@ -131,125 +134,127 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Vurdering af væsentlige lugtgener fra husdyrbrug — geneafstande som målestok og landzonens tålegrænse",
-   "gaeldende_praksis": "Nævnet bruger beregnede geneafstande som den centrale målestok for, om et husdyrbrug giver væsentlige lugtgener. Ligger nærmeste nabobolig uden for de beregnede FMK-geneafstande, eller er alle geneafstande overholdt, finder nævnet som udgangspunkt ikke væsentlige gener [2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs2][2db9b843-d420-4332-908b-857fee925a5c#rs3][1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6]. FMK-beregninger er egnede til vurderingen trods metodens usikkerheder [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs2]. Genekriteriet over for enkeltboliger skal kun overholdes ved selve nabobebyggelsen, ikke i haven [afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs7]. Lugtcentrum fastlægges skønsmæssigt ud fra bygningsmassen og dyrenes fordeling [799740dc-0fa2-4dae-8418-28c096096c1e#rs1]. Naboer i landzone, som er landbrugets erhvervsområde, må tåle visse lugtgener [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs1]. Er naboejendommen en landbrugsejendom, tillægges det betydelig vægt, at beboerne må tåle et højere lugtniveau [799740dc-0fa2-4dae-8418-28c096096c1e#rs1]. Rekreative områder som golfbaner kan som udgangspunkt ikke opnå bedre beskyttelse end boliger i landzone [2db9b843-d420-4332-908b-857fee925a5c#rs4]. Vurderingen er samlet og konkret. Nævnet har også lagt vægt på den fremherskende vindretning, på at lugtcentrum flyttes væk fra boliger og på fravær af naboklager [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2]. Ifølge et ikke-verificeret udsagn er manglende overholdelse af geneafstandene ikke i sig selv til hinder for godkendelse, når forøgelsen er beskeden, og der er skærpede vilkår og adgang til at kræve foranstaltninger [e996303e-e020-4839-9beb-31ffdb2b386c#rs2]. Omvendt er der givet afslag, når emissionen øges væsentligt, flere naboer ligger inden for geneafstanden, og generne ikke kan begrænses tilstrækkeligt ved vilkår inden for det økonomisk og driftsmæssigt begrundede [297f6877-267e-444d-ad3b-9cc84d5ee048#rs3]. Ligger et brug meget tæt på naboer, kan kommunen kræve lugtberegninger ud fra den værst tænkelige belastning [01924c86-3774-46ba-a2c0-77835d54a476#rs1].",
-   "udvikling": "I 2004 brugte nævnet afstandskravene i vejledning nr. 4/1997 som målestok, med halvering for boliger i det åbne land [b7dcc398-d050-48cb-b404-96065c123b81#rs3]. Fra 2009 er målestokken FMK-metodens geneafstande, fx [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs2][2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs2]. Skiftet følger af nyt vejlednings- og regelgrundlag. Den bærende tilgang er uændret: beregnede afstande som målestok og en lavere beskyttelse i landzone.",
+   "titel": "Vurdering af væsentlige lugtgener fra husdyrbrug ud fra beregnede geneafstande",
+   "gaeldende_praksis": "Nævnet bruger de efter FMK-metoden beregnede lugtgeneafstande som målestok og finder som udgangspunkt ikke væsentlige lugtgener, når nærmeste nabobolig ligger uden for afstanden [2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs2][2db9b843-d420-4332-908b-857fee925a5c#rs3][9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs2][1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6]. FMK-beregninger anses trods usikkerhederne for egnede til at indgå i vurderingen [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs2]. Kommunen kan lægge afgørende vægt på FMK-geneafstandene uden at sætte skøn under regel, når den konkret har vurderet ansøgers lugtreducerende forslag og fundet dem udokumenterede [5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs4]. Genekriteriet over for enkeltboliger skal kun overholdes ved selve boligen og ikke i haven [afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs7]. Lugtcentrum fastlægges skønsmæssigt ud fra bygningsmassen og dyrenes fordeling [799740dc-0fa2-4dae-8418-28c096096c1e#rs1]. Nabobeboelser i landzone og især landbrugsejendomme må tåle mere lugt end andre [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs1][799740dc-0fa2-4dae-8418-28c096096c1e#rs1], og rekreative områder som golfbaner får som udgangspunkt ikke bedre beskyttelse end boliger i landzone [2db9b843-d420-4332-908b-857fee925a5c#rs4]. At geneafstandene ikke overholdes, er ikke i sig selv til hinder for godkendelse. Der er lagt vægt på, hvor meget afstandene øges, på skærpede vilkår og på adgang til at kræve lugtbegrænsning ved klager [e996303e-e020-4839-9beb-31ffdb2b386c#rs2] (citatet kunne ikke verificeres). Omvendt blev afslag stadfæstet, hvor lugtemissionen steg væsentligt, flere naboer lå inden for geneafstanden, og generne ikke kunne begrænses ved vilkår inden for det økonomisk og driftsmæssigt begrundede [297f6877-267e-444d-ad3b-9cc84d5ee048#rs3]. Ved udvidelser med luftrensning har nævnet lagt vægt på geneafstanden fra den nye stald med rensning, og på at generne fra det eksisterende anlæg ikke øges [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs1]. I en samlet vurdering kan også vindretning, flytning af lugtcentrum og fravær af naboklager indgå [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2]. Udfaldet afhænger især af afstanden fra nabobolig til lugtcentrum sammenholdt med geneafstanden og af naboens zonestatus.",
+   "udvikling": "I 2004 vurderede nævnet lugt ud fra de vejledende afstandskrav i vejledning nr. 4/1997, med halvering for boliger i det åbne land [b7dcc398-d050-48cb-b404-96065c123b81#rs3]. Fra 2009 er målestokken geneafstande efter FMK-metoden [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs2][2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs2][2db9b843-d420-4332-908b-857fee925a5c#rs3]. Skiftet følger af ny vejledning og ny husdyrbrugsregulering og er ikke en selvstændig ændring af nævnets tilgang; afstand og landzonestatus er fortsat de bærende momenter.",
    "styrke": "fast_praksis",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2004-2010 og er ikke bekræftet i nyere afgørelser i materialet.",
+   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2010.",
    "ledende": [
-    "a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs1",
+    "2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs2",
     "2db9b843-d420-4332-908b-857fee925a5c#rs3",
-    "297f6877-267e-444d-ad3b-9cc84d5ee048#rs3",
-    "799740dc-0fa2-4dae-8418-28c096096c1e#rs1"
+    "5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs4",
+    "a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs1"
    ],
    "stoettende": [
     "b7dcc398-d050-48cb-b404-96065c123b81#rs3",
     "a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs2",
-    "2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs2",
-    "2db9b843-d420-4332-908b-857fee925a5c#rs4",
+    "e996303e-e020-4839-9beb-31ffdb2b386c#rs2",
+    "297f6877-267e-444d-ad3b-9cc84d5ee048#rs3",
+    "9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs2",
+    "ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2",
     "1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6",
     "afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs7",
-    "ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2",
-    "01924c86-3774-46ba-a2c0-77835d54a476#rs1",
-    "e996303e-e020-4839-9beb-31ffdb2b386c#rs2"
+    "799740dc-0fa2-4dae-8418-28c096096c1e#rs1",
+    "2db9b843-d420-4332-908b-857fee925a5c#rs4"
    ],
    "afvigende": [],
    "id": "pl-d003d85396de56d01876-2",
    "periode_fra": "2004-06-28",
-   "periode_til": "2010-06-07",
-   "senest_bekraeftet": "2010-06-07",
+   "periode_til": "2010-09-10",
+   "senest_bekraeftet": "2010-09-10",
    "lovskift_efter": []
   },
   {
-   "titel": "Krav om dokumentation for lugtreducerende tiltag og konkret vurdering af vilkårs effekt",
-   "gaeldende_praksis": "Lugtreducerende tiltag tillægges kun betydning, hvis effekten er dokumenteret. Kommunen kan lægge afgørende vægt på FMK-geneafstandene og se bort fra ansøgers forslag uden at sætte skøn under regel, når den konkret har vurderet forslagene og ikke fundet dem dokumenteret ud fra afprøvede og anerkendte metoder [5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs4]. På den baggrund har nævnet afvist at tillægge en lavere lugtemission eller effekt til:\n- naturligt ventilerede stalde [16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs2]\n- gylleseparering [add053ef-ad42-4bc2-b30c-08e4ae111dad#rs2]\n- gyllekøling [799740dc-0fa2-4dae-8418-28c096096c1e#rs1]\n\nEn manglende vurdering af et planlagt læbælte førte ikke til ophævelse, fordi effekten er meget usikker og ikke ville have ændret resultatet [16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs3]. Tiltag, der allerede indgår i den tekniske vurdering, kan ikke føre til et andet resultat [297f6877-267e-444d-ad3b-9cc84d5ee048#rs2]. Miljøkryds kan efter praksis tilskrives en effekt svarende til 40 % forøgelse af afkasthastigheden i OML-beregninger [38b1bc00-0fa5-4f45-bfe7-5505c12d39c6#rs3].\n\nOmvendt skal myndigheden selv konkret vurdere effekten af et lugtvilkår. At en teknik generelt virker begrænsende, er ikke tilstrækkeligt, og fx forhøjede afkast skal vurderes ved OML-beregning [bf12f25e-23fb-4840-80dc-6cdab45deda8#rs4]. Et vilkår om uændret lugtemission ved udvidelse kræver redegørelse for, hvordan det kan overholdes [bf12f25e-23fb-4840-80dc-6cdab45deda8#rs3]. Dokumenteret viden, fx om at lugtemissionen stiger med temperaturen, kan bære et vilkår om drift af luftrensning i sommerhalvåret [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs4].",
+   "titel": "Udformning af lugtvilkår i husdyrgodkendelser – staldhygiejne, præcision og produktionsomfang",
+   "gaeldende_praksis": "FMK-vejledningens genekriterier forudsætter god staldhygiejne. Nævnet supplerer derfor efter praksis godkendelser med et vilkår herom, når lugtvurderingen bygger på FMK-metoden [694df634-779b-4e4e-bb6a-cd89045a6b47#rs6][ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2][5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs9]. Vilkåret kan omfatte vask af staldafsnit og ventilationsanlæg, tørre stier og foderarealer, rene dyr og rene fodringssystemer [5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs9]. Lugtvilkår skal være konkrete og håndhævelige. Upræcise vilkår om renholdelse, om hensyn til vindretning og tidspunkt eller om at opretholde god hygiejne erstattes af konkrete vilkår, fx om staldhygiejne og tidspunkter for omrøring af gylle [1cf1d4a3-5881-4b05-90d1-98e63f782663#rs3][c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs3]. For at muliggøre tilsyn bør der også være et vilkår om, at virksomheden ikke må give lugt- eller støvgener, som tilsynsmyndigheden vurderer som væsentlige [c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs3]. Bygger lugtvurderingen på det maksimale antal dyr i stalden, stilles der vilkår om dette antal eller om det maksimale antal bokse og stipladser [2db9b843-d420-4332-908b-857fee925a5c#rs3][a7c36af4-53fa-4c52-98bc-17b342acd717#rs4]. Vilkår, der giver kommunen adgang til at kræve yderligere foranstaltninger eller lugtundersøgelser højst én gang årligt sammen med påbud om lugtbegrænsning, er accepteret [cb783583-ee6a-4336-ac8e-cd807d29b7e6#rs4][5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs7]. Et eksisterende generelt genevilkår kan begrunde, at der ikke stilles yderligere konkrete krav, fx mens andre lugtkilder flyttes [87483227-d5f6-443e-b955-a46ce75444d8#rs4].",
    "udvikling": null,
    "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Hovedparten af afgørelserne er fra 2007-2010, og den nyeste bekræftelse fra 2017 angår alene miljøkryds.",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelserne ligger i 2009-2010, og der foreligger ingen nyere bekræftelse.",
    "ledende": [
-    "5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs4",
-    "bf12f25e-23fb-4840-80dc-6cdab45deda8#rs4",
-    "16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs2"
+    "5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs9",
+    "1cf1d4a3-5881-4b05-90d1-98e63f782663#rs3",
+    "c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs3",
+    "a7c36af4-53fa-4c52-98bc-17b342acd717#rs4"
    ],
    "stoettende": [
-    "bf12f25e-23fb-4840-80dc-6cdab45deda8#rs3",
-    "add053ef-ad42-4bc2-b30c-08e4ae111dad#rs2",
-    "799740dc-0fa2-4dae-8418-28c096096c1e#rs1",
-    "16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs3",
-    "297f6877-267e-444d-ad3b-9cc84d5ee048#rs2",
-    "a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs4",
-    "38b1bc00-0fa5-4f45-bfe7-5505c12d39c6#rs3"
+    "694df634-779b-4e4e-bb6a-cd89045a6b47#rs6",
+    "ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2",
+    "2db9b843-d420-4332-908b-857fee925a5c#rs3",
+    "cb783583-ee6a-4336-ac8e-cd807d29b7e6#rs4",
+    "87483227-d5f6-443e-b955-a46ce75444d8#rs4",
+    "5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs7"
    ],
    "afvigende": [],
    "id": "pl-d003d85396de56d01876-3",
+   "periode_fra": "2009-04-22",
+   "periode_til": "2010-09-10",
+   "senest_bekraeftet": "2010-09-10",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Dokumentation for lugtreducerende teknik og for at vilkår kan overholdes",
+   "gaeldende_praksis": "Der bør ikke fastsættes vilkår, som ikke med rimelig sandsynlighed kan efterkommes. Et vilkår om uændret lugtemission ved en udvidelse kræver derfor en redegørelse for, hvordan emissionen kan fastholdes [bf12f25e-23fb-4840-80dc-6cdab45deda8#rs3]. Den generelle effekt af en teknik er ikke nok til at begrunde et vilkår. Myndigheden skal vurdere effekten konkret, fx ved en OML-beregning på grundlag af kildestyrke, luftmængde og afkasthøjde [bf12f25e-23fb-4840-80dc-6cdab45deda8#rs4]. Omvendt tillægges lugtreducerende tiltag uden dokumenteret effekt ikke betydning. Det gælder gylleseparering [add053ef-ad42-4bc2-b30c-08e4ae111dad#rs2], naturlig ventilation [16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs2], gyllekøling [799740dc-0fa2-4dae-8418-28c096096c1e#rs1] og tiltag baseret på udenlandske undersøgelser [5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs4]. Effekten af læbælter er så usikker, at en manglende vurdering ikke førte til ophævelse [16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs3]. Tiltag, der allerede indgår i den tekniske vurdering, kan ikke føre til et andet resultat [297f6877-267e-444d-ad3b-9cc84d5ee048#rs2]. Faglig dokumentation for, at lugtemissionen stiger med temperaturen, bar et vilkår om luftrensning i sommerhalvåret [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs4]. Miljøkryds kan efter praksis tilskrives en effekt svarende til 40 % forøgelse af afkasthastigheden lige over afkastet [38b1bc00-0fa5-4f45-bfe7-5505c12d39c6#rs3]. Afgørende er, om effekten er dokumenteret ved afprøvede og anerkendte metoder.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Hovedparten af afgørelserne er fra 2007-2010; den seneste bekræftelse fra 2017 angår alene miljøkryds.",
+   "ledende": [
+    "5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs4",
+    "bf12f25e-23fb-4840-80dc-6cdab45deda8#rs4",
+    "bf12f25e-23fb-4840-80dc-6cdab45deda8#rs3",
+    "16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs2"
+   ],
+   "stoettende": [
+    "a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs4",
+    "add053ef-ad42-4bc2-b30c-08e4ae111dad#rs2",
+    "297f6877-267e-444d-ad3b-9cc84d5ee048#rs2",
+    "16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs3",
+    "799740dc-0fa2-4dae-8418-28c096096c1e#rs1",
+    "38b1bc00-0fa5-4f45-bfe7-5505c12d39c6#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-d003d85396de56d01876-4",
    "periode_fra": "2007-08-09",
    "periode_til": "2017-06-30",
    "senest_bekraeftet": "2017-06-30",
    "lovskift_efter": []
   },
   {
-   "titel": "Vilkår der sikrer forudsætningerne for lugtvurderingen — staldhygiejne og maksimalt antal dyr/stipladser",
-   "gaeldende_praksis": "FMK-vejledningens genekriterier forudsætter god staldhygiejne. Bygger lugtvurderingen på FMK-metoden, supplerer nævnet derfor godkendelsen med et vilkår om staldhygiejne, hvis det mangler [694df634-779b-4e4e-bb6a-cd89045a6b47#rs6][ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2]. Vilkåret kan omfatte vask af staldafsnit og ventilationsanlæg, tørre stier og foderarealer, rene dyr og rene fodringssystemer [5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs9]. Når lugtvurderingen er baseret på det maksimale antal dyr i stalden ad gangen, bør der efter praksis stilles vilkår om dette antal, herunder antal bokse og stipladser for de enkelte dyretyper [2db9b843-d420-4332-908b-857fee925a5c#rs3][a7c36af4-53fa-4c52-98bc-17b342acd717#rs4].",
+   "titel": "Emissionsgrænseværdier for halmfyr under 1 MW på husdyrbrug",
+   "gaeldende_praksis": "Luftvejledningen fastsætter kun emissionsgrænser for halmfyr på 1 MW og derover. Indtil der foreligger retningslinjer for mindre anlæg, kan der efter nævnets opfattelse ikke fastsættes relevante emissionsgrænseværdier for halmfyr under 1 MW [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs6][e86c6ebb-7fce-4ff9-8e83-671357227e24#rs6]. Ved klager over røg- og lugtgener har nævnet i stedet formuleret vilkåret, så kommunen kan stille yderligere krav, hvis anlægget efter kommunens vurdering giver væsentlige lugt- og røggener [cb783583-ee6a-4336-ac8e-cd807d29b7e6#rs4].",
    "udvikling": null,
-   "styrke": "fast_praksis",
+   "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Alle afgørelser er fra 2009-2010 og bygger på FMK-vejledningen.",
+   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2009 og på daværende Luftvejledning.",
    "ledende": [
-    "5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs9",
-    "ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2",
-    "2db9b843-d420-4332-908b-857fee925a5c#rs3"
+    "60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs6",
+    "e86c6ebb-7fce-4ff9-8e83-671357227e24#rs6"
    ],
    "stoettende": [
-    "694df634-779b-4e4e-bb6a-cd89045a6b47#rs6",
-    "a7c36af4-53fa-4c52-98bc-17b342acd717#rs4"
-   ],
-   "afvigende": [],
-   "id": "pl-d003d85396de56d01876-4",
-   "periode_fra": "2009-08-14",
-   "periode_til": "2010-09-10",
-   "senest_bekraeftet": "2010-09-10",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Præcise, håndhævelige og realistiske lugtvilkår samt adgang til senere indgreb",
-   "gaeldende_praksis": "Lugtvilkår skal være konkrete og så præcise, at de kan håndhæves. Upræcise vilkår skal erstattes af konkrete vilkår, fx om staldhygiejne og tidspunkter for omrøring af gylle [1cf1d4a3-5881-4b05-90d1-98e63f782663#rs3][c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs3]. Det gælder vilkår om renholdelse, generel hensyntagen til vindretning og tidspunkt eller blot \"god hygiejne\". For at sikre et effektivt tilsyn bør der stilles vilkår om, at virksomheden ikke må give lugt- eller støvgener, som efter tilsynsmyndighedens vurdering er væsentlige [c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs3]. Vilkår kan også give kommunen adgang til at stille yderligere krav ved væsentlige gener [cb783583-ee6a-4336-ac8e-cd807d29b7e6#rs4]. Et vilkår om lugtundersøgelser højst én gang årligt, sammenholdt med et vilkår om påbud om lugtbegrænsning, er accepteret som led i egenkontrollen [5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs7]. Et eksisterende generelt vilkår mod væsentlige lugtgener kan begrunde, at konkrete krav afventer fx flytning af andre lugtkilder [87483227-d5f6-443e-b955-a46ce75444d8#rs4]. Der må ikke stilles vilkår, som ikke med rimelig sandsynlighed kan efterkommes [bf12f25e-23fb-4840-80dc-6cdab45deda8#rs3].",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2007-2010, og nyere bekræftelser for husdyrbrug foreligger ikke i materialet.",
-   "ledende": [
-    "c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs3",
-    "1cf1d4a3-5881-4b05-90d1-98e63f782663#rs3",
-    "5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs7"
-   ],
-   "stoettende": [
-    "cb783583-ee6a-4336-ac8e-cd807d29b7e6#rs4",
-    "87483227-d5f6-443e-b955-a46ce75444d8#rs4",
-    "bf12f25e-23fb-4840-80dc-6cdab45deda8#rs3"
+    "cb783583-ee6a-4336-ac8e-cd807d29b7e6#rs4"
    ],
    "afvigende": [],
    "id": "pl-d003d85396de56d01876-5",
-   "periode_fra": "2007-08-09",
-   "periode_til": "2010-09-10",
-   "senest_bekraeftet": "2010-09-10",
+   "periode_fra": "2009-04-22",
+   "periode_til": "2009-09-07",
+   "senest_bekraeftet": "2009-09-07",
    "lovskift_efter": []
   },
   {
    "titel": "Samlet eller særskilt vurdering af lugt fra flere anlæg og virksomheder",
-   "gaeldende_praksis": "Lugt fra forskellige husdyrejendomme bedømmes ikke under ét, medmindre der foreligger driftsfællesskab eller fælles ejer [add053ef-ad42-4bc2-b30c-08e4ae111dad#rs3]. Selv ved samme ejer og driftsfællesskab anses anlæggene kun som ét samlet anlæg, hvis bygningerne ligger så tæt, at lugt- og støjforurening teknisk ikke kan adskilles. Ved ca. 1,5 km afstand vurderes de særskilt, uanset fælles CVR-nummer eller tidligere samlet opgivet dyrehold [988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs1]. For biogasanlæg gælder efter lugtvejledningen, at bidrag fra samme virksomhed adderes, mens bidrag fra forskellige virksomheder som udgangspunkt behandles uafhængigt. Addition er kun relevant for virksomheder af samme art med lugt af samme karakter [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs2].",
+   "gaeldende_praksis": "Flere husdyranlæg anses kun som ét samlet anlæg, hvis de har samme ejer og driftsfællesskab og bygningerne ligger så tæt, at lugt- og støjforurening teknisk ikke kan adskilles. Ved ca. 1,5 km afstand vurderes de særskilt, uanset fælles CVR-nummer og driftsfællesskab [988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs1]. Lugt fra andre husdyrbrug i området vurderes ikke under ét med det ansøgte, når der ikke er oplyst driftsfællesskab eller fælles ejer [add053ef-ad42-4bc2-b30c-08e4ae111dad#rs3]. For virksomheder efter lugtvejledningen adderes kun lugtbidrag fra samme virksomhed. Bidrag fra forskellige virksomheder behandles som udgangspunkt uafhængigt, og addition er kun relevant for virksomheder af samme art med lugt af samme karakter. Et biogasanlæg dimensionerer derfor afkast ud fra egne kilder [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs2].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Praksis bygger på få afgørelser fra 2009 og 2015.",
+   "aktualitet_begrundelse": "Seneste bekræftelse er fra 2015 og angår biogas; husdyrdelen bygger på afgørelser fra 2009.",
    "ledende": [
     "988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs1",
+    "add053ef-ad42-4bc2-b30c-08e4ae111dad#rs3",
     "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs2"
    ],
-   "stoettende": [
-    "add053ef-ad42-4bc2-b30c-08e4ae111dad#rs3"
-   ],
+   "stoettende": [],
    "afvigende": [],
    "id": "pl-d003d85396de56d01876-6",
    "periode_fra": "2009-04-23",
@@ -258,15 +263,15 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Ingen bindende afstandskrav mellem biogasanlæg og boliger i planlægningen",
-   "gaeldende_praksis": "Der er ikke fastsat bindende krav til afstanden mellem biogasanlæg og beboelse. Følgende er alene vejledende anbefalinger og hjælperedskaber, som kommunen kan vælge at anvende [e7377c8c-727b-4885-bac1-52078d050497#rs1][930f40a8-5574-4094-bda8-b17e3743c0b0#rs5][1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs3][7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs1]:\n- Miljøstyrelsens virksomhedsklassifikation i Håndbog om Miljø og Planlægning (miljøklasse 7, 500 m)\n- de vejledende afstande på 500/300 m fra Biogassekretariatet/biogasrejseholdet\n\nDen nødvendige afstand afhænger af anlæggets indretning og af vilkårene i miljøgodkendelsen og vurderes konkret [e7377c8c-727b-4885-bac1-52078d050497#rs1][7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs1]. En nedklassificering, fx fra miljøklasse 7 til 6, må bygge på, at de faktiske forureningsforhold er bedre end normalt for branchen. Nævnet har accepteret dette, hvor der var tale om:\n- indendørs aflæsning og oplag\n- skærpede vilkår ud over standardvilkårene\n- afstande på over 400 m til boligområder [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs8]\n\nDet har også betydning, at virksomheden var kendt i planlægningssituationen [7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs1].",
+   "titel": "Vejledende afstande mellem biogasanlæg og boliger er ikke bindende",
+   "gaeldende_praksis": "Der er ikke fastsat bindende krav til afstanden mellem biogasanlæg og beboelse. Følgende er alene anbefalinger, som kommunen kan vælge at bruge: miljøklasse 7 med 500 m til boligområder i Håndbog om Miljø og Planlægning, Biogassekretariatets vejledende 500/300 m og Biogasrejseholdets 300 m [e7377c8c-727b-4885-bac1-52078d050497#rs1][930f40a8-5574-4094-bda8-b17e3743c0b0#rs5][1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs3][f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs8]. Virksomhedsklassifikationen er et vejledende planlægningsværktøj. Konkrete krav, herunder til afstand til naboer, fastsættes i miljøgodkendelsen [7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs1]. Den nødvendige afstand afhænger af anlæggets indretning og vilkår og vurderes konkret af kommunen [e7377c8c-727b-4885-bac1-52078d050497#rs1]. En lavere afstand eller nedklassificering fra miljøklasse 7 til 6 kan accepteres, når de faktiske forureningsforhold er bedre end normalt for branchen. Nævnet har lagt vægt på indendørs håndtering af biomasse, skærpede vilkår ud over standardvilkårene og konkrete afstande til boliger [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs8], og på at virksomheden var kendt og der kan stilles krav til indretning og drift [7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs1].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Praksis er konsistent i fem afgørelser fra 2014-2015, men ikke bekræftet senere i materialet.",
+   "aktualitet_begrundelse": "Konsistent praksis 2014-2015; der er ikke angivet noget senere lovskift.",
    "ledende": [
-    "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs8",
     "7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs1",
+    "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs8",
     "e7377c8c-727b-4885-bac1-52078d050497#rs1"
    ],
    "stoettende": [
@@ -281,15 +286,15 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Planlægningsmæssigt relevant begrundelse for lokalplan til biogasanlæg",
-   "gaeldende_praksis": "En lokalplan for et biogasanlæg skal have en planlægningsmæssigt relevant begrundelse og må ikke bygge på usaglige hensyn [e7377c8c-727b-4885-bac1-52078d050497#rs2][1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs2]. Kravet er opfyldt, når placeringen begrundes i fx områdets husdyrtæthed og koncentration af fødevarevirksomheder som biomassekilder [e7377c8c-727b-4885-bac1-52078d050497#rs2]. Det samme gælder husdyrgrundlag, natur- og landskabsinteresser, tilkørselsforhold og nabohensyn [1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs2]. Uden oplysninger, der tyder på usaglige hensyn, tilsidesætter nævnet ikke planen.",
+   "titel": "Saglig planlægningsmæssig begrundelse for lokalplan til biogasanlæg",
+   "gaeldende_praksis": "En lokalplan for et biogasanlæg skal have en planlægningsmæssigt relevant begrundelse og må ikke bygge på usaglige hensyn. Kravet er opfyldt, når placeringen begrundes i fx husdyrtæthed og nærhed til biomasse fra fødevarevirksomheder [e7377c8c-727b-4885-bac1-52078d050497#rs2] eller i husdyrgrundlag, natur- og landskabsinteresser, tilkørselsforhold og nabohensyn efter kommuneplanens retningslinjer [1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs2]. Uden oplysninger, der tyder på usaglige hensyn, får klagerne ikke medhold [e7377c8c-727b-4885-bac1-52078d050497#rs2][1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs2].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "To afgørelser fra 2014-2015 under planloven.",
+   "aktualitet_begrundelse": null,
    "ledende": [
-    "1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs2",
-    "e7377c8c-727b-4885-bac1-52078d050497#rs2"
+    "e7377c8c-727b-4885-bac1-52078d050497#rs2",
+    "1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs2"
    ],
    "stoettende": [],
    "afvigende": [],
@@ -300,154 +305,117 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Lugt fra biogasanlæg og slamlagre — standardvilkår og kommunens skøn",
-   "gaeldende_praksis": "Nævnet tilsidesætter som udgangspunkt ikke kommunens vurdering af lugt fra biogasanlæg og slamlagre, når vilkårene følger standardvilkårene og Miljøstyrelsens vejledninger, og lugtkilder er identificeret og afhjulpet [9c7a9156-4c1c-48af-afd3-8167b59be074#rs1]. Nævnet har desuden lagt vægt på, at anlægget lå i et område lokalplanlagt til netop et sådant anlæg [9c7a9156-4c1c-48af-afd3-8167b59be074#rs1]. Standardvilkårene giver mulighed for udendørs, overdækket opbevaring af ikke kraftigt lugtende biomasse som energiafgrøder, ensilage og dybstrøelse (ikke hønsemøg). Biomassens art er her afgørende [7f773f64-47e0-4982-9b8f-271e1a4eca6f#rs2]. Ved lagring af stabiliseret spildevandsslam anses standardvilkår, suppleret med generelle lugtvilkår og adgang til indgriben, for tilstrækkelige, selv om slammets sammensætning ikke kendes [1f47877c-ab51-4739-95c1-9404f23a7ebf#rs5][17239f9d-a16f-4fb7-9b47-8890ecaf2848#rs2]. Nævnet har lagt vægt på stabilisering, indendørs lagring eller overdækning og den erfaringsmæssigt begrænsede lugtafgivelse. Er kommunens vurdering underbygget, fx af en konsulentredegørelse, tilsidesættes den ikke [75d6a060-2755-4c7b-8f49-5f4a754201eb#rs3][1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs9].",
+   "titel": "OML-beregning og diffuse lugtkilder ved biogas- og lignende anlæg",
+   "gaeldende_praksis": "Diffuse lugtemissioner reguleres gennem krav til drift og indretning, fx undertryk, indkapsling, vedligehold og begrænsning af udendørs oplag. De indgår ikke i de OML-beregninger, der dimensionerer afkast [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs6][ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs6][15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4]. Diffuse kilder som et planlager kontrolleres ved tilsynsmyndighedens vurdering af, om virksomheden giver væsentlige lugtgener uden for sit område. Kontrol ved repræsentative luftprøver er ikke mulig, da der ikke findes standardiserede metoder, og et vilkår om sådanne prøver førte til hjemvisning [c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs3][15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4]. OML-beregningen foretages ud fra lugtcentrum ved afkastet og ikke ud fra afstanden til anlæggets nærmeste del [15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4]. Bygger OML-beregninger på ét års meteorologiske data, kan den geografiske fordeling af koncentrationerne ikke uden videre tages for pålydende, medmindre de fysiske forhold begrænser høje værdier til én retning. Viser beregningerne overskridelser i relevante retninger ind i områder med den pågældende lugtgrænse, er afkasthøjden utilstrækkelig, og nævnet kan selv ændre vilkåret [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs7]. Viser OML-beregninger, at lugtkravene overholdes med stor margin, tilsidesættes kommunens vurdering ikke, selv om diffus lugt ikke er vurderet særskilt [930f40a8-5574-4094-bda8-b17e3743c0b0#rs13].",
    "udvikling": null,
    "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2012-2016 og bygger på standardvilkårsbekendtgørelsen.",
-   "ledende": [
-    "9c7a9156-4c1c-48af-afd3-8167b59be074#rs1",
-    "7f773f64-47e0-4982-9b8f-271e1a4eca6f#rs2",
-    "1f47877c-ab51-4739-95c1-9404f23a7ebf#rs5"
-   ],
-   "stoettende": [
-    "17239f9d-a16f-4fb7-9b47-8890ecaf2848#rs2",
-    "75d6a060-2755-4c7b-8f49-5f4a754201eb#rs3",
-    "1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs9"
-   ],
-   "afvigende": [],
-   "id": "pl-d003d85396de56d01876-9",
-   "periode_fra": "2012-06-15",
-   "periode_til": "2016-08-31",
-   "senest_bekraeftet": "2016-08-31",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "OML-beregninger og diffuse lugtkilder ved biogasanlæg",
-   "gaeldende_praksis": "Diffuse lugtkilder, fx et planlager, indgår ikke i OML-beregningen til dimensionering af afkast. Begrundelsen er, at kontrol ikke kan foretages ved repræsentative luftprøver i mangel af standardiserede metoder [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs6][ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs6][15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4]. Diffuse emissioner reguleres i stedet ved krav til drift og indretning, fx undertryk, indkapsling, vedligehold og begrænset udendørs oplag [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs6]. De kontrolleres ved tilsyn, hvor det vurderes, om de giver væsentlige gener uden for virksomhedens område [15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4]. OML-beregningen tager udgangspunkt i lugtcentrum ved afkastet, ikke i afstanden til anlæggets nærmeste del [15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4]. Beregninger på ét års meteorologiske data kan ikke uden videre tages for pålydende for så vidt angår den geografiske fordeling, medmindre de fysiske forhold viser, at høje værdier kun kan forekomme i én retning. Viser beregningerne overskridelser i relevante retninger ind i områder med den pågældende lugtgrænse, er afkasthøjden utilstrækkelig, og nævnet kan selv ændre vilkåret [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs7]. Viser OML-beregninger, at lugtkravene overholdes med stor margin, tilsidesættes kommunens vurdering ikke [930f40a8-5574-4094-bda8-b17e3743c0b0#rs13].",
-   "udvikling": null,
-   "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs6",
-    "15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4",
-    "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs7"
+    "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs7",
+    "15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4"
    ],
    "stoettende": [
-    "ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs6",
-    "930f40a8-5574-4094-bda8-b17e3743c0b0#rs13"
+    "930f40a8-5574-4094-bda8-b17e3743c0b0#rs13",
+    "c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs3",
+    "ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs6"
    ],
    "afvigende": [],
-   "id": "pl-d003d85396de56d01876-10",
+   "id": "pl-d003d85396de56d01876-9",
    "periode_fra": "2014-12-09",
    "periode_til": "2024-08-09",
    "senest_bekraeftet": "2024-08-09",
    "lovskift_efter": []
   },
   {
-   "titel": "Beskyttelse af jord, grundvand og overfladevand ved biogasanlæg og slamlagre — standardvilkår",
-   "gaeldende_praksis": "Nævnet anser standardvilkårene tilpasset de konkrete forhold for tilstrækkelige til at udelukke risiko for forurening under normale omstændigheder. Det gælder forebyggende vilkår mod udslip fra tankudstyr og opsamling af spild i et system med reservoir uden afløb, også ved et nærliggende rørlagt vandløb [9c7a9156-4c1c-48af-afd3-8167b59be074#rs3]. Det gælder ligeledes i udkanten af et område med særlige drikkevandsinteresser. Her henvises placeringsspørgsmålet til VVM-behandlingen [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs7]. Om udledning af overfladevand har nævnet lagt vægt på:\n- separat afledning fra belastede arealer\n- forsinkelsesbassin med sandfang og afspærringsventil\n- volde mod overløb [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs9]\n\nVilkår om frihøjde, tømning inden overløb og opsamling af spild efter standardvilkårene anses for tilstrækkelige ved nedbør [17239f9d-a16f-4fb7-9b47-8890ecaf2848#rs3]. Det påhviler tilsynsmyndigheden at påse, at anlæg etableres som forudsat [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs9].",
-   "udvikling": null,
-   "styrke": "begyndende",
+   "titel": "Standardvilkår som tilstrækkelig regulering af lugt og jord-/vandbeskyttelse ved biogasanlæg og slamlagre",
+   "gaeldende_praksis": "Følger vilkårene standardvilkårene tilpasset den konkrete aktivitet, lægger nævnet som udgangspunkt til grund, at driften ikke giver væsentlige lugtgener eller risiko for forurening, og tilsidesætter ikke kommunens vurdering [9c7a9156-4c1c-48af-afd3-8167b59be074#rs1][17239f9d-a16f-4fb7-9b47-8890ecaf2848#rs2][71478f01-b1f7-4240-bf81-57bd2400513e#rs7]. For biogasanlæg har nævnet lagt vægt på lokalplanlægning til netop sådan et anlæg, grænseværdier efter Miljøstyrelsens vejledninger og identificerede og afhjulpne lugt- og støjkilder [9c7a9156-4c1c-48af-afd3-8167b59be074#rs1]. Udendørs, overdækket opbevaring af ikke kraftigt lugtende fast biomasse kan tillades efter standardvilkår 6 og 8. Det gælder energiafgrøder og dybstrøelse, men ikke hønsemøg [7f773f64-47e0-4982-9b8f-271e1a4eca6f#rs2]. For slamlagre er det ikke et problem, at slammets sammensætning er ukendt, når slammet er stabiliseret, lagres indendørs eller overdækket, og der er adgang til indgriben efter lugtvilkår [1f47877c-ab51-4739-95c1-9404f23a7ebf#rs5][17239f9d-a16f-4fb7-9b47-8890ecaf2848#rs2]. Standardvilkår om forebyggelse af udslip og om opsamling af spild i systemer uden afløb udelukker under normale omstændigheder forurening af vandløb, jord og grundvand. Det gælder også i udkanten af OSD-område, hvor placeringen i øvrigt henvises til VVM-behandlingen [9c7a9156-4c1c-48af-afd3-8167b59be074#rs3][b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs7]. Vilkår om frihøjde, tømning og opsamling af spild er tilsvarende tilstrækkelige ved nedbør [17239f9d-a16f-4fb7-9b47-8890ecaf2848#rs3]. Det samme gælder afvanding med separat afledning, forsinkelsesbassin og volde [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs9]. Tilsynsmyndigheden skal påse, at forudsætningerne opfyldes [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs9]. Kommunens lugtvurdering i VVM-redegørelsen tilsidesættes ikke, når krav om overdækning er indskrevet i godkendelsen [1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs9].",
+   "udvikling": "Standardvilkårene er anvendt efter bek. nr. 486/2012 og senere bek. nr. 682/2014 med nye afsnitsnumre. Det er et lovskift uden ændring af nævnets tilgang.",
+   "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2014-2016.",
+   "aktualitet_begrundelse": null,
    "ledende": [
-    "b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs9",
-    "9c7a9156-4c1c-48af-afd3-8167b59be074#rs3"
+    "7f773f64-47e0-4982-9b8f-271e1a4eca6f#rs2",
+    "1f47877c-ab51-4739-95c1-9404f23a7ebf#rs5",
+    "9c7a9156-4c1c-48af-afd3-8167b59be074#rs1",
+    "71478f01-b1f7-4240-bf81-57bd2400513e#rs7"
    ],
    "stoettende": [
+    "9c7a9156-4c1c-48af-afd3-8167b59be074#rs3",
     "b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs7",
-    "17239f9d-a16f-4fb7-9b47-8890ecaf2848#rs3"
+    "b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs9",
+    "17239f9d-a16f-4fb7-9b47-8890ecaf2848#rs2",
+    "17239f9d-a16f-4fb7-9b47-8890ecaf2848#rs3",
+    "1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs9"
    ],
    "afvigende": [],
-   "id": "pl-d003d85396de56d01876-11",
-   "periode_fra": "2014-04-01",
-   "periode_til": "2016-08-31",
-   "senest_bekraeftet": "2016-08-31",
+   "id": "pl-d003d85396de56d01876-10",
+   "periode_fra": "2012-06-15",
+   "periode_til": "2020-12-18",
+   "senest_bekraeftet": "2020-12-18",
    "lovskift_efter": []
   },
   {
-   "titel": "Miljøgodkendelsens rækkevidde — forhold der er reguleret andetsteds",
-   "gaeldende_praksis": "En miljøgodkendelse kan kun regulere de forureningsmæssige forhold ved driften af selve det godkendte anlæg. Følgende kan derfor ikke reguleres ved vilkår:\n- håndtering af restprodukter fra et biogasanlæg, efter at de har forladt anlægget; dette varetages af reglerne om husdyrgødning og affald til jordbrugsformål [376ca8b9-238d-4443-85e5-b5341712b331#rs5]\n- udbringning af gylle, der er underlagt generelle regler, i en lokaliseringsgodkendelse til et husdyrbrug [1ca7bf15-30c0-468f-89cc-3b5ec88a7255#rs4]\n- forebyggelse af brand- og eksplosionsrisici, som ligger uden for miljøbeskyttelseslovens rammer [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs4]\n\nDerimod kan der stilles vilkår om omrøring og pumpning ved gyllebeholderen, som hører til de faste anlæg [1ca7bf15-30c0-468f-89cc-3b5ec88a7255#rs4]. Håndtering af overfladevand er omfattet af generel regulering og er et tilsynsspørgsmål, og supplerende vilkår herom skal begrundes [4fab157d-d835-4f97-af06-eb325e328da2#rs3].",
+   "titel": "Grænser for, hvad en miljøgodkendelse kan regulere",
+   "gaeldende_praksis": "En miljøgodkendelse kan ikke regulere håndteringen af produkter og restprodukter, efter at de har forladt anlægget. Kvaliteten af udbragte restprodukter varetages af reglerne om husdyrgødning og affald til jordbrugsformål [376ca8b9-238d-4443-85e5-b5341712b331#rs5]. En lokaliseringsgodkendelse regulerer kun de faste anlæg og ikke udbringning af gylle. Der kan dog stilles vilkår om omrøring og pumpning ved gyllebeholderen [1ca7bf15-30c0-468f-89cc-3b5ec88a7255#rs4]. Brand- og eksplosionsrisici ligger uden for miljøbeskyttelseslovens rammer og kan ikke reguleres ved vilkår [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs4]. Håndtering af overfladevand er omfattet af generel regulering og et tilsynsspørgsmål, og supplerende vilkår herom skal begrundes [4fab157d-d835-4f97-af06-eb325e328da2#rs3].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "376ca8b9-238d-4443-85e5-b5341712b331#rs5",
+    "1ca7bf15-30c0-468f-89cc-3b5ec88a7255#rs4",
     "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs4",
     "4fab157d-d835-4f97-af06-eb325e328da2#rs3"
    ],
-   "stoettende": [
-    "1ca7bf15-30c0-468f-89cc-3b5ec88a7255#rs4"
-   ],
+   "stoettende": [],
    "afvigende": [],
-   "id": "pl-d003d85396de56d01876-12",
+   "id": "pl-d003d85396de56d01876-11",
    "periode_fra": "2008-09-18",
    "periode_til": "2023-09-27",
    "senest_bekraeftet": "2023-09-27",
    "lovskift_efter": []
   },
   {
-   "titel": "Screening af biogasanlæg efter VVM-/miljøvurderingsreglerne",
-   "gaeldende_praksis": "Biogasanlæg er screeningspligtige, og manglende screening, fx af påvirkning af naturtyper, kan føre til ophævelse [38d14b21-0765-4200-933e-ba766744a10f#rs3]. En screening er en foreløbig vurdering med et vist spillerum. Den skal kunne træffes hurtigt på grundlag af foreliggende oplysninger og almene erfaringer, og behov for mere indgående undersøgelser taler for en egentlig miljøvurdering [4056ff5b-d175-4ad6-96d4-c86b7837a00f#rs4]. Nævnet tilsidesætter ikke kommunens faglige vurdering, når kommunen har vurderet den kumulative påvirkning med tilknyttet husdyrbrug for lugt, støj og trafik [4056ff5b-d175-4ad6-96d4-c86b7837a00f#rs4]. En kapacitetsforøgelse kan screenes som udvidelse af et eksisterende anlæg, når dette er vurderet i en tidligere screening af en større udvidelse [c4138ebe-aac8-405c-9052-f91756407209#rs3].",
-   "udvikling": "Afgørelsen fra 2009 byggede på den dagældende samlebekendtgørelses bilag 2 [38d14b21-0765-4200-933e-ba766744a10f#rs3]. Afgørelserne fra 2018 byggede på bekendtgørelse nr. 957/2016 [4056ff5b-d175-4ad6-96d4-c86b7837a00f#rs4][c4138ebe-aac8-405c-9052-f91756407209#rs3]. Ændringerne følger af lovskift og er ikke praksisændringer.",
+   "titel": "Screening og kategorisering af biogasanlæg",
+   "gaeldende_praksis": "Biogasanlæg omfattet af bilaget til VVM-reglerne skal screenes, og manglende screening har ført til ophævelse [38d14b21-0765-4200-933e-ba766744a10f#rs3]. En screening er en foreløbig vurdering, hvor et vist spillerum accepteres, og den kan træffes ret hurtigt på grundlag af foreliggende oplysninger. Behov for mere indgående undersøgelser taler for en VVM-vurdering. Nævnet tilsidesætter ikke kommunens faglige vurdering, når den har vurderet den kumulative påvirkning fra lugt, støj og trafik med et tilknyttet husdyrbrug [4056ff5b-d175-4ad6-96d4-c86b7837a00f#rs4]. En kapacitetsforøgelse kan screenes som udvidelse af et eksisterende anlæg, når en tidligere screening har vurderet en større udvidelse sådan [c4138ebe-aac8-405c-9052-f91756407209#rs3]. Om anlægget betegnes gårdbiogasanlæg eller fællesanlæg, har ikke i sig selv betydning efter hverken miljøvurderingsreglerne eller miljøbeskyttelsesloven. Anlægget vurderes konkret ud fra biomasseindtag og forventede miljøpåvirkninger, herunder trafik [cd1cf5a9-89d0-4d83-8af7-a504fa131331#rs3][c27311aa-91d1-4009-b944-3c3684bcca48#rs6].",
+   "udvikling": "Retsgrundlaget er skiftet fra den dagældende samlebekendtgørelse (2009, [38d14b21-0765-4200-933e-ba766744a10f#rs3]) til bek. nr. 957/2016 (2018, [4056ff5b-d175-4ad6-96d4-c86b7837a00f#rs4][c4138ebe-aac8-405c-9052-f91756407209#rs3]) og miljøvurderingsloven (2022, [cd1cf5a9-89d0-4d83-8af7-a504fa131331#rs3]). Skiftene er lovskift; udsagnene viser ingen ændring i nævnets tilgang.",
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "De centrale afgørelser er fra før miljøvurderingsloven, og den eneste nyere afgørelse (2022) angår kun anlæggets betegnelse.",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
    "ledende": [
-    "4056ff5b-d175-4ad6-96d4-c86b7837a00f#rs4"
+    "4056ff5b-d175-4ad6-96d4-c86b7837a00f#rs4",
+    "cd1cf5a9-89d0-4d83-8af7-a504fa131331#rs3",
+    "c27311aa-91d1-4009-b944-3c3684bcca48#rs6"
    ],
    "stoettende": [
     "38d14b21-0765-4200-933e-ba766744a10f#rs3",
     "c4138ebe-aac8-405c-9052-f91756407209#rs3"
    ],
    "afvigende": [],
-   "id": "pl-d003d85396de56d01876-13",
+   "id": "pl-d003d85396de56d01876-12",
    "periode_fra": "2009-03-09",
-   "periode_til": "2018-08-23",
-   "senest_bekraeftet": "2018-08-23",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Betegnelsen gårdbiogasanlæg eller fællesbiogasanlæg er uden selvstændig betydning",
-   "gaeldende_praksis": "Om et biogasanlæg betegnes som gårdanlæg eller fællesanlæg, har ikke i sig selv betydning efter miljøvurderingsreglerne eller miljøbeskyttelsesloven. Efter miljøvurderingsloven vurderes det konkrete anlæg efter bilag 6 på grundlag af dets forventede miljøpåvirkninger, herunder trafik [cd1cf5a9-89d0-4d83-8af7-a504fa131331#rs3]. Efter godkendelsesbekendtgørelsen vurderes det på grundlag af biomasseindtaget og de forventede påvirkninger [c27311aa-91d1-4009-b944-3c3684bcca48#rs6].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "c27311aa-91d1-4009-b944-3c3684bcca48#rs6",
-    "cd1cf5a9-89d0-4d83-8af7-a504fa131331#rs3"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-d003d85396de56d01876-14",
-   "periode_fra": "2022-05-02",
    "periode_til": "2024-12-19",
    "senest_bekraeftet": "2024-12-19",
    "lovskift_efter": []
   },
   {
-   "titel": "Emissionsgrænseværdier for halmfyr under 1 MW",
-   "gaeldende_praksis": "Luftvejledningen fastsætter kun emissionsgrænser for halmfyr på 1 MW og derover. Nævnet har derfor fundet, at der savnes retningslinjer for mindre anlæg, og at der indtil sådanne foreligger ikke kan fastsættes relevante emissionsgrænseværdier for halmfyr under 1 MW [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs6][e86c6ebb-7fce-4ff9-8e83-671357227e24#rs6].",
+   "titel": "Naboers klageberettigelse og konsekvensområdet for lugt",
+   "gaeldende_praksis": "Naboer, der bor uden for konsekvensområdet for lugt beregnet efter FMK-metoden, er efter nævnets egen angivelse af fast praksis ikke klageberettigede. En fælles klage realitetsbehandles dog, når hovedparten af klagerne bor inden for konsekvensområdet [75de1578-fe7f-4bd9-99f9-79768cdeb7c1#rs1]. Praksis er kun belyst ved én afgørelse i materialet.",
    "udvikling": null,
-   "styrke": "begyndende",
+   "styrke": "enkeltstaaende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på to afgørelser fra 2009 og er udtrykkeligt betinget af, at der indtil videre ikke findes retningslinjer.",
+   "aktualitet_begrundelse": "Bygger på én afgørelse fra 2010.",
    "ledende": [
-    "60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs6"
+    "75de1578-fe7f-4bd9-99f9-79768cdeb7c1#rs1"
    ],
-   "stoettende": [
-    "e86c6ebb-7fce-4ff9-8e83-671357227e24#rs6"
-   ],
+   "stoettende": [],
    "afvigende": [],
-   "id": "pl-d003d85396de56d01876-15",
-   "periode_fra": "2009-07-02",
-   "periode_til": "2009-09-07",
-   "senest_bekraeftet": "2009-09-07",
+   "id": "pl-d003d85396de56d01876-13",
+   "periode_fra": "2010-03-30",
+   "periode_til": "2010-03-30",
+   "senest_bekraeftet": "2010-03-30",
    "lovskift_efter": []
   }
  ]

@@ -6,7 +6,7 @@
   "key": "miljoevurdering",
   "klynge": 11
  },
- "antal_udsagn": 74,
+ "antal_udsagn": 76,
  "input_ids": [
   "6391cf29-4a23-49cc-86fe-19a69b2629a7#rs13",
   "e8eedf5a-969c-4477-86e4-a9883c93a012#rs3",
@@ -43,6 +43,8 @@
   "aa36db16-5334-4c79-83b7-05b3cc927569#rs1",
   "669ed432-aea6-4e1c-acf7-5faacb49efae#rs3",
   "44b568ae-687d-488b-8fbe-a14a3685c043#rs3",
+  "f1bc26ad-2be5-4e3e-b573-702e6c522698#rs1",
+  "17625840-4d62-4ca4-b722-e9645775a6a6#rs1",
   "24f4c763-a809-4608-8f99-f882b04f72d2#rs1",
   "9c2c818e-5b46-4258-aeb3-3523e569fa30#rs1",
   "936da993-220a-4c43-9d19-b6b4cb95bfa7#rs4",
@@ -83,69 +85,73 @@
   "7a36aca3-8d23-49f6-b857-81c56cb76ba2#rs1",
   "b4ccc923-35a5-4d5e-ba4b-995318d9ba87#rs3"
  ],
- "input_hash": "ee3f11e255da8ac8",
+ "input_hash": "456dbbff5d5ac4ab",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_01839Zz1sK7yFxP3Y5GPqsRF",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 31256,
-  "output_tokens": 10589,
+  "input_tokens": 32541,
+  "output_tokens": 10307,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-08T06:57:01",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Klageadgang over miljøvurdering af planer følger sektorlovens klageregler – planlovsplaner og kompetencefordeling til Planklagenævnet\",\"gaeldende_praksis\":\"Afgørelser om miljøvurdering af planer påklages efter klagereglerne i den lovgivning, som planen er udarbejdet efter [U9][U48][U73]. Det gælder både afgørelser om, hvorvidt en plan skal miljøvurderes, og klager over selve miljøvurderingen [U36][U48]. For lokalplaner og kommuneplantillæg efter planloven er Planklagenævnet klagemyndighed, og Miljø- og Fødevareklagenævnet har ingen kompetence. Klager over screeningsafgørelser efter miljøvurderingslovens § 10, over manglende miljøvurdering og miljørapport og over miljøvurderingen af sådanne planer afvises derfor [U33][U36][U48][U73]. Nævnet har kun kompetence, hvis kommunen direkte eller indirekte har truffet afgørelse efter § 21 om et konkret projekt [U36]. Afgørende er altså, hvilken lov planen er udarbejdet efter, og om der foreligger en projektafgørelse.\",\"udvikling\":\"Frem til 2016 prøvede nævnet selv, efter planlovens § 58, stk. 1, nr. 4, om der burde være udarbejdet en miljøvurdering af en planlovsplan, da det er et retligt spørgsmål [U9]. Fra 2017 har nævnet afvist sådanne klager, fordi prøvelsen hører under Planklagenævnet [U33]. Det er bekræftet efter miljøvurderingsloven af 2017 med henvisning til § 48, stk. 1 og 2 [U36][U48][U73]. Grundprincippet om, at klageadgangen følger sektorloven, er uændret. Det er placeringen af kompetencen, der har ændret sig, og paragrafskiftet fra § 16 til § 48 er ikke en praksisændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U73\",\"U48\",\"U36\",\"U33\"],\"stoettende\":[\"U9\"],\"afvigende\":[]},{\"titel\":\"Prøvelsens omfang ved klage over miljøvurdering af planlovsplaner – kun retlige spørgsmål (praksis før 2017)\",\"gaeldende_praksis\":\"Ved klager over miljøvurdering og screening af lokalplaner, kommuneplaner og kommuneplantillæg prøvede nævnet efter planlovens § 58, stk. 1, nr. 4, alene retlige spørgsmål [U16][U23][U28]. Til de retlige spørgsmål hørte: om miljøvurderingslovens procedurer var fulgt, om der skulle have været udarbejdet en miljøvurdering, om screeningen opfyldte lovens krav, og om vurderingen af manglende væsentlig miljøpåvirkning kunne opretholdes [U12][U14][U19][U28]. Det var også et retligt spørgsmål, om miljørapport og sammenfattende redegørelse opfyldte lovens krav [U4][U10][U21][U24][U25][U29][U32]. Nævnet begrundede afgrænsningen med, at miljøvurderingsloven alene stiller krav til procedure og beslutningsgrundlag og ikke til, hvad myndigheden kan beslutte af politiske, økonomiske eller andre grunde [U4][U16][U25][U32]. Nævnet prøvede derfor ikke planens hensigtsmæssighed, herunder i forhold til klagers interesser, fx afstandskrav for vindmøller, bebyggelsesprocent, placering, indblik, skygge og påvirkning af dyreliv [U4][U12][U16][U24][U25][U29]. Nævnet kunne heller ikke påbyde et andet planindhold [U17][U21][U29]. Nævnet behandlede heller ikke klagepunkter uden for kompetencen, fx om kommunens tilsyn, naturbeskyttelseslovens §§ 3 og 17, fredskov, vejbetjening, verserende håndhævelsessager eller planforslags forhold til overordnet planlægning [U3][U5][U8]. En klage, der ikke rejste retlige spørgsmål om planens miljøpåvirkninger eller tilblivelsesprocedure, blev afvist. Det gjaldt fx klager, der alene angik klagers egne brugsbegrænsninger, skelafstand eller et lejemål [U19][U23][U28].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2011-2016, og siden 2017 henviser nævnet klager over planlovsplaner til Planklagenævnet, så linjen beskriver alene nævnets tidligere praksis.\",\"ledende\":[\"U16\",\"U23\",\"U28\",\"U19\",\"U25\"],\"stoettende\":[\"U3\",\"U4\",\"U5\",\"U8\",\"U10\",\"U12\",\"U14\",\"U17\",\"U21\",\"U24\",\"U29\",\"U32\"],\"afvigende\":[]},{\"titel\":\"Klage over miljøvurdering af planer uden klageadgang i sektorloven (§ 16, stk. 2 / § 48, stk. 4) – kun retlige spørgsmål\",\"gaeldende_praksis\":\"Giver den lov, planen er udarbejdet efter, ikke klageadgang, kan myndighedens afgørelser i forbindelse med miljøvurderingen påklages til nævnet, men kun for så vidt angår retlige spørgsmål [U18][U45][U50][U67]. Det gælder også planer, der slet ikke er udarbejdet i henhold til lov [U50][U62][U63]. Retlige spørgsmål omfatter afgørelsens lovlighed, lovfortolkning og forvaltningsretlige grundsætninger [U34][U50]. Det omfatter også, om høringspligten er overholdt, om miljørapporten opfylder § 12 og bilag 4 eller er misvisende, og om klagevejledningen er tilstrækkelig [U11][U44][U45][U51]. Endelig er det et retligt spørgsmål, om der foreligger en plan eller et program, og om planen er omfattet af loven [U18][U41][U60][U63]. Nævnet prøver ikke planens indhold eller tilblivelse, dens hensigtsmæssighed eller rimelighed, myndighedens skønsmæssige afvejning, myndighedens hjemmel til at udarbejde planen, planens materielle overensstemmelse med planloven eller forhold efter andre love [U44][U45][U52][U56][U60][U61][U62][U67]. Det gælder fx for landsplandirektiver [U44][U45][U52][U67], støjhandlingsplaner [U41], forskrifter efter miljøaktivitetsbekendtgørelsen [U61], klimaplaner, helheds- og udviklingsplaner [U50][U62][U63], regionale udviklingsstrategier [U60] og bekendtgørelser [U18][U51].\",\"udvikling\":\"I 2006 afviste nævnet en klage over manglende miljøvurdering af en spildevandsplan, fordi spildevandsplaner ikke kunne påklages [U1]. Fra 2013 har nævnet prøvet retlige spørgsmål efter § 16, stk. 2, hvor sektorloven ikke giver klageadgang [U11][U18], i 2018 også for et spildevandsplantillæg [U34]. Udsagnene oplyser ikke, om ændringen skyldes lovændringen i 2009. Efter miljøvurderingsloven af 2017 videreføres praksis uændret under § 48, stk. 4 [U41][U44][U67]. Det nye paragrafnummer er ikke en praksisændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U18\",\"U45\",\"U50\",\"U63\",\"U67\"],\"stoettende\":[\"U11\",\"U34\",\"U41\",\"U44\",\"U51\",\"U52\",\"U56\",\"U60\",\"U61\",\"U62\"],\"afvigende\":[\"U1\"]},{\"titel\":\"Klageadgang over screeningsafgørelser for fredningsforslag\",\"gaeldende_praksis\":\"En screeningsafgørelse efter miljøvurderingslovens § 10 om et fredningsforslag udarbejdet efter naturbeskyttelseslovens kapitel 6 påklages efter naturbeskyttelseslovens klageregler, jf. miljøvurderingslovens § 48, stk. 1. Det betyder klage til Miljø- og Fødevareklagenævnet efter naturbeskyttelseslovens § 43 [U53][U68][U72]. Afgørende er, at forslaget er offentliggjort med henblik på fredningsnævnets afgørelse efter naturbeskyttelseslovens § 40, stk. 1.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U53\",\"U72\"],\"stoettende\":[\"U68\"],\"afvigende\":[]},{\"titel\":\"Nævnets kompetence ved klage over screeningsafgørelser for projekter – klagepunkter efter anden lovgivning\",\"gaeldende_praksis\":\"Ved klage over en screeningsafgørelse efter miljøvurderingsloven (§ 49, stk. 1) prøver nævnet alene retlige spørgsmål efter miljøvurderingsloven [U38]. Klagepunkter efter anden lovgivning eller om andre myndigheders forhold behandles ikke. Det gælder plangrundlag, miljøklassificering, lokalplan og lokalplandispensation samt landzonetilladelse, som hører under Planklagenævnet [U38][U40][U43][U46][U57][U58][U65][U70]. Det gælder også byggetilladelser, som hører under Byggeklageenheden [U46][U58][U59], og vejadgang efter vejrettighedsloven [U58]. Hegnslovstvister hører under hegnsynet [U65]. Nævnet behandler heller ikke fredningsmæssige begrænsninger, forholdet til spildevandsplan eller varmeplan, eller om et areal er omfattet af naturbeskyttelseslovens § 3 [U49][U64][U70]. Værdiforringelse af ejendom behandles ikke [U40]. Kommunens tilsyn med eksisterende drift og et mangelfuldt beslutningsgrundlag for kommunalbestyrelsen er kommunale tilsynsspørgsmål for Ankestyrelsen [U66][U69][U74]. Projektets faktiske gennemførelse påses af kommunen efter § 46 [U59]. Klagepunkter oversendes til den kompetente instans, medmindre de allerede er afgjort dér, eller der endnu ikke er truffet en afgørelse, fx når der endnu ikke er meddelt dispensation [U57][U58][U70].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U46\",\"U58\",\"U65\",\"U70\",\"U66\"],\"stoettende\":[\"U38\",\"U40\",\"U43\",\"U49\",\"U57\",\"U59\",\"U64\",\"U69\",\"U74\"],\"afvigende\":[]},{\"titel\":\"Afgørelsesbegrebet – hvad kan påklages efter miljøvurderingslovens § 49, stk. 1\",\"gaeldende_praksis\":\"Nævnet kan kun behandle klager over screeningsafgørelser efter § 21, tilladelser efter § 25 og tilsynsafgørelser efter § 46. Det er en forudsætning, at der er truffet en afgørelse efter en lov, som nævnet er klageinstans for [U37][U47]. Følgende er ikke afgørelser, og klager herover afvises: en afgrænsningshøring om indholdet af en miljøkonsekvensrapport [U37] og et udkast til screeningsafgørelse i høring, hvor den senere endelige afgørelse kan påklages [U47]. Det samme gælder interne orienteringer og uforbindende udtalelser, herunder som udgangspunkt en udtalelse til en anden myndighed i en klagesag [U54]. Afgørende er, om myndigheden ensidigt og bindende på offentligretligt grundlag har fastsat, hvad der er gældende ret over for en ekstern modtager [U54]. Kommunens svar til en borger om, hvorvidt en tilladelse må udnyttes, kan derfor være en tilsynsafgørelse [U55]. Det samme gælder en udtalelse om, at et vilkår i en VVM-tilladelse er overholdt; prøvelsen er da begrænset til det, kommunen har taget stilling til [U42]. Har kommunen ikke truffet udtrykkelig afgørelse, anses en indirekte afgørelse om, at der ikke er tale om et projekt, for truffet senest ved meddelelse af byggetilladelse. Klagefristen er da 4 uger efter nævnets forretningsorden [U71].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U37\",\"U47\",\"U54\"],\"stoettende\":[\"U55\",\"U42\",\"U71\"],\"afvigende\":[]},{\"titel\":\"Klagefrist og annoncering ved screeningsafgørelser for planlovsplaner\",\"gaeldende_praksis\":\"Klagefristen for screeningsafgørelser om lokalplaner fulgte planlovens 4-ugersfrist regnet fra den offentlige bekendtgørelse af screeningsafgørelsen. En indsigelse om manglende miljøvurdering, der først blev rejst i en klage over den endeligt vedtagne plan, blev afvist [U2][U20]. Var annonceringen tilstrækkelig, blev fristen ikke suspenderet, heller ikke selv om klager havde været i dialog med kommunen [U2]. Opfyldte annonceringen ikke kravene i miljøvurderingslovens § 4, stk. 4, realitetsbehandlede nævnet derimod klagen, selv om den var indgivet længe efter afgørelsen [U13]. Det samme gjaldt, hvis kommunen senere offentliggjorde en klagevejledning, som klagen overholdt [U15][U22]. Udfaldet afhang således af annonceringens kvalitet og af kommunens klagevejledning.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2011-2015 under de dagældende regler, og siden 2017 hører klager over planlovsplaner under Planklagenævnet.\",\"ledende\":[\"U20\",\"U13\",\"U2\"],\"stoettende\":[\"U15\",\"U22\"],\"afvigende\":[]},{\"titel\":\"Klager over planforslag – forslagsstadiet og bortfald\",\"gaeldende_praksis\":\"Klager over en miljøvurdering af en plan blev efter nævnets praksis først behandlet, når planen var endeligt vedtaget [U26]. Nævnet begrundede det med: at klagereglerne ikke forudsætter behandling på forslagsstadiet; at offentligheden skal kunne medvirke i høringsperioden; og at planen kan ændres, kræve ny miljøvurdering eller blive opgivet [U26]. Besluttede kommunen ikke at vedtage forslaget, ikke længere at fremme det, eller kunne det ikke længere forventes vedtaget, anså nævnet klagen over screeningsafgørelsen for uaktuel og bortfaldet [U27][U30][U31]. En ny vedtagelse og en ny screening kan påklages efter de almindelige regler [U31].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2016 under de dagældende regler, og siden 2017 hører klager over planlovsplaner under Planklagenævnet.\",\"ledende\":[\"U26\",\"U31\"],\"stoettende\":[\"U27\",\"U30\"],\"afvigende\":[]},{\"titel\":\"Klageberettigelse ved klage over miljøvurdering af lokalplaner – afstand og individuel interesse\",\"gaeldende_praksis\":\"Klageberettigelse fulgte planlovens krav om retlig interesse. Det krævede en individuel og væsentlig interesse i sagens udfald, som normalt findes hos personer med tilknytning til lokalområdet [U6][U7]. En ideel interesse i natur, miljø og sundhed er ikke tilstrækkelig [U7]. Nævnet lagde vægt på afstanden til planområdet, planens beskaffenhed, områdets karakter, og om klager var berørt anderledes end en meget vid kreds af borgere. Borgere i ca. 1,75 km og ca. 4,3 km afstand fra planområderne for henholdsvis et biogasanlæg og et stenknuseri blev ikke anset for klageberettigede [U6][U7]. Praksis er sparsom og afhænger af konkrete forhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2012, og siden 2017 hører klager over planlovsplaner under Planklagenævnet.\",\"ledende\":[\"U6\",\"U7\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Krav til screeningens dokumentation og begrundelse\",\"gaeldende_praksis\":\"For planer skal vurderingen af kriterierne i bilag 2 være foretaget og fremgå af screeningen inden planens vedtagelse. Den behøver ikke foreligge i ét samlet dokument, men kan ikke foretages efterfølgende under klagesagen; manglende dokumentation førte til ophævelse [U35]. For en projektscreening var begrundelseskravet opfyldt, hvor afgørelsen med udgangspunkt i bilag 6 angav, at projektet efter art, størrelse og udformning ikke antages at påvirke miljøet væsentligt. Det var en forudsætning, at ansøgningsskemaet med kommunens bemærkninger blev offentliggjort sammen med afgørelsen og klagevejledning [U39]. Praksis er sparsom, og hver afgørelse står alene.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"U35 (2018) bygger på den dagældende lov om miljøvurdering af planer og programmer, og U39 (2020) er truffet før lovændringen 1. januar 2021 af bl.a. §§ 17-28.\",\"ledende\":[\"U35\",\"U39\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:33",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Klagevej for miljøvurdering af planer – sektorlovens klageregler og fordeling mellem klagenævnene\",\"gaeldende_praksis\":\"Afgørelser om miljøvurdering af planer påklages efter klagereglerne i den lov, planen er udarbejdet efter [U5][U9][U37][U50][U75]. For planer efter planloven (lokalplaner, kommuneplaner og -tillæg) var Natur- og Miljøklagenævnet før 2017 klageinstans og prøvede retlige spørgsmål, herunder om der burde være udarbejdet en miljøvurdering [U9]. Siden 2017 hører klager over miljøvurdering og screeningsafgørelser for planlovsplaner under Planklagenævnet. Miljø- og Fødevareklagenævnet afviser derfor sådanne klager [U33][U37][U38][U50][U75]. Det gælder også, når klageren påstår, at der er sket en ændring af lokalplanen. Nævnet er kun kompetent, hvis kommunen direkte eller indirekte har truffet afgørelse efter miljøvurderingslovens § 21 om et konkret projekt [U37][U38]. Er planen udarbejdet efter en lov, hvor Miljø- og Fødevareklagenævnet er klageinstans, behandler nævnet klagen. Fx påklages screeningsafgørelser efter § 10 om fredningsforslag efter naturbeskyttelseslovens kapitel 6 efter naturbeskyttelseslovens § 43 til nævnet [U55][U70][U74]. Udfaldet afhænger således af, hvilken lov planen er udarbejdet efter, og om der foreligger en projektafgørelse efter § 21.\",\"udvikling\":\"Før 2017 behandlede nævnet klager over miljøvurdering af planlovsplaner efter planlovens § 58, stk. 1, nr. 4, og den dagældende § 16, stk. 1 [U5][U9]. Fra 2017 hører prøvelsen under Planklagenævnet, efter planlovens § 58, stk. 1, nr. 3 [U33]. Det er bekræftet i 2019 [U37][U38], 2022 [U50] og 2026 [U75]. Grundprincippet om, at sektorlovens klageregler følges, er videreført i miljøvurderingslovens § 48, stk. 1. Det nye paragrafnummer er ikke en praksisændring, men ændringen af klageinstans for planlovsplaner er en reel kompetenceændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U75\",\"U50\",\"U37\",\"U33\",\"U70\"],\"stoettende\":[\"U5\",\"U9\",\"U38\",\"U55\",\"U74\"],\"afvigende\":[]},{\"titel\":\"Prøvelsens omfang ved planlovsplaner – kun retlige spørgsmål, ikke planens hensigtsmæssighed\",\"gaeldende_praksis\":\"Ved klager over miljøvurdering af planer efter planloven kunne nævnet alene prøve retlige spørgsmål [U3][U4][U10][U12][U14][U16]. Hertil hørte, om lovens procedurer var fulgt, om der skulle være udarbejdet miljøvurdering, og om miljørapporten opfyldte lovens krav [U10][U12][U21][U24][U29]. Ved screeninger hørte desuden med, om vurderingen af, at planen ikke har væsentlig indvirkning på miljøet, kunne opretholdes [U19][U28]. Miljøvurderingsloven stiller kun krav til procedurer og beslutningsgrundlag, ikke til planens indhold [U4][U12][U14][U16][U25][U32]. Nævnet tog derfor ikke stilling til hensigtsmæssighed og kunne ikke påbyde et andet planindhold [U17][U21][U29]. Det gjaldt fx: afstandskrav til vindmøller [U4]; bebyggelsesprocent og byggehøjde [U12]; indbliks-, skygge- og visuelle gener for naboer [U25]; anden placering af byggeri [U29]; og påvirkning af dyreliv ved skovfældning [U24]. Klagepunkter om andre regelsæt faldt også uden for prøvelsen, fx tilsyn, naturbeskyttelseslovens §§ 3 og 17, fredskov og vejbetjening [U3] samt kommunale håndhævelsessager [U8]. Rejste klagen slet ingen retlige spørgsmål om miljøpåvirkningerne eller procedurerne, blev den afvist fra realitetsbehandling [U16][U19][U23][U28]. Det gjaldt fx en klage, der alene angik klagers egne brugsbegrænsninger og afstand til skel [U19], eller et lejemål [U28]. Afgørende var altså klagepunkternes karakter.\",\"udvikling\":\"Praksis var konsistent 2011-2016. Fra 2017 har Planklagenævnet overtaget klager over planlovsplaner [U33], og Miljø- og Fødevareklagenævnet har ikke siden selv anvendt linjen på planlovsplaner. Det samme princip om kun retlige spørgsmål anvendes dog fortsat ved klager efter § 48, stk. 4 (se særskilt linje).\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2011-2016, og siden 2017 behandles klager over planlovsplaner af Planklagenævnet, så linjen er ikke bekræftet af Miljø- og Fødevareklagenævnet efter 2017.\",\"ledende\":[\"U16\",\"U23\",\"U19\",\"U28\",\"U12\"],\"stoettende\":[\"U3\",\"U4\",\"U8\",\"U10\",\"U14\",\"U17\",\"U21\",\"U24\",\"U25\",\"U29\",\"U32\"],\"afvigende\":[]},{\"titel\":\"Klage over miljøvurdering af planer udarbejdet efter love uden klageadgang (§ 16, stk. 2 / § 48, stk. 4) – kun retlige spørgsmål\",\"gaeldende_praksis\":\"Giver den lov, planen er udarbejdet efter, ikke klageadgang, eller er planen ikke udarbejdet i henhold til lov, kan myndighedens afgørelser i forbindelse med miljøvurderingen påklages til nævnet. Det gælder også afgørelsen om, at planen ikke er omfattet af loven. Klageadgangen fulgte tidligere af § 16, stk. 2 [U11][U18][U34] og følger nu af § 48, stk. 4 [U43][U46][U47][U52][U62][U65]. Prøvelsen omfatter kun retlige spørgsmål, dvs. lovlighed, lovfortolkning og forvaltningsretlige grundsætninger [U34][U52]. Det omfatter bl.a.: overholdelse af høringspligt [U11]; om miljørapporten opfylder § 12 og bilag 4 eller er misvisende [U11][U46][U47][U53]; tilstrækkelig klagevejledning [U46][U47]; og om der overhovedet foreligger en plan eller et program i lovens forstand [U18][U65]. Planens indhold og tilblivelse, myndighedens hjemmel, hensigtsmæssighed, rimelighed og skønsmæssige afvejninger prøves ikke [U52][U53][U54][U62][U64][U69]. Det samme gælder planens materielle overensstemmelse med planloven [U46][U47] og klagepunkter efter andre love, fx skovloven [U58]. Linjen er anvendt på: nitrathandlingsplan [U11]; bekendtgørelser [U18][U53]; spildevandsplantillæg [U34]; støjhandlingsplan [U43]; landsplandirektiver [U46][U47][U54][U69]; klimaplan [U52]; regional udviklingsstrategi [U62]; forskrift efter miljøaktivitetsbekendtgørelsen [U63]; og helheds- og udviklingsplaner [U64][U65]. Faglige spørgsmål tager nævnet ikke stilling til [U11].\",\"udvikling\":\"I 2006 afviste nævnet en klage over manglende miljøvurdering af en spildevandsplan, fordi der ikke var klageadgang efter miljøbeskyttelsesloven [U1]. Fra 2013 har nævnet anvendt den særlige klageadgang over retlige spørgsmål for planer uden klageadgang [U11][U18]. Det gælder også et tillæg til en spildevandsplan i 2018 [U34]. Udsagnene angiver ikke, om forskellen skyldes lovændringen i 2009. Efter miljøvurderingsloven af 2017 er reglen videreført i § 48, stk. 4 [U43] og bekræftet løbende frem til 2025 [U69]; nummerskiftet er ikke en praksisændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U47\",\"U69\",\"U65\",\"U18\",\"U52\"],\"stoettende\":[\"U11\",\"U34\",\"U43\",\"U46\",\"U53\",\"U54\",\"U58\",\"U62\",\"U63\",\"U64\"],\"afvigende\":[\"U1\"]},{\"titel\":\"Klagefrist og annoncering ved screeningsafgørelser for planer\",\"gaeldende_praksis\":\"For lokalplaner gjaldt planlovens 4-ugers klagefrist, regnet fra den offentlige bekendtgørelse af screeningsafgørelsen. En indsigelse om manglende miljøvurdering, der først blev rejst i en klage over den endeligt vedtagne lokalplan efter fristens udløb, blev afvist [U20]. Var kommunens annoncering tilstrækkelig, blev fristen ikke suspenderet, og klagers uenighed eller henvendelser til kommunen ændrede ikke herpå [U2]. Opfyldte annonceringen derimod ikke kravene i den dagældende § 4, stk. 4, blev klagen realitetsbehandlet, selv om den var indgivet længe efter afgørelsen [U13]. Havde kommunen senere offentliggjort en klagevejledning om adgang til at klage over miljøvurderingen, blev klager indgivet inden for den frist anset for rettidige, også selv om screeningsafgørelsen tidligere var offentliggjort [U15][U22]. Udfaldet afhænger af, om annonceringen og klagevejledningen var korrekte.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2011-2015 og angår planlovsplaner, som siden 2017 hører under Planklagenævnet.\",\"ledende\":[\"U20\",\"U13\",\"U2\"],\"stoettende\":[\"U15\",\"U22\"],\"afvigende\":[]},{\"titel\":\"Klager over planforslag – forslagsstadiet og bortfald, når forslaget opgives\",\"gaeldende_praksis\":\"En klage over miljøvurderingen af et planforslag behandles efter nævnets praksis først, når planen er endeligt vedtaget [U26]. Det begrundes med: at klagereglerne ikke giver grundlag for behandling på forslagsstadiet; hensynet til offentlighedens medvirken i høringsperioden; og at planen kan ændres, kræve ny miljøvurdering eller opgives [U26]. Opgiver kommunen forslaget, anser nævnet klagen over screeningsafgørelsen for uaktuel og bortfaldet og realitetsbehandler den ikke. Det gælder, når kommunalbestyrelsen beslutter ikke at vedtage forslaget [U27], når kommunen oplyser, at forslaget ikke længere ønskes fremmet [U30], og når forslaget ikke længere kan forventes vedtaget [U31]. En ny vedtagelse og en ny screening kan påklages efter de almindelige regler [U31]. Efter 2017-loven har nævnet tilsvarende afvist en klage, da myndigheden ikke fastholdt afgørelsen, og forslaget til fællesregulativ var bortfaldet. Der forelå da ikke længere en afgørelse, der kunne påklages [U36].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Praksis er bekræftet efter miljøvurderingsloven i 2019 [U36], men de øvrige afgørelser angår planlovsplaner fra 2016, som nu hører under Planklagenævnet.\",\"ledende\":[\"U26\",\"U31\",\"U36\"],\"stoettende\":[\"U27\",\"U30\"],\"afvigende\":[]},{\"titel\":\"Afgørelsesbegrebet efter miljøvurderingslovens § 49, stk. 1 – hvad kan påklages\",\"gaeldende_praksis\":\"Nævnet kan efter § 49, stk. 1, kun behandle klager over screeningsafgørelser efter § 21, tilladelser efter § 25 og tilsynsafgørelser efter § 46. Det forudsætter, at der er truffet en afgørelse efter en lov, som nævnet er klageinstans for [U39][U49]. Følgende er ikke afgørelser, og klager herover afvises: en afgrænsningshøring om indholdet af en miljøkonsekvensrapport [U39]; et udkast til screeningsafgørelse sendt i høring [U49]; og interne orienteringer til et politisk udvalg eller udtalelser til nævnet i en verserende sag [U56]. Afgørende er, om myndigheden ensidigt og bindende har fastsat gældende ret på et offentligretligt grundlag over for en ekstern modtager [U56]. En kommunes svar til en borger om, hvorvidt en tilladelse må udnyttes, kan derfor være en tilsynsafgørelse [U57]. Det samme gælder en udtalelse om, at et vilkår i en VVM-tilladelse er overholdt; prøvelsen er da begrænset til de forhold, kommunen har taget stilling til [U44]. Har kommunen ikke truffet en udtrykkelig afgørelse, anses en indirekte afgørelse om, at der ikke er et projekt, for truffet senest ved byggetilladelsen. Klagefristen er i så fald 4 uger efter forretningsordenen [U73].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U56\",\"U39\",\"U49\",\"U73\"],\"stoettende\":[\"U44\",\"U57\"],\"afvigende\":[]},{\"titel\":\"Kompetenceafgrænsning ved klage over screeningsafgørelser for projekter – klagepunkter efter anden lovgivning\",\"gaeldende_praksis\":\"I en klage over en screeningsafgørelse prøver nævnet kun spørgsmål efter miljøvurderingsloven [U40][U66]. Det omfatter ikke klagepunkter efter anden lovgivning. Hører de under en anden klageinstans, oversendes de, medmindre de allerede er afgjort, eller der endnu ikke er truffet afgørelse [U59][U60][U72]. Følgende hører under Planklagenævnet: plangrundlag, miljøklassificering, lokalplaner, lokalplandispensationer og landzonetilladelser [U40][U42][U45][U48][U59][U60][U67][U72]. Byggetilladelser hører under Byggeklageenheden [U48][U60][U61], og hegnstvister under hegnsynet [U67]. Kommunens tilsyn med eksisterende drift og beslutningsgrundlaget for kommunalbestyrelsen hører under Ankestyrelsen [U68][U71][U76]. Nævnet behandler heller ikke: værdiforringelse [U42]; vejadgang efter vejrettighedsloven [U60]; fredningsmæssige begrænsninger og forholdet til spildevandsplanen [U51]; forholdet til varmeplanen [U66]; om et areal er § 3-beskyttet [U72]; og projektets gennemførelse, som kommunen påser som tilsynsmyndighed efter § 46 [U61].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U72\",\"U67\",\"U60\",\"U59\",\"U71\"],\"stoettende\":[\"U40\",\"U42\",\"U45\",\"U48\",\"U51\",\"U61\",\"U66\",\"U68\",\"U76\"],\"afvigende\":[]},{\"titel\":\"Krav til screeningens dokumentation og begrundelse\",\"gaeldende_praksis\":\"For planer skal vurderingen af bilag 2-kriterierne være foretaget og fremgå af screeningen inden planens vedtagelse. Screeningen behøver ikke foreligge i ét samlet dokument, og dens omfang afhænger af planens indhold. Kommunen kan ikke foretage vurderingen efterfølgende under klagesagen [U35]. For projekter efter § 21 har nævnet fundet begrundelseskravet opfyldt i et konkret tilfælde. Afgørelsen tog udgangspunkt i bilag 6 og angav, at projektet efter art, størrelse og udformning ikke antages at påvirke miljøet væsentligt. Ansøgningsskemaet med kommunens bemærkninger blev offentliggjort sammen med afgørelsen og klagevejledningen [U41]. Praksis er sparsom og afhænger af det konkrete dokumentationsgrundlag.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Planspørgsmålet bygger på en afgørelse fra 2018 efter den dagældende lov om miljøvurdering af planer og programmer, og projektspørgsmålet på en afgørelse fra 2020 fra før lovændringen i 2021.\",\"ledende\":[\"U35\",\"U41\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klageberettigelse ved klage over miljøvurdering af lokalplaner – retlig interesse og afstand\",\"gaeldende_praksis\":\"Klageberettigelse fulgte planlovens krav om retlig interesse og forudsatte en individuel og væsentlig interesse i sagens udfald [U6][U7]. Nævnet lagde vægt på afstanden fra klagers bolig til planområdet, planforslagets beskaffenhed og områdets karakter [U6]. Det lagde også vægt på, om klager var berørt anderledes end en meget vid kreds af borgere. En ideel interesse i natur, miljø og sundhed var ikke tilstrækkelig [U7]. Klagere med bolig ca. 1750 m fra et biogasanlæg [U6] og ca. 4,3 km fra et stenknuseri [U7] blev afvist. Praksis er sparsom og konkret.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2012, og klager over planlovsplaner hører siden 2017 under Planklagenævnet.\",\"ledende\":[\"U7\",\"U6\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Klageadgang over miljøvurdering af planer følger sektorlovens klageregler – planlovsplaner og kompetencefordeling til Planklagenævnet",
-   "gaeldende_praksis": "Afgørelser om miljøvurdering af planer påklages efter klagereglerne i den lovgivning, som planen er udarbejdet efter [1eb66b98-0ba8-4ab2-8ed0-12f28c2b33d2#rs1][07624b39-9c26-460d-83c5-57c6ae8680f2#rs1][7a36aca3-8d23-49f6-b857-81c56cb76ba2#rs1]. Det gælder både afgørelser om, hvorvidt en plan skal miljøvurderes, og klager over selve miljøvurderingen [24f4c763-a809-4608-8f99-f882b04f72d2#rs1][07624b39-9c26-460d-83c5-57c6ae8680f2#rs1]. For lokalplaner og kommuneplantillæg efter planloven er Planklagenævnet klagemyndighed, og Miljø- og Fødevareklagenævnet har ingen kompetence. Klager over screeningsafgørelser efter miljøvurderingslovens § 10, over manglende miljøvurdering og miljørapport og over miljøvurderingen af sådanne planer afvises derfor [aa36db16-5334-4c79-83b7-05b3cc927569#rs1][24f4c763-a809-4608-8f99-f882b04f72d2#rs1][07624b39-9c26-460d-83c5-57c6ae8680f2#rs1][7a36aca3-8d23-49f6-b857-81c56cb76ba2#rs1]. Nævnet har kun kompetence, hvis kommunen direkte eller indirekte har truffet afgørelse efter § 21 om et konkret projekt [24f4c763-a809-4608-8f99-f882b04f72d2#rs1]. Afgørende er altså, hvilken lov planen er udarbejdet efter, og om der foreligger en projektafgørelse.",
-   "udvikling": "Frem til 2016 prøvede nævnet selv, efter planlovens § 58, stk. 1, nr. 4, om der burde være udarbejdet en miljøvurdering af en planlovsplan, da det er et retligt spørgsmål [1eb66b98-0ba8-4ab2-8ed0-12f28c2b33d2#rs1]. Fra 2017 har nævnet afvist sådanne klager, fordi prøvelsen hører under Planklagenævnet [aa36db16-5334-4c79-83b7-05b3cc927569#rs1]. Det er bekræftet efter miljøvurderingsloven af 2017 med henvisning til § 48, stk. 1 og 2 [24f4c763-a809-4608-8f99-f882b04f72d2#rs1][07624b39-9c26-460d-83c5-57c6ae8680f2#rs1][7a36aca3-8d23-49f6-b857-81c56cb76ba2#rs1]. Grundprincippet om, at klageadgangen følger sektorloven, er uændret. Det er placeringen af kompetencen, der har ændret sig, og paragrafskiftet fra § 16 til § 48 er ikke en praksisændring.",
+   "titel": "Klagevej for miljøvurdering af planer – sektorlovens klageregler og fordeling mellem klagenævnene",
+   "gaeldende_praksis": "Afgørelser om miljøvurdering af planer påklages efter klagereglerne i den lov, planen er udarbejdet efter [30d08239-fdc1-4410-b9ac-85a4a975309c#rs1][1eb66b98-0ba8-4ab2-8ed0-12f28c2b33d2#rs1][17625840-4d62-4ca4-b722-e9645775a6a6#rs1][07624b39-9c26-460d-83c5-57c6ae8680f2#rs1][7a36aca3-8d23-49f6-b857-81c56cb76ba2#rs1]. For planer efter planloven (lokalplaner, kommuneplaner og -tillæg) var Natur- og Miljøklagenævnet før 2017 klageinstans og prøvede retlige spørgsmål, herunder om der burde være udarbejdet en miljøvurdering [1eb66b98-0ba8-4ab2-8ed0-12f28c2b33d2#rs1]. Siden 2017 hører klager over miljøvurdering og screeningsafgørelser for planlovsplaner under Planklagenævnet. Miljø- og Fødevareklagenævnet afviser derfor sådanne klager [aa36db16-5334-4c79-83b7-05b3cc927569#rs1][17625840-4d62-4ca4-b722-e9645775a6a6#rs1][24f4c763-a809-4608-8f99-f882b04f72d2#rs1][07624b39-9c26-460d-83c5-57c6ae8680f2#rs1][7a36aca3-8d23-49f6-b857-81c56cb76ba2#rs1]. Det gælder også, når klageren påstår, at der er sket en ændring af lokalplanen. Nævnet er kun kompetent, hvis kommunen direkte eller indirekte har truffet afgørelse efter miljøvurderingslovens § 21 om et konkret projekt [17625840-4d62-4ca4-b722-e9645775a6a6#rs1][24f4c763-a809-4608-8f99-f882b04f72d2#rs1]. Er planen udarbejdet efter en lov, hvor Miljø- og Fødevareklagenævnet er klageinstans, behandler nævnet klagen. Fx påklages screeningsafgørelser efter § 10 om fredningsforslag efter naturbeskyttelseslovens kapitel 6 efter naturbeskyttelseslovens § 43 til nævnet [ee3ce408-c085-42d4-afc2-53f28f9527ab#rs4][bd4e68f9-bd31-4ce2-9880-1add9bc86515#rs1][566095f7-ad8c-4e21-8bc7-aa05139454d6#rs1]. Udfaldet afhænger således af, hvilken lov planen er udarbejdet efter, og om der foreligger en projektafgørelse efter § 21.",
+   "udvikling": "Før 2017 behandlede nævnet klager over miljøvurdering af planlovsplaner efter planlovens § 58, stk. 1, nr. 4, og den dagældende § 16, stk. 1 [30d08239-fdc1-4410-b9ac-85a4a975309c#rs1][1eb66b98-0ba8-4ab2-8ed0-12f28c2b33d2#rs1]. Fra 2017 hører prøvelsen under Planklagenævnet, efter planlovens § 58, stk. 1, nr. 3 [aa36db16-5334-4c79-83b7-05b3cc927569#rs1]. Det er bekræftet i 2019 [17625840-4d62-4ca4-b722-e9645775a6a6#rs1][24f4c763-a809-4608-8f99-f882b04f72d2#rs1], 2022 [07624b39-9c26-460d-83c5-57c6ae8680f2#rs1] og 2026 [7a36aca3-8d23-49f6-b857-81c56cb76ba2#rs1]. Grundprincippet om, at sektorlovens klageregler følges, er videreført i miljøvurderingslovens § 48, stk. 1. Det nye paragrafnummer er ikke en praksisændring, men ændringen af klageinstans for planlovsplaner er en reel kompetenceændring.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "7a36aca3-8d23-49f6-b857-81c56cb76ba2#rs1",
     "07624b39-9c26-460d-83c5-57c6ae8680f2#rs1",
-    "24f4c763-a809-4608-8f99-f882b04f72d2#rs1",
-    "aa36db16-5334-4c79-83b7-05b3cc927569#rs1"
+    "17625840-4d62-4ca4-b722-e9645775a6a6#rs1",
+    "aa36db16-5334-4c79-83b7-05b3cc927569#rs1",
+    "bd4e68f9-bd31-4ce2-9880-1add9bc86515#rs1"
    ],
    "stoettende": [
-    "1eb66b98-0ba8-4ab2-8ed0-12f28c2b33d2#rs1"
+    "30d08239-fdc1-4410-b9ac-85a4a975309c#rs1",
+    "1eb66b98-0ba8-4ab2-8ed0-12f28c2b33d2#rs1",
+    "24f4c763-a809-4608-8f99-f882b04f72d2#rs1",
+    "ee3ce408-c085-42d4-afc2-53f28f9527ab#rs4",
+    "566095f7-ad8c-4e21-8bc7-aa05139454d6#rs1"
    ],
    "afvigende": [],
    "id": "pl-fec620c0851c1bc2ec1a-1",
-   "periode_fra": "2012-08-28",
+   "periode_fra": "2011-07-12",
    "periode_til": "2026-10-15",
    "senest_bekraeftet": "2026-10-15",
    "lovskift_efter": []
   },
   {
-   "titel": "Prøvelsens omfang ved klage over miljøvurdering af planlovsplaner – kun retlige spørgsmål (praksis før 2017)",
-   "gaeldende_praksis": "Ved klager over miljøvurdering og screening af lokalplaner, kommuneplaner og kommuneplantillæg prøvede nævnet efter planlovens § 58, stk. 1, nr. 4, alene retlige spørgsmål [3df8d3f7-320f-4c06-ba23-bde0c5eda831#rs1][aad47cd9-9905-4fdc-87ba-c28734d073d4#rs1][b0391bf0-cce5-4213-9979-84d05315effa#rs1]. Til de retlige spørgsmål hørte: om miljøvurderingslovens procedurer var fulgt, om der skulle have været udarbejdet en miljøvurdering, om screeningen opfyldte lovens krav, og om vurderingen af manglende væsentlig miljøpåvirkning kunne opretholdes [06b1184a-6c34-435e-bd46-18790253b320#rs1][51d61f8a-58df-4ae1-b352-5af5911b7c5b#rs1][0a93e124-d9e8-47a3-b0fb-e83cc0793438#rs1][b0391bf0-cce5-4213-9979-84d05315effa#rs1]. Det var også et retligt spørgsmål, om miljørapport og sammenfattende redegørelse opfyldte lovens krav [77e99210-4332-499f-a9f7-f06ab915010b#rs1][eb9ed210-f353-4b9c-b462-5cb2ebba542b#rs1][e969f109-4fde-45ca-8232-e605946b1b05#rs5][ca1fd4ce-0f3e-4233-9fe5-65caab623ac2#rs3][daf86e34-683f-4438-a875-4cf445c6ec64#rs1][924ea61f-f2d3-4142-b3b9-a84785a4bb65#rs1][63ea883f-ad3c-4ffa-9936-e1b825c544b5#rs1]. Nævnet begrundede afgrænsningen med, at miljøvurderingsloven alene stiller krav til procedure og beslutningsgrundlag og ikke til, hvad myndigheden kan beslutte af politiske, økonomiske eller andre grunde [77e99210-4332-499f-a9f7-f06ab915010b#rs1][3df8d3f7-320f-4c06-ba23-bde0c5eda831#rs1][daf86e34-683f-4438-a875-4cf445c6ec64#rs1][63ea883f-ad3c-4ffa-9936-e1b825c544b5#rs1]. Nævnet prøvede derfor ikke planens hensigtsmæssighed, herunder i forhold til klagers interesser, fx afstandskrav for vindmøller, bebyggelsesprocent, placering, indblik, skygge og påvirkning af dyreliv [77e99210-4332-499f-a9f7-f06ab915010b#rs1][06b1184a-6c34-435e-bd46-18790253b320#rs1][3df8d3f7-320f-4c06-ba23-bde0c5eda831#rs1][ca1fd4ce-0f3e-4233-9fe5-65caab623ac2#rs3][daf86e34-683f-4438-a875-4cf445c6ec64#rs1][924ea61f-f2d3-4142-b3b9-a84785a4bb65#rs1]. Nævnet kunne heller ikke påbyde et andet planindhold [2d9a98fa-c786-4513-af53-d3a3b365fde6#rs1][e969f109-4fde-45ca-8232-e605946b1b05#rs5][924ea61f-f2d3-4142-b3b9-a84785a4bb65#rs1]. Nævnet behandlede heller ikke klagepunkter uden for kompetencen, fx om kommunens tilsyn, naturbeskyttelseslovens §§ 3 og 17, fredskov, vejbetjening, verserende håndhævelsessager eller planforslags forhold til overordnet planlægning [f1d8dc11-476b-4d83-b759-b712548b3c12#rs1][30d08239-fdc1-4410-b9ac-85a4a975309c#rs1][2e43b0a7-6c5e-4eca-a28d-512a5f85ea51#rs1]. En klage, der ikke rejste retlige spørgsmål om planens miljøpåvirkninger eller tilblivelsesprocedure, blev afvist. Det gjaldt fx klager, der alene angik klagers egne brugsbegrænsninger, skelafstand eller et lejemål [0a93e124-d9e8-47a3-b0fb-e83cc0793438#rs1][aad47cd9-9905-4fdc-87ba-c28734d073d4#rs1][b0391bf0-cce5-4213-9979-84d05315effa#rs1].",
-   "udvikling": null,
+   "titel": "Prøvelsens omfang ved planlovsplaner – kun retlige spørgsmål, ikke planens hensigtsmæssighed",
+   "gaeldende_praksis": "Ved klager over miljøvurdering af planer efter planloven kunne nævnet alene prøve retlige spørgsmål [f1d8dc11-476b-4d83-b759-b712548b3c12#rs1][77e99210-4332-499f-a9f7-f06ab915010b#rs1][eb9ed210-f353-4b9c-b462-5cb2ebba542b#rs1][06b1184a-6c34-435e-bd46-18790253b320#rs1][51d61f8a-58df-4ae1-b352-5af5911b7c5b#rs1][3df8d3f7-320f-4c06-ba23-bde0c5eda831#rs1]. Hertil hørte, om lovens procedurer var fulgt, om der skulle være udarbejdet miljøvurdering, og om miljørapporten opfyldte lovens krav [eb9ed210-f353-4b9c-b462-5cb2ebba542b#rs1][06b1184a-6c34-435e-bd46-18790253b320#rs1][e969f109-4fde-45ca-8232-e605946b1b05#rs5][ca1fd4ce-0f3e-4233-9fe5-65caab623ac2#rs3][924ea61f-f2d3-4142-b3b9-a84785a4bb65#rs1]. Ved screeninger hørte desuden med, om vurderingen af, at planen ikke har væsentlig indvirkning på miljøet, kunne opretholdes [0a93e124-d9e8-47a3-b0fb-e83cc0793438#rs1][b0391bf0-cce5-4213-9979-84d05315effa#rs1]. Miljøvurderingsloven stiller kun krav til procedurer og beslutningsgrundlag, ikke til planens indhold [77e99210-4332-499f-a9f7-f06ab915010b#rs1][06b1184a-6c34-435e-bd46-18790253b320#rs1][51d61f8a-58df-4ae1-b352-5af5911b7c5b#rs1][3df8d3f7-320f-4c06-ba23-bde0c5eda831#rs1][daf86e34-683f-4438-a875-4cf445c6ec64#rs1][63ea883f-ad3c-4ffa-9936-e1b825c544b5#rs1]. Nævnet tog derfor ikke stilling til hensigtsmæssighed og kunne ikke påbyde et andet planindhold [2d9a98fa-c786-4513-af53-d3a3b365fde6#rs1][e969f109-4fde-45ca-8232-e605946b1b05#rs5][924ea61f-f2d3-4142-b3b9-a84785a4bb65#rs1]. Det gjaldt fx: afstandskrav til vindmøller [77e99210-4332-499f-a9f7-f06ab915010b#rs1]; bebyggelsesprocent og byggehøjde [06b1184a-6c34-435e-bd46-18790253b320#rs1]; indbliks-, skygge- og visuelle gener for naboer [daf86e34-683f-4438-a875-4cf445c6ec64#rs1]; anden placering af byggeri [924ea61f-f2d3-4142-b3b9-a84785a4bb65#rs1]; og påvirkning af dyreliv ved skovfældning [ca1fd4ce-0f3e-4233-9fe5-65caab623ac2#rs3]. Klagepunkter om andre regelsæt faldt også uden for prøvelsen, fx tilsyn, naturbeskyttelseslovens §§ 3 og 17, fredskov og vejbetjening [f1d8dc11-476b-4d83-b759-b712548b3c12#rs1] samt kommunale håndhævelsessager [2e43b0a7-6c5e-4eca-a28d-512a5f85ea51#rs1]. Rejste klagen slet ingen retlige spørgsmål om miljøpåvirkningerne eller procedurerne, blev den afvist fra realitetsbehandling [3df8d3f7-320f-4c06-ba23-bde0c5eda831#rs1][0a93e124-d9e8-47a3-b0fb-e83cc0793438#rs1][aad47cd9-9905-4fdc-87ba-c28734d073d4#rs1][b0391bf0-cce5-4213-9979-84d05315effa#rs1]. Det gjaldt fx en klage, der alene angik klagers egne brugsbegrænsninger og afstand til skel [0a93e124-d9e8-47a3-b0fb-e83cc0793438#rs1], eller et lejemål [b0391bf0-cce5-4213-9979-84d05315effa#rs1]. Afgørende var altså klagepunkternes karakter.",
+   "udvikling": "Praksis var konsistent 2011-2016. Fra 2017 har Planklagenævnet overtaget klager over planlovsplaner [aa36db16-5334-4c79-83b7-05b3cc927569#rs1], og Miljø- og Fødevareklagenævnet har ikke siden selv anvendt linjen på planlovsplaner. Det samme princip om kun retlige spørgsmål anvendes dog fortsat ved klager efter § 48, stk. 4 (se særskilt linje).",
    "styrke": "fast_praksis",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2011-2016, og siden 2017 henviser nævnet klager over planlovsplaner til Planklagenævnet, så linjen beskriver alene nævnets tidligere praksis.",
+   "aktualitet_begrundelse": "Afgørelserne er fra 2011-2016, og siden 2017 behandles klager over planlovsplaner af Planklagenævnet, så linjen er ikke bekræftet af Miljø- og Fødevareklagenævnet efter 2017.",
    "ledende": [
     "3df8d3f7-320f-4c06-ba23-bde0c5eda831#rs1",
     "aad47cd9-9905-4fdc-87ba-c28734d073d4#rs1",
-    "b0391bf0-cce5-4213-9979-84d05315effa#rs1",
     "0a93e124-d9e8-47a3-b0fb-e83cc0793438#rs1",
-    "daf86e34-683f-4438-a875-4cf445c6ec64#rs1"
+    "b0391bf0-cce5-4213-9979-84d05315effa#rs1",
+    "06b1184a-6c34-435e-bd46-18790253b320#rs1"
    ],
    "stoettende": [
     "f1d8dc11-476b-4d83-b759-b712548b3c12#rs1",
     "77e99210-4332-499f-a9f7-f06ab915010b#rs1",
-    "30d08239-fdc1-4410-b9ac-85a4a975309c#rs1",
     "2e43b0a7-6c5e-4eca-a28d-512a5f85ea51#rs1",
     "eb9ed210-f353-4b9c-b462-5cb2ebba542b#rs1",
-    "06b1184a-6c34-435e-bd46-18790253b320#rs1",
     "51d61f8a-58df-4ae1-b352-5af5911b7c5b#rs1",
     "2d9a98fa-c786-4513-af53-d3a3b365fde6#rs1",
     "e969f109-4fde-45ca-8232-e605946b1b05#rs5",
     "ca1fd4ce-0f3e-4233-9fe5-65caab623ac2#rs3",
+    "daf86e34-683f-4438-a875-4cf445c6ec64#rs1",
     "924ea61f-f2d3-4142-b3b9-a84785a4bb65#rs1",
     "63ea883f-ad3c-4ffa-9936-e1b825c544b5#rs1"
    ],
@@ -161,18 +167,18 @@
    ]
   },
   {
-   "titel": "Klage over miljøvurdering af planer uden klageadgang i sektorloven (§ 16, stk. 2 / § 48, stk. 4) – kun retlige spørgsmål",
-   "gaeldende_praksis": "Giver den lov, planen er udarbejdet efter, ikke klageadgang, kan myndighedens afgørelser i forbindelse med miljøvurderingen påklages til nævnet, men kun for så vidt angår retlige spørgsmål [fec12edd-22fe-4d17-a544-607e772cc6f7#rs1][a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs1][7a1de288-55ba-4bf5-9501-f59e4eae221c#rs3][6a91f24a-deb5-4f22-a900-80ba61e144f7#rs1]. Det gælder også planer, der slet ikke er udarbejdet i henhold til lov [7a1de288-55ba-4bf5-9501-f59e4eae221c#rs3][847934c4-d0a8-41f3-9e00-57202562d060#rs2][f5fe8638-5686-41d3-8614-f0206eaf29a7#rs1]. Retlige spørgsmål omfatter afgørelsens lovlighed, lovfortolkning og forvaltningsretlige grundsætninger [669ed432-aea6-4e1c-acf7-5faacb49efae#rs3][7a1de288-55ba-4bf5-9501-f59e4eae221c#rs3]. Det omfatter også, om høringspligten er overholdt, om miljørapporten opfylder § 12 og bilag 4 eller er misvisende, og om klagevejledningen er tilstrækkelig [435fa8fd-1523-4cc0-9f76-dae2ec45f8f1#rs1][2aac993a-33d4-4357-a2b5-f42a534b1c32#rs1][a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs1][47e62265-07a7-41e6-8775-7beae353bf72#rs1]. Endelig er det et retligt spørgsmål, om der foreligger en plan eller et program, og om planen er omfattet af loven [fec12edd-22fe-4d17-a544-607e772cc6f7#rs1][93f3890b-179c-423b-b633-cf57cd1d0de9#rs1][ef6a8b85-65f5-4044-ab83-348c1c33b0a7#rs1][f5fe8638-5686-41d3-8614-f0206eaf29a7#rs1]. Nævnet prøver ikke planens indhold eller tilblivelse, dens hensigtsmæssighed eller rimelighed, myndighedens skønsmæssige afvejning, myndighedens hjemmel til at udarbejde planen, planens materielle overensstemmelse med planloven eller forhold efter andre love [2aac993a-33d4-4357-a2b5-f42a534b1c32#rs1][a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs1][f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs1][7d4fa33d-3b9e-4f80-8da0-2435a449e6cf#rs1][ef6a8b85-65f5-4044-ab83-348c1c33b0a7#rs1][f96997ef-9c01-4463-b486-72fe53b564ec#rs1][847934c4-d0a8-41f3-9e00-57202562d060#rs2][6a91f24a-deb5-4f22-a900-80ba61e144f7#rs1]. Det gælder fx for landsplandirektiver [2aac993a-33d4-4357-a2b5-f42a534b1c32#rs1][a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs1][f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs1][6a91f24a-deb5-4f22-a900-80ba61e144f7#rs1], støjhandlingsplaner [93f3890b-179c-423b-b633-cf57cd1d0de9#rs1], forskrifter efter miljøaktivitetsbekendtgørelsen [f96997ef-9c01-4463-b486-72fe53b564ec#rs1], klimaplaner, helheds- og udviklingsplaner [7a1de288-55ba-4bf5-9501-f59e4eae221c#rs3][847934c4-d0a8-41f3-9e00-57202562d060#rs2][f5fe8638-5686-41d3-8614-f0206eaf29a7#rs1], regionale udviklingsstrategier [ef6a8b85-65f5-4044-ab83-348c1c33b0a7#rs1] og bekendtgørelser [fec12edd-22fe-4d17-a544-607e772cc6f7#rs1][47e62265-07a7-41e6-8775-7beae353bf72#rs1].",
-   "udvikling": "I 2006 afviste nævnet en klage over manglende miljøvurdering af en spildevandsplan, fordi spildevandsplaner ikke kunne påklages [6391cf29-4a23-49cc-86fe-19a69b2629a7#rs13]. Fra 2013 har nævnet prøvet retlige spørgsmål efter § 16, stk. 2, hvor sektorloven ikke giver klageadgang [435fa8fd-1523-4cc0-9f76-dae2ec45f8f1#rs1][fec12edd-22fe-4d17-a544-607e772cc6f7#rs1], i 2018 også for et spildevandsplantillæg [669ed432-aea6-4e1c-acf7-5faacb49efae#rs3]. Udsagnene oplyser ikke, om ændringen skyldes lovændringen i 2009. Efter miljøvurderingsloven af 2017 videreføres praksis uændret under § 48, stk. 4 [93f3890b-179c-423b-b633-cf57cd1d0de9#rs1][2aac993a-33d4-4357-a2b5-f42a534b1c32#rs1][6a91f24a-deb5-4f22-a900-80ba61e144f7#rs1]. Det nye paragrafnummer er ikke en praksisændring.",
+   "titel": "Klage over miljøvurdering af planer udarbejdet efter love uden klageadgang (§ 16, stk. 2 / § 48, stk. 4) – kun retlige spørgsmål",
+   "gaeldende_praksis": "Giver den lov, planen er udarbejdet efter, ikke klageadgang, eller er planen ikke udarbejdet i henhold til lov, kan myndighedens afgørelser i forbindelse med miljøvurderingen påklages til nævnet. Det gælder også afgørelsen om, at planen ikke er omfattet af loven. Klageadgangen fulgte tidligere af § 16, stk. 2 [435fa8fd-1523-4cc0-9f76-dae2ec45f8f1#rs1][fec12edd-22fe-4d17-a544-607e772cc6f7#rs1][669ed432-aea6-4e1c-acf7-5faacb49efae#rs3] og følger nu af § 48, stk. 4 [93f3890b-179c-423b-b633-cf57cd1d0de9#rs1][2aac993a-33d4-4357-a2b5-f42a534b1c32#rs1][a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs1][7a1de288-55ba-4bf5-9501-f59e4eae221c#rs3][ef6a8b85-65f5-4044-ab83-348c1c33b0a7#rs1][f5fe8638-5686-41d3-8614-f0206eaf29a7#rs1]. Prøvelsen omfatter kun retlige spørgsmål, dvs. lovlighed, lovfortolkning og forvaltningsretlige grundsætninger [669ed432-aea6-4e1c-acf7-5faacb49efae#rs3][7a1de288-55ba-4bf5-9501-f59e4eae221c#rs3]. Det omfatter bl.a.: overholdelse af høringspligt [435fa8fd-1523-4cc0-9f76-dae2ec45f8f1#rs1]; om miljørapporten opfylder § 12 og bilag 4 eller er misvisende [435fa8fd-1523-4cc0-9f76-dae2ec45f8f1#rs1][2aac993a-33d4-4357-a2b5-f42a534b1c32#rs1][a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs1][47e62265-07a7-41e6-8775-7beae353bf72#rs1]; tilstrækkelig klagevejledning [2aac993a-33d4-4357-a2b5-f42a534b1c32#rs1][a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs1]; og om der overhovedet foreligger en plan eller et program i lovens forstand [fec12edd-22fe-4d17-a544-607e772cc6f7#rs1][f5fe8638-5686-41d3-8614-f0206eaf29a7#rs1]. Planens indhold og tilblivelse, myndighedens hjemmel, hensigtsmæssighed, rimelighed og skønsmæssige afvejninger prøves ikke [7a1de288-55ba-4bf5-9501-f59e4eae221c#rs3][47e62265-07a7-41e6-8775-7beae353bf72#rs1][f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs1][ef6a8b85-65f5-4044-ab83-348c1c33b0a7#rs1][847934c4-d0a8-41f3-9e00-57202562d060#rs2][6a91f24a-deb5-4f22-a900-80ba61e144f7#rs1]. Det samme gælder planens materielle overensstemmelse med planloven [2aac993a-33d4-4357-a2b5-f42a534b1c32#rs1][a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs1] og klagepunkter efter andre love, fx skovloven [7d4fa33d-3b9e-4f80-8da0-2435a449e6cf#rs1]. Linjen er anvendt på: nitrathandlingsplan [435fa8fd-1523-4cc0-9f76-dae2ec45f8f1#rs1]; bekendtgørelser [fec12edd-22fe-4d17-a544-607e772cc6f7#rs1][47e62265-07a7-41e6-8775-7beae353bf72#rs1]; spildevandsplantillæg [669ed432-aea6-4e1c-acf7-5faacb49efae#rs3]; støjhandlingsplan [93f3890b-179c-423b-b633-cf57cd1d0de9#rs1]; landsplandirektiver [2aac993a-33d4-4357-a2b5-f42a534b1c32#rs1][a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs1][f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs1][6a91f24a-deb5-4f22-a900-80ba61e144f7#rs1]; klimaplan [7a1de288-55ba-4bf5-9501-f59e4eae221c#rs3]; regional udviklingsstrategi [ef6a8b85-65f5-4044-ab83-348c1c33b0a7#rs1]; forskrift efter miljøaktivitetsbekendtgørelsen [f96997ef-9c01-4463-b486-72fe53b564ec#rs1]; og helheds- og udviklingsplaner [847934c4-d0a8-41f3-9e00-57202562d060#rs2][f5fe8638-5686-41d3-8614-f0206eaf29a7#rs1]. Faglige spørgsmål tager nævnet ikke stilling til [435fa8fd-1523-4cc0-9f76-dae2ec45f8f1#rs1].",
+   "udvikling": "I 2006 afviste nævnet en klage over manglende miljøvurdering af en spildevandsplan, fordi der ikke var klageadgang efter miljøbeskyttelsesloven [6391cf29-4a23-49cc-86fe-19a69b2629a7#rs13]. Fra 2013 har nævnet anvendt den særlige klageadgang over retlige spørgsmål for planer uden klageadgang [435fa8fd-1523-4cc0-9f76-dae2ec45f8f1#rs1][fec12edd-22fe-4d17-a544-607e772cc6f7#rs1]. Det gælder også et tillæg til en spildevandsplan i 2018 [669ed432-aea6-4e1c-acf7-5faacb49efae#rs3]. Udsagnene angiver ikke, om forskellen skyldes lovændringen i 2009. Efter miljøvurderingsloven af 2017 er reglen videreført i § 48, stk. 4 [93f3890b-179c-423b-b633-cf57cd1d0de9#rs1] og bekræftet løbende frem til 2025 [6a91f24a-deb5-4f22-a900-80ba61e144f7#rs1]; nummerskiftet er ikke en praksisændring.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "fec12edd-22fe-4d17-a544-607e772cc6f7#rs1",
     "a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs1",
-    "7a1de288-55ba-4bf5-9501-f59e4eae221c#rs3",
+    "6a91f24a-deb5-4f22-a900-80ba61e144f7#rs1",
     "f5fe8638-5686-41d3-8614-f0206eaf29a7#rs1",
-    "6a91f24a-deb5-4f22-a900-80ba61e144f7#rs1"
+    "fec12edd-22fe-4d17-a544-607e772cc6f7#rs1",
+    "7a1de288-55ba-4bf5-9501-f59e4eae221c#rs3"
    ],
    "stoettende": [
     "435fa8fd-1523-4cc0-9f76-dae2ec45f8f1#rs1",
@@ -198,89 +204,12 @@
    ]
   },
   {
-   "titel": "Klageadgang over screeningsafgørelser for fredningsforslag",
-   "gaeldende_praksis": "En screeningsafgørelse efter miljøvurderingslovens § 10 om et fredningsforslag udarbejdet efter naturbeskyttelseslovens kapitel 6 påklages efter naturbeskyttelseslovens klageregler, jf. miljøvurderingslovens § 48, stk. 1. Det betyder klage til Miljø- og Fødevareklagenævnet efter naturbeskyttelseslovens § 43 [ee3ce408-c085-42d4-afc2-53f28f9527ab#rs4][bd4e68f9-bd31-4ce2-9880-1add9bc86515#rs1][566095f7-ad8c-4e21-8bc7-aa05139454d6#rs1]. Afgørende er, at forslaget er offentliggjort med henblik på fredningsnævnets afgørelse efter naturbeskyttelseslovens § 40, stk. 1.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "ee3ce408-c085-42d4-afc2-53f28f9527ab#rs4",
-    "566095f7-ad8c-4e21-8bc7-aa05139454d6#rs1"
-   ],
-   "stoettende": [
-    "bd4e68f9-bd31-4ce2-9880-1add9bc86515#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-fec620c0851c1bc2ec1a-4",
-   "periode_fra": "2023-05-23",
-   "periode_til": "2026-09-08",
-   "senest_bekraeftet": "2026-09-08",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Nævnets kompetence ved klage over screeningsafgørelser for projekter – klagepunkter efter anden lovgivning",
-   "gaeldende_praksis": "Ved klage over en screeningsafgørelse efter miljøvurderingsloven (§ 49, stk. 1) prøver nævnet alene retlige spørgsmål efter miljøvurderingsloven [936da993-220a-4c43-9d19-b6b4cb95bfa7#rs4]. Klagepunkter efter anden lovgivning eller om andre myndigheders forhold behandles ikke. Det gælder plangrundlag, miljøklassificering, lokalplan og lokalplandispensation samt landzonetilladelse, som hører under Planklagenævnet [936da993-220a-4c43-9d19-b6b4cb95bfa7#rs4][210b6d7e-5a53-4ab4-8b80-88b30a855b25#rs4][1326465f-40ef-4793-a53c-0b4b819fddab#rs4][c4ef0ab3-07e0-4023-8a13-e4940e62aac6#rs1][e0a19481-62f9-4416-96d9-c53d1203806e#rs1][bb47c20f-8bf4-43ab-803c-39c2d32f32cf#rs1][eac9864b-2143-4708-aa26-009eceb9edd5#rs3][85864f49-d154-45c1-a2ed-cf6e22619b2d#rs1]. Det gælder også byggetilladelser, som hører under Byggeklageenheden [c4ef0ab3-07e0-4023-8a13-e4940e62aac6#rs1][bb47c20f-8bf4-43ab-803c-39c2d32f32cf#rs1][14bd87dd-3828-4da9-a903-db5cd612d0d5#rs7], og vejadgang efter vejrettighedsloven [bb47c20f-8bf4-43ab-803c-39c2d32f32cf#rs1]. Hegnslovstvister hører under hegnsynet [eac9864b-2143-4708-aa26-009eceb9edd5#rs3]. Nævnet behandler heller ikke fredningsmæssige begrænsninger, forholdet til spildevandsplan eller varmeplan, eller om et areal er omfattet af naturbeskyttelseslovens § 3 [7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs4][34714364-05e9-48ec-b288-c80f2565ae43#rs5][85864f49-d154-45c1-a2ed-cf6e22619b2d#rs1]. Værdiforringelse af ejendom behandles ikke [210b6d7e-5a53-4ab4-8b80-88b30a855b25#rs4]. Kommunens tilsyn med eksisterende drift og et mangelfuldt beslutningsgrundlag for kommunalbestyrelsen er kommunale tilsynsspørgsmål for Ankestyrelsen [5507cf27-e56a-4d99-8d17-0120200db883#rs1][fd49a932-5687-4213-93ee-506c30b15554#rs3][b4ccc923-35a5-4d5e-ba4b-995318d9ba87#rs3]. Projektets faktiske gennemførelse påses af kommunen efter § 46 [14bd87dd-3828-4da9-a903-db5cd612d0d5#rs7]. Klagepunkter oversendes til den kompetente instans, medmindre de allerede er afgjort dér, eller der endnu ikke er truffet en afgørelse, fx når der endnu ikke er meddelt dispensation [e0a19481-62f9-4416-96d9-c53d1203806e#rs1][bb47c20f-8bf4-43ab-803c-39c2d32f32cf#rs1][85864f49-d154-45c1-a2ed-cf6e22619b2d#rs1].",
+   "titel": "Klagefrist og annoncering ved screeningsafgørelser for planer",
+   "gaeldende_praksis": "For lokalplaner gjaldt planlovens 4-ugers klagefrist, regnet fra den offentlige bekendtgørelse af screeningsafgørelsen. En indsigelse om manglende miljøvurdering, der først blev rejst i en klage over den endeligt vedtagne lokalplan efter fristens udløb, blev afvist [168b59e6-4354-4503-9db5-230af511f810#rs1]. Var kommunens annoncering tilstrækkelig, blev fristen ikke suspenderet, og klagers uenighed eller henvendelser til kommunen ændrede ikke herpå [e8eedf5a-969c-4477-86e4-a9883c93a012#rs3]. Opfyldte annonceringen derimod ikke kravene i den dagældende § 4, stk. 4, blev klagen realitetsbehandlet, selv om den var indgivet længe efter afgørelsen [3c2513ec-11db-4059-9496-fc09ebdae2c6#rs1]. Havde kommunen senere offentliggjort en klagevejledning om adgang til at klage over miljøvurderingen, blev klager indgivet inden for den frist anset for rettidige, også selv om screeningsafgørelsen tidligere var offentliggjort [e84d1454-3f29-47ca-8acf-241a596989e4#rs1][948aa4e1-d47f-47a7-bf00-2b4f84491f3e#rs4]. Udfaldet afhænger af, om annonceringen og klagevejledningen var korrekte.",
    "udvikling": null,
    "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "c4ef0ab3-07e0-4023-8a13-e4940e62aac6#rs1",
-    "bb47c20f-8bf4-43ab-803c-39c2d32f32cf#rs1",
-    "eac9864b-2143-4708-aa26-009eceb9edd5#rs3",
-    "85864f49-d154-45c1-a2ed-cf6e22619b2d#rs1",
-    "5507cf27-e56a-4d99-8d17-0120200db883#rs1"
-   ],
-   "stoettende": [
-    "936da993-220a-4c43-9d19-b6b4cb95bfa7#rs4",
-    "210b6d7e-5a53-4ab4-8b80-88b30a855b25#rs4",
-    "1326465f-40ef-4793-a53c-0b4b819fddab#rs4",
-    "7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs4",
-    "e0a19481-62f9-4416-96d9-c53d1203806e#rs1",
-    "14bd87dd-3828-4da9-a903-db5cd612d0d5#rs7",
-    "34714364-05e9-48ec-b288-c80f2565ae43#rs5",
-    "fd49a932-5687-4213-93ee-506c30b15554#rs3",
-    "b4ccc923-35a5-4d5e-ba4b-995318d9ba87#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-fec620c0851c1bc2ec1a-5",
-   "periode_fra": "2020-03-13",
-   "periode_til": "2026-10-16",
-   "senest_bekraeftet": "2026-10-16",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Afgørelsesbegrebet – hvad kan påklages efter miljøvurderingslovens § 49, stk. 1",
-   "gaeldende_praksis": "Nævnet kan kun behandle klager over screeningsafgørelser efter § 21, tilladelser efter § 25 og tilsynsafgørelser efter § 46. Det er en forudsætning, at der er truffet en afgørelse efter en lov, som nævnet er klageinstans for [9c2c818e-5b46-4258-aeb3-3523e569fa30#rs1][e1b6e35a-74ef-4741-aff2-bda263cfc396#rs1]. Følgende er ikke afgørelser, og klager herover afvises: en afgrænsningshøring om indholdet af en miljøkonsekvensrapport [9c2c818e-5b46-4258-aeb3-3523e569fa30#rs1] og et udkast til screeningsafgørelse i høring, hvor den senere endelige afgørelse kan påklages [e1b6e35a-74ef-4741-aff2-bda263cfc396#rs1]. Det samme gælder interne orienteringer og uforbindende udtalelser, herunder som udgangspunkt en udtalelse til en anden myndighed i en klagesag [9d1b2c0a-a008-4fbd-97f5-f5fd4221536c#rs1]. Afgørende er, om myndigheden ensidigt og bindende på offentligretligt grundlag har fastsat, hvad der er gældende ret over for en ekstern modtager [9d1b2c0a-a008-4fbd-97f5-f5fd4221536c#rs1]. Kommunens svar til en borger om, hvorvidt en tilladelse må udnyttes, kan derfor være en tilsynsafgørelse [9d1b2c0a-a008-4fbd-97f5-f5fd4221536c#rs2]. Det samme gælder en udtalelse om, at et vilkår i en VVM-tilladelse er overholdt; prøvelsen er da begrænset til det, kommunen har taget stilling til [be9f5025-6f49-4c2f-b599-8f9bde00bc9c#rs1]. Har kommunen ikke truffet udtrykkelig afgørelse, anses en indirekte afgørelse om, at der ikke er tale om et projekt, for truffet senest ved meddelelse af byggetilladelse. Klagefristen er da 4 uger efter nævnets forretningsorden [61318d8a-8efa-46e5-943a-7bbabf50d388#rs1].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "9c2c818e-5b46-4258-aeb3-3523e569fa30#rs1",
-    "e1b6e35a-74ef-4741-aff2-bda263cfc396#rs1",
-    "9d1b2c0a-a008-4fbd-97f5-f5fd4221536c#rs1"
-   ],
-   "stoettende": [
-    "9d1b2c0a-a008-4fbd-97f5-f5fd4221536c#rs2",
-    "be9f5025-6f49-4c2f-b599-8f9bde00bc9c#rs1",
-    "61318d8a-8efa-46e5-943a-7bbabf50d388#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-fec620c0851c1bc2ec1a-6",
-   "periode_fra": "2019-11-19",
-   "periode_til": "2026-07-10",
-   "senest_bekraeftet": "2026-07-10",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Klagefrist og annoncering ved screeningsafgørelser for planlovsplaner",
-   "gaeldende_praksis": "Klagefristen for screeningsafgørelser om lokalplaner fulgte planlovens 4-ugersfrist regnet fra den offentlige bekendtgørelse af screeningsafgørelsen. En indsigelse om manglende miljøvurdering, der først blev rejst i en klage over den endeligt vedtagne plan, blev afvist [e8eedf5a-969c-4477-86e4-a9883c93a012#rs3][168b59e6-4354-4503-9db5-230af511f810#rs1]. Var annonceringen tilstrækkelig, blev fristen ikke suspenderet, heller ikke selv om klager havde været i dialog med kommunen [e8eedf5a-969c-4477-86e4-a9883c93a012#rs3]. Opfyldte annonceringen ikke kravene i miljøvurderingslovens § 4, stk. 4, realitetsbehandlede nævnet derimod klagen, selv om den var indgivet længe efter afgørelsen [3c2513ec-11db-4059-9496-fc09ebdae2c6#rs1]. Det samme gjaldt, hvis kommunen senere offentliggjorde en klagevejledning, som klagen overholdt [e84d1454-3f29-47ca-8acf-241a596989e4#rs1][948aa4e1-d47f-47a7-bf00-2b4f84491f3e#rs4]. Udfaldet afhang således af annonceringens kvalitet og af kommunens klagevejledning.",
-   "udvikling": null,
-   "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2011-2015 under de dagældende regler, og siden 2017 hører klager over planlovsplaner under Planklagenævnet.",
+   "aktualitet_begrundelse": "Afgørelserne er fra 2011-2015 og angår planlovsplaner, som siden 2017 hører under Planklagenævnet.",
    "ledende": [
     "168b59e6-4354-4503-9db5-230af511f810#rs1",
     "3c2513ec-11db-4059-9496-fc09ebdae2c6#rs1",
@@ -291,7 +220,7 @@
     "948aa4e1-d47f-47a7-bf00-2b4f84491f3e#rs4"
    ],
    "afvigende": [],
-   "id": "pl-fec620c0851c1bc2ec1a-7",
+   "id": "pl-fec620c0851c1bc2ec1a-4",
    "periode_fra": "2011-02-04",
    "periode_til": "2015-12-08",
    "senest_bekraeftet": "2015-12-08",
@@ -302,41 +231,119 @@
    ]
   },
   {
-   "titel": "Klager over planforslag – forslagsstadiet og bortfald",
-   "gaeldende_praksis": "Klager over en miljøvurdering af en plan blev efter nævnets praksis først behandlet, når planen var endeligt vedtaget [02daa3e7-b2d9-4d77-97c8-7497420a87ab#rs1]. Nævnet begrundede det med: at klagereglerne ikke forudsætter behandling på forslagsstadiet; at offentligheden skal kunne medvirke i høringsperioden; og at planen kan ændres, kræve ny miljøvurdering eller blive opgivet [02daa3e7-b2d9-4d77-97c8-7497420a87ab#rs1]. Besluttede kommunen ikke at vedtage forslaget, ikke længere at fremme det, eller kunne det ikke længere forventes vedtaget, anså nævnet klagen over screeningsafgørelsen for uaktuel og bortfaldet [8733eccc-f467-4d02-9b6e-39a5f2370f45#rs1][105e19f5-e5f3-459e-aec8-996ec4607279#rs1][bf60c6dd-261a-4347-9042-8794d1f7908a#rs1]. En ny vedtagelse og en ny screening kan påklages efter de almindelige regler [bf60c6dd-261a-4347-9042-8794d1f7908a#rs1].",
+   "titel": "Klager over planforslag – forslagsstadiet og bortfald, når forslaget opgives",
+   "gaeldende_praksis": "En klage over miljøvurderingen af et planforslag behandles efter nævnets praksis først, når planen er endeligt vedtaget [02daa3e7-b2d9-4d77-97c8-7497420a87ab#rs1]. Det begrundes med: at klagereglerne ikke giver grundlag for behandling på forslagsstadiet; hensynet til offentlighedens medvirken i høringsperioden; og at planen kan ændres, kræve ny miljøvurdering eller opgives [02daa3e7-b2d9-4d77-97c8-7497420a87ab#rs1]. Opgiver kommunen forslaget, anser nævnet klagen over screeningsafgørelsen for uaktuel og bortfaldet og realitetsbehandler den ikke. Det gælder, når kommunalbestyrelsen beslutter ikke at vedtage forslaget [8733eccc-f467-4d02-9b6e-39a5f2370f45#rs1], når kommunen oplyser, at forslaget ikke længere ønskes fremmet [105e19f5-e5f3-459e-aec8-996ec4607279#rs1], og når forslaget ikke længere kan forventes vedtaget [bf60c6dd-261a-4347-9042-8794d1f7908a#rs1]. En ny vedtagelse og en ny screening kan påklages efter de almindelige regler [bf60c6dd-261a-4347-9042-8794d1f7908a#rs1]. Efter 2017-loven har nævnet tilsvarende afvist en klage, da myndigheden ikke fastholdt afgørelsen, og forslaget til fællesregulativ var bortfaldet. Der forelå da ikke længere en afgørelse, der kunne påklages [f1bc26ad-2be5-4e3e-b573-702e6c522698#rs1].",
    "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2016 under de dagældende regler, og siden 2017 hører klager over planlovsplaner under Planklagenævnet.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Praksis er bekræftet efter miljøvurderingsloven i 2019 [f1bc26ad-2be5-4e3e-b573-702e6c522698#rs1], men de øvrige afgørelser angår planlovsplaner fra 2016, som nu hører under Planklagenævnet.",
    "ledende": [
     "02daa3e7-b2d9-4d77-97c8-7497420a87ab#rs1",
-    "bf60c6dd-261a-4347-9042-8794d1f7908a#rs1"
+    "bf60c6dd-261a-4347-9042-8794d1f7908a#rs1",
+    "f1bc26ad-2be5-4e3e-b573-702e6c522698#rs1"
    ],
    "stoettende": [
     "8733eccc-f467-4d02-9b6e-39a5f2370f45#rs1",
     "105e19f5-e5f3-459e-aec8-996ec4607279#rs1"
    ],
    "afvigende": [],
-   "id": "pl-fec620c0851c1bc2ec1a-8",
+   "id": "pl-fec620c0851c1bc2ec1a-5",
    "periode_fra": "2016-05-31",
-   "periode_til": "2016-11-04",
-   "senest_bekraeftet": "2016-11-04",
+   "periode_til": "2019-02-15",
+   "senest_bekraeftet": "2019-02-15",
    "lovskift_efter": [
-    "2017-05-16: Miljøvurderingsloven (lov nr. 425 af 18. maj 2016) træder i kraft (gennemfører direktiv 2014/52/EU) og afløser planlovens §§ 11 g-11 i/VVM-bekendtgørelsen, VVM-reglerne i sektorlove (bl.a. råstofloven og VE-loven) og lov om miljøvurdering af planer og programmer; paragrafnumre ændres. VVM for husdyrbrug ligger herefter i husdyrbrugloven. De gamle regler gælder fortsat for klager over 1. instans-afgørelser truffet før 16. maj 2017 (§ 57).",
     "2021-01-01: Lov nr. 2192 af 29. december 2020 ændrer miljøvurderingsloven (bl.a. §§ 4, 15, 17-28) og husdyrbrugloven for at gennemføre VVM-direktivet korrekt.",
     "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
    ]
   },
   {
-   "titel": "Klageberettigelse ved klage over miljøvurdering af lokalplaner – afstand og individuel interesse",
-   "gaeldende_praksis": "Klageberettigelse fulgte planlovens krav om retlig interesse. Det krævede en individuel og væsentlig interesse i sagens udfald, som normalt findes hos personer med tilknytning til lokalområdet [dfb2418a-886a-4f7f-8f53-0410bb3558c9#rs1][558bb323-8654-43f1-abcb-b747427ae068#rs1]. En ideel interesse i natur, miljø og sundhed er ikke tilstrækkelig [558bb323-8654-43f1-abcb-b747427ae068#rs1]. Nævnet lagde vægt på afstanden til planområdet, planens beskaffenhed, områdets karakter, og om klager var berørt anderledes end en meget vid kreds af borgere. Borgere i ca. 1,75 km og ca. 4,3 km afstand fra planområderne for henholdsvis et biogasanlæg og et stenknuseri blev ikke anset for klageberettigede [dfb2418a-886a-4f7f-8f53-0410bb3558c9#rs1][558bb323-8654-43f1-abcb-b747427ae068#rs1]. Praksis er sparsom og afhænger af konkrete forhold.",
+   "titel": "Afgørelsesbegrebet efter miljøvurderingslovens § 49, stk. 1 – hvad kan påklages",
+   "gaeldende_praksis": "Nævnet kan efter § 49, stk. 1, kun behandle klager over screeningsafgørelser efter § 21, tilladelser efter § 25 og tilsynsafgørelser efter § 46. Det forudsætter, at der er truffet en afgørelse efter en lov, som nævnet er klageinstans for [9c2c818e-5b46-4258-aeb3-3523e569fa30#rs1][e1b6e35a-74ef-4741-aff2-bda263cfc396#rs1]. Følgende er ikke afgørelser, og klager herover afvises: en afgrænsningshøring om indholdet af en miljøkonsekvensrapport [9c2c818e-5b46-4258-aeb3-3523e569fa30#rs1]; et udkast til screeningsafgørelse sendt i høring [e1b6e35a-74ef-4741-aff2-bda263cfc396#rs1]; og interne orienteringer til et politisk udvalg eller udtalelser til nævnet i en verserende sag [9d1b2c0a-a008-4fbd-97f5-f5fd4221536c#rs1]. Afgørende er, om myndigheden ensidigt og bindende har fastsat gældende ret på et offentligretligt grundlag over for en ekstern modtager [9d1b2c0a-a008-4fbd-97f5-f5fd4221536c#rs1]. En kommunes svar til en borger om, hvorvidt en tilladelse må udnyttes, kan derfor være en tilsynsafgørelse [9d1b2c0a-a008-4fbd-97f5-f5fd4221536c#rs2]. Det samme gælder en udtalelse om, at et vilkår i en VVM-tilladelse er overholdt; prøvelsen er da begrænset til de forhold, kommunen har taget stilling til [be9f5025-6f49-4c2f-b599-8f9bde00bc9c#rs1]. Har kommunen ikke truffet en udtrykkelig afgørelse, anses en indirekte afgørelse om, at der ikke er et projekt, for truffet senest ved byggetilladelsen. Klagefristen er i så fald 4 uger efter forretningsordenen [61318d8a-8efa-46e5-943a-7bbabf50d388#rs1].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "9d1b2c0a-a008-4fbd-97f5-f5fd4221536c#rs1",
+    "9c2c818e-5b46-4258-aeb3-3523e569fa30#rs1",
+    "e1b6e35a-74ef-4741-aff2-bda263cfc396#rs1",
+    "61318d8a-8efa-46e5-943a-7bbabf50d388#rs1"
+   ],
+   "stoettende": [
+    "be9f5025-6f49-4c2f-b599-8f9bde00bc9c#rs1",
+    "9d1b2c0a-a008-4fbd-97f5-f5fd4221536c#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-fec620c0851c1bc2ec1a-6",
+   "periode_fra": "2019-11-19",
+   "periode_til": "2026-07-10",
+   "senest_bekraeftet": "2026-07-10",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Kompetenceafgrænsning ved klage over screeningsafgørelser for projekter – klagepunkter efter anden lovgivning",
+   "gaeldende_praksis": "I en klage over en screeningsafgørelse prøver nævnet kun spørgsmål efter miljøvurderingsloven [936da993-220a-4c43-9d19-b6b4cb95bfa7#rs4][34714364-05e9-48ec-b288-c80f2565ae43#rs5]. Det omfatter ikke klagepunkter efter anden lovgivning. Hører de under en anden klageinstans, oversendes de, medmindre de allerede er afgjort, eller der endnu ikke er truffet afgørelse [e0a19481-62f9-4416-96d9-c53d1203806e#rs1][bb47c20f-8bf4-43ab-803c-39c2d32f32cf#rs1][85864f49-d154-45c1-a2ed-cf6e22619b2d#rs1]. Følgende hører under Planklagenævnet: plangrundlag, miljøklassificering, lokalplaner, lokalplandispensationer og landzonetilladelser [936da993-220a-4c43-9d19-b6b4cb95bfa7#rs4][210b6d7e-5a53-4ab4-8b80-88b30a855b25#rs4][1326465f-40ef-4793-a53c-0b4b819fddab#rs4][c4ef0ab3-07e0-4023-8a13-e4940e62aac6#rs1][e0a19481-62f9-4416-96d9-c53d1203806e#rs1][bb47c20f-8bf4-43ab-803c-39c2d32f32cf#rs1][eac9864b-2143-4708-aa26-009eceb9edd5#rs3][85864f49-d154-45c1-a2ed-cf6e22619b2d#rs1]. Byggetilladelser hører under Byggeklageenheden [c4ef0ab3-07e0-4023-8a13-e4940e62aac6#rs1][bb47c20f-8bf4-43ab-803c-39c2d32f32cf#rs1][14bd87dd-3828-4da9-a903-db5cd612d0d5#rs7], og hegnstvister under hegnsynet [eac9864b-2143-4708-aa26-009eceb9edd5#rs3]. Kommunens tilsyn med eksisterende drift og beslutningsgrundlaget for kommunalbestyrelsen hører under Ankestyrelsen [5507cf27-e56a-4d99-8d17-0120200db883#rs1][fd49a932-5687-4213-93ee-506c30b15554#rs3][b4ccc923-35a5-4d5e-ba4b-995318d9ba87#rs3]. Nævnet behandler heller ikke: værdiforringelse [210b6d7e-5a53-4ab4-8b80-88b30a855b25#rs4]; vejadgang efter vejrettighedsloven [bb47c20f-8bf4-43ab-803c-39c2d32f32cf#rs1]; fredningsmæssige begrænsninger og forholdet til spildevandsplanen [7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs4]; forholdet til varmeplanen [34714364-05e9-48ec-b288-c80f2565ae43#rs5]; om et areal er § 3-beskyttet [85864f49-d154-45c1-a2ed-cf6e22619b2d#rs1]; og projektets gennemførelse, som kommunen påser som tilsynsmyndighed efter § 46 [14bd87dd-3828-4da9-a903-db5cd612d0d5#rs7].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "85864f49-d154-45c1-a2ed-cf6e22619b2d#rs1",
+    "eac9864b-2143-4708-aa26-009eceb9edd5#rs3",
+    "bb47c20f-8bf4-43ab-803c-39c2d32f32cf#rs1",
+    "e0a19481-62f9-4416-96d9-c53d1203806e#rs1",
+    "fd49a932-5687-4213-93ee-506c30b15554#rs3"
+   ],
+   "stoettende": [
+    "936da993-220a-4c43-9d19-b6b4cb95bfa7#rs4",
+    "210b6d7e-5a53-4ab4-8b80-88b30a855b25#rs4",
+    "1326465f-40ef-4793-a53c-0b4b819fddab#rs4",
+    "c4ef0ab3-07e0-4023-8a13-e4940e62aac6#rs1",
+    "7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs4",
+    "14bd87dd-3828-4da9-a903-db5cd612d0d5#rs7",
+    "34714364-05e9-48ec-b288-c80f2565ae43#rs5",
+    "5507cf27-e56a-4d99-8d17-0120200db883#rs1",
+    "b4ccc923-35a5-4d5e-ba4b-995318d9ba87#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-fec620c0851c1bc2ec1a-7",
+   "periode_fra": "2020-03-13",
+   "periode_til": "2026-10-16",
+   "senest_bekraeftet": "2026-10-16",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Krav til screeningens dokumentation og begrundelse",
+   "gaeldende_praksis": "For planer skal vurderingen af bilag 2-kriterierne være foretaget og fremgå af screeningen inden planens vedtagelse. Screeningen behøver ikke foreligge i ét samlet dokument, og dens omfang afhænger af planens indhold. Kommunen kan ikke foretage vurderingen efterfølgende under klagesagen [44b568ae-687d-488b-8fbe-a14a3685c043#rs3]. For projekter efter § 21 har nævnet fundet begrundelseskravet opfyldt i et konkret tilfælde. Afgørelsen tog udgangspunkt i bilag 6 og angav, at projektet efter art, størrelse og udformning ikke antages at påvirke miljøet væsentligt. Ansøgningsskemaet med kommunens bemærkninger blev offentliggjort sammen med afgørelsen og klagevejledningen [0b2f9030-b0cd-456e-891d-740c2ef7d109#rs3]. Praksis er sparsom og afhænger af det konkrete dokumentationsgrundlag.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Planspørgsmålet bygger på en afgørelse fra 2018 efter den dagældende lov om miljøvurdering af planer og programmer, og projektspørgsmålet på en afgørelse fra 2020 fra før lovændringen i 2021.",
+   "ledende": [
+    "44b568ae-687d-488b-8fbe-a14a3685c043#rs3",
+    "0b2f9030-b0cd-456e-891d-740c2ef7d109#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-fec620c0851c1bc2ec1a-8",
+   "periode_fra": "2018-07-26",
+   "periode_til": "2020-05-28",
+   "senest_bekraeftet": "2020-05-28",
+   "lovskift_efter": [
+    "2021-01-01: Lov nr. 2192 af 29. december 2020 ændrer miljøvurderingsloven (bl.a. §§ 4, 15, 17-28) og husdyrbrugloven for at gennemføre VVM-direktivet korrekt.",
+    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
+   ]
+  },
+  {
+   "titel": "Klageberettigelse ved klage over miljøvurdering af lokalplaner – retlig interesse og afstand",
+   "gaeldende_praksis": "Klageberettigelse fulgte planlovens krav om retlig interesse og forudsatte en individuel og væsentlig interesse i sagens udfald [dfb2418a-886a-4f7f-8f53-0410bb3558c9#rs1][558bb323-8654-43f1-abcb-b747427ae068#rs1]. Nævnet lagde vægt på afstanden fra klagers bolig til planområdet, planforslagets beskaffenhed og områdets karakter [dfb2418a-886a-4f7f-8f53-0410bb3558c9#rs1]. Det lagde også vægt på, om klager var berørt anderledes end en meget vid kreds af borgere. En ideel interesse i natur, miljø og sundhed var ikke tilstrækkelig [558bb323-8654-43f1-abcb-b747427ae068#rs1]. Klagere med bolig ca. 1750 m fra et biogasanlæg [dfb2418a-886a-4f7f-8f53-0410bb3558c9#rs1] og ca. 4,3 km fra et stenknuseri [558bb323-8654-43f1-abcb-b747427ae068#rs1] blev afvist. Praksis er sparsom og konkret.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2012, og siden 2017 hører klager over planlovsplaner under Planklagenævnet.",
+   "aktualitet_begrundelse": "Afgørelserne er fra 2012, og klager over planlovsplaner hører siden 2017 under Planklagenævnet.",
    "ledende": [
-    "dfb2418a-886a-4f7f-8f53-0410bb3558c9#rs1",
-    "558bb323-8654-43f1-abcb-b747427ae068#rs1"
+    "558bb323-8654-43f1-abcb-b747427ae068#rs1",
+    "dfb2418a-886a-4f7f-8f53-0410bb3558c9#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
@@ -346,28 +353,6 @@
    "senest_bekraeftet": "2012-06-01",
    "lovskift_efter": [
     "2017-05-16: Miljøvurderingsloven (lov nr. 425 af 18. maj 2016) træder i kraft (gennemfører direktiv 2014/52/EU) og afløser planlovens §§ 11 g-11 i/VVM-bekendtgørelsen, VVM-reglerne i sektorlove (bl.a. råstofloven og VE-loven) og lov om miljøvurdering af planer og programmer; paragrafnumre ændres. VVM for husdyrbrug ligger herefter i husdyrbrugloven. De gamle regler gælder fortsat for klager over 1. instans-afgørelser truffet før 16. maj 2017 (§ 57).",
-    "2021-01-01: Lov nr. 2192 af 29. december 2020 ændrer miljøvurderingsloven (bl.a. §§ 4, 15, 17-28) og husdyrbrugloven for at gennemføre VVM-direktivet korrekt.",
-    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
-   ]
-  },
-  {
-   "titel": "Krav til screeningens dokumentation og begrundelse",
-   "gaeldende_praksis": "For planer skal vurderingen af kriterierne i bilag 2 være foretaget og fremgå af screeningen inden planens vedtagelse. Den behøver ikke foreligge i ét samlet dokument, men kan ikke foretages efterfølgende under klagesagen; manglende dokumentation førte til ophævelse [44b568ae-687d-488b-8fbe-a14a3685c043#rs3]. For en projektscreening var begrundelseskravet opfyldt, hvor afgørelsen med udgangspunkt i bilag 6 angav, at projektet efter art, størrelse og udformning ikke antages at påvirke miljøet væsentligt. Det var en forudsætning, at ansøgningsskemaet med kommunens bemærkninger blev offentliggjort sammen med afgørelsen og klagevejledning [0b2f9030-b0cd-456e-891d-740c2ef7d109#rs3]. Praksis er sparsom, og hver afgørelse står alene.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "44b568ae-687d-488b-8fbe-a14a3685c043#rs3 (2018) bygger på den dagældende lov om miljøvurdering af planer og programmer, og 0b2f9030-b0cd-456e-891d-740c2ef7d109#rs3 (2020) er truffet før lovændringen 1. januar 2021 af bl.a. §§ 17-28.",
-   "ledende": [
-    "44b568ae-687d-488b-8fbe-a14a3685c043#rs3",
-    "0b2f9030-b0cd-456e-891d-740c2ef7d109#rs3"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-fec620c0851c1bc2ec1a-10",
-   "periode_fra": "2018-07-26",
-   "periode_til": "2020-05-28",
-   "senest_bekraeftet": "2020-05-28",
-   "lovskift_efter": [
     "2021-01-01: Lov nr. 2192 af 29. december 2020 ændrer miljøvurderingsloven (bl.a. §§ 4, 15, 17-28) og husdyrbrugloven for at gennemføre VVM-direktivet korrekt.",
     "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
    ]

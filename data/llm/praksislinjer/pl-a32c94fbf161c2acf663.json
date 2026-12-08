@@ -6,7 +6,7 @@
   "key": "miljoevurdering",
   "klynge": 24
  },
- "antal_udsagn": 104,
+ "antal_udsagn": 105,
  "input_ids": [
   "79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs1",
   "d95f45c0-63b9-48f7-a857-28dcd857c4b8#rs3",
@@ -22,6 +22,7 @@
   "daa1c5c2-4cfa-456e-87a6-17ce1ac2a1dc#rs5",
   "6d8ae0cd-ef32-4ec4-81fb-f51415be4bdc#rs2",
   "c9c721f1-1d6b-4edc-b5b4-ddd461be0c85#rs1",
+  "d198bd4e-d642-4cf6-90ae-db9038177734#rs1",
   "1b800739-7d93-4eb4-8c07-d47a23680175#rs1",
   "558f1771-1ad8-49f1-b9b0-01f70831b545#rs3",
   "37b858f7-1eb8-4df5-a5fc-11c51de9313a#rs2",
@@ -113,69 +114,54 @@
   "27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs3",
   "27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs4"
  ],
- "input_hash": "12161bc0f85ed34b",
+ "input_hash": "9e18b1c6bfedd881",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_01839Zz1sK7yFxP3Y5GPqsRF",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 52959,
-  "output_tokens": 13688,
+  "input_tokens": 53528,
+  "output_tokens": 13025,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-08T06:57:01",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Prøvelse af screeningsafgørelser for projekter – foreløbig vurdering og myndighedens spillerum\",\"gaeldende_praksis\":\"Nævnet prøver alene retlige spørgsmål ved klager over screeningsafgørelser [U5][U8][U57]. Det gennemgående udgangspunkt er, at en screening er en foreløbig vurdering af, om en væsentlig miljøpåvirkning er påregnelig. Den skal kunne træffes ret hurtigt på grundlag af bygherrens oplysninger, foreliggende viden og almene erfaringer, og der må derfor accepteres et vist spillerum for vurderingen [U8][U9][U11][U14][U17][U28][U97]. Har myndigheden behov for mere indgående undersøgelser, taler det for miljøvurderingspligt [U8][U14][U15][U21][U73][U101][U103]. Det afgørende for udfaldet er, om myndigheden konkret har vurderet det ansøgte projekts indvirkning ud fra de relevante screeningskriterier (tidligere bilag 3 til VVM-bekendtgørelsen, nu bilag 6 til miljøvurderingsloven) [U11][U13][U16][U20][U28][U36][U39][U79][U101]. Grundlaget for vurderingen er det ansøgte projekt [U21][U57]. Ændres projektet senere, skal der foretages en fornyet vurdering [U57]. Nævnet har bl.a. lagt vægt på konkrete erfaringer med projektet [U11] og på sammenholdelse med vejledende grænseværdier og vejledninger for luft, støj og lugt [U20][U30][U77][U82][U101]. Det har også lagt vægt på, at påvirkningerne er midlertidige, lokale eller reversible [U82][U90][U91], og på, at projektet ikke ændrer bestående ordninger [U56]. Der stilles ikke krav om visualiseringer i en screening [U84]. Når myndigheden har foretaget en sådan konkret vurdering, har nævnet i udvalget praktisk talt uden undtagelse ikke tilsidesat den. Ophævelser forekommer, hvor en konkret stillingtagen til et relevant forhold mangler (se linjen om vandområder og miljømål samt linjen om referencegrundlag).\",\"udvikling\":\"Standarden blev formuleret under planlovens § 11 g og VVM-bekendtgørelsen (bilag 3) i 2018-2021 [U8][U9][U11][U16]. Den er videreført uændret under miljøvurderingslovens § 21 og bilag 6 fra 2020 og frem [U13][U14][U21][U101][U103]. Skiftet af hjemmel ved miljøvurderingsloven i 2017 og ændringerne i 2021 er lovskift uden ændring i nævnets prøvelsesstandard.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U8\",\"U14\",\"U21\",\"U101\",\"U103\"],\"stoettende\":[\"U9\",\"U11\",\"U13\",\"U15\",\"U16\",\"U17\",\"U19\",\"U20\",\"U22\",\"U26\",\"U28\",\"U30\",\"U36\",\"U37\",\"U38\",\"U39\",\"U42\",\"U44\",\"U50\",\"U56\",\"U57\",\"U64\",\"U73\",\"U77\",\"U79\",\"U81\",\"U82\",\"U84\",\"U88\",\"U89\",\"U90\",\"U91\",\"U97\"],\"afvigende\":[]},{\"titel\":\"Screening af planer og programmer (lokalplaner, indsatsplaner, spildevandsplantillæg)\",\"gaeldende_praksis\":\"Ved screening af planer foretager nævnet en samlet vurdering af planens karakter, omfang og beliggenhed ud fra screeningskriterierne (tidligere bilag 2, nu bilag 3) [U1][U7]. Nævnet tilsidesætter ikke kommunens faglige vurdering, når screeningen har behandlet de relevante miljøforhold [U4][U5]. Der er lagt vægt på beliggenhed i eksisterende havn eller i tilknytning til eksisterende skole og idrætsanlæg [U1][U5]. Der er også lagt vægt på, at området i den overordnede planlægning er udlagt til formålet [U4], og på, at planen ikke sætter rammer for projekter med væsentlig indvirkning [U7]. Endelig er der lagt vægt på, at planområdet er indskrænket af hensyn til naturen [U4]. Særlige lokaliseringshensyn fritager ikke kommunen fra at tage stilling til grundvand og drikkevandsinteresser [U3]. En screening er et oversigtligt skøn og behøver ikke at opregne alle planens delelementer. Spørgsmål om planens indhold og overholdelse af anden lovgivning kan ikke prøves under en klage over screeningen [U35]. Et tillæg, der alene ændrer ledningsplacering uden at ændre effekten af en tidligere miljøvurderet plan, er ikke miljøvurderingspligtigt, når områdets sårbarhed er inddraget [U100]. En screening, der tydeligt betinger en positiv virkning af en senere ekstensivering, er ikke mangelfuld [U63].\",\"udvikling\":\"Afgørelserne fra 2012-2016 er truffet efter lov om miljøvurdering af planer og programmer § 4, stk. 2, og bilag 2 [U1][U4][U7]. Fra 2022 er de truffet efter miljøvurderingslovens § 10 og bilag 3 [U35][U100]. Der er tale om et lovskift uden ændring i prøvelsens karakter.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U1\",\"U3\",\"U7\",\"U35\",\"U100\"],\"stoettende\":[\"U4\",\"U5\",\"U63\"],\"afvigende\":[]},{\"titel\":\"Miljørapport og miljøkonsekvensrapport – omfang, faglig vurdering og myndighedens gennemgang\",\"gaeldende_praksis\":\"Nævnet tilsidesætter ikke myndighedens faglige skøn over, hvilke parametre der er relevante, og hvor omfattende vurderingerne i en miljørapport skal være [U2][U6]. Ved et overordnet landsplandirektiv kan vurderingen af sundhedspåvirkning tage udgangspunkt i grænseværdier baseret på EU-grænseværdier og den aktuelle videnskabelige viden [U61]. For miljøkonsekvensrapporter har nævnet godtaget vurderinger, hvor rapporten beskriver påvirkningen, og hvor myndigheden har inddraget en anden myndigheds udledningstilladelse med vilkår [U54] eller fastsat forebyggende vilkår [U98]. Dokumentation for overholdelse af vilkår er alene relevant for tilsynsmyndigheden [U98]. Myndigheden skal gennemgå rapporten med fornøden ekspertise. At vurderingerne på enkelte punkter er utilstrækkelige, viser ikke i sig selv manglende ekspertise [U62]. Praksis er sparsom og knytter sig til konkrete forhold. Om krav til vurdering af overløb til vandområder i en miljøkonsekvensrapport, se linjen om vandområder.\",\"udvikling\":\"Miljørapporterne fra 2012 og 2015 er bedømt efter den tidligere lov om miljøvurdering af planer og programmer [U2][U6]. Afgørelserne fra 2024-2026 er truffet efter miljøvurderingsloven [U54][U61][U98]. Der ses ingen ændring i nævnets tilbageholdende prøvelse.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U2\",\"U61\",\"U98\"],\"stoettende\":[\"U6\",\"U54\",\"U62\"],\"afvigende\":[]},{\"titel\":\"Vandområder, havmiljø og miljømål – krav om konkret vurdering af kvalitetselementer\",\"gaeldende_praksis\":\"Ved screening skal myndigheden konkret vurdere projektets påvirkning af et berørt overfladevandområde, dets kvalitetselementer og miljømål [U49][U75][U76]. En generel henvisning til en anden myndigheds afgørelse er ikke tilstrækkelig [U49]. Det samme gælder en henvisning til, at der kun udledes sædvanligt tag- og overfladevand, når miljøkvalitetskravene i recipienten allerede er overskredet [U76]. Manglende stillingtagen til reduceret vandføring og temperaturstigning er en væsentlig retlig mangel [U49]. Det samme gælder manglende konkret vurdering af en udledning til et vandløb uden målopfyldelse [U75]. Er tilstanden for et stof allerede ikke-god, er enhver koncentrationsstigning en forringelse, og midlertidige forringelser er omfattet. Overløb skal vurderes ud fra koncentrationen på overløbstidspunktet og overløbshyppigheden, og en årsmiddelberegning er ikke retvisende [U96]. Tilsvarende kræver hensynet til havmiljøet, at vurderingen af fx ålegræs bygger på tilstrækkelige undersøgelser [U25]. Omvendt tilsidesætter nævnet ikke vurderingen, når myndigheden konkret har inddraget spredningsberegninger, PNEC-værdier, vilkår og kumulative kilder [U95]. Det gælder også, når myndigheden har inddraget data fra vandområdeplanerne og egne analyser [U104] eller vandløbets målsætning og indsatsbekendtgørelsen ved restaurering [U46]. Udfaldet afhænger af, om der foreligger en konkret, stofspecifik vurdering i forhold til vandområdets tilstand.\",\"udvikling\":\"Linjen er opstået i udvalget fra 2022 med kravet om tilstrækkelige undersøgelser af havmiljøet [U25]. Den er udbygget fra 2024 med vandrammedirektivets forringelsesforbud integreret i screeningen [U49] og bekræftet og skærpet i 2025-2026 [U75][U76][U96]. Udvalget indeholder ingen ældre afgørelser i modsat retning, så der er tale om en opbygning af praksis snarere end en ændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U49\",\"U75\",\"U76\",\"U96\"],\"stoettende\":[\"U25\",\"U95\",\"U104\",\"U46\"],\"afvigende\":[]},{\"titel\":\"Grundvand og drikkevandsinteresser i screeningen\",\"gaeldende_praksis\":\"Placering i et område med særlige drikkevandsinteresser indgår med betydelig vægt. Oplysninger om en aktuelt udnyttet drikkevandsforekomst kan begrunde en mere konkret vurdering af sårbarheden [U18]. Nævnet tilsidesætter ikke kommunens vurdering, når den konkret har inddraget områdets sårbarhed, fx lertykkelse og dæklag, samt forebyggende foranstaltninger og forureningsforhold [U18][U22][U38]. Det samme gælder, når projektet udføres over grundvandsspejlet uden grundvandssænkning [U41][U42][U51][U92], og når sænkningsberegninger viser påvirkning inden for den naturlige variation [U94][U103]. Ved dybe jordvarmeboringer, der gennembryder beskyttende lerlag, er tæt forsegling og særreguleringen i jordvarme- og boringsbekendtgørelsen tillagt vægt [U65][U68]. Vurderingen bedømmes efter forholdene på afgørelsestidspunktet [U33]. En senere påvirkning af grundvandet ændrer forudsætningen for screeningen [U41]. Omvendt har nævnet opretholdt en kommunes vurdering af miljøvurderingspligt for markvanding nær et vandværk med forsyningsproblemer, fordi datagrundlaget ikke gjorde det muligt at vurdere påvirkningen af grundvandsspejlet under tørke [U86]. Utilstrækkelig viden taler altså for miljøvurdering.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U18\",\"U22\",\"U86\",\"U103\"],\"stoettende\":[\"U33\",\"U37\",\"U38\",\"U41\",\"U42\",\"U44\",\"U51\",\"U65\",\"U68\",\"U92\",\"U94\"],\"afvigende\":[]},{\"titel\":\"Afværgeforanstaltninger og forholdet mellem screening og tilladelser/vilkår\",\"gaeldende_praksis\":\"Afværgeforanstaltninger, der er beskrevet i ansøgningen, kan indgå i screeningen og skal anføres i begrundelsen (§ 21, stk. 2). Muligheden for at begrænse indvirkningerne er et selvstændigt screeningskriterium [U29][U93]. Myndigheden kan inddrage bygherrens tilrettelæggelse af arbejdet, fx underboring og beredskabsplan [U80], samt projektets særkender som støvfiltre, granulatfang og vanding [U55][U72][U77]. En screeningsafgørelse er ikke en tilladelse og erstatter ikke andre tilladelser. Vilkår til forebyggelse af forurening hører hjemme i en efterfølgende godkendelse eller tilladelse [U12][U32][U33][U53][U72]. Nævnet har lagt vægt på risikobegrænsende vilkår i en meddelt eller eksisterende miljøgodkendelse eller spildevandstilladelse [U17][U19][U21][U58] og på konkrete beregninger af sikringsforanstaltninger som en jordvold ved tankbrud [U60].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U29\",\"U72\",\"U80\",\"U12\"],\"stoettende\":[\"U17\",\"U19\",\"U21\",\"U32\",\"U33\",\"U53\",\"U55\",\"U58\",\"U60\",\"U77\",\"U93\"],\"afvigende\":[]},{\"titel\":\"Kumulation og afgrænsning af det samlede projekt\",\"gaeldende_praksis\":\"Myndigheden skal i screeningen identificere og vurdere kumulative påvirkninger med andre eksisterende, godkendte eller planlagte projekter. Nævnet har fundet vurderingen tilstrækkelig, når screeningsskemaet behandler kumulation [U48] og andre anlæg i området er identificeret [U31]. Det samme gælder, når lugtberegninger medtager bidrag fra både projektet og naboanlægget [U59], og når projektet er vurderet sammen med eksisterende og planlagte projekter, herunder for støj [U85]. Fravær af kumulation kan begrundes med, at projektet forstærker allerede eksisterende anlæg [U24][U27], eller at påvirkningen er lokal og reversibel [U67][U71]. Et nærliggende anlæg, der ikke er en forudsætning for projektet, og hvis godkendelse er uafhængig heraf, er ikke nødvendigt forbundet med projektet [U59]. Tilhørende anlæg som et regnvandssystem kan screenes samlet med hovedprojektet [U85].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U59\",\"U85\",\"U31\",\"U27\"],\"stoettende\":[\"U9\",\"U24\",\"U48\",\"U67\",\"U71\"],\"afvigende\":[]},{\"titel\":\"Referencegrundlag for screeningen – faktiske lovlige forhold og ændringer af tilladte anlæg\",\"gaeldende_praksis\":\"Ved vurderingen af miljøvurderingspligt tages udgangspunkt i de faktiske, lovlige forhold [U40][U47]. Er de faktiske forhold opstået ved en praksis i strid med vandløbsregulativet, som ikke har været vurderet, skal screeningen vurdere ændringen fra de regulativfastsatte forhold. En screening alene ud fra de faktiske forhold er da truffet på et forkert grundlag og ophæves [U40]. Hvor den opmålte bund er dybere end regulativets, og der bibeholdes en overdybde, har kommunen derimod lagt de faktiske lovlige forhold til grund [U47]. Ved ændring af et allerede tilladt anlæg er det ændringen i forhold til det tilladte, der skal vurderes [U23]. Det kan tillægges vægt, at projektet ikke ændrer eksisterende forhold [U14], at tilladelsen alene er en sammenskrivning af tidligere afgørelser [U11], eller at affaldsoplaget falder uden nye affaldstyper [U101]. Praksis er sparsom og meget faktumafhængig.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U40\",\"U47\",\"U23\"],\"stoettende\":[\"U11\",\"U14\",\"U101\"],\"afvigende\":[]},{\"titel\":\"Bilag IV-arter og beskyttet natur i screeningen\",\"gaeldende_praksis\":\"Tilstedeværelse af bilag IV-arter fører til miljøvurderingspligt, i det omfang projektet antages at kunne forstyrre arterne væsentligt, både inden for og uden for internationale beskyttelsesområder [U45][U74][U87]. Der kan ikke træffes screeningsafgørelse, hvis projektet kan beskadige eller ødelægge yngle- eller rasteområder [U87]. Afgørende er, om den økologiske funktionalitet af netværket af lokaliteter opretholdes [U43]. Nævnet tilsidesætter ikke vurderingen, når myndigheden konkret har inddraget registreringer og afstand til levesteder [U43][U74][U79][U87], ny viden og planlagte faunapassager [U34], og arealanvendelse og vandstandsforhold [U13][U45]. Det gælder også ved planscreening, når planområdet er indskrænket af hensyn til naturen [U4].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U87\",\"U45\",\"U43\",\"U34\"],\"stoettende\":[\"U4\",\"U13\",\"U74\",\"U79\"],\"afvigende\":[]},{\"titel\":\"Høring af berørte myndigheder forud for screening\",\"gaeldende_praksis\":\"Den myndighed, der foretager screeningen, udpeger efter forarbejderne selv de berørte myndigheder [U99][U102]. Det er ikke en tilsidesættelse af høringskravet, at kommunen ved et spildevandsplantillæg, der alene ændrer ledningsplacering, kun har hørt sine egne fagteams [U99]. Et vandværk er ikke berørt myndighed, når kommunen ud fra afstand og sænkningsberegninger har vurderet, at projektet ikke har betydning for indvindingen [U102]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U99\",\"U102\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Inddragelse af myndighedens oplysninger afgivet under klagesagen\",\"gaeldende_praksis\":\"Nævnet har inddraget supplerende oplysninger, som myndigheden er fremkommet med under klagesagen, og har på det grundlag ikke tilsidesat screeningen. Det gælder både for grundvandsforhold [U3] og for risikoen for svovlbrinte ved en dybdeboring [U83]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U83\",\"U3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Kompetence til VVM-screening af projekter på søterritoriet i erhvervshavne\",\"gaeldende_praksis\":\"Kommunalbestyrelsens VVM-kompetence efter miljøvurderingslovens § 17, stk. 1, omfatter alene projekter på land. Projekter på søterritoriet inden for en erhvervshavns havneområde hører under Trafik-, Bygge- og Boligstyrelsen efter havne-VVM-bekendtgørelsen. En kommunal screeningsafgørelse herom lider af en væsentlig retlig mangel og ophæves [U10].\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelsen er fra 2019 og bygger på § 17, stk. 1, før lovændringen pr. 1. januar 2021, der bl.a. ændrede §§ 17-28.\",\"ledende\":[\"U10\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:32",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Screeningens karakter og nævnets prøvelse af myndighedens faglige skøn ved projektscreening\",\"gaeldende_praksis\":\"Nævnet lægger fast til grund, at en screening er en foreløbig vurdering af, om en væsentlig indvirkning på miljøet er påregnelig. Den skal kunne træffes ret hurtigt på grundlag af bygherrens oplysninger, foreliggende viden og almene erfaringer, og der må derfor accepteres et vist spillerum. Behov for mere indgående undersøgelser taler for miljøvurderingspligt [U8][U9][U11][U14][U18][U22][U29][U104]. Nævnet prøver alene retlige spørgsmål [U8][U58]. Det tilsidesætter ikke myndighedens faglige vurdering, når myndigheden konkret har vurderet det ansøgte projekts indvirkning ud fra de relevante screeningskriterier (bilag 3 i VVM-bekendtgørelsen, nu bilag 6 til miljøvurderingsloven) [U8][U13][U17][U25][U28][U37][U40][U45][U58][U74][U80][U90][U102]. Det er det ansøgte projekt, der danner grundlag for vurderingen [U14][U22]. Ændres projektet senere, eller ændres forudsætningerne, skal der foretages en fornyet vurdering [U42][U58]. Miljøvurderingsloven stiller ikke krav om visualiseringer i en screening [U85]. Spillerummet virker i begge retninger: Kunne datagrundlaget og beregningsværktøjet ikke belyse påvirkningen af grundvandsspejlet under tørke, opretholdt nævnet kommunens vurdering af, at projektet kan påvirke miljøet væsentligt [U87]. Afgørende for udfaldet er derfor, om myndigheden har forholdt sig konkret til de påvirkninger, der er relevante for projektet. Ophævelse sker, hvor vurderingen bygger på mangelfulde undersøgelser, på et forkert referencegrundlag eller på generelle henvisninger frem for en konkret vurdering [U26][U41][U50][U76][U77] (se de særskilte linjer).\",\"udvikling\":\"Standardformuleringen om foreløbig vurdering og spillerum blev anvendt fra 2018 under planlovens § 11 g og VVM-bekendtgørelsen [U8][U9][U11][U17]. Den er videreført uændret under miljøvurderingslovens § 21 fra 2020 og frem [U13][U14][U104]. Skiftet af retsgrundlag har ikke ændret nævnets prøvelse.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U14\",\"U22\",\"U87\",\"U104\"],\"stoettende\":[\"U8\",\"U9\",\"U11\",\"U13\",\"U17\",\"U18\",\"U25\",\"U28\",\"U29\",\"U37\",\"U40\",\"U42\",\"U45\",\"U58\",\"U74\",\"U80\",\"U85\",\"U90\",\"U102\"],\"afvigende\":[]},{\"titel\":\"Screening af planer og programmer (SMV) — bilagskriterier og planens karakter\",\"gaeldende_praksis\":\"Ved screening af planer skal der tages hensyn til kriterierne i lovens bilag (tidligere bilag 2, nu bilag 3). Nævnet foretager en samlet vurdering af planens karakter, omfang og beliggenhed og tilsidesætter ikke kommunens faglige vurdering, når screeningen behandler de relevante påvirkninger [U1][U4][U5][U7]. Der er lagt vægt på:\\n- beliggenhed i eksisterende havne-, skole- eller sommerhusområder [U1][U4][U5];\\n- at planområdet var indskrænket af hensyn til naturen [U4];\\n- at planen ikke sætter rammer for projekter, der kan forventes at få væsentlig indvirkning [U7].\\n\\nSærlige lokaliseringshensyn fritager ikke kommunen for at tage stilling til påvirkningen af grundvand og særlige drikkevandsinteresser [U3]. En miljøscreening er en oversigtlig vurdering. Den behøver ikke indeholde en fuldstændig opregning af planens delelementer, når de væsentligste foranstaltninger er inddraget. Planens indhold, herunder overholdelse af anden lovgivning, kan ikke prøves under en klage over screeningen [U36]. Et tillæg, der alene ændrer ledningsplacering uden at ændre effekten af en tidligere miljøvurderet plan, er ikke miljøvurderingspligtigt, når områdets sårbarhed (OSD, § 3-natur) er inddraget [U101]. Det er ikke en mangel, at en positiv virkning tydeligt er angivet som betinget og ikke indtræder [U64].\",\"udvikling\":\"Afgørelserne fra 2012-2016 er truffet efter den dagældende lov om miljøvurdering af planer og programmer [U1][U3][U4][U5][U7]. Fra 2022 er de truffet efter miljøvurderingslovens §§ 8 og 10 [U36][U64][U101]. Der er tale om et lovskift, ikke en ændring af nævnets prøvelse.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U1\",\"U7\",\"U36\",\"U101\"],\"stoettende\":[\"U3\",\"U4\",\"U5\",\"U64\"],\"afvigende\":[]},{\"titel\":\"Prøvelse af miljørapporter og miljøkonsekvensrapporter\",\"gaeldende_praksis\":\"Nævnet tilsidesætter ikke myndighedens faglige skøn over relevante parametre og omfanget af vurderingerne i en miljørapport for planer, når rapporten er udarbejdet og gennemgået [U2][U6]. For et landsplandirektiv om mobilmaster var det ikke en retlig mangel, at sundhedsvurderingen tog udgangspunkt i grænseværdier baseret på EU-grænseværdier, når den aktuelle viden ikke viser en sammenhæng mellem stråling og helbredsmæssige lidelser [U62]. For miljøkonsekvensrapporter godkendes vurderingen, når rapporten beskriver og vurderer risikoen, fx for forurening af jord og vand eller afledning af overfladevand. Der lægges vægt på, at der er forebyggende vilkår eller en udledningstilladelse fra den kompetente myndighed [U55][U99]. Dokumentation for overholdelse af vilkår antages alene at være relevant for tilsynsmyndigheden [U99]. Myndigheden skal gennemgå rapporten med fornøden ekspertise. At vurderingerne på enkelte punkter er utilstrækkelige, viser ikke i sig selv manglende ekspertise [U63]. Praksis er sparsom og spredt over forskellige plan- og projekttyper.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U62\",\"U99\",\"U63\"],\"stoettende\":[\"U2\",\"U6\",\"U55\"],\"afvigende\":[]},{\"titel\":\"Grundvand og drikkevandsinteresser i screeningen\",\"gaeldende_praksis\":\"Placering i et område med særlige drikkevandsinteresser indgår med betydelig vægt i screeningen. Oplysninger om en aktuelt udnyttet drikkevandsforekomst kan begrunde en mere konkret vurdering af sårbarheden [U19]. Kommunen kan ikke undlade at tage stilling til grundvandet med henvisning til særlige lokaliseringshensyn [U3].\\n\\nNævnet tilsidesætter ikke vurderingen, når myndigheden konkret har inddraget forhold som:\\n- placering i forhold til OSD, indvindingsoplande og vandværker;\\n- dæklag og geologi;\\n- sænkningsberegninger;\\n- forebyggende foranstaltninger som tæt forsegling, befæstelse og opsamling;\\n- at der ikke graves eller sænkes under grundvandsspejlet\\n[U19][U22][U23][U38][U39][U42][U43][U52][U66][U69][U93][U95][U104].\\n\\nDet forhold, der lå til grund på afgørelsestidspunktet, er afgørende. Et senere ændret indvindingsopland, der bygger på nedlagte boringer, ændrer ikke vurderingen [U34]. Risikoforhold, der reguleres i særlige regelsæt (jordvarme- og boringsbekendtgørelsen), kan indgå [U66][U69]. Er datagrundlaget utilstrækkeligt til at vurdere påvirkningen af en sårbar almen vandforsyning, kan det bære en vurdering af, at projektet kan påvirke miljøet væsentligt [U87]. U66 og U69 synes at gengive parallelle afgørelser af samme dato og tæller ikke som selvstændig bekræftelse.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U19\",\"U87\",\"U104\",\"U3\"],\"stoettende\":[\"U22\",\"U23\",\"U34\",\"U38\",\"U39\",\"U42\",\"U43\",\"U52\",\"U54\",\"U66\",\"U69\",\"U93\",\"U95\"],\"afvigende\":[]},{\"titel\":\"Påvirkning af vandområder og miljømål — krav om konkret vurdering af kvalitetselementer\",\"gaeldende_praksis\":\"Ved screening skal myndigheden konkret vurdere et projekts betydning for et berørt overfladevandområde, dets kvalitetselementer og miljømål. Det gælder særligt, hvor miljøkvalitetsnormerne ikke er opfyldt [U50][U76][U77]. Generelle henvisninger er ikke tilstrækkelige og udgør en væsentlig retlig mangel, der fører til ophævelse og hjemvisning. Det gælder fx henvisninger til:\\n- en anden myndigheds afgørelse [U50];\\n- at målsætningen ikke hindres [U76];\\n- at der kun udledes sædvanligt tag- og overfladevand, når stofferne allerede er overskredet i recipienten [U77].\\n\\nTilsvarende ophævede nævnet en screening, hvor vurderingen af ålegræs i havmiljøet byggede på mangelfulde undersøgelser [U26]. I sager om tilladelse efter miljøkonsekvensvurdering er enhver forringelse af et element i laveste klasse en forringelse, også midlertidigt. Overløb skal vurderes ud fra koncentrationen på overløbstidspunktet og hyppigheden; en årsmiddelberegning er ikke retvisende [U97]. Omvendt fastholdes vurderingen, når myndigheden har dokumenteret, at miljøkvalitetskrav og PNEC-værdier overholdes, med vilkår og kumulative kilder indregnet [U96]. Det samme gælder, når den har forholdt sig konkret til data om forurening af det udledte vand [U105] eller til vandområdets målsætning og indsatsprogram [U47][U55]. Udfaldet afhænger af, om der foreligger en konkret, stofspecifik vurdering.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U77\",\"U97\",\"U50\",\"U76\"],\"stoettende\":[\"U26\",\"U96\",\"U105\",\"U47\",\"U55\"],\"afvigende\":[]},{\"titel\":\"Referencegrundlaget ved screening — faktiske lovlige forhold og ændringer af tilladte anlæg\",\"gaeldende_praksis\":\"Ved vurderingen af miljøvurderingspligt tages udgangspunkt i de faktiske, lovlige forhold [U41][U48]. Er de faktiske forhold opstået ved en praksis, der strider mod vandløbsregulativet og ikke har været vurderet, skal screeningen vurdere ændringen fra de regulativfastsatte forhold. En screening alene ud fra de eksisterende faktiske forhold er i så fald truffet på forkert grundlag [U41]. Ligger de faktiske forhold inden for regulativets rammer (overdybde), er det korrekt at tage udgangspunkt i dem [U48]. Ved ændring af et allerede tilladt anlæg er det ændringen i forhold til det tilladte, der skal vurderes [U24]. Det har betydning, at projektet ikke ændrer eksisterende forhold [U11][U14]. Forholdene på afgørelsestidspunktet er afgørende [U34]. Praksis bygger på få afgørelser og afhænger af lovligheden af de eksisterende forhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U41\",\"U48\",\"U24\"],\"stoettende\":[\"U34\",\"U14\",\"U11\"],\"afvigende\":[]},{\"titel\":\"Bilag IV-arter og beskyttet natur i screeningen\",\"gaeldende_praksis\":\"Tilstedeværelse af bilag IV-arter fører til miljøvurderingspligt, i det omfang projektet antages at kunne forstyrre arterne væsentligt, både inden for og uden for udpegede områder [U46][U75][U88]. Der kan ikke træffes screeningsafgørelse, hvis projektet kan beskadige eller ødelægge yngle- eller rasteområder [U88]. Ved vurderingen af beskadigelse er det afgørende, om den økologiske funktionalitet af netværket af lokaliteter kan opretholdes [U44].\\n\\nNævnet tilsidesætter ikke vurderingen, når myndigheden konkret har inddraget fx:\\n- registreringer eller fravær af registreringer;\\n- afstand til yngleområder;\\n- arealanvendelse og barriereeffekter;\\n- uændret vandstand eller vandløbstilstand;\\n- ny viden og faunapassager\\n[U13][U25][U28][U35][U44][U46][U75][U80][U88].\\n\\nDet samme gælder for § 3-natur og Natura 2000, når påvirkningen er konkret vurderet [U4][U16][U33][U74][U80].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U46\",\"U88\",\"U44\",\"U35\"],\"stoettende\":[\"U75\",\"U80\",\"U13\",\"U25\",\"U28\",\"U4\",\"U16\",\"U33\",\"U74\"],\"afvigende\":[]},{\"titel\":\"Kumulation og nødvendigt forbundne projekter\",\"gaeldende_praksis\":\"Screeningen skal omfatte kumulative påvirkninger. Nævnet tilsidesætter ikke vurderingen, når myndigheden har identificeret andre anlæg og projekter i området og vurderet den samlede påvirkning. Nævnet har lagt vægt på:\\n- kumulation med et tilknyttet husdyrbrug, herunder lugtberegninger med bidrag fra begge [U9][U60];\\n- andre affaldsanlæg og ophørte emissionskilder [U32];\\n- eksisterende kystbeskyttelsesanlæg [U25][U28];\\n- andre jordvarmeanlæg med lokal og reversibel påvirkning [U68][U72];\\n- at screeningsskemaet behandler kumulation [U49].\\n\\nEt nærliggende anlæg, der ikke er en forudsætning for projektet, og hvis godkendelse er uafhængig, er ikke nødvendigt forbundet med det [U60]. Tilhørende anlæg, fx et regnvandssystem, er korrekt screenet sammen med hovedprojektet [U86]. U68 og U72 synes at være parallelle afgørelser af samme dato.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U60\",\"U86\",\"U32\"],\"stoettende\":[\"U9\",\"U25\",\"U28\",\"U49\",\"U68\",\"U72\"],\"afvigende\":[]},{\"titel\":\"Afværgeforanstaltninger, vilkår og screeningens forhold til tilladelser\",\"gaeldende_praksis\":\"Afværgeforanstaltninger, der er beskrevet i ansøgningen, kan indgå i screeningen og skal anføres i begrundelsen. Muligheden for at begrænse indvirkninger er et selvstændigt screeningskriterium [U30]. Myndigheden kan inddrage bygherrens tilrettelæggelse af arbejdet og påtænkte foranstaltninger, fx underboring med beredskabsplan [U81], befæstelse og opsamling [U19] eller granulatfang [U73]. Den kan også inddrage risikobegrænsning, der er sikret ved vilkår i en miljøgodkendelse eller udledningstilladelse [U18][U20][U22][U54]. En screeningsafgørelse er ikke en tilladelse og erstatter ikke andre tilladelser eller dispensationer [U12][U33][U34][U73]. Vilkår til forebyggelse af forurening fastsættes derfor i en efterfølgende godkendelse eller tilladelse, ikke i screeningsafgørelsen [U12][U54][U73]. Støvgener, der er tidsbegrænsede og kan afhjælpes ved vanding, kan godtages [U92][U94].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U30\",\"U73\",\"U81\",\"U54\"],\"stoettende\":[\"U12\",\"U18\",\"U19\",\"U20\",\"U22\",\"U33\",\"U34\",\"U56\",\"U92\",\"U94\"],\"afvigende\":[]},{\"titel\":\"Luftforurening, støv, lugt og støj — vurdering ud fra vejledende grænseværdier\",\"gaeldende_praksis\":\"Nævnet tilsidesætter ikke screeningsvurderingen af luft-, støv-, lugt- og støjpåvirkning, når myndigheden har sammenholdt projektets forventede emissioner med relevante kriterier og vurderet, at de kan overholdes. Det gælder fx:\\n- luftvejledningen og vejledende grænseværdier [U31][U56][U78][U83];\\n- standardvilkår [U15];\\n- MCP-bekendtgørelsen [U21];\\n- lugtgrænser i eksisterende miljøgodkendelse og lugtberegninger [U59][U102];\\n- støjberegninger efter Miljøstyrelsens vejledning [U102].\\n\\nRensningsforanstaltninger og støvdæmpende tiltag indgår [U20][U30][U56][U78][U94]. Midlertidige eller tidsbegrænsede gener tillægges betydning [U83][U92]. For PCB ved flatning var det tilstrækkeligt, at standardvilkårene for aktiviteten ikke regulerer PCB [U15].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U31\",\"U15\",\"U78\",\"U102\"],\"stoettende\":[\"U20\",\"U21\",\"U24\",\"U30\",\"U56\",\"U59\",\"U83\",\"U92\",\"U94\"],\"afvigende\":[]},{\"titel\":\"Høring af berørte myndigheder ved screening\",\"gaeldende_praksis\":\"Den myndighed, der foretager screeningen, udpeger efter forarbejderne selv de berørte myndigheder [U100][U103]. Nævnet har godtaget, at en kommune ved et plantillæg alene hørte egne fagteams, når tillægget kun ændrede placeringen af allerede planlagte ledninger [U100]. Nævnet har også godtaget, at et vandværk ikke blev anset for berørt myndighed, når kommunen ud fra afstand og sænkningsberegninger havde vurderet, at projektet ikke påvirker vandværkets indvinding [U103]. Praksis er sparsom og knytter sig til, om projektet konkret kan berøre myndighedens interesser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U100\",\"U103\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Kommunal VVM-kompetence ved projekter på søterritoriet i erhvervshavne\",\"gaeldende_praksis\":\"Kommunalbestyrelsens VVM-kompetence efter miljøvurderingslovens § 17, stk. 1, omfatter alene projekter på land. Projekter på søterritoriet inden for en erhvervshavns havneområde, fx på en flydedok, hører under Trafik-, Bygge- og Boligstyrelsen efter havne-VVM-bekendtgørelsen. En kommunal screeningsafgørelse herom lider af en væsentlig retlig mangel og ophæves [U10].\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger på en enkelt afgørelse fra 2019, og miljøvurderingslovens § 17 er ændret ved lov nr. 2192 med virkning fra 2021, uden at praksis er bekræftet herefter.\",\"ledende\":[\"U10\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Inddragelse af myndighedens oplysninger afgivet under klagesagen\",\"gaeldende_praksis\":\"Nævnet har inddraget oplysninger, som myndigheden er fremkommet med under klagesagen, ved vurderingen af, om screeningen er tilstrækkelig. Det skete ved en grundvandsvurdering, der i selve screeningen kun henviste til lokaliseringshensyn [U3], og ved risikoen for svovlbrinte ved en dybdeboring [U84]. I begge tilfælde blev screeningen herefter ikke tilsidesat. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U84\",\"U3\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Prøvelse af screeningsafgørelser for projekter – foreløbig vurdering og myndighedens spillerum",
-   "gaeldende_praksis": "Nævnet prøver alene retlige spørgsmål ved klager over screeningsafgørelser [c262348b-8c0c-4a21-9f76-84216982274d#rs3][38862b6b-8b04-4ba5-b4e2-7d15a06d1ac3#rs4][34714364-05e9-48ec-b288-c80f2565ae43#rs4]. Det gennemgående udgangspunkt er, at en screening er en foreløbig vurdering af, om en væsentlig miljøpåvirkning er påregnelig. Den skal kunne træffes ret hurtigt på grundlag af bygherrens oplysninger, foreliggende viden og almene erfaringer, og der må derfor accepteres et vist spillerum for vurderingen [38862b6b-8b04-4ba5-b4e2-7d15a06d1ac3#rs4][c4138ebe-aac8-405c-9052-f91756407209#rs2][eb4b3ad5-99bf-455d-95d9-4e0b029889c2#rs3][c9c721f1-1d6b-4edc-b5b4-ddd461be0c85#rs1][37b858f7-1eb8-4df5-a5fc-11c51de9313a#rs2][ba30556e-7d10-4843-8607-f6118e6ef4fd#rs2][fe1f3f9b-08c6-498a-b28a-2c0489f22207#rs2]. Har myndigheden behov for mere indgående undersøgelser, taler det for miljøvurderingspligt [38862b6b-8b04-4ba5-b4e2-7d15a06d1ac3#rs4][c9c721f1-1d6b-4edc-b5b4-ddd461be0c85#rs1][1b800739-7d93-4eb4-8c07-d47a23680175#rs1][3b3d1318-40a7-42be-a92e-b7c4465e2687#rs2][94938c13-2105-47b8-90ea-8bfb0b4b1df8#rs1][26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs5][27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs3]. Det afgørende for udfaldet er, om myndigheden konkret har vurderet det ansøgte projekts indvirkning ud fra de relevante screeningskriterier (tidligere bilag 3 til VVM-bekendtgørelsen, nu bilag 6 til miljøvurderingsloven) [eb4b3ad5-99bf-455d-95d9-4e0b029889c2#rs3][6d8ae0cd-ef32-4ec4-81fb-f51415be4bdc#rs2][558f1771-1ad8-49f1-b9b0-01f70831b545#rs3][acf1718e-67d9-4e3a-8be0-7cbf7d18911a#rs2][ba30556e-7d10-4843-8607-f6118e6ef4fd#rs2][f2fd2515-4355-4173-8c80-fb0a3af0809e#rs3][e0a19481-62f9-4416-96d9-c53d1203806e#rs2][1e731f64-66ce-408e-9c93-94ab62e1f382#rs2][26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs5]. Grundlaget for vurderingen er det ansøgte projekt [3b3d1318-40a7-42be-a92e-b7c4465e2687#rs2][34714364-05e9-48ec-b288-c80f2565ae43#rs4]. Ændres projektet senere, skal der foretages en fornyet vurdering [34714364-05e9-48ec-b288-c80f2565ae43#rs4]. Nævnet har bl.a. lagt vægt på konkrete erfaringer med projektet [eb4b3ad5-99bf-455d-95d9-4e0b029889c2#rs3] og på sammenholdelse med vejledende grænseværdier og vejledninger for luft, støj og lugt [acf1718e-67d9-4e3a-8be0-7cbf7d18911a#rs2][053fa67d-f033-41ad-a79c-24e71cfc8bbd#rs1][fd49a932-5687-4213-93ee-506c30b15554#rs1][7786c7e3-857a-4250-83e9-c16ec7149ffa#rs7][26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs5]. Det har også lagt vægt på, at påvirkningerne er midlertidige, lokale eller reversible [7786c7e3-857a-4250-83e9-c16ec7149ffa#rs7][85864f49-d154-45c1-a2ed-cf6e22619b2d#rs8][84290a4c-4a49-469f-bbea-832579afcbed#rs7], og på, at projektet ikke ændrer bestående ordninger [418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs6]. Der stilles ikke krav om visualiseringer i en screening [0d131d5b-68e5-4623-bf7f-9727f65ac435#rs6]. Når myndigheden har foretaget en sådan konkret vurdering, har nævnet i udvalget praktisk talt uden undtagelse ikke tilsidesat den. Ophævelser forekommer, hvor en konkret stillingtagen til et relevant forhold mangler (se linjen om vandområder og miljømål samt linjen om referencegrundlag).",
-   "udvikling": "Standarden blev formuleret under planlovens § 11 g og VVM-bekendtgørelsen (bilag 3) i 2018-2021 [38862b6b-8b04-4ba5-b4e2-7d15a06d1ac3#rs4][c4138ebe-aac8-405c-9052-f91756407209#rs2][eb4b3ad5-99bf-455d-95d9-4e0b029889c2#rs3][558f1771-1ad8-49f1-b9b0-01f70831b545#rs3]. Den er videreført uændret under miljøvurderingslovens § 21 og bilag 6 fra 2020 og frem [6d8ae0cd-ef32-4ec4-81fb-f51415be4bdc#rs2][c9c721f1-1d6b-4edc-b5b4-ddd461be0c85#rs1][3b3d1318-40a7-42be-a92e-b7c4465e2687#rs2][26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs5][27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs3]. Skiftet af hjemmel ved miljøvurderingsloven i 2017 og ændringerne i 2021 er lovskift uden ændring i nævnets prøvelsesstandard.",
+   "titel": "Screeningens karakter og nævnets prøvelse af myndighedens faglige skøn ved projektscreening",
+   "gaeldende_praksis": "Nævnet lægger fast til grund, at en screening er en foreløbig vurdering af, om en væsentlig indvirkning på miljøet er påregnelig. Den skal kunne træffes ret hurtigt på grundlag af bygherrens oplysninger, foreliggende viden og almene erfaringer, og der må derfor accepteres et vist spillerum. Behov for mere indgående undersøgelser taler for miljøvurderingspligt [38862b6b-8b04-4ba5-b4e2-7d15a06d1ac3#rs4][c4138ebe-aac8-405c-9052-f91756407209#rs2][eb4b3ad5-99bf-455d-95d9-4e0b029889c2#rs3][c9c721f1-1d6b-4edc-b5b4-ddd461be0c85#rs1][37b858f7-1eb8-4df5-a5fc-11c51de9313a#rs2][3b3d1318-40a7-42be-a92e-b7c4465e2687#rs2][ba30556e-7d10-4843-8607-f6118e6ef4fd#rs2][27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs3]. Nævnet prøver alene retlige spørgsmål [38862b6b-8b04-4ba5-b4e2-7d15a06d1ac3#rs4][34714364-05e9-48ec-b288-c80f2565ae43#rs4]. Det tilsidesætter ikke myndighedens faglige vurdering, når myndigheden konkret har vurderet det ansøgte projekts indvirkning ud fra de relevante screeningskriterier (bilag 3 i VVM-bekendtgørelsen, nu bilag 6 til miljøvurderingsloven) [38862b6b-8b04-4ba5-b4e2-7d15a06d1ac3#rs4][6d8ae0cd-ef32-4ec4-81fb-f51415be4bdc#rs2][558f1771-1ad8-49f1-b9b0-01f70831b545#rs3][4c98f4a5-4c8d-41b8-b308-d74b8bd7991a#rs1][0f87d01e-4baf-42a1-877d-a22b823c35d8#rs1][f2fd2515-4355-4173-8c80-fb0a3af0809e#rs3][e0a19481-62f9-4416-96d9-c53d1203806e#rs2][7c03db57-79d9-49f6-acfc-3d08fee98fe0#rs1][34714364-05e9-48ec-b288-c80f2565ae43#rs4][94938c13-2105-47b8-90ea-8bfb0b4b1df8#rs1][1e731f64-66ce-408e-9c93-94ab62e1f382#rs2][0f68730f-e450-4335-b033-1de8390670ae#rs2][26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs5]. Det er det ansøgte projekt, der danner grundlag for vurderingen [c9c721f1-1d6b-4edc-b5b4-ddd461be0c85#rs1][3b3d1318-40a7-42be-a92e-b7c4465e2687#rs2]. Ændres projektet senere, eller ændres forudsætningerne, skal der foretages en fornyet vurdering [14bd87dd-3828-4da9-a903-db5cd612d0d5#rs5][34714364-05e9-48ec-b288-c80f2565ae43#rs4]. Miljøvurderingsloven stiller ikke krav om visualiseringer i en screening [0d131d5b-68e5-4623-bf7f-9727f65ac435#rs6]. Spillerummet virker i begge retninger: Kunne datagrundlaget og beregningsværktøjet ikke belyse påvirkningen af grundvandsspejlet under tørke, opretholdt nævnet kommunens vurdering af, at projektet kan påvirke miljøet væsentligt [e43c7305-496d-47a6-9ea5-16fbb4ad90f3#rs2]. Afgørende for udfaldet er derfor, om myndigheden har forholdt sig konkret til de påvirkninger, der er relevante for projektet. Ophævelse sker, hvor vurderingen bygger på mangelfulde undersøgelser, på et forkert referencegrundlag eller på generelle henvisninger frem for en konkret vurdering [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs2][07798e38-1b3c-414c-bfda-32d20b58378e#rs1][c110062f-0c4b-4f39-96e4-600e82d3b662#rs1][9a2269be-1c3a-4924-b77d-624797b47719#rs2][8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs2] (se de særskilte linjer).",
+   "udvikling": "Standardformuleringen om foreløbig vurdering og spillerum blev anvendt fra 2018 under planlovens § 11 g og VVM-bekendtgørelsen [38862b6b-8b04-4ba5-b4e2-7d15a06d1ac3#rs4][c4138ebe-aac8-405c-9052-f91756407209#rs2][eb4b3ad5-99bf-455d-95d9-4e0b029889c2#rs3][558f1771-1ad8-49f1-b9b0-01f70831b545#rs3]. Den er videreført uændret under miljøvurderingslovens § 21 fra 2020 og frem [6d8ae0cd-ef32-4ec4-81fb-f51415be4bdc#rs2][c9c721f1-1d6b-4edc-b5b4-ddd461be0c85#rs1][27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs3]. Skiftet af retsgrundlag har ikke ændret nævnets prøvelse.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "38862b6b-8b04-4ba5-b4e2-7d15a06d1ac3#rs4",
     "c9c721f1-1d6b-4edc-b5b4-ddd461be0c85#rs1",
     "3b3d1318-40a7-42be-a92e-b7c4465e2687#rs2",
-    "26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs5",
+    "e43c7305-496d-47a6-9ea5-16fbb4ad90f3#rs2",
     "27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs3"
    ],
    "stoettende": [
+    "38862b6b-8b04-4ba5-b4e2-7d15a06d1ac3#rs4",
     "c4138ebe-aac8-405c-9052-f91756407209#rs2",
     "eb4b3ad5-99bf-455d-95d9-4e0b029889c2#rs3",
     "6d8ae0cd-ef32-4ec4-81fb-f51415be4bdc#rs2",
-    "1b800739-7d93-4eb4-8c07-d47a23680175#rs1",
     "558f1771-1ad8-49f1-b9b0-01f70831b545#rs3",
     "37b858f7-1eb8-4df5-a5fc-11c51de9313a#rs2",
-    "215f4f15-b0ba-4623-b34c-cbf5789b828c#rs3",
-    "acf1718e-67d9-4e3a-8be0-7cbf7d18911a#rs2",
-    "41c09fbb-dc3a-465d-9029-8c69303f2883#rs1",
-    "a30c829a-6990-4a9f-abf5-442710dc68c4#rs8",
+    "4c98f4a5-4c8d-41b8-b308-d74b8bd7991a#rs1",
+    "0f87d01e-4baf-42a1-877d-a22b823c35d8#rs1",
     "ba30556e-7d10-4843-8607-f6118e6ef4fd#rs2",
-    "053fa67d-f033-41ad-a79c-24e71cfc8bbd#rs1",
     "f2fd2515-4355-4173-8c80-fb0a3af0809e#rs3",
-    "fe0f0c55-880d-4c7d-88a9-7dce5e3f3243#rs3",
-    "67415f62-1da2-4da9-9f9d-4c37f4302cc4#rs2",
     "e0a19481-62f9-4416-96d9-c53d1203806e#rs2",
-    "57ee362c-8269-4490-afb3-dcd6a0c686b3#rs2",
+    "14bd87dd-3828-4da9-a903-db5cd612d0d5#rs5",
     "7c03db57-79d9-49f6-acfc-3d08fee98fe0#rs1",
-    "2b5f9eba-32dd-4612-be66-b89b4cd32e8c#rs3",
-    "418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs6",
     "34714364-05e9-48ec-b288-c80f2565ae43#rs4",
-    "c937c045-b58f-4bed-aa57-591f2115d989#rs2",
     "94938c13-2105-47b8-90ea-8bfb0b4b1df8#rs1",
-    "fd49a932-5687-4213-93ee-506c30b15554#rs1",
     "1e731f64-66ce-408e-9c93-94ab62e1f382#rs2",
-    "7786c7e3-857a-4250-83e9-c16ec7149ffa#rs4",
-    "7786c7e3-857a-4250-83e9-c16ec7149ffa#rs7",
     "0d131d5b-68e5-4623-bf7f-9727f65ac435#rs6",
-    "befd9403-eb0c-4b4d-8405-e2265c0358d9#rs6",
     "0f68730f-e450-4335-b033-1de8390670ae#rs2",
-    "85864f49-d154-45c1-a2ed-cf6e22619b2d#rs8",
-    "84290a4c-4a49-469f-bbea-832579afcbed#rs7",
-    "fe1f3f9b-08c6-498a-b28a-2c0489f22207#rs2"
+    "26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs5"
    ],
    "afvigende": [],
    "id": "pl-a32c94fbf161c2acf663-1",
@@ -185,20 +171,20 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Screening af planer og programmer (lokalplaner, indsatsplaner, spildevandsplantillæg)",
-   "gaeldende_praksis": "Ved screening af planer foretager nævnet en samlet vurdering af planens karakter, omfang og beliggenhed ud fra screeningskriterierne (tidligere bilag 2, nu bilag 3) [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs1][d5aeac7b-7402-4b57-a4a9-d7bfcf51dbb7#rs3]. Nævnet tilsidesætter ikke kommunens faglige vurdering, når screeningen har behandlet de relevante miljøforhold [20a4e865-71ac-4f24-a216-4eb2e0bf56dc#rs3][c262348b-8c0c-4a21-9f76-84216982274d#rs3]. Der er lagt vægt på beliggenhed i eksisterende havn eller i tilknytning til eksisterende skole og idrætsanlæg [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs1][c262348b-8c0c-4a21-9f76-84216982274d#rs3]. Der er også lagt vægt på, at området i den overordnede planlægning er udlagt til formålet [20a4e865-71ac-4f24-a216-4eb2e0bf56dc#rs3], og på, at planen ikke sætter rammer for projekter med væsentlig indvirkning [d5aeac7b-7402-4b57-a4a9-d7bfcf51dbb7#rs3]. Endelig er der lagt vægt på, at planområdet er indskrænket af hensyn til naturen [20a4e865-71ac-4f24-a216-4eb2e0bf56dc#rs3]. Særlige lokaliseringshensyn fritager ikke kommunen fra at tage stilling til grundvand og drikkevandsinteresser [e7224eda-8d09-4710-a25c-8e426e57de86#rs4]. En screening er et oversigtligt skøn og behøver ikke at opregne alle planens delelementer. Spørgsmål om planens indhold og overholdelse af anden lovgivning kan ikke prøves under en klage over screeningen [e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs6]. Et tillæg, der alene ændrer ledningsplacering uden at ændre effekten af en tidligere miljøvurderet plan, er ikke miljøvurderingspligtigt, når områdets sårbarhed er inddraget [a07464ba-d878-4336-8988-29710ad07ba6#rs3]. En screening, der tydeligt betinger en positiv virkning af en senere ekstensivering, er ikke mangelfuld [9ab09aad-4a5a-4bbe-bc71-14117b3bd754#rs4].",
-   "udvikling": "Afgørelserne fra 2012-2016 er truffet efter lov om miljøvurdering af planer og programmer § 4, stk. 2, og bilag 2 [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs1][20a4e865-71ac-4f24-a216-4eb2e0bf56dc#rs3][d5aeac7b-7402-4b57-a4a9-d7bfcf51dbb7#rs3]. Fra 2022 er de truffet efter miljøvurderingslovens § 10 og bilag 3 [e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs6][a07464ba-d878-4336-8988-29710ad07ba6#rs3]. Der er tale om et lovskift uden ændring i prøvelsens karakter.",
+   "titel": "Screening af planer og programmer (SMV) — bilagskriterier og planens karakter",
+   "gaeldende_praksis": "Ved screening af planer skal der tages hensyn til kriterierne i lovens bilag (tidligere bilag 2, nu bilag 3). Nævnet foretager en samlet vurdering af planens karakter, omfang og beliggenhed og tilsidesætter ikke kommunens faglige vurdering, når screeningen behandler de relevante påvirkninger [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs1][20a4e865-71ac-4f24-a216-4eb2e0bf56dc#rs3][c262348b-8c0c-4a21-9f76-84216982274d#rs3][d5aeac7b-7402-4b57-a4a9-d7bfcf51dbb7#rs3]. Der er lagt vægt på:\n- beliggenhed i eksisterende havne-, skole- eller sommerhusområder [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs1][20a4e865-71ac-4f24-a216-4eb2e0bf56dc#rs3][c262348b-8c0c-4a21-9f76-84216982274d#rs3];\n- at planområdet var indskrænket af hensyn til naturen [20a4e865-71ac-4f24-a216-4eb2e0bf56dc#rs3];\n- at planen ikke sætter rammer for projekter, der kan forventes at få væsentlig indvirkning [d5aeac7b-7402-4b57-a4a9-d7bfcf51dbb7#rs3].\n\nSærlige lokaliseringshensyn fritager ikke kommunen for at tage stilling til påvirkningen af grundvand og særlige drikkevandsinteresser [e7224eda-8d09-4710-a25c-8e426e57de86#rs4]. En miljøscreening er en oversigtlig vurdering. Den behøver ikke indeholde en fuldstændig opregning af planens delelementer, når de væsentligste foranstaltninger er inddraget. Planens indhold, herunder overholdelse af anden lovgivning, kan ikke prøves under en klage over screeningen [e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs6]. Et tillæg, der alene ændrer ledningsplacering uden at ændre effekten af en tidligere miljøvurderet plan, er ikke miljøvurderingspligtigt, når områdets sårbarhed (OSD, § 3-natur) er inddraget [a07464ba-d878-4336-8988-29710ad07ba6#rs3]. Det er ikke en mangel, at en positiv virkning tydeligt er angivet som betinget og ikke indtræder [9ab09aad-4a5a-4bbe-bc71-14117b3bd754#rs4].",
+   "udvikling": "Afgørelserne fra 2012-2016 er truffet efter den dagældende lov om miljøvurdering af planer og programmer [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs1][e7224eda-8d09-4710-a25c-8e426e57de86#rs4][20a4e865-71ac-4f24-a216-4eb2e0bf56dc#rs3][c262348b-8c0c-4a21-9f76-84216982274d#rs3][d5aeac7b-7402-4b57-a4a9-d7bfcf51dbb7#rs3]. Fra 2022 er de truffet efter miljøvurderingslovens §§ 8 og 10 [e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs6][9ab09aad-4a5a-4bbe-bc71-14117b3bd754#rs4][a07464ba-d878-4336-8988-29710ad07ba6#rs3]. Der er tale om et lovskift, ikke en ændring af nævnets prøvelse.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs1",
-    "e7224eda-8d09-4710-a25c-8e426e57de86#rs4",
     "d5aeac7b-7402-4b57-a4a9-d7bfcf51dbb7#rs3",
     "e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs6",
     "a07464ba-d878-4336-8988-29710ad07ba6#rs3"
    ],
    "stoettende": [
+    "e7224eda-8d09-4710-a25c-8e426e57de86#rs4",
     "20a4e865-71ac-4f24-a216-4eb2e0bf56dc#rs3",
     "c262348b-8c0c-4a21-9f76-84216982274d#rs3",
     "9ab09aad-4a5a-4bbe-bc71-14117b3bd754#rs4"
@@ -211,21 +197,21 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Miljørapport og miljøkonsekvensrapport – omfang, faglig vurdering og myndighedens gennemgang",
-   "gaeldende_praksis": "Nævnet tilsidesætter ikke myndighedens faglige skøn over, hvilke parametre der er relevante, og hvor omfattende vurderingerne i en miljørapport skal være [d95f45c0-63b9-48f7-a857-28dcd857c4b8#rs3][26c4f156-d333-4960-9cb4-ac2d5018a6df#rs3]. Ved et overordnet landsplandirektiv kan vurderingen af sundhedspåvirkning tage udgangspunkt i grænseværdier baseret på EU-grænseværdier og den aktuelle videnskabelige viden [6a91f24a-deb5-4f22-a900-80ba61e144f7#rs6]. For miljøkonsekvensrapporter har nævnet godtaget vurderinger, hvor rapporten beskriver påvirkningen, og hvor myndigheden har inddraget en anden myndigheds udledningstilladelse med vilkår [8e75cda1-a2ab-4d72-9f81-9b5202f456ef#rs3] eller fastsat forebyggende vilkår [91ecea21-b3ec-4824-9629-5eaf6d70e101#rs8]. Dokumentation for overholdelse af vilkår er alene relevant for tilsynsmyndigheden [91ecea21-b3ec-4824-9629-5eaf6d70e101#rs8]. Myndigheden skal gennemgå rapporten med fornøden ekspertise. At vurderingerne på enkelte punkter er utilstrækkelige, viser ikke i sig selv manglende ekspertise [32fa2ae8-82ff-4933-ad39-c6636e4ba44c#rs15]. Praksis er sparsom og knytter sig til konkrete forhold. Om krav til vurdering af overløb til vandområder i en miljøkonsekvensrapport, se linjen om vandområder.",
-   "udvikling": "Miljørapporterne fra 2012 og 2015 er bedømt efter den tidligere lov om miljøvurdering af planer og programmer [d95f45c0-63b9-48f7-a857-28dcd857c4b8#rs3][26c4f156-d333-4960-9cb4-ac2d5018a6df#rs3]. Afgørelserne fra 2024-2026 er truffet efter miljøvurderingsloven [8e75cda1-a2ab-4d72-9f81-9b5202f456ef#rs3][6a91f24a-deb5-4f22-a900-80ba61e144f7#rs6][91ecea21-b3ec-4824-9629-5eaf6d70e101#rs8]. Der ses ingen ændring i nævnets tilbageholdende prøvelse.",
+   "titel": "Prøvelse af miljørapporter og miljøkonsekvensrapporter",
+   "gaeldende_praksis": "Nævnet tilsidesætter ikke myndighedens faglige skøn over relevante parametre og omfanget af vurderingerne i en miljørapport for planer, når rapporten er udarbejdet og gennemgået [d95f45c0-63b9-48f7-a857-28dcd857c4b8#rs3][26c4f156-d333-4960-9cb4-ac2d5018a6df#rs3]. For et landsplandirektiv om mobilmaster var det ikke en retlig mangel, at sundhedsvurderingen tog udgangspunkt i grænseværdier baseret på EU-grænseværdier, når den aktuelle viden ikke viser en sammenhæng mellem stråling og helbredsmæssige lidelser [6a91f24a-deb5-4f22-a900-80ba61e144f7#rs6]. For miljøkonsekvensrapporter godkendes vurderingen, når rapporten beskriver og vurderer risikoen, fx for forurening af jord og vand eller afledning af overfladevand. Der lægges vægt på, at der er forebyggende vilkår eller en udledningstilladelse fra den kompetente myndighed [8e75cda1-a2ab-4d72-9f81-9b5202f456ef#rs3][91ecea21-b3ec-4824-9629-5eaf6d70e101#rs8]. Dokumentation for overholdelse af vilkår antages alene at være relevant for tilsynsmyndigheden [91ecea21-b3ec-4824-9629-5eaf6d70e101#rs8]. Myndigheden skal gennemgå rapporten med fornøden ekspertise. At vurderingerne på enkelte punkter er utilstrækkelige, viser ikke i sig selv manglende ekspertise [32fa2ae8-82ff-4933-ad39-c6636e4ba44c#rs15]. Praksis er sparsom og spredt over forskellige plan- og projekttyper.",
+   "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "d95f45c0-63b9-48f7-a857-28dcd857c4b8#rs3",
     "6a91f24a-deb5-4f22-a900-80ba61e144f7#rs6",
-    "91ecea21-b3ec-4824-9629-5eaf6d70e101#rs8"
+    "91ecea21-b3ec-4824-9629-5eaf6d70e101#rs8",
+    "32fa2ae8-82ff-4933-ad39-c6636e4ba44c#rs15"
    ],
    "stoettende": [
+    "d95f45c0-63b9-48f7-a857-28dcd857c4b8#rs3",
     "26c4f156-d333-4960-9cb4-ac2d5018a6df#rs3",
-    "8e75cda1-a2ab-4d72-9f81-9b5202f456ef#rs3",
-    "32fa2ae8-82ff-4933-ad39-c6636e4ba44c#rs15"
+    "8e75cda1-a2ab-4d72-9f81-9b5202f456ef#rs3"
    ],
    "afvigende": [],
    "id": "pl-a32c94fbf161c2acf663-3",
@@ -235,127 +221,70 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Vandområder, havmiljø og miljømål – krav om konkret vurdering af kvalitetselementer",
-   "gaeldende_praksis": "Ved screening skal myndigheden konkret vurdere projektets påvirkning af et berørt overfladevandområde, dets kvalitetselementer og miljømål [c110062f-0c4b-4f39-96e4-600e82d3b662#rs1][9a2269be-1c3a-4924-b77d-624797b47719#rs2][8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs2]. En generel henvisning til en anden myndigheds afgørelse er ikke tilstrækkelig [c110062f-0c4b-4f39-96e4-600e82d3b662#rs1]. Det samme gælder en henvisning til, at der kun udledes sædvanligt tag- og overfladevand, når miljøkvalitetskravene i recipienten allerede er overskredet [8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs2]. Manglende stillingtagen til reduceret vandføring og temperaturstigning er en væsentlig retlig mangel [c110062f-0c4b-4f39-96e4-600e82d3b662#rs1]. Det samme gælder manglende konkret vurdering af en udledning til et vandløb uden målopfyldelse [9a2269be-1c3a-4924-b77d-624797b47719#rs2]. Er tilstanden for et stof allerede ikke-god, er enhver koncentrationsstigning en forringelse, og midlertidige forringelser er omfattet. Overløb skal vurderes ud fra koncentrationen på overløbstidspunktet og overløbshyppigheden, og en årsmiddelberegning er ikke retvisende [b650aeb0-ca3e-4f84-8d23-dd8bc3485c65#rs1]. Tilsvarende kræver hensynet til havmiljøet, at vurderingen af fx ålegræs bygger på tilstrækkelige undersøgelser [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs2]. Omvendt tilsidesætter nævnet ikke vurderingen, når myndigheden konkret har inddraget spredningsberegninger, PNEC-værdier, vilkår og kumulative kilder [b062a24d-93db-49cc-91b9-d2c4c5947e04#rs4]. Det gælder også, når myndigheden har inddraget data fra vandområdeplanerne og egne analyser [27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs4] eller vandløbets målsætning og indsatsbekendtgørelsen ved restaurering [78032a15-4165-4b5c-a3e4-6af9b52c4355#rs3]. Udfaldet afhænger af, om der foreligger en konkret, stofspecifik vurdering i forhold til vandområdets tilstand.",
-   "udvikling": "Linjen er opstået i udvalget fra 2022 med kravet om tilstrækkelige undersøgelser af havmiljøet [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs2]. Den er udbygget fra 2024 med vandrammedirektivets forringelsesforbud integreret i screeningen [c110062f-0c4b-4f39-96e4-600e82d3b662#rs1] og bekræftet og skærpet i 2025-2026 [9a2269be-1c3a-4924-b77d-624797b47719#rs2][8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs2][b650aeb0-ca3e-4f84-8d23-dd8bc3485c65#rs1]. Udvalget indeholder ingen ældre afgørelser i modsat retning, så der er tale om en opbygning af praksis snarere end en ændring.",
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "c110062f-0c4b-4f39-96e4-600e82d3b662#rs1",
-    "9a2269be-1c3a-4924-b77d-624797b47719#rs2",
-    "8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs2",
-    "b650aeb0-ca3e-4f84-8d23-dd8bc3485c65#rs1"
-   ],
-   "stoettende": [
-    "73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs2",
-    "b062a24d-93db-49cc-91b9-d2c4c5947e04#rs4",
-    "27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs4",
-    "78032a15-4165-4b5c-a3e4-6af9b52c4355#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-a32c94fbf161c2acf663-4",
-   "periode_fra": "2022-07-11",
-   "periode_til": "2026-11-27",
-   "senest_bekraeftet": "2026-11-27",
-   "lovskift_efter": []
-  },
-  {
    "titel": "Grundvand og drikkevandsinteresser i screeningen",
-   "gaeldende_praksis": "Placering i et område med særlige drikkevandsinteresser indgår med betydelig vægt. Oplysninger om en aktuelt udnyttet drikkevandsforekomst kan begrunde en mere konkret vurdering af sårbarheden [41878763-87b8-48b1-8cea-a1b74b134fbf#rs6]. Nævnet tilsidesætter ikke kommunens vurdering, når den konkret har inddraget områdets sårbarhed, fx lertykkelse og dæklag, samt forebyggende foranstaltninger og forureningsforhold [41878763-87b8-48b1-8cea-a1b74b134fbf#rs6][41c09fbb-dc3a-465d-9029-8c69303f2883#rs1][67415f62-1da2-4da9-9f9d-4c37f4302cc4#rs2]. Det samme gælder, når projektet udføres over grundvandsspejlet uden grundvandssænkning [14bd87dd-3828-4da9-a903-db5cd612d0d5#rs5][57ee362c-8269-4490-afb3-dcd6a0c686b3#rs2][2b5f9eba-32dd-4612-be66-b89b4cd32e8c#rs4][84290a4c-4a49-469f-bbea-832579afcbed#rs9], og når sænkningsberegninger viser påvirkning inden for den naturlige variation [667437de-4bd5-4a1c-80a6-b2735942d598#rs4][27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs3]. Ved dybe jordvarmeboringer, der gennembryder beskyttende lerlag, er tæt forsegling og særreguleringen i jordvarme- og boringsbekendtgørelsen tillagt vægt [c937c045-b58f-4bed-aa57-591f2115d989#rs3][c96e6d73-b5a1-4a7a-bb2c-787e8cba28f1#rs2]. Vurderingen bedømmes efter forholdene på afgørelsestidspunktet [7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs3]. En senere påvirkning af grundvandet ændrer forudsætningen for screeningen [14bd87dd-3828-4da9-a903-db5cd612d0d5#rs5]. Omvendt har nævnet opretholdt en kommunes vurdering af miljøvurderingspligt for markvanding nær et vandværk med forsyningsproblemer, fordi datagrundlaget ikke gjorde det muligt at vurdere påvirkningen af grundvandsspejlet under tørke [e43c7305-496d-47a6-9ea5-16fbb4ad90f3#rs2]. Utilstrækkelig viden taler altså for miljøvurdering.",
+   "gaeldende_praksis": "Placering i et område med særlige drikkevandsinteresser indgår med betydelig vægt i screeningen. Oplysninger om en aktuelt udnyttet drikkevandsforekomst kan begrunde en mere konkret vurdering af sårbarheden [41878763-87b8-48b1-8cea-a1b74b134fbf#rs6]. Kommunen kan ikke undlade at tage stilling til grundvandet med henvisning til særlige lokaliseringshensyn [e7224eda-8d09-4710-a25c-8e426e57de86#rs4].\n\nNævnet tilsidesætter ikke vurderingen, når myndigheden konkret har inddraget forhold som:\n- placering i forhold til OSD, indvindingsoplande og vandværker;\n- dæklag og geologi;\n- sænkningsberegninger;\n- forebyggende foranstaltninger som tæt forsegling, befæstelse og opsamling;\n- at der ikke graves eller sænkes under grundvandsspejlet\n[41878763-87b8-48b1-8cea-a1b74b134fbf#rs6][3b3d1318-40a7-42be-a92e-b7c4465e2687#rs2][41c09fbb-dc3a-465d-9029-8c69303f2883#rs1][fe0f0c55-880d-4c7d-88a9-7dce5e3f3243#rs3][67415f62-1da2-4da9-9f9d-4c37f4302cc4#rs2][14bd87dd-3828-4da9-a903-db5cd612d0d5#rs5][57ee362c-8269-4490-afb3-dcd6a0c686b3#rs2][2b5f9eba-32dd-4612-be66-b89b4cd32e8c#rs4][c937c045-b58f-4bed-aa57-591f2115d989#rs3][c96e6d73-b5a1-4a7a-bb2c-787e8cba28f1#rs2][84290a4c-4a49-469f-bbea-832579afcbed#rs9][667437de-4bd5-4a1c-80a6-b2735942d598#rs4][27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs3].\n\nDet forhold, der lå til grund på afgørelsestidspunktet, er afgørende. Et senere ændret indvindingsopland, der bygger på nedlagte boringer, ændrer ikke vurderingen [7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs3]. Risikoforhold, der reguleres i særlige regelsæt (jordvarme- og boringsbekendtgørelsen), kan indgå [c937c045-b58f-4bed-aa57-591f2115d989#rs3][c96e6d73-b5a1-4a7a-bb2c-787e8cba28f1#rs2]. Er datagrundlaget utilstrækkeligt til at vurdere påvirkningen af en sårbar almen vandforsyning, kan det bære en vurdering af, at projektet kan påvirke miljøet væsentligt [e43c7305-496d-47a6-9ea5-16fbb4ad90f3#rs2]. c937c045-b58f-4bed-aa57-591f2115d989#rs3 og c96e6d73-b5a1-4a7a-bb2c-787e8cba28f1#rs2 synes at gengive parallelle afgørelser af samme dato og tæller ikke som selvstændig bekræftelse.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "41878763-87b8-48b1-8cea-a1b74b134fbf#rs6",
-    "41c09fbb-dc3a-465d-9029-8c69303f2883#rs1",
     "e43c7305-496d-47a6-9ea5-16fbb4ad90f3#rs2",
-    "27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs3"
+    "27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs3",
+    "e7224eda-8d09-4710-a25c-8e426e57de86#rs4"
    ],
    "stoettende": [
+    "3b3d1318-40a7-42be-a92e-b7c4465e2687#rs2",
+    "41c09fbb-dc3a-465d-9029-8c69303f2883#rs1",
     "7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs3",
     "fe0f0c55-880d-4c7d-88a9-7dce5e3f3243#rs3",
     "67415f62-1da2-4da9-9f9d-4c37f4302cc4#rs2",
     "14bd87dd-3828-4da9-a903-db5cd612d0d5#rs5",
     "57ee362c-8269-4490-afb3-dcd6a0c686b3#rs2",
-    "7c03db57-79d9-49f6-acfc-3d08fee98fe0#rs1",
     "2b5f9eba-32dd-4612-be66-b89b4cd32e8c#rs4",
+    "6c544261-a4d1-4b04-9722-46d661d0f6c2#rs1",
     "c937c045-b58f-4bed-aa57-591f2115d989#rs3",
     "c96e6d73-b5a1-4a7a-bb2c-787e8cba28f1#rs2",
     "84290a4c-4a49-469f-bbea-832579afcbed#rs9",
     "667437de-4bd5-4a1c-80a6-b2735942d598#rs4"
    ],
    "afvigende": [],
-   "id": "pl-a32c94fbf161c2acf663-5",
-   "periode_fra": "2021-09-28",
+   "id": "pl-a32c94fbf161c2acf663-4",
+   "periode_fra": "2013-03-12",
    "periode_til": "2026-11-27",
    "senest_bekraeftet": "2026-11-27",
    "lovskift_efter": []
   },
   {
-   "titel": "Afværgeforanstaltninger og forholdet mellem screening og tilladelser/vilkår",
-   "gaeldende_praksis": "Afværgeforanstaltninger, der er beskrevet i ansøgningen, kan indgå i screeningen og skal anføres i begrundelsen (§ 21, stk. 2). Muligheden for at begrænse indvirkningerne er et selvstændigt screeningskriterium [ba30556e-7d10-4843-8607-f6118e6ef4fd#rs5][667437de-4bd5-4a1c-80a6-b2735942d598#rs2]. Myndigheden kan inddrage bygherrens tilrettelæggelse af arbejdet, fx underboring og beredskabsplan [79db2918-6d2d-4290-bd16-7a4cb9138856#rs3], samt projektets særkender som støvfiltre, granulatfang og vanding [418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs5][9fc1dee4-578e-4934-8c27-475ae04419ec#rs5][fd49a932-5687-4213-93ee-506c30b15554#rs1]. En screeningsafgørelse er ikke en tilladelse og erstatter ikke andre tilladelser. Vilkår til forebyggelse af forurening hører hjemme i en efterfølgende godkendelse eller tilladelse [daa1c5c2-4cfa-456e-87a6-17ce1ac2a1dc#rs5][7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs2][7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs3][6c544261-a4d1-4b04-9722-46d661d0f6c2#rs1][9fc1dee4-578e-4934-8c27-475ae04419ec#rs5]. Nævnet har lagt vægt på risikobegrænsende vilkår i en meddelt eller eksisterende miljøgodkendelse eller spildevandstilladelse [37b858f7-1eb8-4df5-a5fc-11c51de9313a#rs2][215f4f15-b0ba-4623-b34c-cbf5789b828c#rs3][3b3d1318-40a7-42be-a92e-b7c4465e2687#rs2][5507cf27-e56a-4d99-8d17-0120200db883#rs3] og på konkrete beregninger af sikringsforanstaltninger som en jordvold ved tankbrud [5507cf27-e56a-4d99-8d17-0120200db883#rs5].",
+   "titel": "Påvirkning af vandområder og miljømål — krav om konkret vurdering af kvalitetselementer",
+   "gaeldende_praksis": "Ved screening skal myndigheden konkret vurdere et projekts betydning for et berørt overfladevandområde, dets kvalitetselementer og miljømål. Det gælder særligt, hvor miljøkvalitetsnormerne ikke er opfyldt [c110062f-0c4b-4f39-96e4-600e82d3b662#rs1][9a2269be-1c3a-4924-b77d-624797b47719#rs2][8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs2]. Generelle henvisninger er ikke tilstrækkelige og udgør en væsentlig retlig mangel, der fører til ophævelse og hjemvisning. Det gælder fx henvisninger til:\n- en anden myndigheds afgørelse [c110062f-0c4b-4f39-96e4-600e82d3b662#rs1];\n- at målsætningen ikke hindres [9a2269be-1c3a-4924-b77d-624797b47719#rs2];\n- at der kun udledes sædvanligt tag- og overfladevand, når stofferne allerede er overskredet i recipienten [8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs2].\n\nTilsvarende ophævede nævnet en screening, hvor vurderingen af ålegræs i havmiljøet byggede på mangelfulde undersøgelser [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs2]. I sager om tilladelse efter miljøkonsekvensvurdering er enhver forringelse af et element i laveste klasse en forringelse, også midlertidigt. Overløb skal vurderes ud fra koncentrationen på overløbstidspunktet og hyppigheden; en årsmiddelberegning er ikke retvisende [b650aeb0-ca3e-4f84-8d23-dd8bc3485c65#rs1]. Omvendt fastholdes vurderingen, når myndigheden har dokumenteret, at miljøkvalitetskrav og PNEC-værdier overholdes, med vilkår og kumulative kilder indregnet [b062a24d-93db-49cc-91b9-d2c4c5947e04#rs4]. Det samme gælder, når den har forholdt sig konkret til data om forurening af det udledte vand [27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs4] eller til vandområdets målsætning og indsatsprogram [78032a15-4165-4b5c-a3e4-6af9b52c4355#rs3][8e75cda1-a2ab-4d72-9f81-9b5202f456ef#rs3]. Udfaldet afhænger af, om der foreligger en konkret, stofspecifik vurdering.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "ba30556e-7d10-4843-8607-f6118e6ef4fd#rs5",
-    "9fc1dee4-578e-4934-8c27-475ae04419ec#rs5",
-    "79db2918-6d2d-4290-bd16-7a4cb9138856#rs3",
-    "daa1c5c2-4cfa-456e-87a6-17ce1ac2a1dc#rs5"
+    "8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs2",
+    "b650aeb0-ca3e-4f84-8d23-dd8bc3485c65#rs1",
+    "c110062f-0c4b-4f39-96e4-600e82d3b662#rs1",
+    "9a2269be-1c3a-4924-b77d-624797b47719#rs2"
    ],
    "stoettende": [
-    "37b858f7-1eb8-4df5-a5fc-11c51de9313a#rs2",
-    "215f4f15-b0ba-4623-b34c-cbf5789b828c#rs3",
-    "3b3d1318-40a7-42be-a92e-b7c4465e2687#rs2",
-    "7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs2",
-    "7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs3",
-    "6c544261-a4d1-4b04-9722-46d661d0f6c2#rs1",
-    "418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs5",
-    "5507cf27-e56a-4d99-8d17-0120200db883#rs3",
-    "5507cf27-e56a-4d99-8d17-0120200db883#rs5",
-    "fd49a932-5687-4213-93ee-506c30b15554#rs1",
-    "667437de-4bd5-4a1c-80a6-b2735942d598#rs2"
+    "73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs2",
+    "b062a24d-93db-49cc-91b9-d2c4c5947e04#rs4",
+    "27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs4",
+    "78032a15-4165-4b5c-a3e4-6af9b52c4355#rs3",
+    "8e75cda1-a2ab-4d72-9f81-9b5202f456ef#rs3"
    ],
    "afvigende": [],
-   "id": "pl-a32c94fbf161c2acf663-6",
-   "periode_fra": "2020-08-12",
-   "periode_til": "2026-06-10",
-   "senest_bekraeftet": "2026-06-10",
+   "id": "pl-a32c94fbf161c2acf663-5",
+   "periode_fra": "2022-07-11",
+   "periode_til": "2026-11-27",
+   "senest_bekraeftet": "2026-11-27",
    "lovskift_efter": []
   },
   {
-   "titel": "Kumulation og afgrænsning af det samlede projekt",
-   "gaeldende_praksis": "Myndigheden skal i screeningen identificere og vurdere kumulative påvirkninger med andre eksisterende, godkendte eller planlagte projekter. Nævnet har fundet vurderingen tilstrækkelig, når screeningsskemaet behandler kumulation [78032a15-4165-4b5c-a3e4-6af9b52c4355#rs5] og andre anlæg i området er identificeret [053fa67d-f033-41ad-a79c-24e71cfc8bbd#rs3]. Det samme gælder, når lugtberegninger medtager bidrag fra både projektet og naboanlægget [5507cf27-e56a-4d99-8d17-0120200db883#rs4], og når projektet er vurderet sammen med eksisterende og planlagte projekter, herunder for støj [0d131d5b-68e5-4623-bf7f-9727f65ac435#rs7]. Fravær af kumulation kan begrundes med, at projektet forstærker allerede eksisterende anlæg [4c98f4a5-4c8d-41b8-b308-d74b8bd7991a#rs1][0f87d01e-4baf-42a1-877d-a22b823c35d8#rs1], eller at påvirkningen er lokal og reversibel [c937c045-b58f-4bed-aa57-591f2115d989#rs5][c96e6d73-b5a1-4a7a-bb2c-787e8cba28f1#rs5]. Et nærliggende anlæg, der ikke er en forudsætning for projektet, og hvis godkendelse er uafhængig heraf, er ikke nødvendigt forbundet med projektet [5507cf27-e56a-4d99-8d17-0120200db883#rs4]. Tilhørende anlæg som et regnvandssystem kan screenes samlet med hovedprojektet [0d131d5b-68e5-4623-bf7f-9727f65ac435#rs7].",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "5507cf27-e56a-4d99-8d17-0120200db883#rs4",
-    "0d131d5b-68e5-4623-bf7f-9727f65ac435#rs7",
-    "053fa67d-f033-41ad-a79c-24e71cfc8bbd#rs3",
-    "0f87d01e-4baf-42a1-877d-a22b823c35d8#rs1"
-   ],
-   "stoettende": [
-    "c4138ebe-aac8-405c-9052-f91756407209#rs2",
-    "4c98f4a5-4c8d-41b8-b308-d74b8bd7991a#rs1",
-    "78032a15-4165-4b5c-a3e4-6af9b52c4355#rs5",
-    "c937c045-b58f-4bed-aa57-591f2115d989#rs5",
-    "c96e6d73-b5a1-4a7a-bb2c-787e8cba28f1#rs5"
-   ],
-   "afvigende": [],
-   "id": "pl-a32c94fbf161c2acf663-7",
-   "periode_fra": "2018-08-23",
-   "periode_til": "2026-04-23",
-   "senest_bekraeftet": "2026-04-23",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Referencegrundlag for screeningen – faktiske lovlige forhold og ændringer af tilladte anlæg",
-   "gaeldende_praksis": "Ved vurderingen af miljøvurderingspligt tages udgangspunkt i de faktiske, lovlige forhold [07798e38-1b3c-414c-bfda-32d20b58378e#rs1][78032a15-4165-4b5c-a3e4-6af9b52c4355#rs4]. Er de faktiske forhold opstået ved en praksis i strid med vandløbsregulativet, som ikke har været vurderet, skal screeningen vurdere ændringen fra de regulativfastsatte forhold. En screening alene ud fra de faktiske forhold er da truffet på et forkert grundlag og ophæves [07798e38-1b3c-414c-bfda-32d20b58378e#rs1]. Hvor den opmålte bund er dybere end regulativets, og der bibeholdes en overdybde, har kommunen derimod lagt de faktiske lovlige forhold til grund [78032a15-4165-4b5c-a3e4-6af9b52c4355#rs4]. Ved ændring af et allerede tilladt anlæg er det ændringen i forhold til det tilladte, der skal vurderes [cd1cf5a9-89d0-4d83-8af7-a504fa131331#rs1]. Det kan tillægges vægt, at projektet ikke ændrer eksisterende forhold [c9c721f1-1d6b-4edc-b5b4-ddd461be0c85#rs1], at tilladelsen alene er en sammenskrivning af tidligere afgørelser [eb4b3ad5-99bf-455d-95d9-4e0b029889c2#rs3], eller at affaldsoplaget falder uden nye affaldstyper [26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs5]. Praksis er sparsom og meget faktumafhængig.",
+   "titel": "Referencegrundlaget ved screening — faktiske lovlige forhold og ændringer af tilladte anlæg",
+   "gaeldende_praksis": "Ved vurderingen af miljøvurderingspligt tages udgangspunkt i de faktiske, lovlige forhold [07798e38-1b3c-414c-bfda-32d20b58378e#rs1][78032a15-4165-4b5c-a3e4-6af9b52c4355#rs4]. Er de faktiske forhold opstået ved en praksis, der strider mod vandløbsregulativet og ikke har været vurderet, skal screeningen vurdere ændringen fra de regulativfastsatte forhold. En screening alene ud fra de eksisterende faktiske forhold er i så fald truffet på forkert grundlag [07798e38-1b3c-414c-bfda-32d20b58378e#rs1]. Ligger de faktiske forhold inden for regulativets rammer (overdybde), er det korrekt at tage udgangspunkt i dem [78032a15-4165-4b5c-a3e4-6af9b52c4355#rs4]. Ved ændring af et allerede tilladt anlæg er det ændringen i forhold til det tilladte, der skal vurderes [cd1cf5a9-89d0-4d83-8af7-a504fa131331#rs1]. Det har betydning, at projektet ikke ændrer eksisterende forhold [eb4b3ad5-99bf-455d-95d9-4e0b029889c2#rs3][c9c721f1-1d6b-4edc-b5b4-ddd461be0c85#rs1]. Forholdene på afgørelsestidspunktet er afgørende [7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs3]. Praksis bygger på få afgørelser og afhænger af lovligheden af de eksisterende forhold.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -366,46 +295,143 @@
     "cd1cf5a9-89d0-4d83-8af7-a504fa131331#rs1"
    ],
    "stoettende": [
-    "eb4b3ad5-99bf-455d-95d9-4e0b029889c2#rs3",
+    "7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs3",
     "c9c721f1-1d6b-4edc-b5b4-ddd461be0c85#rs1",
-    "26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs5"
+    "eb4b3ad5-99bf-455d-95d9-4e0b029889c2#rs3"
    ],
    "afvigende": [],
-   "id": "pl-a32c94fbf161c2acf663-8",
+   "id": "pl-a32c94fbf161c2acf663-6",
    "periode_fra": "2020-03-19",
-   "periode_til": "2026-08-27",
-   "senest_bekraeftet": "2026-08-27",
-   "lovskift_efter": []
+   "periode_til": "2024-05-27",
+   "senest_bekraeftet": "2024-05-27",
+   "lovskift_efter": [
+    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
+   ]
   },
   {
    "titel": "Bilag IV-arter og beskyttet natur i screeningen",
-   "gaeldende_praksis": "Tilstedeværelse af bilag IV-arter fører til miljøvurderingspligt, i det omfang projektet antages at kunne forstyrre arterne væsentligt, både inden for og uden for internationale beskyttelsesområder [a679da31-6819-43aa-bd51-de745ef83566#rs3][94938c13-2105-47b8-90ea-8bfb0b4b1df8#rs3][befd9403-eb0c-4b4d-8405-e2265c0358d9#rs3]. Der kan ikke træffes screeningsafgørelse, hvis projektet kan beskadige eller ødelægge yngle- eller rasteområder [befd9403-eb0c-4b4d-8405-e2265c0358d9#rs3]. Afgørende er, om den økologiske funktionalitet af netværket af lokaliteter opretholdes [366af208-89cc-4bd9-8396-9f6b8fc3a1f9#rs3]. Nævnet tilsidesætter ikke vurderingen, når myndigheden konkret har inddraget registreringer og afstand til levesteder [366af208-89cc-4bd9-8396-9f6b8fc3a1f9#rs3][94938c13-2105-47b8-90ea-8bfb0b4b1df8#rs3][1e731f64-66ce-408e-9c93-94ab62e1f382#rs2][befd9403-eb0c-4b4d-8405-e2265c0358d9#rs3], ny viden og planlagte faunapassager [5e6d0131-8beb-4707-b705-d55e35e53de2#rs2], og arealanvendelse og vandstandsforhold [6d8ae0cd-ef32-4ec4-81fb-f51415be4bdc#rs2][a679da31-6819-43aa-bd51-de745ef83566#rs3]. Det gælder også ved planscreening, når planområdet er indskrænket af hensyn til naturen [20a4e865-71ac-4f24-a216-4eb2e0bf56dc#rs3].",
+   "gaeldende_praksis": "Tilstedeværelse af bilag IV-arter fører til miljøvurderingspligt, i det omfang projektet antages at kunne forstyrre arterne væsentligt, både inden for og uden for udpegede områder [a679da31-6819-43aa-bd51-de745ef83566#rs3][94938c13-2105-47b8-90ea-8bfb0b4b1df8#rs3][befd9403-eb0c-4b4d-8405-e2265c0358d9#rs3]. Der kan ikke træffes screeningsafgørelse, hvis projektet kan beskadige eller ødelægge yngle- eller rasteområder [befd9403-eb0c-4b4d-8405-e2265c0358d9#rs3]. Ved vurderingen af beskadigelse er det afgørende, om den økologiske funktionalitet af netværket af lokaliteter kan opretholdes [366af208-89cc-4bd9-8396-9f6b8fc3a1f9#rs3].\n\nNævnet tilsidesætter ikke vurderingen, når myndigheden konkret har inddraget fx:\n- registreringer eller fravær af registreringer;\n- afstand til yngleområder;\n- arealanvendelse og barriereeffekter;\n- uændret vandstand eller vandløbstilstand;\n- ny viden og faunapassager\n[6d8ae0cd-ef32-4ec4-81fb-f51415be4bdc#rs2][4c98f4a5-4c8d-41b8-b308-d74b8bd7991a#rs1][0f87d01e-4baf-42a1-877d-a22b823c35d8#rs1][5e6d0131-8beb-4707-b705-d55e35e53de2#rs2][366af208-89cc-4bd9-8396-9f6b8fc3a1f9#rs3][a679da31-6819-43aa-bd51-de745ef83566#rs3][94938c13-2105-47b8-90ea-8bfb0b4b1df8#rs3][1e731f64-66ce-408e-9c93-94ab62e1f382#rs2][befd9403-eb0c-4b4d-8405-e2265c0358d9#rs3].\n\nDet samme gælder for § 3-natur og Natura 2000, når påvirkningen er konkret vurderet [20a4e865-71ac-4f24-a216-4eb2e0bf56dc#rs3][1b800739-7d93-4eb4-8c07-d47a23680175#rs1][7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs2][94938c13-2105-47b8-90ea-8bfb0b4b1df8#rs1][1e731f64-66ce-408e-9c93-94ab62e1f382#rs2].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "befd9403-eb0c-4b4d-8405-e2265c0358d9#rs3",
     "a679da31-6819-43aa-bd51-de745ef83566#rs3",
+    "befd9403-eb0c-4b4d-8405-e2265c0358d9#rs3",
     "366af208-89cc-4bd9-8396-9f6b8fc3a1f9#rs3",
     "5e6d0131-8beb-4707-b705-d55e35e53de2#rs2"
    ],
    "stoettende": [
-    "20a4e865-71ac-4f24-a216-4eb2e0bf56dc#rs3",
-    "6d8ae0cd-ef32-4ec4-81fb-f51415be4bdc#rs2",
     "94938c13-2105-47b8-90ea-8bfb0b4b1df8#rs3",
-    "1e731f64-66ce-408e-9c93-94ab62e1f382#rs2"
+    "1e731f64-66ce-408e-9c93-94ab62e1f382#rs2",
+    "6d8ae0cd-ef32-4ec4-81fb-f51415be4bdc#rs2",
+    "4c98f4a5-4c8d-41b8-b308-d74b8bd7991a#rs1",
+    "0f87d01e-4baf-42a1-877d-a22b823c35d8#rs1",
+    "20a4e865-71ac-4f24-a216-4eb2e0bf56dc#rs3",
+    "1b800739-7d93-4eb4-8c07-d47a23680175#rs1",
+    "7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs2",
+    "94938c13-2105-47b8-90ea-8bfb0b4b1df8#rs1"
    ],
    "afvigende": [],
-   "id": "pl-a32c94fbf161c2acf663-9",
+   "id": "pl-a32c94fbf161c2acf663-7",
    "periode_fra": "2015-06-08",
    "periode_til": "2026-05-19",
    "senest_bekraeftet": "2026-05-19",
    "lovskift_efter": []
   },
   {
-   "titel": "Høring af berørte myndigheder forud for screening",
-   "gaeldende_praksis": "Den myndighed, der foretager screeningen, udpeger efter forarbejderne selv de berørte myndigheder [a07464ba-d878-4336-8988-29710ad07ba6#rs2][27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs2]. Det er ikke en tilsidesættelse af høringskravet, at kommunen ved et spildevandsplantillæg, der alene ændrer ledningsplacering, kun har hørt sine egne fagteams [a07464ba-d878-4336-8988-29710ad07ba6#rs2]. Et vandværk er ikke berørt myndighed, når kommunen ud fra afstand og sænkningsberegninger har vurderet, at projektet ikke har betydning for indvindingen [27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs2]. Praksis er sparsom.",
+   "titel": "Kumulation og nødvendigt forbundne projekter",
+   "gaeldende_praksis": "Screeningen skal omfatte kumulative påvirkninger. Nævnet tilsidesætter ikke vurderingen, når myndigheden har identificeret andre anlæg og projekter i området og vurderet den samlede påvirkning. Nævnet har lagt vægt på:\n- kumulation med et tilknyttet husdyrbrug, herunder lugtberegninger med bidrag fra begge [c4138ebe-aac8-405c-9052-f91756407209#rs2][5507cf27-e56a-4d99-8d17-0120200db883#rs4];\n- andre affaldsanlæg og ophørte emissionskilder [053fa67d-f033-41ad-a79c-24e71cfc8bbd#rs3];\n- eksisterende kystbeskyttelsesanlæg [4c98f4a5-4c8d-41b8-b308-d74b8bd7991a#rs1][0f87d01e-4baf-42a1-877d-a22b823c35d8#rs1];\n- andre jordvarmeanlæg med lokal og reversibel påvirkning [c937c045-b58f-4bed-aa57-591f2115d989#rs5][c96e6d73-b5a1-4a7a-bb2c-787e8cba28f1#rs5];\n- at screeningsskemaet behandler kumulation [78032a15-4165-4b5c-a3e4-6af9b52c4355#rs5].\n\nEt nærliggende anlæg, der ikke er en forudsætning for projektet, og hvis godkendelse er uafhængig, er ikke nødvendigt forbundet med det [5507cf27-e56a-4d99-8d17-0120200db883#rs4]. Tilhørende anlæg, fx et regnvandssystem, er korrekt screenet sammen med hovedprojektet [0d131d5b-68e5-4623-bf7f-9727f65ac435#rs7]. c937c045-b58f-4bed-aa57-591f2115d989#rs5 og c96e6d73-b5a1-4a7a-bb2c-787e8cba28f1#rs5 synes at være parallelle afgørelser af samme dato.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "5507cf27-e56a-4d99-8d17-0120200db883#rs4",
+    "0d131d5b-68e5-4623-bf7f-9727f65ac435#rs7",
+    "053fa67d-f033-41ad-a79c-24e71cfc8bbd#rs3"
+   ],
+   "stoettende": [
+    "c4138ebe-aac8-405c-9052-f91756407209#rs2",
+    "4c98f4a5-4c8d-41b8-b308-d74b8bd7991a#rs1",
+    "0f87d01e-4baf-42a1-877d-a22b823c35d8#rs1",
+    "78032a15-4165-4b5c-a3e4-6af9b52c4355#rs5",
+    "c937c045-b58f-4bed-aa57-591f2115d989#rs5",
+    "c96e6d73-b5a1-4a7a-bb2c-787e8cba28f1#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-a32c94fbf161c2acf663-8",
+   "periode_fra": "2018-08-23",
+   "periode_til": "2026-04-23",
+   "senest_bekraeftet": "2026-04-23",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Afværgeforanstaltninger, vilkår og screeningens forhold til tilladelser",
+   "gaeldende_praksis": "Afværgeforanstaltninger, der er beskrevet i ansøgningen, kan indgå i screeningen og skal anføres i begrundelsen. Muligheden for at begrænse indvirkninger er et selvstændigt screeningskriterium [ba30556e-7d10-4843-8607-f6118e6ef4fd#rs5]. Myndigheden kan inddrage bygherrens tilrettelæggelse af arbejdet og påtænkte foranstaltninger, fx underboring med beredskabsplan [79db2918-6d2d-4290-bd16-7a4cb9138856#rs3], befæstelse og opsamling [41878763-87b8-48b1-8cea-a1b74b134fbf#rs6] eller granulatfang [9fc1dee4-578e-4934-8c27-475ae04419ec#rs5]. Den kan også inddrage risikobegrænsning, der er sikret ved vilkår i en miljøgodkendelse eller udledningstilladelse [37b858f7-1eb8-4df5-a5fc-11c51de9313a#rs2][215f4f15-b0ba-4623-b34c-cbf5789b828c#rs3][3b3d1318-40a7-42be-a92e-b7c4465e2687#rs2][6c544261-a4d1-4b04-9722-46d661d0f6c2#rs1]. En screeningsafgørelse er ikke en tilladelse og erstatter ikke andre tilladelser eller dispensationer [daa1c5c2-4cfa-456e-87a6-17ce1ac2a1dc#rs5][7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs2][7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs3][9fc1dee4-578e-4934-8c27-475ae04419ec#rs5]. Vilkår til forebyggelse af forurening fastsættes derfor i en efterfølgende godkendelse eller tilladelse, ikke i screeningsafgørelsen [daa1c5c2-4cfa-456e-87a6-17ce1ac2a1dc#rs5][6c544261-a4d1-4b04-9722-46d661d0f6c2#rs1][9fc1dee4-578e-4934-8c27-475ae04419ec#rs5]. Støvgener, der er tidsbegrænsede og kan afhjælpes ved vanding, kan godtages [84290a4c-4a49-469f-bbea-832579afcbed#rs7][667437de-4bd5-4a1c-80a6-b2735942d598#rs2].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "ba30556e-7d10-4843-8607-f6118e6ef4fd#rs5",
+    "9fc1dee4-578e-4934-8c27-475ae04419ec#rs5",
+    "79db2918-6d2d-4290-bd16-7a4cb9138856#rs3",
+    "6c544261-a4d1-4b04-9722-46d661d0f6c2#rs1"
+   ],
+   "stoettende": [
+    "daa1c5c2-4cfa-456e-87a6-17ce1ac2a1dc#rs5",
+    "37b858f7-1eb8-4df5-a5fc-11c51de9313a#rs2",
+    "41878763-87b8-48b1-8cea-a1b74b134fbf#rs6",
+    "215f4f15-b0ba-4623-b34c-cbf5789b828c#rs3",
+    "3b3d1318-40a7-42be-a92e-b7c4465e2687#rs2",
+    "7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs2",
+    "7ce9ec6c-4a7e-4d53-ad02-ea4f2c176828#rs3",
+    "418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs5",
+    "84290a4c-4a49-469f-bbea-832579afcbed#rs7",
+    "667437de-4bd5-4a1c-80a6-b2735942d598#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-a32c94fbf161c2acf663-9",
+   "periode_fra": "2020-08-12",
+   "periode_til": "2026-06-10",
+   "senest_bekraeftet": "2026-06-10",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Luftforurening, støv, lugt og støj — vurdering ud fra vejledende grænseværdier",
+   "gaeldende_praksis": "Nævnet tilsidesætter ikke screeningsvurderingen af luft-, støv-, lugt- og støjpåvirkning, når myndigheden har sammenholdt projektets forventede emissioner med relevante kriterier og vurderet, at de kan overholdes. Det gælder fx:\n- luftvejledningen og vejledende grænseværdier [053fa67d-f033-41ad-a79c-24e71cfc8bbd#rs1][418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs5][fd49a932-5687-4213-93ee-506c30b15554#rs1][7786c7e3-857a-4250-83e9-c16ec7149ffa#rs7];\n- standardvilkår [d198bd4e-d642-4cf6-90ae-db9038177734#rs1];\n- MCP-bekendtgørelsen [acf1718e-67d9-4e3a-8be0-7cbf7d18911a#rs2];\n- lugtgrænser i eksisterende miljøgodkendelse og lugtberegninger [5507cf27-e56a-4d99-8d17-0120200db883#rs3][26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs5];\n- støjberegninger efter Miljøstyrelsens vejledning [26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs5].\n\nRensningsforanstaltninger og støvdæmpende tiltag indgår [215f4f15-b0ba-4623-b34c-cbf5789b828c#rs3][ba30556e-7d10-4843-8607-f6118e6ef4fd#rs5][418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs5][fd49a932-5687-4213-93ee-506c30b15554#rs1][667437de-4bd5-4a1c-80a6-b2735942d598#rs2]. Midlertidige eller tidsbegrænsede gener tillægges betydning [7786c7e3-857a-4250-83e9-c16ec7149ffa#rs7][84290a4c-4a49-469f-bbea-832579afcbed#rs7]. For PCB ved flatning var det tilstrækkeligt, at standardvilkårene for aktiviteten ikke regulerer PCB [d198bd4e-d642-4cf6-90ae-db9038177734#rs1].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "053fa67d-f033-41ad-a79c-24e71cfc8bbd#rs1",
+    "d198bd4e-d642-4cf6-90ae-db9038177734#rs1",
+    "fd49a932-5687-4213-93ee-506c30b15554#rs1",
+    "26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs5"
+   ],
+   "stoettende": [
+    "215f4f15-b0ba-4623-b34c-cbf5789b828c#rs3",
+    "acf1718e-67d9-4e3a-8be0-7cbf7d18911a#rs2",
+    "cd1cf5a9-89d0-4d83-8af7-a504fa131331#rs1",
+    "ba30556e-7d10-4843-8607-f6118e6ef4fd#rs5",
+    "418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs5",
+    "5507cf27-e56a-4d99-8d17-0120200db883#rs3",
+    "7786c7e3-857a-4250-83e9-c16ec7149ffa#rs7",
+    "84290a4c-4a49-469f-bbea-832579afcbed#rs7",
+    "667437de-4bd5-4a1c-80a6-b2735942d598#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-a32c94fbf161c2acf663-10",
+   "periode_fra": "2021-03-10",
+   "periode_til": "2026-08-27",
+   "senest_bekraeftet": "2026-08-27",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Høring af berørte myndigheder ved screening",
+   "gaeldende_praksis": "Den myndighed, der foretager screeningen, udpeger efter forarbejderne selv de berørte myndigheder [a07464ba-d878-4336-8988-29710ad07ba6#rs2][27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs2]. Nævnet har godtaget, at en kommune ved et plantillæg alene hørte egne fagteams, når tillægget kun ændrede placeringen af allerede planlagte ledninger [a07464ba-d878-4336-8988-29710ad07ba6#rs2]. Nævnet har også godtaget, at et vandværk ikke blev anset for berørt myndighed, når kommunen ud fra afstand og sænkningsberegninger havde vurderet, at projektet ikke påvirker vandværkets indvinding [27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs2]. Praksis er sparsom og knytter sig til, om projektet konkret kan berøre myndighedens interesser.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -416,38 +442,19 @@
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-a32c94fbf161c2acf663-10",
+   "id": "pl-a32c94fbf161c2acf663-11",
    "periode_fra": "2026-08-25",
    "periode_til": "2026-11-27",
    "senest_bekraeftet": "2026-11-27",
    "lovskift_efter": []
   },
   {
-   "titel": "Inddragelse af myndighedens oplysninger afgivet under klagesagen",
-   "gaeldende_praksis": "Nævnet har inddraget supplerende oplysninger, som myndigheden er fremkommet med under klagesagen, og har på det grundlag ikke tilsidesat screeningen. Det gælder både for grundvandsforhold [e7224eda-8d09-4710-a25c-8e426e57de86#rs4] og for risikoen for svovlbrinte ved en dybdeboring [7786c7e3-857a-4250-83e9-c16ec7149ffa#rs8]. Praksis er sparsom.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "7786c7e3-857a-4250-83e9-c16ec7149ffa#rs8",
-    "e7224eda-8d09-4710-a25c-8e426e57de86#rs4"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-a32c94fbf161c2acf663-11",
-   "periode_fra": "2013-03-12",
-   "periode_til": "2025-11-28",
-   "senest_bekraeftet": "2025-11-28",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Kompetence til VVM-screening af projekter på søterritoriet i erhvervshavne",
-   "gaeldende_praksis": "Kommunalbestyrelsens VVM-kompetence efter miljøvurderingslovens § 17, stk. 1, omfatter alene projekter på land. Projekter på søterritoriet inden for en erhvervshavns havneområde hører under Trafik-, Bygge- og Boligstyrelsen efter havne-VVM-bekendtgørelsen. En kommunal screeningsafgørelse herom lider af en væsentlig retlig mangel og ophæves [83139292-2f74-4b63-a9f4-a0ea2cc17c95#rs3].",
+   "titel": "Kommunal VVM-kompetence ved projekter på søterritoriet i erhvervshavne",
+   "gaeldende_praksis": "Kommunalbestyrelsens VVM-kompetence efter miljøvurderingslovens § 17, stk. 1, omfatter alene projekter på land. Projekter på søterritoriet inden for en erhvervshavns havneområde, fx på en flydedok, hører under Trafik-, Bygge- og Boligstyrelsen efter havne-VVM-bekendtgørelsen. En kommunal screeningsafgørelse herom lider af en væsentlig retlig mangel og ophæves [83139292-2f74-4b63-a9f4-a0ea2cc17c95#rs3].",
    "udvikling": null,
    "styrke": "enkeltstaaende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelsen er fra 2019 og bygger på § 17, stk. 1, før lovændringen pr. 1. januar 2021, der bl.a. ændrede §§ 17-28.",
+   "aktualitet_begrundelse": "Linjen bygger på en enkelt afgørelse fra 2019, og miljøvurderingslovens § 17 er ændret ved lov nr. 2192 med virkning fra 2021, uden at praksis er bekræftet herefter.",
    "ledende": [
     "83139292-2f74-4b63-a9f4-a0ea2cc17c95#rs3"
    ],
@@ -461,6 +468,25 @@
     "2021-01-01: Lov nr. 2192 af 29. december 2020 ændrer miljøvurderingsloven (bl.a. §§ 4, 15, 17-28) og husdyrbrugloven for at gennemføre VVM-direktivet korrekt.",
     "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
    ]
+  },
+  {
+   "titel": "Inddragelse af myndighedens oplysninger afgivet under klagesagen",
+   "gaeldende_praksis": "Nævnet har inddraget oplysninger, som myndigheden er fremkommet med under klagesagen, ved vurderingen af, om screeningen er tilstrækkelig. Det skete ved en grundvandsvurdering, der i selve screeningen kun henviste til lokaliseringshensyn [e7224eda-8d09-4710-a25c-8e426e57de86#rs4], og ved risikoen for svovlbrinte ved en dybdeboring [7786c7e3-857a-4250-83e9-c16ec7149ffa#rs8]. I begge tilfælde blev screeningen herefter ikke tilsidesat. Praksis er sparsom.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "7786c7e3-857a-4250-83e9-c16ec7149ffa#rs8",
+    "e7224eda-8d09-4710-a25c-8e426e57de86#rs4"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-a32c94fbf161c2acf663-13",
+   "periode_fra": "2013-03-12",
+   "periode_til": "2025-11-28",
+   "senest_bekraeftet": "2025-11-28",
+   "lovskift_efter": []
   }
  ]
 }

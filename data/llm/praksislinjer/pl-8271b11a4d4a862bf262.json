@@ -6,7 +6,7 @@
   "key": "støj",
   "klynge": 1
  },
- "antal_udsagn": 125,
+ "antal_udsagn": 126,
  "input_ids": [
   "aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs1",
   "aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs10",
@@ -107,6 +107,7 @@
   "7adbdb34-6963-4ca5-beb7-276918b13ea8#rs6",
   "7ee57ceb-38d4-4853-a13b-5c17cbb3a285#rs4",
   "3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2",
+  "6d70ee1b-e904-4ae7-ae00-d13081b7654b#rs2",
   "21367075-0081-4d1a-b88f-6942f0995ffb#rs8",
   "f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1",
   "2695b837-a654-4013-bce3-1c6b23da4057#rs7",
@@ -134,239 +135,161 @@
   "b57c14a9-e465-4fee-ae60-05c06b7036ef#rs11",
   "5629fb6b-9df3-460e-9116-37e9134d8578#rs5"
  ],
- "input_hash": "5f3424d3011daffc",
+ "input_hash": "205b7acb7e217d88",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 45218,
-  "output_tokens": 18359,
+  "input_tokens": 41977,
+  "output_tokens": 13405,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Klagepunkter uden for miljøbeskyttelseslovens regulering (lys, værditab, adfærd, æstetik, byggelovgivning)\",\"gaeldende_praksis\":\"I sager efter miljøbeskyttelsesloven kan nævnet kun inddrage forhold, som loven regulerer. Generende lysindfald og lysgener kan ikke reguleres efter loven, og nævnet har ikke kompetence til at behandle klagepunkter herom [bc3c0b6b-9890-4d52-b2ce-cd34f528f159#rs4] [776a5189-6161-460f-98e8-96f83947b7ea#rs5] [f37e8a01-9753-48fc-8c41-b7b98603d647#rs2] [8d465e1c-b2ad-43fa-ad7d-086ea06e0324#rs6] [4774ef46-5596-4300-8c94-72f3b141cbbb#rs1]. Det samme gælder værdiforringelse af fast ejendom [776a5189-6161-460f-98e8-96f83947b7ea#rs5] [23a52cda-37d2-444f-9f12-4b43f47514dc#rs1] [a4ce0e42-a909-4b73-b86c-d1063cf55655#rs4] [6fb95653-3b08-419f-989b-eaac03ac8510#rs3], gener fra overnattende chaufførers adfærd [23a52cda-37d2-444f-9f12-4b43f47514dc#rs1] [aa4c6d65-1f03-47bb-99c8-9688c47ca6b2#rs1] [1df561fb-23d1-4cde-a57e-c1f132431abe#rs1], udsigtsforhold [aa4c6d65-1f03-47bb-99c8-9688c47ca6b2#rs1], bolde i haver og urinerende spillere [8d465e1c-b2ad-43fa-ad7d-086ea06e0324#rs6] samt æstetiske forhold [e42b4690-fa89-4501-9614-64bdee2f0138#rs11]. Der er heller ikke hjemmel til at stille krav om bankgaranti som vilkår [e42b4690-fa89-4501-9614-64bdee2f0138#rs11]. Spørgsmål om byggelovgivningen, herunder krav om ny byggetilladelse, tager nævnet ikke stilling til i sager om miljøgodkendelse eller støjpåbud efter § 42 [c9f32a85-6d0f-4f99-83aa-8d41a31e3046#rs4] [a019142b-cdfa-4f30-b7d2-1d8e82ddab50#rs3] [8d28bc52-f1aa-4884-aaa6-631cf8517028#rs3]. Overholdelse af landzonetilladelse og lokalplan påhviler kommunen som tilsynsmyndighed [f37e8a01-9753-48fc-8c41-b7b98603d647#rs2] [23a52cda-37d2-444f-9f12-4b43f47514dc#rs1]. Tilsvarende gælder i sager efter miljøvurderingsreglerne, at klagepunkter om værditab og privatretlige forhold ligger uden for nævnets kompetence [46aaf011-a416-4f8a-9654-417fb805699a#rs3]. Udfaldet afhænger ikke af konkrete fakta: Klagepunkterne afvises, uanset sagens øvrige udfald.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"776a5189-6161-460f-98e8-96f83947b7ea#rs5\",\"23a52cda-37d2-444f-9f12-4b43f47514dc#rs1\",\"4774ef46-5596-4300-8c94-72f3b141cbbb#rs1\",\"c9f32a85-6d0f-4f99-83aa-8d41a31e3046#rs4\"],\"stoettende\":[\"bc3c0b6b-9890-4d52-b2ce-cd34f528f159#rs4\",\"f37e8a01-9753-48fc-8c41-b7b98603d647#rs2\",\"8d465e1c-b2ad-43fa-ad7d-086ea06e0324#rs6\",\"a4ce0e42-a909-4b73-b86c-d1063cf55655#rs4\",\"aa4c6d65-1f03-47bb-99c8-9688c47ca6b2#rs1\",\"1df561fb-23d1-4cde-a57e-c1f132431abe#rs1\",\"6fb95653-3b08-419f-989b-eaac03ac8510#rs3\",\"e42b4690-fa89-4501-9614-64bdee2f0138#rs11\",\"a019142b-cdfa-4f30-b7d2-1d8e82ddab50#rs3\",\"8d28bc52-f1aa-4884-aaa6-631cf8517028#rs3\",\"46aaf011-a416-4f8a-9654-417fb805699a#rs3\"],\"afvigende\":[]},{\"titel\":\"Erstatning, økonomisk kompensation og genhusning ved støjgener\",\"gaeldende_praksis\":\"Krav om erstatning eller økonomisk kompensation for støjgener og andre skader er ikke reguleret i miljøbeskyttelsesloven, og nævnet har ikke kompetence til at behandle dem. De må afgøres af domstolene efter almindelige erstatningsretlige regler [e263b0b8-7dda-4ed3-9c7b-99c5f06db74d#rs2] [624970b5-a136-4c9c-9542-8313304ecec1#rs8] [623de56d-35e0-41c3-b2a3-c4f431cad724#rs4]. I sager om påbud efter § 42 om byggestøj gælder det også spørgsmål om genhusning og kompensation, selv om støjen kan give sundhedsfare, eller nævnets sagkyndige medlem vurderer, at der kan være behov for genhusning [5ce184c2-844f-410b-8538-d8c9bdbad27f#rs8] [b0955e2f-2f84-4a85-aae4-196b571959ba#rs10]. Klagepunkter om trafikinformation og trafiksikkerhed ved byggeri falder ligeledes uden for prøvelsen [b0955e2f-2f84-4a85-aae4-196b571959ba#rs10].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"624970b5-a136-4c9c-9542-8313304ecec1#rs8\",\"b0955e2f-2f84-4a85-aae4-196b571959ba#rs10\",\"623de56d-35e0-41c3-b2a3-c4f431cad724#rs4\"],\"stoettende\":[\"5ce184c2-844f-410b-8538-d8c9bdbad27f#rs8\",\"e263b0b8-7dda-4ed3-9c7b-99c5f06db74d#rs2\"],\"afvigende\":[]},{\"titel\":\"Trafik på offentlig vej og til- og frakørsel i miljøgodkendelser\",\"gaeldende_praksis\":\"Gener fra trafik på offentlig vej, herunder kørsel til og fra en virksomhed forbi naboers huse, kan ikke reguleres efter miljøbeskyttelsesloven. Sådan færdsel reguleres af færdselsloven og ordensbekendtgørelsen, og klagepunkter herom fører ikke til tilsidesættelse af en miljøgodkendelse [6c11cc6b-80e7-4674-af80-a0bc21d657f9#rs2] [b57c14a9-e465-4fee-ae60-05c06b7036ef#rs10]. Færdsel og trafiksikkerhed på offentlig vej påhviler vejmyndighed og politi [ee6e4e72-f0fe-41a9-b6de-8c903eff036f#rs7]. I en miljøgodkendelse kan der dog stilles vilkår om brug af bestemte adgangsveje eller om tidspunkter for til- og frakørsel [b538d117-19e7-42a2-b0e2-88e83abee97a#rs3] [5629fb6b-9df3-460e-9116-37e9134d8578#rs5]. Myndigheden kan også give afslag på godkendelse, hvis til- og frakørsel ikke kan ske uden væsentlige miljømæssige gener for omboende [ee8ed82a-d92a-4ee5-997f-ad4110e096fb#rs5]. Ved motorsportsbaner med publikum kræver standardvilkårsbekendtgørelsen oplysninger om parkering og til- og frakørsel. Kravet er opfyldt, når kommunen har redegjort for forholdene, og støjen herfra indgår i beregningerne, mens færdsel på offentlig vej ikke er omfattet af godkendelsen [27448a08-fae1-4a6d-acd8-d1a5f27d9b37#rs7] [6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs7] [17f75412-02e2-4247-8210-45a272915c14#rs4].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"b538d117-19e7-42a2-b0e2-88e83abee97a#rs3\",\"ee8ed82a-d92a-4ee5-997f-ad4110e096fb#rs5\",\"6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs7\",\"b57c14a9-e465-4fee-ae60-05c06b7036ef#rs10\"],\"stoettende\":[\"6c11cc6b-80e7-4674-af80-a0bc21d657f9#rs2\",\"ee6e4e72-f0fe-41a9-b6de-8c903eff036f#rs7\",\"27448a08-fae1-4a6d-acd8-d1a5f27d9b37#rs7\",\"17f75412-02e2-4247-8210-45a272915c14#rs4\",\"5629fb6b-9df3-460e-9116-37e9134d8578#rs5\"],\"afvigende\":[]},{\"titel\":\"Sikkerhedsforhold ved skydebaner hører ikke under miljøgodkendelsen\",\"gaeldende_praksis\":\"En miljøgodkendelse af en skydebane vedrører alene de miljømæssige forhold. Sikkerhedsforhold kan derfor ikke reguleres i godkendelsen, herunder afspærring af vandområder, sikkerhedsafstande og haglnedfald, der hindrer offentlighedens adgang til naboarealer. For Forsvarets baner hører de under skydebaneinspektøren [97364cab-2a1c-4858-9b03-00b55c82d9fa#rs2], og i øvrigt varetages de af politiet [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1]. Praksis bygger på få afgørelser, som er konsistente.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1\",\"97364cab-2a1c-4858-9b03-00b55c82d9fa#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Plan- og lokaliseringsspørgsmål i sager efter miljøbeskyttelsesloven\",\"gaeldende_praksis\":\"Planlovens og miljøbeskyttelseslovens regelsæt holdes adskilt. Spørgsmål, der reguleres af planloven og naturbeskyttelsesloven, herunder regionplanudpegning, lokalplanforhold og luftfartsmyndighedens klassificering af en flyveplads, kan ikke prøves i en klage over en miljøgodkendelse [bcca23b1-b911-4b77-97d9-cece61cac392#rs2] [35ec3065-35cf-48e8-a90e-91889a195f83#rs2]. Nævnet har heller ikke grundlag for at anfægte en gældende lokalplan [048569dd-f336-481c-a0a0-65205d95e71e#rs7]. Omvendt binder planlægning principielt ikke administrationen af miljøbeskyttelsesloven, og planretningslinjer kan ikke begrunde en godkendt støjbelastning over de vejledende grænser [5a9d0320-e581-4849-a69b-ac58ff97f19b#rs4]. Efter specialitetsprincippet må en virksomheds planmæssigt ulovlige placering ikke inddrages som begrundelse for et støjpåbud; planloven må håndhæves efter sine egne regler [2ab306c5-7ac5-409e-8927-98913d2f7b9d#rs5]. Ved revision af støjvilkår, ved godkendelse af ændrede støjvilkår og ved godkendelse af et tillægsanlæg som en støjvold kan beliggenheden af en lovligt etableret virksomhed ikke tages op. Det afgørende er, at virksomheden er lovligt etableret, og at afgørelsen alene angår vilkår eller tillæg [f77450af-7335-41cd-99e9-0eb60e046a7e#rs2] [15940718-f654-4162-9095-f1129fa068a4#rs3] [b538d117-19e7-42a2-b0e2-88e83abee97a#rs4].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"5a9d0320-e581-4849-a69b-ac58ff97f19b#rs4\",\"2ab306c5-7ac5-409e-8927-98913d2f7b9d#rs5\",\"b538d117-19e7-42a2-b0e2-88e83abee97a#rs4\"],\"stoettende\":[\"bcca23b1-b911-4b77-97d9-cece61cac392#rs2\",\"35ec3065-35cf-48e8-a90e-91889a195f83#rs2\",\"048569dd-f336-481c-a0a0-65205d95e71e#rs7\",\"f77450af-7335-41cd-99e9-0eb60e046a7e#rs2\",\"15940718-f654-4162-9095-f1129fa068a4#rs3\"],\"afvigende\":[]},{\"titel\":\"Håndbog om Miljø og Planlægning — afstande og miljøklasser som hjælpeværktøj\",\"gaeldende_praksis\":\"Håndbog om Miljø og Planlægning er et hjælpeværktøj ved lokalisering af nye virksomheder og nye forureningsfølsomme områder. Den indeholder ikke bindende afstandskrav, som en eksisterende virksomhed skal overholde [d80fac72-ce39-4cd5-b894-577f9d246df2#rs4]. Håndbogens branchevise miljøklassificering erstatter ikke en konkret vurdering, og konkrete forhold kan begrunde en lavere klassificering end udgangspunktet. Nævnet har ikke tilsidesat kommunens vurdering, når den har lagt vægt på virksomhedens primære aktivitet og en tidsmæssig begrænsning af den mest belastende aktivitet. Det gjaldt nedknusning i op til 10 dage årligt [9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1] og nedknusning begrænset til 60 timer årligt [2f599519-cd4d-4c62-a572-56375831f4c3#rs1].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"2f599519-cd4d-4c62-a572-56375831f4c3#rs1\",\"d80fac72-ce39-4cd5-b894-577f9d246df2#rs4\"],\"stoettende\":[\"9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1\"],\"afvigende\":[]},{\"titel\":\"Ugyldighed som følge af bortfaldet grundlag (rammebeslutning uden miljøvurdering, landzonetilladelse)\",\"gaeldende_praksis\":\"Når nævnet har ophævet en kommunal rammebeslutning for myndighedsbehandlingen, fordi den påkrævede miljøvurdering ikke var gennemført, er støjpåbud udstedt på grundlag af beslutningen ugyldige på grund af en væsentlig retlig mangel. Påbuddene ophæves, og sagerne hjemvises [04be08d0-fe24-4ee9-b111-d61ac70abac9#rs1] [5783e814-11bd-4592-8795-60bd3d1bed2d#rs9] [8bfc8823-71e3-441f-9aeb-0db035eb8299#rs8] [b0955e2f-2f84-4a85-aae4-196b571959ba#rs8]. Afgørende er, at påbuddet faktisk er udstedt på baggrund af beslutningen, hvilket kommunen bekræftede i den ene sag [04be08d0-fe24-4ee9-b111-d61ac70abac9#rs1]. Alle sagerne udspringer af samme beslutning om udvidet arbejdstid fra 2013. Tilsvarende bortfalder en miljøgodkendelse, når den landzonetilladelse, der udgør plangrundlaget, ændres til et afslag. Godkendelsen ophæves da uden stillingtagen til dens indhold [0afa9193-9023-4f17-91a6-78f5fd56a353#rs1].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"04be08d0-fe24-4ee9-b111-d61ac70abac9#rs1\",\"0afa9193-9023-4f17-91a6-78f5fd56a353#rs1\"],\"stoettende\":[\"5783e814-11bd-4592-8795-60bd3d1bed2d#rs9\",\"8bfc8823-71e3-441f-9aeb-0db035eb8299#rs8\",\"b0955e2f-2f84-4a85-aae4-196b571959ba#rs8\"],\"afvigende\":[]},{\"titel\":\"Kommunens tilrettelæggelse af tilsyn og støjklagebehandling kan ikke påklages\",\"gaeldende_praksis\":\"Nævnet er ikke klagemyndighed for kommunens tilrettelæggelse af tilsynsvirksomheden efter miljøbeskyttelsesloven. Det gælder klager over, at tilsynsmyndigheden ikke har grebet ind over for vilkårsoverskridelser [3cb5741a-fda9-42cc-9c68-f2371d9bcc46#rs2]. Det gælder også en generel beslutning om kun at behandle støjklager fra beboere inden for 1,5 km [e17dbb1f-daed-4da5-8056-c183807f7c91#rs1] og en beslutning om ikke at foretage videre i en støjklagesag, når kommunen ikke har konstateret væsentlige gener [d6677d9e-f4c3-4e32-b9b1-857fa1ba8df1#rs1]. Sådanne spørgsmål henvises til statsforvaltningen som kommunal tilsynsmyndighed. Det er uden betydning, at kommunen fejlagtigt har oplyst om klageadgang til nævnet [e17dbb1f-daed-4da5-8056-c183807f7c91#rs1] [d6677d9e-f4c3-4e32-b9b1-857fa1ba8df1#rs1]. I en klage over en miljøgodkendelse tager nævnet heller ikke stilling til, om vilkårene fremover vil blive overholdt [048569dd-f336-481c-a0a0-65205d95e71e#rs7].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse i linjen er fra 2011, og de centrale afgørelser er fra 2008.\",\"ledende\":[\"e17dbb1f-daed-4da5-8056-c183807f7c91#rs1\",\"d6677d9e-f4c3-4e32-b9b1-857fa1ba8df1#rs1\"],\"stoettende\":[\"3cb5741a-fda9-42cc-9c68-f2371d9bcc46#rs2\"],\"afvigende\":[]},{\"titel\":\"Afskåret klageadgang efter bekendtgørelsen om miljøregulering af visse aktiviteter\",\"gaeldende_praksis\":\"Kommunens afgørelser efter bekendtgørelsen om miljøregulering af visse aktiviteter kan ikke påklages til anden administrativ myndighed, og nævnet afviser klagerne uden realitetsbehandling. Det gælder afgørelser om ikke at meddele påbud om støj fra et ventilationsanlæg på en privat ejendom [80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1] og kommunalbestyrelsens vedtagelse af en forskrift (støjregulativ) for kultur- og musikaktiviteter [5fbe5bce-e022-4216-817f-8874c2d91887#rs1]. Tilsvarende kan kommunens krav til indretning af en campingplads efter campingbekendtgørelsen ikke påklages [4013f55b-bfcb-43fd-a372-cfdd761ce35b#rs2].\",\"udvikling\":\"Afvisningen er opretholdt på tværs af bekendtgørelsesudgaverne: bek. nr. 1517/2006 (2008) [80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1] og bek. nr. 639/2012 (2015) [5fbe5bce-e022-4216-817f-8874c2d91887#rs1]. Skiftet af bekendtgørelse er ikke udtryk for en ændring af praksis.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1\",\"5fbe5bce-e022-4216-817f-8874c2d91887#rs1\"],\"stoettende\":[\"4013f55b-bfcb-43fd-a372-cfdd761ce35b#rs2\"],\"afvigende\":[]},{\"titel\":\"Klassifikation af områder efter vindmøllebekendtgørelsen — begrænset klageadgang\",\"gaeldende_praksis\":\"Kommunalbestyrelsens afgørelser efter vindmøllebekendtgørelsen kan som udgangspunkt ikke påklages. Undtaget er de særligt nævnte afgørelser og afgørelser om kommunalt ejede eller drevne møller. Kommunalbestyrelsen afgør derfor endeligt, hvordan et område klassificeres, fx som rekreativt område eller støjfølsom arealanvendelse [18586618-17d3-4e87-a305-8a794a830fbc#rs1] [3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2]. Nævnet kan heller ikke efterprøve klassifikationen i en klage over en VVM- eller § 25-tilladelse til vindmøller [3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2] [4263a4ce-fd74-42d1-9810-9c6b68118554#rs8]. Afgørende er, at der ikke er truffet en af de påklagelige afgørelser, og at møllerne ikke er kommunalt ejede eller drevne.\",\"udvikling\":\"Reglen er videreført ved lovskift: 2010 efter § 9 i bek. nr. 1518/2006 med undtagelse for § 8-afgørelser [18586618-17d3-4e87-a305-8a794a830fbc#rs1], 2020 efter § 13 i bek. nr. 1736/2015 med undtagelse for § 12, stk. 1 og 2 [3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2], og bekræftet i 2024 for § 25-tilladelser [4263a4ce-fd74-42d1-9810-9c6b68118554#rs8]. Paragrafskiftene ændrer ikke praksis.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2\",\"4263a4ce-fd74-42d1-9810-9c6b68118554#rs8\"],\"stoettende\":[\"18586618-17d3-4e87-a305-8a794a830fbc#rs1\"],\"afvigende\":[]},{\"titel\":\"Vindmøllebekendtgørelsens manglende strategiske miljøvurdering og VVM-tilladelsers gyldighed\",\"gaeldende_praksis\":\"Nævnet har ikke fundet VVM-tilladelser til vindmøller ugyldige, fordi den tidligere vindmøllebekendtgørelses støjgrænser ikke var miljøvurderet. I den ene sag lagde nævnet vægt på, at kommunen i en integreret VVM-redegørelse og miljørapport havde miljøvurderet både plangrundlag og projekt, og at støjgrænserne er uændrede i den nugældende, miljøvurderede bekendtgørelse [21367075-0081-4d1a-b88f-6942f0995ffb#rs8]. Er støjen vurderet efter den miljøvurderede bekendtgørelse, er det i sig selv tilstrækkeligt, også selv om et vilkår henviser til den tidligere bekendtgørelse [ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs5].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"21367075-0081-4d1a-b88f-6942f0995ffb#rs8\"],\"stoettende\":[\"ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs5\"],\"afvigende\":[]},{\"titel\":\"Omboendes partsstatus og partshøring\",\"gaeldende_praksis\":\"Partsstatus kræver efter en konkret vurdering en væsentlig og individuel interesse. Udfaldet skal angå den pågældende med en vis styrke eller intensitet og være vigtigere for denne end for en større, ubestemt kreds. Kun parter skal partshøres efter forvaltningsloven [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs3] [878f4fa6-199f-42af-8144-a1161ece575e#rs1]. Omboende til en lokalplan for ca. 40 boliger i byzone var ikke parter i afgørelsen om miljøvurdering [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs3]. Nævnet har ikke tilsidesat myndighedens vurdering af, at en nabo ca. 100 m fra virksomheden ikke var væsentligt og individuelt berørt [c707a386-9ed9-402f-ab1f-7577b9874e74#rs3]. Manglende særskilt orientering af grundejere i et byudviklingsområde førte ikke til ophævelse, når kommunen løbende havde orienteret bygherrerne om støjforholdene, og klager havde varetaget de omboendes interesser i klagesagen [cd7832da-ae62-4c6b-b383-f65d095a9aae#rs1]. Vurderingen er konkret, og nævnet tilsidesætter sjældent myndighedens skøn.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs3\",\"c707a386-9ed9-402f-ab1f-7577b9874e74#rs3\"],\"stoettende\":[\"878f4fa6-199f-42af-8144-a1161ece575e#rs1\",\"cd7832da-ae62-4c6b-b383-f65d095a9aae#rs1\"],\"afvigende\":[]},{\"titel\":\"Krav til VVM-redegørelsens indhold og betydningen af mangler\",\"gaeldende_praksis\":\"En VVM-redegørelse skal beskrive og vurdere virkningerne af projektet. Føres en vej gennem et naturområde, skal virkningen på området være et hovedpunkt, vurderingen skal bygge på trafikprognoser og ikke kun den nuværende trafik, og afværgeforanstaltninger skal beskrives med placering og effekt [506f6c45-b3b3-42d6-9ebe-54994457774e#rs2] [506f6c45-b3b3-42d6-9ebe-54994457774e#rs4]. Redegørelsen skal oplyse kilder og grundlag for oplysningerne [506f6c45-b3b3-42d6-9ebe-54994457774e#rs3]. Den skal beskrive de anvendte beregningsmetoder, og ved lokaliteter af særlig betydning for flora og fauna skal den indeholde en mere omfattende beskrivelse. Begge krav kan opfyldes ved henvisning til tilgængeligt baggrundsmateriale [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs8] [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs9]. Om mangler fører til ugyldighed, afgøres efter en samlet vurdering af deres væsentlighed [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs10]. Utilstrækkelig behandling af et alternativ eller forkerte beskrivelser har ikke ført til ugyldighed, når omgivelserne og de faktiske forhold var beskrevet [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs3] [2695b837-a654-4013-bce3-1c6b23da4057#rs7]. Socioøkonomiske forhold skal beskrives i det omfang, de er afledt af miljøpåvirkningerne, men der kræves ikke en beskrivelse af konkurrenceforhold eller en bestemt metode [5e6df6ca-59d6-4079-bb65-c5033cccb469#rs4] [7adbdb34-6963-4ca5-beb7-276918b13ea8#rs6]. En redegørelse kan fortsat danne grundlag efter en projektreduktion uden nye elementer, når nye forhold er belyst i et tillæg i høring [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs5]. Forhold, der ikke indgår i det ansøgte projekt, skal ikke beskrives [85571f49-6e8c-4517-87d5-d545434e198f#rs5]. Udfaldet afhænger af manglernes karakter og af, hvor centrale de berørte miljøinteresser er for projektet.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"De skrappeste indholdskrav stammer fra afgørelser fra 1994 og 1998 under ældre bekendtgørelser, mens nyere afgørelser fra 2019-2025 bekræfter den konkrete væsentlighedsvurdering.\",\"ledende\":[\"506f6c45-b3b3-42d6-9ebe-54994457774e#rs2\",\"aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs10\",\"2695b837-a654-4013-bce3-1c6b23da4057#rs7\",\"73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs5\"],\"stoettende\":[\"506f6c45-b3b3-42d6-9ebe-54994457774e#rs3\",\"506f6c45-b3b3-42d6-9ebe-54994457774e#rs4\",\"aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs8\",\"aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs9\",\"aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs3\",\"5e6df6ca-59d6-4079-bb65-c5033cccb469#rs4\",\"7adbdb34-6963-4ca5-beb7-276918b13ea8#rs6\",\"85571f49-6e8c-4517-87d5-d545434e198f#rs5\"],\"afvigende\":[]},{\"titel\":\"Miljøvurderingsreglerne regulerer beslutningsgrundlaget, ikke beslutningens hensigtsmæssighed\",\"gaeldende_praksis\":\"VVM- og miljøvurderingsreglerne stiller alene krav til beslutningsgrundlaget og procedurerne. De fastlægger ikke, hvad myndigheden kan beslutte af politiske, økonomiske eller andre grunde. En eventuel uoverensstemmelse med en politisk aftale om testområder gør derfor ikke en VVM-tilladelse ulovlig [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs3]. Nævnet tager heller ikke stilling til, om en § 25-tilladelse er hensigtsmæssig eller rimelig, fx valget af nettilslutning [85571f49-6e8c-4517-87d5-d545434e198f#rs10]. Allerede i 1994 fandt nævnet, at energipolitiske vurderinger, herunder af behovet for anlægget, lå uden for prøvelsen af et regionplantillæg [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs1].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs3\",\"85571f49-6e8c-4517-87d5-d545434e198f#rs10\"],\"stoettende\":[\"aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs1\"],\"afvigende\":[]},{\"titel\":\"Bygherres og eksterne rådgiveres udarbejdelse af grundlagsmateriale\",\"gaeldende_praksis\":\"Der gælder ikke et generelt krav om uvildighed for rådgivere, der på virksomhedens regning tilvejebringer miljøoplysninger, fx en støjrapport. Virksomheden er ansvarlig for oplysningerne, og myndigheden skal vurdere, om de er tilstrækkelige og pålidelige, og kan stille kvalitetskrav. Uvildighed kræves kun, hvis rådgiveren fungerer som konsulent for myndigheden [e42b4690-fa89-4501-9614-64bdee2f0138#rs10]. Tilsvarende må kommunen lade eksterne rådgivere udarbejde det tekniske materiale til en VVM-redegørelse, men den bærer selv ansvaret for indholdet [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs2]. Efter de dagældende regler kunne bygherre eller dennes rådgiver bidrage med materialet, forudsat at myndigheden selv tog stilling til dets kvalitet og rigtighed. Det er afgørende, om der er holdepunkter for, at myndigheden ikke har gjort det [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs4].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den seneste afgørelse fra 2021 anvender udtrykkeligt de dagældende VVM-regler fra 2010, og linjen er ikke bekræftet efter miljøvurderingsloven.\",\"ledende\":[\"73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs4\",\"e42b4690-fa89-4501-9614-64bdee2f0138#rs10\"],\"stoettende\":[\"d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs2\"],\"afvigende\":[]},{\"titel\":\"Screeningsafgørelsens retlige karakter\",\"gaeldende_praksis\":\"En screeningsafgørelse er ikke en tilladelse eller godkendelse, men en forudsætning for lovlig påbegyndelse af projektet. Den erstatter ikke byggetilladelse, miljøgodkendelse, landzonetilladelse eller lignende, og eventuelle vilkår skal fastsættes i disse efterfølgende tilladelser [a5764411-7869-4946-9216-43b9fd4225c4#rs5]. Derfor er det ikke i strid med miljøvurderingsloven, at der er meddelt en midlertidig landzonetilladelse til et projekt, som er screenet som permanent [1e731f64-66ce-408e-9c93-94ab62e1f382#rs4].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"1e731f64-66ce-408e-9c93-94ab62e1f382#rs4\",\"a5764411-7869-4946-9216-43b9fd4225c4#rs5\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Fastlæggelse af områdetype og beregningspunkt ved vejledende støjgrænser\",\"gaeldende_praksis\":\"Ved henføring til områdetyper i vejledning nr. 5/1984 lægger nævnet vægt på den faktiske anvendelse. Et lokalplanområde, der ud over en varmecentral kun anvendes til åben og lav boligbebyggelse, er et boligområde og ikke et centerområde [7f992ce4-f01b-4451-8bde-e2a3f0ef50cf#rs2]. En ejendom i udkanten af en landsby karakteriseres som landsbyens øvrige ejendomme og ikke som åbent land, når der ikke er åbent land imellem, og ejendommen ligger inden for kommuneplanens landsbyafgrænsning [bb53d2f6-e936-41b6-9b1d-ccb8b6c7ce63#rs2]. Angiver vejledningen ikke et beregningspunkt, fastlægger nævnet det konkret ud fra ejendommens størrelse og form. Målet er en rimelig afgrænsning af arealet omkring boligen, hvor grænseværdien skal overholdes [023c740c-64c9-4516-badd-86aefe7d0606#rs6]. Det er en opgave for både 1. instans og klagemyndigheden at vurdere impulsstøj og et eventuelt tillæg, da vurderingen er subjektiv og indgår i afvejningen ved fastsættelse af støjgrænser [e84a8739-38d8-4769-83cc-a9904ac2fe98#rs2]. Praksis er sparsom og meget konkret.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"De seneste afgørelser i linjen er fra 2006 og bygger på vejledninger fra 1984 og 1994.\",\"ledende\":[\"bb53d2f6-e936-41b6-9b1d-ccb8b6c7ce63#rs2\",\"023c740c-64c9-4516-badd-86aefe7d0606#rs6\"],\"stoettende\":[\"7f992ce4-f01b-4451-8bde-e2a3f0ef50cf#rs2\",\"e84a8739-38d8-4769-83cc-a9904ac2fe98#rs2\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:33",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Trafik på offentlig vej kan ikke reguleres i en miljøgodkendelse\",\"gaeldende_praksis\":\"Nævnet fastholder, at færdsel på offentlig vej og gener herfra ikke kan reguleres efter miljøbeskyttelsesloven. Sådanne forhold hører under færdselsloven, ordensbekendtgørelsen samt vej- og politimyndigheder [U66] [U82] [U113] [U124]. Det gælder også trafiksikkerhed [U115] og regulering af færdsel på offentlig eller privat vej [U39]. I en miljøgodkendelse kan der alene stilles vilkår om brug af bestemte adgangsveje eller om tidspunkter for til- og frakørsel [U115] [U126]. Myndigheden kan dog give afslag på miljøgodkendelse, hvis til- og frakørsel ikke kan ske uden væsentlige miljømæssige gener for omboende [U63]. Ved motorsportsbaner med publikum skal kommunen efter standardvilkårsbekendtgørelsen redegøre for parkering og til- og frakørsel. Kravet er opfyldt, når der er redegjort herfor, og støjen fra parkering og til- og frakørsel indgår i støjberegningerne [U81] [U82] [U113]. Klagepunkter om trafik på offentlig vej fører derfor typisk ikke til tilsidesættelse af godkendelsen [U124].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U126\",\"U115\",\"U63\",\"U82\"],\"stoettende\":[\"U39\",\"U66\",\"U81\",\"U113\",\"U124\"],\"afvigende\":[]},{\"titel\":\"Lysgener og andre gener uden for miljøbeskyttelseslovens anvendelsesområde\",\"gaeldende_praksis\":\"Ved afgørelser efter miljøbeskyttelsesloven kan kun forhold omfattet af loven inddrages. Nævnet har derfor konsekvent afvist at tage stilling til en række gener. Det gælder lysgener [U57] [U67] [U68] [U80] [U85] [U86] [U96]. Det gælder også gener fra bolde i haver og urinerende spillere [U80], gener fra overnattende chaufførers adfærd [U85] [U86] [U92] [U93] og udsigtsforhold [U92]. Æstetiske forhold kan heller ikke inddrages, og der er ikke hjemmel til at stille krav om bankgaranti som vilkår [U16]. Afgrænsningen gælder både i klager over miljøgodkendelser og over påbud eller undladelse af at gribe ind [U68] [U80] [U96]. Sådanne klagepunkter afvises uden realitetsbehandling eller fører ikke til ændring af afgørelsen.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U85\",\"U80\",\"U96\"],\"stoettende\":[\"U57\",\"U67\",\"U68\",\"U86\",\"U92\",\"U93\",\"U16\"],\"afvigende\":[]},{\"titel\":\"Erstatning, økonomisk kompensation, værditab og genhusning ved støjgener\",\"gaeldende_praksis\":\"Krav om erstatning eller økonomisk kompensation for støjgener er ikke reguleret i miljøbeskyttelsesloven og ligger uden for nævnets kompetence. Sådanne krav må afgøres af domstolene efter almindelige erstatningsretlige regler, herunder naboretten [U73] [U76] [U87] [U95]. Det samme gælder værdiforringelse af ejendomme [U95]. I sager om påbud efter § 42 om byggestøj har nævnet heller ikke fundet hjemmel til at træffe afgørelse om genhusning eller kompensation, selv hvor støjen kunne indebære sundhedsfare [U56] [U61]. I VVM-sager er kompetencen begrænset til projektets miljømæssige påvirkninger. Klagepunkter om værditab, privatretlige salgsrettigheder og værditabsordningens tilstrækkelighed falder derfor udenfor [U94] [U100]. I forlængelse heraf har nævnet fastslået, at ejendomsværditab og omkostninger i sundhedsvæsenet ikke er saglige hensyn efter miljøbeskyttelsesloven ved fastsættelse af en støjgrænse. Inddragelse af dem er en retlig mangel, som dog kan være konkret uvæsentlig, når afgørelsen også hviler på tungtvejende saglige hensyn til de omboende [U118].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U76\",\"U95\",\"U118\"],\"stoettende\":[\"U73\",\"U87\",\"U56\",\"U61\",\"U94\",\"U100\"],\"afvigende\":[]},{\"titel\":\"Specialitetsprincippet: plan-, bygge-, sikkerheds- og privatretlige forhold i sager efter miljøbeskyttelsesloven\",\"gaeldende_praksis\":\"I sager om miljøgodkendelse eller påbud efter miljøbeskyttelsesloven tager nævnet ikke stilling til forhold, der reguleres af anden lovgivning. Spørgsmål efter planloven og naturbeskyttelsesloven, herunder regionplanudpegning og manglende lokalplan, hører ikke under nævnets kompetence i sådanne sager [U23] [U27]. Nævnet har heller ikke grundlag for at anfægte en gældende lokalplan [U46]. Spørgsmål om byggelovgivningen, herunder krav om byggetilladelse, falder ligeledes udenfor [U74] [U77] [U79]. Sikkerhedsforhold ved skydebaner varetages af skydebaneinspektøren eller politiet og kan ikke reguleres i en miljøgodkendelse [U24] [U102]. Det samme gælder privatretlige spørgsmål som opsigelse af en brugsret [U14]. Omvendt binder planlægning ikke administrationen af miljøbeskyttelsesloven, og planretningslinjer kan ikke begrunde en støjbelastning over de vejledende grænser [U30]. Det strider også mod specialitetsprincippet at begrunde et støjpåbud med virksomhedens planmæssigt ulovlige placering; planloven må håndhæves efter sine egne regler [U78].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U78\",\"U30\",\"U77\",\"U102\"],\"stoettende\":[\"U23\",\"U27\",\"U46\",\"U74\",\"U79\",\"U24\",\"U14\"],\"afvigende\":[]},{\"titel\":\"Kommunens tilsyn og afgørelser efter aktivitetsbekendtgørelsen kan ikke påklages til nævnet\",\"gaeldende_praksis\":\"Nævnet er ikke klagemyndighed for kommunens tilrettelæggelse af tilsynsvirksomheden efter miljøbeskyttelsesloven. Det gælder klager over, at kommunen ikke har grebet ind over for vilkårsoverskridelser [U18]. Det gælder også en generel beslutning om, hvilke naboklager over støj kommunen fremover vil behandle [U33], og en beslutning om ikke at foretage videre i en støjklagesag, når der ikke er konstateret væsentlige gener [U34]. Sådanne spørgsmål henvises til det kommunale tilsyn (statsforvaltningen). Det er uden betydning, at kommunen har angivet klageadgang til nævnet [U33] [U34]. Afgørelser efter bekendtgørelsen om miljøregulering af visse aktiviteter kan ikke påklages til anden administrativ myndighed. Det gælder afgørelser om (ikke at meddele) påbud om støj fra ventilationsanlæg [U37] og vedtagelse af støjforskrifter efter bekendtgørelsens § 20 [U70]. Det samme gælder kommunens krav til indretning af campingpladser [U36]. I en klage over en miljøgodkendelse kan tilsynsspørgsmål om fremtidig vilkårsoverholdelse heller ikke prøves [U46].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2015, men intet i udsagnene tyder på ændret retsgrundlag.\",\"ledende\":[\"U33\",\"U34\",\"U70\",\"U37\"],\"stoettende\":[\"U18\",\"U36\",\"U46\"],\"afvigende\":[]},{\"titel\":\"Kommunens klassificering af områder efter vindmøllebekendtgørelsen kan ikke prøves\",\"gaeldende_praksis\":\"Kommunalbestyrelsens afgørelser efter vindmøllebekendtgørelsen kan ikke påklages, bortset fra de særligt undtagne afgørelser og afgørelser om kommunalt ejede eller drevne vindmøller [U42] [U99]. Kommunalbestyrelsen afgør derfor endeligt, hvordan et område klassificeres, fx som rekreativt område eller støjfølsom arealanvendelse. Nævnet kan ikke påse, om et område burde være omfattet af de skærpede støjkrav [U42] [U99] [U117]. Det gælder også, når spørgsmålet rejses i en klage over en VVM- eller § 25-tilladelse [U99] [U117].\",\"udvikling\":\"I 2010 byggede afvisningen på § 9 i bekendtgørelse nr. 1518/2006 med undtagelse for afgørelser efter § 8 [U42]. Fra 2020 byggede den på § 13 i bekendtgørelse nr. 1736/2015 med undtagelse for § 12, stk. 1 og 2 [U99]. Ændringen afspejler alene ny bekendtgørelse og nye paragrafnumre, ikke ændret praksis, og blev bekræftet i 2024 [U117].\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U99\",\"U117\"],\"stoettende\":[\"U42\"],\"afvigende\":[]},{\"titel\":\"Støjpåbud udstedt på grundlag af en ophævet rammebeslutning uden miljøvurdering\",\"gaeldende_praksis\":\"Ophæver nævnet en kommunal rammebeslutning for myndighedsbehandlingen, fordi den påkrævede miljøvurdering ikke er gennemført, er påbud udstedt på baggrund af beslutningen også ugyldige på grund af en væsentlig retlig mangel. Nævnet ophæver da påbuddet og hjemviser sagen [U58] [U59] [U60] [U62]. Det afgørende er, at påbuddet faktisk er udstedt på grundlag af den ophævede beslutning, fx ved henvisning hertil eller kommunens bekræftelse [U60]. Alle afgørelserne angår den samme rammebeslutning om udvidet arbejdstid, så praksis er knyttet til én konkret situation.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2014 om én bestemt rammebeslutning og er ikke senere bekræftet.\",\"ledende\":[\"U60\",\"U62\"],\"stoettende\":[\"U58\",\"U59\"],\"afvigende\":[]},{\"titel\":\"Lovligt etableret virksomheds beliggenhed kan ikke tages op ved ændring af støjvilkår eller tillægsanlæg\",\"gaeldende_praksis\":\"Ved revision eller ændring af støjvilkår for en lovligt etableret virksomhed kan spørgsmålet om virksomhedens beliggenhed ikke tages op [U107] [U116]. Det samme gælder ved klage over miljøgodkendelse af et tillægsanlæg, fx en støjvold, ved en lovligt eksisterende virksomhed [U108]. Afgørende er, at virksomheden er lovligt etableret, og at afgørelsen alene angår vilkår eller tillægsanlæg.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U116\",\"U107\"],\"stoettende\":[\"U108\"],\"afvigende\":[]},{\"titel\":\"Betydningen af Håndbog om Miljø og Planlægning (afstande og miljøklasser)\",\"gaeldende_praksis\":\"Håndbogen er et hjælpeværktøj ved lokalisering af nye virksomheder og forureningsfølsomme områder og indeholder ikke bindende afstandskrav for eksisterende virksomheder [U65]. Miljøklassificeringen er et hjælperedskab, der ikke erstatter de konkrete oplysninger. Konkrete forhold kan berettige en lavere klassificering end branchens udgangspunkt [U83] [U89]. Nævnet har ikke tilsidesat kommunens vurdering, når en mere belastende aktivitet som nedknusning var tidsmæssigt stærkt begrænset (60 timer årligt eller op til 10 dage årligt) og ikke var virksomhedens primære aktivitet [U83] [U89].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U89\"],\"stoettende\":[\"U65\",\"U83\"],\"afvigende\":[]},{\"titel\":\"Krav til VVM-redegørelsens indhold og betydningen af mangler\",\"gaeldende_praksis\":\"VVM-redegørelsen skal beskrive og vurdere projektets væsentlige virkninger. Er et vejanlæg VVM-pligtigt, fordi det går gennem et naturområde, må virkningen på naturområdet være et hovedpunkt. Beskrivelsen må ikke alene bygge på nuværende trafik, og virkningerne skal vurderes, ikke kun beskrives [U9]. Kilder og grundlag for oplysningerne skal fremgå [U10]. Afværgeforanstaltninger skal beskrives med placering og effekt [U11]. Beregningsmetoder skal beskrives, eventuelt ved henvisning til tilgængeligt baggrundsmateriale [U4]. Berøres lokaliteter af særlig betydning for flora og fauna, kræves en mere omfattende beskrivelse [U5]. Der kræves ikke beskrivelse af konkurrencemæssige forhold eller en bestemt metode, men alene af socioøkonomiske forhold afledt af miljøpåvirkningerne [U88]. En beskrivelse af mulige negative konsekvenser for ejendomspriser er tilstrækkelig [U97]. Om mangler medfører ugyldighed, afgøres efter en samlet vurdering af deres væsentlighed [U2]. Mangler førte ikke til ugyldighed, hvor anlægget var besluttet ved anlægslov og delvist gennemført [U2] [U3], eller hvor fejlagtige beskrivelser ikke medførte manglende faktuelle oplysninger [U103]. Ophævelse skete, hvor centrale virkninger ikke var vurderet, og kilder manglede [U9] [U10]. En oprindelig redegørelse kan fortsat bruges efter en projektreduktion uden nye elementer, når nye forhold er belyst i et tillæg i høring [U111].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U9\",\"U10\",\"U2\",\"U103\",\"U111\"],\"stoettende\":[\"U3\",\"U4\",\"U5\",\"U11\",\"U88\",\"U97\"],\"afvigende\":[]},{\"titel\":\"VVM-reglerne stiller krav til beslutningsgrundlaget, ikke til beslutningens hensigtsmæssighed\",\"gaeldende_praksis\":\"VVM- og miljøvurderingsreglerne stiller alene krav til beslutningsgrundlag og procedure. De fastlægger ikke grænser for, hvad myndigheden kan beslutte af politiske, økonomiske eller andre grunde. Uoverensstemmelse med en politisk aftale gør derfor ikke tilladelsen ulovlig [U109], og nævnet prøver ikke en afgørelses hensigtsmæssighed eller rimelighed, fx valg af nettilslutning [U121]. Allerede i 1994 fandt nævnet, at energipolitiske vurderinger af behovet for et anlæg ligger uden for prøvelsen af et regionplantillæg [U1].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U109\",\"U121\"],\"stoettende\":[\"U1\"],\"afvigende\":[]},{\"titel\":\"Bygherres og rådgiveres medvirken ved udarbejdelse af miljøoplysninger\",\"gaeldende_praksis\":\"Det er ikke ulovligt, at bygherre eller eksterne rådgivere udarbejder det tekniske materiale til en VVM-redegørelse. Myndigheden er dog ansvarlig for indholdet og skal selv tage stilling til materialets kvalitet og rigtighed [U75] [U110]. Mangler i myndighedens selvstændige vurdering skal kunne påvises; nævnet lagde vægt på, at intet tydede herpå [U110]. Tilsvarende gælder der intet generelt uvildighedskrav for rådgivere, der på virksomhedens regning leverer miljøoplysninger, fx en støjrapport, til en godkendelsessag. Uvildighed kræves først, når rådgiveren fungerer som konsulent for myndigheden [U15].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Afgørelsen fra 2021 angik de dagældende VVM-regler (bekendtgørelse nr. 1510/2010), men 2017-afgørelsen peger i samme retning.\",\"ledende\":[\"U110\"],\"stoettende\":[\"U75\",\"U15\"],\"afvigende\":[]},{\"titel\":\"Manglende strategisk miljøvurdering af vindmøllebekendtgørelsen og VVM-tilladelsers gyldighed\",\"gaeldende_praksis\":\"VVM-tilladelser til vindmøller er ikke ugyldige, fordi den tidligere vindmøllebekendtgørelse ikke var strategisk miljøvurderet. Nævnet lagde vægt på, at plangrundlag og projekt var miljøvurderet i en integreret VVM-redegørelse og miljørapport. Nævnet lagde også vægt på, at støjgrænserne er uændrede i den nugældende, miljøvurderede bekendtgørelse [U101]. Er støjen vurderet efter den miljøvurderede bekendtgørelse, er tilladelsen allerede derfor ikke ugyldig, og en vilkårshenvisning til den tidligere bekendtgørelse ændrer ikke herpå [U112].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U101\"],\"stoettende\":[\"U112\"],\"afvigende\":[]},{\"titel\":\"Naboers og omboendes partsstatus og høring\",\"gaeldende_praksis\":\"Partsstatus forudsætter en væsentlig og individuel interesse, dvs. at afgørelsen angår den pågældende med en vis styrke eller intensitet og er vigtigere for vedkommende end for en større, ubestemt kreds [U31] [U52]. Kun parter skal partshøres efter forvaltningsloven før en miljøgodkendelse [U52]. Vurderingen er konkret. Omboende til en lokalplan for ca. 40 boliger i byzone var ikke parter i afgørelsen om miljøvurdering [U31]. Nævnet tilsidesatte heller ikke myndighedens vurdering af en nabo ca. 100 m fra virksomheden [U72]. Manglende særskilt orientering af grundejere i et byudviklingsområde var ikke en mangel, der førte til ophævelse. Det skyldtes, at kommunen løbende havde orienteret bygherrerne om støjforholdene, og at klager havde varetaget de omboendes interesser [U104].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U31\",\"U52\"],\"stoettende\":[\"U72\",\"U104\"],\"afvigende\":[]},{\"titel\":\"Screeningsafgørelsens karakter og forhold til andre tilladelser\",\"gaeldende_praksis\":\"En screeningsafgørelse er ikke en tilladelse eller godkendelse, men en forudsætning for lovlig påbegyndelse. Den erstatter ikke byggetilladelse, miljøgodkendelse, landzonetilladelse eller lignende. Vilkår skal derfor fastsættes i de efterfølgende tilladelser [U114]. Det udgør ikke en overtrædelse af miljøvurderingsloven, at der er meddelt en midlertidig landzonetilladelse til et projekt, der er screenet som permanent [U120].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U120\"],\"stoettende\":[\"U114\"],\"afvigende\":[]},{\"titel\":\"Prøvelsen afgrænses til det ansøgte projekt og den påklagede afgørelse\",\"gaeldende_praksis\":\"Nævnets prøvelse er afgrænset til den indretning og drift, som den påklagede afgørelse omfatter. Fremtidige udbygninger må tages op, når der foreligger konkrete projekter [U29]. Forhold, der ikke indgår i det konkret ansøgte projekt, fx tiltag muliggjort i lokalplanen, skal ikke beskrives i miljøkonsekvensrapporten [U122]. Vilkår om aktiviteter, der ikke er en del af projektet, kan ikke opretholdes og slettes af nævnet [U123].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U123\",\"U29\"],\"stoettende\":[\"U122\"],\"afvigende\":[]},{\"titel\":\"Områdetype og beregningspunkt ved anvendelse af vejledende støjgrænser\",\"gaeldende_praksis\":\"Områdetypen fastlægges ud fra den faktiske anvendelse. Et lokalplanområde, der ud over en varmecentral udelukkende anvendes til åben og lav boligbebyggelse, henføres til denne kategori og ikke til centerområde [U13]. For en ejendom i udkanten af en landsby lægges vægt på, om der er åbent land mellem ejendommen og landsbyens øvrige boliger, og om ejendommen ligger inden for kommuneplanens landsbyafgrænsning [U28]. Angiver vejledningen ikke et beregningspunkt, fastlægger nævnet det konkret ud fra ejendommens størrelse og form. Målet er en rimelig afgrænsning af arealet omkring boligen, hvor grænsen ikke må overskrides [U22]. Praksis er sparsom og meget konkret.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 1998-2006 efter Miljøstyrelsens vejledninger nr. 5/1984 og 5/1994 og er ikke senere bekræftet.\",\"ledende\":[\"U28\",\"U22\"],\"stoettende\":[\"U13\"],\"afvigende\":[]},{\"titel\":\"Standardvilkår og godkendelsespligt for tilbagevendende aktiviteter\",\"gaeldende_praksis\":\"Er en virksomhed omfattet af standardvilkår, skal godkendelsesmyndigheden fastsætte vilkår i overensstemmelse hermed [U51]. Inden for standardvilkårenes rammer kan myndigheden fastsætte fx et maksimalt antal dage uden overdækning af et slamlager. Nævnet lægger da vægt på nærhed til boliger og lagerets størrelse [U48]. En fast, årligt tilbagevendende nedknusning af hærdnet betonaffald er godkendelsespligtig og skal være omfattet af miljøgodkendelsen frem for at blive anmeldt som midlertidig aktivitet. Er støjkonsekvenserne ikke belyst, kan aktiviteten forbydes ved vilkår med mulighed for senere tillægsgodkendelse [U90].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U51\",\"U90\"],\"stoettende\":[\"U48\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Klagepunkter uden for miljøbeskyttelseslovens regulering (lys, værditab, adfærd, æstetik, byggelovgivning)",
-   "gaeldende_praksis": "I sager efter miljøbeskyttelsesloven kan nævnet kun inddrage forhold, som loven regulerer. Generende lysindfald og lysgener kan ikke reguleres efter loven, og nævnet har ikke kompetence til at behandle klagepunkter herom [bc3c0b6b-9890-4d52-b2ce-cd34f528f159#rs4] [776a5189-6161-460f-98e8-96f83947b7ea#rs5] [f37e8a01-9753-48fc-8c41-b7b98603d647#rs2] [8d465e1c-b2ad-43fa-ad7d-086ea06e0324#rs6] [4774ef46-5596-4300-8c94-72f3b141cbbb#rs1]. Det samme gælder værdiforringelse af fast ejendom [776a5189-6161-460f-98e8-96f83947b7ea#rs5] [23a52cda-37d2-444f-9f12-4b43f47514dc#rs1] [a4ce0e42-a909-4b73-b86c-d1063cf55655#rs4] [6fb95653-3b08-419f-989b-eaac03ac8510#rs3], gener fra overnattende chaufførers adfærd [23a52cda-37d2-444f-9f12-4b43f47514dc#rs1] [aa4c6d65-1f03-47bb-99c8-9688c47ca6b2#rs1] [1df561fb-23d1-4cde-a57e-c1f132431abe#rs1], udsigtsforhold [aa4c6d65-1f03-47bb-99c8-9688c47ca6b2#rs1], bolde i haver og urinerende spillere [8d465e1c-b2ad-43fa-ad7d-086ea06e0324#rs6] samt æstetiske forhold [e42b4690-fa89-4501-9614-64bdee2f0138#rs11]. Der er heller ikke hjemmel til at stille krav om bankgaranti som vilkår [e42b4690-fa89-4501-9614-64bdee2f0138#rs11]. Spørgsmål om byggelovgivningen, herunder krav om ny byggetilladelse, tager nævnet ikke stilling til i sager om miljøgodkendelse eller støjpåbud efter § 42 [c9f32a85-6d0f-4f99-83aa-8d41a31e3046#rs4] [a019142b-cdfa-4f30-b7d2-1d8e82ddab50#rs3] [8d28bc52-f1aa-4884-aaa6-631cf8517028#rs3]. Overholdelse af landzonetilladelse og lokalplan påhviler kommunen som tilsynsmyndighed [f37e8a01-9753-48fc-8c41-b7b98603d647#rs2] [23a52cda-37d2-444f-9f12-4b43f47514dc#rs1]. Tilsvarende gælder i sager efter miljøvurderingsreglerne, at klagepunkter om værditab og privatretlige forhold ligger uden for nævnets kompetence [46aaf011-a416-4f8a-9654-417fb805699a#rs3]. Udfaldet afhænger ikke af konkrete fakta: Klagepunkterne afvises, uanset sagens øvrige udfald.",
+   "titel": "Trafik på offentlig vej kan ikke reguleres i en miljøgodkendelse",
+   "gaeldende_praksis": "Nævnet fastholder, at færdsel på offentlig vej og gener herfra ikke kan reguleres efter miljøbeskyttelsesloven. Sådanne forhold hører under færdselsloven, ordensbekendtgørelsen samt vej- og politimyndigheder [6c11cc6b-80e7-4674-af80-a0bc21d657f9#rs2] [6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs7] [17f75412-02e2-4247-8210-45a272915c14#rs4] [b57c14a9-e465-4fee-ae60-05c06b7036ef#rs10]. Det gælder også trafiksikkerhed [b538d117-19e7-42a2-b0e2-88e83abee97a#rs3] og regulering af færdsel på offentlig eller privat vej [ee6e4e72-f0fe-41a9-b6de-8c903eff036f#rs7]. I en miljøgodkendelse kan der alene stilles vilkår om brug af bestemte adgangsveje eller om tidspunkter for til- og frakørsel [b538d117-19e7-42a2-b0e2-88e83abee97a#rs3] [5629fb6b-9df3-460e-9116-37e9134d8578#rs5]. Myndigheden kan dog give afslag på miljøgodkendelse, hvis til- og frakørsel ikke kan ske uden væsentlige miljømæssige gener for omboende [ee8ed82a-d92a-4ee5-997f-ad4110e096fb#rs5]. Ved motorsportsbaner med publikum skal kommunen efter standardvilkårsbekendtgørelsen redegøre for parkering og til- og frakørsel. Kravet er opfyldt, når der er redegjort herfor, og støjen fra parkering og til- og frakørsel indgår i støjberegningerne [27448a08-fae1-4a6d-acd8-d1a5f27d9b37#rs7] [6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs7] [17f75412-02e2-4247-8210-45a272915c14#rs4]. Klagepunkter om trafik på offentlig vej fører derfor typisk ikke til tilsidesættelse af godkendelsen [b57c14a9-e465-4fee-ae60-05c06b7036ef#rs10].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "776a5189-6161-460f-98e8-96f83947b7ea#rs5",
-    "23a52cda-37d2-444f-9f12-4b43f47514dc#rs1",
-    "4774ef46-5596-4300-8c94-72f3b141cbbb#rs1",
-    "c9f32a85-6d0f-4f99-83aa-8d41a31e3046#rs4"
+    "5629fb6b-9df3-460e-9116-37e9134d8578#rs5",
+    "b538d117-19e7-42a2-b0e2-88e83abee97a#rs3",
+    "ee8ed82a-d92a-4ee5-997f-ad4110e096fb#rs5",
+    "6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs7"
    ],
    "stoettende": [
-    "bc3c0b6b-9890-4d52-b2ce-cd34f528f159#rs4",
-    "f37e8a01-9753-48fc-8c41-b7b98603d647#rs2",
-    "8d465e1c-b2ad-43fa-ad7d-086ea06e0324#rs6",
-    "a4ce0e42-a909-4b73-b86c-d1063cf55655#rs4",
-    "aa4c6d65-1f03-47bb-99c8-9688c47ca6b2#rs1",
-    "1df561fb-23d1-4cde-a57e-c1f132431abe#rs1",
-    "6fb95653-3b08-419f-989b-eaac03ac8510#rs3",
-    "e42b4690-fa89-4501-9614-64bdee2f0138#rs11",
-    "a019142b-cdfa-4f30-b7d2-1d8e82ddab50#rs3",
-    "8d28bc52-f1aa-4884-aaa6-631cf8517028#rs3",
-    "46aaf011-a416-4f8a-9654-417fb805699a#rs3"
+    "ee6e4e72-f0fe-41a9-b6de-8c903eff036f#rs7",
+    "6c11cc6b-80e7-4674-af80-a0bc21d657f9#rs2",
+    "27448a08-fae1-4a6d-acd8-d1a5f27d9b37#rs7",
+    "17f75412-02e2-4247-8210-45a272915c14#rs4",
+    "b57c14a9-e465-4fee-ae60-05c06b7036ef#rs10"
    ],
    "afvigende": [],
    "id": "pl-8271b11a4d4a862bf262-1",
-   "periode_fra": "1999-12-28",
-   "periode_til": "2020-10-07",
-   "senest_bekraeftet": "2020-10-07",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Erstatning, økonomisk kompensation og genhusning ved støjgener",
-   "gaeldende_praksis": "Krav om erstatning eller økonomisk kompensation for støjgener og andre skader er ikke reguleret i miljøbeskyttelsesloven, og nævnet har ikke kompetence til at behandle dem. De må afgøres af domstolene efter almindelige erstatningsretlige regler [e263b0b8-7dda-4ed3-9c7b-99c5f06db74d#rs2] [624970b5-a136-4c9c-9542-8313304ecec1#rs8] [623de56d-35e0-41c3-b2a3-c4f431cad724#rs4]. I sager om påbud efter § 42 om byggestøj gælder det også spørgsmål om genhusning og kompensation, selv om støjen kan give sundhedsfare, eller nævnets sagkyndige medlem vurderer, at der kan være behov for genhusning [5ce184c2-844f-410b-8538-d8c9bdbad27f#rs8] [b0955e2f-2f84-4a85-aae4-196b571959ba#rs10]. Klagepunkter om trafikinformation og trafiksikkerhed ved byggeri falder ligeledes uden for prøvelsen [b0955e2f-2f84-4a85-aae4-196b571959ba#rs10].",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "624970b5-a136-4c9c-9542-8313304ecec1#rs8",
-    "b0955e2f-2f84-4a85-aae4-196b571959ba#rs10",
-    "623de56d-35e0-41c3-b2a3-c4f431cad724#rs4"
-   ],
-   "stoettende": [
-    "5ce184c2-844f-410b-8538-d8c9bdbad27f#rs8",
-    "e263b0b8-7dda-4ed3-9c7b-99c5f06db74d#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-8271b11a4d4a862bf262-2",
-   "periode_fra": "2013-11-07",
-   "periode_til": "2019-07-09",
-   "senest_bekraeftet": "2019-07-09",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Trafik på offentlig vej og til- og frakørsel i miljøgodkendelser",
-   "gaeldende_praksis": "Gener fra trafik på offentlig vej, herunder kørsel til og fra en virksomhed forbi naboers huse, kan ikke reguleres efter miljøbeskyttelsesloven. Sådan færdsel reguleres af færdselsloven og ordensbekendtgørelsen, og klagepunkter herom fører ikke til tilsidesættelse af en miljøgodkendelse [6c11cc6b-80e7-4674-af80-a0bc21d657f9#rs2] [b57c14a9-e465-4fee-ae60-05c06b7036ef#rs10]. Færdsel og trafiksikkerhed på offentlig vej påhviler vejmyndighed og politi [ee6e4e72-f0fe-41a9-b6de-8c903eff036f#rs7]. I en miljøgodkendelse kan der dog stilles vilkår om brug af bestemte adgangsveje eller om tidspunkter for til- og frakørsel [b538d117-19e7-42a2-b0e2-88e83abee97a#rs3] [5629fb6b-9df3-460e-9116-37e9134d8578#rs5]. Myndigheden kan også give afslag på godkendelse, hvis til- og frakørsel ikke kan ske uden væsentlige miljømæssige gener for omboende [ee8ed82a-d92a-4ee5-997f-ad4110e096fb#rs5]. Ved motorsportsbaner med publikum kræver standardvilkårsbekendtgørelsen oplysninger om parkering og til- og frakørsel. Kravet er opfyldt, når kommunen har redegjort for forholdene, og støjen herfra indgår i beregningerne, mens færdsel på offentlig vej ikke er omfattet af godkendelsen [27448a08-fae1-4a6d-acd8-d1a5f27d9b37#rs7] [6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs7] [17f75412-02e2-4247-8210-45a272915c14#rs4].",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "b538d117-19e7-42a2-b0e2-88e83abee97a#rs3",
-    "ee8ed82a-d92a-4ee5-997f-ad4110e096fb#rs5",
-    "6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs7",
-    "b57c14a9-e465-4fee-ae60-05c06b7036ef#rs10"
-   ],
-   "stoettende": [
-    "6c11cc6b-80e7-4674-af80-a0bc21d657f9#rs2",
-    "ee6e4e72-f0fe-41a9-b6de-8c903eff036f#rs7",
-    "27448a08-fae1-4a6d-acd8-d1a5f27d9b37#rs7",
-    "17f75412-02e2-4247-8210-45a272915c14#rs4",
-    "5629fb6b-9df3-460e-9116-37e9134d8578#rs5"
-   ],
-   "afvigende": [],
-   "id": "pl-8271b11a4d4a862bf262-3",
    "periode_fra": "2009-04-30",
    "periode_til": "2026-10-01",
    "senest_bekraeftet": "2026-10-01",
    "lovskift_efter": []
   },
   {
-   "titel": "Sikkerhedsforhold ved skydebaner hører ikke under miljøgodkendelsen",
-   "gaeldende_praksis": "En miljøgodkendelse af en skydebane vedrører alene de miljømæssige forhold. Sikkerhedsforhold kan derfor ikke reguleres i godkendelsen, herunder afspærring af vandområder, sikkerhedsafstande og haglnedfald, der hindrer offentlighedens adgang til naboarealer. For Forsvarets baner hører de under skydebaneinspektøren [97364cab-2a1c-4858-9b03-00b55c82d9fa#rs2], og i øvrigt varetages de af politiet [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1]. Praksis bygger på få afgørelser, som er konsistente.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1",
-    "97364cab-2a1c-4858-9b03-00b55c82d9fa#rs2"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-8271b11a4d4a862bf262-4",
-   "periode_fra": "2001-08-14",
-   "periode_til": "2020-12-17",
-   "senest_bekraeftet": "2020-12-17",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Plan- og lokaliseringsspørgsmål i sager efter miljøbeskyttelsesloven",
-   "gaeldende_praksis": "Planlovens og miljøbeskyttelseslovens regelsæt holdes adskilt. Spørgsmål, der reguleres af planloven og naturbeskyttelsesloven, herunder regionplanudpegning, lokalplanforhold og luftfartsmyndighedens klassificering af en flyveplads, kan ikke prøves i en klage over en miljøgodkendelse [bcca23b1-b911-4b77-97d9-cece61cac392#rs2] [35ec3065-35cf-48e8-a90e-91889a195f83#rs2]. Nævnet har heller ikke grundlag for at anfægte en gældende lokalplan [048569dd-f336-481c-a0a0-65205d95e71e#rs7]. Omvendt binder planlægning principielt ikke administrationen af miljøbeskyttelsesloven, og planretningslinjer kan ikke begrunde en godkendt støjbelastning over de vejledende grænser [5a9d0320-e581-4849-a69b-ac58ff97f19b#rs4]. Efter specialitetsprincippet må en virksomheds planmæssigt ulovlige placering ikke inddrages som begrundelse for et støjpåbud; planloven må håndhæves efter sine egne regler [2ab306c5-7ac5-409e-8927-98913d2f7b9d#rs5]. Ved revision af støjvilkår, ved godkendelse af ændrede støjvilkår og ved godkendelse af et tillægsanlæg som en støjvold kan beliggenheden af en lovligt etableret virksomhed ikke tages op. Det afgørende er, at virksomheden er lovligt etableret, og at afgørelsen alene angår vilkår eller tillæg [f77450af-7335-41cd-99e9-0eb60e046a7e#rs2] [15940718-f654-4162-9095-f1129fa068a4#rs3] [b538d117-19e7-42a2-b0e2-88e83abee97a#rs4].",
+   "titel": "Lysgener og andre gener uden for miljøbeskyttelseslovens anvendelsesområde",
+   "gaeldende_praksis": "Ved afgørelser efter miljøbeskyttelsesloven kan kun forhold omfattet af loven inddrages. Nævnet har derfor konsekvent afvist at tage stilling til en række gener. Det gælder lysgener [bc3c0b6b-9890-4d52-b2ce-cd34f528f159#rs4] [776a5189-6161-460f-98e8-96f83947b7ea#rs5] [f37e8a01-9753-48fc-8c41-b7b98603d647#rs2] [8d465e1c-b2ad-43fa-ad7d-086ea06e0324#rs6] [23a52cda-37d2-444f-9f12-4b43f47514dc#rs1] [a4ce0e42-a909-4b73-b86c-d1063cf55655#rs4] [4774ef46-5596-4300-8c94-72f3b141cbbb#rs1]. Det gælder også gener fra bolde i haver og urinerende spillere [8d465e1c-b2ad-43fa-ad7d-086ea06e0324#rs6], gener fra overnattende chaufførers adfærd [23a52cda-37d2-444f-9f12-4b43f47514dc#rs1] [a4ce0e42-a909-4b73-b86c-d1063cf55655#rs4] [aa4c6d65-1f03-47bb-99c8-9688c47ca6b2#rs1] [1df561fb-23d1-4cde-a57e-c1f132431abe#rs1] og udsigtsforhold [aa4c6d65-1f03-47bb-99c8-9688c47ca6b2#rs1]. Æstetiske forhold kan heller ikke inddrages, og der er ikke hjemmel til at stille krav om bankgaranti som vilkår [e42b4690-fa89-4501-9614-64bdee2f0138#rs11]. Afgrænsningen gælder både i klager over miljøgodkendelser og over påbud eller undladelse af at gribe ind [f37e8a01-9753-48fc-8c41-b7b98603d647#rs2] [8d465e1c-b2ad-43fa-ad7d-086ea06e0324#rs6] [4774ef46-5596-4300-8c94-72f3b141cbbb#rs1]. Sådanne klagepunkter afvises uden realitetsbehandling eller fører ikke til ændring af afgørelsen.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "5a9d0320-e581-4849-a69b-ac58ff97f19b#rs4",
+    "23a52cda-37d2-444f-9f12-4b43f47514dc#rs1",
+    "8d465e1c-b2ad-43fa-ad7d-086ea06e0324#rs6",
+    "4774ef46-5596-4300-8c94-72f3b141cbbb#rs1"
+   ],
+   "stoettende": [
+    "bc3c0b6b-9890-4d52-b2ce-cd34f528f159#rs4",
+    "776a5189-6161-460f-98e8-96f83947b7ea#rs5",
+    "f37e8a01-9753-48fc-8c41-b7b98603d647#rs2",
+    "a4ce0e42-a909-4b73-b86c-d1063cf55655#rs4",
+    "aa4c6d65-1f03-47bb-99c8-9688c47ca6b2#rs1",
+    "1df561fb-23d1-4cde-a57e-c1f132431abe#rs1",
+    "e42b4690-fa89-4501-9614-64bdee2f0138#rs11"
+   ],
+   "afvigende": [],
+   "id": "pl-8271b11a4d4a862bf262-2",
+   "periode_fra": "1999-12-28",
+   "periode_til": "2020-10-07",
+   "senest_bekraeftet": "2020-10-07",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Erstatning, økonomisk kompensation, værditab og genhusning ved støjgener",
+   "gaeldende_praksis": "Krav om erstatning eller økonomisk kompensation for støjgener er ikke reguleret i miljøbeskyttelsesloven og ligger uden for nævnets kompetence. Sådanne krav må afgøres af domstolene efter almindelige erstatningsretlige regler, herunder naboretten [e263b0b8-7dda-4ed3-9c7b-99c5f06db74d#rs2] [624970b5-a136-4c9c-9542-8313304ecec1#rs8] [623de56d-35e0-41c3-b2a3-c4f431cad724#rs4] [6fb95653-3b08-419f-989b-eaac03ac8510#rs3]. Det samme gælder værdiforringelse af ejendomme [6fb95653-3b08-419f-989b-eaac03ac8510#rs3]. I sager om påbud efter § 42 om byggestøj har nævnet heller ikke fundet hjemmel til at træffe afgørelse om genhusning eller kompensation, selv hvor støjen kunne indebære sundhedsfare [5ce184c2-844f-410b-8538-d8c9bdbad27f#rs8] [b0955e2f-2f84-4a85-aae4-196b571959ba#rs10]. I VVM-sager er kompetencen begrænset til projektets miljømæssige påvirkninger. Klagepunkter om værditab, privatretlige salgsrettigheder og værditabsordningens tilstrækkelighed falder derfor udenfor [46aaf011-a416-4f8a-9654-417fb805699a#rs3] [6d70ee1b-e904-4ae7-ae00-d13081b7654b#rs2]. I forlængelse heraf har nævnet fastslået, at ejendomsværditab og omkostninger i sundhedsvæsenet ikke er saglige hensyn efter miljøbeskyttelsesloven ved fastsættelse af en støjgrænse. Inddragelse af dem er en retlig mangel, som dog kan være konkret uvæsentlig, når afgørelsen også hviler på tungtvejende saglige hensyn til de omboende [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs3].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "624970b5-a136-4c9c-9542-8313304ecec1#rs8",
+    "6fb95653-3b08-419f-989b-eaac03ac8510#rs3",
+    "304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs3"
+   ],
+   "stoettende": [
+    "e263b0b8-7dda-4ed3-9c7b-99c5f06db74d#rs2",
+    "623de56d-35e0-41c3-b2a3-c4f431cad724#rs4",
+    "5ce184c2-844f-410b-8538-d8c9bdbad27f#rs8",
+    "b0955e2f-2f84-4a85-aae4-196b571959ba#rs10",
+    "46aaf011-a416-4f8a-9654-417fb805699a#rs3",
+    "6d70ee1b-e904-4ae7-ae00-d13081b7654b#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-8271b11a4d4a862bf262-3",
+   "periode_fra": "2013-11-07",
+   "periode_til": "2025-09-09",
+   "senest_bekraeftet": "2025-09-09",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Specialitetsprincippet: plan-, bygge-, sikkerheds- og privatretlige forhold i sager efter miljøbeskyttelsesloven",
+   "gaeldende_praksis": "I sager om miljøgodkendelse eller påbud efter miljøbeskyttelsesloven tager nævnet ikke stilling til forhold, der reguleres af anden lovgivning. Spørgsmål efter planloven og naturbeskyttelsesloven, herunder regionplanudpegning og manglende lokalplan, hører ikke under nævnets kompetence i sådanne sager [bcca23b1-b911-4b77-97d9-cece61cac392#rs2] [35ec3065-35cf-48e8-a90e-91889a195f83#rs2]. Nævnet har heller ikke grundlag for at anfægte en gældende lokalplan [048569dd-f336-481c-a0a0-65205d95e71e#rs7]. Spørgsmål om byggelovgivningen, herunder krav om byggetilladelse, falder ligeledes udenfor [c9f32a85-6d0f-4f99-83aa-8d41a31e3046#rs4] [a019142b-cdfa-4f30-b7d2-1d8e82ddab50#rs3] [8d28bc52-f1aa-4884-aaa6-631cf8517028#rs3]. Sikkerhedsforhold ved skydebaner varetages af skydebaneinspektøren eller politiet og kan ikke reguleres i en miljøgodkendelse [97364cab-2a1c-4858-9b03-00b55c82d9fa#rs2] [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1]. Det samme gælder privatretlige spørgsmål som opsigelse af en brugsret [a5237fe1-e946-47d0-b739-44d4cd845e10#rs2]. Omvendt binder planlægning ikke administrationen af miljøbeskyttelsesloven, og planretningslinjer kan ikke begrunde en støjbelastning over de vejledende grænser [5a9d0320-e581-4849-a69b-ac58ff97f19b#rs4]. Det strider også mod specialitetsprincippet at begrunde et støjpåbud med virksomhedens planmæssigt ulovlige placering; planloven må håndhæves efter sine egne regler [2ab306c5-7ac5-409e-8927-98913d2f7b9d#rs5].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
     "2ab306c5-7ac5-409e-8927-98913d2f7b9d#rs5",
-    "b538d117-19e7-42a2-b0e2-88e83abee97a#rs4"
+    "5a9d0320-e581-4849-a69b-ac58ff97f19b#rs4",
+    "a019142b-cdfa-4f30-b7d2-1d8e82ddab50#rs3",
+    "f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1"
    ],
    "stoettende": [
     "bcca23b1-b911-4b77-97d9-cece61cac392#rs2",
     "35ec3065-35cf-48e8-a90e-91889a195f83#rs2",
     "048569dd-f336-481c-a0a0-65205d95e71e#rs7",
-    "f77450af-7335-41cd-99e9-0eb60e046a7e#rs2",
-    "15940718-f654-4162-9095-f1129fa068a4#rs3"
+    "c9f32a85-6d0f-4f99-83aa-8d41a31e3046#rs4",
+    "8d28bc52-f1aa-4884-aaa6-631cf8517028#rs3",
+    "97364cab-2a1c-4858-9b03-00b55c82d9fa#rs2",
+    "a5237fe1-e946-47d0-b739-44d4cd845e10#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-8271b11a4d4a862bf262-4",
+   "periode_fra": "1999-07-07",
+   "periode_til": "2020-12-17",
+   "senest_bekraeftet": "2020-12-17",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Kommunens tilsyn og afgørelser efter aktivitetsbekendtgørelsen kan ikke påklages til nævnet",
+   "gaeldende_praksis": "Nævnet er ikke klagemyndighed for kommunens tilrettelæggelse af tilsynsvirksomheden efter miljøbeskyttelsesloven. Det gælder klager over, at kommunen ikke har grebet ind over for vilkårsoverskridelser [3cb5741a-fda9-42cc-9c68-f2371d9bcc46#rs2]. Det gælder også en generel beslutning om, hvilke naboklager over støj kommunen fremover vil behandle [e17dbb1f-daed-4da5-8056-c183807f7c91#rs1], og en beslutning om ikke at foretage videre i en støjklagesag, når der ikke er konstateret væsentlige gener [d6677d9e-f4c3-4e32-b9b1-857fa1ba8df1#rs1]. Sådanne spørgsmål henvises til det kommunale tilsyn (statsforvaltningen). Det er uden betydning, at kommunen har angivet klageadgang til nævnet [e17dbb1f-daed-4da5-8056-c183807f7c91#rs1] [d6677d9e-f4c3-4e32-b9b1-857fa1ba8df1#rs1]. Afgørelser efter bekendtgørelsen om miljøregulering af visse aktiviteter kan ikke påklages til anden administrativ myndighed. Det gælder afgørelser om (ikke at meddele) påbud om støj fra ventilationsanlæg [80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1] og vedtagelse af støjforskrifter efter bekendtgørelsens § 20 [5fbe5bce-e022-4216-817f-8874c2d91887#rs1]. Det samme gælder kommunens krav til indretning af campingpladser [4013f55b-bfcb-43fd-a372-cfdd761ce35b#rs2]. I en klage over en miljøgodkendelse kan tilsynsspørgsmål om fremtidig vilkårsoverholdelse heller ikke prøves [048569dd-f336-481c-a0a0-65205d95e71e#rs7].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2015, men intet i udsagnene tyder på ændret retsgrundlag.",
+   "ledende": [
+    "e17dbb1f-daed-4da5-8056-c183807f7c91#rs1",
+    "d6677d9e-f4c3-4e32-b9b1-857fa1ba8df1#rs1",
+    "5fbe5bce-e022-4216-817f-8874c2d91887#rs1",
+    "80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1"
+   ],
+   "stoettende": [
+    "3cb5741a-fda9-42cc-9c68-f2371d9bcc46#rs2",
+    "4013f55b-bfcb-43fd-a372-cfdd761ce35b#rs2",
+    "048569dd-f336-481c-a0a0-65205d95e71e#rs7"
    ],
    "afvigende": [],
    "id": "pl-8271b11a4d4a862bf262-5",
-   "periode_fra": "2001-05-08",
-   "periode_til": "2023-09-29",
-   "senest_bekraeftet": "2023-09-29",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Håndbog om Miljø og Planlægning — afstande og miljøklasser som hjælpeværktøj",
-   "gaeldende_praksis": "Håndbog om Miljø og Planlægning er et hjælpeværktøj ved lokalisering af nye virksomheder og nye forureningsfølsomme områder. Den indeholder ikke bindende afstandskrav, som en eksisterende virksomhed skal overholde [d80fac72-ce39-4cd5-b894-577f9d246df2#rs4]. Håndbogens branchevise miljøklassificering erstatter ikke en konkret vurdering, og konkrete forhold kan begrunde en lavere klassificering end udgangspunktet. Nævnet har ikke tilsidesat kommunens vurdering, når den har lagt vægt på virksomhedens primære aktivitet og en tidsmæssig begrænsning af den mest belastende aktivitet. Det gjaldt nedknusning i op til 10 dage årligt [9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1] og nedknusning begrænset til 60 timer årligt [2f599519-cd4d-4c62-a572-56375831f4c3#rs1].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "2f599519-cd4d-4c62-a572-56375831f4c3#rs1",
-    "d80fac72-ce39-4cd5-b894-577f9d246df2#rs4"
-   ],
-   "stoettende": [
-    "9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-8271b11a4d4a862bf262-6",
-   "periode_fra": "2014-09-03",
-   "periode_til": "2020-02-10",
-   "senest_bekraeftet": "2020-02-10",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Ugyldighed som følge af bortfaldet grundlag (rammebeslutning uden miljøvurdering, landzonetilladelse)",
-   "gaeldende_praksis": "Når nævnet har ophævet en kommunal rammebeslutning for myndighedsbehandlingen, fordi den påkrævede miljøvurdering ikke var gennemført, er støjpåbud udstedt på grundlag af beslutningen ugyldige på grund af en væsentlig retlig mangel. Påbuddene ophæves, og sagerne hjemvises [04be08d0-fe24-4ee9-b111-d61ac70abac9#rs1] [5783e814-11bd-4592-8795-60bd3d1bed2d#rs9] [8bfc8823-71e3-441f-9aeb-0db035eb8299#rs8] [b0955e2f-2f84-4a85-aae4-196b571959ba#rs8]. Afgørende er, at påbuddet faktisk er udstedt på baggrund af beslutningen, hvilket kommunen bekræftede i den ene sag [04be08d0-fe24-4ee9-b111-d61ac70abac9#rs1]. Alle sagerne udspringer af samme beslutning om udvidet arbejdstid fra 2013. Tilsvarende bortfalder en miljøgodkendelse, når den landzonetilladelse, der udgør plangrundlaget, ændres til et afslag. Godkendelsen ophæves da uden stillingtagen til dens indhold [0afa9193-9023-4f17-91a6-78f5fd56a353#rs1].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "04be08d0-fe24-4ee9-b111-d61ac70abac9#rs1",
-    "0afa9193-9023-4f17-91a6-78f5fd56a353#rs1"
-   ],
-   "stoettende": [
-    "5783e814-11bd-4592-8795-60bd3d1bed2d#rs9",
-    "8bfc8823-71e3-441f-9aeb-0db035eb8299#rs8",
-    "b0955e2f-2f84-4a85-aae4-196b571959ba#rs8"
-   ],
-   "afvigende": [],
-   "id": "pl-8271b11a4d4a862bf262-7",
-   "periode_fra": "2014-02-05",
-   "periode_til": "2015-10-23",
-   "senest_bekraeftet": "2015-10-23",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Kommunens tilrettelæggelse af tilsyn og støjklagebehandling kan ikke påklages",
-   "gaeldende_praksis": "Nævnet er ikke klagemyndighed for kommunens tilrettelæggelse af tilsynsvirksomheden efter miljøbeskyttelsesloven. Det gælder klager over, at tilsynsmyndigheden ikke har grebet ind over for vilkårsoverskridelser [3cb5741a-fda9-42cc-9c68-f2371d9bcc46#rs2]. Det gælder også en generel beslutning om kun at behandle støjklager fra beboere inden for 1,5 km [e17dbb1f-daed-4da5-8056-c183807f7c91#rs1] og en beslutning om ikke at foretage videre i en støjklagesag, når kommunen ikke har konstateret væsentlige gener [d6677d9e-f4c3-4e32-b9b1-857fa1ba8df1#rs1]. Sådanne spørgsmål henvises til statsforvaltningen som kommunal tilsynsmyndighed. Det er uden betydning, at kommunen fejlagtigt har oplyst om klageadgang til nævnet [e17dbb1f-daed-4da5-8056-c183807f7c91#rs1] [d6677d9e-f4c3-4e32-b9b1-857fa1ba8df1#rs1]. I en klage over en miljøgodkendelse tager nævnet heller ikke stilling til, om vilkårene fremover vil blive overholdt [048569dd-f336-481c-a0a0-65205d95e71e#rs7].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse i linjen er fra 2011, og de centrale afgørelser er fra 2008.",
-   "ledende": [
-    "e17dbb1f-daed-4da5-8056-c183807f7c91#rs1",
-    "d6677d9e-f4c3-4e32-b9b1-857fa1ba8df1#rs1"
-   ],
-   "stoettende": [
-    "3cb5741a-fda9-42cc-9c68-f2371d9bcc46#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-8271b11a4d4a862bf262-8",
    "periode_fra": "2000-02-14",
-   "periode_til": "2008-01-29",
-   "senest_bekraeftet": "2008-01-29",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Afskåret klageadgang efter bekendtgørelsen om miljøregulering af visse aktiviteter",
-   "gaeldende_praksis": "Kommunens afgørelser efter bekendtgørelsen om miljøregulering af visse aktiviteter kan ikke påklages til anden administrativ myndighed, og nævnet afviser klagerne uden realitetsbehandling. Det gælder afgørelser om ikke at meddele påbud om støj fra et ventilationsanlæg på en privat ejendom [80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1] og kommunalbestyrelsens vedtagelse af en forskrift (støjregulativ) for kultur- og musikaktiviteter [5fbe5bce-e022-4216-817f-8874c2d91887#rs1]. Tilsvarende kan kommunens krav til indretning af en campingplads efter campingbekendtgørelsen ikke påklages [4013f55b-bfcb-43fd-a372-cfdd761ce35b#rs2].",
-   "udvikling": "Afvisningen er opretholdt på tværs af bekendtgørelsesudgaverne: bek. nr. 1517/2006 (2008) [80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1] og bek. nr. 639/2012 (2015) [5fbe5bce-e022-4216-817f-8874c2d91887#rs1]. Skiftet af bekendtgørelse er ikke udtryk for en ændring af praksis.",
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1",
-    "5fbe5bce-e022-4216-817f-8874c2d91887#rs1"
-   ],
-   "stoettende": [
-    "4013f55b-bfcb-43fd-a372-cfdd761ce35b#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-8271b11a4d4a862bf262-9",
-   "periode_fra": "2008-04-09",
    "periode_til": "2015-12-17",
    "senest_bekraeftet": "2015-12-17",
    "lovskift_efter": []
   },
   {
-   "titel": "Klassifikation af områder efter vindmøllebekendtgørelsen — begrænset klageadgang",
-   "gaeldende_praksis": "Kommunalbestyrelsens afgørelser efter vindmøllebekendtgørelsen kan som udgangspunkt ikke påklages. Undtaget er de særligt nævnte afgørelser og afgørelser om kommunalt ejede eller drevne møller. Kommunalbestyrelsen afgør derfor endeligt, hvordan et område klassificeres, fx som rekreativt område eller støjfølsom arealanvendelse [18586618-17d3-4e87-a305-8a794a830fbc#rs1] [3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2]. Nævnet kan heller ikke efterprøve klassifikationen i en klage over en VVM- eller § 25-tilladelse til vindmøller [3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2] [4263a4ce-fd74-42d1-9810-9c6b68118554#rs8]. Afgørende er, at der ikke er truffet en af de påklagelige afgørelser, og at møllerne ikke er kommunalt ejede eller drevne.",
-   "udvikling": "Reglen er videreført ved lovskift: 2010 efter § 9 i bek. nr. 1518/2006 med undtagelse for § 8-afgørelser [18586618-17d3-4e87-a305-8a794a830fbc#rs1], 2020 efter § 13 i bek. nr. 1736/2015 med undtagelse for § 12, stk. 1 og 2 [3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2], og bekræftet i 2024 for § 25-tilladelser [4263a4ce-fd74-42d1-9810-9c6b68118554#rs8]. Paragrafskiftene ændrer ikke praksis.",
+   "titel": "Kommunens klassificering af områder efter vindmøllebekendtgørelsen kan ikke prøves",
+   "gaeldende_praksis": "Kommunalbestyrelsens afgørelser efter vindmøllebekendtgørelsen kan ikke påklages, bortset fra de særligt undtagne afgørelser og afgørelser om kommunalt ejede eller drevne vindmøller [18586618-17d3-4e87-a305-8a794a830fbc#rs1] [3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2]. Kommunalbestyrelsen afgør derfor endeligt, hvordan et område klassificeres, fx som rekreativt område eller støjfølsom arealanvendelse. Nævnet kan ikke påse, om et område burde være omfattet af de skærpede støjkrav [18586618-17d3-4e87-a305-8a794a830fbc#rs1] [3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2] [4263a4ce-fd74-42d1-9810-9c6b68118554#rs8]. Det gælder også, når spørgsmålet rejses i en klage over en VVM- eller § 25-tilladelse [3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2] [4263a4ce-fd74-42d1-9810-9c6b68118554#rs8].",
+   "udvikling": "I 2010 byggede afvisningen på § 9 i bekendtgørelse nr. 1518/2006 med undtagelse for afgørelser efter § 8 [18586618-17d3-4e87-a305-8a794a830fbc#rs1]. Fra 2020 byggede den på § 13 i bekendtgørelse nr. 1736/2015 med undtagelse for § 12, stk. 1 og 2 [3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2]. Ændringen afspejler alene ny bekendtgørelse og nye paragrafnumre, ikke ændret praksis, og blev bekræftet i 2024 [4263a4ce-fd74-42d1-9810-9c6b68118554#rs8].",
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
@@ -378,87 +301,108 @@
     "18586618-17d3-4e87-a305-8a794a830fbc#rs1"
    ],
    "afvigende": [],
-   "id": "pl-8271b11a4d4a862bf262-10",
+   "id": "pl-8271b11a4d4a862bf262-6",
    "periode_fra": "2010-09-14",
    "periode_til": "2024-10-23",
    "senest_bekraeftet": "2024-10-23",
    "lovskift_efter": []
   },
   {
-   "titel": "Vindmøllebekendtgørelsens manglende strategiske miljøvurdering og VVM-tilladelsers gyldighed",
-   "gaeldende_praksis": "Nævnet har ikke fundet VVM-tilladelser til vindmøller ugyldige, fordi den tidligere vindmøllebekendtgørelses støjgrænser ikke var miljøvurderet. I den ene sag lagde nævnet vægt på, at kommunen i en integreret VVM-redegørelse og miljørapport havde miljøvurderet både plangrundlag og projekt, og at støjgrænserne er uændrede i den nugældende, miljøvurderede bekendtgørelse [21367075-0081-4d1a-b88f-6942f0995ffb#rs8]. Er støjen vurderet efter den miljøvurderede bekendtgørelse, er det i sig selv tilstrækkeligt, også selv om et vilkår henviser til den tidligere bekendtgørelse [ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs5].",
+   "titel": "Støjpåbud udstedt på grundlag af en ophævet rammebeslutning uden miljøvurdering",
+   "gaeldende_praksis": "Ophæver nævnet en kommunal rammebeslutning for myndighedsbehandlingen, fordi den påkrævede miljøvurdering ikke er gennemført, er påbud udstedt på baggrund af beslutningen også ugyldige på grund af en væsentlig retlig mangel. Nævnet ophæver da påbuddet og hjemviser sagen [5783e814-11bd-4592-8795-60bd3d1bed2d#rs9] [8bfc8823-71e3-441f-9aeb-0db035eb8299#rs8] [04be08d0-fe24-4ee9-b111-d61ac70abac9#rs1] [b0955e2f-2f84-4a85-aae4-196b571959ba#rs8]. Det afgørende er, at påbuddet faktisk er udstedt på grundlag af den ophævede beslutning, fx ved henvisning hertil eller kommunens bekræftelse [04be08d0-fe24-4ee9-b111-d61ac70abac9#rs1]. Alle afgørelserne angår den samme rammebeslutning om udvidet arbejdstid, så praksis er knyttet til én konkret situation.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2014 om én bestemt rammebeslutning og er ikke senere bekræftet.",
    "ledende": [
-    "21367075-0081-4d1a-b88f-6942f0995ffb#rs8"
+    "04be08d0-fe24-4ee9-b111-d61ac70abac9#rs1",
+    "b0955e2f-2f84-4a85-aae4-196b571959ba#rs8"
    ],
    "stoettende": [
-    "ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs5"
+    "5783e814-11bd-4592-8795-60bd3d1bed2d#rs9",
+    "8bfc8823-71e3-441f-9aeb-0db035eb8299#rs8"
    ],
    "afvigende": [],
-   "id": "pl-8271b11a4d4a862bf262-11",
-   "periode_fra": "2020-12-17",
-   "periode_til": "2022-04-01",
-   "senest_bekraeftet": "2022-04-01",
+   "id": "pl-8271b11a4d4a862bf262-7",
+   "periode_fra": "2014-02-05",
+   "periode_til": "2014-03-10",
+   "senest_bekraeftet": "2014-03-10",
    "lovskift_efter": []
   },
   {
-   "titel": "Omboendes partsstatus og partshøring",
-   "gaeldende_praksis": "Partsstatus kræver efter en konkret vurdering en væsentlig og individuel interesse. Udfaldet skal angå den pågældende med en vis styrke eller intensitet og være vigtigere for denne end for en større, ubestemt kreds. Kun parter skal partshøres efter forvaltningsloven [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs3] [878f4fa6-199f-42af-8144-a1161ece575e#rs1]. Omboende til en lokalplan for ca. 40 boliger i byzone var ikke parter i afgørelsen om miljøvurdering [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs3]. Nævnet har ikke tilsidesat myndighedens vurdering af, at en nabo ca. 100 m fra virksomheden ikke var væsentligt og individuelt berørt [c707a386-9ed9-402f-ab1f-7577b9874e74#rs3]. Manglende særskilt orientering af grundejere i et byudviklingsområde førte ikke til ophævelse, når kommunen løbende havde orienteret bygherrerne om støjforholdene, og klager havde varetaget de omboendes interesser i klagesagen [cd7832da-ae62-4c6b-b383-f65d095a9aae#rs1]. Vurderingen er konkret, og nævnet tilsidesætter sjældent myndighedens skøn.",
+   "titel": "Lovligt etableret virksomheds beliggenhed kan ikke tages op ved ændring af støjvilkår eller tillægsanlæg",
+   "gaeldende_praksis": "Ved revision eller ændring af støjvilkår for en lovligt etableret virksomhed kan spørgsmålet om virksomhedens beliggenhed ikke tages op [f77450af-7335-41cd-99e9-0eb60e046a7e#rs2] [b538d117-19e7-42a2-b0e2-88e83abee97a#rs4]. Det samme gælder ved klage over miljøgodkendelse af et tillægsanlæg, fx en støjvold, ved en lovligt eksisterende virksomhed [15940718-f654-4162-9095-f1129fa068a4#rs3]. Afgørende er, at virksomheden er lovligt etableret, og at afgørelsen alene angår vilkår eller tillægsanlæg.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs3",
-    "c707a386-9ed9-402f-ab1f-7577b9874e74#rs3"
+    "b538d117-19e7-42a2-b0e2-88e83abee97a#rs4",
+    "f77450af-7335-41cd-99e9-0eb60e046a7e#rs2"
    ],
    "stoettende": [
-    "878f4fa6-199f-42af-8144-a1161ece575e#rs1",
-    "cd7832da-ae62-4c6b-b383-f65d095a9aae#rs1"
+    "15940718-f654-4162-9095-f1129fa068a4#rs3"
    ],
    "afvigende": [],
-   "id": "pl-8271b11a4d4a862bf262-12",
-   "periode_fra": "2007-09-12",
-   "periode_til": "2021-04-29",
-   "senest_bekraeftet": "2021-04-29",
+   "id": "pl-8271b11a4d4a862bf262-8",
+   "periode_fra": "2021-12-06",
+   "periode_til": "2023-09-29",
+   "senest_bekraeftet": "2023-09-29",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Betydningen af Håndbog om Miljø og Planlægning (afstande og miljøklasser)",
+   "gaeldende_praksis": "Håndbogen er et hjælpeværktøj ved lokalisering af nye virksomheder og forureningsfølsomme områder og indeholder ikke bindende afstandskrav for eksisterende virksomheder [d80fac72-ce39-4cd5-b894-577f9d246df2#rs4]. Miljøklassificeringen er et hjælperedskab, der ikke erstatter de konkrete oplysninger. Konkrete forhold kan berettige en lavere klassificering end branchens udgangspunkt [9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1] [2f599519-cd4d-4c62-a572-56375831f4c3#rs1]. Nævnet har ikke tilsidesat kommunens vurdering, når en mere belastende aktivitet som nedknusning var tidsmæssigt stærkt begrænset (60 timer årligt eller op til 10 dage årligt) og ikke var virksomhedens primære aktivitet [9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1] [2f599519-cd4d-4c62-a572-56375831f4c3#rs1].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "2f599519-cd4d-4c62-a572-56375831f4c3#rs1"
+   ],
+   "stoettende": [
+    "d80fac72-ce39-4cd5-b894-577f9d246df2#rs4",
+    "9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-8271b11a4d4a862bf262-9",
+   "periode_fra": "2014-09-03",
+   "periode_til": "2020-02-10",
+   "senest_bekraeftet": "2020-02-10",
    "lovskift_efter": []
   },
   {
    "titel": "Krav til VVM-redegørelsens indhold og betydningen af mangler",
-   "gaeldende_praksis": "En VVM-redegørelse skal beskrive og vurdere virkningerne af projektet. Føres en vej gennem et naturområde, skal virkningen på området være et hovedpunkt, vurderingen skal bygge på trafikprognoser og ikke kun den nuværende trafik, og afværgeforanstaltninger skal beskrives med placering og effekt [506f6c45-b3b3-42d6-9ebe-54994457774e#rs2] [506f6c45-b3b3-42d6-9ebe-54994457774e#rs4]. Redegørelsen skal oplyse kilder og grundlag for oplysningerne [506f6c45-b3b3-42d6-9ebe-54994457774e#rs3]. Den skal beskrive de anvendte beregningsmetoder, og ved lokaliteter af særlig betydning for flora og fauna skal den indeholde en mere omfattende beskrivelse. Begge krav kan opfyldes ved henvisning til tilgængeligt baggrundsmateriale [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs8] [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs9]. Om mangler fører til ugyldighed, afgøres efter en samlet vurdering af deres væsentlighed [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs10]. Utilstrækkelig behandling af et alternativ eller forkerte beskrivelser har ikke ført til ugyldighed, når omgivelserne og de faktiske forhold var beskrevet [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs3] [2695b837-a654-4013-bce3-1c6b23da4057#rs7]. Socioøkonomiske forhold skal beskrives i det omfang, de er afledt af miljøpåvirkningerne, men der kræves ikke en beskrivelse af konkurrenceforhold eller en bestemt metode [5e6df6ca-59d6-4079-bb65-c5033cccb469#rs4] [7adbdb34-6963-4ca5-beb7-276918b13ea8#rs6]. En redegørelse kan fortsat danne grundlag efter en projektreduktion uden nye elementer, når nye forhold er belyst i et tillæg i høring [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs5]. Forhold, der ikke indgår i det ansøgte projekt, skal ikke beskrives [85571f49-6e8c-4517-87d5-d545434e198f#rs5]. Udfaldet afhænger af manglernes karakter og af, hvor centrale de berørte miljøinteresser er for projektet.",
+   "gaeldende_praksis": "VVM-redegørelsen skal beskrive og vurdere projektets væsentlige virkninger. Er et vejanlæg VVM-pligtigt, fordi det går gennem et naturområde, må virkningen på naturområdet være et hovedpunkt. Beskrivelsen må ikke alene bygge på nuværende trafik, og virkningerne skal vurderes, ikke kun beskrives [506f6c45-b3b3-42d6-9ebe-54994457774e#rs2]. Kilder og grundlag for oplysningerne skal fremgå [506f6c45-b3b3-42d6-9ebe-54994457774e#rs3]. Afværgeforanstaltninger skal beskrives med placering og effekt [506f6c45-b3b3-42d6-9ebe-54994457774e#rs4]. Beregningsmetoder skal beskrives, eventuelt ved henvisning til tilgængeligt baggrundsmateriale [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs8]. Berøres lokaliteter af særlig betydning for flora og fauna, kræves en mere omfattende beskrivelse [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs9]. Der kræves ikke beskrivelse af konkurrencemæssige forhold eller en bestemt metode, men alene af socioøkonomiske forhold afledt af miljøpåvirkningerne [5e6df6ca-59d6-4079-bb65-c5033cccb469#rs4]. En beskrivelse af mulige negative konsekvenser for ejendomspriser er tilstrækkelig [7adbdb34-6963-4ca5-beb7-276918b13ea8#rs6]. Om mangler medfører ugyldighed, afgøres efter en samlet vurdering af deres væsentlighed [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs10]. Mangler førte ikke til ugyldighed, hvor anlægget var besluttet ved anlægslov og delvist gennemført [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs10] [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs3], eller hvor fejlagtige beskrivelser ikke medførte manglende faktuelle oplysninger [2695b837-a654-4013-bce3-1c6b23da4057#rs7]. Ophævelse skete, hvor centrale virkninger ikke var vurderet, og kilder manglede [506f6c45-b3b3-42d6-9ebe-54994457774e#rs2] [506f6c45-b3b3-42d6-9ebe-54994457774e#rs3]. En oprindelig redegørelse kan fortsat bruges efter en projektreduktion uden nye elementer, når nye forhold er belyst i et tillæg i høring [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs5].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "De skrappeste indholdskrav stammer fra afgørelser fra 1994 og 1998 under ældre bekendtgørelser, mens nyere afgørelser fra 2019-2025 bekræfter den konkrete væsentlighedsvurdering.",
+   "aktualitet_begrundelse": null,
    "ledende": [
     "506f6c45-b3b3-42d6-9ebe-54994457774e#rs2",
+    "506f6c45-b3b3-42d6-9ebe-54994457774e#rs3",
     "aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs10",
     "2695b837-a654-4013-bce3-1c6b23da4057#rs7",
     "73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs5"
    ],
    "stoettende": [
-    "506f6c45-b3b3-42d6-9ebe-54994457774e#rs3",
-    "506f6c45-b3b3-42d6-9ebe-54994457774e#rs4",
+    "aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs3",
     "aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs8",
     "aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs9",
-    "aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs3",
+    "506f6c45-b3b3-42d6-9ebe-54994457774e#rs4",
     "5e6df6ca-59d6-4079-bb65-c5033cccb469#rs4",
-    "7adbdb34-6963-4ca5-beb7-276918b13ea8#rs6",
-    "85571f49-6e8c-4517-87d5-d545434e198f#rs5"
+    "7adbdb34-6963-4ca5-beb7-276918b13ea8#rs6"
    ],
    "afvigende": [],
-   "id": "pl-8271b11a4d4a862bf262-13",
+   "id": "pl-8271b11a4d4a862bf262-10",
    "periode_fra": "1994-04-11",
-   "periode_til": "2025-12-04",
-   "senest_bekraeftet": "2025-12-04",
+   "periode_til": "2021-12-21",
+   "senest_bekraeftet": "2021-12-21",
    "lovskift_efter": []
   },
   {
-   "titel": "Miljøvurderingsreglerne regulerer beslutningsgrundlaget, ikke beslutningens hensigtsmæssighed",
-   "gaeldende_praksis": "VVM- og miljøvurderingsreglerne stiller alene krav til beslutningsgrundlaget og procedurerne. De fastlægger ikke, hvad myndigheden kan beslutte af politiske, økonomiske eller andre grunde. En eventuel uoverensstemmelse med en politisk aftale om testområder gør derfor ikke en VVM-tilladelse ulovlig [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs3]. Nævnet tager heller ikke stilling til, om en § 25-tilladelse er hensigtsmæssig eller rimelig, fx valget af nettilslutning [85571f49-6e8c-4517-87d5-d545434e198f#rs10]. Allerede i 1994 fandt nævnet, at energipolitiske vurderinger, herunder af behovet for anlægget, lå uden for prøvelsen af et regionplantillæg [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs1].",
+   "titel": "VVM-reglerne stiller krav til beslutningsgrundlaget, ikke til beslutningens hensigtsmæssighed",
+   "gaeldende_praksis": "VVM- og miljøvurderingsreglerne stiller alene krav til beslutningsgrundlag og procedure. De fastlægger ikke grænser for, hvad myndigheden kan beslutte af politiske, økonomiske eller andre grunde. Uoverensstemmelse med en politisk aftale gør derfor ikke tilladelsen ulovlig [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs3], og nævnet prøver ikke en afgørelses hensigtsmæssighed eller rimelighed, fx valg af nettilslutning [85571f49-6e8c-4517-87d5-d545434e198f#rs10]. Allerede i 1994 fandt nævnet, at energipolitiske vurderinger af behovet for et anlæg ligger uden for prøvelsen af et regionplantillæg [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs1].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -471,72 +415,156 @@
     "aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs1"
    ],
    "afvigende": [],
-   "id": "pl-8271b11a4d4a862bf262-14",
+   "id": "pl-8271b11a4d4a862bf262-11",
    "periode_fra": "1994-04-11",
    "periode_til": "2025-12-04",
    "senest_bekraeftet": "2025-12-04",
    "lovskift_efter": []
   },
   {
-   "titel": "Bygherres og eksterne rådgiveres udarbejdelse af grundlagsmateriale",
-   "gaeldende_praksis": "Der gælder ikke et generelt krav om uvildighed for rådgivere, der på virksomhedens regning tilvejebringer miljøoplysninger, fx en støjrapport. Virksomheden er ansvarlig for oplysningerne, og myndigheden skal vurdere, om de er tilstrækkelige og pålidelige, og kan stille kvalitetskrav. Uvildighed kræves kun, hvis rådgiveren fungerer som konsulent for myndigheden [e42b4690-fa89-4501-9614-64bdee2f0138#rs10]. Tilsvarende må kommunen lade eksterne rådgivere udarbejde det tekniske materiale til en VVM-redegørelse, men den bærer selv ansvaret for indholdet [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs2]. Efter de dagældende regler kunne bygherre eller dennes rådgiver bidrage med materialet, forudsat at myndigheden selv tog stilling til dets kvalitet og rigtighed. Det er afgørende, om der er holdepunkter for, at myndigheden ikke har gjort det [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs4].",
+   "titel": "Bygherres og rådgiveres medvirken ved udarbejdelse af miljøoplysninger",
+   "gaeldende_praksis": "Det er ikke ulovligt, at bygherre eller eksterne rådgivere udarbejder det tekniske materiale til en VVM-redegørelse. Myndigheden er dog ansvarlig for indholdet og skal selv tage stilling til materialets kvalitet og rigtighed [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs2] [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs4]. Mangler i myndighedens selvstændige vurdering skal kunne påvises; nævnet lagde vægt på, at intet tydede herpå [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs4]. Tilsvarende gælder der intet generelt uvildighedskrav for rådgivere, der på virksomhedens regning leverer miljøoplysninger, fx en støjrapport, til en godkendelsessag. Uvildighed kræves først, når rådgiveren fungerer som konsulent for myndigheden [e42b4690-fa89-4501-9614-64bdee2f0138#rs10].",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den seneste afgørelse fra 2021 anvender udtrykkeligt de dagældende VVM-regler fra 2010, og linjen er ikke bekræftet efter miljøvurderingsloven.",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Afgørelsen fra 2021 angik de dagældende VVM-regler (bekendtgørelse nr. 1510/2010), men 2017-afgørelsen peger i samme retning.",
    "ledende": [
-    "73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs4",
-    "e42b4690-fa89-4501-9614-64bdee2f0138#rs10"
+    "73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs4"
    ],
    "stoettende": [
-    "d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs2"
+    "d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs2",
+    "e42b4690-fa89-4501-9614-64bdee2f0138#rs10"
    ],
    "afvigende": [],
-   "id": "pl-8271b11a4d4a862bf262-15",
+   "id": "pl-8271b11a4d4a862bf262-12",
    "periode_fra": "1999-12-28",
    "periode_til": "2021-12-21",
    "senest_bekraeftet": "2021-12-21",
    "lovskift_efter": []
   },
   {
-   "titel": "Screeningsafgørelsens retlige karakter",
-   "gaeldende_praksis": "En screeningsafgørelse er ikke en tilladelse eller godkendelse, men en forudsætning for lovlig påbegyndelse af projektet. Den erstatter ikke byggetilladelse, miljøgodkendelse, landzonetilladelse eller lignende, og eventuelle vilkår skal fastsættes i disse efterfølgende tilladelser [a5764411-7869-4946-9216-43b9fd4225c4#rs5]. Derfor er det ikke i strid med miljøvurderingsloven, at der er meddelt en midlertidig landzonetilladelse til et projekt, som er screenet som permanent [1e731f64-66ce-408e-9c93-94ab62e1f382#rs4].",
+   "titel": "Manglende strategisk miljøvurdering af vindmøllebekendtgørelsen og VVM-tilladelsers gyldighed",
+   "gaeldende_praksis": "VVM-tilladelser til vindmøller er ikke ugyldige, fordi den tidligere vindmøllebekendtgørelse ikke var strategisk miljøvurderet. Nævnet lagde vægt på, at plangrundlag og projekt var miljøvurderet i en integreret VVM-redegørelse og miljørapport. Nævnet lagde også vægt på, at støjgrænserne er uændrede i den nugældende, miljøvurderede bekendtgørelse [21367075-0081-4d1a-b88f-6942f0995ffb#rs8]. Er støjen vurderet efter den miljøvurderede bekendtgørelse, er tilladelsen allerede derfor ikke ugyldig, og en vilkårshenvisning til den tidligere bekendtgørelse ændrer ikke herpå [ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs5].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "1e731f64-66ce-408e-9c93-94ab62e1f382#rs4",
+    "21367075-0081-4d1a-b88f-6942f0995ffb#rs8"
+   ],
+   "stoettende": [
+    "ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-8271b11a4d4a862bf262-13",
+   "periode_fra": "2020-12-17",
+   "periode_til": "2022-04-01",
+   "senest_bekraeftet": "2022-04-01",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Naboers og omboendes partsstatus og høring",
+   "gaeldende_praksis": "Partsstatus forudsætter en væsentlig og individuel interesse, dvs. at afgørelsen angår den pågældende med en vis styrke eller intensitet og er vigtigere for vedkommende end for en større, ubestemt kreds [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs3] [878f4fa6-199f-42af-8144-a1161ece575e#rs1]. Kun parter skal partshøres efter forvaltningsloven før en miljøgodkendelse [878f4fa6-199f-42af-8144-a1161ece575e#rs1]. Vurderingen er konkret. Omboende til en lokalplan for ca. 40 boliger i byzone var ikke parter i afgørelsen om miljøvurdering [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs3]. Nævnet tilsidesatte heller ikke myndighedens vurdering af en nabo ca. 100 m fra virksomheden [c707a386-9ed9-402f-ab1f-7577b9874e74#rs3]. Manglende særskilt orientering af grundejere i et byudviklingsområde var ikke en mangel, der førte til ophævelse. Det skyldtes, at kommunen løbende havde orienteret bygherrerne om støjforholdene, og at klager havde varetaget de omboendes interesser [cd7832da-ae62-4c6b-b383-f65d095a9aae#rs1].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs3",
+    "878f4fa6-199f-42af-8144-a1161ece575e#rs1"
+   ],
+   "stoettende": [
+    "c707a386-9ed9-402f-ab1f-7577b9874e74#rs3",
+    "cd7832da-ae62-4c6b-b383-f65d095a9aae#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-8271b11a4d4a862bf262-14",
+   "periode_fra": "2007-09-12",
+   "periode_til": "2021-04-29",
+   "senest_bekraeftet": "2021-04-29",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Screeningsafgørelsens karakter og forhold til andre tilladelser",
+   "gaeldende_praksis": "En screeningsafgørelse er ikke en tilladelse eller godkendelse, men en forudsætning for lovlig påbegyndelse. Den erstatter ikke byggetilladelse, miljøgodkendelse, landzonetilladelse eller lignende. Vilkår skal derfor fastsættes i de efterfølgende tilladelser [a5764411-7869-4946-9216-43b9fd4225c4#rs5]. Det udgør ikke en overtrædelse af miljøvurderingsloven, at der er meddelt en midlertidig landzonetilladelse til et projekt, der er screenet som permanent [1e731f64-66ce-408e-9c93-94ab62e1f382#rs4].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "1e731f64-66ce-408e-9c93-94ab62e1f382#rs4"
+   ],
+   "stoettende": [
     "a5764411-7869-4946-9216-43b9fd4225c4#rs5"
    ],
-   "stoettende": [],
    "afvigende": [],
-   "id": "pl-8271b11a4d4a862bf262-16",
+   "id": "pl-8271b11a4d4a862bf262-15",
    "periode_fra": "2022-06-15",
    "periode_til": "2025-10-23",
    "senest_bekraeftet": "2025-10-23",
    "lovskift_efter": []
   },
   {
-   "titel": "Fastlæggelse af områdetype og beregningspunkt ved vejledende støjgrænser",
-   "gaeldende_praksis": "Ved henføring til områdetyper i vejledning nr. 5/1984 lægger nævnet vægt på den faktiske anvendelse. Et lokalplanområde, der ud over en varmecentral kun anvendes til åben og lav boligbebyggelse, er et boligområde og ikke et centerområde [7f992ce4-f01b-4451-8bde-e2a3f0ef50cf#rs2]. En ejendom i udkanten af en landsby karakteriseres som landsbyens øvrige ejendomme og ikke som åbent land, når der ikke er åbent land imellem, og ejendommen ligger inden for kommuneplanens landsbyafgrænsning [bb53d2f6-e936-41b6-9b1d-ccb8b6c7ce63#rs2]. Angiver vejledningen ikke et beregningspunkt, fastlægger nævnet det konkret ud fra ejendommens størrelse og form. Målet er en rimelig afgrænsning af arealet omkring boligen, hvor grænseværdien skal overholdes [023c740c-64c9-4516-badd-86aefe7d0606#rs6]. Det er en opgave for både 1. instans og klagemyndigheden at vurdere impulsstøj og et eventuelt tillæg, da vurderingen er subjektiv og indgår i afvejningen ved fastsættelse af støjgrænser [e84a8739-38d8-4769-83cc-a9904ac2fe98#rs2]. Praksis er sparsom og meget konkret.",
+   "titel": "Prøvelsen afgrænses til det ansøgte projekt og den påklagede afgørelse",
+   "gaeldende_praksis": "Nævnets prøvelse er afgrænset til den indretning og drift, som den påklagede afgørelse omfatter. Fremtidige udbygninger må tages op, når der foreligger konkrete projekter [5a9d0320-e581-4849-a69b-ac58ff97f19b#rs1]. Forhold, der ikke indgår i det konkret ansøgte projekt, fx tiltag muliggjort i lokalplanen, skal ikke beskrives i miljøkonsekvensrapporten [85571f49-6e8c-4517-87d5-d545434e198f#rs5]. Vilkår om aktiviteter, der ikke er en del af projektet, kan ikke opretholdes og slettes af nævnet [21fba920-fbc4-430e-aa70-8ed3d7f84bcd#rs4].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "21fba920-fbc4-430e-aa70-8ed3d7f84bcd#rs4",
+    "5a9d0320-e581-4849-a69b-ac58ff97f19b#rs1"
+   ],
+   "stoettende": [
+    "85571f49-6e8c-4517-87d5-d545434e198f#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-8271b11a4d4a862bf262-16",
+   "periode_fra": "2006-11-15",
+   "periode_til": "2026-04-09",
+   "senest_bekraeftet": "2026-04-09",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Områdetype og beregningspunkt ved anvendelse af vejledende støjgrænser",
+   "gaeldende_praksis": "Områdetypen fastlægges ud fra den faktiske anvendelse. Et lokalplanområde, der ud over en varmecentral udelukkende anvendes til åben og lav boligbebyggelse, henføres til denne kategori og ikke til centerområde [7f992ce4-f01b-4451-8bde-e2a3f0ef50cf#rs2]. For en ejendom i udkanten af en landsby lægges vægt på, om der er åbent land mellem ejendommen og landsbyens øvrige boliger, og om ejendommen ligger inden for kommuneplanens landsbyafgrænsning [bb53d2f6-e936-41b6-9b1d-ccb8b6c7ce63#rs2]. Angiver vejledningen ikke et beregningspunkt, fastlægger nævnet det konkret ud fra ejendommens størrelse og form. Målet er en rimelig afgrænsning af arealet omkring boligen, hvor grænsen ikke må overskrides [023c740c-64c9-4516-badd-86aefe7d0606#rs6]. Praksis er sparsom og meget konkret.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "De seneste afgørelser i linjen er fra 2006 og bygger på vejledninger fra 1984 og 1994.",
+   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 1998-2006 efter Miljøstyrelsens vejledninger nr. 5/1984 og 5/1994 og er ikke senere bekræftet.",
    "ledende": [
     "bb53d2f6-e936-41b6-9b1d-ccb8b6c7ce63#rs2",
     "023c740c-64c9-4516-badd-86aefe7d0606#rs6"
    ],
    "stoettende": [
-    "7f992ce4-f01b-4451-8bde-e2a3f0ef50cf#rs2",
-    "e84a8739-38d8-4769-83cc-a9904ac2fe98#rs2"
+    "7f992ce4-f01b-4451-8bde-e2a3f0ef50cf#rs2"
    ],
    "afvigende": [],
    "id": "pl-8271b11a4d4a862bf262-17",
    "periode_fra": "1998-12-03",
    "periode_til": "2006-11-10",
    "senest_bekraeftet": "2006-11-10",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Standardvilkår og godkendelsespligt for tilbagevendende aktiviteter",
+   "gaeldende_praksis": "Er en virksomhed omfattet af standardvilkår, skal godkendelsesmyndigheden fastsætte vilkår i overensstemmelse hermed [d180015d-acc5-47f6-83b4-21e6a31c586a#rs2]. Inden for standardvilkårenes rammer kan myndigheden fastsætte fx et maksimalt antal dage uden overdækning af et slamlager. Nævnet lægger da vægt på nærhed til boliger og lagerets størrelse [15e5bcd7-1b4e-4e37-ad68-e7c1170e212f#rs4]. En fast, årligt tilbagevendende nedknusning af hærdnet betonaffald er godkendelsespligtig og skal være omfattet af miljøgodkendelsen frem for at blive anmeldt som midlertidig aktivitet. Er støjkonsekvenserne ikke belyst, kan aktiviteten forbydes ved vilkår med mulighed for senere tillægsgodkendelse [12bd4423-06d6-4bdd-b2f8-4a22da63748c#rs6].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "d180015d-acc5-47f6-83b4-21e6a31c586a#rs2",
+    "12bd4423-06d6-4bdd-b2f8-4a22da63748c#rs6"
+   ],
+   "stoettende": [
+    "15e5bcd7-1b4e-4e37-ad68-e7c1170e212f#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-8271b11a4d4a862bf262-18",
+   "periode_fra": "2012-01-10",
+   "periode_til": "2020-07-13",
+   "senest_bekraeftet": "2020-07-13",
    "lovskift_efter": []
   }
  ]

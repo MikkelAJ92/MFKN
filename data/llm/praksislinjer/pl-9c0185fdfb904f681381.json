@@ -6,7 +6,7 @@
   "key": "afslag",
   "klynge": null
  },
- "antal_udsagn": 130,
+ "antal_udsagn": 131,
  "input_ids": [
   "f154b5c7-38f1-4919-89eb-0ed48ae83af2#rs1",
   "f154b5c7-38f1-4919-89eb-0ed48ae83af2#rs2",
@@ -70,6 +70,7 @@
   "aca7ad73-6939-431d-9bec-6ae29c242e87#rs1",
   "aca7ad73-6939-431d-9bec-6ae29c242e87#rs2",
   "1ef4b90b-9344-43f2-bfe5-63495b10cbbf#rs1",
+  "bd0f08c1-d2dd-40c2-80d2-b6e69b1b7393#rs1",
   "4ecc7f9e-1260-4b2a-949c-910edb234663#rs1",
   "bb4b5726-9733-444e-bc36-d2c62a38d321#rs1",
   "bb4b5726-9733-444e-bc36-d2c62a38d321#rs2",
@@ -139,90 +140,95 @@
   "0c72e4d3-d953-42f3-8a19-267aae05b222#rs2",
   "d766260f-6540-4b08-907a-469853bc3e13#rs3"
  ],
- "input_hash": "f65d5785504cd95f",
+ "input_hash": "4ee7d814ef268ef8",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_016EDRac9R7x28FsdzjTr4jH",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 46330,
-  "output_tokens": 15047,
+  "input_tokens": 46670,
+  "output_tokens": 13681,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T18:13:50",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Genoptagelse af nævnets afsluttede klagesager — de tre genoptagelsesgrunde\",\"gaeldende_praksis\":\"Nævnet genoptager en afsluttet klagesag i tre situationer. Den første er nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald. Den anden er væsentlige sagsbehandlingsfejl ved den oprindelige behandling. Den tredje er væsentlige nye retlige forhold [U30][U31][U35][U38][U40][U41][U43][U44][U48][U51][U77]. Som eksempler på nye retlige forhold nævnes en ændring af retsgrundlaget med tilbagevirkende kraft [U30][U31][U77] og domstolenes underkendelse af nævnets fortolkning eller praksis i en tilsvarende sag [U38][U40][U43][U48]. Nævnet skal vurdere en partsanmodning om genoptagelse [U43][U44][U48]. Det gælder også, når anmodningen kommer fra den påklagede myndighed [U75][U77][U104][U118]. Påviser anmodningen ingen af disse forhold, afslås genoptagelse [U62][U105][U126]. Det gælder også genoptagelse af afvisningsafgørelser, fx afvisning på grund af manglende klageberettigelse eller fordi der ikke forelå en afgørelse [U30][U105][U126]. Udfaldet afhænger konkret af, om det fremførte reelt er nyt og kan ændre resultatet. Denne vurdering er uddybet i de efterfølgende linjer.\",\"udvikling\":\"Formuleringen har ændret sig, uden at kriterierne er ændret. I 2012-2013 beskrev nævnet, hvornår det \\\"kan\\\" genoptage, og nye retlige forhold blev knyttet til ændringer med tilbagevirkende kraft [U30][U31][U35]. Fra 2016 taler nævnet om en \\\"pligt\\\" til genoptagelse og nævner domstolsunderkendelse som eksempel [U38][U40][U41]. Fra 2018 fremhæves desuden pligten til at vurdere partsanmodninger [U43][U48]. Kriterierne er i alle tre perioder de samme.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U30\",\"U43\",\"U48\",\"U77\",\"U126\"],\"stoettende\":[\"U31\",\"U35\",\"U38\",\"U40\",\"U41\",\"U44\",\"U51\",\"U62\",\"U105\"],\"afvigende\":[]},{\"titel\":\"Genoptagelse — oplysninger der allerede indgik, gentagne klagepunkter og uenighed\",\"gaeldende_praksis\":\"Oplysninger og synspunkter, der allerede indgik i nævnets oprindelige behandling, er ikke nye faktiske oplysninger og begrunder ikke genoptagelse [U40][U45][U64][U73][U120]. Det gælder også, når de fremlægges i ny form, fx som lyd- og videoklip af støjudsving, som nævnet allerede havde taget hensyn til [U57]. Det samme gælder en nyere rapport, der bygger på samme erfaringsgrundlag [U60], og en præcisering af en rekreativ tilknytning, der allerede var vurderet [U128]. Gentagelse af de oprindelige klagepunkter fører ikke til genoptagelse [U70][U110]. Det gør heller ikke oplysninger om økonomiske og driftsmæssige konsekvenser, som indgik i proportionalitetsvurderingen [U115]. Uenighed i nævnets vurdering er ikke i sig selv grundlag for genoptagelse, hvad enten uenigheden kommer fra en part, førsteinstansen eller andre [U77][U104][U118][U126][U128]. Nævnet har også afvist at genoptage spørgsmål om en frist for virkningen af en ophævelse, som det allerede havde taget stilling til [U75]. Afgørende er, om oplysningen reelt har en anden karakter end det, der forelå, og om den kan føre til et andet resultat.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U45\",\"U57\",\"U104\",\"U120\",\"U128\"],\"stoettende\":[\"U40\",\"U60\",\"U64\",\"U70\",\"U73\",\"U75\",\"U77\",\"U110\",\"U115\",\"U118\",\"U126\"],\"afvigende\":[]},{\"titel\":\"Genoptagelse — fejl i nævnets afgørelse og væsentlighedskravet\",\"gaeldende_praksis\":\"Fejl i nævnets afgørelse fører kun til genoptagelse, hvis de er så væsentlige, at de har haft betydning for udfaldet [U117]. Følgende har derfor ikke ført til genoptagelse:\\n- formelle fejl som forkert angivelse af tilsynsmyndigheden, forkerte henvisninger og skrivefejl [U117];\\n- en forkert henvisning til et bekendtgørelsesnummer [U31];\\n- en upræcis beskrivelse af sagens genstand, når en vurdering af det oversete forhold ville føre til samme resultat [U38];\\n- en korrektion af en OML-beregning uden betydning for resultatet [U46];\\n- en fejlagtig angivelse af, at klager ikke var bredejer, når denne status ikke ændrede vurderingen af klageberettigelsen [U92].\\nManglende partshøring er vurderet ud fra, om høringen kunne have tilført væsentlige nye oplysninger [U54]. Nævnet har ikke pligt til at gengive alle oplysninger fra sagens dokumenter [U72] eller hele indholdet af en anvendt vejledning [U116]. Omvendt har nævnet anset sin egen for indskrænkende fortolkning af en screeningsbestemmelse for en væsentlig fejl, der kunne begrunde genoptagelse [U118]. Et sted har nævnet uden nærmere begrundelse blot konstateret, at der ikke var begået sagsbehandlingsfejl [U47].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U117\",\"U54\",\"U38\",\"U118\"],\"stoettende\":[\"U31\",\"U46\",\"U47\",\"U72\",\"U92\",\"U116\"],\"afvigende\":[]},{\"titel\":\"Genoptagelse — hvad udgør væsentlige nye retlige forhold\",\"gaeldende_praksis\":\"Væsentlige nye retlige forhold kan føre til genoptagelse, fx når domstolene i en tilsvarende sag har underkendt myndighedens fortolkning [U65]. En landsretsdom om kontinuitetsbrud var dog uden betydning, når den godkendte aktivitet i den aktuelle sag ikke var ophørt fuldstændigt. Sagen adskilte sig dermed faktisk fra dommen [U65]. En pressemeddelelse fra Miljøstyrelsen om den tilsigtede forståelse af en regel er ikke et nyt retligt forhold og ændrer ikke bekendtgørelsens ordlyd [U101]. En efterfølgende regelændring er heller ikke en underkendelse af nævnets fortolkning [U102]. At en underinstans har en anden retsopfattelse end nævnet, er ikke et nyt retligt forhold [U77]. Praksis er sparsom og meget konkret.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U65\",\"U101\"],\"stoettende\":[\"U102\",\"U77\"],\"afvigende\":[]},{\"titel\":\"Genoptagelse kan ikke bruges til forhold uden for den oprindelige klagesag\",\"gaeldende_praksis\":\"En genoptagelsesanmodning kan ikke udvide eller ændre klagesagens genstand. Følgende hører ikke under en genoptagelse af nævnets sag:\\n- Ønsker om et ændret projekt skal rettes til kommunen som førsteinstans [U39].\\n- Ændrede faktiske forhold efter et stadfæstet påbud, fx højere støjbelastning end forudsat, kan føre til en ny afgørelse fra tilsynsmyndigheden, som kan påklages [U61].\\n- Påstande om, at et anlæg ikke er opført eller drives efter godkendelsens vilkår, henhører under tilsynsmyndigheden [U122].\\n- En efterfølgende ansøgning om kapacitetsudvidelse må behandles som en ny sag [U123].\\nEt nyt klagetema, der ikke var rejst i den oprindelige sag, fører heller ikke til genoptagelse [U121]. Det samme gælder forhold uden for miljøbeskyttelsesloven, såsom myndigheders erstatningsansvar og forhold efter fiskeriloven [U55]. Manglende udbetaling af erstatning er således et civilretligt spørgsmål og kan ikke føre til ophævelse af et BNBO-forbud mod pesticider, når der fortsat er grundlag for forbuddet [U124][U125].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U39\",\"U122\",\"U123\",\"U124\"],\"stoettende\":[\"U55\",\"U61\",\"U121\",\"U125\"],\"afvigende\":[]},{\"titel\":\"Prøvelse af førsteinstansens afslag på genoptagelse\",\"gaeldende_praksis\":\"Når nævnet prøver en førsteinstans' afslag på genoptagelse, anvender det samme kriterier som ved egne sager. Kriterierne er nye væsentlige faktiske oplysninger, væsentlige fejl eller væsentlige nye retlige forhold [U86][U99][U130]. Nævnet har ikke tilsidesat myndighedens vurdering, hvis der ikke var fremkommet nye væsentlige oplysninger [U29][U86]. Det samme gælder, hvis en påberåbt generel ministeriel skrivelse ikke beskrev forhold, som kommunen ikke allerede havde inddraget i en konkret vilkårsvurdering [U100]. Nævnet prøver i disse sager alene betingelserne for genoptagelse og ikke selve det oprindelige vilkår [U100]. Ændringer i en virksomheds økonomiske situation kan ikke begrunde lempelse af et ikke-påklaget støjpåbud, som byggede på virksomhedens egen handlingsplan [U29]. En ny undersøgelse, der stort set giver samme resultat som det oprindelige grundlag, er ikke en væsentlig ny oplysning [U4]. Udfaldet afhænger af, om myndigheden konkret har forholdt sig til de nye oplysninger [U4][U100].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U100\",\"U86\",\"U29\"],\"stoettende\":[\"U4\",\"U99\",\"U130\"],\"afvigende\":[]},{\"titel\":\"Erstatningskrav og sagsbehandlingstid falder uden for nævnets kompetence\",\"gaeldende_praksis\":\"Nævnet behandler ikke spørgsmål om erstatningsansvar for en myndigheds sagsbehandling. Det gælder også tab ved et langstrakt sagsforløb. Disse spørgsmål hører under domstolene efter almindelige erstatningsretlige regler [U69][U85][U87][U88][U89][U90]. Det samme gælder værdiforringelse af naboejendomme som følge af støj, der må afgøres efter erstatningsretten, herunder naboretten [U59]. Manglende udbetaling af erstatning ved BNBO-forbud er ligeledes et civilretligt spørgsmål [U124][U125][U55]. Nævnet har heller ikke kompetence til at behandle klager over Miljøstyrelsens sagsbehandlingstid [U76][U80][U84]. Flere af udsagnene fra 2024-2025 stammer fra parallelle sager med enslydende begrundelse.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U59\",\"U89\",\"U124\",\"U76\"],\"stoettende\":[\"U55\",\"U69\",\"U80\",\"U84\",\"U85\",\"U87\",\"U88\",\"U90\",\"U125\"],\"afvigende\":[]},{\"titel\":\"Tilsynsspørgsmål og fortolkning af eksisterende godkendelser hører under førsteinstansen\",\"gaeldende_praksis\":\"Nævnet tager i klagesager om miljøgodkendelse alene stilling til, om godkendelsen opfylder miljølovgivningens krav. Spørgsmål om den efterfølgende fortolkning af en godkendelse henvises til godkendelsesmyndigheden [U42]. Nævnet kan heller ikke i en sag om afslag på tillæg tage stilling til, hvad der er muligt inden for en eksisterende godkendelse, herunder genetablering, fordi det er et tilsynsspørgsmål [U91]. Påstande om drift i strid med vilkår henhører under tilsynsmyndigheden [U122], og ændrede faktiske forhold kan føre til en ny påklagelig tilsynsafgørelse [U61]. Klager over en kommunes udøvelse af tilsynspligten henvises til Ankestyrelsen efter kommunestyrelsesloven [U106][U122]. Hertil kommer, at der ikke er klageadgang til nævnet om overvågningsprogrammer for overfladevandområder [U68].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U42\",\"U91\",\"U106\"],\"stoettende\":[\"U61\",\"U68\",\"U122\"],\"afvigende\":[]},{\"titel\":\"Dispensation fra afstandskrav ved etablering af hundehold\",\"gaeldende_praksis\":\"Dispensationsadgangen i § 5, stk. 3, i bekendtgørelse nr. 814 af 13. juli 2006 omfatter efter sin ordlyd alene mindre udvidelser og ændringer. Ved etablering af et nyt hundehold eller en ny hundepension er der derfor ikke hjemmel til at dispensere fra afstandskravene til nabobeboelse, og afslag er blevet stadfæstet [U15][U17][U21][U25]. Det gælder uanset foranstaltninger til reduktion af støjgener [U25] og uanset naboers accept [U16]. Afgørende fakta er, at der er tale om nyetablering og ikke udvidelse eller ændring, og at afstanden er under kravet; i sagerne var afstanden ca. 40-70 m mod et krav på 100 m [U21][U25]. Afstandskravene gælder hundehold med fem eller flere hunde over 18 uger. Fire hunde med hvalpe under 18 uger er ikke-erhvervsmæssigt dyrehold [U22].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på bekendtgørelse nr. 814/2006, og den nyeste afgørelse er fra 2010.\",\"ledende\":[\"U21\",\"U25\"],\"stoettende\":[\"U15\",\"U16\",\"U17\",\"U22\"],\"afvigende\":[]},{\"titel\":\"Jordvarmeanlæg — kompetence og overgang til ny jordvarmebekendtgørelse\",\"gaeldende_praksis\":\"Efter den dagældende jordvarmebekendtgørelse fra 1980 skulle en kommune, der ikke fandt sig beføjet til at give tilladelse, videresende sagen til amtet med en indstilling. Kommunen kunne ikke selv give afslag [U13]. Var sagen ikke videresendt, og havde amtet ikke truffet afgørelse, var sagen ikke endeligt afgjort. Den nu kompetente kommune skulle realitetsbehandle den som en fornyet ansøgning efter de gældende regler [U14]. En ny jordvarmebekendtgørelse anvendes efter sin overgangsbestemmelse på ansøgninger, der ikke var afgjort ved ikrafttrædelsen [U23]. Den anvendes også på verserende klagesager, hvor nævnet kan stadfæste afslaget med ændret hjemmelsgrundlag [U24].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2007-2010 og angår bekendtgørelser, der siden er afløst.\",\"ledende\":[\"U14\",\"U24\"],\"stoettende\":[\"U13\",\"U23\"],\"afvigende\":[]},{\"titel\":\"Officialprincippet ved afslag på havbrug begrundet i kvælstofudledning\",\"gaeldende_praksis\":\"Nævnet har ikke fundet officialprincippet tilsidesat, når et afslag på miljøgodkendelse af havbrug er begrundet i projektets konkrete kvælstofudledning set i forhold til indsatsbehovene i de berørte vandområder [U93][U95][U96][U97][U98]. Ansøgers modelrapporter (DHI) kunne ikke føre til et andet resultat, fordi de ikke anfægtede selve udledningen, og fordi det var ubestridt, at projektet ville medføre den [U93][U96]. Tilsvarende var officialprincippet ikke tilsidesat, da myndigheden havde taget udgangspunkt i den seneste udledningsopgørelse fra HELCOM [U82]. Det afgørende er, om ansøgers materiale angår det forhold, der bærer afslaget. Alle udsagnene stammer fra parallelle havbrugssager fra 2025 med enslydende begrundelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U93\",\"U96\"],\"stoettende\":[\"U82\",\"U95\",\"U97\",\"U98\"],\"afvigende\":[]},{\"titel\":\"Planer og allokeringsmuligheder giver ikke retskrav på udledning\",\"gaeldende_praksis\":\"Regionplaner og vandplaner, der fastsætter en øvre grænse for fosforbelastningen af en recipient, giver ikke dambrug en rettighed til en bestemt fosforudledning [U36][U37]. En eventuel mulighed for myndigheden til at allokere en merreduktion af fosfor fra ét HELCOM-område til et andet giver heller ikke ansøger et retskrav på tilladelse [U81][U83].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U81\",\"U36\"],\"stoettende\":[\"U37\",\"U83\"],\"afvigende\":[]},{\"titel\":\"Godkendelse af bekæmpelsesmidler — krav til dokumentation\",\"gaeldende_praksis\":\"Kun midler, der er tilstrækkeligt effektive til det ansøgte formål, kan godkendes. Nævnet tilsluttede sig, at mykologiske laboratorietest efter DS/EN 113 kombineret med DS/EN 73 og DS/EN 84 i den konkrete sag var et minimumskrav [U10]. Standarder er ikke bindende, men undersøgelser efter en standard kan lægges til grund, hvis standarden er veletableret og egnet som dokumentation [U9]. Godkendelse i andre lande eller danske godkendelser af midler med samme aktivstof, men anden sammensætning, træder ikke i stedet for dokumentation [U11]. En risikovurdering, der bygger på forsøg, som ikke er forelagt myndigheden, kan ikke accepteres [U6]. Nævnet har tiltrådt Miljøstyrelsens faglige vurdering af kravet om feltforsøg [U5]. Myndigheden kunne afgøre sagen uden at afvente igangværende studier, som ikke kunne afhjælpe andre afgørende mangler [U7]. Nævnet tog ikke stilling til materiale, som styrelsen ikke havde vurderet endeligt [U8]. Praksis bygger på to afgørelser fra 2006.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger alene på to afgørelser fra 2006 under den daværende danske godkendelsesordning.\",\"ledende\":[\"U10\",\"U11\",\"U6\"],\"stoettende\":[\"U5\",\"U7\",\"U8\",\"U9\"],\"afvigende\":[]},{\"titel\":\"Rettidig klage og afvisning ved fristoverskridelse\",\"gaeldende_praksis\":\"Om en klage er rettidig, afhænger af, hvornår den er modtaget hos rette myndighed. En klage modtaget efter klagefristens udløb afvises [U26][U49]. Nævnet har dog behandlet en klage, der inden fristens udløb var sendt til ministeriet i stedet for kommunen som anvist i klagevejledningen [U12]. Genoptagelse af en afvisning for fristoverskridelse forudsætter nye oplysninger om undskyldende omstændigheder. Indsigelser mod den påklagede afgørelses indhold er uden betydning herfor [U67]. Ved afvisning for manglende betaling af klagegebyr bærer klager risikoen for ikke at læse digital post. En meddelelse anses for kommet frem, når den er tilgængelig i postløsningen [U66].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U26\",\"U67\"],\"stoettende\":[\"U12\",\"U49\",\"U66\"],\"afvigende\":[]},{\"titel\":\"Støjpåbud — krav til målegrundlag\",\"gaeldende_praksis\":\"Et forbud eller påbud på grund af støj skal som udgangspunkt bygge på målinger eller beregninger, der opfylder bekendtgørelsen om kvalitetskrav til miljømålinger. Overvejelser om delvist forbud skal tage udgangspunkt i en kortlægning af den aktuelle støjemission [U34]. Det er dog ikke i alle tilfælde et krav, at der foreligger en akkrediteret \\\"Miljømåling – ekstern støj\\\". Der kan træffes afgørelse på grundlag af orienterende målinger, når det er åbenlyst, at støjgenerne skal mindskes [U108]. Afgørende er, om overskridelsen med høj sikkerhed er signifikant [U108], eller om afgørelsens grundlag er usikkert og uden kortlægning [U34]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U108\",\"U34\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Lighedsgrundsætningen ved afslag\",\"gaeldende_praksis\":\"Sammenlignelige sager skal som udgangspunkt behandles lige. En myndighed kan dog ændre praksis, hvis ændringen er saglig, generel og følges konsekvent [U63]. Der forelå ikke usaglig forskelsbehandling, når sagerne adskilte sig på væsentlige punkter, fx afstand til et V1-kortlagt areal, og kommunen havde skærpet praksis på grundlag af ny viden [U63]. Henvisning til, at andre kommuner tillader lignende anlæg, kan ikke føre til et andet resultat, når afslaget bygger på den lokale kommuneplan [U103].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U63\"],\"stoettende\":[\"U103\"],\"afvigende\":[]},{\"titel\":\"BAT-konklusioners retlige karakter i godkendelsessager\",\"gaeldende_praksis\":\"BAT-konklusioner vedtages som gennemførelsesretsakter. En BAT-konklusion vedtaget under klagesagen er derfor ny viden og ikke nyt retsgrundlag, og den skal indgå i behandlingen af ansøgningen [U78]. Af hensyn til to-instansprincippet hjemvises sagen, fordi inddragelsen kræver fornyet dialog med virksomheden og en vurdering af emissionerne, herunder til Natura 2000-områder [U79]. Bestemmelser i en gældende bekendtgørelse kan ikke tilsidesættes med henvisning til en BAT-konklusion, når bekendtgørelsen ikke giver hjemmel til lempelser [U109].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U78\",\"U109\"],\"stoettende\":[\"U79\"],\"afvigende\":[]},{\"titel\":\"Dispensation fra strandbeskyttelseslinjen til større sommerhus\",\"gaeldende_praksis\":\"Ansøgninger inden for strandbeskyttelseslinjen vurderes efter en meget restriktiv praksis og den gældende planlægning. Nævnet afslog at lade flere små ældre hytter erstatte af ét væsentligt større sommerhus [U1]. Der blev lagt vægt på:\\n- landskabsudpegningen;\\n- at bebyggelsen ville skabe en visuel barriere og afskærme et rekreativt strandareal;\\n- det kulturhistoriske sommerhusmiljø;\\n- præcedensvirkningen [U1].\\nEn regionplanudpegning kunne tillægges vægt, selv om amtet oplyste, at den var en fejl, fordi andre havde lagt planen til grund [U2]. Et tilbud om at fjerne eksisterende hytter skabte ikke en berettiget forventning om tilladelse [U3]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på en enkelt afgørelse fra 2000.\",\"ledende\":[\"U1\"],\"stoettende\":[\"U2\",\"U3\"],\"afvigende\":[]},{\"titel\":\"Berettigede forventninger om tilladelse\",\"gaeldende_praksis\":\"Nævnet har ikke fundet, at ansøgere havde en berettiget forventning om tilladelse. Det gjaldt et tilbud om at fjerne eksisterende mindre bygninger [U3]. Det gjaldt også udtalelser refereret fra et møde i et kommunalt udvalg, når projektet stred mod den vedtagne spildevandsplan [U50]. Praksis er sparsom og konkret.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U50\"],\"stoettende\":[\"U3\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:32",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Nævnets genoptagelse af afsluttede klagesager – betingelser og krav om nye væsentlige oplysninger\",\"gaeldende_praksis\":\"Nævnet genoptager en afsluttet klagesag i tre situationer. Den første er, når der fremkommer nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald. Den anden er, når der er begået væsentlige sagsbehandlingsfejl. Den tredje er, når der foreligger væsentlige nye retlige forhold [U30][U35][U40][U41][U43][U44][U48][U127]. Nævnet har pligt til at vurdere en genoptagelsesanmodning fra en part [U43][U44][U48]. Afgørende i praksis er, om oplysningerne reelt er nye og kan ændre resultatet. Følgende er ikke nye oplysninger: synspunkter, oplysninger eller dokumentation, der allerede indgik i nævnets behandling [U40][U45][U57][U65][U71][U74][U111][U121], og præciseringer af samme karakter som de oplysninger, der allerede forelå [U129]. En nyere rapport på samme erfaringsgrundlag som den oprindelige vurdering begrunder heller ikke genoptagelse [U60]. Det samme gælder oplysninger om fjernelse af beplantning uden mærkbar støjdæmpende effekt [U58] og oplysninger om økonomiske og driftsmæssige konsekvenser, som allerede er indgået i nævnets proportionalitetsvurdering [U116]. Uenighed i nævnets vurdering begrunder ikke genoptagelse, hvad enten den kommer fra en part, fra førsteinstansen eller fra andre [U105][U127][U129][U62]. Det gælder også, når det er den påklagede myndighed, der anmoder om genoptagelse, fx om en frist, nævnet allerede har taget stilling til [U76]. Et nyt klagetema, der først rejses i anmodningen, kan ikke føre til genoptagelse [U122]. Forhold, der ligger uden for det, nævnet kan inddrage efter miljøbeskyttelsesloven, kan heller ikke [U55]. Ved genoptagelse af afvisningsafgørelser skal de nye oplysninger angå selve afvisningsgrundlaget: Ved fristoverskridelse kræves oplysninger om undskyldende omstændigheder, mens indsigelser mod den påklagede afgørelses indhold er uden betydning [U68]. Ved manglende gebyrbetaling bærer klager risikoen for ikke at læse sin digitale post [U67]. Ved manglende klageberettigelse kræves oplysninger, der kan ændre vurderingen af klagerens tilknytning [U30][U93][U129]. Ved afvisning, fordi der ikke forelå en forvaltningsretlig afgørelse, kræves oplysninger, der kan ændre den vurdering [U106]. Udfaldet afhænger således konkret af, om oplysningen var kendt og vurderet i den oprindelige sag, og om den kan påvirke resultatet [U93].\",\"udvikling\":\"Kriterierne er de samme gennem hele perioden. I 2012-2013 formulerede nævnet dog betingelserne som en adgang til at genoptage og nævnte ændring af retsgrundlaget med tilbagevirkende kraft som eksempel på nye retlige forhold [U30][U31][U35]. Fra 2016-2018 formuleres de som en pligt til at genoptage med domstolsunderkendelse som eksempel, og nævnet fremhæver sin pligt til at vurdere partsanmodninger [U40][U43][U48]. Der er tale om en ændring i formuleringen, ikke i praksis. Fra 2024-2026 fremhæves det udtrykkeligt, at uenighed fra part eller førsteinstans ikke er grundlag for genoptagelse [U105][U127].\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U40\",\"U43\",\"U105\",\"U121\",\"U127\",\"U129\",\"U68\"],\"stoettende\":[\"U30\",\"U35\",\"U41\",\"U44\",\"U45\",\"U48\",\"U51\",\"U55\",\"U57\",\"U58\",\"U60\",\"U62\",\"U65\",\"U67\",\"U71\",\"U74\",\"U76\",\"U93\",\"U106\",\"U111\",\"U116\",\"U122\"],\"afvigende\":[]},{\"titel\":\"Genoptagelse – hvad udgør væsentlige nye retlige forhold\",\"gaeldende_praksis\":\"Væsentlige nye retlige forhold er navnlig, at domstolene i en tilsvarende sag har underkendt nævnets fortolkning eller praksis, eller at retsgrundlaget er ændret med tilbagevirkende kraft [U78][U66]. En dom har kun betydning, hvis den angår en tilsvarende situation. En landsretsdom om kontinuitetsbrud efter tre års fuldstændigt ophør af en godkendt aktivitet var derfor uden betydning, når den godkendte aktivitet ikke var ophørt fuldstændigt [U66]. En underinstans' anden retsopfattelse begrunder ikke genoptagelse [U78][U119]. Det samme gælder en myndigheds pressemeddelelse om den tilsigtede forståelse af en regel, fordi den ikke ændrer bekendtgørelsens ordlyd [U102]. En efterfølgende regelændring uden tilbagevirkende kraft gør ikke den tidligere afgørelse til en fejlfortolkning, og ombudsmandens udtalelser om underkendt praksis er da ikke relevante [U103]. Omvendt har nævnet selv genoptaget en sag, fordi dets fortolkning af miljøvurderingslovens bilag 2, punkt 13, litra a, var for indskrænkende. Efter den bestemmelse kan kun ubetydelige eller uændrede påvirkninger undtage en ændring fra screeningspligt [U119][U120]. Praksis bygger på relativt få afgørelser, der hver især er konkret begrundede.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U78\",\"U102\",\"U66\"],\"stoettende\":[\"U103\",\"U119\",\"U120\"],\"afvigende\":[]},{\"titel\":\"Genoptagelse – væsentlige sagsbehandlingsfejl og formelle fejl i nævnets afgørelser\",\"gaeldende_praksis\":\"Fejl i nævnets afgørelse fører kun til genoptagelse, hvis de er så væsentlige, at de har haft betydning for udfaldet. Formelle fejl uden betydning for udfaldet begrunder ikke genoptagelse [U118]. Følgende har derfor ikke ført til genoptagelse:\\n- en fejlagtig henvisning til bekendtgørelsens nummer [U31];\\n- en upræcis beskrivelse af sagens genstand, når nævnets vurdering af det oversete forhold ville føre til samme resultat [U38];\\n- en korrektion af en OML-beregning uden betydning for resultatet [U46];\\n- en forkert angivelse af tilsynsmyndigheden, fejl i en fodnote og stavefejl [U118].\\n\\nManglende partshøring vurderes ud fra, om høringen kunne have tilført nye faktiske oplysninger af væsentlig betydning for resultatet [U54]. Nævnet har ikke pligt til at gengive alle oplysninger fra sagens dokumenter i sagsfremstillingen [U73] og heller ikke hele indholdet af en anvendt vejledning [U117]. En parts uenighed i nævnets vurdering er ikke en sagsbehandlingsfejl [U117]. Nogle steder konstaterer nævnet blot uden nærmere begrundelse, at der ikke er begået fejl [U47].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U118\",\"U54\",\"U38\"],\"stoettende\":[\"U31\",\"U46\",\"U47\",\"U73\",\"U117\"],\"afvigende\":[]},{\"titel\":\"Afgrænsning mellem genoptagelse og tilsyn, ny ansøgning eller ny afgørelse hos førsteinstansen\",\"gaeldende_praksis\":\"Visse forhold hører ikke under genoptagelse af nævnets klagesag, men under førsteinstansen eller tilsynsmyndigheden:\\n- Et ønske om at ændre et projekt efter nævnets afgørelse skal rettes til kommunen som førsteinstans [U39].\\n- Har de faktiske forhold ændret sig væsentligt i forhold til det, der blev lagt til grund for et påbud, kan tilsynsmyndigheden træffe en ny, påklagelig afgørelse [U61].\\n- Påstande om, at et anlæg ikke er opført eller drives i overensstemmelse med godkendelsens vilkår eller kapacitet, hører under tilsynsmyndigheden. Klager over kommunens udøvelse af tilsynspligten skal rettes til Ankestyrelsen [U123][U107].\\n- En senere ansøgning om kapacitetsudvidelse kan ikke inddrages i genoptagelse af sagen om den oprindelige godkendelse. Den nye afgørelse kan påklages særskilt [U124].\\n\\nTilsvarende tager nævnet ikke stilling til den efterfølgende fortolkning af en meddelt godkendelse [U42] og heller ikke til, hvad der er muligt inden for en eksisterende godkendelse [U92]. Aktiviteter, der ikke indgår i det ansøgte projekt, indgår ikke i prøvelsen [U114].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U123\",\"U124\",\"U39\",\"U61\"],\"stoettende\":[\"U42\",\"U92\",\"U107\",\"U114\"],\"afvigende\":[]},{\"titel\":\"Prøvelse af underinstansens afslag på genoptagelse\",\"gaeldende_praksis\":\"Når nævnet behandler en klage over en myndigheds afslag på genoptagelse, prøver det alene, om myndigheden havde pligt til at genoptage. Det prøver ikke den oprindelige afgørelses indhold [U63][U101]. Pligten foreligger ved nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald. Den kan også foreligge ved væsentlige fejl eller væsentlige nye retlige forhold [U63][U87][U100][U131]. Nævnet har ikke tilsidesat myndighedens vurdering i følgende tilfælde:\\n- når en ny undersøgelse stort set gav samme resultat som det oprindelige grundlag, og myndigheden konkret havde forholdt sig til den [U4];\\n- når den påberåbte skrivelse ikke beskrev forhold, som myndigheden ikke allerede havde inddraget i en konkret vurdering [U101];\\n- når der ikke var fremkommet nye væsentlige oplysninger, fx nye støjdata [U87].\\n\\nÆndringer i virksomhedens økonomiske situation kunne ikke begrunde lempelse af et ikke-påklaget støjpåbud, der byggede på virksomhedens egen handlingsplan [U29].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U63\",\"U101\",\"U87\"],\"stoettende\":[\"U4\",\"U29\",\"U100\",\"U131\"],\"afvigende\":[]},{\"titel\":\"Nævnets manglende kompetence – erstatning, sagsbehandlingstid og andre forhold uden klageadgang\",\"gaeldende_praksis\":\"Nævnet behandler ikke spørgsmål om myndigheders eventuelle erstatningsansvar eller om de erstatningsretlige konsekvenser af lang sagsbehandling. De hører under domstolene efter de almindelige erstatningsretlige regler [U70][U86][U88][U89][U90][U91]. Det samme gælder værdiforringelse af naboejendomme som følge af støj, der afgøres efter blandt andet naboretten [U59]. Manglende udbetaling af erstatning efter et forbud mod pesticidanvendelse i boringsnære beskyttelsesområder er et civilretligt spørgsmål. Det kan ikke føre til ophævelse af forbuddet, når der fortsat er grundlag for det [U125][U126]. Nævnet har heller ikke kompetence til at behandle klager over Miljøstyrelsens sagsbehandlingstid [U77][U81][U85]. Det kan ikke behandle klagepunkter om overvågningsprogrammer, hvor der ikke er klageadgang til nævnet [U69].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U125\",\"U59\",\"U91\",\"U77\"],\"stoettende\":[\"U70\",\"U86\",\"U88\",\"U89\",\"U90\",\"U126\",\"U81\",\"U85\",\"U69\"],\"afvigende\":[]},{\"titel\":\"Hundehold – ingen dispensation fra afstandskrav ved etablering\",\"gaeldende_praksis\":\"Dispensationsadgangen i § 5, stk. 3, i bekendtgørelse nr. 814 af 13. juli 2006 omfatter efter sin ordlyd alene mindre udvidelser og ændringer. Ved etablering af en ny hundepension eller et nyt hundehold, der ikke overholder afstandskravet til nabobeboelse, er der derfor ikke hjemmel til dispensation, og afslag stadfæstes [U15][U17][U21][U25]. Det gælder uanset foranstaltninger til at reducere støjgener [U25] og uanset naboers accept [U16]. Afgørende er alene, om der er tale om etablering eller om en mindre udvidelse eller ændring. Afstandskravene gælder for erhvervsmæssigt hundehold med fem eller flere hunde over 18 uger. Fire hunde med hvalpe under 18 uger er ikke erhvervsmæssigt [U22].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på fire afgørelser fra 2008-2010 efter bekendtgørelse nr. 814 af 2006 og er ikke bekræftet senere.\",\"ledende\":[\"U17\",\"U25\"],\"stoettende\":[\"U15\",\"U16\",\"U21\",\"U22\"],\"afvigende\":[]},{\"titel\":\"Afslag på udledning til havmiljøet – officialprincippet og intet retskrav på udledning\",\"gaeldende_praksis\":\"Ved afslag på miljøgodkendelse af havbrug har nævnet ikke fundet grundlag for at fastslå, at officialprincippet var tilsidesat. Det gælder, når afslaget er begrundet i projektets konkrete kvælstofudledning set i forhold til indsatsbehovene i de berørte vandområder, og udledningen ikke er bestridt. Ansøgers modelrapporter, der ikke anfægter selve udledningen, kan da ikke føre til et andet resultat [U94][U96][U97][U98][U99]. Det samme gjaldt, hvor myndigheden havde taget udgangspunkt i den seneste HELCOM-udledningsopgørelse [U83]. Nævnet har desuden fastslået, at planer og planlægningsværktøjer ikke giver ansøger et retskrav: Regionplaner og vandplaner med en øvre grænse for fosforbelastning giver ikke dambrug ret til en bestemt udledning [U36][U37]. En mulighed for at allokere en merreduktion af fosfor mellem HELCOM-områder giver ikke krav på tilladelse [U82][U84]. Afslagene i havbrugssagerne fra 2025 er i det væsentlige parallelle sager med enslydende begrundelse.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U97\",\"U94\",\"U82\"],\"stoettende\":[\"U96\",\"U98\",\"U99\",\"U83\",\"U84\",\"U36\",\"U37\"],\"afvigende\":[]},{\"titel\":\"Jordvarmeanlæg – kompetence og anvendelse af nye regler på verserende sager\",\"gaeldende_praksis\":\"Efter den dagældende jordvarmebekendtgørelse fra 1980 skulle en kommune, der ikke fandt sig beføjet til at give tilladelse, videresende sagen til amtet [U13]. Hvis det ikke skete, og amtet ikke traf afgørelse, var sagen ikke endeligt afgjort. Den myndighed, der nu har kompetencen, skal da realitetsbehandle sagen som en fornyet ansøgning efter de gældende regler [U14]. En ny jordvarmebekendtgørelse anvendes på ansøgninger, der ikke var afgjort ved ikrafttrædelsen [U23]. Den anvendes også på verserende klagesager, når overgangsbestemmelsen foreskriver det. Nævnet kan da stadfæste afslaget med ændret hjemmel [U24].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2007-2010 og knytter sig til bekendtgørelserne fra 1980, 2006 og 2009, som senere er afløst (jf. bekendtgørelse nr. 240 af 2017 i U102).\",\"ledende\":[\"U14\",\"U24\"],\"stoettende\":[\"U13\",\"U23\"],\"afvigende\":[]},{\"titel\":\"Bekæmpelsesmidler – krav til dokumentation ved godkendelse\",\"gaeldende_praksis\":\"Kun tilstrækkeligt effektive midler kan godkendes. Nævnet tilsluttede sig, at mykologiske laboratorietest efter DS/EN 113 kombineret med DS/EN 73 og DS/EN 84 var et minimumskrav for at dokumentere effektivitet over for trænedbrydende svampe [U10]. Standarder er ikke bindende, men undersøgelser efter en standard kan lægges til grund, hvis standarden er veletableret og egnet til dokumentationen [U9]. Godkendelse i andre lande eller godkendelse af danske midler med samme aktivstof, men en anden sammensætning, dokumenterer ikke effektiviteten under den danske ordning [U11]. En risikovurdering, der bygger på forsøg, som ikke er forelagt myndigheden, kan ikke accepteres [U6]. Nævnet tiltrådte styrelsens faglige vurdering af kravet om feltforsøg ud fra halveringstiden i jord [U5]. Myndigheden kan afgøre sagen uden at afvente igangværende studier, der ikke kan afhjælpe andre afgørende mangler [U7]. Nævnet tager ikke stilling til materiale, som underinstansen ikke har vurderet endeligt [U8].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på to afgørelser fra 2006 efter den daværende danske godkendelsesordning og er ikke bekræftet senere.\",\"ledende\":[\"U10\",\"U6\",\"U11\"],\"stoettende\":[\"U5\",\"U7\",\"U8\",\"U9\"],\"afvigende\":[]},{\"titel\":\"Rettidighed af klage – modtagelsestidspunkt og indgivelsessted\",\"gaeldende_praksis\":\"Rettidigheden afhænger af, hvornår klagen er modtaget hos den myndighed, klagen skal indgives til. En klage modtaget efter fristens udløb afvises [U26][U49]. Klagerens henvisning til at have anvendt den e-mailadresse, der fremgik af klagevejledningen, førte ikke til genoptagelse, når klagen var indgivet for sent til rette myndighed [U49]. Omvendt blev en klage behandlet, selv om klageren ikke havde fulgt klagevejledningens anvisning om indsendelse til kommunen. Det skyldtes, at klagen var modtaget i ministeriet inden fristens udløb [U12]. Praksis er sparsom og konkret.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U26\",\"U49\"],\"stoettende\":[\"U12\"],\"afvigende\":[]},{\"titel\":\"Støjpåbud – krav til måle- og beregningsgrundlag\",\"gaeldende_praksis\":\"Som udgangspunkt skal et forbud eller påbud på grund af støj bygge på målinger eller beregninger, der opfylder kravene i bekendtgørelsen om kvalitetskrav til miljømålinger. Overvejelser om delvist forbud skal tage udgangspunkt i en kortlægning af den aktuelle støjemission [U34]. Det er dog ikke i alle tilfælde et krav, at der foreligger en akkrediteret »Miljømåling – ekstern støj«. Afgørelse kan træffes på baggrund af orienterende målinger, når det er åbenlyst, at støjgenerne skal mindskes, fx ved en med høj sikkerhed signifikant overskridelse af grænseværdierne [U109]. Forskellen mellem afgørelserne kan forklares ud fra, hvor sikkert overskridelsen er fastslået. Praksis bygger på få afgørelser.\",\"udvikling\":\"I 2013 lagde nævnet vægt på, at kvalitetskravene var opfyldt [U34]. I 2026 nuancerede nævnet med henvisning til referencelaboratoriets orientering nr. 38, så orienterende målinger kan være tilstrækkelige ved åbenlyse overskridelser [U109].\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U109\",\"U34\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Strandbeskyttelseslinjen – erstatning af små hytter med større sommerhus\",\"gaeldende_praksis\":\"Ansøgninger inden for strandbeskyttelseslinjen vurderes efter en meget restriktiv praksis og efter den gældende planlægning [U1]. Afslag på at erstatte flere små hytter fra 1930'erne med et væsentligt større sommerhus var begrundet i flere forhold: landskabsudpegningen, den visuelle barriere mellem kyst og bagland, det kulturhistoriske sommerhusmiljø og præcedensvirkningen [U1]. En udpegning i en vedtaget regionplan kunne tillægges vægt, selv om amtet oplyste, at den var fejlagtig, fordi andre havde lagt planen til grund [U2]. Et tilbud om at fjerne eksisterende hytter skabte ikke en berettiget forventning om tilladelse [U3]. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelsen er fra 2000 og er ikke bekræftet af nyere afgørelser i materialet.\",\"ledende\":[\"U1\"],\"stoettende\":[\"U2\",\"U3\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Genoptagelse af nævnets afsluttede klagesager — de tre genoptagelsesgrunde",
-   "gaeldende_praksis": "Nævnet genoptager en afsluttet klagesag i tre situationer. Den første er nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald. Den anden er væsentlige sagsbehandlingsfejl ved den oprindelige behandling. Den tredje er væsentlige nye retlige forhold [f62f5248-d890-4255-aaeb-43f019fae69b#rs1][e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs1][4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs1][3546c1be-9399-467c-9671-b4d776689462#rs1][403893ba-b6f8-43f7-a0d1-9708fc4a690d#rs1][678da087-b960-4414-9350-0727f8fc653e#rs1][289930bf-9d22-4797-9743-19d90387f8dc#rs1][b0185164-3208-40c3-b9be-cbf9426f4a28#rs1][4ddaf765-091c-4c59-8f8e-232097d17ae4#rs1][1dbd6278-b7a5-4329-a9fd-89b49243a9ca#rs1][c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1]. Som eksempler på nye retlige forhold nævnes en ændring af retsgrundlaget med tilbagevirkende kraft [f62f5248-d890-4255-aaeb-43f019fae69b#rs1][e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs1][c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1] og domstolenes underkendelse af nævnets fortolkning eller praksis i en tilsvarende sag [3546c1be-9399-467c-9671-b4d776689462#rs1][403893ba-b6f8-43f7-a0d1-9708fc4a690d#rs1][289930bf-9d22-4797-9743-19d90387f8dc#rs1][4ddaf765-091c-4c59-8f8e-232097d17ae4#rs1]. Nævnet skal vurdere en partsanmodning om genoptagelse [289930bf-9d22-4797-9743-19d90387f8dc#rs1][b0185164-3208-40c3-b9be-cbf9426f4a28#rs1][4ddaf765-091c-4c59-8f8e-232097d17ae4#rs1]. Det gælder også, når anmodningen kommer fra den påklagede myndighed [6490b4bf-5578-4516-a247-090e494ceab1#rs1][c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1][ba04e071-412d-43ea-81b9-5eb561a7b5ad#rs1][ca0244f4-2e6b-4574-9ad6-f725077cf46b#rs1]. Påviser anmodningen ingen af disse forhold, afslås genoptagelse [1ef4b90b-9344-43f2-bfe5-63495b10cbbf#rs1][b659adfb-2781-4044-9805-fcec3b11b0c9#rs1][8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1]. Det gælder også genoptagelse af afvisningsafgørelser, fx afvisning på grund af manglende klageberettigelse eller fordi der ikke forelå en afgørelse [f62f5248-d890-4255-aaeb-43f019fae69b#rs1][b659adfb-2781-4044-9805-fcec3b11b0c9#rs1][8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1]. Udfaldet afhænger konkret af, om det fremførte reelt er nyt og kan ændre resultatet. Denne vurdering er uddybet i de efterfølgende linjer.",
-   "udvikling": "Formuleringen har ændret sig, uden at kriterierne er ændret. I 2012-2013 beskrev nævnet, hvornår det \"kan\" genoptage, og nye retlige forhold blev knyttet til ændringer med tilbagevirkende kraft [f62f5248-d890-4255-aaeb-43f019fae69b#rs1][e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs1][4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs1]. Fra 2016 taler nævnet om en \"pligt\" til genoptagelse og nævner domstolsunderkendelse som eksempel [3546c1be-9399-467c-9671-b4d776689462#rs1][403893ba-b6f8-43f7-a0d1-9708fc4a690d#rs1][678da087-b960-4414-9350-0727f8fc653e#rs1]. Fra 2018 fremhæves desuden pligten til at vurdere partsanmodninger [289930bf-9d22-4797-9743-19d90387f8dc#rs1][4ddaf765-091c-4c59-8f8e-232097d17ae4#rs1]. Kriterierne er i alle tre perioder de samme.",
+   "titel": "Nævnets genoptagelse af afsluttede klagesager – betingelser og krav om nye væsentlige oplysninger",
+   "gaeldende_praksis": "Nævnet genoptager en afsluttet klagesag i tre situationer. Den første er, når der fremkommer nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald. Den anden er, når der er begået væsentlige sagsbehandlingsfejl. Den tredje er, når der foreligger væsentlige nye retlige forhold [f62f5248-d890-4255-aaeb-43f019fae69b#rs1][4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs1][403893ba-b6f8-43f7-a0d1-9708fc4a690d#rs1][678da087-b960-4414-9350-0727f8fc653e#rs1][289930bf-9d22-4797-9743-19d90387f8dc#rs1][b0185164-3208-40c3-b9be-cbf9426f4a28#rs1][4ddaf765-091c-4c59-8f8e-232097d17ae4#rs1][8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1]. Nævnet har pligt til at vurdere en genoptagelsesanmodning fra en part [289930bf-9d22-4797-9743-19d90387f8dc#rs1][b0185164-3208-40c3-b9be-cbf9426f4a28#rs1][4ddaf765-091c-4c59-8f8e-232097d17ae4#rs1]. Afgørende i praksis er, om oplysningerne reelt er nye og kan ændre resultatet. Følgende er ikke nye oplysninger: synspunkter, oplysninger eller dokumentation, der allerede indgik i nævnets behandling [403893ba-b6f8-43f7-a0d1-9708fc4a690d#rs1][b0185164-3208-40c3-b9be-cbf9426f4a28#rs2][6fb95653-3b08-419f-989b-eaac03ac8510#rs1][bb4b5726-9733-444e-bc36-d2c62a38d321#rs1][c963b056-3bb4-41f0-b311-c164ebbdeb0d#rs1][9431ed66-f410-45d4-9c02-edec5691a727#rs1][35b54a73-2f3a-45be-bf91-afc3c01e0336#rs1][ca0244f4-2e6b-4574-9ad6-f725077cf46b#rs3], og præciseringer af samme karakter som de oplysninger, der allerede forelå [0c72e4d3-d953-42f3-8a19-267aae05b222#rs1]. En nyere rapport på samme erfaringsgrundlag som den oprindelige vurdering begrunder heller ikke genoptagelse [aca7ad73-6939-431d-9bec-6ae29c242e87#rs1]. Det samme gælder oplysninger om fjernelse af beplantning uden mærkbar støjdæmpende effekt [6fb95653-3b08-419f-989b-eaac03ac8510#rs2] og oplysninger om økonomiske og driftsmæssige konsekvenser, som allerede er indgået i nævnets proportionalitetsvurdering [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs1]. Uenighed i nævnets vurdering begrunder ikke genoptagelse, hvad enten den kommer fra en part, fra førsteinstansen eller fra andre [ba04e071-412d-43ea-81b9-5eb561a7b5ad#rs1][8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1][0c72e4d3-d953-42f3-8a19-267aae05b222#rs1][1ef4b90b-9344-43f2-bfe5-63495b10cbbf#rs1]. Det gælder også, når det er den påklagede myndighed, der anmoder om genoptagelse, fx om en frist, nævnet allerede har taget stilling til [6490b4bf-5578-4516-a247-090e494ceab1#rs1]. Et nyt klagetema, der først rejses i anmodningen, kan ikke føre til genoptagelse [c8a15b9c-4d1c-43b6-acf7-9f0aa64df24c#rs1]. Forhold, der ligger uden for det, nævnet kan inddrage efter miljøbeskyttelsesloven, kan heller ikke [3841b514-326a-4c78-b291-f8ded9a1f379#rs1]. Ved genoptagelse af afvisningsafgørelser skal de nye oplysninger angå selve afvisningsgrundlaget: Ved fristoverskridelse kræves oplysninger om undskyldende omstændigheder, mens indsigelser mod den påklagede afgørelses indhold er uden betydning [27a8f707-0352-4ad9-859d-ed9249a847ff#rs1]. Ved manglende gebyrbetaling bærer klager risikoen for ikke at læse sin digitale post [a2c2ce4f-d4a6-43e6-be13-97d7806d60fd#rs1]. Ved manglende klageberettigelse kræves oplysninger, der kan ændre vurderingen af klagerens tilknytning [f62f5248-d890-4255-aaeb-43f019fae69b#rs1][00dcbde9-faf8-4ea6-b73c-2f9ae19674c7#rs1][0c72e4d3-d953-42f3-8a19-267aae05b222#rs1]. Ved afvisning, fordi der ikke forelå en forvaltningsretlig afgørelse, kræves oplysninger, der kan ændre den vurdering [b659adfb-2781-4044-9805-fcec3b11b0c9#rs1]. Udfaldet afhænger således konkret af, om oplysningen var kendt og vurderet i den oprindelige sag, og om den kan påvirke resultatet [00dcbde9-faf8-4ea6-b73c-2f9ae19674c7#rs1].",
+   "udvikling": "Kriterierne er de samme gennem hele perioden. I 2012-2013 formulerede nævnet dog betingelserne som en adgang til at genoptage og nævnte ændring af retsgrundlaget med tilbagevirkende kraft som eksempel på nye retlige forhold [f62f5248-d890-4255-aaeb-43f019fae69b#rs1][e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs1][4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs1]. Fra 2016-2018 formuleres de som en pligt til at genoptage med domstolsunderkendelse som eksempel, og nævnet fremhæver sin pligt til at vurdere partsanmodninger [403893ba-b6f8-43f7-a0d1-9708fc4a690d#rs1][289930bf-9d22-4797-9743-19d90387f8dc#rs1][4ddaf765-091c-4c59-8f8e-232097d17ae4#rs1]. Der er tale om en ændring i formuleringen, ikke i praksis. Fra 2024-2026 fremhæves det udtrykkeligt, at uenighed fra part eller førsteinstans ikke er grundlag for genoptagelse [ba04e071-412d-43ea-81b9-5eb561a7b5ad#rs1][8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1].",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "f62f5248-d890-4255-aaeb-43f019fae69b#rs1",
+    "403893ba-b6f8-43f7-a0d1-9708fc4a690d#rs1",
     "289930bf-9d22-4797-9743-19d90387f8dc#rs1",
-    "4ddaf765-091c-4c59-8f8e-232097d17ae4#rs1",
-    "c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1",
-    "8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1"
+    "ba04e071-412d-43ea-81b9-5eb561a7b5ad#rs1",
+    "ca0244f4-2e6b-4574-9ad6-f725077cf46b#rs3",
+    "8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1",
+    "0c72e4d3-d953-42f3-8a19-267aae05b222#rs1",
+    "27a8f707-0352-4ad9-859d-ed9249a847ff#rs1"
    ],
    "stoettende": [
-    "e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs1",
+    "f62f5248-d890-4255-aaeb-43f019fae69b#rs1",
     "4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs1",
-    "3546c1be-9399-467c-9671-b4d776689462#rs1",
-    "403893ba-b6f8-43f7-a0d1-9708fc4a690d#rs1",
     "678da087-b960-4414-9350-0727f8fc653e#rs1",
     "b0185164-3208-40c3-b9be-cbf9426f4a28#rs1",
+    "b0185164-3208-40c3-b9be-cbf9426f4a28#rs2",
+    "4ddaf765-091c-4c59-8f8e-232097d17ae4#rs1",
     "1dbd6278-b7a5-4329-a9fd-89b49243a9ca#rs1",
+    "3841b514-326a-4c78-b291-f8ded9a1f379#rs1",
+    "6fb95653-3b08-419f-989b-eaac03ac8510#rs1",
+    "6fb95653-3b08-419f-989b-eaac03ac8510#rs2",
+    "aca7ad73-6939-431d-9bec-6ae29c242e87#rs1",
     "1ef4b90b-9344-43f2-bfe5-63495b10cbbf#rs1",
-    "b659adfb-2781-4044-9805-fcec3b11b0c9#rs1"
+    "bb4b5726-9733-444e-bc36-d2c62a38d321#rs1",
+    "a2c2ce4f-d4a6-43e6-be13-97d7806d60fd#rs1",
+    "c963b056-3bb4-41f0-b311-c164ebbdeb0d#rs1",
+    "9431ed66-f410-45d4-9c02-edec5691a727#rs1",
+    "6490b4bf-5578-4516-a247-090e494ceab1#rs1",
+    "00dcbde9-faf8-4ea6-b73c-2f9ae19674c7#rs1",
+    "b659adfb-2781-4044-9805-fcec3b11b0c9#rs1",
+    "35b54a73-2f3a-45be-bf91-afc3c01e0336#rs1",
+    "4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs1",
+    "c8a15b9c-4d1c-43b6-acf7-9f0aa64df24c#rs1"
    ],
    "afvigende": [],
    "id": "pl-9c0185fdfb904f681381-1",
    "periode_fra": "2012-12-18",
-   "periode_til": "2026-10-27",
-   "senest_bekraeftet": "2026-10-27",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Genoptagelse — oplysninger der allerede indgik, gentagne klagepunkter og uenighed",
-   "gaeldende_praksis": "Oplysninger og synspunkter, der allerede indgik i nævnets oprindelige behandling, er ikke nye faktiske oplysninger og begrunder ikke genoptagelse [403893ba-b6f8-43f7-a0d1-9708fc4a690d#rs1][b0185164-3208-40c3-b9be-cbf9426f4a28#rs2][bb4b5726-9733-444e-bc36-d2c62a38d321#rs1][9431ed66-f410-45d4-9c02-edec5691a727#rs1][ca0244f4-2e6b-4574-9ad6-f725077cf46b#rs3]. Det gælder også, når de fremlægges i ny form, fx som lyd- og videoklip af støjudsving, som nævnet allerede havde taget hensyn til [6fb95653-3b08-419f-989b-eaac03ac8510#rs1]. Det samme gælder en nyere rapport, der bygger på samme erfaringsgrundlag [aca7ad73-6939-431d-9bec-6ae29c242e87#rs1], og en præcisering af en rekreativ tilknytning, der allerede var vurderet [0c72e4d3-d953-42f3-8a19-267aae05b222#rs1]. Gentagelse af de oprindelige klagepunkter fører ikke til genoptagelse [c963b056-3bb4-41f0-b311-c164ebbdeb0d#rs1][35b54a73-2f3a-45be-bf91-afc3c01e0336#rs1]. Det gør heller ikke oplysninger om økonomiske og driftsmæssige konsekvenser, som indgik i proportionalitetsvurderingen [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs1]. Uenighed i nævnets vurdering er ikke i sig selv grundlag for genoptagelse, hvad enten uenigheden kommer fra en part, førsteinstansen eller andre [c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1][ba04e071-412d-43ea-81b9-5eb561a7b5ad#rs1][ca0244f4-2e6b-4574-9ad6-f725077cf46b#rs1][8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1][0c72e4d3-d953-42f3-8a19-267aae05b222#rs1]. Nævnet har også afvist at genoptage spørgsmål om en frist for virkningen af en ophævelse, som det allerede havde taget stilling til [6490b4bf-5578-4516-a247-090e494ceab1#rs1]. Afgørende er, om oplysningen reelt har en anden karakter end det, der forelå, og om den kan føre til et andet resultat.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "b0185164-3208-40c3-b9be-cbf9426f4a28#rs2",
-    "6fb95653-3b08-419f-989b-eaac03ac8510#rs1",
-    "ba04e071-412d-43ea-81b9-5eb561a7b5ad#rs1",
-    "ca0244f4-2e6b-4574-9ad6-f725077cf46b#rs3",
-    "0c72e4d3-d953-42f3-8a19-267aae05b222#rs1"
-   ],
-   "stoettende": [
-    "403893ba-b6f8-43f7-a0d1-9708fc4a690d#rs1",
-    "aca7ad73-6939-431d-9bec-6ae29c242e87#rs1",
-    "bb4b5726-9733-444e-bc36-d2c62a38d321#rs1",
-    "c963b056-3bb4-41f0-b311-c164ebbdeb0d#rs1",
-    "9431ed66-f410-45d4-9c02-edec5691a727#rs1",
-    "6490b4bf-5578-4516-a247-090e494ceab1#rs1",
-    "c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1",
-    "35b54a73-2f3a-45be-bf91-afc3c01e0336#rs1",
-    "4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs1",
-    "ca0244f4-2e6b-4574-9ad6-f725077cf46b#rs1",
-    "8aae775d-0b8b-47e9-89fb-4087d00f8462#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-2",
-   "periode_fra": "2017-03-27",
    "periode_til": "2026-11-04",
    "senest_bekraeftet": "2026-11-04",
    "lovskift_efter": []
   },
   {
-   "titel": "Genoptagelse — fejl i nævnets afgørelse og væsentlighedskravet",
-   "gaeldende_praksis": "Fejl i nævnets afgørelse fører kun til genoptagelse, hvis de er så væsentlige, at de har haft betydning for udfaldet [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs4]. Følgende har derfor ikke ført til genoptagelse:\n- formelle fejl som forkert angivelse af tilsynsmyndigheden, forkerte henvisninger og skrivefejl [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs4];\n- en forkert henvisning til et bekendtgørelsesnummer [e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs1];\n- en upræcis beskrivelse af sagens genstand, når en vurdering af det oversete forhold ville føre til samme resultat [3546c1be-9399-467c-9671-b4d776689462#rs1];\n- en korrektion af en OML-beregning uden betydning for resultatet [b0185164-3208-40c3-b9be-cbf9426f4a28#rs4];\n- en fejlagtig angivelse af, at klager ikke var bredejer, når denne status ikke ændrede vurderingen af klageberettigelsen [00dcbde9-faf8-4ea6-b73c-2f9ae19674c7#rs1].\nManglende partshøring er vurderet ud fra, om høringen kunne have tilført væsentlige nye oplysninger [b35188b2-3e41-4407-bb55-d8517b54c8c0#rs2]. Nævnet har ikke pligt til at gengive alle oplysninger fra sagens dokumenter [c963b056-3bb4-41f0-b311-c164ebbdeb0d#rs3] eller hele indholdet af en anvendt vejledning [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs3]. Omvendt har nævnet anset sin egen for indskrænkende fortolkning af en screeningsbestemmelse for en væsentlig fejl, der kunne begrunde genoptagelse [ca0244f4-2e6b-4574-9ad6-f725077cf46b#rs1]. Et sted har nævnet uden nærmere begrundelse blot konstateret, at der ikke var begået sagsbehandlingsfejl [b0185164-3208-40c3-b9be-cbf9426f4a28#rs5].",
+   "titel": "Genoptagelse – hvad udgør væsentlige nye retlige forhold",
+   "gaeldende_praksis": "Væsentlige nye retlige forhold er navnlig, at domstolene i en tilsvarende sag har underkendt nævnets fortolkning eller praksis, eller at retsgrundlaget er ændret med tilbagevirkende kraft [c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1][bb4b5726-9733-444e-bc36-d2c62a38d321#rs2]. En dom har kun betydning, hvis den angår en tilsvarende situation. En landsretsdom om kontinuitetsbrud efter tre års fuldstændigt ophør af en godkendt aktivitet var derfor uden betydning, når den godkendte aktivitet ikke var ophørt fuldstændigt [bb4b5726-9733-444e-bc36-d2c62a38d321#rs2]. En underinstans' anden retsopfattelse begrunder ikke genoptagelse [c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1][ca0244f4-2e6b-4574-9ad6-f725077cf46b#rs1]. Det samme gælder en myndigheds pressemeddelelse om den tilsigtede forståelse af en regel, fordi den ikke ændrer bekendtgørelsens ordlyd [b5605187-b64a-4181-8e8f-7e3c230a74af#rs2]. En efterfølgende regelændring uden tilbagevirkende kraft gør ikke den tidligere afgørelse til en fejlfortolkning, og ombudsmandens udtalelser om underkendt praksis er da ikke relevante [b5605187-b64a-4181-8e8f-7e3c230a74af#rs3]. Omvendt har nævnet selv genoptaget en sag, fordi dets fortolkning af miljøvurderingslovens bilag 2, punkt 13, litra a, var for indskrænkende. Efter den bestemmelse kan kun ubetydelige eller uændrede påvirkninger undtage en ændring fra screeningspligt [ca0244f4-2e6b-4574-9ad6-f725077cf46b#rs1][ca0244f4-2e6b-4574-9ad6-f725077cf46b#rs2]. Praksis bygger på relativt få afgørelser, der hver især er konkret begrundede.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1",
+    "b5605187-b64a-4181-8e8f-7e3c230a74af#rs2",
+    "bb4b5726-9733-444e-bc36-d2c62a38d321#rs2"
+   ],
+   "stoettende": [
+    "b5605187-b64a-4181-8e8f-7e3c230a74af#rs3",
+    "ca0244f4-2e6b-4574-9ad6-f725077cf46b#rs1",
+    "ca0244f4-2e6b-4574-9ad6-f725077cf46b#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-9c0185fdfb904f681381-2",
+   "periode_fra": "2021-06-02",
+   "periode_til": "2026-06-29",
+   "senest_bekraeftet": "2026-06-29",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Genoptagelse – væsentlige sagsbehandlingsfejl og formelle fejl i nævnets afgørelser",
+   "gaeldende_praksis": "Fejl i nævnets afgørelse fører kun til genoptagelse, hvis de er så væsentlige, at de har haft betydning for udfaldet. Formelle fejl uden betydning for udfaldet begrunder ikke genoptagelse [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs4]. Følgende har derfor ikke ført til genoptagelse:\n- en fejlagtig henvisning til bekendtgørelsens nummer [e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs1];\n- en upræcis beskrivelse af sagens genstand, når nævnets vurdering af det oversete forhold ville føre til samme resultat [3546c1be-9399-467c-9671-b4d776689462#rs1];\n- en korrektion af en OML-beregning uden betydning for resultatet [b0185164-3208-40c3-b9be-cbf9426f4a28#rs4];\n- en forkert angivelse af tilsynsmyndigheden, fejl i en fodnote og stavefejl [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs4].\n\nManglende partshøring vurderes ud fra, om høringen kunne have tilført nye faktiske oplysninger af væsentlig betydning for resultatet [b35188b2-3e41-4407-bb55-d8517b54c8c0#rs2]. Nævnet har ikke pligt til at gengive alle oplysninger fra sagens dokumenter i sagsfremstillingen [c963b056-3bb4-41f0-b311-c164ebbdeb0d#rs3] og heller ikke hele indholdet af en anvendt vejledning [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs3]. En parts uenighed i nævnets vurdering er ikke en sagsbehandlingsfejl [4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs3]. Nogle steder konstaterer nævnet blot uden nærmere begrundelse, at der ikke er begået fejl [b0185164-3208-40c3-b9be-cbf9426f4a28#rs5].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -230,15 +236,13 @@
    "ledende": [
     "4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs4",
     "b35188b2-3e41-4407-bb55-d8517b54c8c0#rs2",
-    "3546c1be-9399-467c-9671-b4d776689462#rs1",
-    "ca0244f4-2e6b-4574-9ad6-f725077cf46b#rs1"
+    "3546c1be-9399-467c-9671-b4d776689462#rs1"
    ],
    "stoettende": [
     "e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs1",
     "b0185164-3208-40c3-b9be-cbf9426f4a28#rs4",
     "b0185164-3208-40c3-b9be-cbf9426f4a28#rs5",
     "c963b056-3bb4-41f0-b311-c164ebbdeb0d#rs3",
-    "00dcbde9-faf8-4ea6-b73c-2f9ae19674c7#rs1",
     "4c7e9273-5ca1-4472-a29c-c9820e479fc9#rs3"
    ],
    "afvigende": [],
@@ -249,163 +253,146 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Genoptagelse — hvad udgør væsentlige nye retlige forhold",
-   "gaeldende_praksis": "Væsentlige nye retlige forhold kan føre til genoptagelse, fx når domstolene i en tilsvarende sag har underkendt myndighedens fortolkning [bb4b5726-9733-444e-bc36-d2c62a38d321#rs2]. En landsretsdom om kontinuitetsbrud var dog uden betydning, når den godkendte aktivitet i den aktuelle sag ikke var ophørt fuldstændigt. Sagen adskilte sig dermed faktisk fra dommen [bb4b5726-9733-444e-bc36-d2c62a38d321#rs2]. En pressemeddelelse fra Miljøstyrelsen om den tilsigtede forståelse af en regel er ikke et nyt retligt forhold og ændrer ikke bekendtgørelsens ordlyd [b5605187-b64a-4181-8e8f-7e3c230a74af#rs2]. En efterfølgende regelændring er heller ikke en underkendelse af nævnets fortolkning [b5605187-b64a-4181-8e8f-7e3c230a74af#rs3]. At en underinstans har en anden retsopfattelse end nævnet, er ikke et nyt retligt forhold [c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1]. Praksis er sparsom og meget konkret.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "bb4b5726-9733-444e-bc36-d2c62a38d321#rs2",
-    "b5605187-b64a-4181-8e8f-7e3c230a74af#rs2"
-   ],
-   "stoettende": [
-    "b5605187-b64a-4181-8e8f-7e3c230a74af#rs3",
-    "c720a506-ed1e-43ab-9e54-c1278cba85c3#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-4",
-   "periode_fra": "2021-06-02",
-   "periode_til": "2025-11-11",
-   "senest_bekraeftet": "2025-11-11",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Genoptagelse kan ikke bruges til forhold uden for den oprindelige klagesag",
-   "gaeldende_praksis": "En genoptagelsesanmodning kan ikke udvide eller ændre klagesagens genstand. Følgende hører ikke under en genoptagelse af nævnets sag:\n- Ønsker om et ændret projekt skal rettes til kommunen som førsteinstans [c0d407d9-f36e-4b79-9865-30b266dfa0c6#rs1].\n- Ændrede faktiske forhold efter et stadfæstet påbud, fx højere støjbelastning end forudsat, kan føre til en ny afgørelse fra tilsynsmyndigheden, som kan påklages [aca7ad73-6939-431d-9bec-6ae29c242e87#rs2].\n- Påstande om, at et anlæg ikke er opført eller drives efter godkendelsens vilkår, henhører under tilsynsmyndigheden [c8a15b9c-4d1c-43b6-acf7-9f0aa64df24c#rs2].\n- En efterfølgende ansøgning om kapacitetsudvidelse må behandles som en ny sag [c8a15b9c-4d1c-43b6-acf7-9f0aa64df24c#rs3].\nEt nyt klagetema, der ikke var rejst i den oprindelige sag, fører heller ikke til genoptagelse [c8a15b9c-4d1c-43b6-acf7-9f0aa64df24c#rs1]. Det samme gælder forhold uden for miljøbeskyttelsesloven, såsom myndigheders erstatningsansvar og forhold efter fiskeriloven [3841b514-326a-4c78-b291-f8ded9a1f379#rs1]. Manglende udbetaling af erstatning er således et civilretligt spørgsmål og kan ikke føre til ophævelse af et BNBO-forbud mod pesticider, når der fortsat er grundlag for forbuddet [804d27ff-763c-4d4d-86b2-0ab71114ab1c#rs1][d8050d0e-db5f-4cb5-a9ed-f5b974e5d6b1#rs1].",
+   "titel": "Afgrænsning mellem genoptagelse og tilsyn, ny ansøgning eller ny afgørelse hos førsteinstansen",
+   "gaeldende_praksis": "Visse forhold hører ikke under genoptagelse af nævnets klagesag, men under førsteinstansen eller tilsynsmyndigheden:\n- Et ønske om at ændre et projekt efter nævnets afgørelse skal rettes til kommunen som førsteinstans [c0d407d9-f36e-4b79-9865-30b266dfa0c6#rs1].\n- Har de faktiske forhold ændret sig væsentligt i forhold til det, der blev lagt til grund for et påbud, kan tilsynsmyndigheden træffe en ny, påklagelig afgørelse [aca7ad73-6939-431d-9bec-6ae29c242e87#rs2].\n- Påstande om, at et anlæg ikke er opført eller drives i overensstemmelse med godkendelsens vilkår eller kapacitet, hører under tilsynsmyndigheden. Klager over kommunens udøvelse af tilsynspligten skal rettes til Ankestyrelsen [c8a15b9c-4d1c-43b6-acf7-9f0aa64df24c#rs2][b659adfb-2781-4044-9805-fcec3b11b0c9#rs3].\n- En senere ansøgning om kapacitetsudvidelse kan ikke inddrages i genoptagelse af sagen om den oprindelige godkendelse. Den nye afgørelse kan påklages særskilt [c8a15b9c-4d1c-43b6-acf7-9f0aa64df24c#rs3].\n\nTilsvarende tager nævnet ikke stilling til den efterfølgende fortolkning af en meddelt godkendelse [678da087-b960-4414-9350-0727f8fc653e#rs2] og heller ikke til, hvad der er muligt inden for en eksisterende godkendelse [8afb3d81-b5da-4a4c-98d7-03064f300093#rs2]. Aktiviteter, der ikke indgår i det ansøgte projekt, indgår ikke i prøvelsen [35b54a73-2f3a-45be-bf91-afc3c01e0336#rs4].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "c0d407d9-f36e-4b79-9865-30b266dfa0c6#rs1",
     "c8a15b9c-4d1c-43b6-acf7-9f0aa64df24c#rs2",
     "c8a15b9c-4d1c-43b6-acf7-9f0aa64df24c#rs3",
-    "804d27ff-763c-4d4d-86b2-0ab71114ab1c#rs1"
+    "c0d407d9-f36e-4b79-9865-30b266dfa0c6#rs1",
+    "aca7ad73-6939-431d-9bec-6ae29c242e87#rs2"
    ],
    "stoettende": [
-    "3841b514-326a-4c78-b291-f8ded9a1f379#rs1",
-    "aca7ad73-6939-431d-9bec-6ae29c242e87#rs2",
-    "c8a15b9c-4d1c-43b6-acf7-9f0aa64df24c#rs1",
-    "d8050d0e-db5f-4cb5-a9ed-f5b974e5d6b1#rs1"
+    "678da087-b960-4414-9350-0727f8fc653e#rs2",
+    "8afb3d81-b5da-4a4c-98d7-03064f300093#rs2",
+    "b659adfb-2781-4044-9805-fcec3b11b0c9#rs3",
+    "35b54a73-2f3a-45be-bf91-afc3c01e0336#rs4"
    ],
    "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-5",
+   "id": "pl-9c0185fdfb904f681381-4",
    "periode_fra": "2017-03-15",
-   "periode_til": "2026-10-01",
-   "senest_bekraeftet": "2026-10-01",
+   "periode_til": "2026-07-10",
+   "senest_bekraeftet": "2026-07-10",
    "lovskift_efter": []
   },
   {
-   "titel": "Prøvelse af førsteinstansens afslag på genoptagelse",
-   "gaeldende_praksis": "Når nævnet prøver en førsteinstans' afslag på genoptagelse, anvender det samme kriterier som ved egne sager. Kriterierne er nye væsentlige faktiske oplysninger, væsentlige fejl eller væsentlige nye retlige forhold [17a4e5df-0e91-48e9-a0b3-49f6d38ded40#rs2][cfcc1422-68a0-4f5f-bc38-1c029356f0f6#rs1][d766260f-6540-4b08-907a-469853bc3e13#rs3]. Nævnet har ikke tilsidesat myndighedens vurdering, hvis der ikke var fremkommet nye væsentlige oplysninger [2dfea93f-da01-43e9-96b8-51da237cf9e1#rs2][17a4e5df-0e91-48e9-a0b3-49f6d38ded40#rs2]. Det samme gælder, hvis en påberåbt generel ministeriel skrivelse ikke beskrev forhold, som kommunen ikke allerede havde inddraget i en konkret vilkårsvurdering [cfcc1422-68a0-4f5f-bc38-1c029356f0f6#rs2]. Nævnet prøver i disse sager alene betingelserne for genoptagelse og ikke selve det oprindelige vilkår [cfcc1422-68a0-4f5f-bc38-1c029356f0f6#rs2]. Ændringer i en virksomheds økonomiske situation kan ikke begrunde lempelse af et ikke-påklaget støjpåbud, som byggede på virksomhedens egen handlingsplan [2dfea93f-da01-43e9-96b8-51da237cf9e1#rs2]. En ny undersøgelse, der stort set giver samme resultat som det oprindelige grundlag, er ikke en væsentlig ny oplysning [04fee5c9-d1da-488b-8d9f-87689e7b5219#rs2]. Udfaldet afhænger af, om myndigheden konkret har forholdt sig til de nye oplysninger [04fee5c9-d1da-488b-8d9f-87689e7b5219#rs2][cfcc1422-68a0-4f5f-bc38-1c029356f0f6#rs2].",
+   "titel": "Prøvelse af underinstansens afslag på genoptagelse",
+   "gaeldende_praksis": "Når nævnet behandler en klage over en myndigheds afslag på genoptagelse, prøver det alene, om myndigheden havde pligt til at genoptage. Det prøver ikke den oprindelige afgørelses indhold [bd0f08c1-d2dd-40c2-80d2-b6e69b1b7393#rs1][cfcc1422-68a0-4f5f-bc38-1c029356f0f6#rs2]. Pligten foreligger ved nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald. Den kan også foreligge ved væsentlige fejl eller væsentlige nye retlige forhold [bd0f08c1-d2dd-40c2-80d2-b6e69b1b7393#rs1][17a4e5df-0e91-48e9-a0b3-49f6d38ded40#rs2][cfcc1422-68a0-4f5f-bc38-1c029356f0f6#rs1][d766260f-6540-4b08-907a-469853bc3e13#rs3]. Nævnet har ikke tilsidesat myndighedens vurdering i følgende tilfælde:\n- når en ny undersøgelse stort set gav samme resultat som det oprindelige grundlag, og myndigheden konkret havde forholdt sig til den [04fee5c9-d1da-488b-8d9f-87689e7b5219#rs2];\n- når den påberåbte skrivelse ikke beskrev forhold, som myndigheden ikke allerede havde inddraget i en konkret vurdering [cfcc1422-68a0-4f5f-bc38-1c029356f0f6#rs2];\n- når der ikke var fremkommet nye væsentlige oplysninger, fx nye støjdata [17a4e5df-0e91-48e9-a0b3-49f6d38ded40#rs2].\n\nÆndringer i virksomhedens økonomiske situation kunne ikke begrunde lempelse af et ikke-påklaget støjpåbud, der byggede på virksomhedens egen handlingsplan [2dfea93f-da01-43e9-96b8-51da237cf9e1#rs2].",
    "udvikling": null,
-   "styrke": "begyndende",
+   "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
+    "bd0f08c1-d2dd-40c2-80d2-b6e69b1b7393#rs1",
     "cfcc1422-68a0-4f5f-bc38-1c029356f0f6#rs2",
-    "17a4e5df-0e91-48e9-a0b3-49f6d38ded40#rs2",
-    "2dfea93f-da01-43e9-96b8-51da237cf9e1#rs2"
+    "17a4e5df-0e91-48e9-a0b3-49f6d38ded40#rs2"
    ],
    "stoettende": [
     "04fee5c9-d1da-488b-8d9f-87689e7b5219#rs2",
+    "2dfea93f-da01-43e9-96b8-51da237cf9e1#rs2",
     "cfcc1422-68a0-4f5f-bc38-1c029356f0f6#rs1",
     "d766260f-6540-4b08-907a-469853bc3e13#rs3"
    ],
    "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-6",
+   "id": "pl-9c0185fdfb904f681381-5",
    "periode_fra": "2003-09-15",
    "periode_til": "2026-11-06",
    "senest_bekraeftet": "2026-11-06",
    "lovskift_efter": []
   },
   {
-   "titel": "Erstatningskrav og sagsbehandlingstid falder uden for nævnets kompetence",
-   "gaeldende_praksis": "Nævnet behandler ikke spørgsmål om erstatningsansvar for en myndigheds sagsbehandling. Det gælder også tab ved et langstrakt sagsforløb. Disse spørgsmål hører under domstolene efter almindelige erstatningsretlige regler [6a46e914-e559-48c1-8252-b8ecfc3171c7#rs4][bc3bf3de-e901-4872-98cd-584ed7e831e4#rs4][3ca59b2b-0c0c-49d9-bab8-f37828a83c76#rs3][59e3167f-d491-4f15-8d7a-e95e7de85eb1#rs3][d592242c-5ee4-4a47-8a72-73efa4250c34#rs3][158d95e9-f20c-4624-abc8-e4c2532d96a1#rs5]. Det samme gælder værdiforringelse af naboejendomme som følge af støj, der må afgøres efter erstatningsretten, herunder naboretten [6fb95653-3b08-419f-989b-eaac03ac8510#rs3]. Manglende udbetaling af erstatning ved BNBO-forbud er ligeledes et civilretligt spørgsmål [804d27ff-763c-4d4d-86b2-0ab71114ab1c#rs1][d8050d0e-db5f-4cb5-a9ed-f5b974e5d6b1#rs1][3841b514-326a-4c78-b291-f8ded9a1f379#rs1]. Nævnet har heller ikke kompetence til at behandle klager over Miljøstyrelsens sagsbehandlingstid [2a169f9b-d018-497f-b573-712d171284ed#rs3][3098d99e-dc6f-45fa-8b44-af120f065f96#rs3][d5d648f5-7eb2-4d83-9f38-52860f38562c#rs4]. Flere af udsagnene fra 2024-2025 stammer fra parallelle sager med enslydende begrundelse.",
+   "titel": "Nævnets manglende kompetence – erstatning, sagsbehandlingstid og andre forhold uden klageadgang",
+   "gaeldende_praksis": "Nævnet behandler ikke spørgsmål om myndigheders eventuelle erstatningsansvar eller om de erstatningsretlige konsekvenser af lang sagsbehandling. De hører under domstolene efter de almindelige erstatningsretlige regler [6a46e914-e559-48c1-8252-b8ecfc3171c7#rs4][bc3bf3de-e901-4872-98cd-584ed7e831e4#rs4][3ca59b2b-0c0c-49d9-bab8-f37828a83c76#rs3][59e3167f-d491-4f15-8d7a-e95e7de85eb1#rs3][d592242c-5ee4-4a47-8a72-73efa4250c34#rs3][158d95e9-f20c-4624-abc8-e4c2532d96a1#rs5]. Det samme gælder værdiforringelse af naboejendomme som følge af støj, der afgøres efter blandt andet naboretten [6fb95653-3b08-419f-989b-eaac03ac8510#rs3]. Manglende udbetaling af erstatning efter et forbud mod pesticidanvendelse i boringsnære beskyttelsesområder er et civilretligt spørgsmål. Det kan ikke føre til ophævelse af forbuddet, når der fortsat er grundlag for det [804d27ff-763c-4d4d-86b2-0ab71114ab1c#rs1][d8050d0e-db5f-4cb5-a9ed-f5b974e5d6b1#rs1]. Nævnet har heller ikke kompetence til at behandle klager over Miljøstyrelsens sagsbehandlingstid [2a169f9b-d018-497f-b573-712d171284ed#rs3][3098d99e-dc6f-45fa-8b44-af120f065f96#rs3][d5d648f5-7eb2-4d83-9f38-52860f38562c#rs4]. Det kan ikke behandle klagepunkter om overvågningsprogrammer, hvor der ikke er klageadgang til nævnet [27a8f707-0352-4ad9-859d-ed9249a847ff#rs2].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "6fb95653-3b08-419f-989b-eaac03ac8510#rs3",
-    "d592242c-5ee4-4a47-8a72-73efa4250c34#rs3",
     "804d27ff-763c-4d4d-86b2-0ab71114ab1c#rs1",
+    "6fb95653-3b08-419f-989b-eaac03ac8510#rs3",
+    "158d95e9-f20c-4624-abc8-e4c2532d96a1#rs5",
     "2a169f9b-d018-497f-b573-712d171284ed#rs3"
    ],
    "stoettende": [
-    "3841b514-326a-4c78-b291-f8ded9a1f379#rs1",
     "6a46e914-e559-48c1-8252-b8ecfc3171c7#rs4",
-    "3098d99e-dc6f-45fa-8b44-af120f065f96#rs3",
-    "d5d648f5-7eb2-4d83-9f38-52860f38562c#rs4",
     "bc3bf3de-e901-4872-98cd-584ed7e831e4#rs4",
     "3ca59b2b-0c0c-49d9-bab8-f37828a83c76#rs3",
     "59e3167f-d491-4f15-8d7a-e95e7de85eb1#rs3",
-    "158d95e9-f20c-4624-abc8-e4c2532d96a1#rs5",
-    "d8050d0e-db5f-4cb5-a9ed-f5b974e5d6b1#rs1"
+    "d592242c-5ee4-4a47-8a72-73efa4250c34#rs3",
+    "d8050d0e-db5f-4cb5-a9ed-f5b974e5d6b1#rs1",
+    "3098d99e-dc6f-45fa-8b44-af120f065f96#rs3",
+    "d5d648f5-7eb2-4d83-9f38-52860f38562c#rs4",
+    "27a8f707-0352-4ad9-859d-ed9249a847ff#rs2"
    ],
    "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-7",
-   "periode_fra": "2020-06-16",
+   "id": "pl-9c0185fdfb904f681381-6",
+   "periode_fra": "2020-09-25",
    "periode_til": "2026-10-01",
    "senest_bekraeftet": "2026-10-01",
    "lovskift_efter": []
   },
   {
-   "titel": "Tilsynsspørgsmål og fortolkning af eksisterende godkendelser hører under førsteinstansen",
-   "gaeldende_praksis": "Nævnet tager i klagesager om miljøgodkendelse alene stilling til, om godkendelsen opfylder miljølovgivningens krav. Spørgsmål om den efterfølgende fortolkning af en godkendelse henvises til godkendelsesmyndigheden [678da087-b960-4414-9350-0727f8fc653e#rs2]. Nævnet kan heller ikke i en sag om afslag på tillæg tage stilling til, hvad der er muligt inden for en eksisterende godkendelse, herunder genetablering, fordi det er et tilsynsspørgsmål [8afb3d81-b5da-4a4c-98d7-03064f300093#rs2]. Påstande om drift i strid med vilkår henhører under tilsynsmyndigheden [c8a15b9c-4d1c-43b6-acf7-9f0aa64df24c#rs2], og ændrede faktiske forhold kan føre til en ny påklagelig tilsynsafgørelse [aca7ad73-6939-431d-9bec-6ae29c242e87#rs2]. Klager over en kommunes udøvelse af tilsynspligten henvises til Ankestyrelsen efter kommunestyrelsesloven [b659adfb-2781-4044-9805-fcec3b11b0c9#rs3][c8a15b9c-4d1c-43b6-acf7-9f0aa64df24c#rs2]. Hertil kommer, at der ikke er klageadgang til nævnet om overvågningsprogrammer for overfladevandområder [27a8f707-0352-4ad9-859d-ed9249a847ff#rs2].",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "678da087-b960-4414-9350-0727f8fc653e#rs2",
-    "8afb3d81-b5da-4a4c-98d7-03064f300093#rs2",
-    "b659adfb-2781-4044-9805-fcec3b11b0c9#rs3"
-   ],
-   "stoettende": [
-    "aca7ad73-6939-431d-9bec-6ae29c242e87#rs2",
-    "27a8f707-0352-4ad9-859d-ed9249a847ff#rs2",
-    "c8a15b9c-4d1c-43b6-acf7-9f0aa64df24c#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-8",
-   "periode_fra": "2017-07-18",
-   "periode_til": "2026-07-10",
-   "senest_bekraeftet": "2026-07-10",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Dispensation fra afstandskrav ved etablering af hundehold",
-   "gaeldende_praksis": "Dispensationsadgangen i § 5, stk. 3, i bekendtgørelse nr. 814 af 13. juli 2006 omfatter efter sin ordlyd alene mindre udvidelser og ændringer. Ved etablering af et nyt hundehold eller en ny hundepension er der derfor ikke hjemmel til at dispensere fra afstandskravene til nabobeboelse, og afslag er blevet stadfæstet [e5acfa71-3484-4c14-bb26-62cf27ef3f18#rs1][98cc1670-1509-4dab-8831-fc6488d484a6#rs1][a1f232dc-4340-471d-adbc-ea78cf99a899#rs1][017766c5-9257-4582-b1c7-12b044497602#rs2]. Det gælder uanset foranstaltninger til reduktion af støjgener [017766c5-9257-4582-b1c7-12b044497602#rs2] og uanset naboers accept [e5acfa71-3484-4c14-bb26-62cf27ef3f18#rs2]. Afgørende fakta er, at der er tale om nyetablering og ikke udvidelse eller ændring, og at afstanden er under kravet; i sagerne var afstanden ca. 40-70 m mod et krav på 100 m [a1f232dc-4340-471d-adbc-ea78cf99a899#rs1][017766c5-9257-4582-b1c7-12b044497602#rs2]. Afstandskravene gælder hundehold med fem eller flere hunde over 18 uger. Fire hunde med hvalpe under 18 uger er ikke-erhvervsmæssigt dyrehold [a1f232dc-4340-471d-adbc-ea78cf99a899#rs3].",
+   "titel": "Hundehold – ingen dispensation fra afstandskrav ved etablering",
+   "gaeldende_praksis": "Dispensationsadgangen i § 5, stk. 3, i bekendtgørelse nr. 814 af 13. juli 2006 omfatter efter sin ordlyd alene mindre udvidelser og ændringer. Ved etablering af en ny hundepension eller et nyt hundehold, der ikke overholder afstandskravet til nabobeboelse, er der derfor ikke hjemmel til dispensation, og afslag stadfæstes [e5acfa71-3484-4c14-bb26-62cf27ef3f18#rs1][98cc1670-1509-4dab-8831-fc6488d484a6#rs1][a1f232dc-4340-471d-adbc-ea78cf99a899#rs1][017766c5-9257-4582-b1c7-12b044497602#rs2]. Det gælder uanset foranstaltninger til at reducere støjgener [017766c5-9257-4582-b1c7-12b044497602#rs2] og uanset naboers accept [e5acfa71-3484-4c14-bb26-62cf27ef3f18#rs2]. Afgørende er alene, om der er tale om etablering eller om en mindre udvidelse eller ændring. Afstandskravene gælder for erhvervsmæssigt hundehold med fem eller flere hunde over 18 uger. Fire hunde med hvalpe under 18 uger er ikke erhvervsmæssigt [a1f232dc-4340-471d-adbc-ea78cf99a899#rs3].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på bekendtgørelse nr. 814/2006, og den nyeste afgørelse er fra 2010.",
+   "aktualitet_begrundelse": "Praksis bygger på fire afgørelser fra 2008-2010 efter bekendtgørelse nr. 814 af 2006 og er ikke bekræftet senere.",
    "ledende": [
-    "a1f232dc-4340-471d-adbc-ea78cf99a899#rs1",
+    "98cc1670-1509-4dab-8831-fc6488d484a6#rs1",
     "017766c5-9257-4582-b1c7-12b044497602#rs2"
    ],
    "stoettende": [
     "e5acfa71-3484-4c14-bb26-62cf27ef3f18#rs1",
     "e5acfa71-3484-4c14-bb26-62cf27ef3f18#rs2",
-    "98cc1670-1509-4dab-8831-fc6488d484a6#rs1",
+    "a1f232dc-4340-471d-adbc-ea78cf99a899#rs1",
     "a1f232dc-4340-471d-adbc-ea78cf99a899#rs3"
    ],
    "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-9",
+   "id": "pl-9c0185fdfb904f681381-7",
    "periode_fra": "2008-05-19",
    "periode_til": "2010-05-17",
    "senest_bekraeftet": "2010-05-17",
    "lovskift_efter": []
   },
   {
-   "titel": "Jordvarmeanlæg — kompetence og overgang til ny jordvarmebekendtgørelse",
-   "gaeldende_praksis": "Efter den dagældende jordvarmebekendtgørelse fra 1980 skulle en kommune, der ikke fandt sig beføjet til at give tilladelse, videresende sagen til amtet med en indstilling. Kommunen kunne ikke selv give afslag [ffe8d8dc-dd44-460a-946d-beeee9101c7a#rs2]. Var sagen ikke videresendt, og havde amtet ikke truffet afgørelse, var sagen ikke endeligt afgjort. Den nu kompetente kommune skulle realitetsbehandle den som en fornyet ansøgning efter de gældende regler [ffe8d8dc-dd44-460a-946d-beeee9101c7a#rs3]. En ny jordvarmebekendtgørelse anvendes efter sin overgangsbestemmelse på ansøgninger, der ikke var afgjort ved ikrafttrædelsen [b408999c-3f39-4321-a35a-cadc35287e8b#rs1]. Den anvendes også på verserende klagesager, hvor nævnet kan stadfæste afslaget med ændret hjemmelsgrundlag [2849fef6-35f9-4859-b591-a300d1927f33#rs1].",
+   "titel": "Afslag på udledning til havmiljøet – officialprincippet og intet retskrav på udledning",
+   "gaeldende_praksis": "Ved afslag på miljøgodkendelse af havbrug har nævnet ikke fundet grundlag for at fastslå, at officialprincippet var tilsidesat. Det gælder, når afslaget er begrundet i projektets konkrete kvælstofudledning set i forhold til indsatsbehovene i de berørte vandområder, og udledningen ikke er bestridt. Ansøgers modelrapporter, der ikke anfægter selve udledningen, kan da ikke føre til et andet resultat [40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs3][78d0072a-7354-420e-8b37-fb3687e9039b#rs3][0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs3][94dd21c2-0835-4802-be54-058496142ef6#rs3][99d4dea3-9dd7-46cc-b191-be62b0740cbf#rs3]. Det samme gjaldt, hvor myndigheden havde taget udgangspunkt i den seneste HELCOM-udledningsopgørelse [3098d99e-dc6f-45fa-8b44-af120f065f96#rs5]. Nævnet har desuden fastslået, at planer og planlægningsværktøjer ikke giver ansøger et retskrav: Regionplaner og vandplaner med en øvre grænse for fosforbelastning giver ikke dambrug ret til en bestemt udledning [461ec33b-3656-4cba-93c4-78c81d2f9aab#rs3][6046ae83-9e17-4683-a154-be3ce543847b#rs3]. En mulighed for at allokere en merreduktion af fosfor mellem HELCOM-områder giver ikke krav på tilladelse [3098d99e-dc6f-45fa-8b44-af120f065f96#rs4][d5d648f5-7eb2-4d83-9f38-52860f38562c#rs3]. Afslagene i havbrugssagerne fra 2025 er i det væsentlige parallelle sager med enslydende begrundelse.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs3",
+    "40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs3",
+    "3098d99e-dc6f-45fa-8b44-af120f065f96#rs4"
+   ],
+   "stoettende": [
+    "78d0072a-7354-420e-8b37-fb3687e9039b#rs3",
+    "94dd21c2-0835-4802-be54-058496142ef6#rs3",
+    "99d4dea3-9dd7-46cc-b191-be62b0740cbf#rs3",
+    "3098d99e-dc6f-45fa-8b44-af120f065f96#rs5",
+    "d5d648f5-7eb2-4d83-9f38-52860f38562c#rs3",
+    "461ec33b-3656-4cba-93c4-78c81d2f9aab#rs3",
+    "6046ae83-9e17-4683-a154-be3ce543847b#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-9c0185fdfb904f681381-8",
+   "periode_fra": "2014-09-26",
+   "periode_til": "2025-08-14",
+   "senest_bekraeftet": "2025-08-14",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Jordvarmeanlæg – kompetence og anvendelse af nye regler på verserende sager",
+   "gaeldende_praksis": "Efter den dagældende jordvarmebekendtgørelse fra 1980 skulle en kommune, der ikke fandt sig beføjet til at give tilladelse, videresende sagen til amtet [ffe8d8dc-dd44-460a-946d-beeee9101c7a#rs2]. Hvis det ikke skete, og amtet ikke traf afgørelse, var sagen ikke endeligt afgjort. Den myndighed, der nu har kompetencen, skal da realitetsbehandle sagen som en fornyet ansøgning efter de gældende regler [ffe8d8dc-dd44-460a-946d-beeee9101c7a#rs3]. En ny jordvarmebekendtgørelse anvendes på ansøgninger, der ikke var afgjort ved ikrafttrædelsen [b408999c-3f39-4321-a35a-cadc35287e8b#rs1]. Den anvendes også på verserende klagesager, når overgangsbestemmelsen foreskriver det. Nævnet kan da stadfæste afslaget med ændret hjemmel [2849fef6-35f9-4859-b591-a300d1927f33#rs1].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2007-2010 og angår bekendtgørelser, der siden er afløst.",
+   "aktualitet_begrundelse": "Afgørelserne er fra 2007-2010 og knytter sig til bekendtgørelserne fra 1980, 2006 og 2009, som senere er afløst (jf. bekendtgørelse nr. 240 af 2017 i b5605187-b64a-4181-8e8f-7e3c230a74af#rs2).",
    "ledende": [
     "ffe8d8dc-dd44-460a-946d-beeee9101c7a#rs3",
     "2849fef6-35f9-4859-b591-a300d1927f33#rs1"
@@ -415,69 +402,23 @@
     "b408999c-3f39-4321-a35a-cadc35287e8b#rs1"
    ],
    "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-10",
+   "id": "pl-9c0185fdfb904f681381-9",
    "periode_fra": "2007-09-27",
    "periode_til": "2010-04-29",
    "senest_bekraeftet": "2010-04-29",
    "lovskift_efter": []
   },
   {
-   "titel": "Officialprincippet ved afslag på havbrug begrundet i kvælstofudledning",
-   "gaeldende_praksis": "Nævnet har ikke fundet officialprincippet tilsidesat, når et afslag på miljøgodkendelse af havbrug er begrundet i projektets konkrete kvælstofudledning set i forhold til indsatsbehovene i de berørte vandområder [40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs3][78d0072a-7354-420e-8b37-fb3687e9039b#rs3][0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs3][94dd21c2-0835-4802-be54-058496142ef6#rs3][99d4dea3-9dd7-46cc-b191-be62b0740cbf#rs3]. Ansøgers modelrapporter (DHI) kunne ikke føre til et andet resultat, fordi de ikke anfægtede selve udledningen, og fordi det var ubestridt, at projektet ville medføre den [40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs3][0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs3]. Tilsvarende var officialprincippet ikke tilsidesat, da myndigheden havde taget udgangspunkt i den seneste udledningsopgørelse fra HELCOM [3098d99e-dc6f-45fa-8b44-af120f065f96#rs5]. Det afgørende er, om ansøgers materiale angår det forhold, der bærer afslaget. Alle udsagnene stammer fra parallelle havbrugssager fra 2025 med enslydende begrundelse.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs3",
-    "0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs3"
-   ],
-   "stoettende": [
-    "3098d99e-dc6f-45fa-8b44-af120f065f96#rs5",
-    "78d0072a-7354-420e-8b37-fb3687e9039b#rs3",
-    "94dd21c2-0835-4802-be54-058496142ef6#rs3",
-    "99d4dea3-9dd7-46cc-b191-be62b0740cbf#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-11",
-   "periode_fra": "2025-03-17",
-   "periode_til": "2025-08-14",
-   "senest_bekraeftet": "2025-08-14",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Planer og allokeringsmuligheder giver ikke retskrav på udledning",
-   "gaeldende_praksis": "Regionplaner og vandplaner, der fastsætter en øvre grænse for fosforbelastningen af en recipient, giver ikke dambrug en rettighed til en bestemt fosforudledning [461ec33b-3656-4cba-93c4-78c81d2f9aab#rs3][6046ae83-9e17-4683-a154-be3ce543847b#rs3]. En eventuel mulighed for myndigheden til at allokere en merreduktion af fosfor fra ét HELCOM-område til et andet giver heller ikke ansøger et retskrav på tilladelse [3098d99e-dc6f-45fa-8b44-af120f065f96#rs4][d5d648f5-7eb2-4d83-9f38-52860f38562c#rs3].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "3098d99e-dc6f-45fa-8b44-af120f065f96#rs4",
-    "461ec33b-3656-4cba-93c4-78c81d2f9aab#rs3"
-   ],
-   "stoettende": [
-    "6046ae83-9e17-4683-a154-be3ce543847b#rs3",
-    "d5d648f5-7eb2-4d83-9f38-52860f38562c#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-12",
-   "periode_fra": "2014-09-26",
-   "periode_til": "2025-03-21",
-   "senest_bekraeftet": "2025-03-21",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Godkendelse af bekæmpelsesmidler — krav til dokumentation",
-   "gaeldende_praksis": "Kun midler, der er tilstrækkeligt effektive til det ansøgte formål, kan godkendes. Nævnet tilsluttede sig, at mykologiske laboratorietest efter DS/EN 113 kombineret med DS/EN 73 og DS/EN 84 i den konkrete sag var et minimumskrav [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs2]. Standarder er ikke bindende, men undersøgelser efter en standard kan lægges til grund, hvis standarden er veletableret og egnet som dokumentation [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs1]. Godkendelse i andre lande eller danske godkendelser af midler med samme aktivstof, men anden sammensætning, træder ikke i stedet for dokumentation [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs3]. En risikovurdering, der bygger på forsøg, som ikke er forelagt myndigheden, kan ikke accepteres [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs3]. Nævnet har tiltrådt Miljøstyrelsens faglige vurdering af kravet om feltforsøg [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs2]. Myndigheden kunne afgøre sagen uden at afvente igangværende studier, som ikke kunne afhjælpe andre afgørende mangler [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs4]. Nævnet tog ikke stilling til materiale, som styrelsen ikke havde vurderet endeligt [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs5]. Praksis bygger på to afgørelser fra 2006.",
+   "titel": "Bekæmpelsesmidler – krav til dokumentation ved godkendelse",
+   "gaeldende_praksis": "Kun tilstrækkeligt effektive midler kan godkendes. Nævnet tilsluttede sig, at mykologiske laboratorietest efter DS/EN 113 kombineret med DS/EN 73 og DS/EN 84 var et minimumskrav for at dokumentere effektivitet over for trænedbrydende svampe [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs2]. Standarder er ikke bindende, men undersøgelser efter en standard kan lægges til grund, hvis standarden er veletableret og egnet til dokumentationen [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs1]. Godkendelse i andre lande eller godkendelse af danske midler med samme aktivstof, men en anden sammensætning, dokumenterer ikke effektiviteten under den danske ordning [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs3]. En risikovurdering, der bygger på forsøg, som ikke er forelagt myndigheden, kan ikke accepteres [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs3]. Nævnet tiltrådte styrelsens faglige vurdering af kravet om feltforsøg ud fra halveringstiden i jord [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs2]. Myndigheden kan afgøre sagen uden at afvente igangværende studier, der ikke kan afhjælpe andre afgørende mangler [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs4]. Nævnet tager ikke stilling til materiale, som underinstansen ikke har vurderet endeligt [3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs5].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger alene på to afgørelser fra 2006 under den daværende danske godkendelsesordning.",
+   "aktualitet_begrundelse": "Praksis bygger på to afgørelser fra 2006 efter den daværende danske godkendelsesordning og er ikke bekræftet senere.",
    "ledende": [
     "d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs2",
-    "d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs3",
-    "3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs3"
+    "3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs3",
+    "d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs3"
    ],
    "stoettende": [
     "3cf11db7-67ea-4020-a7fb-ff45b0b54574#rs2",
@@ -486,39 +427,37 @@
     "d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs1"
    ],
    "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-13",
+   "id": "pl-9c0185fdfb904f681381-10",
    "periode_fra": "2006-03-29",
    "periode_til": "2006-07-03",
    "senest_bekraeftet": "2006-07-03",
    "lovskift_efter": []
   },
   {
-   "titel": "Rettidig klage og afvisning ved fristoverskridelse",
-   "gaeldende_praksis": "Om en klage er rettidig, afhænger af, hvornår den er modtaget hos rette myndighed. En klage modtaget efter klagefristens udløb afvises [554a563f-f3ca-432a-ac4f-653e260f0101#rs1][4ddaf765-091c-4c59-8f8e-232097d17ae4#rs2]. Nævnet har dog behandlet en klage, der inden fristens udløb var sendt til ministeriet i stedet for kommunen som anvist i klagevejledningen [ffe8d8dc-dd44-460a-946d-beeee9101c7a#rs1]. Genoptagelse af en afvisning for fristoverskridelse forudsætter nye oplysninger om undskyldende omstændigheder. Indsigelser mod den påklagede afgørelses indhold er uden betydning herfor [27a8f707-0352-4ad9-859d-ed9249a847ff#rs1]. Ved afvisning for manglende betaling af klagegebyr bærer klager risikoen for ikke at læse digital post. En meddelelse anses for kommet frem, når den er tilgængelig i postløsningen [a2c2ce4f-d4a6-43e6-be13-97d7806d60fd#rs1].",
+   "titel": "Rettidighed af klage – modtagelsestidspunkt og indgivelsessted",
+   "gaeldende_praksis": "Rettidigheden afhænger af, hvornår klagen er modtaget hos den myndighed, klagen skal indgives til. En klage modtaget efter fristens udløb afvises [554a563f-f3ca-432a-ac4f-653e260f0101#rs1][4ddaf765-091c-4c59-8f8e-232097d17ae4#rs2]. Klagerens henvisning til at have anvendt den e-mailadresse, der fremgik af klagevejledningen, førte ikke til genoptagelse, når klagen var indgivet for sent til rette myndighed [4ddaf765-091c-4c59-8f8e-232097d17ae4#rs2]. Omvendt blev en klage behandlet, selv om klageren ikke havde fulgt klagevejledningens anvisning om indsendelse til kommunen. Det skyldtes, at klagen var modtaget i ministeriet inden fristens udløb [ffe8d8dc-dd44-460a-946d-beeee9101c7a#rs1]. Praksis er sparsom og konkret.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "554a563f-f3ca-432a-ac4f-653e260f0101#rs1",
-    "27a8f707-0352-4ad9-859d-ed9249a847ff#rs1"
+    "4ddaf765-091c-4c59-8f8e-232097d17ae4#rs2"
    ],
    "stoettende": [
-    "ffe8d8dc-dd44-460a-946d-beeee9101c7a#rs1",
-    "4ddaf765-091c-4c59-8f8e-232097d17ae4#rs2",
-    "a2c2ce4f-d4a6-43e6-be13-97d7806d60fd#rs1"
+    "ffe8d8dc-dd44-460a-946d-beeee9101c7a#rs1"
    ],
    "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-14",
+   "id": "pl-9c0185fdfb904f681381-11",
    "periode_fra": "2007-09-27",
-   "periode_til": "2023-06-30",
-   "senest_bekraeftet": "2023-06-30",
+   "periode_til": "2018-08-23",
+   "senest_bekraeftet": "2018-08-23",
    "lovskift_efter": []
   },
   {
-   "titel": "Støjpåbud — krav til målegrundlag",
-   "gaeldende_praksis": "Et forbud eller påbud på grund af støj skal som udgangspunkt bygge på målinger eller beregninger, der opfylder bekendtgørelsen om kvalitetskrav til miljømålinger. Overvejelser om delvist forbud skal tage udgangspunkt i en kortlægning af den aktuelle støjemission [695796e3-91b4-4d4c-9c56-56b381571b9a#rs3]. Det er dog ikke i alle tilfælde et krav, at der foreligger en akkrediteret \"Miljømåling – ekstern støj\". Der kan træffes afgørelse på grundlag af orienterende målinger, når det er åbenlyst, at støjgenerne skal mindskes [301238ef-01c9-4549-b8b8-be0b483f4ebe#rs3]. Afgørende er, om overskridelsen med høj sikkerhed er signifikant [301238ef-01c9-4549-b8b8-be0b483f4ebe#rs3], eller om afgørelsens grundlag er usikkert og uden kortlægning [695796e3-91b4-4d4c-9c56-56b381571b9a#rs3]. Praksis er sparsom.",
-   "udvikling": null,
+   "titel": "Støjpåbud – krav til måle- og beregningsgrundlag",
+   "gaeldende_praksis": "Som udgangspunkt skal et forbud eller påbud på grund af støj bygge på målinger eller beregninger, der opfylder kravene i bekendtgørelsen om kvalitetskrav til miljømålinger. Overvejelser om delvist forbud skal tage udgangspunkt i en kortlægning af den aktuelle støjemission [695796e3-91b4-4d4c-9c56-56b381571b9a#rs3]. Det er dog ikke i alle tilfælde et krav, at der foreligger en akkrediteret »Miljømåling – ekstern støj«. Afgørelse kan træffes på baggrund af orienterende målinger, når det er åbenlyst, at støjgenerne skal mindskes, fx ved en med høj sikkerhed signifikant overskridelse af grænseværdierne [301238ef-01c9-4549-b8b8-be0b483f4ebe#rs3]. Forskellen mellem afgørelserne kan forklares ud fra, hvor sikkert overskridelsen er fastslået. Praksis bygger på få afgørelser.",
+   "udvikling": "I 2013 lagde nævnet vægt på, at kvalitetskravene var opfyldt [695796e3-91b4-4d4c-9c56-56b381571b9a#rs3]. I 2026 nuancerede nævnet med henvisning til referencelaboratoriets orientering nr. 38, så orienterende målinger kan være tilstrækkelige ved åbenlyse overskridelser [301238ef-01c9-4549-b8b8-be0b483f4ebe#rs3].",
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
@@ -528,60 +467,19 @@
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-15",
+   "id": "pl-9c0185fdfb904f681381-12",
    "periode_fra": "2013-05-29",
    "periode_til": "2026-03-16",
    "senest_bekraeftet": "2026-03-16",
    "lovskift_efter": []
   },
   {
-   "titel": "Lighedsgrundsætningen ved afslag",
-   "gaeldende_praksis": "Sammenlignelige sager skal som udgangspunkt behandles lige. En myndighed kan dog ændre praksis, hvis ændringen er saglig, generel og følges konsekvent [4ecc7f9e-1260-4b2a-949c-910edb234663#rs1]. Der forelå ikke usaglig forskelsbehandling, når sagerne adskilte sig på væsentlige punkter, fx afstand til et V1-kortlagt areal, og kommunen havde skærpet praksis på grundlag af ny viden [4ecc7f9e-1260-4b2a-949c-910edb234663#rs1]. Henvisning til, at andre kommuner tillader lignende anlæg, kan ikke føre til et andet resultat, når afslaget bygger på den lokale kommuneplan [55d2b1c4-c008-4230-96a2-1dc56198e6d5#rs3].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "4ecc7f9e-1260-4b2a-949c-910edb234663#rs1"
-   ],
-   "stoettende": [
-    "55d2b1c4-c008-4230-96a2-1dc56198e6d5#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-16",
-   "periode_fra": "2021-05-31",
-   "periode_til": "2026-01-27",
-   "senest_bekraeftet": "2026-01-27",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "BAT-konklusioners retlige karakter i godkendelsessager",
-   "gaeldende_praksis": "BAT-konklusioner vedtages som gennemførelsesretsakter. En BAT-konklusion vedtaget under klagesagen er derfor ny viden og ikke nyt retsgrundlag, og den skal indgå i behandlingen af ansøgningen [c720a506-ed1e-43ab-9e54-c1278cba85c3#rs2]. Af hensyn til to-instansprincippet hjemvises sagen, fordi inddragelsen kræver fornyet dialog med virksomheden og en vurdering af emissionerne, herunder til Natura 2000-områder [c720a506-ed1e-43ab-9e54-c1278cba85c3#rs3]. Bestemmelser i en gældende bekendtgørelse kan ikke tilsidesættes med henvisning til en BAT-konklusion, når bekendtgørelsen ikke giver hjemmel til lempelser [d1b6a91b-309e-4b8b-9241-7e1a0b0d2343#rs2].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "c720a506-ed1e-43ab-9e54-c1278cba85c3#rs2",
-    "d1b6a91b-309e-4b8b-9241-7e1a0b0d2343#rs2"
-   ],
-   "stoettende": [
-    "c720a506-ed1e-43ab-9e54-c1278cba85c3#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-17",
-   "periode_fra": "2025-01-06",
-   "periode_til": "2026-04-13",
-   "senest_bekraeftet": "2026-04-13",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Dispensation fra strandbeskyttelseslinjen til større sommerhus",
-   "gaeldende_praksis": "Ansøgninger inden for strandbeskyttelseslinjen vurderes efter en meget restriktiv praksis og den gældende planlægning. Nævnet afslog at lade flere små ældre hytter erstatte af ét væsentligt større sommerhus [f154b5c7-38f1-4919-89eb-0ed48ae83af2#rs1]. Der blev lagt vægt på:\n- landskabsudpegningen;\n- at bebyggelsen ville skabe en visuel barriere og afskærme et rekreativt strandareal;\n- det kulturhistoriske sommerhusmiljø;\n- præcedensvirkningen [f154b5c7-38f1-4919-89eb-0ed48ae83af2#rs1].\nEn regionplanudpegning kunne tillægges vægt, selv om amtet oplyste, at den var en fejl, fordi andre havde lagt planen til grund [f154b5c7-38f1-4919-89eb-0ed48ae83af2#rs2]. Et tilbud om at fjerne eksisterende hytter skabte ikke en berettiget forventning om tilladelse [f154b5c7-38f1-4919-89eb-0ed48ae83af2#rs3]. Praksis bygger på én afgørelse.",
+   "titel": "Strandbeskyttelseslinjen – erstatning af små hytter med større sommerhus",
+   "gaeldende_praksis": "Ansøgninger inden for strandbeskyttelseslinjen vurderes efter en meget restriktiv praksis og efter den gældende planlægning [f154b5c7-38f1-4919-89eb-0ed48ae83af2#rs1]. Afslag på at erstatte flere små hytter fra 1930'erne med et væsentligt større sommerhus var begrundet i flere forhold: landskabsudpegningen, den visuelle barriere mellem kyst og bagland, det kulturhistoriske sommerhusmiljø og præcedensvirkningen [f154b5c7-38f1-4919-89eb-0ed48ae83af2#rs1]. En udpegning i en vedtaget regionplan kunne tillægges vægt, selv om amtet oplyste, at den var fejlagtig, fordi andre havde lagt planen til grund [f154b5c7-38f1-4919-89eb-0ed48ae83af2#rs2]. Et tilbud om at fjerne eksisterende hytter skabte ikke en berettiget forventning om tilladelse [f154b5c7-38f1-4919-89eb-0ed48ae83af2#rs3]. Linjen bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på en enkelt afgørelse fra 2000.",
+   "aktualitet_begrundelse": "Afgørelsen er fra 2000 og er ikke bekræftet af nyere afgørelser i materialet.",
    "ledende": [
     "f154b5c7-38f1-4919-89eb-0ed48ae83af2#rs1"
    ],
@@ -590,30 +488,10 @@
     "f154b5c7-38f1-4919-89eb-0ed48ae83af2#rs3"
    ],
    "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-18",
+   "id": "pl-9c0185fdfb904f681381-13",
    "periode_fra": "2000-03-21",
    "periode_til": "2000-03-21",
    "senest_bekraeftet": "2000-03-21",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Berettigede forventninger om tilladelse",
-   "gaeldende_praksis": "Nævnet har ikke fundet, at ansøgere havde en berettiget forventning om tilladelse. Det gjaldt et tilbud om at fjerne eksisterende mindre bygninger [f154b5c7-38f1-4919-89eb-0ed48ae83af2#rs3]. Det gjaldt også udtalelser refereret fra et møde i et kommunalt udvalg, når projektet stred mod den vedtagne spildevandsplan [766b7049-5c6f-4859-895d-86d042644828#rs2]. Praksis er sparsom og konkret.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "766b7049-5c6f-4859-895d-86d042644828#rs2"
-   ],
-   "stoettende": [
-    "f154b5c7-38f1-4919-89eb-0ed48ae83af2#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-9c0185fdfb904f681381-19",
-   "periode_fra": "2000-03-21",
-   "periode_til": "2018-10-10",
-   "senest_bekraeftet": "2018-10-10",
    "lovskift_efter": []
   }
  ]

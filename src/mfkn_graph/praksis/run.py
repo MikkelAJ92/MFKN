@@ -698,6 +698,7 @@ def _afslut_trin2(recs, mangler, out) -> dict[str, Any]:
 
 def _saml_trin2(client, batch_ids, by_id, model, version, out) -> dict[str, Any]:
     recs, set_ = [], set()
+    sendt = {i for b in batch_ids for i in ((llm.hent_batch_rec(b) or {}).get("custom_ids") or by_id)}
     for b in batch_ids:
         for cid, svar in llm.hent_resultater(client, b).items():
             g = by_id.get(cid)
@@ -707,4 +708,5 @@ def _saml_trin2(client, batch_ids, by_id, model, version, out) -> dict[str, Any]
             set_.add(cid)
             recs.append(_gem_trin2(g, svar, model, version, b))
         llm.gem_batch(b, behandlet=True)
-    return _afslut_trin2(recs, [i for i in by_id if i not in set_], out)
+    # kun grupper, der var med i batchen, kan mangle (ved --resume indeholder by_id alle grupper)
+    return _afslut_trin2(recs, [i for i in by_id if i in sendt and i not in set_], out)

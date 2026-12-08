@@ -6,7 +6,7 @@
   "key": "klagenaevn",
   "klynge": 2
  },
- "antal_udsagn": 108,
+ "antal_udsagn": 115,
  "input_ids": [
   "aa18e88d-c438-4b8a-8730-9de8a0d9f338#rs3",
   "547512ea-d7e4-48ef-ac18-46f344ceece3#rs5",
@@ -34,7 +34,14 @@
   "c9cff498-8075-401c-9913-9fa4b98854b2#rs2",
   "6e996ec7-8d69-4432-b493-25a48433c16b#rs3",
   "2778f914-56ae-4fcc-bbca-0a06eff30c14#rs2",
+  "9fee3beb-9100-43c6-bc03-cba06102ff31#rs3",
+  "507668d8-bcf6-4756-91e8-bb2024d11b6f#rs2",
+  "2b525878-78c4-40fe-bc05-0115c8eea7f5#rs3",
+  "c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs4",
+  "ff178d6c-a43b-4e10-8d97-00cd06c7fa00#rs2",
+  "147fda50-bbf9-4a6c-9c5a-9026a4c83f4a#rs3",
   "ba53958b-9c37-4fc7-9619-7696e14431cc#rs3",
+  "0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs2",
   "077c24f8-b9c0-4469-8da8-0c5bc53de8db#rs2",
   "469baa3f-a418-4405-8a33-5eb4155cc127#rs8",
   "6bae6eb4-2be0-4319-a6d2-bfcdba9ea2c3#rs2",
@@ -117,32 +124,31 @@
   "e0d44c6d-f56e-4a51-9ba1-ad4513132fd3#rs3",
   "d327868f-410d-4744-97f6-89f8eab52b4f#rs4"
  ],
- "input_hash": "9384a088b92c022d",
+ "input_hash": "639fda72a5221528",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_01839Zz1sK7yFxP3Y5GPqsRF",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 35806,
-  "output_tokens": 7571,
+  "input_tokens": 38421,
+  "output_tokens": 7776,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-08T06:57:01",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Begrænsning af prøvelsen til de påklagede forhold, når klagen kun angår bestemte vilkår eller klagepunkter\",\"gaeldende_praksis\":\"Nævnet lægger fast til grund, at det kan begrænse sin prøvelse til de forhold, klagen retter sig mod. Det sker typisk, når en virksomhed kun klager over enkelte vilkår i en miljøgodkendelse eller spildevandstilladelse, fx vilkår om kontrol, egenkontrol eller sandfang og olieudskiller. Nævnet prøver da ikke afgørelsens øvrige vilkår [U1][U2][U3][U4][U5][U14][U54][U103]. Prøvelsen kan alligevel føre til konsekvensændringer af andre vilkår end de påklagede [U6][U7][U8][U9]. Nævnet kan også selv udvælge de klagepunkter, der giver anledning til behandling. Om de øvrige anbringender kan det nøjes med at fastslå, at de ikke kan føre til ændring af afgørelsen [U22][U45][U68][U97]. Det gælder også, når nævnet kun behandler ét klagepunkt, fx partshøring, uden at prøve tilladelsens indhold [U21]. Udfaldet afhænger af, hvad klagen konkret angår, og af nævnets vurdering af, om de øvrige punkter kan ændre afgørelsen.\",\"udvikling\":\"Frem til 2016 byggede praksis på § 12a i lov om Natur- og Miljøklagenævnet [U1][U5]. Fra 2017 bygger den på § 11, stk. 1, i lov om Miljø- og Fødevareklagenævnet [U14][U103]. Det er et lovskift med nyt nævn og ny paragraf og ikke en ændring af praksis. Afgørelserne fra januar 2017 om konsekvensændringer er truffet efter den dagældende § 12 a [U6][U9]. Fra 2019 formulerer nævnet tydeligere, at det selv udvælger de klagepunkter, der kan føre til ændring [U22][U45][U97]. Det er en præcisering og ikke et brud.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U6\",\"U22\",\"U45\",\"U97\",\"U103\"],\"stoettende\":[\"U1\",\"U2\",\"U3\",\"U4\",\"U5\",\"U7\",\"U8\",\"U9\",\"U14\",\"U21\",\"U54\",\"U68\"],\"afvigende\":[]},{\"titel\":\"Begrænsning til de væsentligste forhold – undladelse af øvrige klagepunkter, når ét forhold fører til ophævelse\",\"gaeldende_praksis\":\"Efter § 11, stk. 2, kan nævnet begrænse prøvelsen til de væsentligste forhold [U23][U44][U52]. Når ét forhold i sig selv bærer en ophævelse eller hjemvisning, tager nævnet fast ikke stilling til de øvrige klagepunkter [U24][U34][U51][U70][U108]. Det forhold, der bærer ophævelsen, er fx: manglende eller uafklaret plangrundlag og lokalplanpligt [U10][U11][U20][U37][U49][U71]; mangler ved habitat- eller Natura 2000-vurderingen [U23][U30][U34]; mangelfuld vurdering af bilag IV-arter [U27][U61]; ophævelse af en underliggende screeningsafgørelse eller § 25-tilladelse [U32][U33][U46][U56][U58][U60]; godkendelsespligt eller manglende BAT-vilkår [U52][U70]; afslag på landzonetilladelse [U59]; manglende hjemmel [U72]; vandområdepåvirkning, næringsstoffer eller renseeffekt [U76][U83][U89][U93][U105]; risikovurdering [U44][U100][U101]. Nævnet kan samtidig give bemærkninger til brug for førsteinstansens fornyede behandling [U25][U27][U84][U85][U89]. Det gælder også processuelle klagepunkter: Hvis afgørelsen ophæves af andre grunde, tager nævnet ikke stilling til partshøring. Det kan dog fremhæve pligten til at partshøre efter forvaltningslovens § 19 ved den fornyede behandling [U64][U65]. Det afgørende er, at det behandlede forhold i sig selv er tilstrækkeligt til at bære resultatet.\",\"udvikling\":\"I 2017 byggede praksis på § 11 og senere udtrykkeligt på stk. 2 [U10][U19]. Herefter er den gentaget konsekvent hvert år frem til 2026 [U108]. Der er ingen praksisændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U23\",\"U25\",\"U44\",\"U85\",\"U108\"],\"stoettende\":[\"U10\",\"U11\",\"U19\",\"U20\",\"U24\",\"U27\",\"U28\",\"U30\",\"U31\",\"U33\",\"U34\",\"U37\",\"U46\",\"U47\",\"U49\",\"U51\",\"U52\",\"U56\",\"U58\",\"U59\",\"U60\",\"U61\",\"U62\",\"U64\",\"U65\",\"U66\",\"U70\",\"U71\",\"U72\",\"U75\",\"U76\",\"U79\",\"U83\",\"U84\",\"U87\",\"U89\",\"U91\",\"U92\",\"U93\",\"U95\",\"U99\",\"U100\",\"U101\",\"U102\",\"U105\",\"U106\",\"U107\",\"U32\"],\"afvigende\":[]},{\"titel\":\"Inddragelse af forhold, der ikke er påklaget (EU-ret, forvaltningsretlige grundsætninger, hjemmel, kompetence)\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at det efter forarbejderne til § 11 har mulighed for og efter omstændighederne pligt til at inddrage andre forhold end de påklagede. Det gælder især overholdelse af EU-ret [U13][U15][U29] og grundlæggende forvaltningsretlige grundsætninger [U40][U94][U104]. Det er særligt relevant, hvis den påklagede afgørelse lider af åbenbare og væsentlige mangler [U16]. Nævnet har af egen drift inddraget: manglende VVM-afgørelse [U16]; om aktiviteten var listevirksomhed og dermed afgørelsens hjemmelsgrundlag [U18]; bilag IV-arter [U29]; betydningen af en ophævet screeningsafgørelse [U32]; et ophævet plangrundlag [U40]; jordvarmebekendtgørelsens afstandskrav som betingelse for hjemmel [U78][U80][U81][U82]; den påklagede myndigheds kompetence [U90]; klagers retlige rådeevne [U94]; ekspropriationens lovlighed som indgreb i ejendomsretten [U104]. Når et sådant forhold fører til ophævelse, tager nævnet ikke stilling til de øvrige klagepunkter [U81][U94]. Om nævnet har pligt til at inddrage et forhold, afhænger af manglens karakter og betydning for afgørelsens lovlighed.\",\"udvikling\":\"Formuleringen om pligt til at inddrage EU-ret går igen fra 2017 [U13][U15]. Fra 2022 nævner nævnet også grundlæggende forvaltningsretlige grundsætninger [U40][U57][U73][U104]. Det er en udvidelse af eksemplerne i samme retning, ikke en ændring af praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U16\",\"U13\",\"U40\",\"U94\",\"U104\"],\"stoettende\":[\"U15\",\"U18\",\"U29\",\"U32\",\"U35\",\"U57\",\"U73\",\"U78\",\"U80\",\"U81\",\"U82\",\"U90\"],\"afvigende\":[]},{\"titel\":\"Prøvelse begrænset til, om den påklagede afgørelse fortsat er aktuel\",\"gaeldende_praksis\":\"Nævnet kan med hjemmel i § 11 begrænse prøvelsen til, om den påklagede afgørelse fortsat er aktuel, og ophæve den uden at behandle de øvrige klagepunkter [U39][U50][U67]. Nævnet tager spørgsmålet op af egen drift [U35][U48]. En afgørelse er anset for ikke længere aktuel i disse situationer: Bygherre har bekræftet over for myndigheden og nævnet, at screeningsafgørelsen ikke vil blive udnyttet, og at et andet projekt gennemføres i stedet [U39]. Projektet er revideret, eller tilladelsen vil ikke blive udnyttet [U42][U50]. Ansøgningen er trukket tilbage [U48]. Nævnet har ophævet de dispensationer eller tilladelser, projektet forudsatte [U35][U57][U77]. Det påklagede vilkår er allerede ophævet [U53]. Afgørende er, at aktualitetsspørgsmålet bærer resultatet [U63][U67]. Udfaldet er da ophævelse uden hjemvisning.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U39\",\"U50\",\"U67\"],\"stoettende\":[\"U35\",\"U42\",\"U48\",\"U53\",\"U57\",\"U63\",\"U77\"],\"afvigende\":[]},{\"titel\":\"Retlig prøvelse af VVM- og screeningsafgørelser – ikke hensigtsmæssighed og rimelighed\",\"gaeldende_praksis\":\"Ved klager over VVM-tilladelser, VVM-redegørelser og screeningsafgørelser prøver nævnet kun retlige spørgsmål [U12][U26][U36]. Det omfatter, om reglerne og mindstekravene til redegørelsen er overholdt [U12][U26], fortolkning af lovbestemmelser og overholdelse af forvaltningsretlige grundsætninger [U41]. VVM-reglerne stiller alene krav til beslutningsgrundlaget og procedurerne [U12][U26]. Nævnet tager ikke stilling til følgende: om afgørelsen er hensigtsmæssig eller rimelig over for omboendes interesser; bygherrens valg af løsning; alternative løsninger; om der er vindmøller nok i landskabet [U26][U36][U41][U43]. Myndighedens skønsmæssige vurderinger falder også uden for prøvelsen [U47]. En retlig mangel, fx ved screeningens omfang, kan derimod føre til ophævelse [U47].\",\"udvikling\":\"Afgørelserne efter den dagældende planlov (§§ 58 og 58 c) [U12][U26] og afgørelserne efter miljøvurderingslovens § 49, stk. 1 [U36][U41][U47] anlægger samme retlige prøvelse. Skiftet af hjemmel i 2017 er et lovskift, ikke en ændring af praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Seneste bekræftelse er fra 2023; lovændringen i 2024 om VE-projekter angår begrænsning til påklagede forhold og vægt til førsteinstansen og ændrer ikke den retlige prøvelse.\",\"ledende\":[\"U12\",\"U26\",\"U41\",\"U47\"],\"stoettende\":[\"U36\",\"U43\"],\"afvigende\":[]},{\"titel\":\"Pligtig begrænsning af prøvelsen og betydelig vægt til førsteinstansen ved vindmølle- og solcelleprojekter\",\"gaeldende_praksis\":\"Ved klager over afgørelser af betydning for etablering af vindmølle- eller solcelleprojekter skal nævnet begrænse prøvelsen til de påklagede forhold [U86][U88][U98]. Inden for disse forhold kan nævnet yderligere begrænse prøvelsen til de væsentligste forhold. Det kan derfor undlade at tage stilling til øvrige klagepunkter, når ét punkt, fx væsentlighedsvurderingen for Natura 2000-områder, fører til ophævelse [U86]. Førsteinstansens vurdering af behovet for vedvarende energianlæg indgår med betydelig vægt [U98]. Alle afgørelserne angår solcelleanlæg, og praksis er endnu sparsom.\",\"udvikling\":\"Praksis viser sig fra 2025 i afgørelser efter § 11, stk. 1, 2. og 3. pkt. [U86][U88][U98]. Ændringen følger af lovskiftet 1. juli 2024 (lov nr. 640/2024), hvor begrænsningen for VE-projekter blev obligatorisk. Det er ikke en selvstændig ændring af nævnets praksis.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U98\",\"U86\"],\"stoettende\":[\"U88\"],\"afvigende\":[]},{\"titel\":\"Prøvelsens genstand er afgrænset til den påklagede afgørelse\",\"gaeldende_praksis\":\"Nævnet kan kun tage stilling til den påklagede afgørelse. Ønsker ansøgeren en anden tilladelse end den meddelte, fx fuld skydetid, skal der indgives en ny ansøgning til førsteinstansen [U55]. Ved revurdering af en miljøgodkendelse behandler nævnet ikke klagepunkter om mulige fremtidige projekter, fx en faunapassage [U69]. Ved klage over en annullationsafgørelse indgår spørgsmålet om, hvorvidt og hvordan anlægget skal lovliggøres, ikke i prøvelsen, når kommunen ikke har truffet afgørelse herom [U96].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U55\",\"U96\"],\"stoettende\":[\"U69\"],\"afvigende\":[]},{\"titel\":\"Prøvelse af tilsynsmyndighedens afgørelse om ikke at meddele påbud\",\"gaeldende_praksis\":\"Har tilsynsmyndigheden besluttet ikke at gribe ind over for en virksomhed, kan nævnet kun prøve, om sagen var tilstrækkeligt oplyst. Det vil sige, om afgørelsen er truffet på et teknisk og juridisk korrekt grundlag [U38]. Praksis bygger på én afgørelse om støj.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U38\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Habilitet for sagkyndige nævnsmedlemmer indstillet af organisationer\",\"gaeldende_praksis\":\"Det medfører ikke inhabilitet, at et sagkyndigt medlem er indstillet af en af de organisationer, der efter loven indstiller medlemmer. Medlemmerne må ikke modtage instruks. Udtalelser fra organisationen, som medlemmet ikke selv har afgivet, fx en direktørs debatindlæg, er uden betydning for medlemmets habilitet [U17]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Afgørelsen er fra 2018 og ikke senere bekræftet, men intet senere lovskift ændrer reglerne om nævnets sammensætning.\",\"ledende\":[\"U17\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Formandsafgørelse trods anmodning om nævnsbehandling\",\"gaeldende_praksis\":\"Formanden kan afgøre en sag på nævnets vegne efter § 8, selv om klager har anmodet om samlet nævnsbehandling, når sagen ikke rejser spørgsmål af større eller principiel betydning. Nævnet lagde vægt på, at det tidligere havde afgjort flere tilsvarende sager om afslag på havbrug med samme begrundelse [U74]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U74\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:33",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Begrænsning af prøvelsen til de påklagede forhold (vilkår og udvalgte klagepunkter)\",\"gaeldende_praksis\":\"Nævnet kan begrænse sin prøvelse til de forhold, klagen retter sig mod. Det gælder særligt, når klageren kun har klaget over bestemte vilkår i en miljøgodkendelse, spildevandstilladelse eller lignende, og nævnet prøver da ikke afgørelsens øvrige vilkår [U1][U2][U3][U4][U5][U14][U61][U110]. Nævnet kan dog foretage konsekvensændringer af andre vilkår som følge af prøvelsen [U6][U7][U8][U9]. Rejser klagen flere punkter, kan nævnet nøjes med at behandle de klagepunkter, der efter dets vurdering kan føre til ændring af afgørelsen. For de øvrige punkter konstaterer nævnet, at de ikke kan føre til ændring [U22][U52][U75][U104]. Nævnet kan også nøjes med et enkelt klagepunkt, fx om partshøring, uden at prøve tilladelsens indhold [U21]. Afgørende er, hvad klagen angår, og nævnets vurdering af, hvilke punkter der kan få betydning for resultatet.\",\"udvikling\":\"Frem til januar 2017 byggede nævnet begrænsningen på § 12a i lov om Natur- og Miljøklagenævnet [U1][U5][U9]. Fra 2017 bygger den på § 11, stk. 1, i lov om Miljø- og Fødevareklagenævnet [U14][U22][U110]. Der er tale om et skift i hjemmel som følge af lovskiftet, ikke en ændring i nævnets praksis. Fra 2025 skal prøvelsen efter § 11, stk. 1, 2. pkt., begrænses til det påklagede ved vindmølle- og solcelleprojekter (se særskilt linje).\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U7\",\"U22\",\"U104\",\"U110\"],\"stoettende\":[\"U1\",\"U2\",\"U3\",\"U4\",\"U5\",\"U6\",\"U8\",\"U9\",\"U14\",\"U21\",\"U52\",\"U61\",\"U75\"],\"afvigende\":[]},{\"titel\":\"Begrænsning til de væsentligste forhold – øvrige klagepunkter behandles ikke, når ét forhold fører til ophævelse\",\"gaeldende_praksis\":\"Nævnet kan efter § 11, stk. 1 og 2, begrænse sin prøvelse til de påklagede og de væsentligste forhold. Når et enkelt forhold i sig selv bærer en ophævelse, eventuelt med hjemvisning, tager nævnet konsekvent ikke stilling til de øvrige klagepunkter [U23][U32][U92][U112][U115]. Det bærende forhold har fx været:\\n- manglende eller ophævet plangrundlag, lokalplanpligt eller landzoneforhold [U10][U11][U20][U28][U44][U47][U56][U66][U78];\\n- mangelfuld habitat- eller bilag IV-vurdering [U23][U32][U33][U37][U41][U68][U93];\\n- ophævelse af en underliggende screeningsafgørelse eller § 25-tilladelse [U39][U40][U53][U63][U65][U67];\\n- hjemmels- eller kompetencemangler [U27][U31][U79];\\n- konkrete faglige mangler som støj, lugt, BAT, risikovurdering og påvirkning af vandområder [U30][U35][U51][U58][U59][U69][U77][U83][U90][U98][U99][U100][U102][U106][U107][U108][U109][U113][U114].\\nNævnet kan samtidig give bemærkninger til brug for den fornyede behandling [U25][U33][U91][U92][U96]. Det gælder også klagepunkter om partshøring, hvor nævnet har påpeget pligten efter forvaltningslovens § 19 uden at afgøre, om høringen var korrekt [U71][U72]. Udfaldet afhænger alene af, om det behandlede forhold i sig selv er tilstrækkeligt til ophævelse.\",\"udvikling\":\"Adgangen til at begrænse prøvelsen til de væsentligste forhold anvendes fra 2017 med hjemmel i § 11, stk. 2, i lov om Miljø- og Fødevareklagenævnet [U10][U19]. Under den tidligere § 12a ses alene begrænsning til det påklagede. Forskellen følger af lovskiftet i 2017. Siden 2017 er praksis uændret og løbende bekræftet frem til 2026 [U115].\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U23\",\"U32\",\"U92\",\"U112\",\"U115\"],\"stoettende\":[\"U10\",\"U11\",\"U19\",\"U20\",\"U24\",\"U25\",\"U27\",\"U28\",\"U29\",\"U30\",\"U31\",\"U33\",\"U35\",\"U37\",\"U38\",\"U40\",\"U41\",\"U44\",\"U47\",\"U51\",\"U53\",\"U54\",\"U56\",\"U58\",\"U59\",\"U63\",\"U65\",\"U66\",\"U67\",\"U68\",\"U69\",\"U71\",\"U72\",\"U77\",\"U78\",\"U79\",\"U82\",\"U83\",\"U86\",\"U90\",\"U91\",\"U93\",\"U94\",\"U96\",\"U98\",\"U99\",\"U100\",\"U102\",\"U106\",\"U107\",\"U108\",\"U109\",\"U113\",\"U114\"],\"afvigende\":[]},{\"titel\":\"Inddragelse af ikke-påklagede forhold af egen drift (EU-ret, grundsætninger, hjemmel og afstandskrav)\",\"gaeldende_praksis\":\"Efter forarbejderne til § 11 har nævnet mulighed for og efter omstændighederne pligt til at inddrage andre forhold end de påklagede. Det gælder fx overholdelse af EU-ret eller grundlæggende forvaltningsretlige grundsætninger [U13][U15][U30][U36][U101][U111]. Muligheden er særlig relevant, når afgørelsen lider af åbenbare og væsentlige mangler [U16]. Nævnet har af egen drift taget stilling til:\\n- manglende VVM-afgørelse [U16];\\n- fejlagtigt hjemmelsgrundlag ved mulig listevirksomhed [U18];\\n- manglende basistilstandsrapport [U34];\\n- bilag IV-arter [U36];\\n- betydningen af en ophævet screeningsafgørelse [U39];\\n- jordvarmebekendtgørelsens afstandskrav [U85][U87][U88][U89];\\n- myndighedens kompetence [U97];\\n- klagers retlige rådeevne [U101];\\n- ekspropriationens lovlighed [U111].\\nNår et sådant forhold fører til ophævelse, behandler nævnet ikke klagepunkterne. Afgørende er, om forholdet har betydning for afgørelsens lovlighed eller hjemmel. Det, at en miljøgodkendelse mangler en habitatvurdering, førte ikke i sig selv til medhold [U15].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U16\",\"U34\",\"U36\",\"U89\",\"U101\"],\"stoettende\":[\"U13\",\"U15\",\"U18\",\"U30\",\"U39\",\"U47\",\"U80\",\"U85\",\"U87\",\"U88\",\"U97\",\"U111\"],\"afvigende\":[]},{\"titel\":\"Ophævelse af afgørelser, der ikke længere er aktuelle\",\"gaeldende_praksis\":\"Nævnet kan, også af egen drift, begrænse sin prøvelse til, om den påklagede afgørelse fortsat er aktuel, og ophæve den uden at behandle de øvrige klagepunkter [U42][U57][U74]. En screeningsafgørelse er anset for ikke længere aktuel i disse situationer:\\n- bygherre har over for myndigheden og nævnet bekræftet, at afgørelsen ikke udnyttes, og at et andet projekt gennemføres i stedet [U46];\\n- projektet er revideret [U49];\\n- ansøgningen er trukket tilbage [U55];\\n- bygherren vil ikke udnytte tilladelsen [U57].\\nDet samme gælder, når nævnet har ophævet en dispensation, tilladelse eller et vilkår, som afgørelsen forudsatte eller angik [U42][U60][U64][U84]. Afgørende er, at der foreligger sikre oplysninger om, at grundlaget for afgørelsen er bortfaldet.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U46\",\"U57\",\"U74\"],\"stoettende\":[\"U42\",\"U49\",\"U55\",\"U60\",\"U64\",\"U70\",\"U84\"],\"afvigende\":[]},{\"titel\":\"Retlig prøvelse af VVM- og screeningsafgørelser – ikke hensigtsmæssighed\",\"gaeldende_praksis\":\"Klager over VVM-redegørelser, VVM-tilladelser og screeningsafgørelser prøves kun for retlige spørgsmål. Nævnet prøver fx, om bestemmelserne og mindstekravene til redegørelsen er overholdt, hvordan lovbestemmelser skal fortolkes, og om forvaltningsretlige grundsætninger er overholdt [U12][U26][U48]. Nævnet tager ikke stilling til en afgørelses hensigtsmæssighed eller rimelighed over for omboendes interesser. Det omfatter bygherrens valg af løsning, alternative løsninger og om der er vindmøller nok i landskabet [U26][U43][U50]. Myndighedens skønsmæssige vurderinger ligger uden for prøvelsen [U54]. VVM-reglerne stiller alene krav til beslutningsgrundlaget og procedurerne [U12][U26].\",\"udvikling\":\"Afgørelserne fra 2017 og 2020 angik den dagældende planlovs VVM-regler [U12][U26]. Fra 2020 hviler prøvelsen på miljøvurderingslovens § 49, stk. 1 [U43][U54]. Afgrænsningen af prøvelsen er den samme før og efter.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U26\",\"U48\",\"U54\"],\"stoettende\":[\"U12\",\"U43\",\"U50\"],\"afvigende\":[]},{\"titel\":\"Prøvelsens genstand er den påklagede afgørelse\",\"gaeldende_praksis\":\"Nævnet kan kun tage stilling til den påklagede afgørelse. Ønsker en ansøger en anden tilladelse end den meddelte, fx fuld skydetid, skal der indgives en ny ansøgning til førsteinstansen [U62]. Klagepunkter om mulige fremtidige projekter behandles ikke i en revurderingssag [U76]. Ved klage over en annullationsafgørelse indgår spørgsmålet om, hvorvidt og hvordan et anlæg skal lovliggøres, ikke, når myndigheden ikke har truffet afgørelse herom [U103]. Praksis bygger på få afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U62\",\"U103\"],\"stoettende\":[\"U76\"],\"afvigende\":[]},{\"titel\":\"Begrænset prøvelse ved vindmølle- og solcelleprojekter\",\"gaeldende_praksis\":\"Ved klager over afgørelser af betydning for vindmølle- eller solcelleprojekter skal nævnet begrænse prøvelsen til de påklagede forhold [U93][U95][U105]. Nævnet kan herudover begrænse prøvelsen til de væsentligste forhold [U93]. Førsteinstansens vurdering af behovet for vedvarende energianlæg skal indgå med betydelig vægt [U105]. Afgørende er, at afgørelsen har betydning for et VE-projekt. Praksis er sparsom og angår hidtil kun solcelleanlæg.\",\"udvikling\":\"Begrænsningen følger af lovændringen pr. 1. juli 2024 (§ 11, stk. 1, 2. og 3. pkt.). Den ses anvendt fra december 2025 [U93]. Der er tale om en lovbestemt pligt, ikke en ændring i nævnets praksis.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U105\",\"U93\"],\"stoettende\":[\"U95\"],\"afvigende\":[]},{\"titel\":\"Habilitet for sagkyndige nævnsmedlemmer indstillet af organisationer\",\"gaeldende_praksis\":\"Det medfører ikke inhabilitet, at et sagkyndigt medlem er indstillet af en organisation, der efter loven indstiller medlemmer. Medlemmerne må ikke modtage instruks. Udtalelser fra organisationen, som medlemmet ikke selv har afgivet, fx et debatindlæg fra organisationens direktør, er uden betydning for medlemmets habilitet [U17].\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Bygger på én afgørelse fra 2018 uden senere bekræftelse.\",\"ledende\":[\"U17\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Formandsafgørelse trods anmodning om nævnsbehandling\",\"gaeldende_praksis\":\"Formanden kan afgøre en sag på nævnets vegne, selv om klager har anmodet om nævnsbehandling, når sagen ikke rejser spørgsmål af større eller principiel betydning. Nævnet lagde vægt på, at det tidligere havde afgjort flere tilsvarende sager om afslag på havbrug med samme begrundelse [U81].\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U81\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Prøvelse af tilsynsmyndighedens beslutning om ikke at meddele påbud\",\"gaeldende_praksis\":\"Har tilsynsmyndigheden besluttet ikke at gribe ind over for en virksomhed, kan nævnet alene prøve, om sagen var tilstrækkeligt oplyst. Det vil sige, om afgørelsen er truffet på et teknisk og juridisk korrekt grundlag [U45]. Praksis bygger på én afgørelse om støj.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U45\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Begrænsning af prøvelsen til de påklagede forhold, når klagen kun angår bestemte vilkår eller klagepunkter",
-   "gaeldende_praksis": "Nævnet lægger fast til grund, at det kan begrænse sin prøvelse til de forhold, klagen retter sig mod. Det sker typisk, når en virksomhed kun klager over enkelte vilkår i en miljøgodkendelse eller spildevandstilladelse, fx vilkår om kontrol, egenkontrol eller sandfang og olieudskiller. Nævnet prøver da ikke afgørelsens øvrige vilkår [aa18e88d-c438-4b8a-8730-9de8a0d9f338#rs3][547512ea-d7e4-48ef-ac18-46f344ceece3#rs5][37b4a108-12ee-43ae-9214-69b0d6b34a4f#rs3][7063e1b6-c515-43f7-aaab-ed663dbe31bf#rs3][abed1af0-025d-4dfd-8ae7-ca1fb4871bf7#rs4][251e23a8-5f6a-4c08-9a37-0c793bb26c47#rs4][7a54f876-597c-4016-9f80-8f0a7a641ce1#rs3][f98294f3-1640-41b9-8913-3558119f4cb4#rs1]. Prøvelsen kan alligevel føre til konsekvensændringer af andre vilkår end de påklagede [dbcef863-c6b5-4fdc-8715-341d313949f5#rs6][a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs1][bc043131-7c38-41ed-b47b-f53c96885090#rs1][c1575a4f-2471-43ff-881d-85c76fff7ccf#rs1]. Nævnet kan også selv udvælge de klagepunkter, der giver anledning til behandling. Om de øvrige anbringender kan det nøjes med at fastslå, at de ikke kan føre til ændring af afgørelsen [d7f0e63a-6c0f-4e4e-8d0c-f003784997e4#rs4][429a1756-03d3-45e8-baae-9ba8f4ffcb7b#rs1][ca6290a3-67ec-47bc-99b6-ed03f351f56c#rs1][f3f4c6fa-4bdc-4caf-9804-1be14e7b46ec#rs3]. Det gælder også, når nævnet kun behandler ét klagepunkt, fx partshøring, uden at prøve tilladelsens indhold [be7d45f0-73f0-4946-83e6-0b423e8234ac#rs1]. Udfaldet afhænger af, hvad klagen konkret angår, og af nævnets vurdering af, om de øvrige punkter kan ændre afgørelsen.",
-   "udvikling": "Frem til 2016 byggede praksis på § 12a i lov om Natur- og Miljøklagenævnet [aa18e88d-c438-4b8a-8730-9de8a0d9f338#rs3][abed1af0-025d-4dfd-8ae7-ca1fb4871bf7#rs4]. Fra 2017 bygger den på § 11, stk. 1, i lov om Miljø- og Fødevareklagenævnet [251e23a8-5f6a-4c08-9a37-0c793bb26c47#rs4][f98294f3-1640-41b9-8913-3558119f4cb4#rs1]. Det er et lovskift med nyt nævn og ny paragraf og ikke en ændring af praksis. Afgørelserne fra januar 2017 om konsekvensændringer er truffet efter den dagældende § 12 a [dbcef863-c6b5-4fdc-8715-341d313949f5#rs6][c1575a4f-2471-43ff-881d-85c76fff7ccf#rs1]. Fra 2019 formulerer nævnet tydeligere, at det selv udvælger de klagepunkter, der kan føre til ændring [d7f0e63a-6c0f-4e4e-8d0c-f003784997e4#rs4][429a1756-03d3-45e8-baae-9ba8f4ffcb7b#rs1][f3f4c6fa-4bdc-4caf-9804-1be14e7b46ec#rs3]. Det er en præcisering og ikke et brud.",
+   "titel": "Begrænsning af prøvelsen til de påklagede forhold (vilkår og udvalgte klagepunkter)",
+   "gaeldende_praksis": "Nævnet kan begrænse sin prøvelse til de forhold, klagen retter sig mod. Det gælder særligt, når klageren kun har klaget over bestemte vilkår i en miljøgodkendelse, spildevandstilladelse eller lignende, og nævnet prøver da ikke afgørelsens øvrige vilkår [aa18e88d-c438-4b8a-8730-9de8a0d9f338#rs3][547512ea-d7e4-48ef-ac18-46f344ceece3#rs5][37b4a108-12ee-43ae-9214-69b0d6b34a4f#rs3][7063e1b6-c515-43f7-aaab-ed663dbe31bf#rs3][abed1af0-025d-4dfd-8ae7-ca1fb4871bf7#rs4][251e23a8-5f6a-4c08-9a37-0c793bb26c47#rs4][7a54f876-597c-4016-9f80-8f0a7a641ce1#rs3][f98294f3-1640-41b9-8913-3558119f4cb4#rs1]. Nævnet kan dog foretage konsekvensændringer af andre vilkår som følge af prøvelsen [dbcef863-c6b5-4fdc-8715-341d313949f5#rs6][a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs1][bc043131-7c38-41ed-b47b-f53c96885090#rs1][c1575a4f-2471-43ff-881d-85c76fff7ccf#rs1]. Rejser klagen flere punkter, kan nævnet nøjes med at behandle de klagepunkter, der efter dets vurdering kan føre til ændring af afgørelsen. For de øvrige punkter konstaterer nævnet, at de ikke kan føre til ændring [d7f0e63a-6c0f-4e4e-8d0c-f003784997e4#rs4][429a1756-03d3-45e8-baae-9ba8f4ffcb7b#rs1][ca6290a3-67ec-47bc-99b6-ed03f351f56c#rs1][f3f4c6fa-4bdc-4caf-9804-1be14e7b46ec#rs3]. Nævnet kan også nøjes med et enkelt klagepunkt, fx om partshøring, uden at prøve tilladelsens indhold [be7d45f0-73f0-4946-83e6-0b423e8234ac#rs1]. Afgørende er, hvad klagen angår, og nævnets vurdering af, hvilke punkter der kan få betydning for resultatet.",
+   "udvikling": "Frem til januar 2017 byggede nævnet begrænsningen på § 12a i lov om Natur- og Miljøklagenævnet [aa18e88d-c438-4b8a-8730-9de8a0d9f338#rs3][abed1af0-025d-4dfd-8ae7-ca1fb4871bf7#rs4][c1575a4f-2471-43ff-881d-85c76fff7ccf#rs1]. Fra 2017 bygger den på § 11, stk. 1, i lov om Miljø- og Fødevareklagenævnet [251e23a8-5f6a-4c08-9a37-0c793bb26c47#rs4][d7f0e63a-6c0f-4e4e-8d0c-f003784997e4#rs4][f98294f3-1640-41b9-8913-3558119f4cb4#rs1]. Der er tale om et skift i hjemmel som følge af lovskiftet, ikke en ændring i nævnets praksis. Fra 2025 skal prøvelsen efter § 11, stk. 1, 2. pkt., begrænses til det påklagede ved vindmølle- og solcelleprojekter (se særskilt linje).",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "dbcef863-c6b5-4fdc-8715-341d313949f5#rs6",
+    "a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs1",
     "d7f0e63a-6c0f-4e4e-8d0c-f003784997e4#rs4",
-    "429a1756-03d3-45e8-baae-9ba8f4ffcb7b#rs1",
     "f3f4c6fa-4bdc-4caf-9804-1be14e7b46ec#rs3",
     "f98294f3-1640-41b9-8913-3558119f4cb4#rs1"
    ],
@@ -152,11 +158,12 @@
     "37b4a108-12ee-43ae-9214-69b0d6b34a4f#rs3",
     "7063e1b6-c515-43f7-aaab-ed663dbe31bf#rs3",
     "abed1af0-025d-4dfd-8ae7-ca1fb4871bf7#rs4",
-    "a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs1",
+    "dbcef863-c6b5-4fdc-8715-341d313949f5#rs6",
     "bc043131-7c38-41ed-b47b-f53c96885090#rs1",
     "c1575a4f-2471-43ff-881d-85c76fff7ccf#rs1",
     "251e23a8-5f6a-4c08-9a37-0c793bb26c47#rs4",
     "be7d45f0-73f0-4946-83e6-0b423e8234ac#rs1",
+    "429a1756-03d3-45e8-baae-9ba8f4ffcb7b#rs1",
     "7a54f876-597c-4016-9f80-8f0a7a641ce1#rs3",
     "ca6290a3-67ec-47bc-99b6-ed03f351f56c#rs1"
    ],
@@ -168,17 +175,17 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Begrænsning til de væsentligste forhold – undladelse af øvrige klagepunkter, når ét forhold fører til ophævelse",
-   "gaeldende_praksis": "Efter § 11, stk. 2, kan nævnet begrænse prøvelsen til de væsentligste forhold [55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs1][40323020-f989-4625-ae4e-1a2043ce44a4#rs3][4a1c4a16-1bf3-4cd6-b4a8-003f0148eccc#rs4]. Når ét forhold i sig selv bærer en ophævelse eller hjemvisning, tager nævnet fast ikke stilling til de øvrige klagepunkter [c9cff498-8075-401c-9913-9fa4b98854b2#rs2][987b2759-19b4-4600-8f08-294d543a603a#rs1][4c23cdab-716b-4fc0-8dd8-ef5bc33c2fe5#rs3][5780f561-c862-4033-82b4-d59d494b11a3#rs1][d327868f-410d-4744-97f6-89f8eab52b4f#rs4]. Det forhold, der bærer ophævelsen, er fx: manglende eller uafklaret plangrundlag og lokalplanpligt [b116e5dd-4aa6-4a5f-b0f3-2b461df6398f#rs2][57ce7e87-d433-4f42-9616-51b26327909e#rs2][385297a0-8fa7-46dc-ae48-bb8083f84492#rs3][56e45afd-0b6b-4ade-9bf3-4a47c4bd4097#rs2][7a55be3b-1980-4571-a01f-307f85e53071#rs2][b31975db-1342-4252-9f5f-5dba4c04d0fb#rs2]; mangler ved habitat- eller Natura 2000-vurderingen [55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs1][6bae6eb4-2be0-4319-a6d2-bfcdba9ea2c3#rs2][987b2759-19b4-4600-8f08-294d543a603a#rs1]; mangelfuld vurdering af bilag IV-arter [ba53958b-9c37-4fc7-9619-7696e14431cc#rs3][c7878ad1-2f4f-47f4-814e-961ec6037192#rs3]; ophævelse af en underliggende screeningsafgørelse eller § 25-tilladelse [439269c8-9a1e-499d-9e8b-2893c90e8953#rs2][54de65dc-8326-445a-9021-3f8fd23da8a3#rs2][44de32fe-a745-41c7-92bc-f733c0cab7dd#rs2][09237bb2-5c3b-41a1-997b-d134d3d2adf9#rs2][c6b4ef84-b6d5-4ddc-b20c-fbc76ecbe63d#rs3][da2f033e-0ce5-4a1d-b4b6-b43f542066b8#rs2]; godkendelsespligt eller manglende BAT-vilkår [4a1c4a16-1bf3-4cd6-b4a8-003f0148eccc#rs4][5780f561-c862-4033-82b4-d59d494b11a3#rs1]; afslag på landzonetilladelse [92f94cc6-ae28-47ce-8690-e907710be82b#rs2]; manglende hjemmel [274f2eda-ac44-431a-aeea-ffcc21abc7c6#rs2]; vandområdepåvirkning, næringsstoffer eller renseeffekt [783a1d0c-f8b7-44ae-8dee-f0dc07a220f6#rs3][fa2a6381-fcbc-4c38-9e2a-e48c942c3ee3#rs4][e7930443-c12e-42a1-981a-26ed1f7062f8#rs3][c0578886-5f05-4bd2-85b4-f86c009ec67c#rs2][d689381f-c160-41df-8108-d7597fdb1a7e#rs2]; risikovurdering [40323020-f989-4625-ae4e-1a2043ce44a4#rs3][bec9f7d7-ea26-4a3e-8678-1f9830c1f715#rs1][3d4486fe-0a4c-4e77-b0fe-7ecd171de2be#rs4]. Nævnet kan samtidig give bemærkninger til brug for førsteinstansens fornyede behandling [6e996ec7-8d69-4432-b493-25a48433c16b#rs3][ba53958b-9c37-4fc7-9619-7696e14431cc#rs3][e89f9895-4e12-414e-99d6-0a6a3915405e#rs3][4056b469-9c43-4958-83a9-44e26aff43a0#rs2][e7930443-c12e-42a1-981a-26ed1f7062f8#rs3]. Det gælder også processuelle klagepunkter: Hvis afgørelsen ophæves af andre grunde, tager nævnet ikke stilling til partshøring. Det kan dog fremhæve pligten til at partshøre efter forvaltningslovens § 19 ved den fornyede behandling [633ac513-ab44-4c25-aa81-b9bdc99afecd#rs2][6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs2]. Det afgørende er, at det behandlede forhold i sig selv er tilstrækkeligt til at bære resultatet.",
-   "udvikling": "I 2017 byggede praksis på § 11 og senere udtrykkeligt på stk. 2 [b116e5dd-4aa6-4a5f-b0f3-2b461df6398f#rs2][47885188-438f-4828-89bc-d048a7ae0998#rs8]. Herefter er den gentaget konsekvent hvert år frem til 2026 [d327868f-410d-4744-97f6-89f8eab52b4f#rs4]. Der er ingen praksisændring.",
+   "titel": "Begrænsning til de væsentligste forhold – øvrige klagepunkter behandles ikke, når ét forhold fører til ophævelse",
+   "gaeldende_praksis": "Nævnet kan efter § 11, stk. 1 og 2, begrænse sin prøvelse til de påklagede og de væsentligste forhold. Når et enkelt forhold i sig selv bærer en ophævelse, eventuelt med hjemvisning, tager nævnet konsekvent ikke stilling til de øvrige klagepunkter [55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs1][147fda50-bbf9-4a6c-9c5a-9026a4c83f4a#rs3][4056b469-9c43-4958-83a9-44e26aff43a0#rs2][d689381f-c160-41df-8108-d7597fdb1a7e#rs2][d327868f-410d-4744-97f6-89f8eab52b4f#rs4]. Det bærende forhold har fx været:\n- manglende eller ophævet plangrundlag, lokalplanpligt eller landzoneforhold [b116e5dd-4aa6-4a5f-b0f3-2b461df6398f#rs2][57ce7e87-d433-4f42-9616-51b26327909e#rs2][385297a0-8fa7-46dc-ae48-bb8083f84492#rs3][507668d8-bcf6-4756-91e8-bb2024d11b6f#rs2][56e45afd-0b6b-4ade-9bf3-4a47c4bd4097#rs2][1ae8a3cc-ad42-4ec3-9f66-5d0270f4cad1#rs2][7a55be3b-1980-4571-a01f-307f85e53071#rs2][92f94cc6-ae28-47ce-8690-e907710be82b#rs2][b31975db-1342-4252-9f5f-5dba4c04d0fb#rs2];\n- mangelfuld habitat- eller bilag IV-vurdering [55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs1][147fda50-bbf9-4a6c-9c5a-9026a4c83f4a#rs3][ba53958b-9c37-4fc7-9619-7696e14431cc#rs3][6bae6eb4-2be0-4319-a6d2-bfcdba9ea2c3#rs2][987b2759-19b4-4600-8f08-294d543a603a#rs1][c7878ad1-2f4f-47f4-814e-961ec6037192#rs3][53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs2];\n- ophævelse af en underliggende screeningsafgørelse eller § 25-tilladelse [439269c8-9a1e-499d-9e8b-2893c90e8953#rs2][54de65dc-8326-445a-9021-3f8fd23da8a3#rs2][44de32fe-a745-41c7-92bc-f733c0cab7dd#rs2][09237bb2-5c3b-41a1-997b-d134d3d2adf9#rs2][c6b4ef84-b6d5-4ddc-b20c-fbc76ecbe63d#rs3][da2f033e-0ce5-4a1d-b4b6-b43f542066b8#rs2];\n- hjemmels- eller kompetencemangler [9fee3beb-9100-43c6-bc03-cba06102ff31#rs3][ff178d6c-a43b-4e10-8d97-00cd06c7fa00#rs2][274f2eda-ac44-431a-aeea-ffcc21abc7c6#rs2];\n- konkrete faglige mangler som støj, lugt, BAT, risikovurdering og påvirkning af vandområder [c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs4][077c24f8-b9c0-4469-8da8-0c5bc53de8db#rs2][40323020-f989-4625-ae4e-1a2043ce44a4#rs3][4c23cdab-716b-4fc0-8dd8-ef5bc33c2fe5#rs3][4a1c4a16-1bf3-4cd6-b4a8-003f0148eccc#rs4][a896d9b2-c113-4f4d-802a-2479a4500252#rs2][5780f561-c862-4033-82b4-d59d494b11a3#rs1][783a1d0c-f8b7-44ae-8dee-f0dc07a220f6#rs3][fa2a6381-fcbc-4c38-9e2a-e48c942c3ee3#rs4][666cce8c-b008-4de6-b43f-8f65439c1ade#rs4][7e4673ea-e98a-4321-aa4a-b97d2b48b37e#rs1][c0578886-5f05-4bd2-85b4-f86c009ec67c#rs2][546fdbc0-2910-4235-a5dc-c0674040c4aa#rs4][89458310-c076-487b-8f52-34032eec7682#rs3][bec9f7d7-ea26-4a3e-8678-1f9830c1f715#rs1][3d4486fe-0a4c-4e77-b0fe-7ecd171de2be#rs4][08387b1c-411e-46ad-b0c9-bf3c6f448ce7#rs3][82c9fe81-9bce-4cb5-a6d7-f6762b150c65#rs3][e0d44c6d-f56e-4a51-9ba1-ad4513132fd3#rs3].\nNævnet kan samtidig give bemærkninger til brug for den fornyede behandling [6e996ec7-8d69-4432-b493-25a48433c16b#rs3][ba53958b-9c37-4fc7-9619-7696e14431cc#rs3][e89f9895-4e12-414e-99d6-0a6a3915405e#rs3][4056b469-9c43-4958-83a9-44e26aff43a0#rs2][e7930443-c12e-42a1-981a-26ed1f7062f8#rs3]. Det gælder også klagepunkter om partshøring, hvor nævnet har påpeget pligten efter forvaltningslovens § 19 uden at afgøre, om høringen var korrekt [633ac513-ab44-4c25-aa81-b9bdc99afecd#rs2][6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs2]. Udfaldet afhænger alene af, om det behandlede forhold i sig selv er tilstrækkeligt til ophævelse.",
+   "udvikling": "Adgangen til at begrænse prøvelsen til de væsentligste forhold anvendes fra 2017 med hjemmel i § 11, stk. 2, i lov om Miljø- og Fødevareklagenævnet [b116e5dd-4aa6-4a5f-b0f3-2b461df6398f#rs2][47885188-438f-4828-89bc-d048a7ae0998#rs8]. Under den tidligere § 12a ses alene begrænsning til det påklagede. Forskellen følger af lovskiftet i 2017. Siden 2017 er praksis uændret og løbende bekræftet frem til 2026 [d327868f-410d-4744-97f6-89f8eab52b4f#rs4].",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "55d45ec1-f6c1-46c7-be35-d4b45e152b0c#rs1",
-    "6e996ec7-8d69-4432-b493-25a48433c16b#rs3",
-    "40323020-f989-4625-ae4e-1a2043ce44a4#rs3",
+    "147fda50-bbf9-4a6c-9c5a-9026a4c83f4a#rs3",
     "4056b469-9c43-4958-83a9-44e26aff43a0#rs2",
+    "d689381f-c160-41df-8108-d7597fdb1a7e#rs2",
     "d327868f-410d-4744-97f6-89f8eab52b4f#rs4"
    ],
    "stoettende": [
@@ -187,6 +194,12 @@
     "47885188-438f-4828-89bc-d048a7ae0998#rs8",
     "385297a0-8fa7-46dc-ae48-bb8083f84492#rs3",
     "c9cff498-8075-401c-9913-9fa4b98854b2#rs2",
+    "6e996ec7-8d69-4432-b493-25a48433c16b#rs3",
+    "9fee3beb-9100-43c6-bc03-cba06102ff31#rs3",
+    "507668d8-bcf6-4756-91e8-bb2024d11b6f#rs2",
+    "2b525878-78c4-40fe-bc05-0115c8eea7f5#rs3",
+    "c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs4",
+    "ff178d6c-a43b-4e10-8d97-00cd06c7fa00#rs2",
     "ba53958b-9c37-4fc7-9619-7696e14431cc#rs3",
     "077c24f8-b9c0-4469-8da8-0c5bc53de8db#rs2",
     "6bae6eb4-2be0-4319-a6d2-bfcdba9ea2c3#rs2",
@@ -194,6 +207,8 @@
     "54de65dc-8326-445a-9021-3f8fd23da8a3#rs2",
     "987b2759-19b4-4600-8f08-294d543a603a#rs1",
     "56e45afd-0b6b-4ade-9bf3-4a47c4bd4097#rs2",
+    "1ae8a3cc-ad42-4ec3-9f66-5d0270f4cad1#rs2",
+    "40323020-f989-4625-ae4e-1a2043ce44a4#rs3",
     "44de32fe-a745-41c7-92bc-f733c0cab7dd#rs2",
     "9f7451d1-0c83-4b53-b469-692e53df27ce#rs4",
     "7a55be3b-1980-4571-a01f-307f85e53071#rs2",
@@ -207,7 +222,6 @@
     "a896d9b2-c113-4f4d-802a-2479a4500252#rs2",
     "633ac513-ab44-4c25-aa81-b9bdc99afecd#rs2",
     "6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs2",
-    "e0f30573-469a-4f81-af12-52ab6bbf7501#rs3",
     "5780f561-c862-4033-82b4-d59d494b11a3#rs1",
     "b31975db-1342-4252-9f5f-5dba4c04d0fb#rs2",
     "274f2eda-ac44-431a-aeea-ffcc21abc7c6#rs2",
@@ -216,6 +230,7 @@
     "543afe92-3d31-41eb-9c17-362f3b609913#rs3",
     "fa2a6381-fcbc-4c38-9e2a-e48c942c3ee3#rs4",
     "e89f9895-4e12-414e-99d6-0a6a3915405e#rs3",
+    "53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs2",
     "c34649e5-6249-4d05-94cc-3130a5ada56a#rs3",
     "e7930443-c12e-42a1-981a-26ed1f7062f8#rs3",
     "666cce8c-b008-4de6-b43f-8f65439c1ade#rs4",
@@ -226,10 +241,8 @@
     "bec9f7d7-ea26-4a3e-8678-1f9830c1f715#rs1",
     "3d4486fe-0a4c-4e77-b0fe-7ecd171de2be#rs4",
     "08387b1c-411e-46ad-b0c9-bf3c6f448ce7#rs3",
-    "d689381f-c160-41df-8108-d7597fdb1a7e#rs2",
     "82c9fe81-9bce-4cb5-a6d7-f6762b150c65#rs3",
-    "e0d44c6d-f56e-4a51-9ba1-ad4513132fd3#rs3",
-    "439269c8-9a1e-499d-9e8b-2893c90e8953#rs2"
+    "e0d44c6d-f56e-4a51-9ba1-ad4513132fd3#rs3"
    ],
    "afvigende": [],
    "id": "pl-287ce7d95a2dcbcd735b-2",
@@ -239,32 +252,32 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Inddragelse af forhold, der ikke er påklaget (EU-ret, forvaltningsretlige grundsætninger, hjemmel, kompetence)",
-   "gaeldende_praksis": "Nævnet lægger til grund, at det efter forarbejderne til § 11 har mulighed for og efter omstændighederne pligt til at inddrage andre forhold end de påklagede. Det gælder især overholdelse af EU-ret [57fe8d0b-42a8-4ab1-8945-3086b5192e7f#rs2][50a28940-b727-4946-b625-ffaca4dbfb30#rs1][469baa3f-a418-4405-8a33-5eb4155cc127#rs8] og grundlæggende forvaltningsretlige grundsætninger [1ae8a3cc-ad42-4ec3-9f66-5d0270f4cad1#rs2][1a2a3d4f-d483-4ff8-b0b5-2941afcb26b9#rs4][49a77639-b8b3-4c88-9b9c-70e2d7220cdb#rs3]. Det er særligt relevant, hvis den påklagede afgørelse lider af åbenbare og væsentlige mangler [895db098-9fcc-4ba3-929d-692728a99b22#rs1]. Nævnet har af egen drift inddraget: manglende VVM-afgørelse [895db098-9fcc-4ba3-929d-692728a99b22#rs1]; om aktiviteten var listevirksomhed og dermed afgørelsens hjemmelsgrundlag [7618b84a-5584-4ff4-9842-0dfb82ed65c1#rs2]; bilag IV-arter [469baa3f-a418-4405-8a33-5eb4155cc127#rs8]; betydningen af en ophævet screeningsafgørelse [439269c8-9a1e-499d-9e8b-2893c90e8953#rs2]; et ophævet plangrundlag [1ae8a3cc-ad42-4ec3-9f66-5d0270f4cad1#rs2]; jordvarmebekendtgørelsens afstandskrav som betingelse for hjemmel [357e1945-fb0c-427b-a3ea-6a45ab168add#rs2][f5569715-5dcd-44db-b06d-24a0b65caba4#rs1][11736fb6-df26-429c-940d-4f13fd040599#rs3][afb9581d-5932-4558-8192-02eb10c9635d#rs3]; den påklagede myndigheds kompetence [80ae59f6-b6c4-40be-9f82-dd1c15d1fa39#rs2]; klagers retlige rådeevne [1a2a3d4f-d483-4ff8-b0b5-2941afcb26b9#rs4]; ekspropriationens lovlighed som indgreb i ejendomsretten [49a77639-b8b3-4c88-9b9c-70e2d7220cdb#rs3]. Når et sådant forhold fører til ophævelse, tager nævnet ikke stilling til de øvrige klagepunkter [11736fb6-df26-429c-940d-4f13fd040599#rs3][1a2a3d4f-d483-4ff8-b0b5-2941afcb26b9#rs4]. Om nævnet har pligt til at inddrage et forhold, afhænger af manglens karakter og betydning for afgørelsens lovlighed.",
-   "udvikling": "Formuleringen om pligt til at inddrage EU-ret går igen fra 2017 [57fe8d0b-42a8-4ab1-8945-3086b5192e7f#rs2][50a28940-b727-4946-b625-ffaca4dbfb30#rs1]. Fra 2022 nævner nævnet også grundlæggende forvaltningsretlige grundsætninger [1ae8a3cc-ad42-4ec3-9f66-5d0270f4cad1#rs2][40cb5103-7673-41a0-8fb6-7584ad429545#rs2][fccc0bee-c822-4207-9aef-450dc09bcaf2#rs2][49a77639-b8b3-4c88-9b9c-70e2d7220cdb#rs3]. Det er en udvidelse af eksemplerne i samme retning, ikke en ændring af praksis.",
+   "titel": "Inddragelse af ikke-påklagede forhold af egen drift (EU-ret, grundsætninger, hjemmel og afstandskrav)",
+   "gaeldende_praksis": "Efter forarbejderne til § 11 har nævnet mulighed for og efter omstændighederne pligt til at inddrage andre forhold end de påklagede. Det gælder fx overholdelse af EU-ret eller grundlæggende forvaltningsretlige grundsætninger [57fe8d0b-42a8-4ab1-8945-3086b5192e7f#rs2][50a28940-b727-4946-b625-ffaca4dbfb30#rs1][c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs4][469baa3f-a418-4405-8a33-5eb4155cc127#rs8][1a2a3d4f-d483-4ff8-b0b5-2941afcb26b9#rs4][49a77639-b8b3-4c88-9b9c-70e2d7220cdb#rs3]. Muligheden er særlig relevant, når afgørelsen lider af åbenbare og væsentlige mangler [895db098-9fcc-4ba3-929d-692728a99b22#rs1]. Nævnet har af egen drift taget stilling til:\n- manglende VVM-afgørelse [895db098-9fcc-4ba3-929d-692728a99b22#rs1];\n- fejlagtigt hjemmelsgrundlag ved mulig listevirksomhed [7618b84a-5584-4ff4-9842-0dfb82ed65c1#rs2];\n- manglende basistilstandsrapport [0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs2];\n- bilag IV-arter [469baa3f-a418-4405-8a33-5eb4155cc127#rs8];\n- betydningen af en ophævet screeningsafgørelse [439269c8-9a1e-499d-9e8b-2893c90e8953#rs2];\n- jordvarmebekendtgørelsens afstandskrav [357e1945-fb0c-427b-a3ea-6a45ab168add#rs2][f5569715-5dcd-44db-b06d-24a0b65caba4#rs1][11736fb6-df26-429c-940d-4f13fd040599#rs3][afb9581d-5932-4558-8192-02eb10c9635d#rs3];\n- myndighedens kompetence [80ae59f6-b6c4-40be-9f82-dd1c15d1fa39#rs2];\n- klagers retlige rådeevne [1a2a3d4f-d483-4ff8-b0b5-2941afcb26b9#rs4];\n- ekspropriationens lovlighed [49a77639-b8b3-4c88-9b9c-70e2d7220cdb#rs3].\nNår et sådant forhold fører til ophævelse, behandler nævnet ikke klagepunkterne. Afgørende er, om forholdet har betydning for afgørelsens lovlighed eller hjemmel. Det, at en miljøgodkendelse mangler en habitatvurdering, førte ikke i sig selv til medhold [50a28940-b727-4946-b625-ffaca4dbfb30#rs1].",
+   "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "895db098-9fcc-4ba3-929d-692728a99b22#rs1",
-    "57fe8d0b-42a8-4ab1-8945-3086b5192e7f#rs2",
-    "1ae8a3cc-ad42-4ec3-9f66-5d0270f4cad1#rs2",
-    "1a2a3d4f-d483-4ff8-b0b5-2941afcb26b9#rs4",
-    "49a77639-b8b3-4c88-9b9c-70e2d7220cdb#rs3"
+    "0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs2",
+    "469baa3f-a418-4405-8a33-5eb4155cc127#rs8",
+    "afb9581d-5932-4558-8192-02eb10c9635d#rs3",
+    "1a2a3d4f-d483-4ff8-b0b5-2941afcb26b9#rs4"
    ],
    "stoettende": [
+    "57fe8d0b-42a8-4ab1-8945-3086b5192e7f#rs2",
     "50a28940-b727-4946-b625-ffaca4dbfb30#rs1",
     "7618b84a-5584-4ff4-9842-0dfb82ed65c1#rs2",
-    "469baa3f-a418-4405-8a33-5eb4155cc127#rs8",
+    "c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs4",
     "439269c8-9a1e-499d-9e8b-2893c90e8953#rs2",
-    "553c96bd-1a97-4b65-bddc-0382360a0425#rs2",
-    "40cb5103-7673-41a0-8fb6-7584ad429545#rs2",
+    "1ae8a3cc-ad42-4ec3-9f66-5d0270f4cad1#rs2",
     "fccc0bee-c822-4207-9aef-450dc09bcaf2#rs2",
     "357e1945-fb0c-427b-a3ea-6a45ab168add#rs2",
     "f5569715-5dcd-44db-b06d-24a0b65caba4#rs1",
     "11736fb6-df26-429c-940d-4f13fd040599#rs3",
-    "afb9581d-5932-4558-8192-02eb10c9635d#rs3",
-    "80ae59f6-b6c4-40be-9f82-dd1c15d1fa39#rs2"
+    "80ae59f6-b6c4-40be-9f82-dd1c15d1fa39#rs2",
+    "49a77639-b8b3-4c88-9b9c-70e2d7220cdb#rs3"
    ],
    "afvigende": [],
    "id": "pl-287ce7d95a2dcbcd735b-3",
@@ -274,8 +287,8 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Prøvelse begrænset til, om den påklagede afgørelse fortsat er aktuel",
-   "gaeldende_praksis": "Nævnet kan med hjemmel i § 11 begrænse prøvelsen til, om den påklagede afgørelse fortsat er aktuel, og ophæve den uden at behandle de øvrige klagepunkter [b466dc23-81df-43ec-85d1-0dd697c38d6f#rs1][dbb0bea3-430f-4b46-89f3-9bfecd1cb981#rs2][0c564815-1997-45cb-98db-a7c7cff9632e#rs2]. Nævnet tager spørgsmålet op af egen drift [553c96bd-1a97-4b65-bddc-0382360a0425#rs2][2bcc8e95-3a70-4197-a6dd-6489328e0b55#rs2]. En afgørelse er anset for ikke længere aktuel i disse situationer: Bygherre har bekræftet over for myndigheden og nævnet, at screeningsafgørelsen ikke vil blive udnyttet, og at et andet projekt gennemføres i stedet [b466dc23-81df-43ec-85d1-0dd697c38d6f#rs1]. Projektet er revideret, eller tilladelsen vil ikke blive udnyttet [7d70513f-c50f-4c6d-a768-776be8e7405e#rs2][dbb0bea3-430f-4b46-89f3-9bfecd1cb981#rs2]. Ansøgningen er trukket tilbage [2bcc8e95-3a70-4197-a6dd-6489328e0b55#rs2]. Nævnet har ophævet de dispensationer eller tilladelser, projektet forudsatte [553c96bd-1a97-4b65-bddc-0382360a0425#rs2][40cb5103-7673-41a0-8fb6-7584ad429545#rs2][adc6eb83-4e6c-4170-8583-0e8bbbe723df#rs2]. Det påklagede vilkår er allerede ophævet [50522692-9cd0-49bd-8b78-4c5a6d5b68b7#rs2]. Afgørende er, at aktualitetsspørgsmålet bærer resultatet [cab7e016-e02e-4f63-8a9d-7fe6c25d6d72#rs2][0c564815-1997-45cb-98db-a7c7cff9632e#rs2]. Udfaldet er da ophævelse uden hjemvisning.",
+   "titel": "Ophævelse af afgørelser, der ikke længere er aktuelle",
+   "gaeldende_praksis": "Nævnet kan, også af egen drift, begrænse sin prøvelse til, om den påklagede afgørelse fortsat er aktuel, og ophæve den uden at behandle de øvrige klagepunkter [553c96bd-1a97-4b65-bddc-0382360a0425#rs2][dbb0bea3-430f-4b46-89f3-9bfecd1cb981#rs2][0c564815-1997-45cb-98db-a7c7cff9632e#rs2]. En screeningsafgørelse er anset for ikke længere aktuel i disse situationer:\n- bygherre har over for myndigheden og nævnet bekræftet, at afgørelsen ikke udnyttes, og at et andet projekt gennemføres i stedet [b466dc23-81df-43ec-85d1-0dd697c38d6f#rs1];\n- projektet er revideret [7d70513f-c50f-4c6d-a768-776be8e7405e#rs2];\n- ansøgningen er trukket tilbage [2bcc8e95-3a70-4197-a6dd-6489328e0b55#rs2];\n- bygherren vil ikke udnytte tilladelsen [dbb0bea3-430f-4b46-89f3-9bfecd1cb981#rs2].\nDet samme gælder, når nævnet har ophævet en dispensation, tilladelse eller et vilkår, som afgørelsen forudsatte eller angik [553c96bd-1a97-4b65-bddc-0382360a0425#rs2][50522692-9cd0-49bd-8b78-4c5a6d5b68b7#rs2][40cb5103-7673-41a0-8fb6-7584ad429545#rs2][adc6eb83-4e6c-4170-8583-0e8bbbe723df#rs2]. Afgørende er, at der foreligger sikre oplysninger om, at grundlaget for afgørelsen er bortfaldet.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -302,19 +315,19 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Retlig prøvelse af VVM- og screeningsafgørelser – ikke hensigtsmæssighed og rimelighed",
-   "gaeldende_praksis": "Ved klager over VVM-tilladelser, VVM-redegørelser og screeningsafgørelser prøver nævnet kun retlige spørgsmål [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs1][2778f914-56ae-4fcc-bbca-0a06eff30c14#rs2][8ff00a3e-75c5-4809-b82c-903480853e10#rs4]. Det omfatter, om reglerne og mindstekravene til redegørelsen er overholdt [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs1][2778f914-56ae-4fcc-bbca-0a06eff30c14#rs2], fortolkning af lovbestemmelser og overholdelse af forvaltningsretlige grundsætninger [73038768-db48-47d3-8865-2a4ddd047658#rs2]. VVM-reglerne stiller alene krav til beslutningsgrundlaget og procedurerne [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs1][2778f914-56ae-4fcc-bbca-0a06eff30c14#rs2]. Nævnet tager ikke stilling til følgende: om afgørelsen er hensigtsmæssig eller rimelig over for omboendes interesser; bygherrens valg af løsning; alternative løsninger; om der er vindmøller nok i landskabet [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs2][8ff00a3e-75c5-4809-b82c-903480853e10#rs4][73038768-db48-47d3-8865-2a4ddd047658#rs2][877e18d5-a4cd-435d-ba10-1cd834fe7e09#rs3]. Myndighedens skønsmæssige vurderinger falder også uden for prøvelsen [9f7451d1-0c83-4b53-b469-692e53df27ce#rs4]. En retlig mangel, fx ved screeningens omfang, kan derimod føre til ophævelse [9f7451d1-0c83-4b53-b469-692e53df27ce#rs4].",
-   "udvikling": "Afgørelserne efter den dagældende planlov (§§ 58 og 58 c) [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs1][2778f914-56ae-4fcc-bbca-0a06eff30c14#rs2] og afgørelserne efter miljøvurderingslovens § 49, stk. 1 [8ff00a3e-75c5-4809-b82c-903480853e10#rs4][73038768-db48-47d3-8865-2a4ddd047658#rs2][9f7451d1-0c83-4b53-b469-692e53df27ce#rs4] anlægger samme retlige prøvelse. Skiftet af hjemmel i 2017 er et lovskift, ikke en ændring af praksis.",
+   "titel": "Retlig prøvelse af VVM- og screeningsafgørelser – ikke hensigtsmæssighed",
+   "gaeldende_praksis": "Klager over VVM-redegørelser, VVM-tilladelser og screeningsafgørelser prøves kun for retlige spørgsmål. Nævnet prøver fx, om bestemmelserne og mindstekravene til redegørelsen er overholdt, hvordan lovbestemmelser skal fortolkes, og om forvaltningsretlige grundsætninger er overholdt [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs1][2778f914-56ae-4fcc-bbca-0a06eff30c14#rs2][73038768-db48-47d3-8865-2a4ddd047658#rs2]. Nævnet tager ikke stilling til en afgørelses hensigtsmæssighed eller rimelighed over for omboendes interesser. Det omfatter bygherrens valg af løsning, alternative løsninger og om der er vindmøller nok i landskabet [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs2][8ff00a3e-75c5-4809-b82c-903480853e10#rs4][877e18d5-a4cd-435d-ba10-1cd834fe7e09#rs3]. Myndighedens skønsmæssige vurderinger ligger uden for prøvelsen [9f7451d1-0c83-4b53-b469-692e53df27ce#rs4]. VVM-reglerne stiller alene krav til beslutningsgrundlaget og procedurerne [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs1][2778f914-56ae-4fcc-bbca-0a06eff30c14#rs2].",
+   "udvikling": "Afgørelserne fra 2017 og 2020 angik den dagældende planlovs VVM-regler [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs1][2778f914-56ae-4fcc-bbca-0a06eff30c14#rs2]. Fra 2020 hviler prøvelsen på miljøvurderingslovens § 49, stk. 1 [8ff00a3e-75c5-4809-b82c-903480853e10#rs4][9f7451d1-0c83-4b53-b469-692e53df27ce#rs4]. Afgrænsningen af prøvelsen er den samme før og efter.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Seneste bekræftelse er fra 2023; lovændringen i 2024 om VE-projekter angår begrænsning til påklagede forhold og vægt til førsteinstansen og ændrer ikke den retlige prøvelse.",
+   "aktualitet_begrundelse": null,
    "ledende": [
-    "1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs1",
     "2778f914-56ae-4fcc-bbca-0a06eff30c14#rs2",
     "73038768-db48-47d3-8865-2a4ddd047658#rs2",
     "9f7451d1-0c83-4b53-b469-692e53df27ce#rs4"
    ],
    "stoettende": [
+    "1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs1",
     "8ff00a3e-75c5-4809-b82c-903480853e10#rs4",
     "877e18d5-a4cd-435d-ba10-1cd834fe7e09#rs3"
    ],
@@ -328,29 +341,8 @@
    ]
   },
   {
-   "titel": "Pligtig begrænsning af prøvelsen og betydelig vægt til førsteinstansen ved vindmølle- og solcelleprojekter",
-   "gaeldende_praksis": "Ved klager over afgørelser af betydning for etablering af vindmølle- eller solcelleprojekter skal nævnet begrænse prøvelsen til de påklagede forhold [53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs2][7b1e0cae-8b5e-42b5-aa3c-df20bb3d0e20#rs6][f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs7]. Inden for disse forhold kan nævnet yderligere begrænse prøvelsen til de væsentligste forhold. Det kan derfor undlade at tage stilling til øvrige klagepunkter, når ét punkt, fx væsentlighedsvurderingen for Natura 2000-områder, fører til ophævelse [53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs2]. Førsteinstansens vurdering af behovet for vedvarende energianlæg indgår med betydelig vægt [f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs7]. Alle afgørelserne angår solcelleanlæg, og praksis er endnu sparsom.",
-   "udvikling": "Praksis viser sig fra 2025 i afgørelser efter § 11, stk. 1, 2. og 3. pkt. [53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs2][7b1e0cae-8b5e-42b5-aa3c-df20bb3d0e20#rs6][f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs7]. Ændringen følger af lovskiftet 1. juli 2024 (lov nr. 640/2024), hvor begrænsningen for VE-projekter blev obligatorisk. Det er ikke en selvstændig ændring af nævnets praksis.",
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs7",
-    "53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs2"
-   ],
-   "stoettende": [
-    "7b1e0cae-8b5e-42b5-aa3c-df20bb3d0e20#rs6"
-   ],
-   "afvigende": [],
-   "id": "pl-287ce7d95a2dcbcd735b-6",
-   "periode_fra": "2025-12-12",
-   "periode_til": "2026-08-07",
-   "senest_bekraeftet": "2026-08-07",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Prøvelsens genstand er afgrænset til den påklagede afgørelse",
-   "gaeldende_praksis": "Nævnet kan kun tage stilling til den påklagede afgørelse. Ønsker ansøgeren en anden tilladelse end den meddelte, fx fuld skydetid, skal der indgives en ny ansøgning til førsteinstansen [1b288ebb-c869-4174-b513-9a581113c253#rs2]. Ved revurdering af en miljøgodkendelse behandler nævnet ikke klagepunkter om mulige fremtidige projekter, fx en faunapassage [74765b03-f12d-4ace-80b3-92625238c1ca#rs2]. Ved klage over en annullationsafgørelse indgår spørgsmålet om, hvorvidt og hvordan anlægget skal lovliggøres, ikke i prøvelsen, når kommunen ikke har truffet afgørelse herom [fa97ba10-cf7a-4651-bf81-f398597f77a3#rs3].",
+   "titel": "Prøvelsens genstand er den påklagede afgørelse",
+   "gaeldende_praksis": "Nævnet kan kun tage stilling til den påklagede afgørelse. Ønsker en ansøger en anden tilladelse end den meddelte, fx fuld skydetid, skal der indgives en ny ansøgning til førsteinstansen [1b288ebb-c869-4174-b513-9a581113c253#rs2]. Klagepunkter om mulige fremtidige projekter behandles ikke i en revurderingssag [74765b03-f12d-4ace-80b3-92625238c1ca#rs2]. Ved klage over en annullationsafgørelse indgår spørgsmålet om, hvorvidt og hvordan et anlæg skal lovliggøres, ikke, når myndigheden ikke har truffet afgørelse herom [fa97ba10-cf7a-4651-bf81-f398597f77a3#rs3]. Praksis bygger på få afgørelser.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -363,45 +355,46 @@
     "74765b03-f12d-4ace-80b3-92625238c1ca#rs2"
    ],
    "afvigende": [],
-   "id": "pl-287ce7d95a2dcbcd735b-7",
+   "id": "pl-287ce7d95a2dcbcd735b-6",
    "periode_fra": "2024-02-27",
    "periode_til": "2026-07-10",
    "senest_bekraeftet": "2026-07-10",
    "lovskift_efter": []
   },
   {
-   "titel": "Prøvelse af tilsynsmyndighedens afgørelse om ikke at meddele påbud",
-   "gaeldende_praksis": "Har tilsynsmyndigheden besluttet ikke at gribe ind over for en virksomhed, kan nævnet kun prøve, om sagen var tilstrækkeligt oplyst. Det vil sige, om afgørelsen er truffet på et teknisk og juridisk korrekt grundlag [bc9ff9ae-843c-4106-824c-dfa77dfd320a#rs1]. Praksis bygger på én afgørelse om støj.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
+   "titel": "Begrænset prøvelse ved vindmølle- og solcelleprojekter",
+   "gaeldende_praksis": "Ved klager over afgørelser af betydning for vindmølle- eller solcelleprojekter skal nævnet begrænse prøvelsen til de påklagede forhold [53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs2][7b1e0cae-8b5e-42b5-aa3c-df20bb3d0e20#rs6][f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs7]. Nævnet kan herudover begrænse prøvelsen til de væsentligste forhold [53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs2]. Førsteinstansens vurdering af behovet for vedvarende energianlæg skal indgå med betydelig vægt [f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs7]. Afgørende er, at afgørelsen har betydning for et VE-projekt. Praksis er sparsom og angår hidtil kun solcelleanlæg.",
+   "udvikling": "Begrænsningen følger af lovændringen pr. 1. juli 2024 (§ 11, stk. 1, 2. og 3. pkt.). Den ses anvendt fra december 2025 [53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs2]. Der er tale om en lovbestemt pligt, ikke en ændring i nævnets praksis.",
+   "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "bc9ff9ae-843c-4106-824c-dfa77dfd320a#rs1"
+    "f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs7",
+    "53f62bc4-1e9a-4ddc-840a-2ca64a70afc3#rs2"
    ],
-   "stoettende": [],
+   "stoettende": [
+    "7b1e0cae-8b5e-42b5-aa3c-df20bb3d0e20#rs6"
+   ],
    "afvigende": [],
-   "id": "pl-287ce7d95a2dcbcd735b-8",
-   "periode_fra": "2021-11-29",
-   "periode_til": "2021-11-29",
-   "senest_bekraeftet": "2021-11-29",
-   "lovskift_efter": [
-    "2024-07-01: Lov nr. 640 af 11. juni 2024: begrænset prøvelse og betydelig vægt til 1. instans ved VE-projekter (mfkn-lovens § 11) og frister (§ 11 a); gælder ikke 1. instans-afgørelser truffet før ikrafttræden."
-   ]
+   "id": "pl-287ce7d95a2dcbcd735b-7",
+   "periode_fra": "2025-12-12",
+   "periode_til": "2026-08-07",
+   "senest_bekraeftet": "2026-08-07",
+   "lovskift_efter": []
   },
   {
    "titel": "Habilitet for sagkyndige nævnsmedlemmer indstillet af organisationer",
-   "gaeldende_praksis": "Det medfører ikke inhabilitet, at et sagkyndigt medlem er indstillet af en af de organisationer, der efter loven indstiller medlemmer. Medlemmerne må ikke modtage instruks. Udtalelser fra organisationen, som medlemmet ikke selv har afgivet, fx en direktørs debatindlæg, er uden betydning for medlemmets habilitet [9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs1]. Praksis bygger på én afgørelse.",
+   "gaeldende_praksis": "Det medfører ikke inhabilitet, at et sagkyndigt medlem er indstillet af en organisation, der efter loven indstiller medlemmer. Medlemmerne må ikke modtage instruks. Udtalelser fra organisationen, som medlemmet ikke selv har afgivet, fx et debatindlæg fra organisationens direktør, er uden betydning for medlemmets habilitet [9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs1].",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Afgørelsen er fra 2018 og ikke senere bekræftet, men intet senere lovskift ændrer reglerne om nævnets sammensætning.",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Bygger på én afgørelse fra 2018 uden senere bekræftelse.",
    "ledende": [
     "9e6be0de-9e23-4890-8ec7-d541e0dfe737#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-287ce7d95a2dcbcd735b-9",
+   "id": "pl-287ce7d95a2dcbcd735b-8",
    "periode_fra": "2018-03-13",
    "periode_til": "2018-03-13",
    "senest_bekraeftet": "2018-03-13",
@@ -411,7 +404,7 @@
   },
   {
    "titel": "Formandsafgørelse trods anmodning om nævnsbehandling",
-   "gaeldende_praksis": "Formanden kan afgøre en sag på nævnets vegne efter § 8, selv om klager har anmodet om samlet nævnsbehandling, når sagen ikke rejser spørgsmål af større eller principiel betydning. Nævnet lagde vægt på, at det tidligere havde afgjort flere tilsvarende sager om afslag på havbrug med samme begrundelse [99d4dea3-9dd7-46cc-b191-be62b0740cbf#rs5]. Praksis bygger på én afgørelse.",
+   "gaeldende_praksis": "Formanden kan afgøre en sag på nævnets vegne, selv om klager har anmodet om nævnsbehandling, når sagen ikke rejser spørgsmål af større eller principiel betydning. Nævnet lagde vægt på, at det tidligere havde afgjort flere tilsvarende sager om afslag på havbrug med samme begrundelse [99d4dea3-9dd7-46cc-b191-be62b0740cbf#rs5].",
    "udvikling": null,
    "styrke": "enkeltstaaende",
    "aktualitet": "gaeldende",
@@ -421,11 +414,31 @@
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-287ce7d95a2dcbcd735b-10",
+   "id": "pl-287ce7d95a2dcbcd735b-9",
    "periode_fra": "2025-08-14",
    "periode_til": "2025-08-14",
    "senest_bekraeftet": "2025-08-14",
    "lovskift_efter": []
+  },
+  {
+   "titel": "Prøvelse af tilsynsmyndighedens beslutning om ikke at meddele påbud",
+   "gaeldende_praksis": "Har tilsynsmyndigheden besluttet ikke at gribe ind over for en virksomhed, kan nævnet alene prøve, om sagen var tilstrækkeligt oplyst. Det vil sige, om afgørelsen er truffet på et teknisk og juridisk korrekt grundlag [bc9ff9ae-843c-4106-824c-dfa77dfd320a#rs1]. Praksis bygger på én afgørelse om støj.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "bc9ff9ae-843c-4106-824c-dfa77dfd320a#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-287ce7d95a2dcbcd735b-10",
+   "periode_fra": "2021-11-29",
+   "periode_til": "2021-11-29",
+   "senest_bekraeftet": "2021-11-29",
+   "lovskift_efter": [
+    "2024-07-01: Lov nr. 640 af 11. juni 2024: begrænset prøvelse og betydelig vægt til 1. instans ved VE-projekter (mfkn-lovens § 11) og frister (§ 11 a); gælder ikke 1. instans-afgørelser truffet før ikrafttræden."
+   ]
   }
  ]
 }

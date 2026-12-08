@@ -6,7 +6,7 @@
   "key": "natur/Natura 2000",
   "klynge": 3
  },
- "antal_udsagn": 103,
+ "antal_udsagn": 104,
  "input_ids": [
   "600b2236-f485-4f25-9cc2-60d026cb96a0#rs3",
   "1fce358f-add8-4746-90db-6a62488a2ad7#rs1",
@@ -66,6 +66,7 @@
   "96327b5a-fe53-42f8-81da-4b27b1221043#rs3",
   "f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1",
   "f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs2",
+  "147fda50-bbf9-4a6c-9c5a-9026a4c83f4a#rs4",
   "9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs5",
   "1b800739-7d93-4eb4-8c07-d47a23680175#rs2",
   "1b800739-7d93-4eb4-8c07-d47a23680175#rs3",
@@ -112,25 +113,82 @@
   "f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs4",
   "5a934cad-b812-480c-9c8f-b4b20544ad54#rs2"
  ],
- "input_hash": "03afa3bff335d5f8",
+ "input_hash": "048e58c127a43615",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 40376,
-  "output_tokens": 24800,
+  "input_tokens": 37846,
+  "output_tokens": 11614,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Forudsætninger for natur- og habitatvurderingen skal sikres ved vilkår i miljøgodkendelsen\",\"gaeldende_praksis\":\"Nævnet kræver, at de væsentligste forudsætninger for vurderingen af natur- og Natura 2000-påvirkningen også står som vilkår i miljøgodkendelsen. Det gælder, uanset om forudsætningerne følger af en VVM-screening, en VVM-redegørelse eller en habitatkonsekvensvurdering [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs5][592b48ad-c079-4529-aa7a-8dd8b50484e0#rs3][e7930443-c12e-42a1-981a-26ed1f7062f8#rs4]. Nævnet har selv omtalt dette som fast praksis [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs5]. Nævnets egen vurdering af naturpåvirkningen bygger på, at forudsætningerne er indsat som vilkår og overholdes i driften [81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs4]. Eksempler på forudsætninger, der skulle sikres ved vilkår: højst 100 g/år ekstra ammoniak til højt målsatte moser [592b48ad-c079-4529-aa7a-8dd8b50484e0#rs3]; plejegræsning, barrierer mod markafstrømning og en dyrkningsfri bræmme om en § 3-mose [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs5]; et maksimalt antal dyr på stald ad gangen [81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs4]; en kvælstofudledning på højst 3,5 ton i maj-oktober [e7930443-c12e-42a1-981a-26ed1f7062f8#rs4]. I husdyrsagerne fra 2009-2010 indsatte nævnet selv de manglende vilkår (stadfæstelse med ændring). I 2026-sagen førte manglen, sammen med andre mangler, til ophævelse og hjemvisning.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"ebe7d3c8-b580-4403-8372-877a312ccd7c#rs5\",\"592b48ad-c079-4529-aa7a-8dd8b50484e0#rs3\",\"e7930443-c12e-42a1-981a-26ed1f7062f8#rs4\"],\"stoettende\":[\"81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs4\"],\"afvigende\":[]},{\"titel\":\"Husdyrbrugs kvælstofpåvirkning af internationale naturbeskyttelsesområder – prøvelse af amtets faglige vurdering og vurderingsgrundlag\",\"gaeldende_praksis\":\"Nævnet har som udgangspunkt ikke tilsidesat amternes faglige vurderinger af påvirkningen af internationale naturbeskyttelsesområder. Det gælder både, når amtet fandt en væsentlig påvirkning og dermed VVM-pligt eller strid med habitatreglerne [4e79395a-4582-4db7-9f5e-540be5d265e7#rs4][9a5df195-5a6d-427c-bee3-44588069e272#rs2], og når amtet ikke fandt en væsentlig påvirkning [0e663063-b5b5-4b36-9dd0-019d8965fdbb#rs5][81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs3][01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs4]. Nævnet har dog efterlyst en nærmere redegørelse for amtets vurderingsgrundlag [0e663063-b5b5-4b36-9dd0-019d8965fdbb#rs5].\\n\\nFor internationale naturbeskyttelsesområder gælder et særligt forsigtighedsprincip: selv mindre påvirkninger kan efter en konkret vurdering udløse krav om VVM-redegørelse, og tålegrænseoverskridelse skal vurderes i forhold til udpegningsgrundlaget [87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs4]. Skov- og Naturstyrelsens vejledning fra 2003 bruges som målestok (en merbelastning under 0,5-1,0 kg N/ha/år eller under 10 % af baggrundsbelastningen). Ud over vejledningens grænser inddrages tålegrænseoverskridelse, bidraget til baggrundsbelastningen og områdets særlige værdi [87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs7]. Ved deposition nær nabobeboelser foretog nævnet en selvstændig vurdering, men fandt, at merbelastningen ikke kunne begrunde afslag [b7dcc398-d050-48cb-b404-96065c123b81#rs5].\\n\\nI 2010 lagde nævnet den dagældende praksis til grund, hvorefter naturvurderingen skete i amternes VVM-screeninger. Nævnet kunne dog skærpe vilkårene, når beregningsgrundlaget ikke svarede til nyeste viden, og ejendommen lå i oplandet til et meget kvælstofsårbart Natura 2000-område, der ikke opfyldte sin målsætning [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs3][01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs4].\",\"udvikling\":\"I 2002-2006 prøvede nævnet amternes vurderinger direkte i VVM- og godkendelsessager [4e79395a-4582-4db7-9f5e-540be5d265e7#rs4][87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs4][9a5df195-5a6d-427c-bee3-44588069e272#rs2]. I 2010 behandlede nævnet kommunale miljøgodkendelser og lagde amternes tidligere screeninger til grund som \\\"dagældende praksis\\\" [01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs4][81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs3]. Forskellen afspejler ændrede myndighedsforhold og ikke en ændring i nævnets vurderingsprincipper.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2010, og nævnet omtaler selv den amtsbaserede vurderingsramme som dagældende praksis.\",\"ledende\":[\"87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs4\",\"81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs3\",\"ebe7d3c8-b580-4403-8372-877a312ccd7c#rs3\",\"9a5df195-5a6d-427c-bee3-44588069e272#rs2\"],\"stoettende\":[\"0e663063-b5b5-4b36-9dd0-019d8965fdbb#rs5\",\"4e79395a-4582-4db7-9f5e-540be5d265e7#rs4\",\"b7dcc398-d050-48cb-b404-96065c123b81#rs5\",\"87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs7\",\"01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs4\"],\"afvigende\":[]},{\"titel\":\"Manglende redegørelse for naturpåvirkning ved husdyrbrug nær Natura 2000-områder\",\"gaeldende_praksis\":\"VVM-redegørelser, der berører internationale naturbeskyttelsesområder, skal opfylde særlige krav til faglig kvalitet, pålidelighed og detaljeringsgrad. De skal også redegøre for beregningsmetoder og usikkerheder. En summarisk redegørelse er ikke tilstrækkelig [1fce358f-add8-4746-90db-6a62488a2ad7#rs1].\\n\\nEn miljøgodkendelse af et husdyrbrug er utilstrækkeligt oplyst, når påvirkningen af Natura 2000-områder i oplandet, af udbringningsarealer i et Natura 2000-område eller af nærliggende ammoniakfølsomme heder ikke er vurderet. En konstatering af harmoni mellem plante- og husdyrproduktion er ikke en tilstrækkelig redegørelse [2ba9867a-59e5-4f17-b706-7bd180005f0c#rs2]. Kan virksomheden på grund af sin placering belaste omkringliggende natur, skal belastningen reduceres i det omfang, teknologien tillader, og manglende redegørelse herfor kan føre til ophævelse [025550f2-403d-4985-adbe-a664e4abc125#rs3]. En utilstrækkelig belysning af Natura 2000-områder og en nær B-målsat mose indgik også i grundlaget for ophævelse, hvor VVM ikke var iagttaget [1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs4].\\n\\nAfgørende fakta er ejendommens placering i oplandet til eller nær Natura 2000-områder og fraværet af enhver konkret vurdering.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse på husdyrområdet er fra 2010.\",\"ledende\":[\"2ba9867a-59e5-4f17-b706-7bd180005f0c#rs2\",\"1fce358f-add8-4746-90db-6a62488a2ad7#rs1\"],\"stoettende\":[\"025550f2-403d-4985-adbe-a664e4abc125#rs3\",\"1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs4\"],\"afvigende\":[]},{\"titel\":\"Beviskrav og forsigtighed ved vurdering af påvirkning af Natura 2000-områder\",\"gaeldende_praksis\":\"Et projekt kan ikke gennemføres, hvis det ikke ud fra objektive kriterier og den bedste videnskabelige viden uden rimelig tvivl kan fastslås, at det alene eller sammen med andre planer og projekter ikke vil forringe beskyttede naturtyper og levesteder eller forstyrre udpegningsarterne betydeligt. Usikkerhed om stoffers effekter, herunder kombinationseffekter, går ud over projektet [f6e63272-4b80-437b-8e27-71edecdf348d#rs1].\\n\\nAllerede i 2005 antog nævnet et særligt forsigtighedsprincip for internationalt udpegede områder [87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs4]. Generelle grænseværdier fastsat ud fra andre hensyn, fx Luftvejledningens humantoksikologisk begrundede B-værdier, fritager ikke for en konkret vurdering af konsekvenserne for de beskyttede arter [bc0e01da-34a5-4a1b-9191-25020da13350#rs5].\\n\\nGenerelle data, fx fra DOF-basen, kan ikke generelt afvises. Myndigheden skal dog kunne redegøre for, at de i den konkrete sag kan stå alene, særligt ved vindmøller tæt på et fuglebeskyttelsesområde uden konkrete fugleundersøgelser [1ae8a3cc-ad42-4ec3-9f66-5d0270f4cad1#rs4]. Mangler i habitatgrundlaget, som Planklagenævnet har konstateret i plansagen, må formodes også at have betydning for projekttilladelsen [56e45afd-0b6b-4ade-9bf3-4a47c4bd4097#rs3].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"f6e63272-4b80-437b-8e27-71edecdf348d#rs1\",\"1ae8a3cc-ad42-4ec3-9f66-5d0270f4cad1#rs4\"],\"stoettende\":[\"87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs4\",\"bc0e01da-34a5-4a1b-9191-25020da13350#rs5\",\"56e45afd-0b6b-4ade-9bf3-4a47c4bd4097#rs3\"],\"afvigende\":[]},{\"titel\":\"Myndighedens pligt til konkret at vurdere påvirkningen af Natura 2000-områder i afgørelsen\",\"gaeldende_praksis\":\"Myndigheden skal udtrykkeligt og konkret forholde sig til påvirkningen af de Natura 2000-områder, som projektet kan påvirke. Ligger en del af en klapplads inden for et Natura 2000-område og et fuglebeskyttelsesområde, er det ikke nok kun at vurdere andre nærliggende områder [2fa99801-6b0e-4e8a-9716-fada126fa962#rs5]. Gennemgraves naturområder, der står i direkte forbindelse med naturområder inden for Natura 2000-afgrænsningen, skal myndigheden forholde sig til arterne på udpegningsgrundlaget og til eventuelt ændret vandgennemstrømning [233aa491-335e-4606-8509-2a82debbc924#rs10].\\n\\nVed screening af fredningsforslag er det en væsentlig mangel, hvis Natura 2000-vurderingen ikke udtrykkeligt fremgår [86def506-fa74-4b2a-bcc2-84897146b6dc#rs5]. Omvendt er afgørelsen tilstrækkeligt oplyst, når den beskriver beliggenheden i forhold til Natura 2000-området og vurderer, om der kan ske væsentlig påvirkning [ee3ce408-c085-42d4-afc2-53f28f9527ab#rs3]. Har myndigheden foretaget en konkret vurdering, tilsidesætter nævnet den som udgangspunkt ikke [1c5db096-7298-4c29-a75e-08fb04d37e12#rs5].\\n\\nUdfaldet afhænger af, om afgørelsen indeholder en konkret og udtrykkelig vurdering af de relevante områder.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"2fa99801-6b0e-4e8a-9716-fada126fa962#rs5\",\"233aa491-335e-4606-8509-2a82debbc924#rs10\",\"86def506-fa74-4b2a-bcc2-84897146b6dc#rs5\"],\"stoettende\":[\"ee3ce408-c085-42d4-afc2-53f28f9527ab#rs3\",\"1c5db096-7298-4c29-a75e-08fb04d37e12#rs5\"],\"afvigende\":[]},{\"titel\":\"Afværge- og afhjælpende foranstaltninger i væsentlighedsvurdering og screening\",\"gaeldende_praksis\":\"Foranstaltninger, der skal undgå eller reducere et projekts skadelige virkninger på et Natura 2000-område, kan efter EU-Domstolens praksis ikke tages i betragtning ved væsentlighedsvurderingen. Nævnet tog ikke endeligt stilling til, om de konkrete tiltag var sådanne foranstaltninger [109ad91b-1266-415b-9c51-369dc4503362#rs2].\\n\\nTilsvarende kan der ikke stilles vilkår i en screeningsafgørelse, fordi det forskyder grænsen for væsentlig indvirkning. Er der behov for afværgeforanstaltninger, fx for bilag IV-arter som flagermus, skal der i stedet træffes afgørelse om miljøvurderingspligt [9f7451d1-0c83-4b53-b469-692e53df27ce#rs3].\\n\\nDet er ikke en udskydelse af vurderingen, at blandingszoners udstrækning også fastsættes i vilkår i en senere udledningstilladelse, når screeningen bygger på konkrete beregninger af blandingszonerne [109ad91b-1266-415b-9c51-369dc4503362#rs3]. Habitatreglernes afværgepligt omfatter kun arter på habitatdirektivets bilag IV [5e6d0131-8beb-4707-b705-d55e35e53de2#rs4].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"109ad91b-1266-415b-9c51-369dc4503362#rs2\",\"9f7451d1-0c83-4b53-b469-692e53df27ce#rs3\"],\"stoettende\":[\"109ad91b-1266-415b-9c51-369dc4503362#rs3\",\"5e6d0131-8beb-4707-b705-d55e35e53de2#rs4\"],\"afvigende\":[]},{\"titel\":\"Klagenævnets inddragelse af habitatkonsekvensvurderinger udarbejdet efter førsteinstansens afgørelse\",\"gaeldende_praksis\":\"Har førsteinstansen anset en væsentlighedsvurdering for tilstrækkelig, inddrager nævnet ikke en habitatkonsekvensvurdering, som ansøger senere har fået udarbejdet. Vurderingen i lyset af en konsekvensvurdering bør i første omgang ligge hos førsteinstansen [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs4][f9fb8535-e458-4402-8744-05a8e4450d46#rs4]. Begge afgørelser er fra samme dag og har samme faktiske forløb (en kommunal afgørelse fra 2017 og en konsekvensvurdering fra 2020). Praksis hviler derfor reelt på ét sagskompleks.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"53227a29-5f0f-4b96-8ab7-f4480a71c798#rs4\"],\"stoettende\":[\"f9fb8535-e458-4402-8744-05a8e4450d46#rs4\"],\"afvigende\":[]},{\"titel\":\"Projektafgrænsning – opsplitning, integrerede anlæg og aktiviteter uden for det ansøgte\",\"gaeldende_praksis\":\"Projekter må ikke opdeles i delprojekter. Nødvendigt forbundne projekter skal vurderes som en helhed, og er de kronologisk adskilt, skal den samlede vurdering fremgå af de kumulative påvirkninger [42953eb1-5ef5-472d-a281-11bc7ea612a0#rs2].\\n\\nMyndigheden skal vurdere, om et udskilt tilknyttet anlæg er en integreret del af projektet. Eksempler er et dige, der skal beskytte ferieboliger mod oversvømmelse [a31be082-3a60-47f0-bfef-b9b9da959cdb#rs3], og landanlæg, som en tilladelse på søterritoriet forudsætter [9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs5]. En påtænkt byudvikling af et ryddet skovareal skal screenes i kumulation med rydningen [96327b5a-fe53-42f8-81da-4b27b1221043#rs2]. Projektbeskrivelsen skal omfatte fysiske elementer som et hegn, hvis projektet forudsætter et sådant [c90fc16b-8d12-41df-9049-724cb9560517#rs2]. Screeningsafgørelsen skal vedrøre det projekt, der faktisk er ansøgt om [5a934cad-b812-480c-9c8f-b4b20544ad54#rs2].\\n\\nOmvendt afgrænses projektet til de aktiviteter, det omfatter. Nedlæggelse af et andet anlæg kan kun indgå i den kumulative vurdering, ikke i 'i sig selv'-vurderingen [03b674bc-b4c7-46e0-bf38-ae1bc34f3b42#rs2]. Aktiviteter, der ikke er ansøgt, fx vandsport eller tiltag, som lokalplanen muliggør, skal ikke indgå i vurderingen af projektet [c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs3][85571f49-6e8c-4517-87d5-d545434e198f#rs5].\\n\\nAfgørende er, om den anden aktivitet er en forudsætning for eller nødvendigt forbundet med det ansøgte projekt.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"42953eb1-5ef5-472d-a281-11bc7ea612a0#rs2\",\"a31be082-3a60-47f0-bfef-b9b9da959cdb#rs3\",\"c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs3\",\"03b674bc-b4c7-46e0-bf38-ae1bc34f3b42#rs2\"],\"stoettende\":[\"96327b5a-fe53-42f8-81da-4b27b1221043#rs2\",\"9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs5\",\"c90fc16b-8d12-41df-9049-724cb9560517#rs2\",\"85571f49-6e8c-4517-87d5-d545434e198f#rs5\",\"5a934cad-b812-480c-9c8f-b4b20544ad54#rs2\"],\"afvigende\":[]},{\"titel\":\"Kumulative virkninger – hvilke andre projekter og forureningskilder skal inddrages\",\"gaeldende_praksis\":\"Det kan ikke kræves, at kumulative virkninger vurderes i forhold til alle øvrige projekter i området. Kun projekter, der er relevante for en væsentlig forøgelse af påvirkningerne, skal inddrages [bc4708b3-1fd6-4d50-87a0-0b1d1df3f520#rs7]. Planlagte projekter, der endnu ikke er konkretiseret med fast placering eller udformning, skal ikke inddrages. En eventuel kumulativ påvirkning belyses, når det andet projekt gennemføres [65a62dca-04eb-4c66-b204-b2f57dce7179#rs7][f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs4].\\n\\nVurderer myndigheden merdepositionen af kvælstof lagt til baggrundsdepositionen i forhold til tålegrænsen, er der foretaget en kumulativ vurdering, fordi baggrundsdepositionen omfatter kumulative kilder [1b800739-7d93-4eb4-8c07-d47a23680175#rs2]. I samme sag kunne depositionsberegningerne bygge på grænseværdier, erfarede emissioner og standardiserede BREF-beregninger frem for worst case [1b800739-7d93-4eb4-8c07-d47a23680175#rs3]. Nedlæggelse af andre anlæg hører til den kumulative del af habitatvurderingen [03b674bc-b4c7-46e0-bf38-ae1bc34f3b42#rs2].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"bc4708b3-1fd6-4d50-87a0-0b1d1df3f520#rs7\",\"1b800739-7d93-4eb4-8c07-d47a23680175#rs2\",\"f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs4\"],\"stoettende\":[\"65a62dca-04eb-4c66-b204-b2f57dce7179#rs7\",\"1b800739-7d93-4eb4-8c07-d47a23680175#rs3\",\"03b674bc-b4c7-46e0-bf38-ae1bc34f3b42#rs2\"],\"afvigende\":[]},{\"titel\":\"Nævnet prøver ikke projektets hensigtsmæssighed eller valget mellem alternativer\",\"gaeldende_praksis\":\"Miljøvurderingsreglerne stiller alene krav til beslutningsgrundlaget og procedurerne. De fastlægger ikke grænser for, hvad myndigheder kan beslutte af politiske, økonomiske eller andre grunde. Nævnet kan derfor ikke prøve, om det valgte projekt er hensigtsmæssigt frem for alternativer [b5fd5339-b8e2-4802-ab2c-64a52e54bf12#rs8][afcb4459-c12e-4a2a-aa5a-cca43b027851#rs5]. Nævnet kan heller ikke prøve projektets nødvendighed eller bygherrens valg af rådgiver [b650aeb0-ca3e-4f84-8d23-dd8bc3485c65#rs13]. Tilsvarende kan nævnet kun tage stilling til forhold, der er omfattet af den påklagede afgørelse. Vurderinger i tidligere planprocesser har ikke selvstændig betydning [ff0065b9-4467-479a-b1cc-815e6df7601e#rs3].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"afcb4459-c12e-4a2a-aa5a-cca43b027851#rs5\",\"b650aeb0-ca3e-4f84-8d23-dd8bc3485c65#rs13\"],\"stoettende\":[\"b5fd5339-b8e2-4802-ab2c-64a52e54bf12#rs8\",\"ff0065b9-4467-479a-b1cc-815e6df7601e#rs3\"],\"afvigende\":[]},{\"titel\":\"Støj fra skydebaner og motorsportsbaner – beregning frem for måling og krav til støjrapporten\",\"gaeldende_praksis\":\"Støj fra skydebaner og motorsportsbaner bestemmes som altovervejende hovedregel ved beregning efter de relevante vejledninger, fordi målinger er forbundet med stor usikkerhed og ikke anses for mere troværdige [4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs2][888a7b0d-914e-4e3d-b907-61d7d85308e7#rs5]. Målinger kan være nødvendige i særlige tilfælde, fx ved væsentlig tvivl om bevoksningens virkning, betydende refleksion, overlydsknald eller kompliceret topografi [4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs2].\\n\\nEn støjrapport anses for retvisende, når den følger vejledning nr. 2/1995 og sædvanlig praksis og opfylder afrapporteringskravene i kvalitetsbekendtgørelsen. For flugtskydebaner regnes med 30 graders elevation og medvind [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs2]. Terrænet skal indgå, og de nyeste kildedata skal anvendes [4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs3].\\n\\nDer er ikke krav om akkrediteret firma, når metoden og godkendte data er anvendt. Konservative forudsætninger, fx fri linje fra alle standpladser, kan sandsynliggøre, at vilkårene overholdes [1c5db096-7298-4c29-a75e-08fb04d37e12#rs4]. Viser tilsyn betydende refleksion, kan kommunen fastsætte yderligere vilkår [4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs3].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs2\",\"4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs3\",\"f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs2\"],\"stoettende\":[\"1c5db096-7298-4c29-a75e-08fb04d37e12#rs4\",\"888a7b0d-914e-4e3d-b907-61d7d85308e7#rs5\"],\"afvigende\":[]},{\"titel\":\"Støjgrænser, skydetider og træningsdage for skydebaner og motorsportsbaner\",\"gaeldende_praksis\":\"Ved skydebaner anvendes skydebanevejledningen, som ikke opererer med områdetyper. Det maksimale støjbidrag gælder ved den mest støjbelastede bolig, uanset boligens områdetype efter støjvejledningen [1c5db096-7298-4c29-a75e-08fb04d37e12#rs2]. Skydetider fastsættes konkret ud fra vejledningens sammenhæng mellem støjniveau og antal skydedage og -tidsrum: jo højere støjbelastning, desto færre skydedage. Det gælder også for eksisterende, lovligt etablerede baner. Vilkår inden for vejledningens rammer accepteres [1c5db096-7298-4c29-a75e-08fb04d37e12#rs3][4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs4]. Vilkår om opsamling af lerdueskår efter standardvilkårene accepteres [1c5db096-7298-4c29-a75e-08fb04d37e12#rs6].\\n\\nVed motorsportsbaner kan der af hensyn til omboende ikke vilkårligt veksles mellem antallet af træningsdage fra uge til uge. Vekslen kan dog accepteres ved et konkret begrundet behov, skærpede støjgrænser, dokumenteret overholdelse, egenkontrol og forudsigelighed via en fast ugedag [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs8]. Sikkerhedsforhold ved skydebaner hører under politiet og kan ikke reguleres i miljøgodkendelsen [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs4\",\"1c5db096-7298-4c29-a75e-08fb04d37e12#rs3\",\"888a7b0d-914e-4e3d-b907-61d7d85308e7#rs8\"],\"stoettende\":[\"1c5db096-7298-4c29-a75e-08fb04d37e12#rs2\",\"1c5db096-7298-4c29-a75e-08fb04d37e12#rs6\",\"f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1\"],\"afvigende\":[]},{\"titel\":\"Lugtgener fra husdyrbrug – afstandskrav og geneafstande\",\"gaeldende_praksis\":\"Nævnet vurderer lugtgener ud fra vejledende afstandskrav og geneafstande og stiller ikke egentlige lugtemissionsgrænseværdier, fordi geneafstandsberegningerne er velegnede til at vurdere væsentlige gener [01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs2]. Ligger nærmeste nabo væsentligt uden for den beregnede geneafstand, eller er alle geneafstande overholdt, er der ikke grundlag for yderligere lugtvilkår eller OML-beregninger [9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs2][1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6].\\n\\nI den samlede vurdering indgår også vindretning, flytning af lugtcentrum og fravær af naboklager [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2]. Lugtcentrum fastlægges skønsmæssigt ud fra bygningsmassen og dyrenes fordeling. Beboere på en nabolandbrugsejendom må tåle mere lugt [799740dc-0fa2-4dae-8418-28c096096c1e#rs1]. Ligger husdyrbruget meget tæt på naboer, kan kommunen kræve lugtberegninger ud fra den værst tænkelige belastning [01924c86-3774-46ba-a2c0-77835d54a476#rs1].\",\"udvikling\":\"I 2004 brugte nævnet afstandskravene i vejledning nr. 4/1997 med de tidligere omregningsfaktorer, halveret for boliger i det åbne land [b7dcc398-d050-48cb-b404-96065c123b81#rs3]. Fra 2010 anvendte nævnet geneafstande efter FMK-metoden under husdyrgodkendelsesbekendtgørelsen [01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs2][1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6]. Skiftet følger af nye regler og vejledninger og ikke af en ændret tilgang hos nævnet.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2010 og bygger på husdyrgodkendelsesbekendtgørelsen fra 2009 og FMK-vejledningen.\",\"ledende\":[\"01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs2\",\"9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs2\",\"799740dc-0fa2-4dae-8418-28c096096c1e#rs1\"],\"stoettende\":[\"b7dcc398-d050-48cb-b404-96065c123b81#rs3\",\"ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2\",\"01924c86-3774-46ba-a2c0-77835d54a476#rs1\",\"1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6\"],\"afvigende\":[]},{\"titel\":\"Konkrete vilkår om staldhygiejne og vedligeholdelse i husdyrgodkendelser\",\"gaeldende_praksis\":\"En miljøgodkendelse bør bygge på konkrete, dokumenterbare vilkår frem for en henvisning til godt landmandskab. Nævnet har derfor indsat vilkår om staldhygiejne og om kontrol, vedligeholdelse og rengøring af ventilationsanlæg [592b48ad-c079-4529-aa7a-8dd8b50484e0#rs6]. Fordi FMK-vejledningens genekriterier forudsætter god staldhygiejne, supplerer nævnet efter sin praksis godkendelserne med vilkår herom [01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs8][ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis hviler på afgørelser fra 2009-2010 efter den dagældende FMK-vejledning.\",\"ledende\":[\"592b48ad-c079-4529-aa7a-8dd8b50484e0#rs6\",\"01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs8\"],\"stoettende\":[\"ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2\"],\"afvigende\":[]},{\"titel\":\"Bedste tilgængelige teknik (BAT) ved husdyrbrug\",\"gaeldende_praksis\":\"Nævnet vurderer BAT ud fra en samlet vurdering af produktionsforhold og driftsanlæg. Der lægges vægt på staldindretning (delvis spaltegulv, skrabere), fodringsteknik (nedsat protein, fasefodring, fytase) og krav til udbringning, efterafgrøder og fosforbalance [592b48ad-c079-4529-aa7a-8dd8b50484e0#rs1][ebe7d3c8-b580-4403-8372-877a312ccd7c#rs1][1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs5]. BAT-byggeblade og BREF-dokumentet bruges som målestok. En staldtype med højere ammoniakemission end den BAT-anerkendte løsning er ikke BAT, og der kan stilles vilkår om et BAT-staldsystem eller teknologi med mindst samme effekt [01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs7].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2010 og bygger på BREF-dokumentet fra 2003.\",\"ledende\":[\"01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs7\",\"ebe7d3c8-b580-4403-8372-877a312ccd7c#rs1\"],\"stoettende\":[\"592b48ad-c079-4529-aa7a-8dd8b50484e0#rs1\",\"1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs5\"],\"afvigende\":[]},{\"titel\":\"VVM-pligt for eksisterende anlæg og følgerne af manglende VVM\",\"gaeldende_praksis\":\"EF-Domstolens fortolkning om VVM-pligt for eksisterende, ikke miljøvurderede anlæg får virkning for ansøgninger indgivet efter den 8. september 2005 [1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs2]. Manglende VVM før en miljøgodkendelse er som udgangspunkt en væsentlig tilblivelsesmangel, og lovliggørelse kan kun ske ved helt særlige omstændigheder. Ophævelsens virkning kan dog udskydes [1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs4].\\n\\nNævnet kan undlade at hjemvise efter en samlet vurdering. Det skete i en sag, hvor udvidelserne var VVM-screenet to gange efter de dagældende regler, overgangsreglerne ikke tog stilling til fornyet behandling, og kommunen havde vurderet naturpåvirkningen [81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs2]. Forskellen i udfald forklares af, om der forelå tidligere screeninger og en reel naturvurdering.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2010 efter den dagældende samlebekendtgørelse.\",\"ledende\":[\"1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs4\",\"81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs2\"],\"stoettende\":[\"1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs2\"],\"afvigende\":[]},{\"titel\":\"Mangler i VVM-redegørelser og miljørapporter – tilstrækkelighed og væsentlighed\",\"gaeldende_praksis\":\"Nævnet vurderer, om beslutningsgrundlaget giver offentligheden og beslutningstagerne mulighed for at danne sig en selvstændig mening.\\n\\nVisualiseringer kræves ikke, men skal være korrekte og gennemarbejdede, hvis de udarbejdes, og usikkerheder bør oplyses [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs8]. Faktuelle fejl, fx i nabolister og afstandstabeller, kan være mangler, men er ikke væsentlige, når de berørte boliger ligger uden for påvirkningsområderne, og de præcise data fremgår af beregningerne [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs9].\\n\\nPå planniveau kan et kvalitativt datagrundlag og et 0-alternativ svarende til de gældende rammer være tilstrækkeligt, når kriterier og indikatorer er angivet, og risikoområder er konkret identificeret [a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs6][a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs7]. Støjberegninger efter en anerkendt metode suppleret med kontrolmåling er tilstrækkelige [e095d380-6d40-488b-b087-39b26f0ca405#rs7]. Der er ikke sprogkrav til undersøgelser, når de relevante oplysninger er tilgængelige på dansk i rapporten [b650aeb0-ca3e-4f84-8d23-dd8bc3485c65#rs8].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs9\",\"a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs7\"],\"stoettende\":[\"9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs8\",\"a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs6\",\"e095d380-6d40-488b-b087-39b26f0ca405#rs7\",\"b650aeb0-ca3e-4f84-8d23-dd8bc3485c65#rs8\"],\"afvigende\":[]},{\"titel\":\"Indvirkningens grænseoverskridende karakter\",\"gaeldende_praksis\":\"Kriteriet 'indvirkningens grænseoverskridende karakter' i miljøvurderingsloven henviser til påvirkning på tværs af landegrænser og ikke på tværs af matrikler [7c03db57-79d9-49f6-acfc-3d08fee98fe0#rs2]. Ved en afstand på mere end 80 km til nabolandets grænse har nævnet ikke tilsidesat vurderingen af, at grænseoverskridende påvirkning ikke kunne påregnes [37b858f7-1eb8-4df5-a5fc-11c51de9313a#rs4].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"7c03db57-79d9-49f6-acfc-3d08fee98fe0#rs2\"],\"stoettende\":[\"37b858f7-1eb8-4df5-a5fc-11c51de9313a#rs4\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:32",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Påvirkning af Natura 2000-områder – forsigtighedsprincip, 'uden rimelig tvivl' og kvælstofdeposition\",\"gaeldende_praksis\":\"Nævnet stiller særlige krav, når et projekt kan påvirke internationale naturbeskyttelsesområder. VVM-redegørelser skal have høj faglig kvalitet, være pålidelige og detaljerede og redegøre for beregningsmetoder og usikkerheder, så vurderingen hviler på et forsvarligt grundlag [U2]. Ved VVM-screening har nævnet antaget et særligt forsigtighedsprincip: selv mindre påvirkninger kan efter en konkret vurdering udløse krav om VVM-redegørelse, og screeningsmyndigheden skal vurdere en eventuel overskridelse af tålegrænsen i forhold til udpegningsgrundlaget [U12]. Skov- og Naturstyrelsens vejledende grænser for merbelastning med luftbåret kvælstof (0,5-1,0 kg N/ha/år og under 10 % af baggrundsbelastningen) indgår som pejlemærke. Nævnet inddrager dog også tålegrænseoverskridelse, bidrag til baggrundsbelastningen i strid med målsætningerne og områdets særlige værdi [U13]. Et projekt kan ikke godkendes, hvis det ikke ud fra objektive kriterier og den bedste videnskabelige viden uden rimelig tvivl kan fastslås, at det alene eller sammen med andre ikke vil forringe beskyttede naturtyper eller levesteder. Usikkerhed om stoffers effekter, herunder kombinationseffekter, kan i sig selv føre til ophævelse [U17]. Overholdelse af generelle humantoksikologiske normer som Luftvejledningens B-værdier fritager næppe for en konkret vurdering af konsekvenserne for de beskyttede arter [U14]. Nævnet har flere gange ikke tilsidesat myndighedens faglige vurdering, både når den fandt væsentlig påvirkning (højmose [U4]; overskredne tålegrænser for alle naturtyper [U16]) og når den fandt, at der ikke var væsentlig påvirkning på grundlag af egen overvågning [U3]. Nævnet har dog efterlyst en nærmere redegørelse for vurderingsgrundlaget [U3]. Har myndigheden lagt merdepositionen til baggrundsdepositionen og konstateret, at tålegrænsen fortsat ikke er overskredet, er der foretaget en kumulativ vurdering [U61]. Afgørende fakta er især tålegrænseoverskridelse, nærhed til og afvanding mod området, omfanget af merbelastningen og hvor sikkert vidensgrundlaget er. En stigning i ammoniakdeposition ved naboer har ikke i sig selv kunnet begrunde afslag, når den blev holdt op mod baggrundsbelastningen [U9].\",\"udvikling\":\"I de tidlige afgørelser (2001-2006) tog nævnet udgangspunkt i VVM-reglerne og en særlig forsigtighed [U2][U12][U13]. Fra 2007 formulerede nævnet testen udtrykkeligt som 'uden rimelig tvivl' på grundlag af den bedste videnskabelige viden [U17]. Det er snarere en præcisering end et brud. I 2021 er tålegrænsetilgangen bekræftet i en kumulativ sammenhæng [U61].\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Kernen er bekræftet senest i 2021 [U61], men flere af de mere detaljerede vejledningsgrænser bygger på afgørelser fra 2004-2006.\",\"ledende\":[\"U17\",\"U12\",\"U2\",\"U61\"],\"stoettende\":[\"U13\",\"U14\",\"U16\",\"U4\",\"U3\",\"U9\"],\"afvigende\":[]},{\"titel\":\"Krav om konkret vurdering af Natura 2000-påvirkning i screening, tilladelse og godkendelse\",\"gaeldende_praksis\":\"Myndigheden skal konkret forholde sig til påvirkningen af de Natura 2000-områder og den beskyttede natur, som projektet kan berøre. Mangler denne vurdering, fører det typisk til ophævelse og hjemvisning. Ved husdyrbrug er en konstatering af harmoni mellem plante- og husdyrproduktion ikke en tilstrækkelig redegørelse, når ejendommen ligger i oplandet til Natura 2000-områder, udbringningsarealer ligger i et sådant område, eller ammoniakfølsomme heder ikke er vurderet [U22]. Kan en virksomhed på grund af sin placering belaste den omkringliggende natur, skal myndigheden redegøre for belastningen og for, om den kan reduceres teknologisk [U21][U38]. Ligger en klapplads delvis i et Natura 2000- og fuglebeskyttelsesområde, er det ikke nok at vurdere andre nærliggende områder [U95]. Står gennemgravede naturområder i direkte forbindelse med naturområder inden for Natura 2000-afgrænsningen, skal myndigheden forholde sig til arterne på udpegningsgrundlaget og til ændret vandgennemstrømning [U63]. Data fra DOF-basen kan ikke generelt afvises. Myndigheden skal dog kunne begrunde, at sådanne observationer kan stå alene i den konkrete sag [U73]. Nævnet har også krævet, at fund af ynglende beskyttede fugle [U59] og muligt tabte flagermuslevesteder på et ryddet areal [U56] inddrages. Mangler i habitatvurderingen, som Planklagenævnet har konstateret for plangrundlaget, bør inddrages ved fornyet behandling af en § 25-tilladelse [U68]. Ved screening af fredningsforslag skal Natura 2000-påvirkningen udtrykkeligt fremgå af afgørelsen [U76]. En beskrivelse af beliggenheden og en vurdering af risikoen for væsentlig påvirkning har været tilstrækkelig [U83]. Udfaldet afhænger af, hvor tæt projektet ligger på eller i området, af den fysiske og hydrologiske forbindelse og af, om udpegningsgrundlaget faktisk er behandlet.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U22\",\"U95\",\"U73\",\"U63\"],\"stoettende\":[\"U21\",\"U38\",\"U68\",\"U76\",\"U83\",\"U56\",\"U59\"],\"afvigende\":[]},{\"titel\":\"Forudsætninger for screening, VVM og habitatvurdering skal sikres ved vilkår\",\"gaeldende_praksis\":\"De væsentligste forudsætninger for en VVM-redegørelse eller en screeningsafgørelse skal også fremgå som vilkår i miljøgodkendelsen. Det gælder fx en loftsgrænse for ammoniaktilførsel til højt målsatte moser [U19], plejegræsning, barrierer mod markafstrømning og en dyrkningsfri bræmme [U28] og det maksimale antal dyr på stald ad gangen [U35]. Nævnet har betegnet dette som fast praksis [U28] og indsætter selv de manglende vilkår [U19][U35]. Princippet er senere anvendt på habitatkonsekvensvurderinger: forudsætninger for konklusionerne, fx en begrænset kvælstofudledning i en bestemt periode, skal sikres ved vilkår. Er de ikke det, ophæves og hjemvises godkendelsen [U98]. Det afgørende er, om forudsætningen har betydning for konklusionen om naturpåvirkningen.\",\"udvikling\":\"I 2009-2010 blev princippet anvendt på husdyrgodkendelser ud fra VVM-screeninger [U19][U28][U35]. I 2026 er det bekræftet for en habitatkonsekvensvurdering ved en anden type miljøgodkendelse [U98].\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U28\",\"U19\",\"U98\"],\"stoettende\":[\"U35\"],\"afvigende\":[]},{\"titel\":\"Naturvurdering af husdyrbrug i tilknytning til amternes VVM-screening (dagældende ordning)\",\"gaeldende_praksis\":\"Efter den dagældende praksis blev påvirkningen af naturbeskyttelsesområder, Natura 2000-områder, vandområder og grundvand som udgangspunkt vurderet i forbindelse med amtets VVM-screening. Nævnet lagde derfor i klagesager om miljøgodkendelse amtets screeningsvurdering til grund [U19][U30][U34]. Det forudsatte, at forudsætningerne for screeningen indgik som vilkår i godkendelsen [U19]. Udgangspunktet forhindrede ikke nævnet i at skærpe vilkårene på grund af nærheden til Natura 2000-områder [U30]. Nævnet skærpede fx næringsstofvilkårene, fordi beregningsgrundlaget ikke svarede til nyeste viden, og fordi ejendommen lå i oplandet til et meget kvælstofsårbart Natura 2000-område, der ikke opfyldte sin målsætning [U26]. Ved tilsidesættelse af vurderingen indgik naturområdernes sårbarhed og den tilførte kvælstofmængde [U34].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Nævnet betegnede selv i 2010 ordningen som 'dagældende', og der foreligger ingen nyere afgørelser.\",\"ledende\":[\"U30\",\"U26\",\"U34\"],\"stoettende\":[\"U19\"],\"afvigende\":[]},{\"titel\":\"VVM-pligt for eksisterende, ikke miljøvurderede anlæg og følgen af manglende VVM\",\"gaeldende_praksis\":\"VVM-reglerne gælder som udgangspunkt også for eksisterende anlæg, der ikke tidligere er miljøvurderet, når de skal godkendes [U33]. EF-Domstolens fortolkning har virkning for ansøgninger indgivet efter den 8. september 2005 [U37]. At VVM-reglerne ikke er fulgt før en miljøgodkendelse, er som udgangspunkt en væsentlig tilblivelsesmangel, fordi reglerne sikrer offentlighedens inddragelse og en miljømæssig vurdering. Manglen kan kun undtagelsesvist lovliggøres, og ikke når det ikke kan udelukkes, at en VVM-procedure ville have haft betydning, fx fordi Natura 2000-påvirkningen ikke var belyst. Ophævelsens virkning kan dog udskydes [U38]. Nævnet har undladt at hjemvise ud fra en samlet vurdering, hvor udvidelserne var screenet to gange efter de dagældende regler, overgangsreglerne ikke tog stilling til fornyet behandling, og kommunen havde vurderet naturpåvirkningen [U33].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2010 efter den dagældende samlebekendtgørelse.\",\"ledende\":[\"U38\",\"U37\",\"U33\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Afværgeforanstaltninger kan ikke indgå i screening eller væsentlighedsvurdering\",\"gaeldende_praksis\":\"Med henvisning til EU-Domstolens praksis kan foranstaltninger, der skal undgå eller reducere skadelige virkninger på et Natura 2000-område, ikke tages i betragtning i væsentlighedsvurderingen [U66]. På samme måde kan der ikke stilles vilkår i en screeningsafgørelse, da det forskyder grænsen for væsentlig indvirkning. Er der behov for afværgeforanstaltninger, fx for bilag IV-arter som flagermus, skal myndigheden i stedet træffe afgørelse om miljøvurderingspligt [U85]. Afgrænsningen af, hvornår et tiltag er en sådan foranstaltning, er ikke fastlagt [U66]. Forpligtelsen til afværgeforanstaltninger efter habitatreglerne gælder kun arter på bilag IV [U77]. Det er derimod ikke en udskydelse af vurderingen, at blandingszonernes udstrækning også fastsættes i en senere udledningstilladelse, når vurderingen bygger på konkrete beregninger [U67].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U85\",\"U66\"],\"stoettende\":[\"U77\",\"U67\"],\"afvigende\":[]},{\"titel\":\"Projektafgrænsning – samlet projekt og opsplitning\",\"gaeldende_praksis\":\"Det er i strid med miljøvurderingslovens formål at dele et projekt op i delprojekter. Nødvendigt forbundne projekter skal vurderes som en helhed, og er de adskilt i tid, skal den samlede vurdering fremgå af de kumulative påvirkninger [U88]. Myndigheden skal derfor vurdere, om et tilknyttet anlæg, der er udskilt til en særskilt afgørelse, fx et dige til beskyttelse mod oversvømmelse, er en integreret del af projektet [U79]. Den skal også vurdere, om landanlæg og anlæg på søterritoriet udgør ét projekt, særligt når tilladelsen forudsætter landdelen [U60]. En skovrydning skal screenes sammen med en påtænkt byudvikling, når denne fremgår af sagen [U55]. Ansøgningen skal beskrive alle projektets fysiske elementer, herunder et hegn, hvis projektet forudsætter et [U69]. Screeningen skal angå det projekt, der faktisk er ansøgt om, og uoverensstemmelser om omfanget skal afklares [U104]. Habitatvurderingen afgrænses dog til projektets egne aktiviteter. Nedlæggelse af et andet anlæg kan kun indgå i den kumulative del af vurderingen [U44]. Det afgørende er, om anlæggene er funktionelt forbundne eller forudsætter hinanden.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U88\",\"U79\",\"U60\"],\"stoettende\":[\"U55\",\"U69\",\"U104\",\"U44\"],\"afvigende\":[]},{\"titel\":\"Kumulative virkninger – hvilke andre projekter og aktiviteter skal inddrages\",\"gaeldende_praksis\":\"Myndigheden skal ikke inddrage alle øvrige projekter i området i den kumulative vurdering. Kun projekter, der er relevante for en væsentlig forøgelse af påvirkningerne sammen med projektet, skal med [U82]. Planer for et andet projekt, der endnu ikke er konkretiseret med placering eller udformning, skal ikke inddrages. En eventuel kumulativ påvirkning belyses, når det andet projekt gennemføres [U87][U103]. Aktiviteter, der ikke indgår i ansøgningen, fx vandsport eller tiltag som lokalplanen muliggør, skal ikke medtages i vurderingen af projektet [U94][U96]. Kumulation kan i øvrigt håndteres ved at sammenholde merbelastningen med baggrundsbelastningen [U61]. Det afgørende er, hvor konkret og relevant det andet projekt er på afgørelsestidspunktet.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U82\",\"U87\",\"U103\"],\"stoettende\":[\"U94\",\"U96\",\"U61\"],\"afvigende\":[]},{\"titel\":\"Nævnet prøver ikke projektets hensigtsmæssighed eller valget mellem alternativer\",\"gaeldende_praksis\":\"Miljøvurderingsreglerne stiller krav til beslutningsgrundlaget og procedurerne. De sætter ikke grænser for, hvad myndigheden kan beslutte af politiske, økonomiske eller andre grunde. Nævnet prøver derfor ikke, om projektet er hensigtsmæssigt eller nødvendigt, om et alternativ ville være bedre, eller hvilken rådgiver bygherren har valgt [U78][U97][U101]. Nævnet tager kun stilling til forhold, der er omfattet af den påklagede afgørelse. Hvad der blev vurderet i tidligere planprocesser, har ikke selvstændig betydning [U81].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U97\",\"U101\"],\"stoettende\":[\"U78\",\"U81\"],\"afvigende\":[]},{\"titel\":\"Klagenævnets inddragelse af habitatkonsekvensvurdering udarbejdet efter førsteinstansens afgørelse\",\"gaeldende_praksis\":\"Har førsteinstansen anset en væsentlighedsvurdering for tilstrækkelig og ikke haft lejlighed til at forholde sig til en senere udarbejdet habitatkonsekvensvurdering, inddrager nævnet ikke konsekvensvurderingen. Vurderingen bør i første omgang ligge hos førsteinstansen [U74][U75]. Praksis bygger på én sag, hvor konsekvensvurderingen fra 2020 lå efter kommunens afgørelse fra 2017.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U74\"],\"stoettende\":[\"U75\"],\"afvigende\":[]},{\"titel\":\"Lugtgener fra husdyrbrug – geneafstande og vilkår\",\"gaeldende_praksis\":\"Nævnet vurderer lugtgener ud fra en samlet vurdering med vejledende afstandskrav og geneafstande som målestok. Tidligere var det vejledning 4/1997 med halvering for boliger i det åbne land [U8], senere FMK-vejledningens geneafstande [U29][U40]. Nævnet stiller ikke egentlige lugtemissionsgrænseværdier, fordi FMK-beregningerne er velegnede til at vurdere væsentlige gener [U29]. Ligger nærmeste nabo væsentligt uden for geneafstanden, er der ikke grundlag for krav om OML-beregninger eller lugtgrænseværdier [U23]. Ved den samlede vurdering indgår også vindretning, flytning af lugtcentrum og om naboer har klaget [U25]. Lugtcentrum fastlægges skønsmæssigt ud fra bygningsmasse og dyrenes fordeling. Beboere på en landbrugsejendom må tåle mere lugt [U41]. Ligger brugets placering meget tæt på naboer, kan kommunen kræve lugtberegninger ud fra den værst tænkelige belastning [U36]. Oplysninger om dyretætheden i området har ikke i sig selv ført til en anden vurdering [U8].\",\"udvikling\":\"I 2004 anvendtes vejledning 4/1997 [U8], fra 2010 FMK-vejledningen og husdyrgodkendelsesbekendtgørelsens bilag 3 [U29][U41]. Det er et skift i retsgrundlag, ikke i nævnets tilgang.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2010 og bygger på den dagældende husdyrgodkendelsesbekendtgørelse og FMK-vejledning.\",\"ledende\":[\"U29\",\"U23\",\"U41\"],\"stoettende\":[\"U8\",\"U25\",\"U40\",\"U36\"],\"afvigende\":[]},{\"titel\":\"BAT ved husdyrbrug\",\"gaeldende_praksis\":\"Nævnet vurderer BAT ud fra en samlet vurdering af produktionsforhold og driftsanlæg. Der lægges vægt på staldindretning (fx delvis spaltegulv, skrabere), fodringsteknik (nedsat protein, fasefodring, fytase) og krav til udbringning og efterafgrøder [U18][U24][U39]. BAT-byggeblade og BREF-dokumentet bruges som målestok. En staldtype med højere ammoniakemission end den BAT-anerkendte løsning er ikke BAT, og der kan stilles vilkår om BAT-staldsystem eller teknologi med mindst samme effekt [U31]. I de øvrige sager fandt nævnet ikke grundlag for yderligere BAT-krav [U18][U24]. Foreligger der ingen BAT-konklusion eller BREF, må BAT fastlægges ved en individuel vurdering [U89]. Det er sket i en sag om spildevand.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne om husdyrbrug er fra 2009-2010 og bygger på BREF-dokumentet fra 2003.\",\"ledende\":[\"U31\",\"U24\"],\"stoettende\":[\"U18\",\"U39\",\"U89\"],\"afvigende\":[]},{\"titel\":\"Konkrete vilkår om staldhygiejne i husdyrgodkendelser\",\"gaeldende_praksis\":\"En miljøgodkendelse bør bygge på konkrete og dokumenterbare vilkår frem for en henvisning til godt landmandskab [U20]. FMK-vejledningens genekriterier forudsætter god staldhygiejne. Nævnet indsætter derfor efter sin praksis vilkår om staldhygiejne og om kontrol, vedligeholdelse og rengøring af ventilationsanlæg, hvis de mangler [U20][U25][U32]. Egenkontrolvilkår skal kunne dokumentere udvaskningsvilkår, men bør ikke binde til en bestemt beregningsmodel [U27].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2009-2010 efter den dagældende FMK-vejledning.\",\"ledende\":[\"U32\",\"U20\"],\"stoettende\":[\"U25\",\"U27\"],\"afvigende\":[]},{\"titel\":\"Støj fra skydebaner og motorsportsbaner – beregning, støjrapporter og skydetider\",\"gaeldende_praksis\":\"Støj fra skydebaner og motorsportsbaner bestemmes som altovervejende hovedregel ved beregning, fordi målinger er usikre og ikke mere troværdige [U53][U91]. Målinger kan være nødvendige i særlige tilfælde, fx ved væsentlig tvivl om bevoksning, betydende refleksion, overlydsknald eller kompliceret topografi [U91]. En støjrapport anses for retvisende, når den følger vejledning nr. 2/1995 og sædvanlig praksis, opfylder afrapporteringskravene i kvalitetsbekendtgørelsen og bruger de nyeste kildedata. Ved flugtskydning regnes med 30 graders elevation og medvind [U58][U92]. Beregningerne skal ikke udføres af et akkrediteret firma [U47]. Konservative forudsætninger, fx fri linje fra alle standpladser, kan sandsynliggøre, at vilkårene overholdes [U47]. Ved skydebaner bruges skydebanevejledningen og ikke den generelle støjvejledning's områdetyper [U45]. Skydetider fastsættes konkret efter vejledningens sammenhæng mellem støjniveau ved den mest belastede bolig og antal skydedage, også for eksisterende baner [U46][U93]. Ved motorsport kan der ikke vilkårligt veksles mellem antal træningsdage. Det er dog accepteret ved et konkret begrundet behov, skærpede grænser, dokumenteret overholdelse og forudsigelighed for naboerne [U54].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U91\",\"U92\",\"U93\",\"U58\"],\"stoettende\":[\"U45\",\"U46\",\"U47\",\"U53\",\"U54\"],\"afvigende\":[]},{\"titel\":\"Grænser for, hvad en miljøgodkendelse kan regulere\",\"gaeldende_praksis\":\"Sikkerhedsforhold ved skydebaner, herunder sikkerhedsafstande, varetages af politiet og kan ikke reguleres i en miljøgodkendelse [U57]. Trafiksikkerhed og gener fra transport på offentlig vej kan heller ikke reguleres. Der kan kun stilles vilkår om adgangsveje og tidspunkter for til- og frakørsel [U84].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U84\",\"U57\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Forudsætninger for natur- og habitatvurderingen skal sikres ved vilkår i miljøgodkendelsen",
-   "gaeldende_praksis": "Nævnet kræver, at de væsentligste forudsætninger for vurderingen af natur- og Natura 2000-påvirkningen også står som vilkår i miljøgodkendelsen. Det gælder, uanset om forudsætningerne følger af en VVM-screening, en VVM-redegørelse eller en habitatkonsekvensvurdering [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs5][592b48ad-c079-4529-aa7a-8dd8b50484e0#rs3][e7930443-c12e-42a1-981a-26ed1f7062f8#rs4]. Nævnet har selv omtalt dette som fast praksis [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs5]. Nævnets egen vurdering af naturpåvirkningen bygger på, at forudsætningerne er indsat som vilkår og overholdes i driften [81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs4]. Eksempler på forudsætninger, der skulle sikres ved vilkår: højst 100 g/år ekstra ammoniak til højt målsatte moser [592b48ad-c079-4529-aa7a-8dd8b50484e0#rs3]; plejegræsning, barrierer mod markafstrømning og en dyrkningsfri bræmme om en § 3-mose [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs5]; et maksimalt antal dyr på stald ad gangen [81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs4]; en kvælstofudledning på højst 3,5 ton i maj-oktober [e7930443-c12e-42a1-981a-26ed1f7062f8#rs4]. I husdyrsagerne fra 2009-2010 indsatte nævnet selv de manglende vilkår (stadfæstelse med ændring). I 2026-sagen førte manglen, sammen med andre mangler, til ophævelse og hjemvisning.",
+   "titel": "Påvirkning af Natura 2000-områder – forsigtighedsprincip, 'uden rimelig tvivl' og kvælstofdeposition",
+   "gaeldende_praksis": "Nævnet stiller særlige krav, når et projekt kan påvirke internationale naturbeskyttelsesområder. VVM-redegørelser skal have høj faglig kvalitet, være pålidelige og detaljerede og redegøre for beregningsmetoder og usikkerheder, så vurderingen hviler på et forsvarligt grundlag [1fce358f-add8-4746-90db-6a62488a2ad7#rs1]. Ved VVM-screening har nævnet antaget et særligt forsigtighedsprincip: selv mindre påvirkninger kan efter en konkret vurdering udløse krav om VVM-redegørelse, og screeningsmyndigheden skal vurdere en eventuel overskridelse af tålegrænsen i forhold til udpegningsgrundlaget [87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs4]. Skov- og Naturstyrelsens vejledende grænser for merbelastning med luftbåret kvælstof (0,5-1,0 kg N/ha/år og under 10 % af baggrundsbelastningen) indgår som pejlemærke. Nævnet inddrager dog også tålegrænseoverskridelse, bidrag til baggrundsbelastningen i strid med målsætningerne og områdets særlige værdi [87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs7]. Et projekt kan ikke godkendes, hvis det ikke ud fra objektive kriterier og den bedste videnskabelige viden uden rimelig tvivl kan fastslås, at det alene eller sammen med andre ikke vil forringe beskyttede naturtyper eller levesteder. Usikkerhed om stoffers effekter, herunder kombinationseffekter, kan i sig selv føre til ophævelse [f6e63272-4b80-437b-8e27-71edecdf348d#rs1]. Overholdelse af generelle humantoksikologiske normer som Luftvejledningens B-værdier fritager næppe for en konkret vurdering af konsekvenserne for de beskyttede arter [bc0e01da-34a5-4a1b-9191-25020da13350#rs5]. Nævnet har flere gange ikke tilsidesat myndighedens faglige vurdering, både når den fandt væsentlig påvirkning (højmose [4e79395a-4582-4db7-9f5e-540be5d265e7#rs4]; overskredne tålegrænser for alle naturtyper [9a5df195-5a6d-427c-bee3-44588069e272#rs2]) og når den fandt, at der ikke var væsentlig påvirkning på grundlag af egen overvågning [0e663063-b5b5-4b36-9dd0-019d8965fdbb#rs5]. Nævnet har dog efterlyst en nærmere redegørelse for vurderingsgrundlaget [0e663063-b5b5-4b36-9dd0-019d8965fdbb#rs5]. Har myndigheden lagt merdepositionen til baggrundsdepositionen og konstateret, at tålegrænsen fortsat ikke er overskredet, er der foretaget en kumulativ vurdering [1b800739-7d93-4eb4-8c07-d47a23680175#rs2]. Afgørende fakta er især tålegrænseoverskridelse, nærhed til og afvanding mod området, omfanget af merbelastningen og hvor sikkert vidensgrundlaget er. En stigning i ammoniakdeposition ved naboer har ikke i sig selv kunnet begrunde afslag, når den blev holdt op mod baggrundsbelastningen [b7dcc398-d050-48cb-b404-96065c123b81#rs5].",
+   "udvikling": "I de tidlige afgørelser (2001-2006) tog nævnet udgangspunkt i VVM-reglerne og en særlig forsigtighed [1fce358f-add8-4746-90db-6a62488a2ad7#rs1][87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs4][87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs7]. Fra 2007 formulerede nævnet testen udtrykkeligt som 'uden rimelig tvivl' på grundlag af den bedste videnskabelige viden [f6e63272-4b80-437b-8e27-71edecdf348d#rs1]. Det er snarere en præcisering end et brud. I 2021 er tålegrænsetilgangen bekræftet i en kumulativ sammenhæng [1b800739-7d93-4eb4-8c07-d47a23680175#rs2].",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Kernen er bekræftet senest i 2021 [1b800739-7d93-4eb4-8c07-d47a23680175#rs2], men flere af de mere detaljerede vejledningsgrænser bygger på afgørelser fra 2004-2006.",
+   "ledende": [
+    "f6e63272-4b80-437b-8e27-71edecdf348d#rs1",
+    "87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs4",
+    "1fce358f-add8-4746-90db-6a62488a2ad7#rs1",
+    "1b800739-7d93-4eb4-8c07-d47a23680175#rs2"
+   ],
+   "stoettende": [
+    "87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs7",
+    "bc0e01da-34a5-4a1b-9191-25020da13350#rs5",
+    "9a5df195-5a6d-427c-bee3-44588069e272#rs2",
+    "4e79395a-4582-4db7-9f5e-540be5d265e7#rs4",
+    "0e663063-b5b5-4b36-9dd0-019d8965fdbb#rs5",
+    "b7dcc398-d050-48cb-b404-96065c123b81#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-b46dfda409fb3431fa4c-1",
+   "periode_fra": "2001-05-23",
+   "periode_til": "2021-03-17",
+   "senest_bekraeftet": "2021-03-17",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Krav om konkret vurdering af Natura 2000-påvirkning i screening, tilladelse og godkendelse",
+   "gaeldende_praksis": "Myndigheden skal konkret forholde sig til påvirkningen af de Natura 2000-områder og den beskyttede natur, som projektet kan berøre. Mangler denne vurdering, fører det typisk til ophævelse og hjemvisning. Ved husdyrbrug er en konstatering af harmoni mellem plante- og husdyrproduktion ikke en tilstrækkelig redegørelse, når ejendommen ligger i oplandet til Natura 2000-områder, udbringningsarealer ligger i et sådant område, eller ammoniakfølsomme heder ikke er vurderet [2ba9867a-59e5-4f17-b706-7bd180005f0c#rs2]. Kan en virksomhed på grund af sin placering belaste den omkringliggende natur, skal myndigheden redegøre for belastningen og for, om den kan reduceres teknologisk [025550f2-403d-4985-adbe-a664e4abc125#rs3][1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs4]. Ligger en klapplads delvis i et Natura 2000- og fuglebeskyttelsesområde, er det ikke nok at vurdere andre nærliggende områder [2fa99801-6b0e-4e8a-9716-fada126fa962#rs5]. Står gennemgravede naturområder i direkte forbindelse med naturområder inden for Natura 2000-afgrænsningen, skal myndigheden forholde sig til arterne på udpegningsgrundlaget og til ændret vandgennemstrømning [233aa491-335e-4606-8509-2a82debbc924#rs10]. Data fra DOF-basen kan ikke generelt afvises. Myndigheden skal dog kunne begrunde, at sådanne observationer kan stå alene i den konkrete sag [1ae8a3cc-ad42-4ec3-9f66-5d0270f4cad1#rs4]. Nævnet har også krævet, at fund af ynglende beskyttede fugle [147fda50-bbf9-4a6c-9c5a-9026a4c83f4a#rs4] og muligt tabte flagermuslevesteder på et ryddet areal [96327b5a-fe53-42f8-81da-4b27b1221043#rs3] inddrages. Mangler i habitatvurderingen, som Planklagenævnet har konstateret for plangrundlaget, bør inddrages ved fornyet behandling af en § 25-tilladelse [56e45afd-0b6b-4ade-9bf3-4a47c4bd4097#rs3]. Ved screening af fredningsforslag skal Natura 2000-påvirkningen udtrykkeligt fremgå af afgørelsen [86def506-fa74-4b2a-bcc2-84897146b6dc#rs5]. En beskrivelse af beliggenheden og en vurdering af risikoen for væsentlig påvirkning har været tilstrækkelig [ee3ce408-c085-42d4-afc2-53f28f9527ab#rs3]. Udfaldet afhænger af, hvor tæt projektet ligger på eller i området, af den fysiske og hydrologiske forbindelse og af, om udpegningsgrundlaget faktisk er behandlet.",
    "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "2ba9867a-59e5-4f17-b706-7bd180005f0c#rs2",
+    "2fa99801-6b0e-4e8a-9716-fada126fa962#rs5",
+    "1ae8a3cc-ad42-4ec3-9f66-5d0270f4cad1#rs4",
+    "233aa491-335e-4606-8509-2a82debbc924#rs10"
+   ],
+   "stoettende": [
+    "025550f2-403d-4985-adbe-a664e4abc125#rs3",
+    "1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs4",
+    "56e45afd-0b6b-4ade-9bf3-4a47c4bd4097#rs3",
+    "86def506-fa74-4b2a-bcc2-84897146b6dc#rs5",
+    "ee3ce408-c085-42d4-afc2-53f28f9527ab#rs3",
+    "96327b5a-fe53-42f8-81da-4b27b1221043#rs3",
+    "147fda50-bbf9-4a6c-9c5a-9026a4c83f4a#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-b46dfda409fb3431fa4c-2",
+   "periode_fra": "2009-11-30",
+   "periode_til": "2025-11-14",
+   "senest_bekraeftet": "2025-11-14",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Forudsætninger for screening, VVM og habitatvurdering skal sikres ved vilkår",
+   "gaeldende_praksis": "De væsentligste forudsætninger for en VVM-redegørelse eller en screeningsafgørelse skal også fremgå som vilkår i miljøgodkendelsen. Det gælder fx en loftsgrænse for ammoniaktilførsel til højt målsatte moser [592b48ad-c079-4529-aa7a-8dd8b50484e0#rs3], plejegræsning, barrierer mod markafstrømning og en dyrkningsfri bræmme [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs5] og det maksimale antal dyr på stald ad gangen [81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs4]. Nævnet har betegnet dette som fast praksis [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs5] og indsætter selv de manglende vilkår [592b48ad-c079-4529-aa7a-8dd8b50484e0#rs3][81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs4]. Princippet er senere anvendt på habitatkonsekvensvurderinger: forudsætninger for konklusionerne, fx en begrænset kvælstofudledning i en bestemt periode, skal sikres ved vilkår. Er de ikke det, ophæves og hjemvises godkendelsen [e7930443-c12e-42a1-981a-26ed1f7062f8#rs4]. Det afgørende er, om forudsætningen har betydning for konklusionen om naturpåvirkningen.",
+   "udvikling": "I 2009-2010 blev princippet anvendt på husdyrgodkendelser ud fra VVM-screeninger [592b48ad-c079-4529-aa7a-8dd8b50484e0#rs3][ebe7d3c8-b580-4403-8372-877a312ccd7c#rs5][81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs4]. I 2026 er det bekræftet for en habitatkonsekvensvurdering ved en anden type miljøgodkendelse [e7930443-c12e-42a1-981a-26ed1f7062f8#rs4].",
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
@@ -143,121 +201,68 @@
     "81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs4"
    ],
    "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-1",
+   "id": "pl-b46dfda409fb3431fa4c-3",
    "periode_fra": "2009-09-28",
    "periode_til": "2026-02-06",
    "senest_bekraeftet": "2026-02-06",
    "lovskift_efter": []
   },
   {
-   "titel": "Husdyrbrugs kvælstofpåvirkning af internationale naturbeskyttelsesområder – prøvelse af amtets faglige vurdering og vurderingsgrundlag",
-   "gaeldende_praksis": "Nævnet har som udgangspunkt ikke tilsidesat amternes faglige vurderinger af påvirkningen af internationale naturbeskyttelsesområder. Det gælder både, når amtet fandt en væsentlig påvirkning og dermed VVM-pligt eller strid med habitatreglerne [4e79395a-4582-4db7-9f5e-540be5d265e7#rs4][9a5df195-5a6d-427c-bee3-44588069e272#rs2], og når amtet ikke fandt en væsentlig påvirkning [0e663063-b5b5-4b36-9dd0-019d8965fdbb#rs5][81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs3][01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs4]. Nævnet har dog efterlyst en nærmere redegørelse for amtets vurderingsgrundlag [0e663063-b5b5-4b36-9dd0-019d8965fdbb#rs5].\n\nFor internationale naturbeskyttelsesområder gælder et særligt forsigtighedsprincip: selv mindre påvirkninger kan efter en konkret vurdering udløse krav om VVM-redegørelse, og tålegrænseoverskridelse skal vurderes i forhold til udpegningsgrundlaget [87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs4]. Skov- og Naturstyrelsens vejledning fra 2003 bruges som målestok (en merbelastning under 0,5-1,0 kg N/ha/år eller under 10 % af baggrundsbelastningen). Ud over vejledningens grænser inddrages tålegrænseoverskridelse, bidraget til baggrundsbelastningen og områdets særlige værdi [87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs7]. Ved deposition nær nabobeboelser foretog nævnet en selvstændig vurdering, men fandt, at merbelastningen ikke kunne begrunde afslag [b7dcc398-d050-48cb-b404-96065c123b81#rs5].\n\nI 2010 lagde nævnet den dagældende praksis til grund, hvorefter naturvurderingen skete i amternes VVM-screeninger. Nævnet kunne dog skærpe vilkårene, når beregningsgrundlaget ikke svarede til nyeste viden, og ejendommen lå i oplandet til et meget kvælstofsårbart Natura 2000-område, der ikke opfyldte sin målsætning [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs3][01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs4].",
-   "udvikling": "I 2002-2006 prøvede nævnet amternes vurderinger direkte i VVM- og godkendelsessager [4e79395a-4582-4db7-9f5e-540be5d265e7#rs4][87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs4][9a5df195-5a6d-427c-bee3-44588069e272#rs2]. I 2010 behandlede nævnet kommunale miljøgodkendelser og lagde amternes tidligere screeninger til grund som \"dagældende praksis\" [01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs4][81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs3]. Forskellen afspejler ændrede myndighedsforhold og ikke en ændring i nævnets vurderingsprincipper.",
-   "styrke": "fast_praksis",
+   "titel": "Naturvurdering af husdyrbrug i tilknytning til amternes VVM-screening (dagældende ordning)",
+   "gaeldende_praksis": "Efter den dagældende praksis blev påvirkningen af naturbeskyttelsesområder, Natura 2000-områder, vandområder og grundvand som udgangspunkt vurderet i forbindelse med amtets VVM-screening. Nævnet lagde derfor i klagesager om miljøgodkendelse amtets screeningsvurdering til grund [592b48ad-c079-4529-aa7a-8dd8b50484e0#rs3][01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs4][81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs3]. Det forudsatte, at forudsætningerne for screeningen indgik som vilkår i godkendelsen [592b48ad-c079-4529-aa7a-8dd8b50484e0#rs3]. Udgangspunktet forhindrede ikke nævnet i at skærpe vilkårene på grund af nærheden til Natura 2000-områder [01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs4]. Nævnet skærpede fx næringsstofvilkårene, fordi beregningsgrundlaget ikke svarede til nyeste viden, og fordi ejendommen lå i oplandet til et meget kvælstofsårbart Natura 2000-område, der ikke opfyldte sin målsætning [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs3]. Ved tilsidesættelse af vurderingen indgik naturområdernes sårbarhed og den tilførte kvælstofmængde [81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs3].",
+   "udvikling": null,
+   "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2010, og nævnet omtaler selv den amtsbaserede vurderingsramme som dagældende praksis.",
+   "aktualitet_begrundelse": "Nævnet betegnede selv i 2010 ordningen som 'dagældende', og der foreligger ingen nyere afgørelser.",
    "ledende": [
-    "87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs4",
-    "81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs3",
+    "01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs4",
     "ebe7d3c8-b580-4403-8372-877a312ccd7c#rs3",
-    "9a5df195-5a6d-427c-bee3-44588069e272#rs2"
+    "81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs3"
    ],
    "stoettende": [
-    "0e663063-b5b5-4b36-9dd0-019d8965fdbb#rs5",
-    "4e79395a-4582-4db7-9f5e-540be5d265e7#rs4",
-    "b7dcc398-d050-48cb-b404-96065c123b81#rs5",
-    "87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs7",
-    "01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs4"
+    "592b48ad-c079-4529-aa7a-8dd8b50484e0#rs3"
    ],
    "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-2",
-   "periode_fra": "2002-05-31",
+   "id": "pl-b46dfda409fb3431fa4c-4",
+   "periode_fra": "2009-09-28",
    "periode_til": "2010-01-28",
    "senest_bekraeftet": "2010-01-28",
    "lovskift_efter": []
   },
   {
-   "titel": "Manglende redegørelse for naturpåvirkning ved husdyrbrug nær Natura 2000-områder",
-   "gaeldende_praksis": "VVM-redegørelser, der berører internationale naturbeskyttelsesområder, skal opfylde særlige krav til faglig kvalitet, pålidelighed og detaljeringsgrad. De skal også redegøre for beregningsmetoder og usikkerheder. En summarisk redegørelse er ikke tilstrækkelig [1fce358f-add8-4746-90db-6a62488a2ad7#rs1].\n\nEn miljøgodkendelse af et husdyrbrug er utilstrækkeligt oplyst, når påvirkningen af Natura 2000-områder i oplandet, af udbringningsarealer i et Natura 2000-område eller af nærliggende ammoniakfølsomme heder ikke er vurderet. En konstatering af harmoni mellem plante- og husdyrproduktion er ikke en tilstrækkelig redegørelse [2ba9867a-59e5-4f17-b706-7bd180005f0c#rs2]. Kan virksomheden på grund af sin placering belaste omkringliggende natur, skal belastningen reduceres i det omfang, teknologien tillader, og manglende redegørelse herfor kan føre til ophævelse [025550f2-403d-4985-adbe-a664e4abc125#rs3]. En utilstrækkelig belysning af Natura 2000-områder og en nær B-målsat mose indgik også i grundlaget for ophævelse, hvor VVM ikke var iagttaget [1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs4].\n\nAfgørende fakta er ejendommens placering i oplandet til eller nær Natura 2000-områder og fraværet af enhver konkret vurdering.",
+   "titel": "VVM-pligt for eksisterende, ikke miljøvurderede anlæg og følgen af manglende VVM",
+   "gaeldende_praksis": "VVM-reglerne gælder som udgangspunkt også for eksisterende anlæg, der ikke tidligere er miljøvurderet, når de skal godkendes [81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs2]. EF-Domstolens fortolkning har virkning for ansøgninger indgivet efter den 8. september 2005 [1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs2]. At VVM-reglerne ikke er fulgt før en miljøgodkendelse, er som udgangspunkt en væsentlig tilblivelsesmangel, fordi reglerne sikrer offentlighedens inddragelse og en miljømæssig vurdering. Manglen kan kun undtagelsesvist lovliggøres, og ikke når det ikke kan udelukkes, at en VVM-procedure ville have haft betydning, fx fordi Natura 2000-påvirkningen ikke var belyst. Ophævelsens virkning kan dog udskydes [1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs4]. Nævnet har undladt at hjemvise ud fra en samlet vurdering, hvor udvidelserne var screenet to gange efter de dagældende regler, overgangsreglerne ikke tog stilling til fornyet behandling, og kommunen havde vurderet naturpåvirkningen [81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs2].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse på husdyrområdet er fra 2010.",
+   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2010 efter den dagældende samlebekendtgørelse.",
    "ledende": [
-    "2ba9867a-59e5-4f17-b706-7bd180005f0c#rs2",
-    "1fce358f-add8-4746-90db-6a62488a2ad7#rs1"
+    "1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs4",
+    "1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs2",
+    "81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs2"
    ],
-   "stoettende": [
-    "025550f2-403d-4985-adbe-a664e4abc125#rs3",
-    "1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs4"
-   ],
+   "stoettende": [],
    "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-3",
-   "periode_fra": "2001-05-23",
+   "id": "pl-b46dfda409fb3431fa4c-5",
+   "periode_fra": "2010-01-28",
    "periode_til": "2010-04-29",
    "senest_bekraeftet": "2010-04-29",
    "lovskift_efter": []
   },
   {
-   "titel": "Beviskrav og forsigtighed ved vurdering af påvirkning af Natura 2000-områder",
-   "gaeldende_praksis": "Et projekt kan ikke gennemføres, hvis det ikke ud fra objektive kriterier og den bedste videnskabelige viden uden rimelig tvivl kan fastslås, at det alene eller sammen med andre planer og projekter ikke vil forringe beskyttede naturtyper og levesteder eller forstyrre udpegningsarterne betydeligt. Usikkerhed om stoffers effekter, herunder kombinationseffekter, går ud over projektet [f6e63272-4b80-437b-8e27-71edecdf348d#rs1].\n\nAllerede i 2005 antog nævnet et særligt forsigtighedsprincip for internationalt udpegede områder [87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs4]. Generelle grænseværdier fastsat ud fra andre hensyn, fx Luftvejledningens humantoksikologisk begrundede B-værdier, fritager ikke for en konkret vurdering af konsekvenserne for de beskyttede arter [bc0e01da-34a5-4a1b-9191-25020da13350#rs5].\n\nGenerelle data, fx fra DOF-basen, kan ikke generelt afvises. Myndigheden skal dog kunne redegøre for, at de i den konkrete sag kan stå alene, særligt ved vindmøller tæt på et fuglebeskyttelsesområde uden konkrete fugleundersøgelser [1ae8a3cc-ad42-4ec3-9f66-5d0270f4cad1#rs4]. Mangler i habitatgrundlaget, som Planklagenævnet har konstateret i plansagen, må formodes også at have betydning for projekttilladelsen [56e45afd-0b6b-4ade-9bf3-4a47c4bd4097#rs3].",
+   "titel": "Afværgeforanstaltninger kan ikke indgå i screening eller væsentlighedsvurdering",
+   "gaeldende_praksis": "Med henvisning til EU-Domstolens praksis kan foranstaltninger, der skal undgå eller reducere skadelige virkninger på et Natura 2000-område, ikke tages i betragtning i væsentlighedsvurderingen [109ad91b-1266-415b-9c51-369dc4503362#rs2]. På samme måde kan der ikke stilles vilkår i en screeningsafgørelse, da det forskyder grænsen for væsentlig indvirkning. Er der behov for afværgeforanstaltninger, fx for bilag IV-arter som flagermus, skal myndigheden i stedet træffe afgørelse om miljøvurderingspligt [9f7451d1-0c83-4b53-b469-692e53df27ce#rs3]. Afgrænsningen af, hvornår et tiltag er en sådan foranstaltning, er ikke fastlagt [109ad91b-1266-415b-9c51-369dc4503362#rs2]. Forpligtelsen til afværgeforanstaltninger efter habitatreglerne gælder kun arter på bilag IV [5e6d0131-8beb-4707-b705-d55e35e53de2#rs4]. Det er derimod ikke en udskydelse af vurderingen, at blandingszonernes udstrækning også fastsættes i en senere udledningstilladelse, når vurderingen bygger på konkrete beregninger [109ad91b-1266-415b-9c51-369dc4503362#rs3].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "f6e63272-4b80-437b-8e27-71edecdf348d#rs1",
-    "1ae8a3cc-ad42-4ec3-9f66-5d0270f4cad1#rs4"
+    "9f7451d1-0c83-4b53-b469-692e53df27ce#rs3",
+    "109ad91b-1266-415b-9c51-369dc4503362#rs2"
    ],
    "stoettende": [
-    "87a9b2c5-b309-4944-966d-7e1e0d7e290c#rs4",
-    "bc0e01da-34a5-4a1b-9191-25020da13350#rs5",
-    "56e45afd-0b6b-4ade-9bf3-4a47c4bd4097#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-4",
-   "periode_fra": "2005-01-10",
-   "periode_til": "2022-07-05",
-   "senest_bekraeftet": "2022-07-05",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Myndighedens pligt til konkret at vurdere påvirkningen af Natura 2000-områder i afgørelsen",
-   "gaeldende_praksis": "Myndigheden skal udtrykkeligt og konkret forholde sig til påvirkningen af de Natura 2000-områder, som projektet kan påvirke. Ligger en del af en klapplads inden for et Natura 2000-område og et fuglebeskyttelsesområde, er det ikke nok kun at vurdere andre nærliggende områder [2fa99801-6b0e-4e8a-9716-fada126fa962#rs5]. Gennemgraves naturområder, der står i direkte forbindelse med naturområder inden for Natura 2000-afgrænsningen, skal myndigheden forholde sig til arterne på udpegningsgrundlaget og til eventuelt ændret vandgennemstrømning [233aa491-335e-4606-8509-2a82debbc924#rs10].\n\nVed screening af fredningsforslag er det en væsentlig mangel, hvis Natura 2000-vurderingen ikke udtrykkeligt fremgår [86def506-fa74-4b2a-bcc2-84897146b6dc#rs5]. Omvendt er afgørelsen tilstrækkeligt oplyst, når den beskriver beliggenheden i forhold til Natura 2000-området og vurderer, om der kan ske væsentlig påvirkning [ee3ce408-c085-42d4-afc2-53f28f9527ab#rs3]. Har myndigheden foretaget en konkret vurdering, tilsidesætter nævnet den som udgangspunkt ikke [1c5db096-7298-4c29-a75e-08fb04d37e12#rs5].\n\nUdfaldet afhænger af, om afgørelsen indeholder en konkret og udtrykkelig vurdering af de relevante områder.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "2fa99801-6b0e-4e8a-9716-fada126fa962#rs5",
-    "233aa491-335e-4606-8509-2a82debbc924#rs10",
-    "86def506-fa74-4b2a-bcc2-84897146b6dc#rs5"
-   ],
-   "stoettende": [
-    "ee3ce408-c085-42d4-afc2-53f28f9527ab#rs3",
-    "1c5db096-7298-4c29-a75e-08fb04d37e12#rs5"
-   ],
-   "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-5",
-   "periode_fra": "2016-03-29",
-   "periode_til": "2025-11-14",
-   "senest_bekraeftet": "2025-11-14",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Afværge- og afhjælpende foranstaltninger i væsentlighedsvurdering og screening",
-   "gaeldende_praksis": "Foranstaltninger, der skal undgå eller reducere et projekts skadelige virkninger på et Natura 2000-område, kan efter EU-Domstolens praksis ikke tages i betragtning ved væsentlighedsvurderingen. Nævnet tog ikke endeligt stilling til, om de konkrete tiltag var sådanne foranstaltninger [109ad91b-1266-415b-9c51-369dc4503362#rs2].\n\nTilsvarende kan der ikke stilles vilkår i en screeningsafgørelse, fordi det forskyder grænsen for væsentlig indvirkning. Er der behov for afværgeforanstaltninger, fx for bilag IV-arter som flagermus, skal der i stedet træffes afgørelse om miljøvurderingspligt [9f7451d1-0c83-4b53-b469-692e53df27ce#rs3].\n\nDet er ikke en udskydelse af vurderingen, at blandingszoners udstrækning også fastsættes i vilkår i en senere udledningstilladelse, når screeningen bygger på konkrete beregninger af blandingszonerne [109ad91b-1266-415b-9c51-369dc4503362#rs3]. Habitatreglernes afværgepligt omfatter kun arter på habitatdirektivets bilag IV [5e6d0131-8beb-4707-b705-d55e35e53de2#rs4].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "109ad91b-1266-415b-9c51-369dc4503362#rs2",
-    "9f7451d1-0c83-4b53-b469-692e53df27ce#rs3"
-   ],
-   "stoettende": [
-    "109ad91b-1266-415b-9c51-369dc4503362#rs3",
-    "5e6d0131-8beb-4707-b705-d55e35e53de2#rs4"
+    "5e6d0131-8beb-4707-b705-d55e35e53de2#rs4",
+    "109ad91b-1266-415b-9c51-369dc4503362#rs3"
    ],
    "afvigende": [],
    "id": "pl-b46dfda409fb3431fa4c-6",
@@ -267,28 +272,8 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Klagenævnets inddragelse af habitatkonsekvensvurderinger udarbejdet efter førsteinstansens afgørelse",
-   "gaeldende_praksis": "Har førsteinstansen anset en væsentlighedsvurdering for tilstrækkelig, inddrager nævnet ikke en habitatkonsekvensvurdering, som ansøger senere har fået udarbejdet. Vurderingen i lyset af en konsekvensvurdering bør i første omgang ligge hos førsteinstansen [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs4][f9fb8535-e458-4402-8744-05a8e4450d46#rs4]. Begge afgørelser er fra samme dag og har samme faktiske forløb (en kommunal afgørelse fra 2017 og en konsekvensvurdering fra 2020). Praksis hviler derfor reelt på ét sagskompleks.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "53227a29-5f0f-4b96-8ab7-f4480a71c798#rs4"
-   ],
-   "stoettende": [
-    "f9fb8535-e458-4402-8744-05a8e4450d46#rs4"
-   ],
-   "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-7",
-   "periode_fra": "2022-08-18",
-   "periode_til": "2022-08-18",
-   "senest_bekraeftet": "2022-08-18",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Projektafgrænsning – opsplitning, integrerede anlæg og aktiviteter uden for det ansøgte",
-   "gaeldende_praksis": "Projekter må ikke opdeles i delprojekter. Nødvendigt forbundne projekter skal vurderes som en helhed, og er de kronologisk adskilt, skal den samlede vurdering fremgå af de kumulative påvirkninger [42953eb1-5ef5-472d-a281-11bc7ea612a0#rs2].\n\nMyndigheden skal vurdere, om et udskilt tilknyttet anlæg er en integreret del af projektet. Eksempler er et dige, der skal beskytte ferieboliger mod oversvømmelse [a31be082-3a60-47f0-bfef-b9b9da959cdb#rs3], og landanlæg, som en tilladelse på søterritoriet forudsætter [9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs5]. En påtænkt byudvikling af et ryddet skovareal skal screenes i kumulation med rydningen [96327b5a-fe53-42f8-81da-4b27b1221043#rs2]. Projektbeskrivelsen skal omfatte fysiske elementer som et hegn, hvis projektet forudsætter et sådant [c90fc16b-8d12-41df-9049-724cb9560517#rs2]. Screeningsafgørelsen skal vedrøre det projekt, der faktisk er ansøgt om [5a934cad-b812-480c-9c8f-b4b20544ad54#rs2].\n\nOmvendt afgrænses projektet til de aktiviteter, det omfatter. Nedlæggelse af et andet anlæg kan kun indgå i den kumulative vurdering, ikke i 'i sig selv'-vurderingen [03b674bc-b4c7-46e0-bf38-ae1bc34f3b42#rs2]. Aktiviteter, der ikke er ansøgt, fx vandsport eller tiltag, som lokalplanen muliggør, skal ikke indgå i vurderingen af projektet [c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs3][85571f49-6e8c-4517-87d5-d545434e198f#rs5].\n\nAfgørende er, om den anden aktivitet er en forudsætning for eller nødvendigt forbundet med det ansøgte projekt.",
+   "titel": "Projektafgrænsning – samlet projekt og opsplitning",
+   "gaeldende_praksis": "Det er i strid med miljøvurderingslovens formål at dele et projekt op i delprojekter. Nødvendigt forbundne projekter skal vurderes som en helhed, og er de adskilt i tid, skal den samlede vurdering fremgå af de kumulative påvirkninger [42953eb1-5ef5-472d-a281-11bc7ea612a0#rs2]. Myndigheden skal derfor vurdere, om et tilknyttet anlæg, der er udskilt til en særskilt afgørelse, fx et dige til beskyttelse mod oversvømmelse, er en integreret del af projektet [a31be082-3a60-47f0-bfef-b9b9da959cdb#rs3]. Den skal også vurdere, om landanlæg og anlæg på søterritoriet udgør ét projekt, særligt når tilladelsen forudsætter landdelen [9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs5]. En skovrydning skal screenes sammen med en påtænkt byudvikling, når denne fremgår af sagen [96327b5a-fe53-42f8-81da-4b27b1221043#rs2]. Ansøgningen skal beskrive alle projektets fysiske elementer, herunder et hegn, hvis projektet forudsætter et [c90fc16b-8d12-41df-9049-724cb9560517#rs2]. Screeningen skal angå det projekt, der faktisk er ansøgt om, og uoverensstemmelser om omfanget skal afklares [5a934cad-b812-480c-9c8f-b4b20544ad54#rs2]. Habitatvurderingen afgrænses dog til projektets egne aktiviteter. Nedlæggelse af et andet anlæg kan kun indgå i den kumulative del af vurderingen [03b674bc-b4c7-46e0-bf38-ae1bc34f3b42#rs2]. Det afgørende er, om anlæggene er funktionelt forbundne eller forudsætter hinanden.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -296,50 +281,48 @@
    "ledende": [
     "42953eb1-5ef5-472d-a281-11bc7ea612a0#rs2",
     "a31be082-3a60-47f0-bfef-b9b9da959cdb#rs3",
-    "c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs3",
-    "03b674bc-b4c7-46e0-bf38-ae1bc34f3b42#rs2"
+    "9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs5"
    ],
    "stoettende": [
     "96327b5a-fe53-42f8-81da-4b27b1221043#rs2",
-    "9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs5",
     "c90fc16b-8d12-41df-9049-724cb9560517#rs2",
-    "85571f49-6e8c-4517-87d5-d545434e198f#rs5",
-    "5a934cad-b812-480c-9c8f-b4b20544ad54#rs2"
+    "5a934cad-b812-480c-9c8f-b4b20544ad54#rs2",
+    "03b674bc-b4c7-46e0-bf38-ae1bc34f3b42#rs2"
    ],
    "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-8",
+   "id": "pl-b46dfda409fb3431fa4c-7",
    "periode_fra": "2013-05-07",
    "periode_til": "2026-10-28",
    "senest_bekraeftet": "2026-10-28",
    "lovskift_efter": []
   },
   {
-   "titel": "Kumulative virkninger – hvilke andre projekter og forureningskilder skal inddrages",
-   "gaeldende_praksis": "Det kan ikke kræves, at kumulative virkninger vurderes i forhold til alle øvrige projekter i området. Kun projekter, der er relevante for en væsentlig forøgelse af påvirkningerne, skal inddrages [bc4708b3-1fd6-4d50-87a0-0b1d1df3f520#rs7]. Planlagte projekter, der endnu ikke er konkretiseret med fast placering eller udformning, skal ikke inddrages. En eventuel kumulativ påvirkning belyses, når det andet projekt gennemføres [65a62dca-04eb-4c66-b204-b2f57dce7179#rs7][f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs4].\n\nVurderer myndigheden merdepositionen af kvælstof lagt til baggrundsdepositionen i forhold til tålegrænsen, er der foretaget en kumulativ vurdering, fordi baggrundsdepositionen omfatter kumulative kilder [1b800739-7d93-4eb4-8c07-d47a23680175#rs2]. I samme sag kunne depositionsberegningerne bygge på grænseværdier, erfarede emissioner og standardiserede BREF-beregninger frem for worst case [1b800739-7d93-4eb4-8c07-d47a23680175#rs3]. Nedlæggelse af andre anlæg hører til den kumulative del af habitatvurderingen [03b674bc-b4c7-46e0-bf38-ae1bc34f3b42#rs2].",
+   "titel": "Kumulative virkninger – hvilke andre projekter og aktiviteter skal inddrages",
+   "gaeldende_praksis": "Myndigheden skal ikke inddrage alle øvrige projekter i området i den kumulative vurdering. Kun projekter, der er relevante for en væsentlig forøgelse af påvirkningerne sammen med projektet, skal med [bc4708b3-1fd6-4d50-87a0-0b1d1df3f520#rs7]. Planer for et andet projekt, der endnu ikke er konkretiseret med placering eller udformning, skal ikke inddrages. En eventuel kumulativ påvirkning belyses, når det andet projekt gennemføres [65a62dca-04eb-4c66-b204-b2f57dce7179#rs7][f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs4]. Aktiviteter, der ikke indgår i ansøgningen, fx vandsport eller tiltag som lokalplanen muliggør, skal ikke medtages i vurderingen af projektet [c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs3][85571f49-6e8c-4517-87d5-d545434e198f#rs5]. Kumulation kan i øvrigt håndteres ved at sammenholde merbelastningen med baggrundsbelastningen [1b800739-7d93-4eb4-8c07-d47a23680175#rs2]. Det afgørende er, hvor konkret og relevant det andet projekt er på afgørelsestidspunktet.",
    "udvikling": null,
-   "styrke": "begyndende",
+   "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "bc4708b3-1fd6-4d50-87a0-0b1d1df3f520#rs7",
-    "1b800739-7d93-4eb4-8c07-d47a23680175#rs2",
+    "65a62dca-04eb-4c66-b204-b2f57dce7179#rs7",
     "f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs4"
    ],
    "stoettende": [
-    "65a62dca-04eb-4c66-b204-b2f57dce7179#rs7",
-    "1b800739-7d93-4eb4-8c07-d47a23680175#rs3",
-    "03b674bc-b4c7-46e0-bf38-ae1bc34f3b42#rs2"
+    "c0b2ee2e-c342-45d6-8c65-0d4aa6e72b7c#rs3",
+    "85571f49-6e8c-4517-87d5-d545434e198f#rs5",
+    "1b800739-7d93-4eb4-8c07-d47a23680175#rs2"
    ],
    "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-9",
-   "periode_fra": "2013-05-07",
+   "id": "pl-b46dfda409fb3431fa4c-8",
+   "periode_fra": "2021-03-17",
    "periode_til": "2026-08-07",
    "senest_bekraeftet": "2026-08-07",
    "lovskift_efter": []
   },
   {
    "titel": "Nævnet prøver ikke projektets hensigtsmæssighed eller valget mellem alternativer",
-   "gaeldende_praksis": "Miljøvurderingsreglerne stiller alene krav til beslutningsgrundlaget og procedurerne. De fastlægger ikke grænser for, hvad myndigheder kan beslutte af politiske, økonomiske eller andre grunde. Nævnet kan derfor ikke prøve, om det valgte projekt er hensigtsmæssigt frem for alternativer [b5fd5339-b8e2-4802-ab2c-64a52e54bf12#rs8][afcb4459-c12e-4a2a-aa5a-cca43b027851#rs5]. Nævnet kan heller ikke prøve projektets nødvendighed eller bygherrens valg af rådgiver [b650aeb0-ca3e-4f84-8d23-dd8bc3485c65#rs13]. Tilsvarende kan nævnet kun tage stilling til forhold, der er omfattet af den påklagede afgørelse. Vurderinger i tidligere planprocesser har ikke selvstændig betydning [ff0065b9-4467-479a-b1cc-815e6df7601e#rs3].",
+   "gaeldende_praksis": "Miljøvurderingsreglerne stiller krav til beslutningsgrundlaget og procedurerne. De sætter ikke grænser for, hvad myndigheden kan beslutte af politiske, økonomiske eller andre grunde. Nævnet prøver derfor ikke, om projektet er hensigtsmæssigt eller nødvendigt, om et alternativ ville være bedre, eller hvilken rådgiver bygherren har valgt [b5fd5339-b8e2-4802-ab2c-64a52e54bf12#rs8][afcb4459-c12e-4a2a-aa5a-cca43b027851#rs5][b650aeb0-ca3e-4f84-8d23-dd8bc3485c65#rs13]. Nævnet tager kun stilling til forhold, der er omfattet af den påklagede afgørelse. Hvad der blev vurderet i tidligere planprocesser, har ikke selvstændig betydning [ff0065b9-4467-479a-b1cc-815e6df7601e#rs3].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -353,66 +336,39 @@
     "ff0065b9-4467-479a-b1cc-815e6df7601e#rs3"
    ],
    "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-10",
+   "id": "pl-b46dfda409fb3431fa4c-9",
    "periode_fra": "2022-11-16",
    "periode_til": "2026-06-23",
    "senest_bekraeftet": "2026-06-23",
    "lovskift_efter": []
   },
   {
-   "titel": "Støj fra skydebaner og motorsportsbaner – beregning frem for måling og krav til støjrapporten",
-   "gaeldende_praksis": "Støj fra skydebaner og motorsportsbaner bestemmes som altovervejende hovedregel ved beregning efter de relevante vejledninger, fordi målinger er forbundet med stor usikkerhed og ikke anses for mere troværdige [4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs2][888a7b0d-914e-4e3d-b907-61d7d85308e7#rs5]. Målinger kan være nødvendige i særlige tilfælde, fx ved væsentlig tvivl om bevoksningens virkning, betydende refleksion, overlydsknald eller kompliceret topografi [4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs2].\n\nEn støjrapport anses for retvisende, når den følger vejledning nr. 2/1995 og sædvanlig praksis og opfylder afrapporteringskravene i kvalitetsbekendtgørelsen. For flugtskydebaner regnes med 30 graders elevation og medvind [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs2]. Terrænet skal indgå, og de nyeste kildedata skal anvendes [4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs3].\n\nDer er ikke krav om akkrediteret firma, når metoden og godkendte data er anvendt. Konservative forudsætninger, fx fri linje fra alle standpladser, kan sandsynliggøre, at vilkårene overholdes [1c5db096-7298-4c29-a75e-08fb04d37e12#rs4]. Viser tilsyn betydende refleksion, kan kommunen fastsætte yderligere vilkår [4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs3].",
+   "titel": "Klagenævnets inddragelse af habitatkonsekvensvurdering udarbejdet efter førsteinstansens afgørelse",
+   "gaeldende_praksis": "Har førsteinstansen anset en væsentlighedsvurdering for tilstrækkelig og ikke haft lejlighed til at forholde sig til en senere udarbejdet habitatkonsekvensvurdering, inddrager nævnet ikke konsekvensvurderingen. Vurderingen bør i første omgang ligge hos førsteinstansen [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs4][f9fb8535-e458-4402-8744-05a8e4450d46#rs4]. Praksis bygger på én sag, hvor konsekvensvurderingen fra 2020 lå efter kommunens afgørelse fra 2017.",
    "udvikling": null,
-   "styrke": "begyndende",
+   "styrke": "enkeltstaaende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs2",
-    "4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs3",
-    "f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs2"
+    "53227a29-5f0f-4b96-8ab7-f4480a71c798#rs4"
    ],
    "stoettende": [
-    "1c5db096-7298-4c29-a75e-08fb04d37e12#rs4",
-    "888a7b0d-914e-4e3d-b907-61d7d85308e7#rs5"
+    "f9fb8535-e458-4402-8744-05a8e4450d46#rs4"
    ],
    "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-11",
-   "periode_fra": "2016-03-29",
-   "periode_til": "2025-07-11",
-   "senest_bekraeftet": "2025-07-11",
+   "id": "pl-b46dfda409fb3431fa4c-10",
+   "periode_fra": "2022-08-18",
+   "periode_til": "2022-08-18",
+   "senest_bekraeftet": "2022-08-18",
    "lovskift_efter": []
   },
   {
-   "titel": "Støjgrænser, skydetider og træningsdage for skydebaner og motorsportsbaner",
-   "gaeldende_praksis": "Ved skydebaner anvendes skydebanevejledningen, som ikke opererer med områdetyper. Det maksimale støjbidrag gælder ved den mest støjbelastede bolig, uanset boligens områdetype efter støjvejledningen [1c5db096-7298-4c29-a75e-08fb04d37e12#rs2]. Skydetider fastsættes konkret ud fra vejledningens sammenhæng mellem støjniveau og antal skydedage og -tidsrum: jo højere støjbelastning, desto færre skydedage. Det gælder også for eksisterende, lovligt etablerede baner. Vilkår inden for vejledningens rammer accepteres [1c5db096-7298-4c29-a75e-08fb04d37e12#rs3][4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs4]. Vilkår om opsamling af lerdueskår efter standardvilkårene accepteres [1c5db096-7298-4c29-a75e-08fb04d37e12#rs6].\n\nVed motorsportsbaner kan der af hensyn til omboende ikke vilkårligt veksles mellem antallet af træningsdage fra uge til uge. Vekslen kan dog accepteres ved et konkret begrundet behov, skærpede støjgrænser, dokumenteret overholdelse, egenkontrol og forudsigelighed via en fast ugedag [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs8]. Sikkerhedsforhold ved skydebaner hører under politiet og kan ikke reguleres i miljøgodkendelsen [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs4",
-    "1c5db096-7298-4c29-a75e-08fb04d37e12#rs3",
-    "888a7b0d-914e-4e3d-b907-61d7d85308e7#rs8"
-   ],
-   "stoettende": [
-    "1c5db096-7298-4c29-a75e-08fb04d37e12#rs2",
-    "1c5db096-7298-4c29-a75e-08fb04d37e12#rs6",
-    "f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-12",
-   "periode_fra": "2016-03-29",
-   "periode_til": "2025-07-11",
-   "senest_bekraeftet": "2025-07-11",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Lugtgener fra husdyrbrug – afstandskrav og geneafstande",
-   "gaeldende_praksis": "Nævnet vurderer lugtgener ud fra vejledende afstandskrav og geneafstande og stiller ikke egentlige lugtemissionsgrænseværdier, fordi geneafstandsberegningerne er velegnede til at vurdere væsentlige gener [01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs2]. Ligger nærmeste nabo væsentligt uden for den beregnede geneafstand, eller er alle geneafstande overholdt, er der ikke grundlag for yderligere lugtvilkår eller OML-beregninger [9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs2][1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6].\n\nI den samlede vurdering indgår også vindretning, flytning af lugtcentrum og fravær af naboklager [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2]. Lugtcentrum fastlægges skønsmæssigt ud fra bygningsmassen og dyrenes fordeling. Beboere på en nabolandbrugsejendom må tåle mere lugt [799740dc-0fa2-4dae-8418-28c096096c1e#rs1]. Ligger husdyrbruget meget tæt på naboer, kan kommunen kræve lugtberegninger ud fra den værst tænkelige belastning [01924c86-3774-46ba-a2c0-77835d54a476#rs1].",
-   "udvikling": "I 2004 brugte nævnet afstandskravene i vejledning nr. 4/1997 med de tidligere omregningsfaktorer, halveret for boliger i det åbne land [b7dcc398-d050-48cb-b404-96065c123b81#rs3]. Fra 2010 anvendte nævnet geneafstande efter FMK-metoden under husdyrgodkendelsesbekendtgørelsen [01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs2][1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6]. Skiftet følger af nye regler og vejledninger og ikke af en ændret tilgang hos nævnet.",
+   "titel": "Lugtgener fra husdyrbrug – geneafstande og vilkår",
+   "gaeldende_praksis": "Nævnet vurderer lugtgener ud fra en samlet vurdering med vejledende afstandskrav og geneafstande som målestok. Tidligere var det vejledning 4/1997 med halvering for boliger i det åbne land [b7dcc398-d050-48cb-b404-96065c123b81#rs3], senere FMK-vejledningens geneafstande [01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs2][1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6]. Nævnet stiller ikke egentlige lugtemissionsgrænseværdier, fordi FMK-beregningerne er velegnede til at vurdere væsentlige gener [01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs2]. Ligger nærmeste nabo væsentligt uden for geneafstanden, er der ikke grundlag for krav om OML-beregninger eller lugtgrænseværdier [9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs2]. Ved den samlede vurdering indgår også vindretning, flytning af lugtcentrum og om naboer har klaget [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2]. Lugtcentrum fastlægges skønsmæssigt ud fra bygningsmasse og dyrenes fordeling. Beboere på en landbrugsejendom må tåle mere lugt [799740dc-0fa2-4dae-8418-28c096096c1e#rs1]. Ligger brugets placering meget tæt på naboer, kan kommunen kræve lugtberegninger ud fra den værst tænkelige belastning [01924c86-3774-46ba-a2c0-77835d54a476#rs1]. Oplysninger om dyretætheden i området har ikke i sig selv ført til en anden vurdering [b7dcc398-d050-48cb-b404-96065c123b81#rs3].",
+   "udvikling": "I 2004 anvendtes vejledning 4/1997 [b7dcc398-d050-48cb-b404-96065c123b81#rs3], fra 2010 FMK-vejledningen og husdyrgodkendelsesbekendtgørelsens bilag 3 [01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs2][799740dc-0fa2-4dae-8418-28c096096c1e#rs1]. Det er et skift i retsgrundlag, ikke i nævnets tilgang.",
    "styrke": "fast_praksis",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2010 og bygger på husdyrgodkendelsesbekendtgørelsen fra 2009 og FMK-vejledningen.",
+   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2010 og bygger på den dagældende husdyrgodkendelsesbekendtgørelse og FMK-vejledning.",
    "ledende": [
     "01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs2",
     "9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs2",
@@ -421,122 +377,105 @@
    "stoettende": [
     "b7dcc398-d050-48cb-b404-96065c123b81#rs3",
     "ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2",
-    "01924c86-3774-46ba-a2c0-77835d54a476#rs1",
-    "1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6"
+    "1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6",
+    "01924c86-3774-46ba-a2c0-77835d54a476#rs1"
    ],
    "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-13",
+   "id": "pl-b46dfda409fb3431fa4c-11",
    "periode_fra": "2004-06-28",
    "periode_til": "2010-06-07",
    "senest_bekraeftet": "2010-06-07",
    "lovskift_efter": []
   },
   {
-   "titel": "Konkrete vilkår om staldhygiejne og vedligeholdelse i husdyrgodkendelser",
-   "gaeldende_praksis": "En miljøgodkendelse bør bygge på konkrete, dokumenterbare vilkår frem for en henvisning til godt landmandskab. Nævnet har derfor indsat vilkår om staldhygiejne og om kontrol, vedligeholdelse og rengøring af ventilationsanlæg [592b48ad-c079-4529-aa7a-8dd8b50484e0#rs6]. Fordi FMK-vejledningens genekriterier forudsætter god staldhygiejne, supplerer nævnet efter sin praksis godkendelserne med vilkår herom [01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs8][ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2].",
+   "titel": "BAT ved husdyrbrug",
+   "gaeldende_praksis": "Nævnet vurderer BAT ud fra en samlet vurdering af produktionsforhold og driftsanlæg. Der lægges vægt på staldindretning (fx delvis spaltegulv, skrabere), fodringsteknik (nedsat protein, fasefodring, fytase) og krav til udbringning og efterafgrøder [592b48ad-c079-4529-aa7a-8dd8b50484e0#rs1][ebe7d3c8-b580-4403-8372-877a312ccd7c#rs1][1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs5]. BAT-byggeblade og BREF-dokumentet bruges som målestok. En staldtype med højere ammoniakemission end den BAT-anerkendte løsning er ikke BAT, og der kan stilles vilkår om BAT-staldsystem eller teknologi med mindst samme effekt [01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs7]. I de øvrige sager fandt nævnet ikke grundlag for yderligere BAT-krav [592b48ad-c079-4529-aa7a-8dd8b50484e0#rs1][ebe7d3c8-b580-4403-8372-877a312ccd7c#rs1]. Foreligger der ingen BAT-konklusion eller BREF, må BAT fastlægges ved en individuel vurdering [ac4ecf85-83c8-4a64-9429-bcd51350fdf4#rs4]. Det er sket i en sag om spildevand.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis hviler på afgørelser fra 2009-2010 efter den dagældende FMK-vejledning.",
-   "ledende": [
-    "592b48ad-c079-4529-aa7a-8dd8b50484e0#rs6",
-    "01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs8"
-   ],
-   "stoettende": [
-    "ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-14",
-   "periode_fra": "2009-09-28",
-   "periode_til": "2010-01-21",
-   "senest_bekraeftet": "2010-01-21",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Bedste tilgængelige teknik (BAT) ved husdyrbrug",
-   "gaeldende_praksis": "Nævnet vurderer BAT ud fra en samlet vurdering af produktionsforhold og driftsanlæg. Der lægges vægt på staldindretning (delvis spaltegulv, skrabere), fodringsteknik (nedsat protein, fasefodring, fytase) og krav til udbringning, efterafgrøder og fosforbalance [592b48ad-c079-4529-aa7a-8dd8b50484e0#rs1][ebe7d3c8-b580-4403-8372-877a312ccd7c#rs1][1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs5]. BAT-byggeblade og BREF-dokumentet bruges som målestok. En staldtype med højere ammoniakemission end den BAT-anerkendte løsning er ikke BAT, og der kan stilles vilkår om et BAT-staldsystem eller teknologi med mindst samme effekt [01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs7].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2010 og bygger på BREF-dokumentet fra 2003.",
+   "aktualitet_begrundelse": "Afgørelserne om husdyrbrug er fra 2009-2010 og bygger på BREF-dokumentet fra 2003.",
    "ledende": [
     "01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs7",
     "ebe7d3c8-b580-4403-8372-877a312ccd7c#rs1"
    ],
    "stoettende": [
     "592b48ad-c079-4529-aa7a-8dd8b50484e0#rs1",
-    "1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs5"
+    "1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs5",
+    "ac4ecf85-83c8-4a64-9429-bcd51350fdf4#rs4"
    ],
    "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-15",
+   "id": "pl-b46dfda409fb3431fa4c-12",
    "periode_fra": "2009-09-28",
-   "periode_til": "2010-04-29",
-   "senest_bekraeftet": "2010-04-29",
+   "periode_til": "2024-07-05",
+   "senest_bekraeftet": "2024-07-05",
    "lovskift_efter": []
   },
   {
-   "titel": "VVM-pligt for eksisterende anlæg og følgerne af manglende VVM",
-   "gaeldende_praksis": "EF-Domstolens fortolkning om VVM-pligt for eksisterende, ikke miljøvurderede anlæg får virkning for ansøgninger indgivet efter den 8. september 2005 [1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs2]. Manglende VVM før en miljøgodkendelse er som udgangspunkt en væsentlig tilblivelsesmangel, og lovliggørelse kan kun ske ved helt særlige omstændigheder. Ophævelsens virkning kan dog udskydes [1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs4].\n\nNævnet kan undlade at hjemvise efter en samlet vurdering. Det skete i en sag, hvor udvidelserne var VVM-screenet to gange efter de dagældende regler, overgangsreglerne ikke tog stilling til fornyet behandling, og kommunen havde vurderet naturpåvirkningen [81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs2]. Forskellen i udfald forklares af, om der forelå tidligere screeninger og en reel naturvurdering.",
+   "titel": "Konkrete vilkår om staldhygiejne i husdyrgodkendelser",
+   "gaeldende_praksis": "En miljøgodkendelse bør bygge på konkrete og dokumenterbare vilkår frem for en henvisning til godt landmandskab [592b48ad-c079-4529-aa7a-8dd8b50484e0#rs6]. FMK-vejledningens genekriterier forudsætter god staldhygiejne. Nævnet indsætter derfor efter sin praksis vilkår om staldhygiejne og om kontrol, vedligeholdelse og rengøring af ventilationsanlæg, hvis de mangler [592b48ad-c079-4529-aa7a-8dd8b50484e0#rs6][ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2][01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs8]. Egenkontrolvilkår skal kunne dokumentere udvaskningsvilkår, men bør ikke binde til en bestemt beregningsmodel [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs4].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2010 efter den dagældende samlebekendtgørelse.",
+   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2009-2010 efter den dagældende FMK-vejledning.",
    "ledende": [
-    "1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs4",
-    "81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs2"
+    "01332bfb-38c7-4550-ac7c-7a9e221ab8e6#rs8",
+    "592b48ad-c079-4529-aa7a-8dd8b50484e0#rs6"
    ],
    "stoettende": [
-    "1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs2"
+    "ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2",
+    "ebe7d3c8-b580-4403-8372-877a312ccd7c#rs4"
    ],
    "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-16",
-   "periode_fra": "2010-01-28",
-   "periode_til": "2010-04-29",
-   "senest_bekraeftet": "2010-04-29",
+   "id": "pl-b46dfda409fb3431fa4c-13",
+   "periode_fra": "2009-09-28",
+   "periode_til": "2010-01-21",
+   "senest_bekraeftet": "2010-01-21",
    "lovskift_efter": []
   },
   {
-   "titel": "Mangler i VVM-redegørelser og miljørapporter – tilstrækkelighed og væsentlighed",
-   "gaeldende_praksis": "Nævnet vurderer, om beslutningsgrundlaget giver offentligheden og beslutningstagerne mulighed for at danne sig en selvstændig mening.\n\nVisualiseringer kræves ikke, men skal være korrekte og gennemarbejdede, hvis de udarbejdes, og usikkerheder bør oplyses [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs8]. Faktuelle fejl, fx i nabolister og afstandstabeller, kan være mangler, men er ikke væsentlige, når de berørte boliger ligger uden for påvirkningsområderne, og de præcise data fremgår af beregningerne [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs9].\n\nPå planniveau kan et kvalitativt datagrundlag og et 0-alternativ svarende til de gældende rammer være tilstrækkeligt, når kriterier og indikatorer er angivet, og risikoområder er konkret identificeret [a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs6][a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs7]. Støjberegninger efter en anerkendt metode suppleret med kontrolmåling er tilstrækkelige [e095d380-6d40-488b-b087-39b26f0ca405#rs7]. Der er ikke sprogkrav til undersøgelser, når de relevante oplysninger er tilgængelige på dansk i rapporten [b650aeb0-ca3e-4f84-8d23-dd8bc3485c65#rs8].",
+   "titel": "Støj fra skydebaner og motorsportsbaner – beregning, støjrapporter og skydetider",
+   "gaeldende_praksis": "Støj fra skydebaner og motorsportsbaner bestemmes som altovervejende hovedregel ved beregning, fordi målinger er usikre og ikke mere troværdige [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs5][4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs2]. Målinger kan være nødvendige i særlige tilfælde, fx ved væsentlig tvivl om bevoksning, betydende refleksion, overlydsknald eller kompliceret topografi [4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs2]. En støjrapport anses for retvisende, når den følger vejledning nr. 2/1995 og sædvanlig praksis, opfylder afrapporteringskravene i kvalitetsbekendtgørelsen og bruger de nyeste kildedata. Ved flugtskydning regnes med 30 graders elevation og medvind [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs2][4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs3]. Beregningerne skal ikke udføres af et akkrediteret firma [1c5db096-7298-4c29-a75e-08fb04d37e12#rs4]. Konservative forudsætninger, fx fri linje fra alle standpladser, kan sandsynliggøre, at vilkårene overholdes [1c5db096-7298-4c29-a75e-08fb04d37e12#rs4]. Ved skydebaner bruges skydebanevejledningen og ikke den generelle støjvejledning's områdetyper [1c5db096-7298-4c29-a75e-08fb04d37e12#rs2]. Skydetider fastsættes konkret efter vejledningens sammenhæng mellem støjniveau ved den mest belastede bolig og antal skydedage, også for eksisterende baner [1c5db096-7298-4c29-a75e-08fb04d37e12#rs3][4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs4]. Ved motorsport kan der ikke vilkårligt veksles mellem antal træningsdage. Det er dog accepteret ved et konkret begrundet behov, skærpede grænser, dokumenteret overholdelse og forudsigelighed for naboerne [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs8].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs2",
+    "4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs3",
+    "4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs4",
+    "f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs2"
+   ],
+   "stoettende": [
+    "1c5db096-7298-4c29-a75e-08fb04d37e12#rs2",
+    "1c5db096-7298-4c29-a75e-08fb04d37e12#rs3",
+    "1c5db096-7298-4c29-a75e-08fb04d37e12#rs4",
+    "888a7b0d-914e-4e3d-b907-61d7d85308e7#rs5",
+    "888a7b0d-914e-4e3d-b907-61d7d85308e7#rs8"
+   ],
+   "afvigende": [],
+   "id": "pl-b46dfda409fb3431fa4c-14",
+   "periode_fra": "2016-03-29",
+   "periode_til": "2025-07-11",
+   "senest_bekraeftet": "2025-07-11",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Grænser for, hvad en miljøgodkendelse kan regulere",
+   "gaeldende_praksis": "Sikkerhedsforhold ved skydebaner, herunder sikkerhedsafstande, varetages af politiet og kan ikke reguleres i en miljøgodkendelse [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1]. Trafiksikkerhed og gener fra transport på offentlig vej kan heller ikke reguleres. Der kan kun stilles vilkår om adgangsveje og tidspunkter for til- og frakørsel [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs3].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs9",
-    "a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs7"
+    "4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs3",
+    "f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1"
    ],
-   "stoettende": [
-    "9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs8",
-    "a32495bc-6f17-4d1e-94f1-ec4690a109c7#rs6",
-    "e095d380-6d40-488b-b087-39b26f0ca405#rs7",
-    "b650aeb0-ca3e-4f84-8d23-dd8bc3485c65#rs8"
-   ],
+   "stoettende": [],
    "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-17",
-   "periode_fra": "2017-11-22",
-   "periode_til": "2026-06-23",
-   "senest_bekraeftet": "2026-06-23",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Indvirkningens grænseoverskridende karakter",
-   "gaeldende_praksis": "Kriteriet 'indvirkningens grænseoverskridende karakter' i miljøvurderingsloven henviser til påvirkning på tværs af landegrænser og ikke på tværs af matrikler [7c03db57-79d9-49f6-acfc-3d08fee98fe0#rs2]. Ved en afstand på mere end 80 km til nabolandets grænse har nævnet ikke tilsidesat vurderingen af, at grænseoverskridende påvirkning ikke kunne påregnes [37b858f7-1eb8-4df5-a5fc-11c51de9313a#rs4].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "7c03db57-79d9-49f6-acfc-3d08fee98fe0#rs2"
-   ],
-   "stoettende": [
-    "37b858f7-1eb8-4df5-a5fc-11c51de9313a#rs4"
-   ],
-   "afvigende": [],
-   "id": "pl-b46dfda409fb3431fa4c-18",
-   "periode_fra": "2021-06-08",
-   "periode_til": "2024-03-05",
-   "senest_bekraeftet": "2024-03-05",
+   "id": "pl-b46dfda409fb3431fa4c-15",
+   "periode_fra": "2020-12-17",
+   "periode_til": "2023-06-28",
+   "senest_bekraeftet": "2023-06-28",
    "lovskift_efter": []
   }
  ]

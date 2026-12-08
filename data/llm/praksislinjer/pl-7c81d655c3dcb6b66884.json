@@ -6,7 +6,7 @@
   "key": "miljoevurdering",
   "klynge": 17
  },
- "antal_udsagn": 139,
+ "antal_udsagn": 147,
  "input_ids": [
   "6391cf29-4a23-49cc-86fe-19a69b2629a7#rs8",
   "0a357b4e-558b-4a45-8a59-02834a611c32#rs5",
@@ -29,14 +29,22 @@
   "9275aa2a-f443-4658-a657-ea8a2da626e1#rs2",
   "63c0f9b5-0e48-4693-a5f7-ec32728e35db#rs2",
   "ff08ce50-0b7a-4343-9aaf-76d8f99e2347#rs1",
+  "70c7b90a-9cf2-4807-9db3-9a51bfb2f5f0#rs2",
   "20ac019a-9ded-421c-bc21-9979f4a9ba80#rs3",
+  "762cc3bd-a46b-47ba-b102-576900864e82#rs4",
   "b5427ccf-ec87-41a7-a1fd-2a65d2af3362#rs1",
   "14ed34ca-4ad5-4b88-b327-c4f2447b9076#rs2",
   "215e1da8-4828-4cf8-b88b-83b6437cc55b#rs1",
   "daa1c5c2-4cfa-456e-87a6-17ce1ac2a1dc#rs2",
   "ddd7feaf-51c6-4a15-ab01-a2005d0340b3#rs1",
+  "2b525878-78c4-40fe-bc05-0115c8eea7f5#rs1",
+  "2b525878-78c4-40fe-bc05-0115c8eea7f5#rs2",
+  "69db386a-ef4f-458c-9ae8-a6e5ca6fa99f#rs1",
+  "147fda50-bbf9-4a6c-9c5a-9026a4c83f4a#rs2",
   "ba53958b-9c37-4fc7-9619-7696e14431cc#rs2",
   "9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs4",
+  "d198bd4e-d642-4cf6-90ae-db9038177734#rs3",
+  "c52917ec-fe7a-43e7-bd24-1a4ab76591d7#rs4",
   "4546ee18-2903-4cb3-bbd8-de866f325806#rs1",
   "1b800739-7d93-4eb4-8c07-d47a23680175#rs4",
   "0c2abdc4-59fd-4b48-86d4-13367d6b26f4#rs2",
@@ -148,70 +156,59 @@
   "cd0a941f-e479-43f1-8722-4df481a3c737#rs1",
   "27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs1"
  ],
- "input_hash": "ba58f4718cb763a5",
+ "input_hash": "e9d9252d3dc1142e",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_01839Zz1sK7yFxP3Y5GPqsRF",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 55074,
-  "output_tokens": 12002,
+  "input_tokens": 58471,
+  "output_tokens": 13991,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-08T06:57:01",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Prøvelsens omfang ved screeningsafgørelser – kun retlige spørgsmål, ikke skøn og hensigtsmæssighed\",\"gaeldende_praksis\":\"Ved klager over screeningsafgørelser prøver nævnet kun retlige spørgsmål. Det omfatter afgørelsens lovlighed og gyldighed, herunder lovfortolkning og forvaltningsretlige regler og grundsætninger om saglighed, lighed, proportionalitet, habilitet, begrundelse og sagens oplysning [U28] [U29] [U60] [U85] [U88] [U126] [U134]. Uden for prøvelsen falder myndighedens konkrete skøn og afvejning af hensyn [U46] [U49] [U133] og spørgsmålet om, hvorvidt en lovlig afgørelse er hensigtsmæssig eller rimelig over for fx omboende [U43] [U62] [U92] [U98]. Det gælder også politiske beslutninger og projektets nødvendighed [U31] [U129] [U139], ejendomsværditab og erstatning [U8] [U35] [U38], bygherrens valg af teknisk løsning [U22] [U43], projektelementer og supplerende foranstaltninger [U52] [U91] [U122] samt afvejningen af ansøgers økonomiske interesser over for lokalområdets miljø [U110]. Begrundelsen er, at miljøvurderingsloven kun stiller krav til beslutningsgrundlaget og procedurerne, ikke til hvad myndigheden kan beslutte [U38] [U129] [U136]. Til gengæld er det et retligt spørgsmål, om oplysningsgrundlaget er tilstrækkeligt, selv om bygherren gør gældende, at klagen kun angår skøn [U23] [U73]. Det samme gælder, om screeningen opfylder lovens krav [U10] [U18]. Nævnet foretager ikke egentlig bevisbedømmelse af omstridte faglige forhold og har lagt kommunens besigtigelsesbaserede oplysninger til grund [U9]. Nævnet kan begrænse prøvelsen til de påklagede eller væsentligste forhold [U72] [U90] [U111] [U135]. For planer, der ikke er udarbejdet efter en lov med klageadgang, gælder den samme retlige prøvelse efter § 48, stk. 3, og prøvelsen omfatter ikke planens indhold [U33] [U51]. Øvrige afgørelser følger samme linje [U32] [U48] [U50] [U63] [U65] [U66] [U74] [U76] [U78] [U95] [U104] [U112] [U113] [U114] [U123] [U127] [U130] [U135].\",\"udvikling\":\"Før 2017 byggede prøvelsesbegrænsningen på klagereglerne i den lov, planen var udarbejdet efter (planlovens § 58, stk. 1, nr. 4, og § 16 i lov om miljøvurdering af planer og programmer) [U8] [U10]. Efter miljøvurderingslovens ikrafttræden i 2017 er hjemlen § 49, stk. 1, og for planer § 48, stk. 3 [U28] [U33]. Det er et lovskift i hjemmelsgrundlaget, ikke en ændring af nævnets praksis; afgrænsningen mellem retlige og skønsmæssige spørgsmål er den samme før og efter.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U28\",\"U23\",\"U85\",\"U136\",\"U134\",\"U10\"],\"stoettende\":[\"U8\",\"U9\",\"U18\",\"U22\",\"U29\",\"U31\",\"U32\",\"U33\",\"U35\",\"U38\",\"U43\",\"U46\",\"U48\",\"U49\",\"U50\",\"U51\",\"U52\",\"U60\",\"U62\",\"U63\",\"U65\",\"U66\",\"U72\",\"U73\",\"U74\",\"U76\",\"U78\",\"U88\",\"U90\",\"U91\",\"U92\",\"U95\",\"U98\",\"U104\",\"U110\",\"U111\",\"U112\",\"U113\",\"U114\",\"U122\",\"U123\",\"U126\",\"U127\",\"U129\",\"U130\",\"U133\",\"U135\",\"U139\"],\"afvigende\":[]},{\"titel\":\"Alternativer og placering ved screening\",\"gaeldende_praksis\":\"Projektets placering er et hensigtsmæssighedsspørgsmål, som nævnet ikke kan efterprøve ved klage over en screeningsafgørelse [U58] [U114] [U115] [U120]. Alternativer indgår ikke blandt kriterierne i bilag 6, og § 21 kræver ikke, at alternativer belyses. Klagers forslag til alternative løsninger, fx en anden linjeføring eller en anden anvendelse af arealet, kan derfor ikke føre til tilsidesættelse [U58] [U69] [U71] [U83] [U86] [U99] [U121]. Det ansøgte projekt er grundlaget for vurderingen [U121].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U58\",\"U71\",\"U115\",\"U121\"],\"stoettende\":[\"U69\",\"U83\",\"U86\",\"U99\",\"U114\",\"U120\"],\"afvigende\":[]},{\"titel\":\"Afvisning af klager, der alene angår projektets hensigtsmæssighed\",\"gaeldende_praksis\":\"Indeholder en klage over en screeningsafgørelse udelukkende skønsmæssige klagepunkter om projektets udformning eller hensigtsmæssighed, afviser nævnet klagen, fordi den ikke rejser retlige spørgsmål. Det er sket ved klager over et tørvarelagers udformning [U27], størrelsen af et parkeringsareal [U81], håndteringen af dræn og afvandingsforhold [U137] og en skovrejsnings betydning for klagers havudsigt [U138]. Afgørende er, at klagen ikke indeholder et eneste retligt klagepunkt. Indeholder klagen også retlige punkter, realitetsbehandles den, og de skønsmæssige punkter afvises blot som uden for prøvelsen (se linjen om prøvelsens omfang).\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U138\",\"U137\",\"U27\"],\"stoettende\":[\"U81\"],\"afvigende\":[]},{\"titel\":\"Forhold uden for screeningssagen – tilsyn, eksisterende anlæg, andre tilladelser og manglende afgørelse\",\"gaeldende_praksis\":\"Prøvelsen er afgrænset til det projekt, screeningsafgørelsen angår [U80] [U94]. Følgende kan ikke behandles i klagesagen og hører under kommunen som tilsynsmyndighed: forurening og påvirkninger fra eksisterende anlæg [U80] [U84] [U94], en eksisterende virksomheds overholdelse af vilkår i sin miljøgodkendelse [U96], hændelser under projektets gennemførelse [U79] [U87], anmodninger om fysisk lovliggørelse [U55] og spørgsmål om dispensation eller hidtil ulovlige aktiviteter [U26] [U64]. Klage over tilsynet skal efter [U96] rettes til Ankestyrelsen. Det samme gælder klagepunkter om andre tilladelser eller retsområder, fx byggetilladelse, skovbyggelinje, offentlighedens adgang, miljøklassificering og plangrundlag [U26] [U77] [U79], samt kommunens interne delegation [U103]. Har kommunen ikke truffet nogen screeningsafgørelse eller indirekte afgørelse om en påstået projektudvidelse, er der intet at påklage [U36].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U96\",\"U87\",\"U80\",\"U94\"],\"stoettende\":[\"U26\",\"U36\",\"U55\",\"U64\",\"U77\",\"U79\",\"U84\",\"U103\"],\"afvigende\":[]},{\"titel\":\"Opsættende virkning af klager over screeningsafgørelser\",\"gaeldende_praksis\":\"Klager over screeningsafgørelser har som udgangspunkt ikke opsættende virkning, og nævnet fraviger kun hovedreglen ved særlige forhold [U11] [U16] [U89] [U117]. Vurderingen bygger på forarbejderne til planlovens § 60, stk. 8, som er videreført i § 53 [U61] [U67]. Nævnet ser i første række på, om det er overvejende sandsynligt, at der foreligger en væsentlig overtrædelse af loven, og dernæst på risikoen for, at udnyttelse vanskeliggør fysisk lovliggørelse [U14] [U56] [U118] [U119]. Særlige forhold kan fx være, at udnyttelse åbenbart vil medføre meget væsentlige og vanskeligt genoprettelige miljøproblemer [U11] [U16]. Også tidspunktet for klagen og aktivitetens påbegyndelse og karakter kan have betydning [U89] [U131]. Vurderingen er foreløbig og træffes hurtigt på de umiddelbart tilgængelige oplysninger [U17] [U61]. Afslag gives typisk, når klager ikke har sandsynliggjort en væsentlig overtrædelse, og myndigheden har inddraget bilag 6-kriterierne eller de forhold, klagen angår [U20] [U97] [U100] [U101] [U124] [U125]. Det er også tillagt vægt, at der forelå et miljøvurderet kommuneplantillæg [U15], at en offentliggjort screening behandlede støj og lys [U19], og at der ikke var risiko for uoprettelig skade, herunder på Natura 2000-områder [U12] [U17]. Opsættende virkning er tillagt i én sag: screeningen byggede på bygherrens afværgeforanstaltninger mod vibrationer ca. 50 m fra en domkirke, uden at det fremgik, om og med hvilken hjemmel myndigheden kunne påse, at de blev gennemført. Der var risiko for uoprettelig skade, og en senere tilkendegivelse om tilsynspligt ændrede ikke vurderingen [U57]. Et afslag begrænser ikke nævnets adgang til senere at ophæve afgørelsen, og udnyttelse sker på egen regning og risiko [U40] [U116].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U89\",\"U57\",\"U101\",\"U124\",\"U117\"],\"stoettende\":[\"U11\",\"U12\",\"U14\",\"U15\",\"U16\",\"U17\",\"U19\",\"U20\",\"U40\",\"U56\",\"U61\",\"U67\",\"U97\",\"U100\",\"U116\",\"U118\",\"U119\",\"U125\",\"U131\"],\"afvigende\":[]},{\"titel\":\"Uaktualitet – ophævelse eller afvisning, når screeningsafgørelsen ikke længere skal anvendes\",\"gaeldende_praksis\":\"Bliver en påklaget screeningsafgørelse uaktuel under klagesagen, tager nævnet ikke stilling til realiteten. Nævnet ophæver afgørelsen, når ansøger ikke vil gennemføre eller anvende den [U30], når projektet er erstattet af et nyt og revideret projekt [U107], når der er truffet en ny screeningsafgørelse for samme affald på en anden lokalitet [U21], og når myndigheden efter en fornyet vurdering selv finder projektet screeningspligtigt og vil genoptage sagen. I sidstnævnte tilfælde vurderer nævnet ikke selv screeningspligten [U37]. Har myndigheden erstattet den påklagede afgørelse med en ny, afvises klagen, og en klage over den nye afgørelse skal indgives særskilt [U13]. En klage over en tilsynsafgørelse om udnyttelse under opsættende virkning afvises som uaktuel, når nævnet har truffet endelig afgørelse i hovedsagen [U70].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U37\",\"U107\",\"U13\"],\"stoettende\":[\"U21\",\"U30\",\"U70\"],\"afvigende\":[]},{\"titel\":\"Screeningens genstand – det ansøgte projekt, ingen vilkår i screeningsafgørelsen\",\"gaeldende_praksis\":\"Screeningen skal omfatte det projekt eller den ændring, der faktisk ansøges eller muliggøres. Har myndigheden kun vurderet etableringen af et anlæg og ikke en væsentlig forøgelse af aktiviteten, er der tale om en væsentlig retlig mangel [U24]. Ved ændring eller vedligeholdelse af et eksisterende anlæg er det tilstrækkeligt at vurdere de ansøgte ændringer [U94]. Screeningsafgørelsen skal træffes på grundlag af bygherrens ansøgning og må ikke forudsætte ændringer gennem myndighedsfastsatte vilkår [U93]. Screener myndigheden en mindre mængde end den ansøgte, er det et ulovligt vilkår. Er der behov for vilkår for at holde projektet under grænsen for væsentlig indvirkning, skal der træffes afgørelse om miljøvurderingspligt [U109]. Ansøgers egne præciserende bemærkninger, fx en påtænkt gravegrænse, er derimod en del af ansøgningen og kan inddrages [U93]. Nævnet kan ikke ændre afgørelsen med udgangspunkt i et andet, reduceret projekt end det screenede [U45]. Foretages screeningen først efter projektets påbegyndelse, er der tale om lovliggørelse, og vurderingen skal også omfatte de indvirkninger, der allerede er sket [U106].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U109\",\"U93\",\"U24\"],\"stoettende\":[\"U45\",\"U94\",\"U106\"],\"afvigende\":[]},{\"titel\":\"Begrundelseskrav ved screeningsafgørelser\",\"gaeldende_praksis\":\"Begrundelsen skal angive de hovedhensyn, der var bestemmende for skønnet, og fremstå som en forklaring på resultatet. En mangelfuld begrundelse er som udgangspunkt en væsentlig mangel, der fører til ugyldighed [U44]. Det er utilstrækkeligt kun at henvise til områdets størrelse og en generel vurdering uden at angive de bilag-kriterier og faglige vurderinger, afgørelsen bygger på [U1]. Begrundelsen skal fremgå af den offentliggjorte afgørelse. Et screeningsskema, der først inddrages efter påklage, eller vurderinger, der først oplyses telefonisk under klagesagen, kan ikke reparere manglen [U1] [U41]. Til sammenligning kan supplerende materiale, der alene underbygger den oprindelige vurdering, lægges til grund (se linjen om oplysningsgrundlaget). Har myndigheden forholdt sig til, at påvirkningen kun berører et begrænset antal ejendomme, er begrundelsen ikke anset for mangelfuld [U44]. Praksis er sparsom og afhænger af, hvad den offentliggjorte afgørelse faktisk indeholder.\",\"udvikling\":\"Afgørelsen fra 2006 angik en planscreening efter lov om miljøvurdering af planer og programmer [U1], mens afgørelserne fra 2021 angik projektscreening efter miljøvurderingslovens § 21, stk. 2, sammenholdt med forvaltningslovens § 24 [U41] [U44]. Kravet til begrundelsen fremstår ensartet, og skiftet skyldes lovskiftet i 2017.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U41\",\"U44\",\"U1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Offentliggørelse, klagevejledning og klagefrist – betydning for gyldigheden\",\"gaeldende_praksis\":\"Screeningsafgørelser skal offentliggøres, og klagefristen løber fra offentliggørelsen. Der gælder ikke krav om individuel orientering, og senere individuel tilsendelse er ikke en mangel, når klagen er rettidig [U39]. Over for ikke-parter løber fristen fra den offentlige bekendtgørelse. Den, der klager over en planscreening, er normalt ikke part, fordi afgørelsen er processuel og ikke angår klager med tilstrækkelig styrke og intensitet. En klage efter fristen er derfor afvist [U102]. Mangler ved offentliggørelsen fører som regel ikke til ugyldighed, når klageadgang og klagefrist er oplyst, og nævnet har kunnet prøve sagen på grund af klagen. Det gælder manglende begrundelse i offentliggørelsen og fejl i redegørelsen [U5] [U6], offentliggørelse et andet sted end sædvanligt på hjemmesiden og et midlertidigt inaktivt link (flertalsafgørelse) [U68]. Forkert eller manglende klagevejledning medfører ikke ugyldighed, men udskyder alene klagefristens begyndelse [U75] [U82]. Ugyldighed er derimod antaget, hvor det slet ikke fremgik, at et kommuneplantillæg var screenet, og afgørelsen herom ikke var offentliggjort. Nævnet lagde her vægt på offentlighedens inddragelse [U7]. Afgørende er, om offentligheden reelt har kunnet klage.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U68\",\"U75\",\"U7\",\"U102\"],\"stoettende\":[\"U5\",\"U6\",\"U39\",\"U82\"],\"afvigende\":[]},{\"titel\":\"Oplysningsgrundlaget for screeningen – ansøgers materiale, fejl og forkerte forudsætninger\",\"gaeldende_praksis\":\"En screening er en foreløbig vurdering, der skal kunne træffes forholdsvis hurtigt på grundlag af foreliggende viden. Den kan fx bygge på visualiseringer og skyggediagrammer fra lokalplanlægningen, og supplerende materiale indsendt efter klagen kan lægges til grund, når det alene underbygger den oprindelige vurdering [U42]. Der må accepteres et vist spillerum, men behov for mere indgående undersøgelser taler for miljøvurdering [U49]. Det er naturligt, at der er en vis kommunikation mellem bygherre og myndighed, når der ikke er tegn på et særligt tæt samarbejde [U132]. En sagsrejser kan tilvejebringe det faktiske grundlag, når den kompetente myndighed selv vurderer oplysningerne [U59]. Fejl i ansøgningen, der er berigtiget inden afgørelsen og ikke har påvirket vurderingen [U47], og uoverensstemmelser mellem afkrydsninger og uddybende tekst i ansøgningsskemaet, når påvirkningerne er beskrevet og vurderet [U105], gør ikke grundlaget mangelfuldt. Bygger vurderingen derimod på et støjvilkår, som klagenævnet har ophævet og som er erstattet af en væsentligt lavere grænseværdi, hviler afgørelsen på forkerte forudsætninger og lider af en væsentlig retlig mangel [U34]. Afgørende er, om fejlen har haft betydning for myndighedens vurdering.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U34\",\"U59\",\"U42\"],\"stoettende\":[\"U47\",\"U49\",\"U105\",\"U132\"],\"afvigende\":[]},{\"titel\":\"Høring forud for screeningsafgørelser\",\"gaeldende_praksis\":\"Der er ikke krav om høring af offentligheden ved en screeningsafgørelse. Foretager myndigheden en frivillig høring, må den ikke være illusorisk. Nævnet lægger vægt på, om høringen skete før afgørelsen, om svarfristen var tilstrækkelig, og om myndigheden forholdt sig til høringssvaret [U108]. Er et rettidigt høringssvar ikke inddraget, fordi det blev afvist af et spamfilter, er det en sagsbehandlingsmangel. Manglen er dog uvæsentlig, når klager har kunnet fremføre sine synspunkter i klagen, og myndighedens bemærkninger viser, at vurderingen ville have været den samme. Myndigheden har ikke pligt til at imødekomme indsigelser [U128]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U108\",\"U128\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Manglende kumulativ vurdering – myndighedens efterfølgende vurdering kan gøre manglen uvæsentlig\",\"gaeldende_praksis\":\"Nævnet har fundet, at en screening manglede en kumulativ vurdering af flere havbrug/dambrug. Manglen blev dog ikke anset for gyldighedspåvirkende, fordi den nye VVM-myndighed efterfølgende konkret havde vurderet, at den samlede merudledning var marginal (ca. 3,6 tons kvælstof, ca. 1,3 promille af farvandets belastning), og at en samlet screening ikke ville ændre resultatet. Nævnet efterprøver normalt ikke myndighedens faglige og teknisk prægede vurdering [U2] [U3] [U4]. Udsagnene stammer fra afgørelser truffet samme dag i parallelle sager og udgør reelt én praksis. Udfaldet afhang af, at merudledningen var påviseligt marginal.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2007 og truffet efter samlebekendtgørelsen før miljøvurderingsloven af 2017 og lovændringen i 2021.\",\"ledende\":[\"U2\"],\"stoettende\":[\"U3\",\"U4\"],\"afvigende\":[]},{\"titel\":\"Usagligt kriterium i screeningsafgørelsen – hjemvisning frem for nævnets egen vurdering\",\"gaeldende_praksis\":\"Bygger en screeningsafgørelse delvis på et usagligt kriterium, kan nævnet inden for den retlige prøvelse ikke selv vurdere, om de øvrige saglige kriterier kan bære afgørelsen. Afgørelsen ophæves og hjemvises, så myndigheden kan træffe ny afgørelse som førsteinstans [U53] [U54]. Udsagnene stammer fra afgørelser af samme dato, og praksis er derfor sparsom.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U54\"],\"stoettende\":[\"U53\"],\"afvigende\":[]},{\"titel\":\"Klageberettigelse over screeningsafgørelser – vurdering i forhold til det samlede projekt\",\"gaeldende_praksis\":\"Retlig interesse efter miljøvurderingsloven fortolkes bredt i lyset af lovens formål om offentlighedsinddragelse, VVM-direktivet og Århus-konventionen. Vurderingen beror særligt på afstanden mellem projektområdet og klagers ejendom sammenholdt med projektets genevirkninger. Har myndigheden opdelt projektet i flere screeningsafgørelser, vurderes klageberettigelsen i forhold til det samlede projekt. En lodsejer med tilgrænsende arealer, som blev berørt af et hydrologiprojekt, var klageberettiget [U25]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U25\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:32",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Prøvelsens omfang ved screeningsafgørelser – kun retlige spørgsmål\",\"gaeldende_praksis\":\"Ved klager over screeningsafgørelser efter miljøvurderingslovens § 21 prøver nævnet efter § 49, stk. 1, alene retlige spørgsmål [U24][U34][U54][U58][U70][U135]. Det omfatter afgørelsens lovlighed og gyldighed, herunder lovfortolkning og forvaltningsretlige grundsætninger om saglige hensyn, lighed og proportionalitet [U24][U34][U35][U36]. I de nyere afgørelser nævnes også habilitet, begrundelse og sagens oplysning [U68][U93][U96][U134][U138][U142]. Myndighedens konkrete skøn og afvejning af hensyn prøves ikke, og nævnet tager ikke stilling til, om en lovlig afgørelse er hensigtsmæssig eller rimelig over for fx omboendes interesser [U33][U70][U82][U100][U103][U106][U121]. Det gælder fx værditab [U33], ønske om supplerende anlæg [U130], infill-materiale [U99], placering [U82][U86][U122][U131], politiske beslutninger [U147] og en afvejning af ansøgers økonomiske interesser [U118]. Loven stiller alene krav til beslutningsgrundlag og procedure, ikke til hvad myndigheden kan beslutte [U33][U144][U147]. Klagepunkter om oplysningsgrundlaget er derimod retlige spørgsmål, som nævnet kan prøve, også når bygherren hævder, at klagen kun angår skøn [U25][U81]. Nævnet kan begrænse prøvelsen til de påklagede eller væsentligste forhold og undlade at tage stilling til øvrige klagepunkter, når afgørelsen ophæves på andet grundlag [U68][U80][U98][U119][U143]. Spørgsmål om kommunens interne delegation falder uden for miljøvurderingsloven [U111].\",\"udvikling\":\"Linjen er konsekvent fra 2020 til 2026. Formuleringen er gradvist blevet mere udførlig. Fra 2022 nævnes begrundelse og sagens oplysning udtrykkeligt [U68], og fra 2024 også habilitet [U96][U134][U138]. Der er tale om præciseringer, ikke om en ændring af praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U24\",\"U34\",\"U68\",\"U96\",\"U25\",\"U81\"],\"stoettende\":[\"U33\",\"U35\",\"U36\",\"U54\",\"U56\",\"U58\",\"U60\",\"U70\",\"U71\",\"U73\",\"U74\",\"U80\",\"U82\",\"U84\",\"U86\",\"U93\",\"U98\",\"U99\",\"U100\",\"U103\",\"U106\",\"U111\",\"U112\",\"U118\",\"U119\",\"U120\",\"U121\",\"U122\",\"U130\",\"U131\",\"U134\",\"U135\",\"U138\",\"U141\",\"U142\",\"U143\",\"U144\",\"U147\"],\"afvigende\":[]},{\"titel\":\"Alternativer, placering, nødvendighed og bygherrens valg af løsning ved screening\",\"gaeldende_praksis\":\"Valget af et projekts placering og bygherrens valg af teknisk løsning er hensigtsmæssighedsspørgsmål, som nævnet ikke kan efterprøve ved en klage over en screeningsafgørelse [U23][U51][U66][U77]. Det samme gælder projektets nødvendighed og de politiske beslutninger bag det [U39][U79][U137]. § 21 stiller ikke krav om belysning af alternativer, og alternativer indgår ikke blandt kriterierne i bilag 6 [U66][U79][U91][U94][U107][U123][U128]. Det er det ansøgte projekt, der danner grundlag for vurderingen [U129]. Indsigelser om alternativer, affaldsprioritering, ejendomsværditab samt erstatning, kompensation eller ekspropriation kan derfor ikke føre til et andet resultat [U37][U43][U46][U77]. Klagerne får konsekvent ikke medhold på disse punkter, uanset projekttype (vej, cykelsti, råstofgrav, kabeltracé, mast m.m.).\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U66\",\"U79\",\"U37\",\"U129\"],\"stoettende\":[\"U23\",\"U39\",\"U43\",\"U46\",\"U51\",\"U77\",\"U91\",\"U94\",\"U107\",\"U123\",\"U128\",\"U137\"],\"afvigende\":[]},{\"titel\":\"Afvisning af klager, der alene angår hensigtsmæssighed\",\"gaeldende_praksis\":\"Indeholder en klage over en screeningsafgørelse udelukkende klagepunkter om hensigtsmæssigheden af projektets udformning eller dets rimelighed over for omboende, afvises klagen, fordi den ikke rejser retlige spørgsmål [U29][U89][U145][U146]. Det er afgørende, at klagen alene angår sådanne skønsmæssige forhold. Eksempler er et tørvarelager [U29], størrelsen af et parkeringsareal [U89], håndtering af dræn og afvanding ved skovrejsning [U145] og påvirkning af en havudsigt [U146]. Rejser klagen også retlige spørgsmål, realitetsbehandles den, og de skønsmæssige punkter tilsidesættes blot (se linjen om prøvelsens omfang).\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U29\",\"U146\"],\"stoettende\":[\"U89\",\"U145\"],\"afvigende\":[]},{\"titel\":\"Tilsynsspørgsmål, eksisterende anlæg og andre afgørelser falder uden for screeningsklagen\",\"gaeldende_praksis\":\"I en klage over en screeningsafgørelse kan nævnet ikke tage stilling til spørgsmål, der hører under kommunens tilsyn efter § 46. Det gælder fysisk lovliggørelse [U63], hidtil ulovlige aktiviteter [U28], aktiviteter uden dispensation [U72] og hændelser under projektets gennemførelse eller etablering [U87][U95]. Det gælder også, om en eksisterende virksomhed overholder sine vilkår; klage over tilsynet skal rettes til Ankestyrelsen [U104]. Forhold vedrørende eksisterende anlæg, som screeningen ikke angår, behandles heller ikke [U88][U92]. Klagepunkter om andre afgørelser falder også uden for, fx byggetilladelser [U87], en kommende råstoftilladelse [U40], skovbyggelinjen [U85] samt miljøklassificering og plangrundlag [U28]. Har myndigheden ikke truffet en direkte eller indirekte screeningsafgørelse om en påstået projektudvidelse, er der intet at påklage, og klager henvises til tilsynsmyndigheden [U44].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U28\",\"U63\",\"U104\",\"U88\"],\"stoettende\":[\"U40\",\"U44\",\"U72\",\"U85\",\"U87\",\"U92\",\"U95\"],\"afvigende\":[]},{\"titel\":\"Screeningens genstand – det ansøgte projekt, ingen vilkår\",\"gaeldende_praksis\":\"Screeningen skal omfatte det projekt eller den projektændring, der faktisk ansøges eller muliggøres. Er en væsentlig forøgelse af aktiviteten ikke vurderet, men kun etableringen af et allerede vurderet anlæg, lider afgørelsen af en væsentlig retlig mangel [U26]. Ved vedligeholdelse af et eksisterende anlæg er det tilstrækkeligt at vurdere ændringerne [U102]. Afgørelsen træffes på grundlag af bygherrens beskrivelse, og ansøgers præciserende bemærkninger, fx en påtænkt gravegrænse, indgår som en del af ansøgningen [U101]. Myndigheden må ikke forudsætte ændringer gennem vilkår [U101]. Screener myndigheden en mindre mængde end den ansøgte, svarer det til et vilkår, og et sådant kan ikke stilles i en screeningsafgørelse. Er vilkår nødvendige, skal der træffes afgørelse om miljøvurderingspligt [U117]. Nævnet kan heller ikke selv ændre afgørelsen ud fra et andet, reduceret projekt [U53]. Foretages screeningen først efter projektets påbegyndelse, er der tale om lovliggørelse, og vurderingen skal også omfatte de indvirkninger, der allerede er sket [U114]. Udfaldet afhænger af, om det screenede projekt svarer til det ansøgte og faktisk muliggjorte.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U26\",\"U117\",\"U101\",\"U102\"],\"stoettende\":[\"U53\",\"U114\"],\"afvigende\":[]},{\"titel\":\"Begrundelseskravet i screeningsafgørelser\",\"gaeldende_praksis\":\"Begrundelsen skal angive de hovedhensyn, der har været bestemmende for skønnet, og fremstå som en forklaring på resultatet. En mangelfuld begrundelse anses generelt for en væsentlig mangel, der fører til ugyldighed [U52]. Det er utilstrækkeligt kun at henvise til områdets størrelse og en generel vurdering, uden at det fremgår, hvilke kriterier og faglige vurderinger der er lagt til grund [U1]. Vurderingen af mulige påvirkninger skal fremgå af selve afgørelsen og kan ikke leveres senere i bemærkninger til klagen [U31] eller oplyses telefonisk [U1]. Et screeningsskema, der først fremlægges efter påklage, kan ikke reparere en mangelfuld begrundelse, når det ikke klart var en del af den offentliggjorte afgørelse [U49]. Supplerende materiale indsendt efter klagen kan dog lægges til grund, når det alene underbygger den oprindelige vurdering [U50]. En begrundelse er tilstrækkelig, når myndigheden har forholdt sig til påvirkningen, fx at kun få ejendomme berøres af øget trafik [U52]. Udfaldet beror på, om vurderingen af de relevante påvirkninger reelt fremgår af afgørelsen.\",\"udvikling\":\"Kravet blev fastslået for planscreening allerede i 2006 efter den dagældende lov om miljøvurdering af planer og programmer [U1]. Det er videreført for projektscreening efter miljøvurderingsloven i 2021 [U31][U49][U52]. Ændringen af retsgrundlaget i 2017 har ikke ændret kravet.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U49\",\"U52\",\"U1\"],\"stoettende\":[\"U31\",\"U50\"],\"afvigende\":[]},{\"titel\":\"Screening på fejlagtigt eller usagligt grundlag – ophævelse og hjemvisning\",\"gaeldende_praksis\":\"Bygger en screeningsafgørelse på beregninger, vurderinger eller vilkår fra en anden afgørelse, som nævnet efterfølgende har ophævet, bygger den på forkerte forudsætninger. Afgørelsen lider da af en væsentlig mangel og ophæves og hjemvises [U30][U42]. Det gælder fx en grundvandssænkningstilladelse, der ikke inddrog seneste viden [U30], og et støjvilkår på 69 dB(A), som senere blev erstattet af 50 dB(A) [U42]. Ved fornyet behandling bør myndigheden inddrage de vurderinger, der indgår i andre myndigheders fornyede behandling [U31]. Har myndigheden inddraget et usagligt kriterium ved siden af saglige, kan nævnet inden for den retlige prøvelse ikke vurdere, om de saglige kriterier alene kan bære afgørelsen. Sagen hjemvises derfor [U61][U62]. Praksis er sparsom og bygger på få sager fra 2021-2022.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U30\",\"U42\",\"U61\"],\"stoettende\":[\"U31\",\"U62\"],\"afvigende\":[]},{\"titel\":\"Efterprøvelse af faglige vurderinger og mindre mangler i screeningsgrundlaget\",\"gaeldende_praksis\":\"Nævnet efterprøver normalt ikke myndighedens faglige og teknisk prægede vurdering [U2][U3][U4]. Ved modstridende oplysninger foretager nævnet ikke en egentlig bevisbedømmelse, men lægger myndighedens oplysninger, fx fra en besigtigelse, til grund [U9]. En screening er en foreløbig vurdering med et vist spillerum. Er der behov for mere indgående undersøgelser, taler det dog for en miljøvurdering [U57]. En manglende kumulativ vurdering førte ikke til ugyldighed, når den nye myndighed konkret havde vurderet den samlede merudledning som marginal (ca. 1,3 promille) og uden betydning for resultatet [U2][U3][U4]. Mindre mangler i grundlaget tilsidesætter ikke afgørelsen, når de ikke har påvirket vurderingen. Det gælder en ansøgningsfejl, der er berigtiget inden afgørelsen [U55], og uoverensstemmelser i ansøgningsskemaet, når påvirkningerne er beskrevet og vurderet [U113]. Det er ikke en mangel, at sagsrejser i en fredningssag tilvejebringer screeningsgrundlaget, når fredningsnævnet selvstændigt har vurderet oplysningerne [U67]. Almindelig kommunikation mellem bygherre og myndighed gør heller ikke afgørelsen ulovlig [U140].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U2\",\"U57\",\"U67\",\"U113\"],\"stoettende\":[\"U3\",\"U4\",\"U9\",\"U55\",\"U140\"],\"afvigende\":[]},{\"titel\":\"Offentliggørelse og klagevejledning – betydning for gyldigheden\",\"gaeldende_praksis\":\"Mangler ved offentliggørelse og klagevejledning fører kun til ugyldighed, hvis de er væsentlige for offentlighedens inddragelse og klageadgang. Det skal med tilstrækkelig tydelighed fremgå, at en plan er screenet, og afgørelsen skal offentliggøres for den pågældende plan. Er det ikke sket, er manglen væsentlig og fører til ugyldighed [U7]. Manglende begrundelse eller fejl i offentliggørelsen er derimod ikke gyldighedspåvirkende, når klageadgang og klagefrist er oplyst, og nævnet har kunnet prøve sagen på grund af klagen [U5][U6]. Offentliggørelse et andet sted på hjemmesiden end sædvanligt og et midlertidigt inaktivt link er retlige mangler. Et flertal fandt dem dog konkret uvæsentlige, da oplysningerne var tilgængelige og fejlen blev rettet [U76]. Der gælder ikke krav om individuel orientering, og klagefristen løber fra offentliggørelsen [U47]. Manglende eller forkert klagevejledning medfører ikke ugyldighed, men alene at klagefristen først løber fra modtagelsen af klagevejledning. Det gælder især, når klagen alligevel er indgivet rettidigt [U83][U90].\",\"udvikling\":\"Principperne er udviklet under den dagældende lov om miljøvurdering af planer og programmer (2011-2013: [U5][U6][U7]). De er videreført efter miljøvurderingsloven fra 2021 [U47][U76][U83][U90]. Der er ingen egentlig ændring i praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U7\",\"U76\",\"U83\"],\"stoettende\":[\"U5\",\"U6\",\"U47\",\"U90\"],\"afvigende\":[]},{\"titel\":\"Høring forud for screeningsafgørelser\",\"gaeldende_praksis\":\"Der er ikke krav om høring af offentligheden ved en screeningsafgørelse. Foretager myndigheden alligevel en frivillig høring, må den ikke være illusorisk. Nævnet lægger vægt på, om høringen blev iværksat før afgørelsen, om svarfristen var tilstrækkelig, og om myndigheden forholdt sig til høringssvaret [U116]. Er et rettidigt høringssvar ikke inddraget (afvist af et spamfilter), er det en mangel. Den er dog uden betydning, når klager har kunnet fremføre sine synspunkter i klagen, og myndighedens bemærkninger viser, at vurderingen ville have været den samme. Myndigheden har ikke pligt til at imødekomme indsigelser [U136]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U116\",\"U136\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klageberettigelse, partsstatus og klagefrist\",\"gaeldende_praksis\":\"Retlig interesse efter miljøvurderingsloven fortolkes bredt i lyset af lovens formål, VVM-direktivet og Århus-konventionen. Vurderingen beror særligt på afstanden sammenholdt med projektets genevirkninger. Klageberettigelsen vurderes i forhold til det samlede projekt, selv om myndigheden har opdelt det i flere screeningsafgørelser [U27]. En person, der klager over en screening af en plan, er ikke part, fordi afgørelsen har processuel karakter og ikke berører klager direkte. Klagefristen løber derfor fra den offentlige bekendtgørelse [U110]. Indgives klagen for sent, anses det ikke for undskyldeligt, at klager har klaget over en anden afgørelse til et andet nævn, når screeningsafgørelsen havde korrekt klagevejledning og klart angik et konkret projekt [U22]. Hvert delspørgsmål hviler på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U27\",\"U110\",\"U22\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Opsættende virkning af klager over screeningsafgørelser\",\"gaeldende_praksis\":\"Klager over screeningsafgørelser har som udgangspunkt ikke opsættende virkning efter § 53. Der skal foreligge særlige forhold, før nævnet fraviger dette [U11][U16][U97][U125]. Vurderingen beror i første række på, om det er overvejende sandsynligt, at der foreligger en væsentlig overtrædelse af loven. Dernæst indgår risikoen for, at udnyttelse vanskeliggør fysisk lovliggørelse, fx at udnyttelse åbenbart kan medføre meget væsentlige og vanskeligt genoprettelige miljøproblemer [U11][U14][U64][U69][U75]. Tidspunktet for klagen samt aktivitetens påbegyndelse og karakter kan også have betydning [U97][U139]. Vurderingen foretages hurtigt på de umiddelbart tilgængelige oplysninger [U17][U127]. Nævnet afslår, når klager ikke har sandsynliggjort en væsentlig overtrædelse, og myndigheden har inddraget bilag 6-kriterierne eller de forhold, klagen angår, og der ikke er risiko for uoprettelig skade [U12][U15][U17][U19][U20][U105][U108][U109][U132][U133]. Opsættende virkning blev tillagt, hvor screeningen byggede på bygherrens afværgeforanstaltninger mod vibrationer ca. 50 m fra en domkirke. Det fremgik ikke, om eller med hvilken hjemmel myndigheden kunne påse dem, og der var risiko for uoprettelig skade [U65]. Et afslag begrænser ikke nævnets adgang til senere at ophæve afgørelsen, og udnyttelse sker på egen regning og risiko [U48][U124].\",\"udvikling\":\"Målestokken har været den samme siden 2018 [U11]. Fra 2022 henviser nævnet udtrykkeligt til forarbejderne til planlovens § 60, stk. 8, som videreført i § 53 [U64][U69]. Fra 2024 nævnes desuden tidspunktet for klagen og aktivitetens påbegyndelse og karakter [U97][U139]. Samtidig lægges der i de konkrete sager vægt på, at klager ikke har sandsynliggjort en overtrædelse [U105][U108][U132]. Der er tale om præciseringer, ikke en praksisændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U11\",\"U97\",\"U65\",\"U109\",\"U132\",\"U124\"],\"stoettende\":[\"U12\",\"U14\",\"U15\",\"U16\",\"U17\",\"U19\",\"U20\",\"U48\",\"U64\",\"U69\",\"U75\",\"U105\",\"U108\",\"U125\",\"U126\",\"U127\",\"U133\",\"U139\"],\"afvigende\":[]},{\"titel\":\"Uaktuelle screeningsafgørelser – ophævelse eller afvisning\",\"gaeldende_praksis\":\"Oplyser ansøger under klagesagen, at projektet ikke længere ønskes gennemført eller er droppet til fordel for et revideret projekt, anses den påklagede screeningsafgørelse for uaktuel og ophæves [U32][U38][U115]. Det samme gælder, når der er truffet en ny screeningsafgørelse for samme affald på en anden lokalitet, og ansøger ikke vil bruge den påklagede [U21]. Finder myndigheden efter en fornyet vurdering projektet screeningspligtigt og vil genoptage sagen, ophæves den indirekte afgørelse om manglende screeningspligt, uden at nævnet selv vurderer screeningspligten [U45]. Har myndigheden erstattet den påklagede afgørelse med en ny, afvises klagen, og en klage over den nye afgørelse må indgives særskilt [U13]. En klage over en tilsynsafgørelse om udnyttelse under opsættende virkning afvises som uaktuel, når nævnet har truffet endelig afgørelse i hovedsagen [U78].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U32\",\"U115\",\"U13\",\"U45\"],\"stoettende\":[\"U21\",\"U38\",\"U78\"],\"afvigende\":[]},{\"titel\":\"Screening af planer – klageadgang efter den lov, planen er udarbejdet efter\",\"gaeldende_praksis\":\"Afgørelser om screening af planer påklages efter klagereglerne i den lov, planen er udarbejdet efter. For planer efter planloven prøves alene retlige spørgsmål; om screeningen opfylder lovens krav, er retligt, mens planens hensigtsmæssighed er skøn [U10]. Kan planen ikke påklages efter sin egen lov, fx en spildevandsplan, en bekendtgørelse eller en plan uden lovgrundlag, kan screeningsafgørelsen kun påklages for retlige spørgsmål [U18][U41][U59]. Prøvelsen omfatter ikke planens eller bekendtgørelsens indhold [U59]. Nævnet har ingen kompetence vedrørende erstatning og kan hverken påbyde anden planlægning eller tage stilling til, om planlægningen bør afvente igangværende undersøgelser [U8].\",\"udvikling\":\"Før 2017 byggede prøvelsen på den dagældende lov om miljøvurdering af planer og programmer § 16 og planlovens § 58 [U8][U10][U18]. Efter miljøvurderingsloven af 2017 sker det efter § 48, stk. 3 [U41][U59]. Skiftet af paragrafnumre har ikke ændret nævnets praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U41\",\"U59\",\"U10\"],\"stoettende\":[\"U8\",\"U18\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Prøvelsens omfang ved screeningsafgørelser – kun retlige spørgsmål, ikke skøn og hensigtsmæssighed",
-   "gaeldende_praksis": "Ved klager over screeningsafgørelser prøver nævnet kun retlige spørgsmål. Det omfatter afgørelsens lovlighed og gyldighed, herunder lovfortolkning og forvaltningsretlige regler og grundsætninger om saglighed, lighed, proportionalitet, habilitet, begrundelse og sagens oplysning [ba53958b-9c37-4fc7-9619-7696e14431cc#rs2] [9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs4] [46cd3a83-ed5f-4de1-bf24-f9be634e3197#rs1] [57ee362c-8269-4490-afb3-dcd6a0c686b3#rs1] [78032a15-4165-4b5c-a3e4-6af9b52c4355#rs1] [1a8a7efe-8b24-4835-add6-9a4d06c8150f#rs2] [26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs4]. Uden for prøvelsen falder myndighedens konkrete skøn og afvejning af hensyn [215f4f15-b0ba-4623-b34c-cbf5789b828c#rs7] [6c5b4284-a943-440a-ac83-f45abf605c8b#rs5] [44ebdc4c-d41f-4613-9796-827eb3c5d59d#rs7] og spørgsmålet om, hvorvidt en lovlig afgørelse er hensigtsmæssig eller rimelig over for fx omboende [8ff00a3e-75c5-4809-b82c-903480853e10#rs4] [ba30556e-7d10-4843-8607-f6118e6ef4fd#rs1] [2b5f9eba-32dd-4612-be66-b89b4cd32e8c#rs2] [d5af14b2-0385-457d-a634-ce0617157e01#rs6]. Det gælder også politiske beslutninger og projektets nødvendighed [1b800739-7d93-4eb4-8c07-d47a23680175#rs4] [b2686b0b-0cb7-4334-af52-77adcc09cf48#rs1] [27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs1], ejendomsværditab og erstatning [602dce68-1d7f-4d1f-8eb4-c2681081924d#rs8] [a03637cb-5b5b-487d-a9f8-c70a773d0a3f#rs4] [b94e7c95-e714-4e01-9f75-63d13ae8c738#rs1], bygherrens valg af teknisk løsning [20ac019a-9ded-421c-bc21-9979f4a9ba80#rs3] [8ff00a3e-75c5-4809-b82c-903480853e10#rs4], projektelementer og supplerende foranstaltninger [26feb28a-877d-4c22-858d-4740639ac7c7#rs6] [f3c61716-57c5-4b26-9307-db9dcded6de7#rs4] [1f09b93c-5819-4dd6-8eb2-b890b9ae15ce#rs1] samt afvejningen af ansøgers økonomiske interesser over for lokalområdets miljø [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs2]. Begrundelsen er, at miljøvurderingsloven kun stiller krav til beslutningsgrundlaget og procedurerne, ikke til hvad myndigheden kan beslutte [b94e7c95-e714-4e01-9f75-63d13ae8c738#rs1] [b2686b0b-0cb7-4334-af52-77adcc09cf48#rs1] [ea4faf0b-13d5-4c96-8bdf-cf516271f7e3#rs4]. Til gengæld er det et retligt spørgsmål, om oplysningsgrundlaget er tilstrækkeligt, selv om bygherren gør gældende, at klagen kun angår skøn [b5427ccf-ec87-41a7-a1fd-2a65d2af3362#rs1] [fe0f0c55-880d-4c7d-88a9-7dce5e3f3243#rs1]. Det samme gælder, om screeningen opfylder lovens krav [3e4c28a4-3ea9-4919-8c89-a670ab965c64#rs1] [44b568ae-687d-488b-8fbe-a14a3685c043#rs1]. Nævnet foretager ikke egentlig bevisbedømmelse af omstridte faglige forhold og har lagt kommunens besigtigelsesbaserede oplysninger til grund [25f0bed9-6ec8-4be4-a283-4320e5978323#rs4]. Nævnet kan begrænse prøvelsen til de påklagede eller væsentligste forhold [9f7451d1-0c83-4b53-b469-692e53df27ce#rs4] [c110062f-0c4b-4f39-96e4-600e82d3b662#rs3] [df57f506-3875-4bac-a4cb-00da6414df70#rs2] [3e959c0c-a2be-487b-999e-bee51badab44#rs3]. For planer, der ikke er udarbejdet efter en lov med klageadgang, gælder den samme retlige prøvelse efter § 48, stk. 3, og prøvelsen omfatter ikke planens indhold [82bdc001-f354-40b3-9568-d02e3ef7f31d#rs2] [dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs1]. Øvrige afgørelser følger samme linje [0c2abdc4-59fd-4b48-86d4-13367d6b26f4#rs2] [496897ce-eef2-4aab-9a19-3f9561ad95ba#rs1] [3b3d1318-40a7-42be-a92e-b7c4465e2687#rs3] [053fa67d-f033-41ad-a79c-24e71cfc8bbd#rs5] [73038768-db48-47d3-8865-2a4ddd047658#rs2] [877e18d5-a4cd-435d-ba10-1cd834fe7e09#rs3] [67415f62-1da2-4da9-9f9d-4c37f4302cc4#rs1] [07798e38-1b3c-414c-bfda-32d20b58378e#rs2] [02149e5b-a1fe-4569-8be3-468837f47320#rs1] [1f50c8c1-f860-4fd3-8570-2a1c894c0e1e#rs2] [c96e6d73-b5a1-4a7a-bb2c-787e8cba28f1#rs6] [fd49a932-5687-4213-93ee-506c30b15554#rs4] [cb82a716-7f23-4601-b9b5-a34e09dc0389#rs5] [1e731f64-66ce-408e-9c93-94ab62e1f382#rs1] [1dbfe47e-f28e-4c9b-b88b-0cc7bbe10169#rs3] [84290a4c-4a49-469f-bbea-832579afcbed#rs2] [fe1f3f9b-08c6-498a-b28a-2c0489f22207#rs3] [3e959c0c-a2be-487b-999e-bee51badab44#rs3].",
-   "udvikling": "Før 2017 byggede prøvelsesbegrænsningen på klagereglerne i den lov, planen var udarbejdet efter (planlovens § 58, stk. 1, nr. 4, og § 16 i lov om miljøvurdering af planer og programmer) [602dce68-1d7f-4d1f-8eb4-c2681081924d#rs8] [3e4c28a4-3ea9-4919-8c89-a670ab965c64#rs1]. Efter miljøvurderingslovens ikrafttræden i 2017 er hjemlen § 49, stk. 1, og for planer § 48, stk. 3 [ba53958b-9c37-4fc7-9619-7696e14431cc#rs2] [82bdc001-f354-40b3-9568-d02e3ef7f31d#rs2]. Det er et lovskift i hjemmelsgrundlaget, ikke en ændring af nævnets praksis; afgrænsningen mellem retlige og skønsmæssige spørgsmål er den samme før og efter.",
+   "titel": "Prøvelsens omfang ved screeningsafgørelser – kun retlige spørgsmål",
+   "gaeldende_praksis": "Ved klager over screeningsafgørelser efter miljøvurderingslovens § 21 prøver nævnet efter § 49, stk. 1, alene retlige spørgsmål [762cc3bd-a46b-47ba-b102-576900864e82#rs4][ba53958b-9c37-4fc7-9619-7696e14431cc#rs2][215f4f15-b0ba-4623-b34c-cbf5789b828c#rs7][3b3d1318-40a7-42be-a92e-b7c4465e2687#rs3][ba30556e-7d10-4843-8607-f6118e6ef4fd#rs1][84290a4c-4a49-469f-bbea-832579afcbed#rs2]. Det omfatter afgørelsens lovlighed og gyldighed, herunder lovfortolkning og forvaltningsretlige grundsætninger om saglige hensyn, lighed og proportionalitet [762cc3bd-a46b-47ba-b102-576900864e82#rs4][ba53958b-9c37-4fc7-9619-7696e14431cc#rs2][9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs4][d198bd4e-d642-4cf6-90ae-db9038177734#rs3]. I de nyere afgørelser nævnes også habilitet, begrundelse og sagens oplysning [46cd3a83-ed5f-4de1-bf24-f9be634e3197#rs1][57ee362c-8269-4490-afb3-dcd6a0c686b3#rs1][78032a15-4165-4b5c-a3e4-6af9b52c4355#rs1][1a8a7efe-8b24-4835-add6-9a4d06c8150f#rs2][fe1f3f9b-08c6-498a-b28a-2c0489f22207#rs3][26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs4]. Myndighedens konkrete skøn og afvejning af hensyn prøves ikke, og nævnet tager ikke stilling til, om en lovlig afgørelse er hensigtsmæssig eller rimelig over for fx omboendes interesser [147fda50-bbf9-4a6c-9c5a-9026a4c83f4a#rs2][ba30556e-7d10-4843-8607-f6118e6ef4fd#rs1][67415f62-1da2-4da9-9f9d-4c37f4302cc4#rs1][2b5f9eba-32dd-4612-be66-b89b4cd32e8c#rs2][1f50c8c1-f860-4fd3-8570-2a1c894c0e1e#rs2][d5af14b2-0385-457d-a634-ce0617157e01#rs6][cb82a716-7f23-4601-b9b5-a34e09dc0389#rs5]. Det gælder fx værditab [147fda50-bbf9-4a6c-9c5a-9026a4c83f4a#rs2], ønske om supplerende anlæg [1f09b93c-5819-4dd6-8eb2-b890b9ae15ce#rs1], infill-materiale [f3c61716-57c5-4b26-9307-db9dcded6de7#rs4], placering [67415f62-1da2-4da9-9f9d-4c37f4302cc4#rs1][02149e5b-a1fe-4569-8be3-468837f47320#rs1][1e731f64-66ce-408e-9c93-94ab62e1f382#rs1][1dbfe47e-f28e-4c9b-b88b-0cc7bbe10169#rs3], politiske beslutninger [27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs1] og en afvejning af ansøgers økonomiske interesser [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs2]. Loven stiller alene krav til beslutningsgrundlag og procedure, ikke til hvad myndigheden kan beslutte [147fda50-bbf9-4a6c-9c5a-9026a4c83f4a#rs2][ea4faf0b-13d5-4c96-8bdf-cf516271f7e3#rs4][27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs1]. Klagepunkter om oplysningsgrundlaget er derimod retlige spørgsmål, som nævnet kan prøve, også når bygherren hævder, at klagen kun angår skøn [b5427ccf-ec87-41a7-a1fd-2a65d2af3362#rs1][fe0f0c55-880d-4c7d-88a9-7dce5e3f3243#rs1]. Nævnet kan begrænse prøvelsen til de påklagede eller væsentligste forhold og undlade at tage stilling til øvrige klagepunkter, når afgørelsen ophæves på andet grundlag [46cd3a83-ed5f-4de1-bf24-f9be634e3197#rs1][9f7451d1-0c83-4b53-b469-692e53df27ce#rs4][c110062f-0c4b-4f39-96e4-600e82d3b662#rs3][df57f506-3875-4bac-a4cb-00da6414df70#rs2][3e959c0c-a2be-487b-999e-bee51badab44#rs3]. Spørgsmål om kommunens interne delegation falder uden for miljøvurderingsloven [c5148709-6911-4de8-b83a-869e5af23691#rs3].",
+   "udvikling": "Linjen er konsekvent fra 2020 til 2026. Formuleringen er gradvist blevet mere udførlig. Fra 2022 nævnes begrundelse og sagens oplysning udtrykkeligt [46cd3a83-ed5f-4de1-bf24-f9be634e3197#rs1], og fra 2024 også habilitet [78032a15-4165-4b5c-a3e4-6af9b52c4355#rs1][1a8a7efe-8b24-4835-add6-9a4d06c8150f#rs2][fe1f3f9b-08c6-498a-b28a-2c0489f22207#rs3]. Der er tale om præciseringer, ikke om en ændring af praksis.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
+    "762cc3bd-a46b-47ba-b102-576900864e82#rs4",
     "ba53958b-9c37-4fc7-9619-7696e14431cc#rs2",
+    "46cd3a83-ed5f-4de1-bf24-f9be634e3197#rs1",
+    "78032a15-4165-4b5c-a3e4-6af9b52c4355#rs1",
     "b5427ccf-ec87-41a7-a1fd-2a65d2af3362#rs1",
-    "57ee362c-8269-4490-afb3-dcd6a0c686b3#rs1",
-    "ea4faf0b-13d5-4c96-8bdf-cf516271f7e3#rs4",
-    "26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs4",
-    "3e4c28a4-3ea9-4919-8c89-a670ab965c64#rs1"
+    "fe0f0c55-880d-4c7d-88a9-7dce5e3f3243#rs1"
    ],
    "stoettende": [
-    "602dce68-1d7f-4d1f-8eb4-c2681081924d#rs8",
-    "25f0bed9-6ec8-4be4-a283-4320e5978323#rs4",
-    "44b568ae-687d-488b-8fbe-a14a3685c043#rs1",
-    "20ac019a-9ded-421c-bc21-9979f4a9ba80#rs3",
+    "147fda50-bbf9-4a6c-9c5a-9026a4c83f4a#rs2",
     "9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs4",
-    "1b800739-7d93-4eb4-8c07-d47a23680175#rs4",
-    "0c2abdc4-59fd-4b48-86d4-13367d6b26f4#rs2",
-    "82bdc001-f354-40b3-9568-d02e3ef7f31d#rs2",
-    "a03637cb-5b5b-487d-a9f8-c70a773d0a3f#rs4",
-    "b94e7c95-e714-4e01-9f75-63d13ae8c738#rs1",
-    "8ff00a3e-75c5-4809-b82c-903480853e10#rs4",
+    "d198bd4e-d642-4cf6-90ae-db9038177734#rs3",
     "215f4f15-b0ba-4623-b34c-cbf5789b828c#rs7",
     "496897ce-eef2-4aab-9a19-3f9561ad95ba#rs1",
-    "6c5b4284-a943-440a-ac83-f45abf605c8b#rs5",
     "3b3d1318-40a7-42be-a92e-b7c4465e2687#rs3",
-    "dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs1",
     "26feb28a-877d-4c22-858d-4740639ac7c7#rs6",
-    "46cd3a83-ed5f-4de1-bf24-f9be634e3197#rs1",
     "ba30556e-7d10-4843-8607-f6118e6ef4fd#rs1",
     "053fa67d-f033-41ad-a79c-24e71cfc8bbd#rs5",
     "73038768-db48-47d3-8865-2a4ddd047658#rs2",
     "877e18d5-a4cd-435d-ba10-1cd834fe7e09#rs3",
     "9f7451d1-0c83-4b53-b469-692e53df27ce#rs4",
-    "fe0f0c55-880d-4c7d-88a9-7dce5e3f3243#rs1",
     "67415f62-1da2-4da9-9f9d-4c37f4302cc4#rs1",
     "07798e38-1b3c-414c-bfda-32d20b58378e#rs2",
     "02149e5b-a1fe-4569-8be3-468837f47320#rs1",
-    "78032a15-4165-4b5c-a3e4-6af9b52c4355#rs1",
+    "57ee362c-8269-4490-afb3-dcd6a0c686b3#rs1",
     "c110062f-0c4b-4f39-96e4-600e82d3b662#rs3",
     "f3c61716-57c5-4b26-9307-db9dcded6de7#rs4",
     "2b5f9eba-32dd-4612-be66-b89b4cd32e8c#rs2",
     "1f50c8c1-f860-4fd3-8570-2a1c894c0e1e#rs2",
     "d5af14b2-0385-457d-a634-ce0617157e01#rs6",
+    "c5148709-6911-4de8-b83a-869e5af23691#rs3",
     "c96e6d73-b5a1-4a7a-bb2c-787e8cba28f1#rs6",
     "75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs2",
     "df57f506-3875-4bac-a4cb-00da6414df70#rs2",
@@ -222,22 +219,23 @@
     "1dbfe47e-f28e-4c9b-b88b-0cc7bbe10169#rs3",
     "1a8a7efe-8b24-4835-add6-9a4d06c8150f#rs2",
     "84290a4c-4a49-469f-bbea-832579afcbed#rs2",
-    "b2686b0b-0cb7-4334-af52-77adcc09cf48#rs1",
     "fe1f3f9b-08c6-498a-b28a-2c0489f22207#rs3",
     "44ebdc4c-d41f-4613-9796-827eb3c5d59d#rs7",
+    "26f1e400-87d5-4884-8aba-4eb7c9d9b2f1#rs4",
     "3e959c0c-a2be-487b-999e-bee51badab44#rs3",
+    "ea4faf0b-13d5-4c96-8bdf-cf516271f7e3#rs4",
     "27cbbfb8-6b94-4fd3-939a-0ce491a32489#rs1"
    ],
    "afvigende": [],
    "id": "pl-7c81d655c3dcb6b66884-1",
-   "periode_fra": "2014-09-04",
+   "periode_fra": "2020-06-24",
    "periode_til": "2026-11-27",
    "senest_bekraeftet": "2026-11-27",
    "lovskift_efter": []
   },
   {
-   "titel": "Alternativer og placering ved screening",
-   "gaeldende_praksis": "Projektets placering er et hensigtsmæssighedsspørgsmål, som nævnet ikke kan efterprøve ved klage over en screeningsafgørelse [b66c76d7-d837-4a84-b1d0-43035108e93d#rs1] [1e731f64-66ce-408e-9c93-94ab62e1f382#rs1] [79db2918-6d2d-4290-bd16-7a4cb9138856#rs1] [dc2dad00-69f0-4150-acbe-4b7708ec3170#rs1]. Alternativer indgår ikke blandt kriterierne i bilag 6, og § 21 kræver ikke, at alternativer belyses. Klagers forslag til alternative løsninger, fx en anden linjeføring eller en anden anvendelse af arealet, kan derfor ikke føre til tilsidesættelse [b66c76d7-d837-4a84-b1d0-43035108e93d#rs1] [f2fd2515-4355-4173-8c80-fb0a3af0809e#rs1] [717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs1] [a9c4ab1e-738a-4f78-a59c-3daf989bf915#rs5] [9b6b6772-65cf-42e4-9afe-0e8c6e7fcc7c#rs1] [f09ec4e5-b0be-4f84-87c1-fcfacbd60b11#rs1] [2f9d98fa-834d-4a49-b938-e89046154f96#rs3]. Det ansøgte projekt er grundlaget for vurderingen [2f9d98fa-834d-4a49-b938-e89046154f96#rs3].",
+   "titel": "Alternativer, placering, nødvendighed og bygherrens valg af løsning ved screening",
+   "gaeldende_praksis": "Valget af et projekts placering og bygherrens valg af teknisk løsning er hensigtsmæssighedsspørgsmål, som nævnet ikke kan efterprøve ved en klage over en screeningsafgørelse [20ac019a-9ded-421c-bc21-9979f4a9ba80#rs3][8ff00a3e-75c5-4809-b82c-903480853e10#rs4][b66c76d7-d837-4a84-b1d0-43035108e93d#rs1][f2fd2515-4355-4173-8c80-fb0a3af0809e#rs1]. Det samme gælder projektets nødvendighed og de politiske beslutninger bag det [1b800739-7d93-4eb4-8c07-d47a23680175#rs4][717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs1][b2686b0b-0cb7-4334-af52-77adcc09cf48#rs1]. § 21 stiller ikke krav om belysning af alternativer, og alternativer indgår ikke blandt kriterierne i bilag 6 [b66c76d7-d837-4a84-b1d0-43035108e93d#rs1][717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs1][a9c4ab1e-738a-4f78-a59c-3daf989bf915#rs5][9b6b6772-65cf-42e4-9afe-0e8c6e7fcc7c#rs1][f09ec4e5-b0be-4f84-87c1-fcfacbd60b11#rs1][79db2918-6d2d-4290-bd16-7a4cb9138856#rs1][dc2dad00-69f0-4150-acbe-4b7708ec3170#rs1]. Det er det ansøgte projekt, der danner grundlag for vurderingen [2f9d98fa-834d-4a49-b938-e89046154f96#rs3]. Indsigelser om alternativer, affaldsprioritering, ejendomsværditab samt erstatning, kompensation eller ekspropriation kan derfor ikke føre til et andet resultat [c52917ec-fe7a-43e7-bd24-1a4ab76591d7#rs4][a03637cb-5b5b-487d-a9f8-c70a773d0a3f#rs4][b94e7c95-e714-4e01-9f75-63d13ae8c738#rs1][f2fd2515-4355-4173-8c80-fb0a3af0809e#rs1]. Klagerne får konsekvent ikke medhold på disse punkter, uanset projekttype (vej, cykelsti, råstofgrav, kabeltracé, mast m.m.).",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -245,38 +243,44 @@
    "ledende": [
     "b66c76d7-d837-4a84-b1d0-43035108e93d#rs1",
     "717b2d19-7c6f-4dfa-abe4-001a6fda4b97#rs1",
-    "79db2918-6d2d-4290-bd16-7a4cb9138856#rs1",
+    "c52917ec-fe7a-43e7-bd24-1a4ab76591d7#rs4",
     "2f9d98fa-834d-4a49-b938-e89046154f96#rs3"
    ],
    "stoettende": [
+    "20ac019a-9ded-421c-bc21-9979f4a9ba80#rs3",
+    "1b800739-7d93-4eb4-8c07-d47a23680175#rs4",
+    "a03637cb-5b5b-487d-a9f8-c70a773d0a3f#rs4",
+    "b94e7c95-e714-4e01-9f75-63d13ae8c738#rs1",
+    "8ff00a3e-75c5-4809-b82c-903480853e10#rs4",
     "f2fd2515-4355-4173-8c80-fb0a3af0809e#rs1",
     "a9c4ab1e-738a-4f78-a59c-3daf989bf915#rs5",
     "9b6b6772-65cf-42e4-9afe-0e8c6e7fcc7c#rs1",
     "f09ec4e5-b0be-4f84-87c1-fcfacbd60b11#rs1",
-    "1e731f64-66ce-408e-9c93-94ab62e1f382#rs1",
-    "dc2dad00-69f0-4150-acbe-4b7708ec3170#rs1"
+    "79db2918-6d2d-4290-bd16-7a4cb9138856#rs1",
+    "dc2dad00-69f0-4150-acbe-4b7708ec3170#rs1",
+    "b2686b0b-0cb7-4334-af52-77adcc09cf48#rs1"
    ],
    "afvigende": [],
    "id": "pl-7c81d655c3dcb6b66884-2",
-   "periode_fra": "2022-07-14",
-   "periode_til": "2026-03-10",
-   "senest_bekraeftet": "2026-03-10",
+   "periode_fra": "2020-06-02",
+   "periode_til": "2026-07-02",
+   "senest_bekraeftet": "2026-07-02",
    "lovskift_efter": []
   },
   {
-   "titel": "Afvisning af klager, der alene angår projektets hensigtsmæssighed",
-   "gaeldende_praksis": "Indeholder en klage over en screeningsafgørelse udelukkende skønsmæssige klagepunkter om projektets udformning eller hensigtsmæssighed, afviser nævnet klagen, fordi den ikke rejser retlige spørgsmål. Det er sket ved klager over et tørvarelagers udformning [ddd7feaf-51c6-4a15-ab01-a2005d0340b3#rs1], størrelsen af et parkeringsareal [47b02061-5e6f-40e3-badc-2a19687ae71b#rs1], håndteringen af dræn og afvandingsforhold [cf4f7875-18f5-4156-bc94-2095335ba677#rs1] og en skovrejsnings betydning for klagers havudsigt [cd0a941f-e479-43f1-8722-4df481a3c737#rs1]. Afgørende er, at klagen ikke indeholder et eneste retligt klagepunkt. Indeholder klagen også retlige punkter, realitetsbehandles den, og de skønsmæssige punkter afvises blot som uden for prøvelsen (se linjen om prøvelsens omfang).",
+   "titel": "Afvisning af klager, der alene angår hensigtsmæssighed",
+   "gaeldende_praksis": "Indeholder en klage over en screeningsafgørelse udelukkende klagepunkter om hensigtsmæssigheden af projektets udformning eller dets rimelighed over for omboende, afvises klagen, fordi den ikke rejser retlige spørgsmål [ddd7feaf-51c6-4a15-ab01-a2005d0340b3#rs1][47b02061-5e6f-40e3-badc-2a19687ae71b#rs1][cf4f7875-18f5-4156-bc94-2095335ba677#rs1][cd0a941f-e479-43f1-8722-4df481a3c737#rs1]. Det er afgørende, at klagen alene angår sådanne skønsmæssige forhold. Eksempler er et tørvarelager [ddd7feaf-51c6-4a15-ab01-a2005d0340b3#rs1], størrelsen af et parkeringsareal [47b02061-5e6f-40e3-badc-2a19687ae71b#rs1], håndtering af dræn og afvanding ved skovrejsning [cf4f7875-18f5-4156-bc94-2095335ba677#rs1] og påvirkning af en havudsigt [cd0a941f-e479-43f1-8722-4df481a3c737#rs1]. Rejser klagen også retlige spørgsmål, realitetsbehandles den, og de skønsmæssige punkter tilsidesættes blot (se linjen om prøvelsens omfang).",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "cd0a941f-e479-43f1-8722-4df481a3c737#rs1",
-    "cf4f7875-18f5-4156-bc94-2095335ba677#rs1",
-    "ddd7feaf-51c6-4a15-ab01-a2005d0340b3#rs1"
+    "ddd7feaf-51c6-4a15-ab01-a2005d0340b3#rs1",
+    "cd0a941f-e479-43f1-8722-4df481a3c737#rs1"
    ],
    "stoettende": [
-    "47b02061-5e6f-40e3-badc-2a19687ae71b#rs1"
+    "47b02061-5e6f-40e3-badc-2a19687ae71b#rs1",
+    "cf4f7875-18f5-4156-bc94-2095335ba677#rs1"
    ],
    "afvigende": [],
    "id": "pl-7c81d655c3dcb6b66884-3",
@@ -286,53 +290,223 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Forhold uden for screeningssagen – tilsyn, eksisterende anlæg, andre tilladelser og manglende afgørelse",
-   "gaeldende_praksis": "Prøvelsen er afgrænset til det projekt, screeningsafgørelsen angår [0c64a89d-fdf7-460e-b4c7-8c3992b4e28b#rs3] [1f50c8c1-f860-4fd3-8570-2a1c894c0e1e#rs1]. Følgende kan ikke behandles i klagesagen og hører under kommunen som tilsynsmyndighed: forurening og påvirkninger fra eksisterende anlæg [0c64a89d-fdf7-460e-b4c7-8c3992b4e28b#rs3] [042f59cb-608c-42c0-8e29-e7e5f0ee71e8#rs3] [1f50c8c1-f860-4fd3-8570-2a1c894c0e1e#rs1], en eksisterende virksomheds overholdelse af vilkår i sin miljøgodkendelse [418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs1], hændelser under projektets gennemførelse [a2b9b5a6-bdb5-458c-aefd-b9ad3c598457#rs5] [ba77b463-ccc4-4ea3-9026-474a04965139#rs7], anmodninger om fysisk lovliggørelse [07e66001-3a16-4022-a58b-63ccbdd6752f#rs4] og spørgsmål om dispensation eller hidtil ulovlige aktiviteter [daa1c5c2-4cfa-456e-87a6-17ce1ac2a1dc#rs2] [0c188490-158f-40a0-aa55-57dfd89d2323#rs4]. Klage over tilsynet skal efter [418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs1] rettes til Ankestyrelsen. Det samme gælder klagepunkter om andre tilladelser eller retsområder, fx byggetilladelse, skovbyggelinje, offentlighedens adgang, miljøklassificering og plangrundlag [daa1c5c2-4cfa-456e-87a6-17ce1ac2a1dc#rs2] [69ab4e2b-b6f6-4d9a-a265-ea7beb786a54#rs1] [a2b9b5a6-bdb5-458c-aefd-b9ad3c598457#rs5], samt kommunens interne delegation [c5148709-6911-4de8-b83a-869e5af23691#rs3]. Har kommunen ikke truffet nogen screeningsafgørelse eller indirekte afgørelse om en påstået projektudvidelse, er der intet at påklage [140d21cf-586c-4b54-90ed-bc1a5d6110c0#rs2].",
+   "titel": "Tilsynsspørgsmål, eksisterende anlæg og andre afgørelser falder uden for screeningsklagen",
+   "gaeldende_praksis": "I en klage over en screeningsafgørelse kan nævnet ikke tage stilling til spørgsmål, der hører under kommunens tilsyn efter § 46. Det gælder fysisk lovliggørelse [07e66001-3a16-4022-a58b-63ccbdd6752f#rs4], hidtil ulovlige aktiviteter [daa1c5c2-4cfa-456e-87a6-17ce1ac2a1dc#rs2], aktiviteter uden dispensation [0c188490-158f-40a0-aa55-57dfd89d2323#rs4] og hændelser under projektets gennemførelse eller etablering [a2b9b5a6-bdb5-458c-aefd-b9ad3c598457#rs5][ba77b463-ccc4-4ea3-9026-474a04965139#rs7]. Det gælder også, om en eksisterende virksomhed overholder sine vilkår; klage over tilsynet skal rettes til Ankestyrelsen [418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs1]. Forhold vedrørende eksisterende anlæg, som screeningen ikke angår, behandles heller ikke [0c64a89d-fdf7-460e-b4c7-8c3992b4e28b#rs3][042f59cb-608c-42c0-8e29-e7e5f0ee71e8#rs3]. Klagepunkter om andre afgørelser falder også uden for, fx byggetilladelser [a2b9b5a6-bdb5-458c-aefd-b9ad3c598457#rs5], en kommende råstoftilladelse [0c2abdc4-59fd-4b48-86d4-13367d6b26f4#rs2], skovbyggelinjen [69ab4e2b-b6f6-4d9a-a265-ea7beb786a54#rs1] samt miljøklassificering og plangrundlag [daa1c5c2-4cfa-456e-87a6-17ce1ac2a1dc#rs2]. Har myndigheden ikke truffet en direkte eller indirekte screeningsafgørelse om en påstået projektudvidelse, er der intet at påklage, og klager henvises til tilsynsmyndigheden [140d21cf-586c-4b54-90ed-bc1a5d6110c0#rs2].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
+    "daa1c5c2-4cfa-456e-87a6-17ce1ac2a1dc#rs2",
+    "07e66001-3a16-4022-a58b-63ccbdd6752f#rs4",
     "418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs1",
-    "ba77b463-ccc4-4ea3-9026-474a04965139#rs7",
-    "0c64a89d-fdf7-460e-b4c7-8c3992b4e28b#rs3",
-    "1f50c8c1-f860-4fd3-8570-2a1c894c0e1e#rs1"
+    "0c64a89d-fdf7-460e-b4c7-8c3992b4e28b#rs3"
    ],
    "stoettende": [
-    "daa1c5c2-4cfa-456e-87a6-17ce1ac2a1dc#rs2",
+    "0c2abdc4-59fd-4b48-86d4-13367d6b26f4#rs2",
     "140d21cf-586c-4b54-90ed-bc1a5d6110c0#rs2",
-    "07e66001-3a16-4022-a58b-63ccbdd6752f#rs4",
     "0c188490-158f-40a0-aa55-57dfd89d2323#rs4",
     "69ab4e2b-b6f6-4d9a-a265-ea7beb786a54#rs1",
     "a2b9b5a6-bdb5-458c-aefd-b9ad3c598457#rs5",
     "042f59cb-608c-42c0-8e29-e7e5f0ee71e8#rs3",
-    "c5148709-6911-4de8-b83a-869e5af23691#rs3"
+    "ba77b463-ccc4-4ea3-9026-474a04965139#rs7"
    ],
    "afvigende": [],
    "id": "pl-7c81d655c3dcb6b66884-4",
    "periode_fra": "2020-08-12",
-   "periode_til": "2025-03-28",
-   "senest_bekraeftet": "2025-03-28",
+   "periode_til": "2024-08-12",
+   "senest_bekraeftet": "2024-08-12",
+   "lovskift_efter": [
+    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
+   ]
+  },
+  {
+   "titel": "Screeningens genstand – det ansøgte projekt, ingen vilkår",
+   "gaeldende_praksis": "Screeningen skal omfatte det projekt eller den projektændring, der faktisk ansøges eller muliggøres. Er en væsentlig forøgelse af aktiviteten ikke vurderet, men kun etableringen af et allerede vurderet anlæg, lider afgørelsen af en væsentlig retlig mangel [14ed34ca-4ad5-4b88-b327-c4f2447b9076#rs2]. Ved vedligeholdelse af et eksisterende anlæg er det tilstrækkeligt at vurdere ændringerne [1f50c8c1-f860-4fd3-8570-2a1c894c0e1e#rs1]. Afgørelsen træffes på grundlag af bygherrens beskrivelse, og ansøgers præciserende bemærkninger, fx en påtænkt gravegrænse, indgår som en del af ansøgningen [2b5f9eba-32dd-4612-be66-b89b4cd32e8c#rs7]. Myndigheden må ikke forudsætte ændringer gennem vilkår [2b5f9eba-32dd-4612-be66-b89b4cd32e8c#rs7]. Screener myndigheden en mindre mængde end den ansøgte, svarer det til et vilkår, og et sådant kan ikke stilles i en screeningsafgørelse. Er vilkår nødvendige, skal der træffes afgørelse om miljøvurderingspligt [0b978d4b-ddd3-4982-b752-52da3c232793#rs1]. Nævnet kan heller ikke selv ændre afgørelsen ud fra et andet, reduceret projekt [9ce98e3b-0652-43f1-b3f1-5ff424010455#rs2]. Foretages screeningen først efter projektets påbegyndelse, er der tale om lovliggørelse, og vurderingen skal også omfatte de indvirkninger, der allerede er sket [0a8994d5-3257-4c07-abaf-bcfa6133332f#rs1]. Udfaldet afhænger af, om det screenede projekt svarer til det ansøgte og faktisk muliggjorte.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "14ed34ca-4ad5-4b88-b327-c4f2447b9076#rs2",
+    "0b978d4b-ddd3-4982-b752-52da3c232793#rs1",
+    "2b5f9eba-32dd-4612-be66-b89b4cd32e8c#rs7",
+    "1f50c8c1-f860-4fd3-8570-2a1c894c0e1e#rs1"
+   ],
+   "stoettende": [
+    "9ce98e3b-0652-43f1-b3f1-5ff424010455#rs2",
+    "0a8994d5-3257-4c07-abaf-bcfa6133332f#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-7c81d655c3dcb6b66884-5",
+   "periode_fra": "2020-07-17",
+   "periode_til": "2025-06-30",
+   "senest_bekraeftet": "2025-06-30",
+   "lovskift_efter": [
+    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
+   ]
+  },
+  {
+   "titel": "Begrundelseskravet i screeningsafgørelser",
+   "gaeldende_praksis": "Begrundelsen skal angive de hovedhensyn, der har været bestemmende for skønnet, og fremstå som en forklaring på resultatet. En mangelfuld begrundelse anses generelt for en væsentlig mangel, der fører til ugyldighed [28d5b39c-3ec6-40a9-b358-5e252be70ad9#rs1]. Det er utilstrækkeligt kun at henvise til områdets størrelse og en generel vurdering, uden at det fremgår, hvilke kriterier og faglige vurderinger der er lagt til grund [6391cf29-4a23-49cc-86fe-19a69b2629a7#rs8]. Vurderingen af mulige påvirkninger skal fremgå af selve afgørelsen og kan ikke leveres senere i bemærkninger til klagen [2b525878-78c4-40fe-bc05-0115c8eea7f5#rs2] eller oplyses telefonisk [6391cf29-4a23-49cc-86fe-19a69b2629a7#rs8]. Et screeningsskema, der først fremlægges efter påklage, kan ikke reparere en mangelfuld begrundelse, når det ikke klart var en del af den offentliggjorte afgørelse [4a592896-44e2-4eeb-85b6-90af213c18e6#rs2]. Supplerende materiale indsendt efter klagen kan dog lægges til grund, når det alene underbygger den oprindelige vurdering [fce1089a-4817-408a-8c8e-24e7ed66f2ee#rs5]. En begrundelse er tilstrækkelig, når myndigheden har forholdt sig til påvirkningen, fx at kun få ejendomme berøres af øget trafik [28d5b39c-3ec6-40a9-b358-5e252be70ad9#rs1]. Udfaldet beror på, om vurderingen af de relevante påvirkninger reelt fremgår af afgørelsen.",
+   "udvikling": "Kravet blev fastslået for planscreening allerede i 2006 efter den dagældende lov om miljøvurdering af planer og programmer [6391cf29-4a23-49cc-86fe-19a69b2629a7#rs8]. Det er videreført for projektscreening efter miljøvurderingsloven i 2021 [2b525878-78c4-40fe-bc05-0115c8eea7f5#rs2][4a592896-44e2-4eeb-85b6-90af213c18e6#rs2][28d5b39c-3ec6-40a9-b358-5e252be70ad9#rs1]. Ændringen af retsgrundlaget i 2017 har ikke ændret kravet.",
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "4a592896-44e2-4eeb-85b6-90af213c18e6#rs2",
+    "28d5b39c-3ec6-40a9-b358-5e252be70ad9#rs1",
+    "6391cf29-4a23-49cc-86fe-19a69b2629a7#rs8"
+   ],
+   "stoettende": [
+    "2b525878-78c4-40fe-bc05-0115c8eea7f5#rs2",
+    "fce1089a-4817-408a-8c8e-24e7ed66f2ee#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-7c81d655c3dcb6b66884-6",
+   "periode_fra": "2006-09-28",
+   "periode_til": "2021-08-30",
+   "senest_bekraeftet": "2021-08-30",
+   "lovskift_efter": [
+    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
+   ]
+  },
+  {
+   "titel": "Screening på fejlagtigt eller usagligt grundlag – ophævelse og hjemvisning",
+   "gaeldende_praksis": "Bygger en screeningsafgørelse på beregninger, vurderinger eller vilkår fra en anden afgørelse, som nævnet efterfølgende har ophævet, bygger den på forkerte forudsætninger. Afgørelsen lider da af en væsentlig mangel og ophæves og hjemvises [2b525878-78c4-40fe-bc05-0115c8eea7f5#rs1][077c24f8-b9c0-4469-8da8-0c5bc53de8db#rs1]. Det gælder fx en grundvandssænkningstilladelse, der ikke inddrog seneste viden [2b525878-78c4-40fe-bc05-0115c8eea7f5#rs1], og et støjvilkår på 69 dB(A), som senere blev erstattet af 50 dB(A) [077c24f8-b9c0-4469-8da8-0c5bc53de8db#rs1]. Ved fornyet behandling bør myndigheden inddrage de vurderinger, der indgår i andre myndigheders fornyede behandling [2b525878-78c4-40fe-bc05-0115c8eea7f5#rs2]. Har myndigheden inddraget et usagligt kriterium ved siden af saglige, kan nævnet inden for den retlige prøvelse ikke vurdere, om de saglige kriterier alene kan bære afgørelsen. Sagen hjemvises derfor [011d3f34-4576-4153-b620-32f6c973d231#rs3][8cd03212-cffd-49f7-a6b0-7afd048e11d4#rs3]. Praksis er sparsom og bygger på få sager fra 2021-2022.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "2b525878-78c4-40fe-bc05-0115c8eea7f5#rs1",
+    "077c24f8-b9c0-4469-8da8-0c5bc53de8db#rs1",
+    "011d3f34-4576-4153-b620-32f6c973d231#rs3"
+   ],
+   "stoettende": [
+    "2b525878-78c4-40fe-bc05-0115c8eea7f5#rs2",
+    "8cd03212-cffd-49f7-a6b0-7afd048e11d4#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-7c81d655c3dcb6b66884-7",
+   "periode_fra": "2021-01-27",
+   "periode_til": "2022-05-31",
+   "senest_bekraeftet": "2022-05-31",
+   "lovskift_efter": [
+    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
+   ]
+  },
+  {
+   "titel": "Efterprøvelse af faglige vurderinger og mindre mangler i screeningsgrundlaget",
+   "gaeldende_praksis": "Nævnet efterprøver normalt ikke myndighedens faglige og teknisk prægede vurdering [0a357b4e-558b-4a45-8a59-02834a611c32#rs5][1021b8db-3001-4767-82e4-749a75909311#rs5][a5cad008-30c5-4dc4-a3f7-54f63d6064a1#rs5]. Ved modstridende oplysninger foretager nævnet ikke en egentlig bevisbedømmelse, men lægger myndighedens oplysninger, fx fra en besigtigelse, til grund [25f0bed9-6ec8-4be4-a283-4320e5978323#rs4]. En screening er en foreløbig vurdering med et vist spillerum. Er der behov for mere indgående undersøgelser, taler det dog for en miljøvurdering [6c5b4284-a943-440a-ac83-f45abf605c8b#rs5]. En manglende kumulativ vurdering førte ikke til ugyldighed, når den nye myndighed konkret havde vurderet den samlede merudledning som marginal (ca. 1,3 promille) og uden betydning for resultatet [0a357b4e-558b-4a45-8a59-02834a611c32#rs5][1021b8db-3001-4767-82e4-749a75909311#rs5][a5cad008-30c5-4dc4-a3f7-54f63d6064a1#rs5]. Mindre mangler i grundlaget tilsidesætter ikke afgørelsen, når de ikke har påvirket vurderingen. Det gælder en ansøgningsfejl, der er berigtiget inden afgørelsen [acf1718e-67d9-4e3a-8be0-7cbf7d18911a#rs3], og uoverensstemmelser i ansøgningsskemaet, når påvirkningerne er beskrevet og vurderet [94938c13-2105-47b8-90ea-8bfb0b4b1df8#rs2]. Det er ikke en mangel, at sagsrejser i en fredningssag tilvejebringer screeningsgrundlaget, når fredningsnævnet selvstændigt har vurderet oplysningerne [86def506-fa74-4b2a-bcc2-84897146b6dc#rs3]. Almindelig kommunikation mellem bygherre og myndighed gør heller ikke afgørelsen ulovlig [44ebdc4c-d41f-4613-9796-827eb3c5d59d#rs6].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "0a357b4e-558b-4a45-8a59-02834a611c32#rs5",
+    "6c5b4284-a943-440a-ac83-f45abf605c8b#rs5",
+    "86def506-fa74-4b2a-bcc2-84897146b6dc#rs3",
+    "94938c13-2105-47b8-90ea-8bfb0b4b1df8#rs2"
+   ],
+   "stoettende": [
+    "1021b8db-3001-4767-82e4-749a75909311#rs5",
+    "a5cad008-30c5-4dc4-a3f7-54f63d6064a1#rs5",
+    "25f0bed9-6ec8-4be4-a283-4320e5978323#rs4",
+    "acf1718e-67d9-4e3a-8be0-7cbf7d18911a#rs3",
+    "44ebdc4c-d41f-4613-9796-827eb3c5d59d#rs6"
+   ],
+   "afvigende": [],
+   "id": "pl-7c81d655c3dcb6b66884-8",
+   "periode_fra": "2007-05-25",
+   "periode_til": "2026-08-07",
+   "senest_bekraeftet": "2026-08-07",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Offentliggørelse og klagevejledning – betydning for gyldigheden",
+   "gaeldende_praksis": "Mangler ved offentliggørelse og klagevejledning fører kun til ugyldighed, hvis de er væsentlige for offentlighedens inddragelse og klageadgang. Det skal med tilstrækkelig tydelighed fremgå, at en plan er screenet, og afgørelsen skal offentliggøres for den pågældende plan. Er det ikke sket, er manglen væsentlig og fører til ugyldighed [8e2e473e-d733-4f74-b4f8-e3433fe3ed54#rs2]. Manglende begrundelse eller fejl i offentliggørelsen er derimod ikke gyldighedspåvirkende, når klageadgang og klagefrist er oplyst, og nævnet har kunnet prøve sagen på grund af klagen [7e242ee5-3575-40df-9681-5d8f33404da4#rs3][9ce2a22f-1751-4636-91e3-0e857908f16d#rs4]. Offentliggørelse et andet sted på hjemmesiden end sædvanligt og et midlertidigt inaktivt link er retlige mangler. Et flertal fandt dem dog konkret uvæsentlige, da oplysningerne var tilgængelige og fejlen blev rettet [e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs2]. Der gælder ikke krav om individuel orientering, og klagefristen løber fra offentliggørelsen [b94e7c95-e714-4e01-9f75-63d13ae8c738#rs3]. Manglende eller forkert klagevejledning medfører ikke ugyldighed, men alene at klagefristen først løber fra modtagelsen af klagevejledning. Det gælder især, når klagen alligevel er indgivet rettidigt [28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2][1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2].",
+   "udvikling": "Principperne er udviklet under den dagældende lov om miljøvurdering af planer og programmer (2011-2013: [7e242ee5-3575-40df-9681-5d8f33404da4#rs3][9ce2a22f-1751-4636-91e3-0e857908f16d#rs4][8e2e473e-d733-4f74-b4f8-e3433fe3ed54#rs2]). De er videreført efter miljøvurderingsloven fra 2021 [b94e7c95-e714-4e01-9f75-63d13ae8c738#rs3][e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs2][28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2][1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2]. Der er ingen egentlig ændring i praksis.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "8e2e473e-d733-4f74-b4f8-e3433fe3ed54#rs2",
+    "e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs2",
+    "28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2"
+   ],
+   "stoettende": [
+    "7e242ee5-3575-40df-9681-5d8f33404da4#rs3",
+    "9ce2a22f-1751-4636-91e3-0e857908f16d#rs4",
+    "b94e7c95-e714-4e01-9f75-63d13ae8c738#rs3",
+    "1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-7c81d655c3dcb6b66884-9",
+   "periode_fra": "2011-03-16",
+   "periode_til": "2023-11-27",
+   "senest_bekraeftet": "2023-11-27",
+   "lovskift_efter": [
+    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
+   ]
+  },
+  {
+   "titel": "Høring forud for screeningsafgørelser",
+   "gaeldende_praksis": "Der er ikke krav om høring af offentligheden ved en screeningsafgørelse. Foretager myndigheden alligevel en frivillig høring, må den ikke være illusorisk. Nævnet lægger vægt på, om høringen blev iværksat før afgørelsen, om svarfristen var tilstrækkelig, og om myndigheden forholdt sig til høringssvaret [3f396934-d97e-473f-87e7-7c946ec4f2ad#rs2]. Er et rettidigt høringssvar ikke inddraget (afvist af et spamfilter), er det en mangel. Den er dog uden betydning, når klager har kunnet fremføre sine synspunkter i klagen, og myndighedens bemærkninger viser, at vurderingen ville have været den samme. Myndigheden har ikke pligt til at imødekomme indsigelser [b062a24d-93db-49cc-91b9-d2c4c5947e04#rs3]. Praksis er sparsom.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "3f396934-d97e-473f-87e7-7c946ec4f2ad#rs2",
+    "b062a24d-93db-49cc-91b9-d2c4c5947e04#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-7c81d655c3dcb6b66884-10",
+   "periode_fra": "2025-06-25",
+   "periode_til": "2026-06-22",
+   "senest_bekraeftet": "2026-06-22",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Klageberettigelse, partsstatus og klagefrist",
+   "gaeldende_praksis": "Retlig interesse efter miljøvurderingsloven fortolkes bredt i lyset af lovens formål, VVM-direktivet og Århus-konventionen. Vurderingen beror særligt på afstanden sammenholdt med projektets genevirkninger. Klageberettigelsen vurderes i forhold til det samlede projekt, selv om myndigheden har opdelt det i flere screeningsafgørelser [215e1da8-4828-4cf8-b88b-83b6437cc55b#rs1]. En person, der klager over en screening af en plan, er ikke part, fordi afgørelsen har processuel karakter og ikke berører klager direkte. Klagefristen løber derfor fra den offentlige bekendtgørelse [1662dd4c-a495-4d78-a271-634d50f66d20#rs1]. Indgives klagen for sent, anses det ikke for undskyldeligt, at klager har klaget over en anden afgørelse til et andet nævn, når screeningsafgørelsen havde korrekt klagevejledning og klart angik et konkret projekt [70c7b90a-9cf2-4807-9db3-9a51bfb2f5f0#rs2]. Hvert delspørgsmål hviler på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "215e1da8-4828-4cf8-b88b-83b6437cc55b#rs1",
+    "1662dd4c-a495-4d78-a271-634d50f66d20#rs1",
+    "70c7b90a-9cf2-4807-9db3-9a51bfb2f5f0#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-7c81d655c3dcb6b66884-11",
+   "periode_fra": "2019-06-28",
+   "periode_til": "2025-02-13",
+   "senest_bekraeftet": "2025-02-13",
    "lovskift_efter": [
     "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
    ]
   },
   {
    "titel": "Opsættende virkning af klager over screeningsafgørelser",
-   "gaeldende_praksis": "Klager over screeningsafgørelser har som udgangspunkt ikke opsættende virkning, og nævnet fraviger kun hovedreglen ved særlige forhold [ac28bf5f-4a51-4540-bd14-fadff41da8e3#rs1] [965b9b4f-dfd1-43ef-a9a1-73dbeb6d9411#rs1] [355953d8-d4e0-432e-8e84-5563192ca955#rs1] [2abe2cac-3ce0-4a7a-b130-cabf613b80f5#rs1]. Vurderingen bygger på forarbejderne til planlovens § 60, stk. 8, som er videreført i § 53 [5bdce6d2-cd22-49b0-a23d-252184d28b66#rs1] [75d1ba2d-4f98-4c58-bea8-5a59a30bc0f1#rs1]. Nævnet ser i første række på, om det er overvejende sandsynligt, at der foreligger en væsentlig overtrædelse af loven, og dernæst på risikoen for, at udnyttelse vanskeliggør fysisk lovliggørelse [1b8bce6c-fb78-49e9-a96e-8f8f8ee129d5#rs2] [a514d17b-1791-458a-a39e-3fa37be33535#rs1] [f8ce8dc1-19cb-4be2-b1c1-d1c50f2144a6#rs1] [94f9f645-4fe1-44a6-ade4-f97da86bf02d#rs1]. Særlige forhold kan fx være, at udnyttelse åbenbart vil medføre meget væsentlige og vanskeligt genoprettelige miljøproblemer [ac28bf5f-4a51-4540-bd14-fadff41da8e3#rs1] [965b9b4f-dfd1-43ef-a9a1-73dbeb6d9411#rs1]. Også tidspunktet for klagen og aktivitetens påbegyndelse og karakter kan have betydning [355953d8-d4e0-432e-8e84-5563192ca955#rs1] [d586090f-748f-4bbb-8c5a-464b3470ff1e#rs1]. Vurderingen er foreløbig og træffes hurtigt på de umiddelbart tilgængelige oplysninger [965b9b4f-dfd1-43ef-a9a1-73dbeb6d9411#rs2] [5bdce6d2-cd22-49b0-a23d-252184d28b66#rs1]. Afslag gives typisk, når klager ikke har sandsynliggjort en væsentlig overtrædelse, og myndigheden har inddraget bilag 6-kriterierne eller de forhold, klagen angår [63c0f9b5-0e48-4693-a5f7-ec32728e35db#rs2] [ef3a087d-f518-4710-9272-50453cf23a5d#rs2] [88eb6c3e-48d9-461e-b9c4-afcb63b3c685#rs2] [7b88559a-46aa-4fb0-910c-3a13b7324908#rs2] [809c977d-3486-4ad9-8651-2504ac50cc9f#rs2] [c44294a9-0a25-4b6d-b5fe-a0a1b87f05e6#rs2]. Det er også tillagt vægt, at der forelå et miljøvurderet kommuneplantillæg [1b8bce6c-fb78-49e9-a96e-8f8f8ee129d5#rs5], at en offentliggjort screening behandlede støj og lys [9275aa2a-f443-4658-a657-ea8a2da626e1#rs2], og at der ikke var risiko for uoprettelig skade, herunder på Natura 2000-områder [ac28bf5f-4a51-4540-bd14-fadff41da8e3#rs2] [965b9b4f-dfd1-43ef-a9a1-73dbeb6d9411#rs2]. Opsættende virkning er tillagt i én sag: screeningen byggede på bygherrens afværgeforanstaltninger mod vibrationer ca. 50 m fra en domkirke, uden at det fremgik, om og med hvilken hjemmel myndigheden kunne påse, at de blev gennemført. Der var risiko for uoprettelig skade, og en senere tilkendegivelse om tilsynspligt ændrede ikke vurderingen [a514d17b-1791-458a-a39e-3fa37be33535#rs2]. Et afslag begrænser ikke nævnets adgang til senere at ophæve afgørelsen, og udnyttelse sker på egen regning og risiko [f4d4db30-64d9-4b77-8259-3195dd719889#rs3] [2e9808be-c458-4c42-9558-337ec43eb49f#rs2].",
-   "udvikling": null,
+   "gaeldende_praksis": "Klager over screeningsafgørelser har som udgangspunkt ikke opsættende virkning efter § 53. Der skal foreligge særlige forhold, før nævnet fraviger dette [ac28bf5f-4a51-4540-bd14-fadff41da8e3#rs1][965b9b4f-dfd1-43ef-a9a1-73dbeb6d9411#rs1][355953d8-d4e0-432e-8e84-5563192ca955#rs1][2abe2cac-3ce0-4a7a-b130-cabf613b80f5#rs1]. Vurderingen beror i første række på, om det er overvejende sandsynligt, at der foreligger en væsentlig overtrædelse af loven. Dernæst indgår risikoen for, at udnyttelse vanskeliggør fysisk lovliggørelse, fx at udnyttelse åbenbart kan medføre meget væsentlige og vanskeligt genoprettelige miljøproblemer [ac28bf5f-4a51-4540-bd14-fadff41da8e3#rs1][1b8bce6c-fb78-49e9-a96e-8f8f8ee129d5#rs2][a514d17b-1791-458a-a39e-3fa37be33535#rs1][5bdce6d2-cd22-49b0-a23d-252184d28b66#rs1][75d1ba2d-4f98-4c58-bea8-5a59a30bc0f1#rs1]. Tidspunktet for klagen samt aktivitetens påbegyndelse og karakter kan også have betydning [355953d8-d4e0-432e-8e84-5563192ca955#rs1][d586090f-748f-4bbb-8c5a-464b3470ff1e#rs1]. Vurderingen foretages hurtigt på de umiddelbart tilgængelige oplysninger [965b9b4f-dfd1-43ef-a9a1-73dbeb6d9411#rs2][94f9f645-4fe1-44a6-ade4-f97da86bf02d#rs1]. Nævnet afslår, når klager ikke har sandsynliggjort en væsentlig overtrædelse, og myndigheden har inddraget bilag 6-kriterierne eller de forhold, klagen angår, og der ikke er risiko for uoprettelig skade [ac28bf5f-4a51-4540-bd14-fadff41da8e3#rs2][1b8bce6c-fb78-49e9-a96e-8f8f8ee129d5#rs5][965b9b4f-dfd1-43ef-a9a1-73dbeb6d9411#rs2][9275aa2a-f443-4658-a657-ea8a2da626e1#rs2][63c0f9b5-0e48-4693-a5f7-ec32728e35db#rs2][ef3a087d-f518-4710-9272-50453cf23a5d#rs2][88eb6c3e-48d9-461e-b9c4-afcb63b3c685#rs2][7b88559a-46aa-4fb0-910c-3a13b7324908#rs2][809c977d-3486-4ad9-8651-2504ac50cc9f#rs2][c44294a9-0a25-4b6d-b5fe-a0a1b87f05e6#rs2]. Opsættende virkning blev tillagt, hvor screeningen byggede på bygherrens afværgeforanstaltninger mod vibrationer ca. 50 m fra en domkirke. Det fremgik ikke, om eller med hvilken hjemmel myndigheden kunne påse dem, og der var risiko for uoprettelig skade [a514d17b-1791-458a-a39e-3fa37be33535#rs2]. Et afslag begrænser ikke nævnets adgang til senere at ophæve afgørelsen, og udnyttelse sker på egen regning og risiko [f4d4db30-64d9-4b77-8259-3195dd719889#rs3][2e9808be-c458-4c42-9558-337ec43eb49f#rs2].",
+   "udvikling": "Målestokken har været den samme siden 2018 [ac28bf5f-4a51-4540-bd14-fadff41da8e3#rs1]. Fra 2022 henviser nævnet udtrykkeligt til forarbejderne til planlovens § 60, stk. 8, som videreført i § 53 [a514d17b-1791-458a-a39e-3fa37be33535#rs1][5bdce6d2-cd22-49b0-a23d-252184d28b66#rs1]. Fra 2024 nævnes desuden tidspunktet for klagen og aktivitetens påbegyndelse og karakter [355953d8-d4e0-432e-8e84-5563192ca955#rs1][d586090f-748f-4bbb-8c5a-464b3470ff1e#rs1]. Samtidig lægges der i de konkrete sager vægt på, at klager ikke har sandsynliggjort en overtrædelse [ef3a087d-f518-4710-9272-50453cf23a5d#rs2][88eb6c3e-48d9-461e-b9c4-afcb63b3c685#rs2][809c977d-3486-4ad9-8651-2504ac50cc9f#rs2]. Der er tale om præciseringer, ikke en praksisændring.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
+    "ac28bf5f-4a51-4540-bd14-fadff41da8e3#rs1",
     "355953d8-d4e0-432e-8e84-5563192ca955#rs1",
     "a514d17b-1791-458a-a39e-3fa37be33535#rs2",
     "7b88559a-46aa-4fb0-910c-3a13b7324908#rs2",
     "809c977d-3486-4ad9-8651-2504ac50cc9f#rs2",
-    "2abe2cac-3ce0-4a7a-b130-cabf613b80f5#rs1"
+    "2e9808be-c458-4c42-9558-337ec43eb49f#rs2"
    ],
    "stoettende": [
-    "ac28bf5f-4a51-4540-bd14-fadff41da8e3#rs1",
     "ac28bf5f-4a51-4540-bd14-fadff41da8e3#rs2",
     "1b8bce6c-fb78-49e9-a96e-8f8f8ee129d5#rs2",
     "1b8bce6c-fb78-49e9-a96e-8f8f8ee129d5#rs5",
@@ -346,30 +520,31 @@
     "75d1ba2d-4f98-4c58-bea8-5a59a30bc0f1#rs1",
     "ef3a087d-f518-4710-9272-50453cf23a5d#rs2",
     "88eb6c3e-48d9-461e-b9c4-afcb63b3c685#rs2",
-    "2e9808be-c458-4c42-9558-337ec43eb49f#rs2",
+    "2abe2cac-3ce0-4a7a-b130-cabf613b80f5#rs1",
     "f8ce8dc1-19cb-4be2-b1c1-d1c50f2144a6#rs1",
     "94f9f645-4fe1-44a6-ade4-f97da86bf02d#rs1",
     "c44294a9-0a25-4b6d-b5fe-a0a1b87f05e6#rs2",
     "d586090f-748f-4bbb-8c5a-464b3470ff1e#rs1"
    ],
    "afvigende": [],
-   "id": "pl-7c81d655c3dcb6b66884-5",
+   "id": "pl-7c81d655c3dcb6b66884-12",
    "periode_fra": "2018-01-29",
    "periode_til": "2026-08-06",
    "senest_bekraeftet": "2026-08-06",
    "lovskift_efter": []
   },
   {
-   "titel": "Uaktualitet – ophævelse eller afvisning, når screeningsafgørelsen ikke længere skal anvendes",
-   "gaeldende_praksis": "Bliver en påklaget screeningsafgørelse uaktuel under klagesagen, tager nævnet ikke stilling til realiteten. Nævnet ophæver afgørelsen, når ansøger ikke vil gennemføre eller anvende den [4546ee18-2903-4cb3-bbd8-de866f325806#rs1], når projektet er erstattet af et nyt og revideret projekt [4d8fc848-c7ff-4e94-8519-cbb57da399a3#rs1], når der er truffet en ny screeningsafgørelse for samme affald på en anden lokalitet [ff08ce50-0b7a-4343-9aaf-76d8f99e2347#rs1], og når myndigheden efter en fornyet vurdering selv finder projektet screeningspligtigt og vil genoptage sagen. I sidstnævnte tilfælde vurderer nævnet ikke selv screeningspligten [1aea3572-9de0-4b33-9908-47448d6e8eb7#rs2]. Har myndigheden erstattet den påklagede afgørelse med en ny, afvises klagen, og en klage over den nye afgørelse skal indgives særskilt [5b05f5d8-82b6-4c05-9010-59d3ba5083fb#rs1]. En klage over en tilsynsafgørelse om udnyttelse under opsættende virkning afvises som uaktuel, når nævnet har truffet endelig afgørelse i hovedsagen [9d1b2c0a-a008-4fbd-97f5-f5fd4221536c#rs3].",
+   "titel": "Uaktuelle screeningsafgørelser – ophævelse eller afvisning",
+   "gaeldende_praksis": "Oplyser ansøger under klagesagen, at projektet ikke længere ønskes gennemført eller er droppet til fordel for et revideret projekt, anses den påklagede screeningsafgørelse for uaktuel og ophæves [69db386a-ef4f-458c-9ae8-a6e5ca6fa99f#rs1][4546ee18-2903-4cb3-bbd8-de866f325806#rs1][4d8fc848-c7ff-4e94-8519-cbb57da399a3#rs1]. Det samme gælder, når der er truffet en ny screeningsafgørelse for samme affald på en anden lokalitet, og ansøger ikke vil bruge den påklagede [ff08ce50-0b7a-4343-9aaf-76d8f99e2347#rs1]. Finder myndigheden efter en fornyet vurdering projektet screeningspligtigt og vil genoptage sagen, ophæves den indirekte afgørelse om manglende screeningspligt, uden at nævnet selv vurderer screeningspligten [1aea3572-9de0-4b33-9908-47448d6e8eb7#rs2]. Har myndigheden erstattet den påklagede afgørelse med en ny, afvises klagen, og en klage over den nye afgørelse må indgives særskilt [5b05f5d8-82b6-4c05-9010-59d3ba5083fb#rs1]. En klage over en tilsynsafgørelse om udnyttelse under opsættende virkning afvises som uaktuel, når nævnet har truffet endelig afgørelse i hovedsagen [9d1b2c0a-a008-4fbd-97f5-f5fd4221536c#rs3].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "1aea3572-9de0-4b33-9908-47448d6e8eb7#rs2",
+    "69db386a-ef4f-458c-9ae8-a6e5ca6fa99f#rs1",
     "4d8fc848-c7ff-4e94-8519-cbb57da399a3#rs1",
-    "5b05f5d8-82b6-4c05-9010-59d3ba5083fb#rs1"
+    "5b05f5d8-82b6-4c05-9010-59d3ba5083fb#rs1",
+    "1aea3572-9de0-4b33-9908-47448d6e8eb7#rs2"
    ],
    "stoettende": [
     "ff08ce50-0b7a-4343-9aaf-76d8f99e2347#rs1",
@@ -377,7 +552,7 @@
     "9d1b2c0a-a008-4fbd-97f5-f5fd4221536c#rs3"
    ],
    "afvigende": [],
-   "id": "pl-7c81d655c3dcb6b66884-6",
+   "id": "pl-7c81d655c3dcb6b66884-13",
    "periode_fra": "2018-02-27",
    "periode_til": "2025-06-17",
    "senest_bekraeftet": "2025-06-17",
@@ -386,191 +561,27 @@
    ]
   },
   {
-   "titel": "Screeningens genstand – det ansøgte projekt, ingen vilkår i screeningsafgørelsen",
-   "gaeldende_praksis": "Screeningen skal omfatte det projekt eller den ændring, der faktisk ansøges eller muliggøres. Har myndigheden kun vurderet etableringen af et anlæg og ikke en væsentlig forøgelse af aktiviteten, er der tale om en væsentlig retlig mangel [14ed34ca-4ad5-4b88-b327-c4f2447b9076#rs2]. Ved ændring eller vedligeholdelse af et eksisterende anlæg er det tilstrækkeligt at vurdere de ansøgte ændringer [1f50c8c1-f860-4fd3-8570-2a1c894c0e1e#rs1]. Screeningsafgørelsen skal træffes på grundlag af bygherrens ansøgning og må ikke forudsætte ændringer gennem myndighedsfastsatte vilkår [2b5f9eba-32dd-4612-be66-b89b4cd32e8c#rs7]. Screener myndigheden en mindre mængde end den ansøgte, er det et ulovligt vilkår. Er der behov for vilkår for at holde projektet under grænsen for væsentlig indvirkning, skal der træffes afgørelse om miljøvurderingspligt [0b978d4b-ddd3-4982-b752-52da3c232793#rs1]. Ansøgers egne præciserende bemærkninger, fx en påtænkt gravegrænse, er derimod en del af ansøgningen og kan inddrages [2b5f9eba-32dd-4612-be66-b89b4cd32e8c#rs7]. Nævnet kan ikke ændre afgørelsen med udgangspunkt i et andet, reduceret projekt end det screenede [9ce98e3b-0652-43f1-b3f1-5ff424010455#rs2]. Foretages screeningen først efter projektets påbegyndelse, er der tale om lovliggørelse, og vurderingen skal også omfatte de indvirkninger, der allerede er sket [0a8994d5-3257-4c07-abaf-bcfa6133332f#rs1].",
-   "udvikling": null,
+   "titel": "Screening af planer – klageadgang efter den lov, planen er udarbejdet efter",
+   "gaeldende_praksis": "Afgørelser om screening af planer påklages efter klagereglerne i den lov, planen er udarbejdet efter. For planer efter planloven prøves alene retlige spørgsmål; om screeningen opfylder lovens krav, er retligt, mens planens hensigtsmæssighed er skøn [3e4c28a4-3ea9-4919-8c89-a670ab965c64#rs1]. Kan planen ikke påklages efter sin egen lov, fx en spildevandsplan, en bekendtgørelse eller en plan uden lovgrundlag, kan screeningsafgørelsen kun påklages for retlige spørgsmål [44b568ae-687d-488b-8fbe-a14a3685c043#rs1][82bdc001-f354-40b3-9568-d02e3ef7f31d#rs2][dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs1]. Prøvelsen omfatter ikke planens eller bekendtgørelsens indhold [dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs1]. Nævnet har ingen kompetence vedrørende erstatning og kan hverken påbyde anden planlægning eller tage stilling til, om planlægningen bør afvente igangværende undersøgelser [602dce68-1d7f-4d1f-8eb4-c2681081924d#rs8].",
+   "udvikling": "Før 2017 byggede prøvelsen på den dagældende lov om miljøvurdering af planer og programmer § 16 og planlovens § 58 [602dce68-1d7f-4d1f-8eb4-c2681081924d#rs8][3e4c28a4-3ea9-4919-8c89-a670ab965c64#rs1][44b568ae-687d-488b-8fbe-a14a3685c043#rs1]. Efter miljøvurderingsloven af 2017 sker det efter § 48, stk. 3 [82bdc001-f354-40b3-9568-d02e3ef7f31d#rs2][dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs1]. Skiftet af paragrafnumre har ikke ændret nævnets praksis.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "0b978d4b-ddd3-4982-b752-52da3c232793#rs1",
-    "2b5f9eba-32dd-4612-be66-b89b4cd32e8c#rs7",
-    "14ed34ca-4ad5-4b88-b327-c4f2447b9076#rs2"
+    "82bdc001-f354-40b3-9568-d02e3ef7f31d#rs2",
+    "dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs1",
+    "3e4c28a4-3ea9-4919-8c89-a670ab965c64#rs1"
    ],
    "stoettende": [
-    "9ce98e3b-0652-43f1-b3f1-5ff424010455#rs2",
-    "1f50c8c1-f860-4fd3-8570-2a1c894c0e1e#rs1",
-    "0a8994d5-3257-4c07-abaf-bcfa6133332f#rs1"
+    "602dce68-1d7f-4d1f-8eb4-c2681081924d#rs8",
+    "44b568ae-687d-488b-8fbe-a14a3685c043#rs1"
    ],
-   "afvigende": [],
-   "id": "pl-7c81d655c3dcb6b66884-7",
-   "periode_fra": "2020-07-17",
-   "periode_til": "2025-06-30",
-   "senest_bekraeftet": "2025-06-30",
-   "lovskift_efter": [
-    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
-   ]
-  },
-  {
-   "titel": "Begrundelseskrav ved screeningsafgørelser",
-   "gaeldende_praksis": "Begrundelsen skal angive de hovedhensyn, der var bestemmende for skønnet, og fremstå som en forklaring på resultatet. En mangelfuld begrundelse er som udgangspunkt en væsentlig mangel, der fører til ugyldighed [28d5b39c-3ec6-40a9-b358-5e252be70ad9#rs1]. Det er utilstrækkeligt kun at henvise til områdets størrelse og en generel vurdering uden at angive de bilag-kriterier og faglige vurderinger, afgørelsen bygger på [6391cf29-4a23-49cc-86fe-19a69b2629a7#rs8]. Begrundelsen skal fremgå af den offentliggjorte afgørelse. Et screeningsskema, der først inddrages efter påklage, eller vurderinger, der først oplyses telefonisk under klagesagen, kan ikke reparere manglen [6391cf29-4a23-49cc-86fe-19a69b2629a7#rs8] [4a592896-44e2-4eeb-85b6-90af213c18e6#rs2]. Til sammenligning kan supplerende materiale, der alene underbygger den oprindelige vurdering, lægges til grund (se linjen om oplysningsgrundlaget). Har myndigheden forholdt sig til, at påvirkningen kun berører et begrænset antal ejendomme, er begrundelsen ikke anset for mangelfuld [28d5b39c-3ec6-40a9-b358-5e252be70ad9#rs1]. Praksis er sparsom og afhænger af, hvad den offentliggjorte afgørelse faktisk indeholder.",
-   "udvikling": "Afgørelsen fra 2006 angik en planscreening efter lov om miljøvurdering af planer og programmer [6391cf29-4a23-49cc-86fe-19a69b2629a7#rs8], mens afgørelserne fra 2021 angik projektscreening efter miljøvurderingslovens § 21, stk. 2, sammenholdt med forvaltningslovens § 24 [4a592896-44e2-4eeb-85b6-90af213c18e6#rs2] [28d5b39c-3ec6-40a9-b358-5e252be70ad9#rs1]. Kravet til begrundelsen fremstår ensartet, og skiftet skyldes lovskiftet i 2017.",
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "4a592896-44e2-4eeb-85b6-90af213c18e6#rs2",
-    "28d5b39c-3ec6-40a9-b358-5e252be70ad9#rs1",
-    "6391cf29-4a23-49cc-86fe-19a69b2629a7#rs8"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-7c81d655c3dcb6b66884-8",
-   "periode_fra": "2006-09-28",
-   "periode_til": "2021-08-30",
-   "senest_bekraeftet": "2021-08-30",
-   "lovskift_efter": [
-    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
-   ]
-  },
-  {
-   "titel": "Offentliggørelse, klagevejledning og klagefrist – betydning for gyldigheden",
-   "gaeldende_praksis": "Screeningsafgørelser skal offentliggøres, og klagefristen løber fra offentliggørelsen. Der gælder ikke krav om individuel orientering, og senere individuel tilsendelse er ikke en mangel, når klagen er rettidig [b94e7c95-e714-4e01-9f75-63d13ae8c738#rs3]. Over for ikke-parter løber fristen fra den offentlige bekendtgørelse. Den, der klager over en planscreening, er normalt ikke part, fordi afgørelsen er processuel og ikke angår klager med tilstrækkelig styrke og intensitet. En klage efter fristen er derfor afvist [1662dd4c-a495-4d78-a271-634d50f66d20#rs1]. Mangler ved offentliggørelsen fører som regel ikke til ugyldighed, når klageadgang og klagefrist er oplyst, og nævnet har kunnet prøve sagen på grund af klagen. Det gælder manglende begrundelse i offentliggørelsen og fejl i redegørelsen [7e242ee5-3575-40df-9681-5d8f33404da4#rs3] [9ce2a22f-1751-4636-91e3-0e857908f16d#rs4], offentliggørelse et andet sted end sædvanligt på hjemmesiden og et midlertidigt inaktivt link (flertalsafgørelse) [e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs2]. Forkert eller manglende klagevejledning medfører ikke ugyldighed, men udskyder alene klagefristens begyndelse [28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2] [1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2]. Ugyldighed er derimod antaget, hvor det slet ikke fremgik, at et kommuneplantillæg var screenet, og afgørelsen herom ikke var offentliggjort. Nævnet lagde her vægt på offentlighedens inddragelse [8e2e473e-d733-4f74-b4f8-e3433fe3ed54#rs2]. Afgørende er, om offentligheden reelt har kunnet klage.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "e0ef9a4a-3928-4c2b-86ec-8e164532137a#rs2",
-    "28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2",
-    "8e2e473e-d733-4f74-b4f8-e3433fe3ed54#rs2",
-    "1662dd4c-a495-4d78-a271-634d50f66d20#rs1"
-   ],
-   "stoettende": [
-    "7e242ee5-3575-40df-9681-5d8f33404da4#rs3",
-    "9ce2a22f-1751-4636-91e3-0e857908f16d#rs4",
-    "b94e7c95-e714-4e01-9f75-63d13ae8c738#rs3",
-    "1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-7c81d655c3dcb6b66884-9",
-   "periode_fra": "2011-03-16",
-   "periode_til": "2025-02-13",
-   "senest_bekraeftet": "2025-02-13",
-   "lovskift_efter": [
-    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
-   ]
-  },
-  {
-   "titel": "Oplysningsgrundlaget for screeningen – ansøgers materiale, fejl og forkerte forudsætninger",
-   "gaeldende_praksis": "En screening er en foreløbig vurdering, der skal kunne træffes forholdsvis hurtigt på grundlag af foreliggende viden. Den kan fx bygge på visualiseringer og skyggediagrammer fra lokalplanlægningen, og supplerende materiale indsendt efter klagen kan lægges til grund, når det alene underbygger den oprindelige vurdering [fce1089a-4817-408a-8c8e-24e7ed66f2ee#rs5]. Der må accepteres et vist spillerum, men behov for mere indgående undersøgelser taler for miljøvurdering [6c5b4284-a943-440a-ac83-f45abf605c8b#rs5]. Det er naturligt, at der er en vis kommunikation mellem bygherre og myndighed, når der ikke er tegn på et særligt tæt samarbejde [44ebdc4c-d41f-4613-9796-827eb3c5d59d#rs6]. En sagsrejser kan tilvejebringe det faktiske grundlag, når den kompetente myndighed selv vurderer oplysningerne [86def506-fa74-4b2a-bcc2-84897146b6dc#rs3]. Fejl i ansøgningen, der er berigtiget inden afgørelsen og ikke har påvirket vurderingen [acf1718e-67d9-4e3a-8be0-7cbf7d18911a#rs3], og uoverensstemmelser mellem afkrydsninger og uddybende tekst i ansøgningsskemaet, når påvirkningerne er beskrevet og vurderet [94938c13-2105-47b8-90ea-8bfb0b4b1df8#rs2], gør ikke grundlaget mangelfuldt. Bygger vurderingen derimod på et støjvilkår, som klagenævnet har ophævet og som er erstattet af en væsentligt lavere grænseværdi, hviler afgørelsen på forkerte forudsætninger og lider af en væsentlig retlig mangel [077c24f8-b9c0-4469-8da8-0c5bc53de8db#rs1]. Afgørende er, om fejlen har haft betydning for myndighedens vurdering.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "077c24f8-b9c0-4469-8da8-0c5bc53de8db#rs1",
-    "86def506-fa74-4b2a-bcc2-84897146b6dc#rs3",
-    "fce1089a-4817-408a-8c8e-24e7ed66f2ee#rs5"
-   ],
-   "stoettende": [
-    "acf1718e-67d9-4e3a-8be0-7cbf7d18911a#rs3",
-    "6c5b4284-a943-440a-ac83-f45abf605c8b#rs5",
-    "94938c13-2105-47b8-90ea-8bfb0b4b1df8#rs2",
-    "44ebdc4c-d41f-4613-9796-827eb3c5d59d#rs6"
-   ],
-   "afvigende": [],
-   "id": "pl-7c81d655c3dcb6b66884-10",
-   "periode_fra": "2021-04-09",
-   "periode_til": "2026-08-07",
-   "senest_bekraeftet": "2026-08-07",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Høring forud for screeningsafgørelser",
-   "gaeldende_praksis": "Der er ikke krav om høring af offentligheden ved en screeningsafgørelse. Foretager myndigheden en frivillig høring, må den ikke være illusorisk. Nævnet lægger vægt på, om høringen skete før afgørelsen, om svarfristen var tilstrækkelig, og om myndigheden forholdt sig til høringssvaret [3f396934-d97e-473f-87e7-7c946ec4f2ad#rs2]. Er et rettidigt høringssvar ikke inddraget, fordi det blev afvist af et spamfilter, er det en sagsbehandlingsmangel. Manglen er dog uvæsentlig, når klager har kunnet fremføre sine synspunkter i klagen, og myndighedens bemærkninger viser, at vurderingen ville have været den samme. Myndigheden har ikke pligt til at imødekomme indsigelser [b062a24d-93db-49cc-91b9-d2c4c5947e04#rs3]. Praksis er sparsom.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "3f396934-d97e-473f-87e7-7c946ec4f2ad#rs2",
-    "b062a24d-93db-49cc-91b9-d2c4c5947e04#rs3"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-7c81d655c3dcb6b66884-11",
-   "periode_fra": "2025-06-25",
-   "periode_til": "2026-06-22",
-   "senest_bekraeftet": "2026-06-22",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Manglende kumulativ vurdering – myndighedens efterfølgende vurdering kan gøre manglen uvæsentlig",
-   "gaeldende_praksis": "Nævnet har fundet, at en screening manglede en kumulativ vurdering af flere havbrug/dambrug. Manglen blev dog ikke anset for gyldighedspåvirkende, fordi den nye VVM-myndighed efterfølgende konkret havde vurderet, at den samlede merudledning var marginal (ca. 3,6 tons kvælstof, ca. 1,3 promille af farvandets belastning), og at en samlet screening ikke ville ændre resultatet. Nævnet efterprøver normalt ikke myndighedens faglige og teknisk prægede vurdering [0a357b4e-558b-4a45-8a59-02834a611c32#rs5] [1021b8db-3001-4767-82e4-749a75909311#rs5] [a5cad008-30c5-4dc4-a3f7-54f63d6064a1#rs5]. Udsagnene stammer fra afgørelser truffet samme dag i parallelle sager og udgør reelt én praksis. Udfaldet afhang af, at merudledningen var påviseligt marginal.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2007 og truffet efter samlebekendtgørelsen før miljøvurderingsloven af 2017 og lovændringen i 2021.",
-   "ledende": [
-    "0a357b4e-558b-4a45-8a59-02834a611c32#rs5"
-   ],
-   "stoettende": [
-    "1021b8db-3001-4767-82e4-749a75909311#rs5",
-    "a5cad008-30c5-4dc4-a3f7-54f63d6064a1#rs5"
-   ],
-   "afvigende": [],
-   "id": "pl-7c81d655c3dcb6b66884-12",
-   "periode_fra": "2007-05-25",
-   "periode_til": "2007-05-25",
-   "senest_bekraeftet": "2007-05-25",
-   "lovskift_efter": [
-    "2009-04-15: Lov nr. 250 af 31. marts 2009 udvider lov om miljøvurdering af planer og programmer.",
-    "2017-05-16: Miljøvurderingsloven (lov nr. 425 af 18. maj 2016) træder i kraft (gennemfører direktiv 2014/52/EU) og afløser planlovens §§ 11 g-11 i/VVM-bekendtgørelsen, VVM-reglerne i sektorlove (bl.a. råstofloven og VE-loven) og lov om miljøvurdering af planer og programmer; paragrafnumre ændres. VVM for husdyrbrug ligger herefter i husdyrbrugloven. De gamle regler gælder fortsat for klager over 1. instans-afgørelser truffet før 16. maj 2017 (§ 57).",
-    "2021-01-01: Lov nr. 2192 af 29. december 2020 ændrer miljøvurderingsloven (bl.a. §§ 4, 15, 17-28) og husdyrbrugloven for at gennemføre VVM-direktivet korrekt.",
-    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
-   ]
-  },
-  {
-   "titel": "Usagligt kriterium i screeningsafgørelsen – hjemvisning frem for nævnets egen vurdering",
-   "gaeldende_praksis": "Bygger en screeningsafgørelse delvis på et usagligt kriterium, kan nævnet inden for den retlige prøvelse ikke selv vurdere, om de øvrige saglige kriterier kan bære afgørelsen. Afgørelsen ophæves og hjemvises, så myndigheden kan træffe ny afgørelse som førsteinstans [011d3f34-4576-4153-b620-32f6c973d231#rs3] [8cd03212-cffd-49f7-a6b0-7afd048e11d4#rs3]. Udsagnene stammer fra afgørelser af samme dato, og praksis er derfor sparsom.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "8cd03212-cffd-49f7-a6b0-7afd048e11d4#rs3"
-   ],
-   "stoettende": [
-    "011d3f34-4576-4153-b620-32f6c973d231#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-7c81d655c3dcb6b66884-13",
-   "periode_fra": "2022-05-31",
-   "periode_til": "2022-05-31",
-   "senest_bekraeftet": "2022-05-31",
-   "lovskift_efter": [
-    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
-   ]
-  },
-  {
-   "titel": "Klageberettigelse over screeningsafgørelser – vurdering i forhold til det samlede projekt",
-   "gaeldende_praksis": "Retlig interesse efter miljøvurderingsloven fortolkes bredt i lyset af lovens formål om offentlighedsinddragelse, VVM-direktivet og Århus-konventionen. Vurderingen beror særligt på afstanden mellem projektområdet og klagers ejendom sammenholdt med projektets genevirkninger. Har myndigheden opdelt projektet i flere screeningsafgørelser, vurderes klageberettigelsen i forhold til det samlede projekt. En lodsejer med tilgrænsende arealer, som blev berørt af et hydrologiprojekt, var klageberettiget [215e1da8-4828-4cf8-b88b-83b6437cc55b#rs1]. Praksis bygger på én afgørelse.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "215e1da8-4828-4cf8-b88b-83b6437cc55b#rs1"
-   ],
-   "stoettende": [],
    "afvigende": [],
    "id": "pl-7c81d655c3dcb6b66884-14",
-   "periode_fra": "2020-07-17",
-   "periode_til": "2020-07-17",
-   "senest_bekraeftet": "2020-07-17",
+   "periode_fra": "2014-09-04",
+   "periode_til": "2021-11-10",
+   "senest_bekraeftet": "2021-11-10",
    "lovskift_efter": [
-    "2021-01-01: Lov nr. 2192 af 29. december 2020 ændrer miljøvurderingsloven (bl.a. §§ 4, 15, 17-28) og husdyrbrugloven for at gennemføre VVM-direktivet korrekt.",
     "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
    ]
   }

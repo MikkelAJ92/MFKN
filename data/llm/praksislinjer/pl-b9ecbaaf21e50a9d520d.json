@@ -6,7 +6,7 @@
   "key": "miljøbeskyttelsesloven § 96",
   "klynge": null
  },
- "antal_udsagn": 124,
+ "antal_udsagn": 137,
  "input_ids": [
   "95ea251c-c5d1-42ac-af4a-6931e01e43be#rs1",
   "586a2128-5910-452f-bb78-ac02034d005f#rs3",
@@ -88,6 +88,19 @@
   "07e5deeb-b356-44d9-aaec-b48a01c48a99#rs2",
   "3b0e5fd1-9a12-4d2e-9a6d-7552f18075dd#rs1",
   "3b0e5fd1-9a12-4d2e-9a6d-7552f18075dd#rs2",
+  "a1219045-c173-4938-9545-11f566f924f4#rs1",
+  "a1219045-c173-4938-9545-11f566f924f4#rs2",
+  "a1219045-c173-4938-9545-11f566f924f4#rs3",
+  "2881d006-463f-4f5e-9a4e-51350343994d#rs1",
+  "2881d006-463f-4f5e-9a4e-51350343994d#rs2",
+  "2881d006-463f-4f5e-9a4e-51350343994d#rs3",
+  "2a82aeb6-7fe8-4e01-b585-66571d876489#rs2",
+  "9faaeff1-f5ed-4cde-a889-c7e4d0b0a3f1#rs1",
+  "9faaeff1-f5ed-4cde-a889-c7e4d0b0a3f1#rs2",
+  "98463456-afe8-4818-b6ac-2674be5306fa#rs1",
+  "98463456-afe8-4818-b6ac-2674be5306fa#rs2",
+  "0f518e7e-17dc-4720-9697-92b409b2b11f#rs1",
+  "0f518e7e-17dc-4720-9697-92b409b2b11f#rs2",
   "eb944858-e5f4-4478-8033-3d504190c1ee#rs1",
   "eb944858-e5f4-4478-8033-3d504190c1ee#rs2",
   "eb944858-e5f4-4478-8033-3d504190c1ee#rs3",
@@ -133,49 +146,50 @@
   "b76d47e3-22b3-444a-a832-a6e196cf79e0#rs1",
   "b76d47e3-22b3-444a-a832-a6e196cf79e0#rs2"
  ],
- "input_hash": "0a7a4809f7e76def",
+ "input_hash": "366c4c137414cb8d",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 56623,
-  "output_tokens": 22151,
+  "input_tokens": 58867,
+  "output_tokens": 10317,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Opsættende virkning efter § 96, stk. 1 — hovedregel og målestok\",\"gaeldende_praksis\":\"En klage over en godkendelse eller tilladelse efter miljøbeskyttelsesloven har som hovedregel ikke opsættende virkning. Nævnet fraviger kun hovedreglen, hvis der foreligger særlige forhold [119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs1] [9aecacb5-697d-4a72-a9c1-2c1050c6f567#rs1] [d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs2] [c707a386-9ed9-402f-ab1f-7577b9874e74#rs2]. Særlige forhold kan fx foreligge, hvis det på forhånd må vurderes som åbenbart, at udnyttelse af godkendelsen i klageperioden kan medføre meget væsentlige miljøproblemer [0b1d17dd-87aa-4733-a4be-2c861f001ff7#rs1] [17e2320c-9167-444c-84d9-7c6a3f3959c6#rs1]. Nævnet lægger vægt på, om udnyttelsen kan medføre uoprettelig skade eller skade, der kun kan genoprettes over lang tid og/eller ved en større indsats [87477d50-a134-4f74-9b78-7bd72929aeb2#rs1] [3a2a706d-dff1-4553-b107-dcb4a7cdbab2#rs1] [9da66215-38af-4cc5-b819-a15f0da61a36#rs2]. Særlige grunde kan også foreligge ved risikobetonede virksomheder med risiko for betydelige driftsuheld [81a648ca-1a07-4bde-8b10-b1530c9d88f3#rs1] [c46df381-d200-4339-81e1-015fde5def30#rs2] [b76d47e3-22b3-444a-a832-a6e196cf79e0#rs1]. Der skal være sammenhæng mellem de væsentlige miljøproblemer og udnyttelsen af netop den påklagede tilladelse [17e2320c-9167-444c-84d9-7c6a3f3959c6#rs1]. Vurderingen er foreløbig og træffes hurtigst muligt på grundlag af de umiddelbart tilgængelige oplysninger [142bcab4-c999-40d0-8350-151b798d1fef#rs1] [9da66215-38af-4cc5-b819-a15f0da61a36#rs2] [2493ecd0-753e-4342-aef1-2992e1e502a0#rs1]. Fordi manglende opsættende virkning ikke begrænser nævnets adgang til at ændre eller ophæve afgørelsen, fraviger nævnet i almindelighed ikke hovedreglen [f51b2331-6abe-4f85-bdac-04528000140b#rs2]. Testen anvendes ens på miljøgodkendelser efter § 33, tillæg hertil, tilladelser efter § 19 og udledningstilladelser efter § 28 [79fe0e12-7981-478f-9ef9-dac8fd6de3ab#rs1] [4c1d1749-6c2d-498c-a687-766e4c5d3c1b#rs1] [eb944858-e5f4-4478-8033-3d504190c1ee#rs1] [08f56943-2323-4318-8f24-365e075b7f10#rs1]. Langt de fleste anmodninger afslås; udfaldet afhænger af en samlet konkret vurdering af projektets karakter, vilkårene og myndighedens vurderinger (se de øvrige linjer).\",\"udvikling\":\"Formuleringen er gradvist præciseret uden egentlig ændring af praksis. Allerede i 1999-2001 blev åbenbar risiko for uoprettelige eller vanskeligt genoprettelige miljøskader nævnt som eksempel på en relevant omstændighed [95ea251c-c5d1-42ac-af4a-6931e01e43be#rs1] [bdfba89d-d2ed-4dfa-ba26-c9f5e6e397a3#rs1]. I 2007-2010 blev kravet formuleret som 'særlige forhold' [d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs2] [119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs1]. Fra 2012 kom eksemplet med åbenbart meget væsentlige miljøproblemer [0b1d17dd-87aa-4733-a4be-2c861f001ff7#rs1]. Fra 2017 blev det fremhævet, at vurderingen beror på de umiddelbart tilgængelige oplysninger og skal angå uoprettelig eller vanskeligt genoprettelig skade [87477d50-a134-4f74-9b78-7bd72929aeb2#rs1]. Fra 2019 er risikobetonede virksomheder nævnt som selvstændigt eksempel [81a648ca-1a07-4bde-8b10-b1530c9d88f3#rs1]. Overgangen fra Miljøklagenævnet til Miljø- og Fødevareklagenævnet har ikke ændret testen.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"0b1d17dd-87aa-4733-a4be-2c861f001ff7#rs1\",\"87477d50-a134-4f74-9b78-7bd72929aeb2#rs1\",\"17e2320c-9167-444c-84d9-7c6a3f3959c6#rs1\",\"81a648ca-1a07-4bde-8b10-b1530c9d88f3#rs1\",\"b76d47e3-22b3-444a-a832-a6e196cf79e0#rs1\"],\"stoettende\":[\"bdfba89d-d2ed-4dfa-ba26-c9f5e6e397a3#rs1\",\"d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs2\",\"119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs1\",\"9aecacb5-697d-4a72-a9c1-2c1050c6f567#rs1\",\"46ed48f0-e243-4a70-9d45-9bea061e6df4#rs1\",\"f51b2331-6abe-4f85-bdac-04528000140b#rs2\",\"c707a386-9ed9-402f-ab1f-7577b9874e74#rs2\",\"3a2a706d-dff1-4553-b107-dcb4a7cdbab2#rs1\",\"03c3f52c-9e47-4677-836c-0136ebb300a2#rs1\",\"9da66215-38af-4cc5-b819-a15f0da61a36#rs2\",\"142bcab4-c999-40d0-8350-151b798d1fef#rs1\",\"2acf7e55-ec53-4f2c-8881-e7b1446f5abe#rs1\",\"b2517bbe-0663-4f36-9dda-ddf6ac967240#rs1\",\"fa2f4ba4-e1aa-4ec8-8e45-ccc82cb04f1b#rs1\",\"0ecb9ddf-3ebd-453b-9e8c-cde8b844c558#rs1\",\"c46df381-d200-4339-81e1-015fde5def30#rs2\",\"b39a87b1-ed8b-4ceb-9060-2ca6715a5332#rs1\",\"df0d4b8e-0559-48e4-831b-66d268895b31#rs1\",\"e265e4ac-7eb5-4d95-b5fb-2bf696e41109#rs1\",\"71372f03-d6bd-44c5-8835-12ef8943d323#rs1\",\"5b83dece-0c56-4073-9c76-d513a1dea722#rs1\",\"79fe0e12-7981-478f-9ef9-dac8fd6de3ab#rs1\",\"92cfbbc2-b833-4060-a04c-00eef5274c75#rs2\",\"636d8063-bee5-4b0e-9946-68b55bbdf605#rs1\",\"4c1d1749-6c2d-498c-a687-766e4c5d3c1b#rs1\",\"308e4845-86a9-4fad-8c42-85e2e762f704#rs1\",\"e7466b46-7bc9-4023-b635-aa6a8296e38b#rs1\",\"07e5deeb-b356-44d9-aaec-b48a01c48a99#rs1\",\"3b0e5fd1-9a12-4d2e-9a6d-7552f18075dd#rs1\",\"eb944858-e5f4-4478-8033-3d504190c1ee#rs1\",\"d2c0d7f5-9b57-4ea0-8478-8239af4fff18#rs1\",\"becb8b2a-d05d-4f35-928b-c8a1366aa424#rs1\",\"280620f3-a61b-40ba-88fc-5a24e118ba84#rs1\",\"b18a1a7a-9675-4433-9200-36ba1a015343#rs1\",\"392dd73e-897f-42d4-80c5-5a2924bf5fd9#rs1\",\"5333ffe6-bff7-4c6a-8f10-5a3a8682f30a#rs1\",\"6bff480e-74be-4db1-a57a-bb4821c8b36e#rs1\",\"14de02d3-6f86-4f02-97d3-2253100b43e0#rs1\",\"d2b41036-74a5-49ca-9938-3fff84865442#rs1\",\"bd11efff-d439-4670-bcbd-45ec91eb85fd#rs1\",\"08f56943-2323-4318-8f24-365e075b7f10#rs1\",\"2493ecd0-753e-4342-aef1-2992e1e502a0#rs1\",\"3ba13b43-7b3f-464b-aab6-99d74836468d#rs1\",\"ae4b35b1-6808-4a15-99c8-e5756f8dcd63#rs1\",\"47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs1\",\"8566ff49-48ca-4968-a507-072bab690b26#rs1\"],\"afvigende\":[]},{\"titel\":\"Støj, støv og lugt begrunder som udgangspunkt ikke opsættende virkning\",\"gaeldende_praksis\":\"Nævnet anser støj som et klart udgangspunkt for ikke at medføre forurening af en karakter, der kan begrunde opsættende virkning. Begrundelsen er, at støj sjældent medfører uoprettelig skade eller skade, der kun kan genoprettes over lang tid og/eller ved en større indsats. Det gælder, selv om støjen kan opleves som en væsentlig gene [87477d50-a134-4f74-9b78-7bd72929aeb2#rs2] [0ecb9ddf-3ebd-453b-9e8c-cde8b844c558#rs2] [2493ecd0-753e-4342-aef1-2992e1e502a0#rs2] [3ba13b43-7b3f-464b-aab6-99d74836468d#rs2]. Udgangspunktet er anvendt på skydebaner [87477d50-a134-4f74-9b78-7bd72929aeb2#rs2] [92cfbbc2-b833-4060-a04c-00eef5274c75#rs3], motorsportsanlæg [bd11efff-d439-4670-bcbd-45ec91eb85fd#rs3], genbrugspladser, listevirksomheder og skrotpladser [0ecb9ddf-3ebd-453b-9e8c-cde8b844c558#rs2] [b39a87b1-ed8b-4ceb-9060-2ca6715a5332#rs2] [3ba13b43-7b3f-464b-aab6-99d74836468d#rs2]. Det er udstrakt til lugt [becb8b2a-d05d-4f35-928b-c8a1366aa424#rs2] og støv [392dd73e-897f-42d4-80c5-5a2924bf5fd9#rs2] [5333ffe6-bff7-4c6a-8f10-5a3a8682f30a#rs2] [6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2] 'i det godkendte omfang'. Ofte lægger nævnet supplerende vægt på, at der er støjdokumentation eller vilkår om støjgrænser, støv og lugt [79fe0e12-7981-478f-9ef9-dac8fd6de3ab#rs2] [bd11efff-d439-4670-bcbd-45ec91eb85fd#rs3], eller at støjen ligger inden for vejledningens rammer [87477d50-a134-4f74-9b78-7bd72929aeb2#rs2]. Når en godkendelse primært ændrer åbningstider og støjniveau uden fysiske anlæg, er der ikke fare for uoprettelig skade [9da66215-38af-4cc5-b819-a15f0da61a36#rs1]. Nævnet har ikke prøvet en konkret støjvurdering vedrørende et Natura 2000-område nærmere, når der efter en foreløbig vurdering ikke var grundlag for at tilsidesætte myndighedens vurdering [92cfbbc2-b833-4060-a04c-00eef5274c75#rs3].\",\"udvikling\":\"Støjformuleringen fremstår første gang i 2017 [87477d50-a134-4f74-9b78-7bd72929aeb2#rs2] og er gentaget uændret frem til 2025 [3ba13b43-7b3f-464b-aab6-99d74836468d#rs2]. Fra 2021-2022 er den udstrakt til lugt og støv [becb8b2a-d05d-4f35-928b-c8a1366aa424#rs2] [5333ffe6-bff7-4c6a-8f10-5a3a8682f30a#rs2]. Tidligere skydebanesager fra 2009-2010 blev afgjort ud fra den generelle test uden denne særlige begrundelse [9aecacb5-697d-4a72-a9c1-2c1050c6f567#rs1].\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"87477d50-a134-4f74-9b78-7bd72929aeb2#rs2\",\"0ecb9ddf-3ebd-453b-9e8c-cde8b844c558#rs2\",\"5333ffe6-bff7-4c6a-8f10-5a3a8682f30a#rs2\",\"3ba13b43-7b3f-464b-aab6-99d74836468d#rs2\"],\"stoettende\":[\"9aecacb5-697d-4a72-a9c1-2c1050c6f567#rs1\",\"9da66215-38af-4cc5-b819-a15f0da61a36#rs1\",\"c46df381-d200-4339-81e1-015fde5def30#rs3\",\"b39a87b1-ed8b-4ceb-9060-2ca6715a5332#rs2\",\"79fe0e12-7981-478f-9ef9-dac8fd6de3ab#rs2\",\"92cfbbc2-b833-4060-a04c-00eef5274c75#rs3\",\"becb8b2a-d05d-4f35-928b-c8a1366aa424#rs2\",\"392dd73e-897f-42d4-80c5-5a2924bf5fd9#rs2\",\"6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2\",\"bd11efff-d439-4670-bcbd-45ec91eb85fd#rs3\",\"2493ecd0-753e-4342-aef1-2992e1e502a0#rs2\"],\"afvigende\":[]},{\"titel\":\"Jord, grundvand og nyttiggørelse af affald — betydningen af vilkår og stoffernes egenskaber\",\"gaeldende_praksis\":\"Ved godkendelser og tilladelser til udlægning af forurenet jord, nyttiggørelse af slagge, aske og affald, terrænregulering, ridebanetoplag og lignende afslår nævnet opsættende virkning, når vilkår og foreliggende analyser sandsynliggør, at der ikke er risiko for akut eller uoprettelig forurening af jord og grundvand. Nævnet har lagt vægt på, at eventuel udvaskning vil ske meget langsomt [3cf366a3-e034-4b63-96ca-bb2f283f1aa7#rs1]. Det har også lagt vægt på, at begrænset vandopløselige stoffer bindes i jordmatricen, så udvaskningen sandsynligvis holder sig under kvalitetskriterierne [3b0e5fd1-9a12-4d2e-9a6d-7552f18075dd#rs2], og at analyser viser koncentrationer under jordkvalitetskriterierne, uden recipienter i nærheden [4c1d1749-6c2d-498c-a687-766e4c5d3c1b#rs2] [280620f3-a61b-40ba-88fc-5a24e118ba84#rs2]. Endelig har nævnet lagt vægt på vilkår om tæt belægning, afstand til grundvandsspejlet og sikring mod nedsivning og udvaskning [392dd73e-897f-42d4-80c5-5a2924bf5fd9#rs2] [6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2] [47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs2] [8566ff49-48ca-4968-a507-072bab690b26#rs2], på tæt inddæmning og faseopdelt udledning [b18a1a7a-9675-4433-9200-36ba1a015343#rs2] og på forhåndsgodkendelse af jord med grænseværdier og forbud mod forurenet jord [b76d47e3-22b3-444a-a832-a6e196cf79e0#rs2]. Standardvilkår til beskyttelse af jord og grundvand og et organisk, naturligt forekommende materiale peger ligeledes mod afslag [e7466b46-7bc9-4023-b635-aa6a8296e38b#rs2]. Det samme gælder et befæstet areal, hvor spild kan opsamles [c46df381-d200-4339-81e1-015fde5def30#rs3], forbud mod tømidler og recipienter, der i forvejen modtager overfladevand [07e5deeb-b356-44d9-aaec-b48a01c48a99#rs2], samt vilkår om tæt bund i regnvandsbassiner [2acf7e55-ec53-4f2c-8881-e7b1446f5abe#rs2]. Ved et tillæg til en eksisterende godkendelse er det tillagt vægt, at aktiviteten allerede foregik, og at ændrede grænseværdier enten svarede til kriteriet for jord, der kan bruges frit, eller blev reduceret [47317755-0cea-46ec-abdf-4706c2b6d2d5#rs1]. Udfaldet er anderledes, hvor selve indgrebet er fysisk irreversibelt. Dybe jordvarmeboringer, der gennembryder regionalt udbredte beskyttende lerlag, er tillagt opsættende virkning [14de02d3-6f86-4f02-97d3-2253100b43e0#rs2] [d2b41036-74a5-49ca-9938-3fff84865442#rs2]. Forskellen beror altså på fakta (irreversibel gennembrydning frem for en styret, kontrollerbar udvaskningsrisiko) og ikke på en praksisændring.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"3cf366a3-e034-4b63-96ca-bb2f283f1aa7#rs1\",\"3b0e5fd1-9a12-4d2e-9a6d-7552f18075dd#rs2\",\"47317755-0cea-46ec-abdf-4706c2b6d2d5#rs1\",\"8566ff49-48ca-4968-a507-072bab690b26#rs2\",\"b76d47e3-22b3-444a-a832-a6e196cf79e0#rs2\"],\"stoettende\":[\"2acf7e55-ec53-4f2c-8881-e7b1446f5abe#rs2\",\"c46df381-d200-4339-81e1-015fde5def30#rs3\",\"4c1d1749-6c2d-498c-a687-766e4c5d3c1b#rs2\",\"e7466b46-7bc9-4023-b635-aa6a8296e38b#rs2\",\"07e5deeb-b356-44d9-aaec-b48a01c48a99#rs2\",\"280620f3-a61b-40ba-88fc-5a24e118ba84#rs2\",\"b18a1a7a-9675-4433-9200-36ba1a015343#rs2\",\"392dd73e-897f-42d4-80c5-5a2924bf5fd9#rs2\",\"6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2\",\"47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs2\"],\"afvigende\":[\"14de02d3-6f86-4f02-97d3-2253100b43e0#rs2\",\"d2b41036-74a5-49ca-9938-3fff84865442#rs2\"]},{\"titel\":\"Emissioner, risiko og begrænsede projekter — vilkår, kontrol og projektets karakter\",\"gaeldende_praksis\":\"Ved industri-, forbrændings-, biogas- og andre anlæg afslår nævnet opsættende virkning, når godkendelsen indeholder vilkår om kontrol, der må forventes at afsløre forurening ud over det forudsatte, eller når projektets omfang og karakter udelukker uoprettelig skade. Nævnet har lagt vægt på følgende typer af forhold:\\n- Vilkår om emissionsmålinger og analyse af procesgas [81a648ca-1a07-4bde-8b10-b1530c9d88f3#rs2].\\n- Vilkår om stikprøvekontrol og støvbegrænsning [fa2f4ba4-e1aa-4ec8-8e45-ccc82cb04f1b#rs2].\\n- Medforbrænding i overensstemmelse med Miljøstyrelsens vejledende udtalelse med vilkår om indholdsstoffer, modtagekontrol og præstationskontrol, og hvor tidligere målinger lå under BAT-grænseværdien [e265e4ac-7eb5-4d95-b5fb-2bf696e41109#rs2] [71372f03-d6bd-44c5-8835-12ef8943d323#rs2].\\n- Anvendelse af standardvilkår for virksomhedstypen [636d8063-bee5-4b0e-9946-68b55bbdf605#rs2] [b39a87b1-ed8b-4ceb-9060-2ca6715a5332#rs2].\\n- Et lukket anlæg uden direkte udledning [308e4845-86a9-4fad-8c42-85e2e762f704#rs2].\\n- En afgitring, der beskytter en fiskebestand [142bcab4-c999-40d0-8350-151b798d1fef#rs2].\\n\\nProjektets begrænsede karakter har også talt imod opsættende virkning. Det gælder et overvåget pilotprojekt af begrænset omfang og varighed, hvor næste fase kræver evaluering [0b1d17dd-87aa-4733-a4be-2c861f001ff7#rs2], og et kortvarigt forsøg med lille slammængde [3a2a706d-dff1-4553-b107-dcb4a7cdbab2#rs2]. Det gælder ligeledes et tillæg, der alene ændrer anlæggets placering uden at ændre driftsvilkår [5b83dece-0c56-4073-9c76-d513a1dea722#rs2], og et tillæg til udvidelse af et eksisterende anlæg uden fare for uoprettelig skade [08f56943-2323-4318-8f24-365e075b7f10#rs2]. Endelig har nævnet lagt vægt på oplag af biler tømt for miljøfarlige væsker [d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs2].\\n\\nFor risikovirksomheder har nævnet lagt vægt på, at de øvrige risikomyndigheder var hørt, og at brandvæsenet havde afvist risiko for dominoeffekt [2901a46b-9eb5-4359-8d80-2c959199013d#rs1]. I flere sager hviler afslaget på en kortfattet samlet vurdering uden nærmere angivelse af fakta [b2517bbe-0663-4f36-9dda-ddf6ac967240#rs2] [119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs1] [46ed48f0-e243-4a70-9d45-9bea061e6df4#rs1]. Praksis er derfor stærkt konkret, og der er ingen afgørelse i input, hvor sådanne anlæg har fået opsættende virkning.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"0b1d17dd-87aa-4733-a4be-2c861f001ff7#rs2\",\"81a648ca-1a07-4bde-8b10-b1530c9d88f3#rs2\",\"71372f03-d6bd-44c5-8835-12ef8943d323#rs2\",\"2901a46b-9eb5-4359-8d80-2c959199013d#rs1\",\"08f56943-2323-4318-8f24-365e075b7f10#rs2\"],\"stoettende\":[\"d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs2\",\"119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs1\",\"46ed48f0-e243-4a70-9d45-9bea061e6df4#rs1\",\"3a2a706d-dff1-4553-b107-dcb4a7cdbab2#rs2\",\"142bcab4-c999-40d0-8350-151b798d1fef#rs2\",\"b2517bbe-0663-4f36-9dda-ddf6ac967240#rs2\",\"fa2f4ba4-e1aa-4ec8-8e45-ccc82cb04f1b#rs2\",\"b39a87b1-ed8b-4ceb-9060-2ca6715a5332#rs2\",\"e265e4ac-7eb5-4d95-b5fb-2bf696e41109#rs2\",\"5b83dece-0c56-4073-9c76-d513a1dea722#rs2\",\"636d8063-bee5-4b0e-9946-68b55bbdf605#rs2\",\"308e4845-86a9-4fad-8c42-85e2e762f704#rs2\"],\"afvigende\":[]},{\"titel\":\"Natura 2000, bilag IV-arter og recipienter — vægt på myndighedens vurderinger\",\"gaeldende_praksis\":\"Påberåber klager skade på Natura 2000-områder, bilag IV-arter, fredede arter eller recipienter, lægger nævnet på det foreløbige grundlag i vidt omfang myndighedens dokumenterede vurderinger til grund. Det gælder vurderinger af manglende væsentlig påvirkning af udpegningsgrundlaget og af, at målopfyldelse ikke hindres [eb944858-e5f4-4478-8033-3d504190c1ee#rs2] [d2c0d7f5-9b57-4ea0-8478-8239af4fff18#rs2] [becb8b2a-d05d-4f35-928b-c8a1366aa424#rs2] [b18a1a7a-9675-4433-9200-36ba1a015343#rs2]. Det gælder især, når vurderingen understøttes af afstand til områderne, BAT-krav, tætte membraner eller vilkår om rensning [2acf7e55-ec53-4f2c-8881-e7b1446f5abe#rs2] [eb944858-e5f4-4478-8033-3d504190c1ee#rs2]. Skal påvirkningen af en bilag IV-art eller fredet plante afklares ved senere dispensationsbehandling, før arbejdet påbegyndes, anses der at være truffet tilstrækkelige foranstaltninger [03c3f52c-9e47-4677-836c-0136ebb300a2#rs2]. Nævnet har ikke fundet grundlag for at tilsidesætte en konkret myndighedsvurdering af støjpåvirkning af et Natura 2000-område [92cfbbc2-b833-4060-a04c-00eef5274c75#rs3], og en afgitring har været tilstrækkelig til at beskytte en fiskebestand [142bcab4-c999-40d0-8350-151b798d1fef#rs2]. I én afgørelse fra 2023 har nævnet formuleret kravet således, at klager skal gøre det overvejende sandsynligt, at der foreligger en væsentlig overtrædelse af miljøvurderingsloven eller miljøbeskyttelsesloven, og at der vil ske uoprettelig skade [bd11efff-d439-4670-bcbd-45ec91eb85fd#rs2]. Denne formulering står enkeltstående i input. Praksis viser ingen sager, hvor en sådan påberåbt naturpåvirkning har ført til opsættende virkning.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"03c3f52c-9e47-4677-836c-0136ebb300a2#rs2\",\"d2c0d7f5-9b57-4ea0-8478-8239af4fff18#rs2\",\"eb944858-e5f4-4478-8033-3d504190c1ee#rs2\",\"bd11efff-d439-4670-bcbd-45ec91eb85fd#rs2\"],\"stoettende\":[\"142bcab4-c999-40d0-8350-151b798d1fef#rs2\",\"2acf7e55-ec53-4f2c-8881-e7b1446f5abe#rs2\",\"92cfbbc2-b833-4060-a04c-00eef5274c75#rs3\",\"becb8b2a-d05d-4f35-928b-c8a1366aa424#rs2\",\"b18a1a7a-9675-4433-9200-36ba1a015343#rs2\"],\"afvigende\":[]},{\"titel\":\"Tilfælde hvor klagen er tillagt opsættende virkning\",\"gaeldende_praksis\":\"Nævnet har tillagt opsættende virkning i få, konkret begrundede sager. I 2023 skete det for tilladelser til dybe jordvarmeboringer (180-190 m). Boringerne ville gennembryde beskyttende lerlag med regional udbredelse og ikke-ubetydelig tykkelse samt grundvandsmagasiner, og da gennemboring af lerlag er irreversibel, kunne udnyttelsen medføre uoprettelig skade [14de02d3-6f86-4f02-97d3-2253100b43e0#rs2] [d2b41036-74a5-49ca-9938-3fff84865442#rs2]. I den ene sag lå ejendommene i et område med særlige drikkevandsinteresser, og kommunen støttede opsættende virkning [d2b41036-74a5-49ca-9938-3fff84865442#rs2]. I 2010 blev opsættende virkning tillagt ud fra særlige, konkrete omstændigheder. Udnyttelsen ville gennemføre en ekspropriation over for klageren, nævnet havde varslet ophævelse på grund af godkendelsespligt, og resultatet af en fornyet sagsbehandling burde ikke foregribes [f51b2331-6abe-4f85-bdac-04528000140b#rs1]. I 2007 blev en klage over en lokaliseringsgodkendelse af et husdyrbrug tillagt opsættende virkning, fordi der var rejst berettiget tvivl om afgørelsens rigtighed på et væsentligt punkt (landzonetilladelse) [c3167e35-3528-417f-b7fb-da3960a8492e#rs1]. Fællestrækket for de nyere sager er en reel risiko for irreversible fysiske indgreb. Sagerne fra 2007-2010 bygger på mere særegne omstændigheder.\",\"udvikling\":\"Begrundelsen fra 2007, hvor berettiget tvivl om lovligheden var nok [c3167e35-3528-417f-b7fb-da3960a8492e#rs1], er ikke gentaget senere. Fra 2017 har nævnet tværtimod udtalt, at sagsbehandlingsfejl eller hjemmelsmangler ikke i sig selv medfører meget væsentlige miljøproblemer [87477d50-a134-4f74-9b78-7bd72929aeb2#rs1]. Nyere tilfælde af opsættende virkning (2023) er begrundet i risiko for uoprettelig miljøskade [d2b41036-74a5-49ca-9938-3fff84865442#rs2].\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Irreversibilitetskriteriet er bekræftet i 2023, mens tvivlskriteriet fra 2007 ikke er fulgt op og må anses for usikkert i lyset af udtalelsen fra 2017 om sagsbehandlingsfejl.\",\"ledende\":[\"d2b41036-74a5-49ca-9938-3fff84865442#rs2\",\"14de02d3-6f86-4f02-97d3-2253100b43e0#rs2\",\"f51b2331-6abe-4f85-bdac-04528000140b#rs1\"],\"stoettende\":[\"c3167e35-3528-417f-b7fb-da3960a8492e#rs1\"],\"afvigende\":[]},{\"titel\":\"Forhold uden sammenhæng med miljøskade ved udnyttelsen begrunder ikke opsættende virkning\",\"gaeldende_praksis\":\"Opsættende virkning forudsætter en sammenhæng mellem væsentlige miljøproblemer og udnyttelsen af den påklagede tilladelse [17e2320c-9167-444c-84d9-7c6a3f3959c6#rs1]. En mulig skadevirkning, der i stedet kan udløses af en anden afgørelse (fx en forventet vandløbsregulering), skal varetages i den pågældende afgørelse og kan ikke begrunde opsættende virkning [17e2320c-9167-444c-84d9-7c6a3f3959c6#rs2]. Det samme gælder, hvor påvirkningen af arter skal afklares ved senere dispensationsbehandling [03c3f52c-9e47-4677-836c-0136ebb300a2#rs2]. Sagsbehandlingsfejl eller hjemmelsmangler medfører ikke i sig selv meget væsentlige miljøproblemer [87477d50-a134-4f74-9b78-7bd72929aeb2#rs1], og en eventuel manglende partshøring kan ikke i sig selv begrunde opsættende virkning [47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs3]. Heller ikke hensyn til sætningsskader på nabobygninger og adgangsvej til naboejendomme er konkrete forhold, der kan begrunde opsættende virkning [ae4b35b1-6808-4a15-99c8-e5756f8dcd63#rs2]. Oplysninger om, at anlægsleverandøren har tabt en erstatningssag efter en brand, er uden betydning [df0d4b8e-0559-48e4-831b-66d268895b31#rs2]. Opsættende virkning vurderes selvstændigt for den påklagede miljøgodkendelse, uafhængigt af en relateret husdyrgodkendelse, og uden stillingtagen til om anden lovgivning hindrer igangsættelse [47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs4]. En ældre afgørelse fra 2007 tillagde dog opsættende virkning på grund af berettiget tvivl om afgørelsens lovlighed [c3167e35-3528-417f-b7fb-da3960a8492e#rs1]. Den er ikke fulgt i nyere praksis.\",\"udvikling\":\"Fra 2007, hvor tvivl om afgørelsens rigtighed kunne begrunde opsættende virkning [c3167e35-3528-417f-b7fb-da3960a8492e#rs1], har nævnet fra 2017 fastholdt, at formelle fejl og lignende ikke i sig selv er tilstrækkelige [87477d50-a134-4f74-9b78-7bd72929aeb2#rs1] [47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs3].\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"17e2320c-9167-444c-84d9-7c6a3f3959c6#rs2\",\"87477d50-a134-4f74-9b78-7bd72929aeb2#rs1\",\"ae4b35b1-6808-4a15-99c8-e5756f8dcd63#rs2\",\"47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs3\"],\"stoettende\":[\"17e2320c-9167-444c-84d9-7c6a3f3959c6#rs1\",\"03c3f52c-9e47-4677-836c-0136ebb300a2#rs2\",\"df0d4b8e-0559-48e4-831b-66d268895b31#rs2\",\"47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs4\"],\"afvigende\":[\"c3167e35-3528-417f-b7fb-da3960a8492e#rs1\"]},{\"titel\":\"§ 96, stk. 2 — udnyttelse på egen regning og risiko; nævnets adgang til at ændre eller ophæve\",\"gaeldende_praksis\":\"En påklaget godkendelse eller tilladelse, hvor klagen ikke har opsættende virkning, kan udnyttes under klagesagen. Udnyttelsen sker på ansøgers egen regning og risiko [35321860-2506-463c-9e81-bb2653f2f64a#rs3] [bdfba89d-d2ed-4dfa-ba26-c9f5e6e397a3#rs3]. Udnyttelsen begrænser ikke klagemyndighedens adgang til at ændre eller ophæve godkendelsen, og risikoen for ændringer til skade for indehaveren påhviler alene denne [586a2128-5910-452f-bb78-ac02034d005f#rs3]. Ophævelse kan derfor ske til skade for adressaten [bb9bc6de-cce9-456b-af4d-63ba293766b2#rs5]. En beslutning om opsættende virkning foregriber ikke realitetsbehandlingen [9aecacb5-697d-4a72-a9c1-2c1050c6f567#rs2] [119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs2]. Denne konstatering gentages som standard i nyere afgørelser om afslag på opsættende virkning [3cf366a3-e034-4b63-96ca-bb2f283f1aa7#rs2] [0ecb9ddf-3ebd-453b-9e8c-cde8b844c558#rs3] [3ba13b43-7b3f-464b-aab6-99d74836468d#rs3] [8566ff49-48ca-4968-a507-072bab690b26#rs3]. Er tilladelsen allerede udnyttet, træffer nævnet ikke delafgørelse om opsættende virkning, men kan fortsat afslå, ændre eller ophæve tilladelsen [d44f5204-196f-4fd3-8432-77607b5b787b#rs2]. Netop fordi hovedreglen ikke begrænser nævnets prøvelse, fraviger nævnet i almindelighed ikke hovedreglen i stk. 1 [f51b2331-6abe-4f85-bdac-04528000140b#rs2].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"586a2128-5910-452f-bb78-ac02034d005f#rs3\",\"d44f5204-196f-4fd3-8432-77607b5b787b#rs2\",\"bb9bc6de-cce9-456b-af4d-63ba293766b2#rs5\",\"3ba13b43-7b3f-464b-aab6-99d74836468d#rs3\"],\"stoettende\":[\"bdfba89d-d2ed-4dfa-ba26-c9f5e6e397a3#rs3\",\"35321860-2506-463c-9e81-bb2653f2f64a#rs3\",\"119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs2\",\"9aecacb5-697d-4a72-a9c1-2c1050c6f567#rs2\",\"46ed48f0-e243-4a70-9d45-9bea061e6df4#rs1\",\"f51b2331-6abe-4f85-bdac-04528000140b#rs2\",\"c707a386-9ed9-402f-ab1f-7577b9874e74#rs2\",\"3cf366a3-e034-4b63-96ca-bb2f283f1aa7#rs2\",\"0ecb9ddf-3ebd-453b-9e8c-cde8b844c558#rs3\",\"e7466b46-7bc9-4023-b635-aa6a8296e38b#rs3\",\"eb944858-e5f4-4478-8033-3d504190c1ee#rs3\",\"5333ffe6-bff7-4c6a-8f10-5a3a8682f30a#rs1\",\"bd11efff-d439-4670-bcbd-45ec91eb85fd#rs4\",\"08f56943-2323-4318-8f24-365e075b7f10#rs2\",\"8566ff49-48ca-4968-a507-072bab690b26#rs3\"],\"afvigende\":[]},{\"titel\":\"Udsat virkning af ophævelse af en allerede udnyttet tilladelse\",\"gaeldende_praksis\":\"Når nævnet ophæver en tilladelse, der er udnyttet under klagesagen, og ophævelsen fjerner retsgrundlaget for et etableret anlæg, kan nævnet udskyde virkningen af ophævelsen. Retsgrundlaget kan opretholdes, indtil der er truffet afgørelse på et nyt lovligt grundlag, betinget af at der indgives ansøgning inden en fastsat frist [b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs7] [8a911d4d-1ca0-464a-a17f-053ee1972706#rs4]. I 2017 indgik den lange sagsbehandlingstid i vurderingen [8a911d4d-1ca0-464a-a17f-053ee1972706#rs4]. Praksis er sparsom og bygger på to afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Seneste bekræftelse er fra 2017, men intet i input tyder på, at praksis er fraveget.\",\"ledende\":[\"b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs7\",\"8a911d4d-1ca0-464a-a17f-053ee1972706#rs4\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Miljøklagenævnets kompetence over Miljøstyrelsens afslag på opsættende virkning ('større eller principielle' sager)\",\"gaeldende_praksis\":\"Under den ældre klagestruktur, hvor Miljøstyrelsen var klagemyndighed, kunne styrelsens afgørelser kun indbringes for Miljøklagenævnet, hvis de var større eller principielle. Nævnet afgjorde selv sin kompetence [88b24614-18c1-4832-883c-ee63a65cca25#rs1]. Da klage som hovedregel ikke har opsættende virkning, krævede det ganske særlige grunde at behandle styrelsens afslag på opsættende virkning som en større eller principiel sag [bdfba89d-d2ed-4dfa-ba26-c9f5e6e397a3#rs1]. Det kunne være tilfældet ved åbenbar risiko for uoprettelige eller vanskeligt genoprettelige miljøskader [95ea251c-c5d1-42ac-af4a-6931e01e43be#rs1]. Klagerne blev afvist i alle tre sager. Nævnet lagde vægt på anmeldepligt for uheld, alternativ afledning og udnyttelse på ansøgers risiko [95ea251c-c5d1-42ac-af4a-6931e01e43be#rs1]. I den anden sag lagde nævnet vægt på, at etableringen under alle omstændigheder afventede Naturklagenævnets plansag [88b24614-18c1-4832-883c-ee63a65cca25#rs1].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis stammer fra 1999-2001 under en klagestruktur med Miljøstyrelsen som klagemyndighed, og de nyere afgørelser viser, at nævnet nu selv træffer afgørelse om opsættende virkning.\",\"ledende\":[\"95ea251c-c5d1-42ac-af4a-6931e01e43be#rs1\",\"88b24614-18c1-4832-883c-ee63a65cca25#rs1\"],\"stoettende\":[\"bdfba89d-d2ed-4dfa-ba26-c9f5e6e397a3#rs1\"],\"afvigende\":[]},{\"titel\":\"§ 96's rækkevidde over for påbud og skærpede vilkår til bestående forhold\",\"gaeldende_praksis\":\"§ 96 angår efter sin forhistorie opsættende virkning af tredjemandsklager over retten til at udnytte en tilladelse. Den angår ikke adressatens pligt til at overholde vilkår. Da indgreb i lovligt bestående forhold sker ved påbud, anvendes § 95 analogt på vilkår i § 39-godkendelser af bestående virksomheder. Hvert selvstændigt gennemførligt vilkår med accessoriske bibestemmelser anses som påbud [724e74ed-c1de-4202-941d-bf0db3d82cf7#rs3]. Tilsvarende skal en myndighed, der uden enighed med virksomheden vil skærpe vilkårene for en eksisterende spildevandsudledning, som udgangspunkt anvende påbudsreglerne i § 30, stk. 1, frem for en ny tilladelse efter § 28 [10e1cd0d-f5b0-4d90-b527-c904dbb1ac5b#rs3]. En standardtilkendegivelse i en godkendelse om, at vilkår gælder uanset klage, er objektivt en orientering og ikke en afgørelse. Den blev dog konkret behandlet som en afgørelse, fordi myndigheden selv havde behandlet den sådan [724e74ed-c1de-4202-941d-bf0db3d82cf7#rs2].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på to afgørelser fra 2001 og 2005 og er ikke bekræftet i nyere afgørelser i input.\",\"ledende\":[\"724e74ed-c1de-4202-941d-bf0db3d82cf7#rs3\",\"10e1cd0d-f5b0-4d90-b527-c904dbb1ac5b#rs3\"],\"stoettende\":[\"724e74ed-c1de-4202-941d-bf0db3d82cf7#rs2\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:33",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Opsættende virkning efter § 96, stk. 1 – den generelle målestok\",\"gaeldende_praksis\":\"Hovedreglen er, at en klage over en godkendelse eller tilladelse efter miljøbeskyttelsesloven ikke har opsættende virkning. Nævnet fraviger kun hovedreglen, hvis der foreligger særlige forhold [U11][U12][U14][U16][U24]. Nævnet fraviger i almindelighed ikke hovedreglen, fordi den ikke begrænser nævnets adgang til senere at ændre eller ophæve afgørelsen [U19]. Særlige forhold kan fx foreligge, hvis det på forhånd må vurderes som åbenbart, at udnyttelse i klageperioden vil kunne medføre meget væsentlige miljøproblemer [U20][U25][U36]. Nævnet lægger vægt på, om udnyttelsen kan medføre uoprettelig skade eller skade, der kun kan genoprettes over lang tid og/eller ved en større indsats [U27][U30][U33][U41][U47][U70][U90][U113][U115]. Særlige grunde kan også foreligge ved risikobetonede virksomheder med risiko for betydelige driftsuheld [U45][U56][U60][U133][U136]. Vurderingen er foreløbig og træffes hurtigst muligt på grundlag af de umiddelbart tilgængelige oplysninger [U36][U37][U62][U122][U127]. Ved en risikovirksomhed lagde nævnet vægt på, at de øvrige risikomyndigheder var hørt, og at brandvæsenet havde afvist risiko for dominoeffekt [U32]. I mange sager afslås opsættende virkning efter en samlet vurdering uden nærmere angivelse af enkeltfaktorer [U42][U120]. Udfaldet beror således på en konkret vurdering af projektets karakter, vilkårene og myndighedens dokumentation. I praksis tillægges opsættende virkning sjældent.\",\"udvikling\":\"Formuleringen er gradvist præciseret uden ændring af det materielle udgangspunkt. I 2007-2010 krævede nævnet blot 'særlige grunde/forhold' [U11][U12][U16]. I 2012 tilføjede nævnet eksemplet med åbenbar risiko for meget væsentlige miljøproblemer [U20]. Fra 2017 nævnes uoprettelig eller vanskeligt genoprettelig skade og vurdering på de umiddelbart tilgængelige oplysninger [U27][U30]. Fra 2019 nævnes desuden risikobetonede virksomheder [U45]. Kriteriet om uoprettelige skader optrådte allerede i 1999-2001 i sager om nævnets kompetence [U1][U5].\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U20\",\"U27\",\"U45\",\"U36\",\"U136\"],\"stoettende\":[\"U11\",\"U12\",\"U14\",\"U16\",\"U19\",\"U24\",\"U25\",\"U30\",\"U32\",\"U33\",\"U37\",\"U39\",\"U41\",\"U42\",\"U47\",\"U49\",\"U52\",\"U54\",\"U56\",\"U58\",\"U60\",\"U62\",\"U64\",\"U66\",\"U68\",\"U70\",\"U72\",\"U74\",\"U77\",\"U79\",\"U81\",\"U88\",\"U90\",\"U92\",\"U94\",\"U97\",\"U99\",\"U101\",\"U103\",\"U105\",\"U107\",\"U109\",\"U111\",\"U113\",\"U115\",\"U119\",\"U120\",\"U122\",\"U124\",\"U127\",\"U129\",\"U133\"],\"afvigende\":[]},{\"titel\":\"Støj, støv og lugt som grundlag for opsættende virkning\",\"gaeldende_praksis\":\"Støj medfører som et klart udgangspunkt ikke forurening af en karakter, der kan begrunde opsættende virkning. Begrundelsen er, at støj sjældent medfører uoprettelig skade eller skade, der kun kan genoprettes over lang tid og/eller ved en større indsats. Det gælder, selv om støjen kan opleves som en væsentlig gene [U28][U50][U55][U65][U123][U125]. Samme betragtning anvendes på støv og lugt i det godkendte omfang [U86][U93][U100][U106][U108][U110]. Nævnet lægger supplerende vægt på, at godkendelsen indeholder vilkår om støjgrænser eller om, at virksomheden ikke må give væsentlige støj-, støv- eller lugtgener [U86][U100][U108][U117]. Nævnet lægger også vægt på, at støjbelastningen ligger inden for vejledende rammer, eller at der foreligger støjdokumentation for overholdelse af grænserne [U28][U65]. Ændringer, der alene angår åbningstider og støjniveau uden anlæg eller fysiske udvidelser, indebærer ikke fare for uoprettelig skade [U35]. Det samme gælder udvidede skydetider [U67] og flere nedknusninger, når oplaget ikke øges ud over det tidligere maksimum [U86].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U28\",\"U50\",\"U117\",\"U125\"],\"stoettende\":[\"U35\",\"U53\",\"U55\",\"U65\",\"U67\",\"U86\",\"U93\",\"U100\",\"U106\",\"U108\",\"U110\",\"U123\"],\"afvigende\":[]},{\"titel\":\"Risiko for forurening af jord, grundvand og overfladevand – betydningen af vilkår, analyser og irreversible indgreb\",\"gaeldende_praksis\":\"Ved påstået forureningsrisiko vurderer nævnet konkret, om der er fare for uoprettelig eller vanskeligt genoprettelig skade. Afslag begrundes typisk med, at godkendelsen indeholder vilkår, der sikrer mod forurening. Det gælder vilkår om tæt belægning, opsamling af spild og overfladevand samt sikring mod nedsivning og udvaskning [U53][U89][U106][U110][U130][U134]. Det gælder også standardvilkår for virksomhedstypen [U69][U75][U108] og vilkår om kontrol, emissionsmålinger, stikprøver og præstationskontrol [U46][U48][U59][U61]. Endelig gælder det vilkår om forhåndsgodkendelse af jord og grænseværdier [U137]. Nævnet lægger desuden vægt på analyser og stoffernes egenskaber, fx koncentrationer under jordkvalitetskriterierne, udvaskningstest eller ringe vandopløselighed [U71][U80][U91][U102]. Det indgår også, at en eventuel udvaskning vil ske meget langsomt uden risiko for akut forurening [U43]. Andre momenter er recipientforhold [U71][U78], BAT og tæt bund [U40][U95] og et lukket anlæg uden direkte udledning [U73]. Små mængder og kortvarige forsøg taler ligeledes imod opsættende virkning [U31]. Det samme gør, at et anlæg kan fjernes og forholdene retableres [U82], og at et tillæg alene ændrer placering uden nye driftsvilkår [U63]. Ved et tillæg indgår, om aktiviteten allerede foregår, og om grænseværdier bringes i overensstemmelse med kriteriet for frit anvendelig jord eller sænkes [U121]. Opsættende virkning er derimod tillagt, hvor tilladte dybe jordvarmeboringer ville gennembryde beskyttende lerlag med regional udbredelse og ikke-ubetydelig tykkelse samt grundvandsmagasiner. Nævnet anså en sådan gennemboring for irreversibel [U112][U114]. I den ene sag lå ejendommene i et område med særlige drikkevandsinteresser, og kommunen støttede selv opsættende virkning [U114]. Afgørende er således, om indgrebet er reversibelt og afbødet af vilkår.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U112\",\"U114\",\"U80\",\"U121\",\"U134\"],\"stoettende\":[\"U31\",\"U40\",\"U43\",\"U46\",\"U48\",\"U53\",\"U59\",\"U61\",\"U63\",\"U69\",\"U71\",\"U73\",\"U75\",\"U78\",\"U82\",\"U89\",\"U91\",\"U95\",\"U102\",\"U106\",\"U108\",\"U110\",\"U130\",\"U137\"],\"afvigende\":[]},{\"titel\":\"Påvirkning af natur, Natura 2000-områder og bilag IV-arter\",\"gaeldende_praksis\":\"Påståede skader på naturen begrunder ikke opsættende virkning, når myndigheden har foretaget en vurdering af påvirkningen af Natura 2000-områder og bilag IV-arter og konkluderet, at der ikke sker væsentlig påvirkning [U89][U93][U95][U98][U100][U104][U116]. Det samme gælder, når påvirkningen skal afklares ved senere dispensationsbehandling, inden arbejdet påbegyndes [U34]. Nævnet sætter ikke på det foreløbige grundlag myndighedens konkrete vurdering til side [U67]. I 2023 formulerede nævnet det sådan, at klager skal gøre det overvejende sandsynligt, at der foreligger en væsentlig overtrædelse og vil ske uoprettelig skade [U116]. Også afværgeforanstaltninger, fx afgitring af et dambrugsindløb til beskyttelse af en fiskebestand, tillægges vægt [U38]. Desuden indgår afstand til Natura 2000-området, reduceret næringsstofudledning, BAT og tidsbegrænsning [U95][U98]. Et begrænset, intensivt overvåget pilotprojekt, hvor næste fase kræver evaluering, og hvor myndighederne kan skærpe krav eller tilbagekalde, gav heller ikke grundlag for opsættende virkning [U21]. Udfaldet afhænger af kvaliteten af myndighedens vurderinger og af de afbødende vilkår.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U34\",\"U98\",\"U116\",\"U21\"],\"stoettende\":[\"U38\",\"U40\",\"U67\",\"U89\",\"U93\",\"U95\",\"U100\",\"U104\"],\"afvigende\":[]},{\"titel\":\"Sammenhæng mellem skadevirkning og den påklagede afgørelse – afgrænsning af vurderingen\",\"gaeldende_praksis\":\"Der skal være en sammenhæng mellem de væsentlige miljøproblemer og udnyttelsen af den påklagede tilladelse [U25]. En mulig skade, der ikke kan udløses af den påklagede tilladelse, kan ikke begrunde opsættende virkning. Det gælder fx en skade, der følger af en forventet vandløbsreguleringsafgørelse; hensynet varetages i den anden afgørelse [U26]. Opsættende virkning kan kun angå det, den påklagede afgørelse regulerer, og ikke vilkår i tidligere afgørelser, som ikke ændres [U85]. Forhold, der ikke er reguleret i godkendelsen, fx vandindvinding, indgår ikke [U93]. Påstande om manglende overholdelse af vilkår hører under tilsynsmyndighedens håndhævelse. Når nye støjvilkår beskytter bedre end de hidtidige, behandler nævnet ikke anmodningen [U84]. Ved afslag på ansøgning foreligger intet, der kan udnyttes, og spørgsmålet om opsættende virkning er derfor irrelevant [U87]. Når tilladelsen allerede er udnyttet, træffer nævnet ikke delafgørelse om opsættende virkning [U17]. Ikke-miljømæssige hensyn som risiko for sætningsskader og adgangsvej til naboejendomme kan ikke begrunde opsættende virkning [U128]. En miljøgodkendelse efter miljøbeskyttelsesloven vurderes selvstændigt i forhold til en relateret husdyrgodkendelse [U132]. Praksis består af enkeltafgørelser om forskellige delspørgsmål, som dog peger i samme retning.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U25\",\"U26\",\"U85\",\"U128\"],\"stoettende\":[\"U17\",\"U84\",\"U87\",\"U93\",\"U132\"],\"afvigende\":[]},{\"titel\":\"Retlige mangler og tvivl om afgørelsens lovlighed som grundlag for opsættende virkning\",\"gaeldende_praksis\":\"Efter nyere praksis medfører sagsbehandlingsfejl eller hjemmelsmangler ikke i sig selv meget væsentlige miljøproblemer, der kan begrunde opsættende virkning [U27]. Anbringender om retlige mangler ved godkendelsen fører således ikke i sig selv til opsættende virkning [U82]. Det gælder også en eventuel manglende partshøring [U131]. Nævnet har krævet, at klager gør det overvejende sandsynligt, at der foreligger en væsentlig overtrædelse af lovgivningen, og at der vil ske uoprettelig skade [U116]. Nye oplysninger uden miljømæssig betydning, fx at anlægsleverandøren har tabt en erstatningssag efter en brand, tillægges ikke betydning [U57]. I ældre praksis tillagde nævnet derimod opsættende virkning, fordi der var berettiget tvivl om rigtigheden af den påklagede afgørelse på et væsentligt punkt, nemlig om en stald krævede landzonetilladelse [U10]. Nævnet gjorde det samme, hvor nævnet selv havde varslet ophævelse på grund af godkendelsespligt, og hvor udnyttelse ville gennemføre en ekspropriation over for klager [U18].\",\"udvikling\":\"I 2007 og 2010 tillagde nævnet opsættende virkning med henvisning til berettiget tvivl om afgørelsens lovlighed og et varslet ophævelsesudkast [U10][U18]. Fra 2017 fastslår nævnet, at retlige mangler ikke i sig selv er tilstrækkelige, og at der skal være risiko for væsentlig, uoprettelig miljøskade [U27][U82][U116][U131]. Ændringen ses ikke at følge af et lovskift.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Den nyere, strammere linje er bekræftet senest i 2026, mens de afvigende afgørelser er fra 2007 og 2010.\",\"ledende\":[\"U27\",\"U116\",\"U131\"],\"stoettende\":[\"U57\",\"U82\"],\"afvigende\":[\"U10\",\"U18\"]},{\"titel\":\"Retsvirkningen af manglende opsættende virkning – egen regning og risiko og nævnets prøvelsesadgang (§ 96, stk. 2)\",\"gaeldende_praksis\":\"En godkendelse eller tilladelse kan udnyttes, mens klagesagen verserer, når klagen ikke har opsættende virkning [U7][U22]. Udnyttelsen sker dog på ansøgerens egen regning og risiko [U6][U44][U51][U76]. Udnyttelse eller afslag på opsættende virkning begrænser ikke klagemyndighedens adgang til at ændre eller ophæve afgørelsen, også til skade for adressaten [U2][U17][U23][U83][U96][U118][U126][U135]. En beslutning om opsættende virkning foregriber ikke realitetsbehandlingen [U13][U15][U16][U24]. Når nævnet ophæver en allerede udnyttet tilladelse, kan nævnet udsætte virkningen af ophævelsen, indtil der er skabt et nyt lovligt retsgrundlag. Det forudsætter, at der søges rettidigt inden en fastsat frist [U22][U29].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U2\",\"U17\",\"U23\",\"U29\",\"U135\"],\"stoettende\":[\"U6\",\"U7\",\"U13\",\"U15\",\"U16\",\"U22\",\"U24\",\"U44\",\"U51\",\"U76\",\"U83\",\"U96\",\"U118\",\"U126\"],\"afvigende\":[]},{\"titel\":\"§ 96's anvendelsesområde ved skærpede vilkår for bestående forhold – forholdet til påbud\",\"gaeldende_praksis\":\"§ 96 angår efter sin forhistorie opsættende virkning af tredjemandsklager over retten til at udnytte en tilladelse, ikke adressatens pligt til at overholde vilkår. Fordi indgreb i lovligt bestående forhold sker ved påbud, anvendes § 95 analogt på vilkår i § 39-godkendelser. Hvert selvstændigt gennemførligt vilkår med dets accessoriske bibestemmelser anses dermed som et påbud [U9]. En myndighed, der vil skærpe vilkårene for en eksisterende udledning uden enighed med virksomheden, skal som udgangspunkt anvende påbudsreglerne i stedet for at meddele en ny tilladelse efter § 28 [U4]. En standardtilkendegivelse i en godkendelse om, at vilkår gælder uanset klage, er objektivt en orientering om gældende regler og ikke en afgørelse. I den konkrete sag blev den dog behandlet som en afgørelse, fordi myndigheden selv havde behandlet den sådan [U8]. Praksis er sparsom og knytter sig til konkrete sagstyper.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2005, og praksis er ikke bekræftet siden.\",\"ledende\":[\"U9\"],\"stoettende\":[\"U4\",\"U8\"],\"afvigende\":[]},{\"titel\":\"Adgang til at indbringe Miljøstyrelsens afslag på opsættende virkning som større eller principiel sag\",\"gaeldende_praksis\":\"Miljøstyrelsens afgørelser som klagemyndighed kunne kun indbringes for Miljøklagenævnet, hvis de var større eller principielle, og nævnet afgjorde selv sin kompetence [U3]. Fordi klage efter hovedreglen ikke har opsættende virkning, kræver det ganske særlige grunde at behandle et afslag på opsættende virkning som en større eller principiel sag [U5]. Det kan være tilfældet ved åbenbar risiko for uoprettelige eller vanskeligt genoprettelige miljøskader [U1][U5]. Nævnet lagde vægt på anmeldepligt ved uheld, alternativ afledning og udnyttelse på ansøgers regning og risiko [U1]. Nævnet lagde også vægt på, at klager over plangrundlaget var tillagt opsættende virkning, så anlægget ikke kunne etableres før den endelige afgørelse [U3]. I alle sager blev klagen afvist.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 1999-2001 om en klagestruktur med Miljøstyrelsen som klagemyndighed og er ikke bekræftet senere.\",\"ledende\":[\"U1\",\"U3\"],\"stoettende\":[\"U5\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Opsættende virkning efter § 96, stk. 1 — hovedregel og målestok",
-   "gaeldende_praksis": "En klage over en godkendelse eller tilladelse efter miljøbeskyttelsesloven har som hovedregel ikke opsættende virkning. Nævnet fraviger kun hovedreglen, hvis der foreligger særlige forhold [119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs1] [9aecacb5-697d-4a72-a9c1-2c1050c6f567#rs1] [d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs2] [c707a386-9ed9-402f-ab1f-7577b9874e74#rs2]. Særlige forhold kan fx foreligge, hvis det på forhånd må vurderes som åbenbart, at udnyttelse af godkendelsen i klageperioden kan medføre meget væsentlige miljøproblemer [0b1d17dd-87aa-4733-a4be-2c861f001ff7#rs1] [17e2320c-9167-444c-84d9-7c6a3f3959c6#rs1]. Nævnet lægger vægt på, om udnyttelsen kan medføre uoprettelig skade eller skade, der kun kan genoprettes over lang tid og/eller ved en større indsats [87477d50-a134-4f74-9b78-7bd72929aeb2#rs1] [3a2a706d-dff1-4553-b107-dcb4a7cdbab2#rs1] [9da66215-38af-4cc5-b819-a15f0da61a36#rs2]. Særlige grunde kan også foreligge ved risikobetonede virksomheder med risiko for betydelige driftsuheld [81a648ca-1a07-4bde-8b10-b1530c9d88f3#rs1] [c46df381-d200-4339-81e1-015fde5def30#rs2] [b76d47e3-22b3-444a-a832-a6e196cf79e0#rs1]. Der skal være sammenhæng mellem de væsentlige miljøproblemer og udnyttelsen af netop den påklagede tilladelse [17e2320c-9167-444c-84d9-7c6a3f3959c6#rs1]. Vurderingen er foreløbig og træffes hurtigst muligt på grundlag af de umiddelbart tilgængelige oplysninger [142bcab4-c999-40d0-8350-151b798d1fef#rs1] [9da66215-38af-4cc5-b819-a15f0da61a36#rs2] [2493ecd0-753e-4342-aef1-2992e1e502a0#rs1]. Fordi manglende opsættende virkning ikke begrænser nævnets adgang til at ændre eller ophæve afgørelsen, fraviger nævnet i almindelighed ikke hovedreglen [f51b2331-6abe-4f85-bdac-04528000140b#rs2]. Testen anvendes ens på miljøgodkendelser efter § 33, tillæg hertil, tilladelser efter § 19 og udledningstilladelser efter § 28 [79fe0e12-7981-478f-9ef9-dac8fd6de3ab#rs1] [4c1d1749-6c2d-498c-a687-766e4c5d3c1b#rs1] [eb944858-e5f4-4478-8033-3d504190c1ee#rs1] [08f56943-2323-4318-8f24-365e075b7f10#rs1]. Langt de fleste anmodninger afslås; udfaldet afhænger af en samlet konkret vurdering af projektets karakter, vilkårene og myndighedens vurderinger (se de øvrige linjer).",
-   "udvikling": "Formuleringen er gradvist præciseret uden egentlig ændring af praksis. Allerede i 1999-2001 blev åbenbar risiko for uoprettelige eller vanskeligt genoprettelige miljøskader nævnt som eksempel på en relevant omstændighed [95ea251c-c5d1-42ac-af4a-6931e01e43be#rs1] [bdfba89d-d2ed-4dfa-ba26-c9f5e6e397a3#rs1]. I 2007-2010 blev kravet formuleret som 'særlige forhold' [d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs2] [119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs1]. Fra 2012 kom eksemplet med åbenbart meget væsentlige miljøproblemer [0b1d17dd-87aa-4733-a4be-2c861f001ff7#rs1]. Fra 2017 blev det fremhævet, at vurderingen beror på de umiddelbart tilgængelige oplysninger og skal angå uoprettelig eller vanskeligt genoprettelig skade [87477d50-a134-4f74-9b78-7bd72929aeb2#rs1]. Fra 2019 er risikobetonede virksomheder nævnt som selvstændigt eksempel [81a648ca-1a07-4bde-8b10-b1530c9d88f3#rs1]. Overgangen fra Miljøklagenævnet til Miljø- og Fødevareklagenævnet har ikke ændret testen.",
+   "titel": "Opsættende virkning efter § 96, stk. 1 – den generelle målestok",
+   "gaeldende_praksis": "Hovedreglen er, at en klage over en godkendelse eller tilladelse efter miljøbeskyttelsesloven ikke har opsættende virkning. Nævnet fraviger kun hovedreglen, hvis der foreligger særlige forhold [d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs2][119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs1][9aecacb5-697d-4a72-a9c1-2c1050c6f567#rs1][46ed48f0-e243-4a70-9d45-9bea061e6df4#rs1][c707a386-9ed9-402f-ab1f-7577b9874e74#rs2]. Nævnet fraviger i almindelighed ikke hovedreglen, fordi den ikke begrænser nævnets adgang til senere at ændre eller ophæve afgørelsen [f51b2331-6abe-4f85-bdac-04528000140b#rs2]. Særlige forhold kan fx foreligge, hvis det på forhånd må vurderes som åbenbart, at udnyttelse i klageperioden vil kunne medføre meget væsentlige miljøproblemer [0b1d17dd-87aa-4733-a4be-2c861f001ff7#rs1][17e2320c-9167-444c-84d9-7c6a3f3959c6#rs1][9da66215-38af-4cc5-b819-a15f0da61a36#rs2]. Nævnet lægger vægt på, om udnyttelsen kan medføre uoprettelig skade eller skade, der kun kan genoprettes over lang tid og/eller ved en større indsats [87477d50-a134-4f74-9b78-7bd72929aeb2#rs1][3a2a706d-dff1-4553-b107-dcb4a7cdbab2#rs1][03c3f52c-9e47-4677-836c-0136ebb300a2#rs1][b2517bbe-0663-4f36-9dda-ddf6ac967240#rs1][fa2f4ba4-e1aa-4ec8-8e45-ccc82cb04f1b#rs1][4c1d1749-6c2d-498c-a687-766e4c5d3c1b#rs1][98463456-afe8-4818-b6ac-2674be5306fa#rs1][d2b41036-74a5-49ca-9938-3fff84865442#rs1][bd11efff-d439-4670-bcbd-45ec91eb85fd#rs1]. Særlige grunde kan også foreligge ved risikobetonede virksomheder med risiko for betydelige driftsuheld [81a648ca-1a07-4bde-8b10-b1530c9d88f3#rs1][df0d4b8e-0559-48e4-831b-66d268895b31#rs1][71372f03-d6bd-44c5-8835-12ef8943d323#rs1][8566ff49-48ca-4968-a507-072bab690b26#rs1][b76d47e3-22b3-444a-a832-a6e196cf79e0#rs1]. Vurderingen er foreløbig og træffes hurtigst muligt på grundlag af de umiddelbart tilgængelige oplysninger [9da66215-38af-4cc5-b819-a15f0da61a36#rs2][142bcab4-c999-40d0-8350-151b798d1fef#rs1][5b83dece-0c56-4073-9c76-d513a1dea722#rs1][2493ecd0-753e-4342-aef1-2992e1e502a0#rs1][ae4b35b1-6808-4a15-99c8-e5756f8dcd63#rs1]. Ved en risikovirksomhed lagde nævnet vægt på, at de øvrige risikomyndigheder var hørt, og at brandvæsenet havde afvist risiko for dominoeffekt [2901a46b-9eb5-4359-8d80-2c959199013d#rs1]. I mange sager afslås opsættende virkning efter en samlet vurdering uden nærmere angivelse af enkeltfaktorer [b2517bbe-0663-4f36-9dda-ddf6ac967240#rs2][08f56943-2323-4318-8f24-365e075b7f10#rs2]. Udfaldet beror således på en konkret vurdering af projektets karakter, vilkårene og myndighedens dokumentation. I praksis tillægges opsættende virkning sjældent.",
+   "udvikling": "Formuleringen er gradvist præciseret uden ændring af det materielle udgangspunkt. I 2007-2010 krævede nævnet blot 'særlige grunde/forhold' [d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs2][119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs1][46ed48f0-e243-4a70-9d45-9bea061e6df4#rs1]. I 2012 tilføjede nævnet eksemplet med åbenbar risiko for meget væsentlige miljøproblemer [0b1d17dd-87aa-4733-a4be-2c861f001ff7#rs1]. Fra 2017 nævnes uoprettelig eller vanskeligt genoprettelig skade og vurdering på de umiddelbart tilgængelige oplysninger [87477d50-a134-4f74-9b78-7bd72929aeb2#rs1][3a2a706d-dff1-4553-b107-dcb4a7cdbab2#rs1]. Fra 2019 nævnes desuden risikobetonede virksomheder [81a648ca-1a07-4bde-8b10-b1530c9d88f3#rs1]. Kriteriet om uoprettelige skader optrådte allerede i 1999-2001 i sager om nævnets kompetence [95ea251c-c5d1-42ac-af4a-6931e01e43be#rs1][bdfba89d-d2ed-4dfa-ba26-c9f5e6e397a3#rs1].",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "0b1d17dd-87aa-4733-a4be-2c861f001ff7#rs1",
     "87477d50-a134-4f74-9b78-7bd72929aeb2#rs1",
-    "17e2320c-9167-444c-84d9-7c6a3f3959c6#rs1",
     "81a648ca-1a07-4bde-8b10-b1530c9d88f3#rs1",
+    "9da66215-38af-4cc5-b819-a15f0da61a36#rs2",
     "b76d47e3-22b3-444a-a832-a6e196cf79e0#rs1"
    ],
    "stoettende": [
-    "bdfba89d-d2ed-4dfa-ba26-c9f5e6e397a3#rs1",
     "d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs2",
     "119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs1",
     "9aecacb5-697d-4a72-a9c1-2c1050c6f567#rs1",
     "46ed48f0-e243-4a70-9d45-9bea061e6df4#rs1",
     "f51b2331-6abe-4f85-bdac-04528000140b#rs2",
     "c707a386-9ed9-402f-ab1f-7577b9874e74#rs2",
+    "17e2320c-9167-444c-84d9-7c6a3f3959c6#rs1",
     "3a2a706d-dff1-4553-b107-dcb4a7cdbab2#rs1",
+    "2901a46b-9eb5-4359-8d80-2c959199013d#rs1",
     "03c3f52c-9e47-4677-836c-0136ebb300a2#rs1",
-    "9da66215-38af-4cc5-b819-a15f0da61a36#rs2",
     "142bcab4-c999-40d0-8350-151b798d1fef#rs1",
     "2acf7e55-ec53-4f2c-8881-e7b1446f5abe#rs1",
     "b2517bbe-0663-4f36-9dda-ddf6ac967240#rs1",
+    "b2517bbe-0663-4f36-9dda-ddf6ac967240#rs2",
     "fa2f4ba4-e1aa-4ec8-8e45-ccc82cb04f1b#rs1",
     "0ecb9ddf-3ebd-453b-9e8c-cde8b844c558#rs1",
     "c46df381-d200-4339-81e1-015fde5def30#rs2",
@@ -192,6 +206,10 @@
     "e7466b46-7bc9-4023-b635-aa6a8296e38b#rs1",
     "07e5deeb-b356-44d9-aaec-b48a01c48a99#rs1",
     "3b0e5fd1-9a12-4d2e-9a6d-7552f18075dd#rs1",
+    "a1219045-c173-4938-9545-11f566f924f4#rs1",
+    "9faaeff1-f5ed-4cde-a889-c7e4d0b0a3f1#rs1",
+    "98463456-afe8-4818-b6ac-2674be5306fa#rs1",
+    "0f518e7e-17dc-4720-9697-92b409b2b11f#rs1",
     "eb944858-e5f4-4478-8033-3d504190c1ee#rs1",
     "d2c0d7f5-9b57-4ea0-8478-8239af4fff18#rs1",
     "becb8b2a-d05d-4f35-928b-c8a1366aa424#rs1",
@@ -204,6 +222,7 @@
     "d2b41036-74a5-49ca-9938-3fff84865442#rs1",
     "bd11efff-d439-4670-bcbd-45ec91eb85fd#rs1",
     "08f56943-2323-4318-8f24-365e075b7f10#rs1",
+    "08f56943-2323-4318-8f24-365e075b7f10#rs2",
     "2493ecd0-753e-4342-aef1-2992e1e502a0#rs1",
     "3ba13b43-7b3f-464b-aab6-99d74836468d#rs1",
     "ae4b35b1-6808-4a15-99c8-e5756f8dcd63#rs1",
@@ -212,118 +231,95 @@
    ],
    "afvigende": [],
    "id": "pl-b9ecbaaf21e50a9d520d-1",
-   "periode_fra": "2001-12-17",
+   "periode_fra": "2007-12-13",
    "periode_til": "2026-08-20",
    "senest_bekraeftet": "2026-08-20",
    "lovskift_efter": []
   },
   {
-   "titel": "Støj, støv og lugt begrunder som udgangspunkt ikke opsættende virkning",
-   "gaeldende_praksis": "Nævnet anser støj som et klart udgangspunkt for ikke at medføre forurening af en karakter, der kan begrunde opsættende virkning. Begrundelsen er, at støj sjældent medfører uoprettelig skade eller skade, der kun kan genoprettes over lang tid og/eller ved en større indsats. Det gælder, selv om støjen kan opleves som en væsentlig gene [87477d50-a134-4f74-9b78-7bd72929aeb2#rs2] [0ecb9ddf-3ebd-453b-9e8c-cde8b844c558#rs2] [2493ecd0-753e-4342-aef1-2992e1e502a0#rs2] [3ba13b43-7b3f-464b-aab6-99d74836468d#rs2]. Udgangspunktet er anvendt på skydebaner [87477d50-a134-4f74-9b78-7bd72929aeb2#rs2] [92cfbbc2-b833-4060-a04c-00eef5274c75#rs3], motorsportsanlæg [bd11efff-d439-4670-bcbd-45ec91eb85fd#rs3], genbrugspladser, listevirksomheder og skrotpladser [0ecb9ddf-3ebd-453b-9e8c-cde8b844c558#rs2] [b39a87b1-ed8b-4ceb-9060-2ca6715a5332#rs2] [3ba13b43-7b3f-464b-aab6-99d74836468d#rs2]. Det er udstrakt til lugt [becb8b2a-d05d-4f35-928b-c8a1366aa424#rs2] og støv [392dd73e-897f-42d4-80c5-5a2924bf5fd9#rs2] [5333ffe6-bff7-4c6a-8f10-5a3a8682f30a#rs2] [6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2] 'i det godkendte omfang'. Ofte lægger nævnet supplerende vægt på, at der er støjdokumentation eller vilkår om støjgrænser, støv og lugt [79fe0e12-7981-478f-9ef9-dac8fd6de3ab#rs2] [bd11efff-d439-4670-bcbd-45ec91eb85fd#rs3], eller at støjen ligger inden for vejledningens rammer [87477d50-a134-4f74-9b78-7bd72929aeb2#rs2]. Når en godkendelse primært ændrer åbningstider og støjniveau uden fysiske anlæg, er der ikke fare for uoprettelig skade [9da66215-38af-4cc5-b819-a15f0da61a36#rs1]. Nævnet har ikke prøvet en konkret støjvurdering vedrørende et Natura 2000-område nærmere, når der efter en foreløbig vurdering ikke var grundlag for at tilsidesætte myndighedens vurdering [92cfbbc2-b833-4060-a04c-00eef5274c75#rs3].",
-   "udvikling": "Støjformuleringen fremstår første gang i 2017 [87477d50-a134-4f74-9b78-7bd72929aeb2#rs2] og er gentaget uændret frem til 2025 [3ba13b43-7b3f-464b-aab6-99d74836468d#rs2]. Fra 2021-2022 er den udstrakt til lugt og støv [becb8b2a-d05d-4f35-928b-c8a1366aa424#rs2] [5333ffe6-bff7-4c6a-8f10-5a3a8682f30a#rs2]. Tidligere skydebanesager fra 2009-2010 blev afgjort ud fra den generelle test uden denne særlige begrundelse [9aecacb5-697d-4a72-a9c1-2c1050c6f567#rs1].",
+   "titel": "Støj, støv og lugt som grundlag for opsættende virkning",
+   "gaeldende_praksis": "Støj medfører som et klart udgangspunkt ikke forurening af en karakter, der kan begrunde opsættende virkning. Begrundelsen er, at støj sjældent medfører uoprettelig skade eller skade, der kun kan genoprettes over lang tid og/eller ved en større indsats. Det gælder, selv om støjen kan opleves som en væsentlig gene [87477d50-a134-4f74-9b78-7bd72929aeb2#rs2][0ecb9ddf-3ebd-453b-9e8c-cde8b844c558#rs2][b39a87b1-ed8b-4ceb-9060-2ca6715a5332#rs2][79fe0e12-7981-478f-9ef9-dac8fd6de3ab#rs2][2493ecd0-753e-4342-aef1-2992e1e502a0#rs2][3ba13b43-7b3f-464b-aab6-99d74836468d#rs2]. Samme betragtning anvendes på støv og lugt i det godkendte omfang [2881d006-463f-4f5e-9a4e-51350343994d#rs3][0f518e7e-17dc-4720-9697-92b409b2b11f#rs2][becb8b2a-d05d-4f35-928b-c8a1366aa424#rs2][392dd73e-897f-42d4-80c5-5a2924bf5fd9#rs2][5333ffe6-bff7-4c6a-8f10-5a3a8682f30a#rs2][6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2]. Nævnet lægger supplerende vægt på, at godkendelsen indeholder vilkår om støjgrænser eller om, at virksomheden ikke må give væsentlige støj-, støv- eller lugtgener [2881d006-463f-4f5e-9a4e-51350343994d#rs3][becb8b2a-d05d-4f35-928b-c8a1366aa424#rs2][5333ffe6-bff7-4c6a-8f10-5a3a8682f30a#rs2][bd11efff-d439-4670-bcbd-45ec91eb85fd#rs3]. Nævnet lægger også vægt på, at støjbelastningen ligger inden for vejledende rammer, eller at der foreligger støjdokumentation for overholdelse af grænserne [87477d50-a134-4f74-9b78-7bd72929aeb2#rs2][79fe0e12-7981-478f-9ef9-dac8fd6de3ab#rs2]. Ændringer, der alene angår åbningstider og støjniveau uden anlæg eller fysiske udvidelser, indebærer ikke fare for uoprettelig skade [9da66215-38af-4cc5-b819-a15f0da61a36#rs1]. Det samme gælder udvidede skydetider [92cfbbc2-b833-4060-a04c-00eef5274c75#rs3] og flere nedknusninger, når oplaget ikke øges ud over det tidligere maksimum [2881d006-463f-4f5e-9a4e-51350343994d#rs3].",
+   "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "87477d50-a134-4f74-9b78-7bd72929aeb2#rs2",
     "0ecb9ddf-3ebd-453b-9e8c-cde8b844c558#rs2",
-    "5333ffe6-bff7-4c6a-8f10-5a3a8682f30a#rs2",
+    "bd11efff-d439-4670-bcbd-45ec91eb85fd#rs3",
     "3ba13b43-7b3f-464b-aab6-99d74836468d#rs2"
    ],
    "stoettende": [
-    "9aecacb5-697d-4a72-a9c1-2c1050c6f567#rs1",
     "9da66215-38af-4cc5-b819-a15f0da61a36#rs1",
     "c46df381-d200-4339-81e1-015fde5def30#rs3",
     "b39a87b1-ed8b-4ceb-9060-2ca6715a5332#rs2",
     "79fe0e12-7981-478f-9ef9-dac8fd6de3ab#rs2",
     "92cfbbc2-b833-4060-a04c-00eef5274c75#rs3",
+    "2881d006-463f-4f5e-9a4e-51350343994d#rs3",
+    "0f518e7e-17dc-4720-9697-92b409b2b11f#rs2",
     "becb8b2a-d05d-4f35-928b-c8a1366aa424#rs2",
     "392dd73e-897f-42d4-80c5-5a2924bf5fd9#rs2",
+    "5333ffe6-bff7-4c6a-8f10-5a3a8682f30a#rs2",
     "6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2",
-    "bd11efff-d439-4670-bcbd-45ec91eb85fd#rs3",
     "2493ecd0-753e-4342-aef1-2992e1e502a0#rs2"
    ],
    "afvigende": [],
    "id": "pl-b9ecbaaf21e50a9d520d-2",
-   "periode_fra": "2009-12-21",
+   "periode_fra": "2017-03-28",
    "periode_til": "2025-09-15",
    "senest_bekraeftet": "2025-09-15",
    "lovskift_efter": []
   },
   {
-   "titel": "Jord, grundvand og nyttiggørelse af affald — betydningen af vilkår og stoffernes egenskaber",
-   "gaeldende_praksis": "Ved godkendelser og tilladelser til udlægning af forurenet jord, nyttiggørelse af slagge, aske og affald, terrænregulering, ridebanetoplag og lignende afslår nævnet opsættende virkning, når vilkår og foreliggende analyser sandsynliggør, at der ikke er risiko for akut eller uoprettelig forurening af jord og grundvand. Nævnet har lagt vægt på, at eventuel udvaskning vil ske meget langsomt [3cf366a3-e034-4b63-96ca-bb2f283f1aa7#rs1]. Det har også lagt vægt på, at begrænset vandopløselige stoffer bindes i jordmatricen, så udvaskningen sandsynligvis holder sig under kvalitetskriterierne [3b0e5fd1-9a12-4d2e-9a6d-7552f18075dd#rs2], og at analyser viser koncentrationer under jordkvalitetskriterierne, uden recipienter i nærheden [4c1d1749-6c2d-498c-a687-766e4c5d3c1b#rs2] [280620f3-a61b-40ba-88fc-5a24e118ba84#rs2]. Endelig har nævnet lagt vægt på vilkår om tæt belægning, afstand til grundvandsspejlet og sikring mod nedsivning og udvaskning [392dd73e-897f-42d4-80c5-5a2924bf5fd9#rs2] [6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2] [47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs2] [8566ff49-48ca-4968-a507-072bab690b26#rs2], på tæt inddæmning og faseopdelt udledning [b18a1a7a-9675-4433-9200-36ba1a015343#rs2] og på forhåndsgodkendelse af jord med grænseværdier og forbud mod forurenet jord [b76d47e3-22b3-444a-a832-a6e196cf79e0#rs2]. Standardvilkår til beskyttelse af jord og grundvand og et organisk, naturligt forekommende materiale peger ligeledes mod afslag [e7466b46-7bc9-4023-b635-aa6a8296e38b#rs2]. Det samme gælder et befæstet areal, hvor spild kan opsamles [c46df381-d200-4339-81e1-015fde5def30#rs3], forbud mod tømidler og recipienter, der i forvejen modtager overfladevand [07e5deeb-b356-44d9-aaec-b48a01c48a99#rs2], samt vilkår om tæt bund i regnvandsbassiner [2acf7e55-ec53-4f2c-8881-e7b1446f5abe#rs2]. Ved et tillæg til en eksisterende godkendelse er det tillagt vægt, at aktiviteten allerede foregik, og at ændrede grænseværdier enten svarede til kriteriet for jord, der kan bruges frit, eller blev reduceret [47317755-0cea-46ec-abdf-4706c2b6d2d5#rs1]. Udfaldet er anderledes, hvor selve indgrebet er fysisk irreversibelt. Dybe jordvarmeboringer, der gennembryder regionalt udbredte beskyttende lerlag, er tillagt opsættende virkning [14de02d3-6f86-4f02-97d3-2253100b43e0#rs2] [d2b41036-74a5-49ca-9938-3fff84865442#rs2]. Forskellen beror altså på fakta (irreversibel gennembrydning frem for en styret, kontrollerbar udvaskningsrisiko) og ikke på en praksisændring.",
+   "titel": "Risiko for forurening af jord, grundvand og overfladevand – betydningen af vilkår, analyser og irreversible indgreb",
+   "gaeldende_praksis": "Ved påstået forureningsrisiko vurderer nævnet konkret, om der er fare for uoprettelig eller vanskeligt genoprettelig skade. Afslag begrundes typisk med, at godkendelsen indeholder vilkår, der sikrer mod forurening. Det gælder vilkår om tæt belægning, opsamling af spild og overfladevand samt sikring mod nedsivning og udvaskning [c46df381-d200-4339-81e1-015fde5def30#rs3][9faaeff1-f5ed-4cde-a889-c7e4d0b0a3f1#rs2][392dd73e-897f-42d4-80c5-5a2924bf5fd9#rs2][6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2][47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs2][8566ff49-48ca-4968-a507-072bab690b26#rs2]. Det gælder også standardvilkår for virksomhedstypen [636d8063-bee5-4b0e-9946-68b55bbdf605#rs2][e7466b46-7bc9-4023-b635-aa6a8296e38b#rs2][5333ffe6-bff7-4c6a-8f10-5a3a8682f30a#rs2] og vilkår om kontrol, emissionsmålinger, stikprøver og præstationskontrol [81a648ca-1a07-4bde-8b10-b1530c9d88f3#rs2][fa2f4ba4-e1aa-4ec8-8e45-ccc82cb04f1b#rs2][e265e4ac-7eb5-4d95-b5fb-2bf696e41109#rs2][71372f03-d6bd-44c5-8835-12ef8943d323#rs2]. Endelig gælder det vilkår om forhåndsgodkendelse af jord og grænseværdier [b76d47e3-22b3-444a-a832-a6e196cf79e0#rs2]. Nævnet lægger desuden vægt på analyser og stoffernes egenskaber, fx koncentrationer under jordkvalitetskriterierne, udvaskningstest eller ringe vandopløselighed [4c1d1749-6c2d-498c-a687-766e4c5d3c1b#rs2][3b0e5fd1-9a12-4d2e-9a6d-7552f18075dd#rs2][98463456-afe8-4818-b6ac-2674be5306fa#rs2][280620f3-a61b-40ba-88fc-5a24e118ba84#rs2]. Det indgår også, at en eventuel udvaskning vil ske meget langsomt uden risiko for akut forurening [3cf366a3-e034-4b63-96ca-bb2f283f1aa7#rs1]. Andre momenter er recipientforhold [4c1d1749-6c2d-498c-a687-766e4c5d3c1b#rs2][07e5deeb-b356-44d9-aaec-b48a01c48a99#rs2], BAT og tæt bund [2acf7e55-ec53-4f2c-8881-e7b1446f5abe#rs2][eb944858-e5f4-4478-8033-3d504190c1ee#rs2] og et lukket anlæg uden direkte udledning [308e4845-86a9-4fad-8c42-85e2e762f704#rs2]. Små mængder og kortvarige forsøg taler ligeledes imod opsættende virkning [3a2a706d-dff1-4553-b107-dcb4a7cdbab2#rs2]. Det samme gør, at et anlæg kan fjernes og forholdene retableres [a1219045-c173-4938-9545-11f566f924f4#rs2], og at et tillæg alene ændrer placering uden nye driftsvilkår [5b83dece-0c56-4073-9c76-d513a1dea722#rs2]. Ved et tillæg indgår, om aktiviteten allerede foregår, og om grænseværdier bringes i overensstemmelse med kriteriet for frit anvendelig jord eller sænkes [47317755-0cea-46ec-abdf-4706c2b6d2d5#rs1]. Opsættende virkning er derimod tillagt, hvor tilladte dybe jordvarmeboringer ville gennembryde beskyttende lerlag med regional udbredelse og ikke-ubetydelig tykkelse samt grundvandsmagasiner. Nævnet anså en sådan gennemboring for irreversibel [14de02d3-6f86-4f02-97d3-2253100b43e0#rs2][d2b41036-74a5-49ca-9938-3fff84865442#rs2]. I den ene sag lå ejendommene i et område med særlige drikkevandsinteresser, og kommunen støttede selv opsættende virkning [d2b41036-74a5-49ca-9938-3fff84865442#rs2]. Afgørende er således, om indgrebet er reversibelt og afbødet af vilkår.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "3cf366a3-e034-4b63-96ca-bb2f283f1aa7#rs1",
+    "14de02d3-6f86-4f02-97d3-2253100b43e0#rs2",
+    "d2b41036-74a5-49ca-9938-3fff84865442#rs2",
     "3b0e5fd1-9a12-4d2e-9a6d-7552f18075dd#rs2",
     "47317755-0cea-46ec-abdf-4706c2b6d2d5#rs1",
-    "8566ff49-48ca-4968-a507-072bab690b26#rs2",
-    "b76d47e3-22b3-444a-a832-a6e196cf79e0#rs2"
+    "8566ff49-48ca-4968-a507-072bab690b26#rs2"
    ],
    "stoettende": [
+    "3a2a706d-dff1-4553-b107-dcb4a7cdbab2#rs2",
     "2acf7e55-ec53-4f2c-8881-e7b1446f5abe#rs2",
+    "3cf366a3-e034-4b63-96ca-bb2f283f1aa7#rs1",
+    "81a648ca-1a07-4bde-8b10-b1530c9d88f3#rs2",
+    "fa2f4ba4-e1aa-4ec8-8e45-ccc82cb04f1b#rs2",
     "c46df381-d200-4339-81e1-015fde5def30#rs3",
+    "e265e4ac-7eb5-4d95-b5fb-2bf696e41109#rs2",
+    "71372f03-d6bd-44c5-8835-12ef8943d323#rs2",
+    "5b83dece-0c56-4073-9c76-d513a1dea722#rs2",
+    "636d8063-bee5-4b0e-9946-68b55bbdf605#rs2",
     "4c1d1749-6c2d-498c-a687-766e4c5d3c1b#rs2",
+    "308e4845-86a9-4fad-8c42-85e2e762f704#rs2",
     "e7466b46-7bc9-4023-b635-aa6a8296e38b#rs2",
     "07e5deeb-b356-44d9-aaec-b48a01c48a99#rs2",
+    "a1219045-c173-4938-9545-11f566f924f4#rs2",
+    "9faaeff1-f5ed-4cde-a889-c7e4d0b0a3f1#rs2",
+    "98463456-afe8-4818-b6ac-2674be5306fa#rs2",
+    "eb944858-e5f4-4478-8033-3d504190c1ee#rs2",
     "280620f3-a61b-40ba-88fc-5a24e118ba84#rs2",
-    "b18a1a7a-9675-4433-9200-36ba1a015343#rs2",
     "392dd73e-897f-42d4-80c5-5a2924bf5fd9#rs2",
+    "5333ffe6-bff7-4c6a-8f10-5a3a8682f30a#rs2",
     "6bff480e-74be-4db1-a57a-bb4821c8b36e#rs2",
-    "47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs2"
+    "47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs2",
+    "b76d47e3-22b3-444a-a832-a6e196cf79e0#rs2"
    ],
-   "afvigende": [
-    "14de02d3-6f86-4f02-97d3-2253100b43e0#rs2",
-    "d2b41036-74a5-49ca-9938-3fff84865442#rs2"
-   ],
+   "afvigende": [],
    "id": "pl-b9ecbaaf21e50a9d520d-3",
-   "periode_fra": "2018-01-18",
+   "periode_fra": "2017-06-06",
    "periode_til": "2026-08-20",
    "senest_bekraeftet": "2026-08-20",
    "lovskift_efter": []
   },
   {
-   "titel": "Emissioner, risiko og begrænsede projekter — vilkår, kontrol og projektets karakter",
-   "gaeldende_praksis": "Ved industri-, forbrændings-, biogas- og andre anlæg afslår nævnet opsættende virkning, når godkendelsen indeholder vilkår om kontrol, der må forventes at afsløre forurening ud over det forudsatte, eller når projektets omfang og karakter udelukker uoprettelig skade. Nævnet har lagt vægt på følgende typer af forhold:\n- Vilkår om emissionsmålinger og analyse af procesgas [81a648ca-1a07-4bde-8b10-b1530c9d88f3#rs2].\n- Vilkår om stikprøvekontrol og støvbegrænsning [fa2f4ba4-e1aa-4ec8-8e45-ccc82cb04f1b#rs2].\n- Medforbrænding i overensstemmelse med Miljøstyrelsens vejledende udtalelse med vilkår om indholdsstoffer, modtagekontrol og præstationskontrol, og hvor tidligere målinger lå under BAT-grænseværdien [e265e4ac-7eb5-4d95-b5fb-2bf696e41109#rs2] [71372f03-d6bd-44c5-8835-12ef8943d323#rs2].\n- Anvendelse af standardvilkår for virksomhedstypen [636d8063-bee5-4b0e-9946-68b55bbdf605#rs2] [b39a87b1-ed8b-4ceb-9060-2ca6715a5332#rs2].\n- Et lukket anlæg uden direkte udledning [308e4845-86a9-4fad-8c42-85e2e762f704#rs2].\n- En afgitring, der beskytter en fiskebestand [142bcab4-c999-40d0-8350-151b798d1fef#rs2].\n\nProjektets begrænsede karakter har også talt imod opsættende virkning. Det gælder et overvåget pilotprojekt af begrænset omfang og varighed, hvor næste fase kræver evaluering [0b1d17dd-87aa-4733-a4be-2c861f001ff7#rs2], og et kortvarigt forsøg med lille slammængde [3a2a706d-dff1-4553-b107-dcb4a7cdbab2#rs2]. Det gælder ligeledes et tillæg, der alene ændrer anlæggets placering uden at ændre driftsvilkår [5b83dece-0c56-4073-9c76-d513a1dea722#rs2], og et tillæg til udvidelse af et eksisterende anlæg uden fare for uoprettelig skade [08f56943-2323-4318-8f24-365e075b7f10#rs2]. Endelig har nævnet lagt vægt på oplag af biler tømt for miljøfarlige væsker [d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs2].\n\nFor risikovirksomheder har nævnet lagt vægt på, at de øvrige risikomyndigheder var hørt, og at brandvæsenet havde afvist risiko for dominoeffekt [2901a46b-9eb5-4359-8d80-2c959199013d#rs1]. I flere sager hviler afslaget på en kortfattet samlet vurdering uden nærmere angivelse af fakta [b2517bbe-0663-4f36-9dda-ddf6ac967240#rs2] [119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs1] [46ed48f0-e243-4a70-9d45-9bea061e6df4#rs1]. Praksis er derfor stærkt konkret, og der er ingen afgørelse i input, hvor sådanne anlæg har fået opsættende virkning.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "0b1d17dd-87aa-4733-a4be-2c861f001ff7#rs2",
-    "81a648ca-1a07-4bde-8b10-b1530c9d88f3#rs2",
-    "71372f03-d6bd-44c5-8835-12ef8943d323#rs2",
-    "2901a46b-9eb5-4359-8d80-2c959199013d#rs1",
-    "08f56943-2323-4318-8f24-365e075b7f10#rs2"
-   ],
-   "stoettende": [
-    "d7f17066-cddc-4db2-8c1e-da33b0a98f55#rs2",
-    "119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs1",
-    "46ed48f0-e243-4a70-9d45-9bea061e6df4#rs1",
-    "3a2a706d-dff1-4553-b107-dcb4a7cdbab2#rs2",
-    "142bcab4-c999-40d0-8350-151b798d1fef#rs2",
-    "b2517bbe-0663-4f36-9dda-ddf6ac967240#rs2",
-    "fa2f4ba4-e1aa-4ec8-8e45-ccc82cb04f1b#rs2",
-    "b39a87b1-ed8b-4ceb-9060-2ca6715a5332#rs2",
-    "e265e4ac-7eb5-4d95-b5fb-2bf696e41109#rs2",
-    "5b83dece-0c56-4073-9c76-d513a1dea722#rs2",
-    "636d8063-bee5-4b0e-9946-68b55bbdf605#rs2",
-    "308e4845-86a9-4fad-8c42-85e2e762f704#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-b9ecbaaf21e50a9d520d-4",
-   "periode_fra": "2007-12-13",
-   "periode_til": "2023-12-08",
-   "senest_bekraeftet": "2023-12-08",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Natura 2000, bilag IV-arter og recipienter — vægt på myndighedens vurderinger",
-   "gaeldende_praksis": "Påberåber klager skade på Natura 2000-områder, bilag IV-arter, fredede arter eller recipienter, lægger nævnet på det foreløbige grundlag i vidt omfang myndighedens dokumenterede vurderinger til grund. Det gælder vurderinger af manglende væsentlig påvirkning af udpegningsgrundlaget og af, at målopfyldelse ikke hindres [eb944858-e5f4-4478-8033-3d504190c1ee#rs2] [d2c0d7f5-9b57-4ea0-8478-8239af4fff18#rs2] [becb8b2a-d05d-4f35-928b-c8a1366aa424#rs2] [b18a1a7a-9675-4433-9200-36ba1a015343#rs2]. Det gælder især, når vurderingen understøttes af afstand til områderne, BAT-krav, tætte membraner eller vilkår om rensning [2acf7e55-ec53-4f2c-8881-e7b1446f5abe#rs2] [eb944858-e5f4-4478-8033-3d504190c1ee#rs2]. Skal påvirkningen af en bilag IV-art eller fredet plante afklares ved senere dispensationsbehandling, før arbejdet påbegyndes, anses der at være truffet tilstrækkelige foranstaltninger [03c3f52c-9e47-4677-836c-0136ebb300a2#rs2]. Nævnet har ikke fundet grundlag for at tilsidesætte en konkret myndighedsvurdering af støjpåvirkning af et Natura 2000-område [92cfbbc2-b833-4060-a04c-00eef5274c75#rs3], og en afgitring har været tilstrækkelig til at beskytte en fiskebestand [142bcab4-c999-40d0-8350-151b798d1fef#rs2]. I én afgørelse fra 2023 har nævnet formuleret kravet således, at klager skal gøre det overvejende sandsynligt, at der foreligger en væsentlig overtrædelse af miljøvurderingsloven eller miljøbeskyttelsesloven, og at der vil ske uoprettelig skade [bd11efff-d439-4670-bcbd-45ec91eb85fd#rs2]. Denne formulering står enkeltstående i input. Praksis viser ingen sager, hvor en sådan påberåbt naturpåvirkning har ført til opsættende virkning.",
+   "titel": "Påvirkning af natur, Natura 2000-områder og bilag IV-arter",
+   "gaeldende_praksis": "Påståede skader på naturen begrunder ikke opsættende virkning, når myndigheden har foretaget en vurdering af påvirkningen af Natura 2000-områder og bilag IV-arter og konkluderet, at der ikke sker væsentlig påvirkning [9faaeff1-f5ed-4cde-a889-c7e4d0b0a3f1#rs2][0f518e7e-17dc-4720-9697-92b409b2b11f#rs2][eb944858-e5f4-4478-8033-3d504190c1ee#rs2][d2c0d7f5-9b57-4ea0-8478-8239af4fff18#rs2][becb8b2a-d05d-4f35-928b-c8a1366aa424#rs2][b18a1a7a-9675-4433-9200-36ba1a015343#rs2][bd11efff-d439-4670-bcbd-45ec91eb85fd#rs2]. Det samme gælder, når påvirkningen skal afklares ved senere dispensationsbehandling, inden arbejdet påbegyndes [03c3f52c-9e47-4677-836c-0136ebb300a2#rs2]. Nævnet sætter ikke på det foreløbige grundlag myndighedens konkrete vurdering til side [92cfbbc2-b833-4060-a04c-00eef5274c75#rs3]. I 2023 formulerede nævnet det sådan, at klager skal gøre det overvejende sandsynligt, at der foreligger en væsentlig overtrædelse og vil ske uoprettelig skade [bd11efff-d439-4670-bcbd-45ec91eb85fd#rs2]. Også afværgeforanstaltninger, fx afgitring af et dambrugsindløb til beskyttelse af en fiskebestand, tillægges vægt [142bcab4-c999-40d0-8350-151b798d1fef#rs2]. Desuden indgår afstand til Natura 2000-området, reduceret næringsstofudledning, BAT og tidsbegrænsning [eb944858-e5f4-4478-8033-3d504190c1ee#rs2][d2c0d7f5-9b57-4ea0-8478-8239af4fff18#rs2]. Et begrænset, intensivt overvåget pilotprojekt, hvor næste fase kræver evaluering, og hvor myndighederne kan skærpe krav eller tilbagekalde, gav heller ikke grundlag for opsættende virkning [0b1d17dd-87aa-4733-a4be-2c861f001ff7#rs2]. Udfaldet afhænger af kvaliteten af myndighedens vurderinger og af de afbødende vilkår.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -331,76 +327,82 @@
    "ledende": [
     "03c3f52c-9e47-4677-836c-0136ebb300a2#rs2",
     "d2c0d7f5-9b57-4ea0-8478-8239af4fff18#rs2",
-    "eb944858-e5f4-4478-8033-3d504190c1ee#rs2",
-    "bd11efff-d439-4670-bcbd-45ec91eb85fd#rs2"
+    "bd11efff-d439-4670-bcbd-45ec91eb85fd#rs2",
+    "0b1d17dd-87aa-4733-a4be-2c861f001ff7#rs2"
    ],
    "stoettende": [
     "142bcab4-c999-40d0-8350-151b798d1fef#rs2",
     "2acf7e55-ec53-4f2c-8881-e7b1446f5abe#rs2",
     "92cfbbc2-b833-4060-a04c-00eef5274c75#rs3",
+    "9faaeff1-f5ed-4cde-a889-c7e4d0b0a3f1#rs2",
+    "0f518e7e-17dc-4720-9697-92b409b2b11f#rs2",
+    "eb944858-e5f4-4478-8033-3d504190c1ee#rs2",
     "becb8b2a-d05d-4f35-928b-c8a1366aa424#rs2",
     "b18a1a7a-9675-4433-9200-36ba1a015343#rs2"
    ],
    "afvigende": [],
-   "id": "pl-b9ecbaaf21e50a9d520d-5",
-   "periode_fra": "2017-09-11",
+   "id": "pl-b9ecbaaf21e50a9d520d-4",
+   "periode_fra": "2012-09-04",
    "periode_til": "2023-09-27",
    "senest_bekraeftet": "2023-09-27",
    "lovskift_efter": []
   },
   {
-   "titel": "Tilfælde hvor klagen er tillagt opsættende virkning",
-   "gaeldende_praksis": "Nævnet har tillagt opsættende virkning i få, konkret begrundede sager. I 2023 skete det for tilladelser til dybe jordvarmeboringer (180-190 m). Boringerne ville gennembryde beskyttende lerlag med regional udbredelse og ikke-ubetydelig tykkelse samt grundvandsmagasiner, og da gennemboring af lerlag er irreversibel, kunne udnyttelsen medføre uoprettelig skade [14de02d3-6f86-4f02-97d3-2253100b43e0#rs2] [d2b41036-74a5-49ca-9938-3fff84865442#rs2]. I den ene sag lå ejendommene i et område med særlige drikkevandsinteresser, og kommunen støttede opsættende virkning [d2b41036-74a5-49ca-9938-3fff84865442#rs2]. I 2010 blev opsættende virkning tillagt ud fra særlige, konkrete omstændigheder. Udnyttelsen ville gennemføre en ekspropriation over for klageren, nævnet havde varslet ophævelse på grund af godkendelsespligt, og resultatet af en fornyet sagsbehandling burde ikke foregribes [f51b2331-6abe-4f85-bdac-04528000140b#rs1]. I 2007 blev en klage over en lokaliseringsgodkendelse af et husdyrbrug tillagt opsættende virkning, fordi der var rejst berettiget tvivl om afgørelsens rigtighed på et væsentligt punkt (landzonetilladelse) [c3167e35-3528-417f-b7fb-da3960a8492e#rs1]. Fællestrækket for de nyere sager er en reel risiko for irreversible fysiske indgreb. Sagerne fra 2007-2010 bygger på mere særegne omstændigheder.",
-   "udvikling": "Begrundelsen fra 2007, hvor berettiget tvivl om lovligheden var nok [c3167e35-3528-417f-b7fb-da3960a8492e#rs1], er ikke gentaget senere. Fra 2017 har nævnet tværtimod udtalt, at sagsbehandlingsfejl eller hjemmelsmangler ikke i sig selv medfører meget væsentlige miljøproblemer [87477d50-a134-4f74-9b78-7bd72929aeb2#rs1]. Nyere tilfælde af opsættende virkning (2023) er begrundet i risiko for uoprettelig miljøskade [d2b41036-74a5-49ca-9938-3fff84865442#rs2].",
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Irreversibilitetskriteriet er bekræftet i 2023, mens tvivlskriteriet fra 2007 ikke er fulgt op og må anses for usikkert i lyset af udtalelsen fra 2017 om sagsbehandlingsfejl.",
-   "ledende": [
-    "d2b41036-74a5-49ca-9938-3fff84865442#rs2",
-    "14de02d3-6f86-4f02-97d3-2253100b43e0#rs2",
-    "f51b2331-6abe-4f85-bdac-04528000140b#rs1"
-   ],
-   "stoettende": [
-    "c3167e35-3528-417f-b7fb-da3960a8492e#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-b9ecbaaf21e50a9d520d-6",
-   "periode_fra": "2007-05-09",
-   "periode_til": "2023-06-19",
-   "senest_bekraeftet": "2023-06-19",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Forhold uden sammenhæng med miljøskade ved udnyttelsen begrunder ikke opsættende virkning",
-   "gaeldende_praksis": "Opsættende virkning forudsætter en sammenhæng mellem væsentlige miljøproblemer og udnyttelsen af den påklagede tilladelse [17e2320c-9167-444c-84d9-7c6a3f3959c6#rs1]. En mulig skadevirkning, der i stedet kan udløses af en anden afgørelse (fx en forventet vandløbsregulering), skal varetages i den pågældende afgørelse og kan ikke begrunde opsættende virkning [17e2320c-9167-444c-84d9-7c6a3f3959c6#rs2]. Det samme gælder, hvor påvirkningen af arter skal afklares ved senere dispensationsbehandling [03c3f52c-9e47-4677-836c-0136ebb300a2#rs2]. Sagsbehandlingsfejl eller hjemmelsmangler medfører ikke i sig selv meget væsentlige miljøproblemer [87477d50-a134-4f74-9b78-7bd72929aeb2#rs1], og en eventuel manglende partshøring kan ikke i sig selv begrunde opsættende virkning [47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs3]. Heller ikke hensyn til sætningsskader på nabobygninger og adgangsvej til naboejendomme er konkrete forhold, der kan begrunde opsættende virkning [ae4b35b1-6808-4a15-99c8-e5756f8dcd63#rs2]. Oplysninger om, at anlægsleverandøren har tabt en erstatningssag efter en brand, er uden betydning [df0d4b8e-0559-48e4-831b-66d268895b31#rs2]. Opsættende virkning vurderes selvstændigt for den påklagede miljøgodkendelse, uafhængigt af en relateret husdyrgodkendelse, og uden stillingtagen til om anden lovgivning hindrer igangsættelse [47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs4]. En ældre afgørelse fra 2007 tillagde dog opsættende virkning på grund af berettiget tvivl om afgørelsens lovlighed [c3167e35-3528-417f-b7fb-da3960a8492e#rs1]. Den er ikke fulgt i nyere praksis.",
-   "udvikling": "Fra 2007, hvor tvivl om afgørelsens rigtighed kunne begrunde opsættende virkning [c3167e35-3528-417f-b7fb-da3960a8492e#rs1], har nævnet fra 2017 fastholdt, at formelle fejl og lignende ikke i sig selv er tilstrækkelige [87477d50-a134-4f74-9b78-7bd72929aeb2#rs1] [47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs3].",
+   "titel": "Sammenhæng mellem skadevirkning og den påklagede afgørelse – afgrænsning af vurderingen",
+   "gaeldende_praksis": "Der skal være en sammenhæng mellem de væsentlige miljøproblemer og udnyttelsen af den påklagede tilladelse [17e2320c-9167-444c-84d9-7c6a3f3959c6#rs1]. En mulig skade, der ikke kan udløses af den påklagede tilladelse, kan ikke begrunde opsættende virkning. Det gælder fx en skade, der følger af en forventet vandløbsreguleringsafgørelse; hensynet varetages i den anden afgørelse [17e2320c-9167-444c-84d9-7c6a3f3959c6#rs2]. Opsættende virkning kan kun angå det, den påklagede afgørelse regulerer, og ikke vilkår i tidligere afgørelser, som ikke ændres [2881d006-463f-4f5e-9a4e-51350343994d#rs2]. Forhold, der ikke er reguleret i godkendelsen, fx vandindvinding, indgår ikke [0f518e7e-17dc-4720-9697-92b409b2b11f#rs2]. Påstande om manglende overholdelse af vilkår hører under tilsynsmyndighedens håndhævelse. Når nye støjvilkår beskytter bedre end de hidtidige, behandler nævnet ikke anmodningen [2881d006-463f-4f5e-9a4e-51350343994d#rs1]. Ved afslag på ansøgning foreligger intet, der kan udnyttes, og spørgsmålet om opsættende virkning er derfor irrelevant [2a82aeb6-7fe8-4e01-b585-66571d876489#rs2]. Når tilladelsen allerede er udnyttet, træffer nævnet ikke delafgørelse om opsættende virkning [d44f5204-196f-4fd3-8432-77607b5b787b#rs2]. Ikke-miljømæssige hensyn som risiko for sætningsskader og adgangsvej til naboejendomme kan ikke begrunde opsættende virkning [ae4b35b1-6808-4a15-99c8-e5756f8dcd63#rs2]. En miljøgodkendelse efter miljøbeskyttelsesloven vurderes selvstændigt i forhold til en relateret husdyrgodkendelse [47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs4]. Praksis består af enkeltafgørelser om forskellige delspørgsmål, som dog peger i samme retning.",
+   "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
+    "17e2320c-9167-444c-84d9-7c6a3f3959c6#rs1",
     "17e2320c-9167-444c-84d9-7c6a3f3959c6#rs2",
+    "2881d006-463f-4f5e-9a4e-51350343994d#rs2",
+    "ae4b35b1-6808-4a15-99c8-e5756f8dcd63#rs2"
+   ],
+   "stoettende": [
+    "d44f5204-196f-4fd3-8432-77607b5b787b#rs2",
+    "2881d006-463f-4f5e-9a4e-51350343994d#rs1",
+    "2a82aeb6-7fe8-4e01-b585-66571d876489#rs2",
+    "0f518e7e-17dc-4720-9697-92b409b2b11f#rs2",
+    "47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-b9ecbaaf21e50a9d520d-5",
+   "periode_fra": "2010-08-18",
+   "periode_til": "2026-02-18",
+   "senest_bekraeftet": "2026-02-18",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Retlige mangler og tvivl om afgørelsens lovlighed som grundlag for opsættende virkning",
+   "gaeldende_praksis": "Efter nyere praksis medfører sagsbehandlingsfejl eller hjemmelsmangler ikke i sig selv meget væsentlige miljøproblemer, der kan begrunde opsættende virkning [87477d50-a134-4f74-9b78-7bd72929aeb2#rs1]. Anbringender om retlige mangler ved godkendelsen fører således ikke i sig selv til opsættende virkning [a1219045-c173-4938-9545-11f566f924f4#rs2]. Det gælder også en eventuel manglende partshøring [47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs3]. Nævnet har krævet, at klager gør det overvejende sandsynligt, at der foreligger en væsentlig overtrædelse af lovgivningen, og at der vil ske uoprettelig skade [bd11efff-d439-4670-bcbd-45ec91eb85fd#rs2]. Nye oplysninger uden miljømæssig betydning, fx at anlægsleverandøren har tabt en erstatningssag efter en brand, tillægges ikke betydning [df0d4b8e-0559-48e4-831b-66d268895b31#rs2]. I ældre praksis tillagde nævnet derimod opsættende virkning, fordi der var berettiget tvivl om rigtigheden af den påklagede afgørelse på et væsentligt punkt, nemlig om en stald krævede landzonetilladelse [c3167e35-3528-417f-b7fb-da3960a8492e#rs1]. Nævnet gjorde det samme, hvor nævnet selv havde varslet ophævelse på grund af godkendelsespligt, og hvor udnyttelse ville gennemføre en ekspropriation over for klager [f51b2331-6abe-4f85-bdac-04528000140b#rs1].",
+   "udvikling": "I 2007 og 2010 tillagde nævnet opsættende virkning med henvisning til berettiget tvivl om afgørelsens lovlighed og et varslet ophævelsesudkast [c3167e35-3528-417f-b7fb-da3960a8492e#rs1][f51b2331-6abe-4f85-bdac-04528000140b#rs1]. Fra 2017 fastslår nævnet, at retlige mangler ikke i sig selv er tilstrækkelige, og at der skal være risiko for væsentlig, uoprettelig miljøskade [87477d50-a134-4f74-9b78-7bd72929aeb2#rs1][a1219045-c173-4938-9545-11f566f924f4#rs2][bd11efff-d439-4670-bcbd-45ec91eb85fd#rs2][47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs3]. Ændringen ses ikke at følge af et lovskift.",
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Den nyere, strammere linje er bekræftet senest i 2026, mens de afvigende afgørelser er fra 2007 og 2010.",
+   "ledende": [
     "87477d50-a134-4f74-9b78-7bd72929aeb2#rs1",
-    "ae4b35b1-6808-4a15-99c8-e5756f8dcd63#rs2",
+    "bd11efff-d439-4670-bcbd-45ec91eb85fd#rs2",
     "47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs3"
    ],
    "stoettende": [
-    "17e2320c-9167-444c-84d9-7c6a3f3959c6#rs1",
-    "03c3f52c-9e47-4677-836c-0136ebb300a2#rs2",
     "df0d4b8e-0559-48e4-831b-66d268895b31#rs2",
-    "47ab7d2a-cd92-46e4-83c1-fe290a1bdd8e#rs4"
+    "a1219045-c173-4938-9545-11f566f924f4#rs2"
    ],
    "afvigende": [
-    "c3167e35-3528-417f-b7fb-da3960a8492e#rs1"
+    "c3167e35-3528-417f-b7fb-da3960a8492e#rs1",
+    "f51b2331-6abe-4f85-bdac-04528000140b#rs1"
    ],
-   "id": "pl-b9ecbaaf21e50a9d520d-7",
+   "id": "pl-b9ecbaaf21e50a9d520d-6",
    "periode_fra": "2007-05-09",
    "periode_til": "2026-02-18",
    "senest_bekraeftet": "2026-02-18",
    "lovskift_efter": []
   },
   {
-   "titel": "§ 96, stk. 2 — udnyttelse på egen regning og risiko; nævnets adgang til at ændre eller ophæve",
-   "gaeldende_praksis": "En påklaget godkendelse eller tilladelse, hvor klagen ikke har opsættende virkning, kan udnyttes under klagesagen. Udnyttelsen sker på ansøgers egen regning og risiko [35321860-2506-463c-9e81-bb2653f2f64a#rs3] [bdfba89d-d2ed-4dfa-ba26-c9f5e6e397a3#rs3]. Udnyttelsen begrænser ikke klagemyndighedens adgang til at ændre eller ophæve godkendelsen, og risikoen for ændringer til skade for indehaveren påhviler alene denne [586a2128-5910-452f-bb78-ac02034d005f#rs3]. Ophævelse kan derfor ske til skade for adressaten [bb9bc6de-cce9-456b-af4d-63ba293766b2#rs5]. En beslutning om opsættende virkning foregriber ikke realitetsbehandlingen [9aecacb5-697d-4a72-a9c1-2c1050c6f567#rs2] [119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs2]. Denne konstatering gentages som standard i nyere afgørelser om afslag på opsættende virkning [3cf366a3-e034-4b63-96ca-bb2f283f1aa7#rs2] [0ecb9ddf-3ebd-453b-9e8c-cde8b844c558#rs3] [3ba13b43-7b3f-464b-aab6-99d74836468d#rs3] [8566ff49-48ca-4968-a507-072bab690b26#rs3]. Er tilladelsen allerede udnyttet, træffer nævnet ikke delafgørelse om opsættende virkning, men kan fortsat afslå, ændre eller ophæve tilladelsen [d44f5204-196f-4fd3-8432-77607b5b787b#rs2]. Netop fordi hovedreglen ikke begrænser nævnets prøvelse, fraviger nævnet i almindelighed ikke hovedreglen i stk. 1 [f51b2331-6abe-4f85-bdac-04528000140b#rs2].",
+   "titel": "Retsvirkningen af manglende opsættende virkning – egen regning og risiko og nævnets prøvelsesadgang (§ 96, stk. 2)",
+   "gaeldende_praksis": "En godkendelse eller tilladelse kan udnyttes, mens klagesagen verserer, når klagen ikke har opsættende virkning [35321860-2506-463c-9e81-bb2653f2f64a#rs3][b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs7]. Udnyttelsen sker dog på ansøgerens egen regning og risiko [bdfba89d-d2ed-4dfa-ba26-c9f5e6e397a3#rs3][3cf366a3-e034-4b63-96ca-bb2f283f1aa7#rs2][0ecb9ddf-3ebd-453b-9e8c-cde8b844c558#rs3][e7466b46-7bc9-4023-b635-aa6a8296e38b#rs3]. Udnyttelse eller afslag på opsættende virkning begrænser ikke klagemyndighedens adgang til at ændre eller ophæve afgørelsen, også til skade for adressaten [586a2128-5910-452f-bb78-ac02034d005f#rs3][d44f5204-196f-4fd3-8432-77607b5b787b#rs2][bb9bc6de-cce9-456b-af4d-63ba293766b2#rs5][a1219045-c173-4938-9545-11f566f924f4#rs3][eb944858-e5f4-4478-8033-3d504190c1ee#rs3][bd11efff-d439-4670-bcbd-45ec91eb85fd#rs4][3ba13b43-7b3f-464b-aab6-99d74836468d#rs3][8566ff49-48ca-4968-a507-072bab690b26#rs3]. En beslutning om opsættende virkning foregriber ikke realitetsbehandlingen [119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs2][9aecacb5-697d-4a72-a9c1-2c1050c6f567#rs2][46ed48f0-e243-4a70-9d45-9bea061e6df4#rs1][c707a386-9ed9-402f-ab1f-7577b9874e74#rs2]. Når nævnet ophæver en allerede udnyttet tilladelse, kan nævnet udsætte virkningen af ophævelsen, indtil der er skabt et nyt lovligt retsgrundlag. Det forudsætter, at der søges rettidigt inden en fastsat frist [b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs7][8a911d4d-1ca0-464a-a17f-053ee1972706#rs4].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -409,7 +411,8 @@
     "586a2128-5910-452f-bb78-ac02034d005f#rs3",
     "d44f5204-196f-4fd3-8432-77607b5b787b#rs2",
     "bb9bc6de-cce9-456b-af4d-63ba293766b2#rs5",
-    "3ba13b43-7b3f-464b-aab6-99d74836468d#rs3"
+    "8a911d4d-1ca0-464a-a17f-053ee1972706#rs4",
+    "8566ff49-48ca-4968-a507-072bab690b26#rs3"
    ],
    "stoettende": [
     "bdfba89d-d2ed-4dfa-ba26-c9f5e6e397a3#rs3",
@@ -417,50 +420,54 @@
     "119836b7-1dc6-4eb5-91f4-fcf29ca9e669#rs2",
     "9aecacb5-697d-4a72-a9c1-2c1050c6f567#rs2",
     "46ed48f0-e243-4a70-9d45-9bea061e6df4#rs1",
-    "f51b2331-6abe-4f85-bdac-04528000140b#rs2",
+    "b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs7",
     "c707a386-9ed9-402f-ab1f-7577b9874e74#rs2",
     "3cf366a3-e034-4b63-96ca-bb2f283f1aa7#rs2",
     "0ecb9ddf-3ebd-453b-9e8c-cde8b844c558#rs3",
     "e7466b46-7bc9-4023-b635-aa6a8296e38b#rs3",
+    "a1219045-c173-4938-9545-11f566f924f4#rs3",
     "eb944858-e5f4-4478-8033-3d504190c1ee#rs3",
-    "5333ffe6-bff7-4c6a-8f10-5a3a8682f30a#rs1",
     "bd11efff-d439-4670-bcbd-45ec91eb85fd#rs4",
-    "08f56943-2323-4318-8f24-365e075b7f10#rs2",
-    "8566ff49-48ca-4968-a507-072bab690b26#rs3"
+    "3ba13b43-7b3f-464b-aab6-99d74836468d#rs3"
    ],
    "afvigende": [],
-   "id": "pl-b9ecbaaf21e50a9d520d-8",
+   "id": "pl-b9ecbaaf21e50a9d520d-7",
    "periode_fra": "2001-04-06",
    "periode_til": "2026-03-27",
    "senest_bekraeftet": "2026-03-27",
    "lovskift_efter": []
   },
   {
-   "titel": "Udsat virkning af ophævelse af en allerede udnyttet tilladelse",
-   "gaeldende_praksis": "Når nævnet ophæver en tilladelse, der er udnyttet under klagesagen, og ophævelsen fjerner retsgrundlaget for et etableret anlæg, kan nævnet udskyde virkningen af ophævelsen. Retsgrundlaget kan opretholdes, indtil der er truffet afgørelse på et nyt lovligt grundlag, betinget af at der indgives ansøgning inden en fastsat frist [b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs7] [8a911d4d-1ca0-464a-a17f-053ee1972706#rs4]. I 2017 indgik den lange sagsbehandlingstid i vurderingen [8a911d4d-1ca0-464a-a17f-053ee1972706#rs4]. Praksis er sparsom og bygger på to afgørelser.",
+   "titel": "§ 96's anvendelsesområde ved skærpede vilkår for bestående forhold – forholdet til påbud",
+   "gaeldende_praksis": "§ 96 angår efter sin forhistorie opsættende virkning af tredjemandsklager over retten til at udnytte en tilladelse, ikke adressatens pligt til at overholde vilkår. Fordi indgreb i lovligt bestående forhold sker ved påbud, anvendes § 95 analogt på vilkår i § 39-godkendelser. Hvert selvstændigt gennemførligt vilkår med dets accessoriske bibestemmelser anses dermed som et påbud [724e74ed-c1de-4202-941d-bf0db3d82cf7#rs3]. En myndighed, der vil skærpe vilkårene for en eksisterende udledning uden enighed med virksomheden, skal som udgangspunkt anvende påbudsreglerne i stedet for at meddele en ny tilladelse efter § 28 [10e1cd0d-f5b0-4d90-b527-c904dbb1ac5b#rs3]. En standardtilkendegivelse i en godkendelse om, at vilkår gælder uanset klage, er objektivt en orientering om gældende regler og ikke en afgørelse. I den konkrete sag blev den dog behandlet som en afgørelse, fordi myndigheden selv havde behandlet den sådan [724e74ed-c1de-4202-941d-bf0db3d82cf7#rs2]. Praksis er sparsom og knytter sig til konkrete sagstyper.",
    "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Seneste bekræftelse er fra 2017, men intet i input tyder på, at praksis er fraveget.",
+   "styrke": "enkeltstaaende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2005, og praksis er ikke bekræftet siden.",
    "ledende": [
-    "b2e9318d-1b1d-4075-a5c2-8e23af51c583#rs7",
-    "8a911d4d-1ca0-464a-a17f-053ee1972706#rs4"
+    "724e74ed-c1de-4202-941d-bf0db3d82cf7#rs3"
    ],
-   "stoettende": [],
+   "stoettende": [
+    "10e1cd0d-f5b0-4d90-b527-c904dbb1ac5b#rs3",
+    "724e74ed-c1de-4202-941d-bf0db3d82cf7#rs2"
+   ],
    "afvigende": [],
-   "id": "pl-b9ecbaaf21e50a9d520d-9",
-   "periode_fra": "2012-10-19",
-   "periode_til": "2017-04-21",
-   "senest_bekraeftet": "2017-04-21",
-   "lovskift_efter": []
+   "id": "pl-b9ecbaaf21e50a9d520d-8",
+   "periode_fra": "2001-11-09",
+   "periode_til": "2005-04-04",
+   "senest_bekraeftet": "2005-04-04",
+   "lovskift_efter": [
+    "2007-01-01: Kommunalreformen (lov nr. 569 af 24. juni 2005): opgaver flyttes fra amterne.",
+    "2013-01-07: IE-direktivet gennemføres (lov nr. 446 af 23. maj 2012): ny godkendelses- og revurderingsordning for IE-virksomheder."
+   ]
   },
   {
-   "titel": "Miljøklagenævnets kompetence over Miljøstyrelsens afslag på opsættende virkning ('større eller principielle' sager)",
-   "gaeldende_praksis": "Under den ældre klagestruktur, hvor Miljøstyrelsen var klagemyndighed, kunne styrelsens afgørelser kun indbringes for Miljøklagenævnet, hvis de var større eller principielle. Nævnet afgjorde selv sin kompetence [88b24614-18c1-4832-883c-ee63a65cca25#rs1]. Da klage som hovedregel ikke har opsættende virkning, krævede det ganske særlige grunde at behandle styrelsens afslag på opsættende virkning som en større eller principiel sag [bdfba89d-d2ed-4dfa-ba26-c9f5e6e397a3#rs1]. Det kunne være tilfældet ved åbenbar risiko for uoprettelige eller vanskeligt genoprettelige miljøskader [95ea251c-c5d1-42ac-af4a-6931e01e43be#rs1]. Klagerne blev afvist i alle tre sager. Nævnet lagde vægt på anmeldepligt for uheld, alternativ afledning og udnyttelse på ansøgers risiko [95ea251c-c5d1-42ac-af4a-6931e01e43be#rs1]. I den anden sag lagde nævnet vægt på, at etableringen under alle omstændigheder afventede Naturklagenævnets plansag [88b24614-18c1-4832-883c-ee63a65cca25#rs1].",
+   "titel": "Adgang til at indbringe Miljøstyrelsens afslag på opsættende virkning som større eller principiel sag",
+   "gaeldende_praksis": "Miljøstyrelsens afgørelser som klagemyndighed kunne kun indbringes for Miljøklagenævnet, hvis de var større eller principielle, og nævnet afgjorde selv sin kompetence [88b24614-18c1-4832-883c-ee63a65cca25#rs1]. Fordi klage efter hovedreglen ikke har opsættende virkning, kræver det ganske særlige grunde at behandle et afslag på opsættende virkning som en større eller principiel sag [bdfba89d-d2ed-4dfa-ba26-c9f5e6e397a3#rs1]. Det kan være tilfældet ved åbenbar risiko for uoprettelige eller vanskeligt genoprettelige miljøskader [95ea251c-c5d1-42ac-af4a-6931e01e43be#rs1][bdfba89d-d2ed-4dfa-ba26-c9f5e6e397a3#rs1]. Nævnet lagde vægt på anmeldepligt ved uheld, alternativ afledning og udnyttelse på ansøgers regning og risiko [95ea251c-c5d1-42ac-af4a-6931e01e43be#rs1]. Nævnet lagde også vægt på, at klager over plangrundlaget var tillagt opsættende virkning, så anlægget ikke kunne etableres før den endelige afgørelse [88b24614-18c1-4832-883c-ee63a65cca25#rs1]. I alle sager blev klagen afvist.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis stammer fra 1999-2001 under en klagestruktur med Miljøstyrelsen som klagemyndighed, og de nyere afgørelser viser, at nævnet nu selv træffer afgørelse om opsættende virkning.",
+   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 1999-2001 om en klagestruktur med Miljøstyrelsen som klagemyndighed og er ikke bekræftet senere.",
    "ledende": [
     "95ea251c-c5d1-42ac-af4a-6931e01e43be#rs1",
     "88b24614-18c1-4832-883c-ee63a65cca25#rs1"
@@ -469,32 +476,14 @@
     "bdfba89d-d2ed-4dfa-ba26-c9f5e6e397a3#rs1"
    ],
    "afvigende": [],
-   "id": "pl-b9ecbaaf21e50a9d520d-10",
+   "id": "pl-b9ecbaaf21e50a9d520d-9",
    "periode_fra": "1999-08-31",
    "periode_til": "2001-12-17",
    "senest_bekraeftet": "2001-12-17",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "§ 96's rækkevidde over for påbud og skærpede vilkår til bestående forhold",
-   "gaeldende_praksis": "§ 96 angår efter sin forhistorie opsættende virkning af tredjemandsklager over retten til at udnytte en tilladelse. Den angår ikke adressatens pligt til at overholde vilkår. Da indgreb i lovligt bestående forhold sker ved påbud, anvendes § 95 analogt på vilkår i § 39-godkendelser af bestående virksomheder. Hvert selvstændigt gennemførligt vilkår med accessoriske bibestemmelser anses som påbud [724e74ed-c1de-4202-941d-bf0db3d82cf7#rs3]. Tilsvarende skal en myndighed, der uden enighed med virksomheden vil skærpe vilkårene for en eksisterende spildevandsudledning, som udgangspunkt anvende påbudsreglerne i § 30, stk. 1, frem for en ny tilladelse efter § 28 [10e1cd0d-f5b0-4d90-b527-c904dbb1ac5b#rs3]. En standardtilkendegivelse i en godkendelse om, at vilkår gælder uanset klage, er objektivt en orientering og ikke en afgørelse. Den blev dog konkret behandlet som en afgørelse, fordi myndigheden selv havde behandlet den sådan [724e74ed-c1de-4202-941d-bf0db3d82cf7#rs2].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på to afgørelser fra 2001 og 2005 og er ikke bekræftet i nyere afgørelser i input.",
-   "ledende": [
-    "724e74ed-c1de-4202-941d-bf0db3d82cf7#rs3",
-    "10e1cd0d-f5b0-4d90-b527-c904dbb1ac5b#rs3"
-   ],
-   "stoettende": [
-    "724e74ed-c1de-4202-941d-bf0db3d82cf7#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-b9ecbaaf21e50a9d520d-11",
-   "periode_fra": "2001-11-09",
-   "periode_til": "2005-04-04",
-   "senest_bekraeftet": "2005-04-04",
-   "lovskift_efter": []
+   "lovskift_efter": [
+    "2007-01-01: Kommunalreformen (lov nr. 569 af 24. juni 2005): opgaver flyttes fra amterne.",
+    "2013-01-07: IE-direktivet gennemføres (lov nr. 446 af 23. maj 2012): ny godkendelses- og revurderingsordning for IE-virksomheder."
+   ]
   }
  ]
 }

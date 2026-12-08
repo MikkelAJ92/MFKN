@@ -6,7 +6,7 @@
   "key": "støj",
   "klynge": 4
  },
- "antal_udsagn": 134,
+ "antal_udsagn": 138,
  "input_ids": [
   "a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs3",
   "56278717-7353-4afa-a2a9-34f3fdcf951f#rs3",
@@ -100,6 +100,7 @@
   "ff20902a-7cc9-418b-9df7-cd211f579d59#rs4",
   "ae868ef8-5d07-4017-bbc1-469cc0fce317#rs3",
   "ae868ef8-5d07-4017-bbc1-469cc0fce317#rs4",
+  "93349daa-54c7-4f23-ad65-15c6f54f5464#rs2",
   "aa4c6d65-1f03-47bb-99c8-9688c47ca6b2#rs2",
   "6fb95653-3b08-419f-989b-eaac03ac8510#rs1",
   "6fb95653-3b08-419f-989b-eaac03ac8510#rs2",
@@ -107,8 +108,11 @@
   "239b6b52-98d8-4764-9fb1-214382c8062e#rs2",
   "239b6b52-98d8-4764-9fb1-214382c8062e#rs3",
   "f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs2",
+  "e3f8fdeb-7443-43d3-9f42-670a0b6936c6#rs2",
+  "c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs3",
   "6ea1d33b-34ae-4e5a-b686-445f45578816#rs2",
   "6ea1d33b-34ae-4e5a-b686-445f45578816#rs3",
+  "8221a08e-297e-4537-ac41-af2d7639133c#rs3",
   "6a76f6a5-75c6-44de-a08e-149e0fafdf24#rs4",
   "57c6afe7-41ab-45ce-8972-0ecfcd90df4b#rs2",
   "e095d380-6d40-488b-b087-39b26f0ca405#rs7",
@@ -143,25 +147,25 @@
   "fe13231d-410a-4d58-8005-0e4aec762477#rs2",
   "b57c14a9-e465-4fee-ae60-05c06b7036ef#rs9"
  ],
- "input_hash": "c5dfec498a74b0c1",
+ "input_hash": "c3a4562df337d7d2",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_016EDRac9R7x28FsdzjTr4jH",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 52498,
-  "output_tokens": 14101,
+  "input_tokens": 54089,
+  "output_tokens": 14299,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T18:13:50",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Skydebaner, motorsportsbaner og flyvepladser — støj fastlægges ved beregning frem for måling\",\"gaeldende_praksis\":\"Nævnet lægger fast til grund, at støjbelastningen omkring skydebaner som altovervejende hovedregel bestemmes ved beregninger og ikke ved målinger [U76][U82][U84][U100][U110][U121][U125]. Begrundelsen er, at målinger er følsomme over for vejrforhold og kræver mange gentagne målinger. Målinger anses ikke i sig selv for mere troværdige end beregninger [U82][U84][U100][U125], og allerede i 2001 blev beregninger anset for lige så pålidelige som målinger [U11]. Beregningerne tager højde for vind, fordi de forudsætter vejrforhold med høj støjbelastning, herunder medvind [U3]. Målinger kan kun være nødvendige i særlige tilfælde, hvor beregningsmetoden ikke kan tage højde for forholdene, fx ved væsentlig tvivl om bevoksningens virkning, betydende refleksion, overlydsknald eller komplicerede topografiske forhold [U82][U125]. Det er derfor afgørende, om klageren kan påvise sådanne særlige forhold. Klagerens egne målinger med højere niveauer er ikke i sig selv nok [U84][U100]. Et påbud om en »Miljømåling – ekstern støj« i stedet for en beregning blev ophævet [U121]. Det er dog i overensstemmelse med vejledningen at supplere med målinger i egenkontrolvilkår, fx ved tvivl om de faktiske støjforhold [U127]. Samme princip gælder for motorsportsbaner [U22][U87]. Her kræves nye beregninger heller ikke på grund af terrænet, medmindre terrænet er usædvanligt [U21]. Princippet gælder også for flyvepladser, hvor målinger primært bruges til overvågning og ved klager [U134].\",\"udvikling\":\"Formuleringen er præciseret over tid uden egentlig ændring: i 2001 blev beregninger anset for lige så pålidelige som målinger [U11]. Fra 2011 og 2018 taler nævnet om en »altovervejende hovedregel« [U37][U76], og fra 2019 opregner nævnet eksempler på særlige tilfælde, hvor målinger kan være nødvendige [U82][U84][U125].\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U82\",\"U100\",\"U125\",\"U76\"],\"stoettende\":[\"U3\",\"U11\",\"U21\",\"U22\",\"U37\",\"U84\",\"U87\",\"U110\",\"U121\",\"U127\",\"U134\"],\"afvigende\":[]},{\"titel\":\"Krav til støjberegninger for skydebaner — metode, akkreditering og inddata\",\"gaeldende_praksis\":\"En støjberegning for en skydebane anses for retvisende, når tre betingelser er opfyldt: den er udført efter Miljøstyrelsens vejledning nr. 2/1995 og sædvanlig praksis, den opfylder afrapporteringskravene i kvalitetsbekendtgørelsens bilag 4, og den tager højde for den meteorologiske ramme med medvind fra standplads til beregningspunkt [U88][U99][U101][U110][U126]. Der kræves ikke akkreditering, når vejledningens metode og godkendte data er anvendt, men beregningerne skal dokumenteres og rapporteres efter kvalitetsbekendtgørelsen [U60][U83][U85]. Allerede i 2011 accepterede nævnet ikke-akkrediterede beregninger med en velbeskrevet metode og verificerbare inddata [U37]. Det er sædvanligt, at virksomheden selv lader beregningerne udføre og myndigheden vurderer kvaliteten [U54]. Nordtest-metoden NT ACOU 099 og programmet NoMeS er anerkendt [U54][U89][U110], og en elevation på 30° ved flugtskydning følger praksis og Miljøstyrelsens anbefalinger [U90][U99]. De nyeste kildedata skal anvendes [U126][U133]. Overholdelse afgøres i præcist definerede referencepunkter, hvor maskestørrelsen ikke indgår [U133]. Beregningspunkter inden for støjkonsekvensområdet og en mindre fejl i en akkrediteret beregning er ikke til hinder for at lægge beregningen til grund [U55]. Konservative forudsætninger, fx fri linje fra alle standpladser, kan sandsynliggøre overholdelse [U60]. Kravene skærpes, hvor store dæmpningsbidrag er afgørende: dæmpningsfaktorer overført fra et andet anlæg uden kontrol og manglende belysning af projektilstøj var utilstrækkeligt ved et meget stort anlæg [U28]. En lavere udgangsværdi for en våbenklasse begrunder ikke i sig selv godkendelse på samme baner som en våbenklasse med højere udgangsværdi [U105]. En beregning, der ikke omfatter alle standpladser, er mangelfuld. Manglen kan dog være konkret uvæsentlig, hvis en korrigeret beregning ikke ændrer, hvilke ejendomme der belastes over grænserne [U131]. Ved baner med lette våben angives støjen i dB(A) [U4], og proportionalitetsprincippet i vejledning nr. 1/1995 bliver kun aktuelt ved overskridelse [U5].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U99\",\"U126\",\"U133\",\"U60\",\"U131\"],\"stoettende\":[\"U4\",\"U5\",\"U28\",\"U37\",\"U54\",\"U55\",\"U83\",\"U85\",\"U88\",\"U89\",\"U90\",\"U101\",\"U105\",\"U110\"],\"afvigende\":[]},{\"titel\":\"Orienterende støjmålinger kontra »Miljømåling – ekstern støj« som grundlag for afgørelser\",\"gaeldende_praksis\":\"Støjmålinger, der danner grundlag for afgørelser efter miljøbeskyttelsesloven, skal som udgangspunkt udføres som »Miljømåling – ekstern støj« [U113][U124]. Kravet gælder også myndighedens egne målinger, når afgørelsen er særdeles indgribende for virksomhedens drift, som ved et forbud mod natlige læsseaktiviteter [U49]. En orienterende måling, hvis usikkerhed som tommelfingerregel er 5-10 dB(A), kan kun undtagelsesvist anvendes. Det gælder, når det er åbenlyst, at generne skal mindskes, eller når det med stor sikkerhed kan konstateres, at der ikke er væsentlige gener [U113][U124][U129]. Et påbud blev således stadfæstet, hvor kommunen med høj grad af sikkerhed havde vurderet en signifikant overskridelse [U129]. Påbud blev derimod ophævet, hvor måleresultaterne inklusive ubestemthed hverken viste over- eller overholdelse [U113]. En orienterende måling kan bruges til at vurdere, om det er rimeligt at kræve en Miljømåling. Skal den danne grundlag for afgørelsen, skal ubestemtheden både angives og begrundes [U120]. Ligger måleresultatet plus ubestemtheden under grænsen, kan Miljømålingen udelades [U120]. En orienterende måling indsendt af en klager kan ikke umiddelbart dokumentere en overskridelse [U33]. Selv tæt på grænseværdien kan nævnet efter en proportionalitetsvurdering acceptere, at der ikke foretages en akkrediteret måling, når miljøproblemet er begrænset [U32].\",\"udvikling\":\"I 2011 udtalte nævnet bredt, at orienterende målinger fra tilsynsmyndigheden med betydelig sikkerhed kan bruges til en umiddelbar vurdering af overskridelse [U34]. I 2013 krævede nævnet akkrediteret eller certificeret måling ved indgribende afgørelser [U49]. Fra 2022 er praksis formuleret som et klart udgangspunkt om Miljømåling med snævre undtagelser [U113][U120][U124][U129].\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U113\",\"U124\",\"U129\",\"U49\"],\"stoettende\":[\"U32\",\"U33\",\"U120\"],\"afvigende\":[\"U34\"]},{\"titel\":\"Ubestemthed i støjdokumentation — godkendelse kontra kontrol og indgreb\",\"gaeldende_praksis\":\"Det er et almindeligt princip, at ubestemtheden ikke indregnes ved fastlæggelse af støjbelastningen i en godkendelsessituation. Afgørende er, at det beregnede eller målte niveau ligger under grænseværdien [U76][U117][U133]. Ubestemtheden fratrækkes derimod måleresultatet i en kontrol- eller indgrebssituation over for en godkendt eller påbudsreguleret virksomhed [U38][U117]. Ved en udvidelse skal den nye aktivitet sammen med de eksisterende kunne overholde grænserne uden hensyn til usikkerheden [U73]. Ved godkendelse vurderes, om målingerne med rimelig sandsynlighed dokumenterer overholdelse [U38]. En angivet ubestemthed på +/- 3 dB(A) i dokumentationen er acceptabel [U71][U72]. Der gælder særlige regler for lavfrekvent støj, infralyd og vibrationer: her forudsætter overholdelse både ved godkendelse og kontrol, at de målte værdier er mindre end eller lig med grænseværdien [U51]. Ved en peakstøjgrænse tæt på WHO's niveau for høreskader bør vilkåret angive, at grænsen kun er overholdt, når måleniveauet tillagt måleusikkerheden ikke overstiger den [U81]. Det er fulgt op i et vilkår, hvor måleusikkerheden fradrages grænsen [U102]. Afgørelsen i 2023 blev truffet af et flertal [U117].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U117\",\"U38\",\"U73\",\"U133\"],\"stoettende\":[\"U51\",\"U71\",\"U72\",\"U76\",\"U81\",\"U102\"],\"afvigende\":[]},{\"titel\":\"Lempelse af de vejledende støjgrænser for bestående virksomheder\",\"gaeldende_praksis\":\"Efter supplementsvejledningen kan der efter en konkret teknisk-økonomisk vurdering gives tillæg til de vejledende støjgrænser. Ved stor samfundsmæssig betydning og meget høje dæmpningsomkostninger kan tillægget være over 10 dB [U7]. Klageinstansen skal forholde sig til, om betingelserne for lempelse er opfyldt [U2]. Det er tvivlsomt, om støjreduktion kan overlades til en senere successiv handlingsplan i en rammegodkendelse [U2]. Uden detaljeret kortlægning af mange støjkilder bør en lempelse tidsbegrænses og kombineres med krav om en fornyet redegørelse [U9]. Ved tillæg over 10 dB(A) eller væsentlige lempelser skal vilkårene tages op til fornyet behandling senest efter ca. 4 år [U107]. Særlige forhold som en forlystelsesparks historie, beliggenhed og sæsonåbning kan begrunde en noget lempeligere vurdering, men ikke støj mere end 10 dB(A) over de vejledende grænser [U14]. Lempelser inden for vejledningens rammer tiltrædes som udgangspunkt [U48]. Støj fra andre kilder kan hverken begrunde en fravigelse af grænserne eller accept af manglende overholdelse [U114]. Hensynet til en særskilt reguleret tilknyttet aktivitet krævede ikke lavere grænser end de vejledende [U8]. Udfaldet afhænger af omkostninger, virksomhedens betydning, kortlægningens kvalitet og overskridelsens størrelse.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U7\",\"U9\",\"U107\",\"U114\"],\"stoettende\":[\"U2\",\"U8\",\"U14\",\"U48\"],\"afvigende\":[]},{\"titel\":\"Støj fra forlystelsesparker — publikumsstøj, scenestøj og vejledningens anvendelse\",\"gaeldende_praksis\":\"Vejledning nr. 5/1984 om ekstern støj fra virksomheder finder efter sit indhold også anvendelse på forlystelsesparker [U19]. Publikumsstøj og anden ikke-mekanisk støj bør medtages ved fastsættelse af støjvilkår [U10][U20][U15]. Det er bl.a. begrundet med, at publikumsstøjens bidrag ikke enkelt kan udskilles, og at nye forlystelser giver mere publikumsstøj [U15]. Et samlet støjvilkår og et særskilt vilkår for en enkelt kilde, fx en scene, skal overholdes samtidigt [U16]. Virksomhedens ønske om et højt, stemningsskabende niveau skal afvejes over for naboerne. Nævnet har derfor fastsat konkret reduktion af scenestøj og færre arrangementer uden støjbegrænsning [U17]. Praksis bygger på få afgørelser fra 2001-2002.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse om forlystelsesparker er fra 2002.\",\"ledende\":[\"U20\",\"U10\",\"U17\"],\"stoettende\":[\"U15\",\"U16\",\"U19\"],\"afvigende\":[]},{\"titel\":\"Hvilke støjkilder skal indgå — samlet støj, driftsforudsætninger og ingen detailregulering af enkeltkilder\",\"gaeldende_praksis\":\"Støjvejledningens grænseværdier omfatter virksomhedens samlede støj. Alle væsentlige støjkilder skal derfor indgå i dokumentationen, herunder intern transport, afkast, ventilation og udendørs aktiviteter [U58][U78][U80]. Har klagerne peget på konkrete støjende aktiviteter, eller tillader vilkårene drift, der ikke er dokumenteret, skal myndigheden forholde sig hertil [U78][U80]. Støj fra et nødstrømsanlæg, der kun sjældent og ikke planlagt er i drift, behøver ikke medregnes [U64]. Når der er fastsat støjgrænser, er der ikke praksis for detailregulering af de enkelte kilder, fordi virksomheden selv har ansvaret for at overholde grænserne [U46]. Det gælder især, når aktiviteten er medregnet i beregningen. Driftsforudsætninger og foranstaltninger, som indgår i støjdokumentationen, binder virksomheden uden særskilte vilkår [U62][U106]. Det er tilsynsmyndighedens opgave at påse, at driften svarer til forudsætningerne [U93]. Er der flere mulige støjdæmpende tiltag, skal valget foretages af førsteinstansen, og nævnet hjemviser derfor [U79].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U58\",\"U80\",\"U46\",\"U64\"],\"stoettende\":[\"U62\",\"U78\",\"U79\",\"U93\",\"U106\"],\"afvigende\":[]},{\"titel\":\"Støjrapporter for virksomheder — beregninger, kildestyrkemetoden og kvalitetskrav\",\"gaeldende_praksis\":\"Støjberegninger udført efter Miljøstyrelsens vejledninger anses som et tilstrækkeligt grundlag, også når laboratoriet er rekvireret af virksomheden selv [U13]. Beregninger fra en certificeret person eller et akkrediteret laboratorium kan normalt lægges til grund, selv om de er behæftet med usikkerhed [U36]. En miljømåling kan udføres som beregning [U42]. Kildestyrkemålinger med efterfølgende beregning er i overensstemmelse med Miljøstyrelsens anbefalinger og ofte mere retvisende end immissionsmålinger, fordi beregningen sker under meteorologiske standardbetingelser [U63][U92][U118]. Støj fra projekter med skiftende aktiviteter bestemmes bedst ved beregning [U67]. Rapporter, der følger støjvejledningen og kvalitetsbekendtgørelsens bilag 4, anvender relevante referencepunkter og angiver usikkerheden, anses for retvisende. Nævnet tilsidesætter ikke måleteknikerens faglige vurderinger uden grundlag [U66][U68][U74][U77]. Nævnet accepterer bl.a. erfarings- og standarddata med worst case [U66], kildestyrker fra standardrapporter [U69][U70], kildestyrkemålinger i dagtimerne korrigeret for baggrundsstøj [U97] og reviderede beregninger, hvor afskærmning kan verificeres [U57]. Nævnet kan selv efterprøve kalibrering [U98]. Afvigende beregningsmetoder skal være mindst lige så veldokumenterede som den nordiske metode [U18]. Beregninger efter den fællesnordiske metode var tilstrækkelige i en miljøkonsekvensrapport, når der også stilles krav om kontrol [U104]. Beregninger skal bygge på realistiske driftsforudsætninger og kildestyrker svarende til standarddata. Ellers hjemvises sagen [U132].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U92\",\"U118\",\"U74\",\"U68\",\"U13\",\"U132\"],\"stoettende\":[\"U18\",\"U36\",\"U42\",\"U57\",\"U63\",\"U66\",\"U67\",\"U69\",\"U70\",\"U77\",\"U97\",\"U98\",\"U104\"],\"afvigende\":[]},{\"titel\":\"Dokumentation for, at fastsatte støjgrænser kan overholdes\",\"gaeldende_praksis\":\"Der bør ikke fastsættes støjgrænser uden dokumentation for, at de kan overholdes. Fremkommer dokumentationen efterfølgende, kan afgørelsen dog opretholdes [U52]. Dokumentationen skal sandsynliggøre overholdelse fra afgørelsestidspunktet ved alle relevante positioner, der svarer til vilkårets ordlyd. Grænser kan derfor ikke bygge på en tredjeparts endnu ikke etablerede støjvold [U116]. Kræver vilkåret overholdelse ved vinduer og altaner på etagebygninger, er målinger alene i 1,5 m højde utilstrækkelige [U115]. Ved en udvidelse kan der ikke gives tilladelse, når beregningen viser overskridelse uden hensyn til usikkerheden [U73]. Beregningerne skal kunne sammenlignes med vilkårene og bruge samme vægtning [U81]. Et vilkår om støjvolde kan ikke begrundes, så længe støjbelastningen og aktivitetsniveauet ikke er belyst [U41]. Afgørelserne om etagehøjde og tredjepartstiltag stammer fra samme sag i 2023.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U116\",\"U73\",\"U115\"],\"stoettende\":[\"U41\",\"U52\",\"U81\"],\"afvigende\":[]},{\"titel\":\"Genetillæg for tydeligt hørbare toner og impulser\",\"gaeldende_praksis\":\"Der gives et tillæg på 5 dB for tydeligt hørbare toner eller impulser [U53][U91][U128]. Impulser bedømmes normalt subjektivt, fordi der ikke findes en almindeligt anerkendt objektiv metode eller retningslinjer for hyppighed [U128]. Ved vedvarende tvivl om impulser fra stansemaskiner fandt nævnet det dog rigtigst at kræve en objektiv målemetode [U29]. Ligger støjen tæt på grænsen, og angiver målerapporten ikke, hvordan rene toner er vurderet, er grundlaget utilstrækkeligt. Rene toner bestemmes bedst objektivt [U26]. Nævnet tilsidesætter ikke en vurdering baseret på subjektiv vurdering og toneanalyser [U91]. Toner, der kun er konstateret ved en ældre måling, indgår ikke [U35]. Impulstillæg kræver konstaterede hændelser og ikke kun klagernes oplysninger [U43]. Det er tilstrækkeligt, at tillægget er givet i en række målepunkter [U53]. Støjkildens karakter, fx stålplader der falder på stålprofiler, kan begrunde tillægget [U130]. Udfaldet afhænger af, hvor tæt støjen ligger på grænsen, og om der er dokumenteret tvivl.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U91\",\"U128\",\"U29\",\"U26\"],\"stoettende\":[\"U35\",\"U43\",\"U53\",\"U130\"],\"afvigende\":[]},{\"titel\":\"Egenkontrol- og målevilkår for støj\",\"gaeldende_praksis\":\"Kontrol med støjvilkår er et naturligt led i tilsynet. Når godkendelsen giver tilsynsmyndigheden adgang til at kræve målinger eller beregninger, tilføjer nævnet ikke særskilte målevilkår [U30][U61]. Det gælder også ved en etape, der kun omfatter forureningsbegrænsende tiltag og ingen nye støjkilder [U61]. Et krav om, at dokumentationen udarbejdes af et firma, der er godkendt af Miljøstyrelsen eller akkrediteret af DANAK, sikrer uvildighed [U24]. Eksisterende vilkår om kontinuerte målere med dataopbevaring og indsendelse er ikke skærpet [U23]. Permanente uovervågede målere ved alle ejendomme er afvist [U67]. Ved skydebaner er egenkontrol ved beregning eller måling [U75] og krav om både beregninger og målinger [U127] i overensstemmelse med vejledningen. Der skal fastsættes frister for vilkår om støjdæmpning, og sådanne vilkår har karakter af påbud [U56].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U30\",\"U61\",\"U127\"],\"stoettende\":[\"U23\",\"U24\",\"U56\",\"U67\",\"U75\"],\"afvigende\":[]},{\"titel\":\"Genoptagelse af støjsager — nye oplysninger af væsentlig betydning\",\"gaeldende_praksis\":\"Genoptagelse forudsætter nye faktiske oplysninger af væsentlig betydning for sagens resultat [U94][U111]. Dokumentation for forhold, som nævnet allerede har inddraget, fx periodevise støjudsving, er ikke nyt [U94]. Det samme gælder fjernelse af beplantning uden mærkbar støjdæmpende effekt [U95] og oplysninger om behov for natkørsel [U111]. En dom om væsentligt andre forhold er ikke et nyt retligt forhold, der kan begrunde genoptagelse [U112]. Manglende omtale af et indsendt bevis er ikke en væsentlig sagsbehandlingsfejl, når det ikke ville have ændret resultatet [U33]. Flytning af et kontrolmålepunkt uden ændring af støjvilkårene begrunder heller ikke genoptagelse [U12]. Har de faktiske forhold ændret sig væsentligt, kan tilsynsmyndigheden i stedet træffe en ny afgørelse, som kan påklages [U96].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U94\",\"U111\",\"U96\"],\"stoettende\":[\"U12\",\"U33\",\"U95\",\"U112\"],\"afvigende\":[]},{\"titel\":\"Lavfrekvent støj, infralyd og vibrationer\",\"gaeldende_praksis\":\"Infralyd kan vurderes ved omregning af allerede målte værdier til G-vægtet niveau uden særskilt måling [U25]. Klages der over lavfrekvent støj, bør tilsynsmyndigheden måle vibrationer og efterprøve godkendelsens vibrationsvilkår, da vibrationer erfaringsvis kan være årsag [U27]. Overholdelse af grænseværdierne for lavfrekvent støj, infralyd og vibrationer forudsætter, at målte værdier er mindre end eller lig med grænseværdien, også i kontrolsituationen. Jævnligt forekommende situationer som nødstop anses som normal drift [U51]. Vilkår om vibrationer er ikke krævet, hvor en ændring ikke sandsynligt giver vibrationsgivende aktiviteter [U40]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse i linjen er fra 2014.\",\"ledende\":[\"U51\",\"U27\"],\"stoettende\":[\"U25\",\"U40\"],\"afvigende\":[]},{\"titel\":\"Støj fra vindmøller — bekendtgørelsens krav og beregningsgrundlag\",\"gaeldende_praksis\":\"Når en VVM-tilladelse alene stiller vilkår om dokumentation for overholdelse af vindmøllebekendtgørelsen, følger støjkravene af bekendtgørelsen. Tilsynet sker derfor efter denne [U59]. Er plangrundlag og tilladelse vedtaget efter ikrafttrædelsen af en ny vindmøllebekendtgørelse, skal vilkårene henvise til den nye bekendtgørelse, også selv om grænseværdierne er identiske. Målepåbud skal følge bekendtgørelsens ordning [U65]. Ved beregning af kumulativ støj kan myndigheden bruge kildestyrkedata fra et støjkatalog over ældre møller af samme type. Det gælder, når en eksisterende måling mangler oktavbåndsfordelinger [U108][U109]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U65\",\"U108\"],\"stoettende\":[\"U59\",\"U109\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:32",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Skydebaner, motorsportsbaner og flyvepladser — støjbelastningen fastlægges ved beregning frem for måling\",\"gaeldende_praksis\":\"Nævnet har gennem hele perioden fastholdt, at støj fra skydebaner normalt bestemmes ved beregning. Beregningerne anses almindeligvis for lige så pålidelige som egentlige målinger [U11]. Støjen skal som altovervejende hovedregel fastlægges ved beregninger, fordi målinger er følsomme over for bl.a. vejrforhold og kræver mange gentagne målinger under egnede forhold [U37][U76][U84][U103]. Målinger er ikke i sig selv mere troværdige end beregninger [U82][U84][U129]. Målinger kan kun være nødvendige i særlige tilfælde, hvor der optræder forhold, som beregningsmetoden ikke kan tage højde for. Som eksempler nævnes væsentlig tvivl om bevoksningens virkning, betydende refleksion, overlydsknald eller komplicerede topografiske forhold [U82][U129]. Henvisninger fra naboer til egne fysiske målinger med højere niveauer har ikke ført til krav om målinger, når sådanne særlige forhold ikke forelå [U84][U103][U114]. Kommunen kan ikke uden videre påbyde en »Miljømåling – ekstern støj« frem for en beregning [U125]. Omvendt er det i overensstemmelse med vejledningen at stille egenkontrolkrav om både beregninger og målinger, fx ved tvivl om de faktiske støjforhold [U131]. Samme princip gælder for motorsportsbaner, hvor terrænets indflydelse indgår i den fællesnordiske model. Nye beregninger kræves kun ved usædvanlige terrænforhold [U21]. Pålidelige målinger er komplicerede og bekostelige [U22], og målinger er forbundet med stor usikkerhed [U87]. For flyvepladser baseres den tekniske vurdering ligeledes på beregninger, mens målinger anvendes til overvågning og ved klager [U138]. Afgørende for udfaldet er, om beregningerne er udført efter vejledningerne og kvalitetskravene, og om der foreligger konkrete særlige forhold, som beregningsmetoden ikke kan håndtere.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U82\",\"U103\",\"U129\",\"U87\",\"U137\"],\"stoettende\":[\"U11\",\"U21\",\"U22\",\"U37\",\"U76\",\"U84\",\"U114\",\"U125\",\"U131\",\"U138\"],\"afvigende\":[]},{\"titel\":\"Krav til støjberegninger for skydebaner — metode, akkreditering, meteorologi og kildedata\",\"gaeldende_praksis\":\"En støjberegning for en skydebane anses for retvisende, når fire forhold er opfyldt. Den skal være udført efter Miljøstyrelsens vejledning nr. 2/1995 og sædvanlig praksis, opfylde afrapporteringskravene til en »Miljømåling – ekstern støj« i kvalitetsbekendtgørelsens bilag 4, tage højde for terræn og meteorologisk ramme og bygge på godkendte og nyeste kildedata [U88][U100][U104][U114][U130]. Der er ikke krav om, at beregningen udføres af et akkrediteret firma, når vejledningens metode og godkendte data er anvendt. Beregningerne skal dog dokumenteres og rapporteres efter kvalitetsbekendtgørelsen [U60][U83][U85][U37]. Det er det sædvanlige princip, at virksomheden selv lader beregningerne udføre, og at myndigheden vurderer kvaliteten [U54]. Vindforholdene indgår, idet der altid regnes med medvind fra standplads til beregningspunkt, dvs. den mest støjbelastende situation [U3][U83][U101]. Nordtest-metoden NT ACOU 099 og programmet NoMeS anses for egnede og mere retvisende [U54][U89]. Ved flugtskydning er en elevation på 30° i overensstemmelse med praksis, også efter Miljøstyrelsens nyere undersøgelser af haglvåben [U90][U100]. Konservative forudsætninger, fx fri linje fra alle standpladser, kan sandsynliggøre overholdelse [U60]. Mindre fejl kan være uden betydning, når beregningen i øvrigt er korrekt udført [U55][U135]. En beregning, der ikke omfatter alle standpladser, er mangelfuld, men manglen kan være konkret uvæsentlig, hvis en korrigeret beregning ikke ændrer væsentligt på belastningen [U135]. Omvendt kræves et højere dokumentationsniveau, når store dæmpningsbidrag er afgørende. Dæmpningsfaktorer overført fra en anden skydebane uden kontrol, og manglende belysning af projektilstøj, førte til underkendelse [U28]. En lavere udgangsværdi for en våbenklasse kan ikke i sig selv begrunde godkendelse på samme baner som en våbenklasse med højere udgangsværdi; hver skydesituation skal vurderes [U109]. Standardvilkårene for skydebaner regulerer ikke støjen, som derfor vurderes konkret efter skydebanevejledningen [U86]. Ved banetyper med alene salonammunition angives støjen i dB(A) [U4]. Proportionalitetsprincippet i vejledning 1/1995 er kun aktuelt ved overskridelse af den vejledende grænse [U5]. Ved refleksion kan nævnet overlade til kommunen at fastsætte yderligere vilkår, hvis tilsyn viser betydende refleksion [U130].\",\"udvikling\":\"Beregningsgrundlaget er udbygget over tid uden ændring af princippet. Fra 2014 accepterede nævnet Nordtest-metoden som mere retvisende end vejledning 2/1995 [U54]. Fra 2020 fulgte NoMeS og den faste brug af 30° elevation [U89][U90][U100]. Fra 2025 lagde nævnet vægt på de nyeste kildedata fra 2018 [U130][U137]. Henvisningerne til skiftende versioner af kvalitetsbekendtgørelsen er ikke praksisændringer.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U88\",\"U104\",\"U83\",\"U100\",\"U130\",\"U28\"],\"stoettende\":[\"U3\",\"U4\",\"U5\",\"U37\",\"U54\",\"U55\",\"U60\",\"U85\",\"U86\",\"U89\",\"U90\",\"U101\",\"U109\",\"U114\",\"U135\"],\"afvigende\":[]},{\"titel\":\"Ubestemthed ved støjdokumentation — godkendelsessituation over for kontrol- og indgrebssituation\",\"gaeldende_praksis\":\"Det er et almindeligt princip, at ubestemtheden ikke indregnes, når en virksomheds støjbelastning fastlægges ved godkendelse og vilkårsfastsættelse. Det afgørende er, at det beregnede eller målte niveau ligger under eller på grænseværdien [U76][U121][U137]. I en kontrol- eller indgrebssituation over for en godkendt eller påbudsreguleret virksomhed fratrækkes usikkerheden derimod måleresultatet [U38][U121]. Ved godkendelse har nævnet lagt vægt på, om målingerne med rimelig sandsynlighed dokumenterer, at belastningen er lavere end eller lig med grænseværdien [U38]. Ved udvidelse af en eksisterende virksomhed kan der ikke gives godkendelse, hvis beregningerne uden hensyn til usikkerhed viser overskridelse [U73]. Hvis overholdelse kun kan sandsynliggøres ved at inddrage ubestemtheden, skal vilkårene fastsættes, så overholdelse er sandsynliggjort uden den [U121]. Det er acceptabelt, at dokumentationen angiver en ubestemthed, og +/- 3 dB(A) er anset for inden for acceptable rammer [U71][U72]. For lavfrekvent støj, infralyd og vibrationer gælder en særregel: overholdelse kræver både ved godkendelse og kontrol, at de målte værdier er mindre end eller lig med grænseværdien, uden fradrag af måleusikkerhed [U51]. Ved en peakstøjgrænse tæt på WHO's niveau for høreskader bør vilkåret angive, at grænsen kun er overholdt, når målt niveau tillagt måleusikkerheden ikke overstiger den [U81]. Det er fulgt i en sag, hvor måleusikkerheden blev fratrukket grænsen ved udelukkelse af bilklasser [U106].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U38\",\"U121\",\"U137\",\"U73\",\"U51\"],\"stoettende\":[\"U71\",\"U72\",\"U76\",\"U81\",\"U106\"],\"afvigende\":[]},{\"titel\":\"Orienterende støjmålinger over for »Miljømåling – ekstern støj« som grundlag for afgørelser\",\"gaeldende_praksis\":\"Målinger og beregninger, der ligger til grund for afgørelser om støj efter miljøbeskyttelsesloven, skal som udgangspunkt opfylde kravene til »Miljømåling – ekstern støj«, dvs. udføres af akkrediteret laboratorium eller certificerede personer. Det gælder også myndighedens egne målinger og så meget desto mere ved særdeles indgribende afgørelser [U49][U117][U128]. En orienterende måling, hvis usikkerhed som tommelfingerregel er 5-10 dB(A), kan kun undtagelsesvist lægges til grund. Det gælder fx, når det er åbenlyst, at generne skal mindskes, eller når det med stor sikkerhed kan konstateres, at der ikke er væsentlige gener [U117][U128]. Undtagelsen er anvendt, hvor kommunen med høj sikkerhed vurderede en signifikant overskridelse [U133]. Den er ikke anvendt, hvor resultaterne inklusive ubestemthed hverken viste over- eller overholdelse [U117]. En orienterende måling kan bruges til at afgøre, om det er rimeligt begrundet at kræve en Miljømåling. Skal den danne grundlag for afgørelsen, skal ubestemtheden både angives og begrundes [U124]. Ved vindmøller kan tilsynsmyndigheden foretage orienterende målinger for at vurdere behovet for påbud om målinger. Ved lavfrekvent støj er orienterende målinger dog vanskelige, og orientering nr. 9/1997 skal inddrages [U105]. Ligger støjniveauet tæt på grænseværdierne, foretages sædvanligvis en akkrediteret måling. Der kan dog lægges vægt på forholdet mellem målingens omkostninger og miljøproblemets omfang [U32]. En klagers orienterende måling kan ikke umiddelbart dokumentere overskridelse [U33]. Det udsagn bygger dog på et ikke-verificeret citat.\",\"udvikling\":\"I 2011 udtalte nævnet, at orienterende målinger fra tilsynsmyndigheden efter dets erfaring med betydelig sikkerhed kan bruges til en umiddelbar vurdering af overskridelse [U34]. Fra 2013 har nævnet strammet kravene, når afgørelsen bygger på målingen. Det skete først ved særdeles indgribende afgørelser [U49] og siden som generelt udgangspunkt med snævre undtagelser [U117][U124][U128][U133]. Forskellen kan til dels forklares ved, at 2011-udsagnet angik en umiddelbar vurdering frem for det bærende afgørelsesgrundlag.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U117\",\"U128\",\"U49\",\"U133\",\"U124\"],\"stoettende\":[\"U32\",\"U33\",\"U105\"],\"afvigende\":[\"U34\"]},{\"titel\":\"Lempelse af vejledende støjgrænser for bestående virksomheder — forudsætninger, tidsbegrænsning og revision\",\"gaeldende_praksis\":\"Nævnet kan tiltræde støjgrænser svarende til de vejledende grænser og lempelser inden for støjvejledningens rammer [U48]. Større lempelser kræver efter supplementsvejledningen en konkret teknisk-økonomisk vurdering. Tillæg over 10 dB er accepteret for en bestående virksomhed af stor samfundsmæssig betydning med meget store dæmpningsomkostninger [U7]. Klageinstansen skal forholde sig til, om betingelserne for lempelse er opfyldt. Det er tvivlsomt, om støjreduktion kan overlades til en senere successiv handlingsplan i en rammegodkendelse [U2]. Overskrides grænserne fra mange kilder, kræves en detaljeret kortlægning med kildestyrkebestemmelse, før endelige lempede grænser fastsættes. Indtil da bør lempelsen tidsbegrænses og suppleres med krav om redegørelse [U9]. Ved tillæg over 10 dB(A) eller andre væsentlige lempelser skal vilkårene tages op til fornyet behandling senest efter ca. 4 år [U111]. En virksomheds særlige historie og karakter kan begrunde en noget lempeligere vurdering. Det giver dog ikke grundlag for vilkår mere end 10 dB(A) over de vejledende grænser [U14]. Støj fra andre kilder kan som udgangspunkt hverken begrunde en fravigelse af grænserne eller accept af manglende overholdelse [U118]. Udfaldet afhænger af omkostninger, samfundsmæssig betydning, dokumentationens detaljeringsgrad og omfanget af overskridelsen.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U7\",\"U9\",\"U111\",\"U118\"],\"stoettende\":[\"U2\",\"U14\",\"U48\"],\"afvigende\":[]},{\"titel\":\"Forlystelsesparker — publikumsstøj og forstærket lyd\",\"gaeldende_praksis\":\"Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder finder også anvendelse på forlystelsesparker [U19]. Det er ikke i strid med praksis at indregne publikumsstøj [U10]. Publikumsstøj og anden ikke-mekanisk støj bør medtages ved fastsættelse af støjvilkår [U20]. Det er begrundet med, at publikumsstøjens bidrag ikke enkelt kan udskilles, og at nye forlystelser giver mere publikumsstøj [U15]; det udsagn bygger dog på et ikke-verificeret citat. Et samlet støjvilkår og et særskilt vilkår for en enkelt kildes lydniveau skal overholdes samtidigt [U16]. Virksomhedens ønske om et højt, stemningsskabende lydniveau skal afvejes over for naboerne. Nævnet har derfor krævet reduktion af scenens bidrag og færre arrangementer uden støjbegrænsning [U17]. Parkens historie og sæsonkarakter kan give en noget lempeligere vurdering, men ikke over 10 dB(A) over de vejledende grænser [U14]. Afvigende beregningsmetoder skal være mindst lige så veldokumenterede som den nordiske beregningsmetode [U18].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2001-2002 og er ikke bekræftet senere.\",\"ledende\":[\"U20\",\"U17\",\"U16\"],\"stoettende\":[\"U10\",\"U14\",\"U15\",\"U18\",\"U19\"],\"afvigende\":[]},{\"titel\":\"Genetillæg for tydeligt hørbare toner og impulser\",\"gaeldende_praksis\":\"Efter støjvejledningen gives et tillæg på 5 dB for tydeligt hørbare toner eller impulser [U53][U91][U132]. Impulser vurderes subjektivt, idet der ikke foreligger en almindeligt anerkendt objektiv målemetode eller retningslinjer for hyppighed [U132]. Støj fra fx faldende stålplader på stålprofiler eller stansemaskiner har karakter af impulsstøj [U29][U134]. Nævnet tilsidesætter ikke en kommunes vurdering af, at der ikke skal gives tonetillæg, når støjrapporten bygger på subjektiv vurdering og toneanalyser [U91]. Tillæg indgår ikke, når toner kun er konstateret ved en ældre måling [U35]. Det samme gælder, når tilsynsmyndigheden ikke selv har konstateret impulsgivende hændelser [U43]. Det er tilstrækkeligt, at tillægget er givet i en række relevante målepunkter [U53]. Ligger målt støj tæt på grænseværdien, og angiver rapporten ikke grundlaget for at afvise rene toner, er oplysningsgrundlaget utilstrækkeligt. Rene toner bestemmes bedst objektivt efter vejledning 6/1984 [U26]. I én sag krævede nævnet en objektiv metode for impulser på grund af vedvarende tvivl [U29]. Det står i et vist modsætningsforhold til senere udtalelse om, at der ikke findes en anerkendt objektiv metode for impulser [U132].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U91\",\"U132\",\"U26\",\"U134\"],\"stoettende\":[\"U35\",\"U43\",\"U53\"],\"afvigende\":[\"U29\"]},{\"titel\":\"Støjdokumentation efter kvalitetsbekendtgørelsen og vejledningerne lægges til grund — beregning ud fra kildestyrker\",\"gaeldende_praksis\":\"Beregninger gennemført efter Miljøstyrelsens vejledninger anses generelt for tilstrækkeligt grundlag, også når laboratoriet er rekvireret af virksomheden [U13]. Beregninger udført af akkrediteret laboratorium eller certificeret person kan normalt lægges til grund, trods usikkerhed [U36]. En miljømåling kan udføres som beregning [U42]. Kildestyrkemålinger med efterfølgende beregning er i overensstemmelse med Miljøstyrelsens anbefalinger. Metoden beregner under meteorologiske standardbetingelser (gråvejr og medvind i alle retninger) og er derfor ofte mere retvisende end immissionsmålinger [U63][U92][U122]. Rapporter udført efter støjvejledningen og kvalitetsbekendtgørelsens bilag 4 med relevante referencepunkter, meteorologi og usikkerhed anses for retvisende. Nævnet tilsidesætter ikke måleteknikerens faglige vurderinger uden grundlag [U74][U77][U93][U66]. Det gælder også ved korte måleperioder på fluktuerende kilder [U68], ved målinger i dagtimer med korrektion for baggrundsstøj [U98] og ved kalibreret udstyr [U99]. Generelle kildestyrkedata kan bruges, fx Kløvermarksrapporten for boldbaner [U69][U70]. Mindre fejl hindrer ikke anvendelse [U55]. Reviderede beregninger kan lægges til grund, når forskellen er forklaret [U57]. Afvigende metoder skal være mindst lige så veldokumenterede [U18]. Beregninger skal bygge på realistiske driftsforudsætninger og kildestyrker svarende til standarddata. Ellers hjemvises sagen [U136].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U92\",\"U122\",\"U74\",\"U13\",\"U136\"],\"stoettende\":[\"U18\",\"U36\",\"U42\",\"U55\",\"U57\",\"U63\",\"U66\",\"U68\",\"U69\",\"U70\",\"U77\",\"U93\",\"U98\",\"U99\"],\"afvigende\":[]},{\"titel\":\"Støjdokumentationens omfang og sandsynliggørelse af overholdelse\",\"gaeldende_praksis\":\"Støjvejledningens grænser omfatter virksomhedens samlede støj. Alle væsentlige støjkilder skal derfor indgå, herunder intern transport, afkast, ventilation og udendørs aktiviteter [U58]. Myndigheden skal forholde sig til de kilder, klagerne peger på, og til drift, som vilkårene tillader uden dokumentation [U78][U80]. Sjældne, ikke-planlagte driftsformer som nødstrømsanlæg kan holdes ude [U64]. Støjgrænser bør ikke fastsættes uden dokumentation for, at de kan overholdes [U52]. Dokumentationen skal sandsynliggøre overholdelse fra afgørelsens tidspunkt ved alle relevante positioner efter vilkårets ordlyd. Den kan ikke bygge på uetablerede tiltag hos tredjemand [U120], og målepositioner skal svare til vilkåret, fx vinduer og altaner [U119]. Når grænseværdier er fastsat, er der ikke praksis for detailregulering af enkelte kilder [U46]. Det er virksomhedens ansvar at drive i overensstemmelse med de driftsforudsætninger, der indgår i støjberegningen, uden særskilte vilkår [U62][U110].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U58\",\"U80\",\"U120\",\"U46\"],\"stoettende\":[\"U52\",\"U62\",\"U64\",\"U78\",\"U110\",\"U119\"],\"afvigende\":[]},{\"titel\":\"Vilkår om støjmålinger og egenkontrol\",\"gaeldende_praksis\":\"Nævnet har generelt ikke skærpet egenkontrolvilkår ud over det, myndigheden har fastsat, når tilsynsmyndigheden kan kræve dokumentation. Kontrol er et naturligt led i tilsynet. Et særskilt målevilkår er unødvendigt, når godkendelsen giver adgang til at kræve målinger eller beregninger [U30][U61]. Krav om kontinuerte støjmålere med datalagring og indsendelse efter frister er fundet tilstrækkelige uden plomberede målere med direkte dataoverførsel [U23]. Dokumentation fra firma godkendt af Miljøstyrelsen eller akkrediteret af DANAK sikrer uvildighed [U24]. Permanente, uovervågede målere er afvist ved anlægsarbejder med skiftende aktiviteter [U67]. Ved skydebaner er vilkår om dokumentation ved beregning eller måling, eventuelt begge, i overensstemmelse med vejledningen [U75][U131]. Krav om kontrolmåling efter idriftsættelse kan indgå i grundlaget for, at støj er tilstrækkeligt belyst [U108].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U30\",\"U23\",\"U67\",\"U131\"],\"stoettende\":[\"U24\",\"U61\",\"U75\",\"U108\"],\"afvigende\":[]},{\"titel\":\"Genoptagelse af støjsager — nye oplysninger af væsentlig betydning\",\"gaeldende_praksis\":\"Genoptagelse forudsætter nye faktiske oplysninger af væsentlig betydning for resultatet [U115]. Dokumentation for forhold, nævnet allerede har inddraget, fx periodevise støjudsving, er ikke nyt [U95]. Fjernelse af beplantning uden mærkbar støjdæmpende effekt er heller ikke af væsentlig betydning [U96]. En dom om væsentligt andre forhold, fx trafikstøj, kan ikke begrunde genoptagelse [U116]. En korrektion af et kontrolmålepunkt, der ikke ændrer støjvilkårene, gør heller ikke [U12]. Manglende omtale af en orienterende måling, der ikke ville have ført til andet resultat, er ingen væsentlig sagsbehandlingsfejl [U33]; det udsagn bygger dog på et ikke-verificeret citat. Ved væsentligt ændrede faktiske forhold henvises til, at tilsynsmyndigheden kan træffe ny påklagelig afgørelse [U97].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U95\",\"U115\",\"U97\"],\"stoettende\":[\"U12\",\"U33\",\"U96\",\"U116\"],\"afvigende\":[]},{\"titel\":\"Vindmøllestøj — bekendtgørelsens ordning og kumulativ støj\",\"gaeldende_praksis\":\"Stiller en VVM-tilladelse alene vilkår om dokumentation for overholdelse af vindmøllebekendtgørelsens støjkrav, følger kravene af bekendtgørelsen, og tilsynet sker efter den [U59]. Vilkår skal henvise til den bekendtgørelse, der gælder, når plangrundlag og tilladelse foreligger, selv om grænseværdierne er identiske [U65]. Det følger af lovskiftet i 2015 og er ikke en praksisændring. Påbud om målinger skal følge bekendtgørelsens ordning [U65]. Påbud om støjmålinger kan bygge på tilsynsmyndighedens orienterende målinger, men ved lavfrekvent støj skal orientering nr. 9/1997 inddrages [U105]. Ved kumulativ støj kan kildestyrkedata fra et støjkatalog over ældre møller anvendes, når en eksisterende måling mangler oktavbåndsfordelinger [U112][U113].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U65\",\"U112\",\"U105\"],\"stoettende\":[\"U59\",\"U113\"],\"afvigende\":[]},{\"titel\":\"Lavfrekvent støj, infralyd og vibrationer\",\"gaeldende_praksis\":\"Infralyd kan vurderes ved omregning af allerede målte lavfrekvente værdier til G-vægtet niveau uden særskilt måling [U25]. Da vibrationer erfaringsvis kan give lavfrekvent støj, bør tilsynsmyndigheden ved klager efterprøve vibrationsvilkår ved målinger [U27]. Overholdelse af grænser for lavfrekvent støj, infralyd og vibrationer kræver, at målte værdier er mindre end eller lig med grænseværdien. Jævnligt forekommende driftssituationer, fx nødstop, anses som normal drift [U51]. Der fastsættes ikke vilkår om vibrationer, når der ikke er sandsynlighed for vibrationsgivende aktiviteter [U40].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse på området er fra 2014.\",\"ledende\":[\"U51\",\"U27\"],\"stoettende\":[\"U25\",\"U40\"],\"afvigende\":[]},{\"titel\":\"Diffuse lugtkilder — kontrol og OML-beregning\",\"gaeldende_praksis\":\"Lugt fra diffuse kilder, fx planlagre, kontrolleres ved tilsynsmyndighedens vurdering af, om der er væsentlige lugtgener uden for virksomheden. Kontrollen sker ikke ved repræsentative luftprøver, da standardiserede metoder mangler [U102][U126]. Diffuse kilder indgår derfor ikke i OML-beregningen [U123][U126]. OML-beregningen foretages ud fra lugtcentrum ved afkastet [U126].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U126\",\"U102\"],\"stoettende\":[\"U123\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Skydebaner, motorsportsbaner og flyvepladser — støj fastlægges ved beregning frem for måling",
-   "gaeldende_praksis": "Nævnet lægger fast til grund, at støjbelastningen omkring skydebaner som altovervejende hovedregel bestemmes ved beregninger og ikke ved målinger [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs9][3152fbb6-0d6f-4ddb-ad63-6f0576a1dd69#rs2][ef762c63-0e0b-48cd-8910-8a2e8c602f5c#rs3][6ea1d33b-34ae-4e5a-b686-445f45578816#rs2][99bc218d-90f1-4b6a-a5ea-337377d7f1d8#rs1][3597d8c0-bb7e-4e82-949f-8e54aee99914#rs3][4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs2]. Begrundelsen er, at målinger er følsomme over for vejrforhold og kræver mange gentagne målinger. Målinger anses ikke i sig selv for mere troværdige end beregninger [3152fbb6-0d6f-4ddb-ad63-6f0576a1dd69#rs2][ef762c63-0e0b-48cd-8910-8a2e8c602f5c#rs3][6ea1d33b-34ae-4e5a-b686-445f45578816#rs2][4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs2], og allerede i 2001 blev beregninger anset for lige så pålidelige som målinger [3b269486-f4ff-4a39-b13f-e6c091f58244#rs2]. Beregningerne tager højde for vind, fordi de forudsætter vejrforhold med høj støjbelastning, herunder medvind [a186ebe6-7a6e-4c26-bf2f-2d8ad6f0a093#rs2]. Målinger kan kun være nødvendige i særlige tilfælde, hvor beregningsmetoden ikke kan tage højde for forholdene, fx ved væsentlig tvivl om bevoksningens virkning, betydende refleksion, overlydsknald eller komplicerede topografiske forhold [3152fbb6-0d6f-4ddb-ad63-6f0576a1dd69#rs2][4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs2]. Det er derfor afgørende, om klageren kan påvise sådanne særlige forhold. Klagerens egne målinger med højere niveauer er ikke i sig selv nok [ef762c63-0e0b-48cd-8910-8a2e8c602f5c#rs3][6ea1d33b-34ae-4e5a-b686-445f45578816#rs2]. Et påbud om en »Miljømåling – ekstern støj« i stedet for en beregning blev ophævet [3597d8c0-bb7e-4e82-949f-8e54aee99914#rs3]. Det er dog i overensstemmelse med vejledningen at supplere med målinger i egenkontrolvilkår, fx ved tvivl om de faktiske støjforhold [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs7]. Samme princip gælder for motorsportsbaner [4fe49420-c6a4-4330-bace-4ec468ef9d45#rs3][888a7b0d-914e-4e3d-b907-61d7d85308e7#rs5]. Her kræves nye beregninger heller ikke på grund af terrænet, medmindre terrænet er usædvanligt [4fe49420-c6a4-4330-bace-4ec468ef9d45#rs2]. Princippet gælder også for flyvepladser, hvor målinger primært bruges til overvågning og ved klager [b57c14a9-e465-4fee-ae60-05c06b7036ef#rs9].",
-   "udvikling": "Formuleringen er præciseret over tid uden egentlig ændring: i 2001 blev beregninger anset for lige så pålidelige som målinger [3b269486-f4ff-4a39-b13f-e6c091f58244#rs2]. Fra 2011 og 2018 taler nævnet om en »altovervejende hovedregel« [048569dd-f336-481c-a0a0-65205d95e71e#rs3][77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs9], og fra 2019 opregner nævnet eksempler på særlige tilfælde, hvor målinger kan være nødvendige [3152fbb6-0d6f-4ddb-ad63-6f0576a1dd69#rs2][ef762c63-0e0b-48cd-8910-8a2e8c602f5c#rs3][4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs2].",
+   "titel": "Skydebaner, motorsportsbaner og flyvepladser — støjbelastningen fastlægges ved beregning frem for måling",
+   "gaeldende_praksis": "Nævnet har gennem hele perioden fastholdt, at støj fra skydebaner normalt bestemmes ved beregning. Beregningerne anses almindeligvis for lige så pålidelige som egentlige målinger [3b269486-f4ff-4a39-b13f-e6c091f58244#rs2]. Støjen skal som altovervejende hovedregel fastlægges ved beregninger, fordi målinger er følsomme over for bl.a. vejrforhold og kræver mange gentagne målinger under egnede forhold [048569dd-f336-481c-a0a0-65205d95e71e#rs3][77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs9][ef762c63-0e0b-48cd-8910-8a2e8c602f5c#rs3][6ea1d33b-34ae-4e5a-b686-445f45578816#rs2]. Målinger er ikke i sig selv mere troværdige end beregninger [3152fbb6-0d6f-4ddb-ad63-6f0576a1dd69#rs2][ef762c63-0e0b-48cd-8910-8a2e8c602f5c#rs3][4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs2]. Målinger kan kun være nødvendige i særlige tilfælde, hvor der optræder forhold, som beregningsmetoden ikke kan tage højde for. Som eksempler nævnes væsentlig tvivl om bevoksningens virkning, betydende refleksion, overlydsknald eller komplicerede topografiske forhold [3152fbb6-0d6f-4ddb-ad63-6f0576a1dd69#rs2][4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs2]. Henvisninger fra naboer til egne fysiske målinger med højere niveauer har ikke ført til krav om målinger, når sådanne særlige forhold ikke forelå [ef762c63-0e0b-48cd-8910-8a2e8c602f5c#rs3][6ea1d33b-34ae-4e5a-b686-445f45578816#rs2][99bc218d-90f1-4b6a-a5ea-337377d7f1d8#rs1]. Kommunen kan ikke uden videre påbyde en »Miljømåling – ekstern støj« frem for en beregning [3597d8c0-bb7e-4e82-949f-8e54aee99914#rs3]. Omvendt er det i overensstemmelse med vejledningen at stille egenkontrolkrav om både beregninger og målinger, fx ved tvivl om de faktiske støjforhold [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs7]. Samme princip gælder for motorsportsbaner, hvor terrænets indflydelse indgår i den fællesnordiske model. Nye beregninger kræves kun ved usædvanlige terrænforhold [4fe49420-c6a4-4330-bace-4ec468ef9d45#rs2]. Pålidelige målinger er komplicerede og bekostelige [4fe49420-c6a4-4330-bace-4ec468ef9d45#rs3], og målinger er forbundet med stor usikkerhed [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs5]. For flyvepladser baseres den tekniske vurdering ligeledes på beregninger, mens målinger anvendes til overvågning og ved klager [b57c14a9-e465-4fee-ae60-05c06b7036ef#rs9]. Afgørende for udfaldet er, om beregningerne er udført efter vejledningerne og kvalitetskravene, og om der foreligger konkrete særlige forhold, som beregningsmetoden ikke kan håndtere.",
+   "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
@@ -169,16 +173,16 @@
     "3152fbb6-0d6f-4ddb-ad63-6f0576a1dd69#rs2",
     "6ea1d33b-34ae-4e5a-b686-445f45578816#rs2",
     "4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs2",
-    "77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs9"
+    "888a7b0d-914e-4e3d-b907-61d7d85308e7#rs5",
+    "fe13231d-410a-4d58-8005-0e4aec762477#rs2"
    ],
    "stoettende": [
-    "a186ebe6-7a6e-4c26-bf2f-2d8ad6f0a093#rs2",
     "3b269486-f4ff-4a39-b13f-e6c091f58244#rs2",
     "4fe49420-c6a4-4330-bace-4ec468ef9d45#rs2",
     "4fe49420-c6a4-4330-bace-4ec468ef9d45#rs3",
     "048569dd-f336-481c-a0a0-65205d95e71e#rs3",
+    "77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs9",
     "ef762c63-0e0b-48cd-8910-8a2e8c602f5c#rs3",
-    "888a7b0d-914e-4e3d-b907-61d7d85308e7#rs5",
     "99bc218d-90f1-4b6a-a5ea-337377d7f1d8#rs1",
     "3597d8c0-bb7e-4e82-949f-8e54aee99914#rs3",
     "304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs7",
@@ -186,90 +190,65 @@
    ],
    "afvigende": [],
    "id": "pl-3367dcbc1e87e0d27b66-1",
-   "periode_fra": "1998-06-30",
+   "periode_fra": "2001-07-12",
    "periode_til": "2026-07-08",
    "senest_bekraeftet": "2026-07-08",
    "lovskift_efter": []
   },
   {
-   "titel": "Krav til støjberegninger for skydebaner — metode, akkreditering og inddata",
-   "gaeldende_praksis": "En støjberegning for en skydebane anses for retvisende, når tre betingelser er opfyldt: den er udført efter Miljøstyrelsens vejledning nr. 2/1995 og sædvanlig praksis, den opfylder afrapporteringskravene i kvalitetsbekendtgørelsens bilag 4, og den tager højde for den meteorologiske ramme med medvind fra standplads til beregningspunkt [ff20902a-7cc9-418b-9df7-cd211f579d59#rs2][f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs2][6ea1d33b-34ae-4e5a-b686-445f45578816#rs3][99bc218d-90f1-4b6a-a5ea-337377d7f1d8#rs1][4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs3]. Der kræves ikke akkreditering, når vejledningens metode og godkendte data er anvendt, men beregningerne skal dokumenteres og rapporteres efter kvalitetsbekendtgørelsen [1c5db096-7298-4c29-a75e-08fb04d37e12#rs4][3152fbb6-0d6f-4ddb-ad63-6f0576a1dd69#rs3][ef762c63-0e0b-48cd-8910-8a2e8c602f5c#rs4]. Allerede i 2011 accepterede nævnet ikke-akkrediterede beregninger med en velbeskrevet metode og verificerbare inddata [048569dd-f336-481c-a0a0-65205d95e71e#rs3]. Det er sædvanligt, at virksomheden selv lader beregningerne udføre og myndigheden vurderer kvaliteten [ee8ed82a-d92a-4ee5-997f-ad4110e096fb#rs3]. Nordtest-metoden NT ACOU 099 og programmet NoMeS er anerkendt [ee8ed82a-d92a-4ee5-997f-ad4110e096fb#rs3][ff20902a-7cc9-418b-9df7-cd211f579d59#rs3][99bc218d-90f1-4b6a-a5ea-337377d7f1d8#rs1], og en elevation på 30° ved flugtskydning følger praksis og Miljøstyrelsens anbefalinger [ff20902a-7cc9-418b-9df7-cd211f579d59#rs4][f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs2]. De nyeste kildedata skal anvendes [4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs3][fe13231d-410a-4d58-8005-0e4aec762477#rs2]. Overholdelse afgøres i præcist definerede referencepunkter, hvor maskestørrelsen ikke indgår [fe13231d-410a-4d58-8005-0e4aec762477#rs2]. Beregningspunkter inden for støjkonsekvensområdet og en mindre fejl i en akkrediteret beregning er ikke til hinder for at lægge beregningen til grund [13fe585c-5e30-42e5-ab14-21e401275937#rs5]. Konservative forudsætninger, fx fri linje fra alle standpladser, kan sandsynliggøre overholdelse [1c5db096-7298-4c29-a75e-08fb04d37e12#rs4]. Kravene skærpes, hvor store dæmpningsbidrag er afgørende: dæmpningsfaktorer overført fra et andet anlæg uden kontrol og manglende belysning af projektilstøj var utilstrækkeligt ved et meget stort anlæg [2e075212-3926-4b15-88be-356cf0a57c7b#rs6]. En lavere udgangsværdi for en våbenklasse begrunder ikke i sig selv godkendelse på samme baner som en våbenklasse med højere udgangsværdi [e8bb8bef-adf5-4fce-bb9f-c22a8003b3a7#rs5]. En beregning, der ikke omfatter alle standpladser, er mangelfuld. Manglen kan dog være konkret uvæsentlig, hvis en korrigeret beregning ikke ændrer, hvilke ejendomme der belastes over grænserne [9ee1ccf3-eaf2-45aa-bcc6-cd9896450ed8#rs2]. Ved baner med lette våben angives støjen i dB(A) [5ad258fe-9522-48d1-86da-f5406db0f643#rs3], og proportionalitetsprincippet i vejledning nr. 1/1995 bliver kun aktuelt ved overskridelse [5ad258fe-9522-48d1-86da-f5406db0f643#rs4].",
-   "udvikling": null,
+   "titel": "Krav til støjberegninger for skydebaner — metode, akkreditering, meteorologi og kildedata",
+   "gaeldende_praksis": "En støjberegning for en skydebane anses for retvisende, når fire forhold er opfyldt. Den skal være udført efter Miljøstyrelsens vejledning nr. 2/1995 og sædvanlig praksis, opfylde afrapporteringskravene til en »Miljømåling – ekstern støj« i kvalitetsbekendtgørelsens bilag 4, tage højde for terræn og meteorologisk ramme og bygge på godkendte og nyeste kildedata [ff20902a-7cc9-418b-9df7-cd211f579d59#rs2][f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs2][6ea1d33b-34ae-4e5a-b686-445f45578816#rs3][99bc218d-90f1-4b6a-a5ea-337377d7f1d8#rs1][4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs3]. Der er ikke krav om, at beregningen udføres af et akkrediteret firma, når vejledningens metode og godkendte data er anvendt. Beregningerne skal dog dokumenteres og rapporteres efter kvalitetsbekendtgørelsen [1c5db096-7298-4c29-a75e-08fb04d37e12#rs4][3152fbb6-0d6f-4ddb-ad63-6f0576a1dd69#rs3][ef762c63-0e0b-48cd-8910-8a2e8c602f5c#rs4][048569dd-f336-481c-a0a0-65205d95e71e#rs3]. Det er det sædvanlige princip, at virksomheden selv lader beregningerne udføre, og at myndigheden vurderer kvaliteten [ee8ed82a-d92a-4ee5-997f-ad4110e096fb#rs3]. Vindforholdene indgår, idet der altid regnes med medvind fra standplads til beregningspunkt, dvs. den mest støjbelastende situation [a186ebe6-7a6e-4c26-bf2f-2d8ad6f0a093#rs2][3152fbb6-0d6f-4ddb-ad63-6f0576a1dd69#rs3][e3f8fdeb-7443-43d3-9f42-670a0b6936c6#rs2]. Nordtest-metoden NT ACOU 099 og programmet NoMeS anses for egnede og mere retvisende [ee8ed82a-d92a-4ee5-997f-ad4110e096fb#rs3][ff20902a-7cc9-418b-9df7-cd211f579d59#rs3]. Ved flugtskydning er en elevation på 30° i overensstemmelse med praksis, også efter Miljøstyrelsens nyere undersøgelser af haglvåben [ff20902a-7cc9-418b-9df7-cd211f579d59#rs4][f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs2]. Konservative forudsætninger, fx fri linje fra alle standpladser, kan sandsynliggøre overholdelse [1c5db096-7298-4c29-a75e-08fb04d37e12#rs4]. Mindre fejl kan være uden betydning, når beregningen i øvrigt er korrekt udført [13fe585c-5e30-42e5-ab14-21e401275937#rs5][9ee1ccf3-eaf2-45aa-bcc6-cd9896450ed8#rs2]. En beregning, der ikke omfatter alle standpladser, er mangelfuld, men manglen kan være konkret uvæsentlig, hvis en korrigeret beregning ikke ændrer væsentligt på belastningen [9ee1ccf3-eaf2-45aa-bcc6-cd9896450ed8#rs2]. Omvendt kræves et højere dokumentationsniveau, når store dæmpningsbidrag er afgørende. Dæmpningsfaktorer overført fra en anden skydebane uden kontrol, og manglende belysning af projektilstøj, førte til underkendelse [2e075212-3926-4b15-88be-356cf0a57c7b#rs6]. En lavere udgangsværdi for en våbenklasse kan ikke i sig selv begrunde godkendelse på samme baner som en våbenklasse med højere udgangsværdi; hver skydesituation skal vurderes [e8bb8bef-adf5-4fce-bb9f-c22a8003b3a7#rs5]. Standardvilkårene for skydebaner regulerer ikke støjen, som derfor vurderes konkret efter skydebanevejledningen [d7f0e63a-6c0f-4e4e-8d0c-f003784997e4#rs2]. Ved banetyper med alene salonammunition angives støjen i dB(A) [5ad258fe-9522-48d1-86da-f5406db0f643#rs3]. Proportionalitetsprincippet i vejledning 1/1995 er kun aktuelt ved overskridelse af den vejledende grænse [5ad258fe-9522-48d1-86da-f5406db0f643#rs4]. Ved refleksion kan nævnet overlade til kommunen at fastsætte yderligere vilkår, hvis tilsyn viser betydende refleksion [4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs3].",
+   "udvikling": "Beregningsgrundlaget er udbygget over tid uden ændring af princippet. Fra 2014 accepterede nævnet Nordtest-metoden som mere retvisende end vejledning 2/1995 [ee8ed82a-d92a-4ee5-997f-ad4110e096fb#rs3]. Fra 2020 fulgte NoMeS og den faste brug af 30° elevation [ff20902a-7cc9-418b-9df7-cd211f579d59#rs3][ff20902a-7cc9-418b-9df7-cd211f579d59#rs4][f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs2]. Fra 2025 lagde nævnet vægt på de nyeste kildedata fra 2018 [4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs3][fe13231d-410a-4d58-8005-0e4aec762477#rs2]. Henvisningerne til skiftende versioner af kvalitetsbekendtgørelsen er ikke praksisændringer.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
+    "ff20902a-7cc9-418b-9df7-cd211f579d59#rs2",
+    "6ea1d33b-34ae-4e5a-b686-445f45578816#rs3",
+    "3152fbb6-0d6f-4ddb-ad63-6f0576a1dd69#rs3",
     "f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs2",
     "4340e7ac-8cd0-45d4-99d0-66521c473ee3#rs3",
-    "fe13231d-410a-4d58-8005-0e4aec762477#rs2",
-    "1c5db096-7298-4c29-a75e-08fb04d37e12#rs4",
-    "9ee1ccf3-eaf2-45aa-bcc6-cd9896450ed8#rs2"
+    "2e075212-3926-4b15-88be-356cf0a57c7b#rs6"
    ],
    "stoettende": [
+    "a186ebe6-7a6e-4c26-bf2f-2d8ad6f0a093#rs2",
     "5ad258fe-9522-48d1-86da-f5406db0f643#rs3",
     "5ad258fe-9522-48d1-86da-f5406db0f643#rs4",
-    "2e075212-3926-4b15-88be-356cf0a57c7b#rs6",
     "048569dd-f336-481c-a0a0-65205d95e71e#rs3",
     "ee8ed82a-d92a-4ee5-997f-ad4110e096fb#rs3",
     "13fe585c-5e30-42e5-ab14-21e401275937#rs5",
-    "3152fbb6-0d6f-4ddb-ad63-6f0576a1dd69#rs3",
+    "1c5db096-7298-4c29-a75e-08fb04d37e12#rs4",
     "ef762c63-0e0b-48cd-8910-8a2e8c602f5c#rs4",
-    "ff20902a-7cc9-418b-9df7-cd211f579d59#rs2",
+    "d7f0e63a-6c0f-4e4e-8d0c-f003784997e4#rs2",
     "ff20902a-7cc9-418b-9df7-cd211f579d59#rs3",
     "ff20902a-7cc9-418b-9df7-cd211f579d59#rs4",
-    "6ea1d33b-34ae-4e5a-b686-445f45578816#rs3",
+    "e3f8fdeb-7443-43d3-9f42-670a0b6936c6#rs2",
     "e8bb8bef-adf5-4fce-bb9f-c22a8003b3a7#rs5",
-    "99bc218d-90f1-4b6a-a5ea-337377d7f1d8#rs1"
+    "99bc218d-90f1-4b6a-a5ea-337377d7f1d8#rs1",
+    "9ee1ccf3-eaf2-45aa-bcc6-cd9896450ed8#rs2"
    ],
    "afvigende": [],
    "id": "pl-3367dcbc1e87e0d27b66-2",
-   "periode_fra": "1998-10-07",
-   "periode_til": "2026-06-17",
-   "senest_bekraeftet": "2026-06-17",
+   "periode_fra": "1998-06-30",
+   "periode_til": "2026-03-26",
+   "senest_bekraeftet": "2026-03-26",
    "lovskift_efter": []
   },
   {
-   "titel": "Orienterende støjmålinger kontra »Miljømåling – ekstern støj« som grundlag for afgørelser",
-   "gaeldende_praksis": "Støjmålinger, der danner grundlag for afgørelser efter miljøbeskyttelsesloven, skal som udgangspunkt udføres som »Miljømåling – ekstern støj« [3e25af18-22eb-4092-8d55-e7cfaaa9210d#rs2][7a55794d-77d5-4d7f-bb3d-16bf99e687ac#rs7]. Kravet gælder også myndighedens egne målinger, når afgørelsen er særdeles indgribende for virksomhedens drift, som ved et forbud mod natlige læsseaktiviteter [d29d015c-cddd-4ee9-9821-38c33d20b863#rs1]. En orienterende måling, hvis usikkerhed som tommelfingerregel er 5-10 dB(A), kan kun undtagelsesvist anvendes. Det gælder, når det er åbenlyst, at generne skal mindskes, eller når det med stor sikkerhed kan konstateres, at der ikke er væsentlige gener [3e25af18-22eb-4092-8d55-e7cfaaa9210d#rs2][7a55794d-77d5-4d7f-bb3d-16bf99e687ac#rs7][301238ef-01c9-4549-b8b8-be0b483f4ebe#rs3]. Et påbud blev således stadfæstet, hvor kommunen med høj grad af sikkerhed havde vurderet en signifikant overskridelse [301238ef-01c9-4549-b8b8-be0b483f4ebe#rs3]. Påbud blev derimod ophævet, hvor måleresultaterne inklusive ubestemthed hverken viste over- eller overholdelse [3e25af18-22eb-4092-8d55-e7cfaaa9210d#rs2]. En orienterende måling kan bruges til at vurdere, om det er rimeligt at kræve en Miljømåling. Skal den danne grundlag for afgørelsen, skal ubestemtheden både angives og begrundes [833ff6b6-e815-44d1-b7d1-962a3a95962c#rs3]. Ligger måleresultatet plus ubestemtheden under grænsen, kan Miljømålingen udelades [833ff6b6-e815-44d1-b7d1-962a3a95962c#rs3]. En orienterende måling indsendt af en klager kan ikke umiddelbart dokumentere en overskridelse [f2de819b-fb8e-41cc-b76d-49f99bbf1734#rs2]. Selv tæt på grænseværdien kan nævnet efter en proportionalitetsvurdering acceptere, at der ikke foretages en akkrediteret måling, når miljøproblemet er begrænset [acd876d8-23e7-412f-bc2c-bf032e8acef0#rs5].",
-   "udvikling": "I 2011 udtalte nævnet bredt, at orienterende målinger fra tilsynsmyndigheden med betydelig sikkerhed kan bruges til en umiddelbar vurdering af overskridelse [278e2455-cedb-4029-b8a0-7127c6df0db0#rs3]. I 2013 krævede nævnet akkrediteret eller certificeret måling ved indgribende afgørelser [d29d015c-cddd-4ee9-9821-38c33d20b863#rs1]. Fra 2022 er praksis formuleret som et klart udgangspunkt om Miljømåling med snævre undtagelser [3e25af18-22eb-4092-8d55-e7cfaaa9210d#rs2][833ff6b6-e815-44d1-b7d1-962a3a95962c#rs3][7a55794d-77d5-4d7f-bb3d-16bf99e687ac#rs7][301238ef-01c9-4549-b8b8-be0b483f4ebe#rs3].",
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "3e25af18-22eb-4092-8d55-e7cfaaa9210d#rs2",
-    "7a55794d-77d5-4d7f-bb3d-16bf99e687ac#rs7",
-    "301238ef-01c9-4549-b8b8-be0b483f4ebe#rs3",
-    "d29d015c-cddd-4ee9-9821-38c33d20b863#rs1"
-   ],
-   "stoettende": [
-    "acd876d8-23e7-412f-bc2c-bf032e8acef0#rs5",
-    "f2de819b-fb8e-41cc-b76d-49f99bbf1734#rs2",
-    "833ff6b6-e815-44d1-b7d1-962a3a95962c#rs3"
-   ],
-   "afvigende": [
-    "278e2455-cedb-4029-b8a0-7127c6df0db0#rs3"
-   ],
-   "id": "pl-3367dcbc1e87e0d27b66-3",
-   "periode_fra": "2010-01-21",
-   "periode_til": "2026-03-16",
-   "senest_bekraeftet": "2026-03-16",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Ubestemthed i støjdokumentation — godkendelse kontra kontrol og indgreb",
-   "gaeldende_praksis": "Det er et almindeligt princip, at ubestemtheden ikke indregnes ved fastlæggelse af støjbelastningen i en godkendelsessituation. Afgørende er, at det beregnede eller målte niveau ligger under grænseværdien [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs9][ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs5][fe13231d-410a-4d58-8005-0e4aec762477#rs2]. Ubestemtheden fratrækkes derimod måleresultatet i en kontrol- eller indgrebssituation over for en godkendt eller påbudsreguleret virksomhed [419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs3][ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs5]. Ved en udvidelse skal den nye aktivitet sammen med de eksisterende kunne overholde grænserne uden hensyn til usikkerheden [9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs2]. Ved godkendelse vurderes, om målingerne med rimelig sandsynlighed dokumenterer overholdelse [419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs3]. En angivet ubestemthed på +/- 3 dB(A) i dokumentationen er acceptabel [27448a08-fae1-4a6d-acd8-d1a5f27d9b37#rs1][6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs3]. Der gælder særlige regler for lavfrekvent støj, infralyd og vibrationer: her forudsætter overholdelse både ved godkendelse og kontrol, at de målte værdier er mindre end eller lig med grænseværdien [4fe37d1a-4a1b-4a47-ab40-69cfbb780dc6#rs5]. Ved en peakstøjgrænse tæt på WHO's niveau for høreskader bør vilkåret angive, at grænsen kun er overholdt, når måleniveauet tillagt måleusikkerheden ikke overstiger den [565137cd-8802-47f3-8439-ac17880a9d89#rs3]. Det er fulgt op i et vilkår, hvor måleusikkerheden fradrages grænsen [6a76f6a5-75c6-44de-a08e-149e0fafdf24#rs4]. Afgørelsen i 2023 blev truffet af et flertal [ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs5].",
+   "titel": "Ubestemthed ved støjdokumentation — godkendelsessituation over for kontrol- og indgrebssituation",
+   "gaeldende_praksis": "Det er et almindeligt princip, at ubestemtheden ikke indregnes, når en virksomheds støjbelastning fastlægges ved godkendelse og vilkårsfastsættelse. Det afgørende er, at det beregnede eller målte niveau ligger under eller på grænseværdien [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs9][ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs5][fe13231d-410a-4d58-8005-0e4aec762477#rs2]. I en kontrol- eller indgrebssituation over for en godkendt eller påbudsreguleret virksomhed fratrækkes usikkerheden derimod måleresultatet [419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs3][ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs5]. Ved godkendelse har nævnet lagt vægt på, om målingerne med rimelig sandsynlighed dokumenterer, at belastningen er lavere end eller lig med grænseværdien [419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs3]. Ved udvidelse af en eksisterende virksomhed kan der ikke gives godkendelse, hvis beregningerne uden hensyn til usikkerhed viser overskridelse [9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs2]. Hvis overholdelse kun kan sandsynliggøres ved at inddrage ubestemtheden, skal vilkårene fastsættes, så overholdelse er sandsynliggjort uden den [ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs5]. Det er acceptabelt, at dokumentationen angiver en ubestemthed, og +/- 3 dB(A) er anset for inden for acceptable rammer [27448a08-fae1-4a6d-acd8-d1a5f27d9b37#rs1][6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs3]. For lavfrekvent støj, infralyd og vibrationer gælder en særregel: overholdelse kræver både ved godkendelse og kontrol, at de målte værdier er mindre end eller lig med grænseværdien, uden fradrag af måleusikkerhed [4fe37d1a-4a1b-4a47-ab40-69cfbb780dc6#rs5]. Ved en peakstøjgrænse tæt på WHO's niveau for høreskader bør vilkåret angive, at grænsen kun er overholdt, når målt niveau tillagt måleusikkerheden ikke overstiger den [565137cd-8802-47f3-8439-ac17880a9d89#rs3]. Det er fulgt i en sag, hvor måleusikkerheden blev fratrukket grænsen ved udelukkelse af bilklasser [6a76f6a5-75c6-44de-a08e-149e0fafdf24#rs4].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs5",
     "419701c8-626c-4cc1-a4f1-34c88d79c0e9#rs3",
+    "ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs5",
+    "fe13231d-410a-4d58-8005-0e4aec762477#rs2",
     "9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs2",
-    "fe13231d-410a-4d58-8005-0e4aec762477#rs2"
+    "4fe37d1a-4a1b-4a47-ab40-69cfbb780dc6#rs5"
    ],
    "stoettende": [
-    "4fe37d1a-4a1b-4a47-ab40-69cfbb780dc6#rs5",
     "27448a08-fae1-4a6d-acd8-d1a5f27d9b37#rs1",
     "6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs3",
     "77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs9",
@@ -277,15 +256,43 @@
     "6a76f6a5-75c6-44de-a08e-149e0fafdf24#rs4"
    ],
    "afvigende": [],
-   "id": "pl-3367dcbc1e87e0d27b66-4",
+   "id": "pl-3367dcbc1e87e0d27b66-3",
    "periode_fra": "2011-08-15",
    "periode_til": "2026-06-17",
    "senest_bekraeftet": "2026-06-17",
    "lovskift_efter": []
   },
   {
-   "titel": "Lempelse af de vejledende støjgrænser for bestående virksomheder",
-   "gaeldende_praksis": "Efter supplementsvejledningen kan der efter en konkret teknisk-økonomisk vurdering gives tillæg til de vejledende støjgrænser. Ved stor samfundsmæssig betydning og meget høje dæmpningsomkostninger kan tillægget være over 10 dB [d09cce59-7fc5-466a-a392-2f6c646427b6#rs6]. Klageinstansen skal forholde sig til, om betingelserne for lempelse er opfyldt [56278717-7353-4afa-a2a9-34f3fdcf951f#rs3]. Det er tvivlsomt, om støjreduktion kan overlades til en senere successiv handlingsplan i en rammegodkendelse [56278717-7353-4afa-a2a9-34f3fdcf951f#rs3]. Uden detaljeret kortlægning af mange støjkilder bør en lempelse tidsbegrænses og kombineres med krav om en fornyet redegørelse [aafe895b-c86a-4960-ab1b-53ea247c4af1#rs2]. Ved tillæg over 10 dB(A) eller væsentlige lempelser skal vilkårene tages op til fornyet behandling senest efter ca. 4 år [f77450af-7335-41cd-99e9-0eb60e046a7e#rs5]. Særlige forhold som en forlystelsesparks historie, beliggenhed og sæsonåbning kan begrunde en noget lempeligere vurdering, men ikke støj mere end 10 dB(A) over de vejledende grænser [b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs2]. Lempelser inden for vejledningens rammer tiltrædes som udgangspunkt [51ea4d0a-c3c1-456d-b1bd-8a9e3e47a671#rs3]. Støj fra andre kilder kan hverken begrunde en fravigelse af grænserne eller accept af manglende overholdelse [8bc955cb-3418-4cbf-9d2f-f6336b73db07#rs2]. Hensynet til en særskilt reguleret tilknyttet aktivitet krævede ikke lavere grænser end de vejledende [e42b4690-fa89-4501-9614-64bdee2f0138#rs5]. Udfaldet afhænger af omkostninger, virksomhedens betydning, kortlægningens kvalitet og overskridelsens størrelse.",
+   "titel": "Orienterende støjmålinger over for »Miljømåling – ekstern støj« som grundlag for afgørelser",
+   "gaeldende_praksis": "Målinger og beregninger, der ligger til grund for afgørelser om støj efter miljøbeskyttelsesloven, skal som udgangspunkt opfylde kravene til »Miljømåling – ekstern støj«, dvs. udføres af akkrediteret laboratorium eller certificerede personer. Det gælder også myndighedens egne målinger og så meget desto mere ved særdeles indgribende afgørelser [d29d015c-cddd-4ee9-9821-38c33d20b863#rs1][3e25af18-22eb-4092-8d55-e7cfaaa9210d#rs2][7a55794d-77d5-4d7f-bb3d-16bf99e687ac#rs7]. En orienterende måling, hvis usikkerhed som tommelfingerregel er 5-10 dB(A), kan kun undtagelsesvist lægges til grund. Det gælder fx, når det er åbenlyst, at generne skal mindskes, eller når det med stor sikkerhed kan konstateres, at der ikke er væsentlige gener [3e25af18-22eb-4092-8d55-e7cfaaa9210d#rs2][7a55794d-77d5-4d7f-bb3d-16bf99e687ac#rs7]. Undtagelsen er anvendt, hvor kommunen med høj sikkerhed vurderede en signifikant overskridelse [301238ef-01c9-4549-b8b8-be0b483f4ebe#rs3]. Den er ikke anvendt, hvor resultaterne inklusive ubestemthed hverken viste over- eller overholdelse [3e25af18-22eb-4092-8d55-e7cfaaa9210d#rs2]. En orienterende måling kan bruges til at afgøre, om det er rimeligt begrundet at kræve en Miljømåling. Skal den danne grundlag for afgørelsen, skal ubestemtheden både angives og begrundes [833ff6b6-e815-44d1-b7d1-962a3a95962c#rs3]. Ved vindmøller kan tilsynsmyndigheden foretage orienterende målinger for at vurdere behovet for påbud om målinger. Ved lavfrekvent støj er orienterende målinger dog vanskelige, og orientering nr. 9/1997 skal inddrages [8221a08e-297e-4537-ac41-af2d7639133c#rs3]. Ligger støjniveauet tæt på grænseværdierne, foretages sædvanligvis en akkrediteret måling. Der kan dog lægges vægt på forholdet mellem målingens omkostninger og miljøproblemets omfang [acd876d8-23e7-412f-bc2c-bf032e8acef0#rs5]. En klagers orienterende måling kan ikke umiddelbart dokumentere overskridelse [f2de819b-fb8e-41cc-b76d-49f99bbf1734#rs2]. Det udsagn bygger dog på et ikke-verificeret citat.",
+   "udvikling": "I 2011 udtalte nævnet, at orienterende målinger fra tilsynsmyndigheden efter dets erfaring med betydelig sikkerhed kan bruges til en umiddelbar vurdering af overskridelse [278e2455-cedb-4029-b8a0-7127c6df0db0#rs3]. Fra 2013 har nævnet strammet kravene, når afgørelsen bygger på målingen. Det skete først ved særdeles indgribende afgørelser [d29d015c-cddd-4ee9-9821-38c33d20b863#rs1] og siden som generelt udgangspunkt med snævre undtagelser [3e25af18-22eb-4092-8d55-e7cfaaa9210d#rs2][833ff6b6-e815-44d1-b7d1-962a3a95962c#rs3][7a55794d-77d5-4d7f-bb3d-16bf99e687ac#rs7][301238ef-01c9-4549-b8b8-be0b483f4ebe#rs3]. Forskellen kan til dels forklares ved, at 2011-udsagnet angik en umiddelbar vurdering frem for det bærende afgørelsesgrundlag.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "3e25af18-22eb-4092-8d55-e7cfaaa9210d#rs2",
+    "7a55794d-77d5-4d7f-bb3d-16bf99e687ac#rs7",
+    "d29d015c-cddd-4ee9-9821-38c33d20b863#rs1",
+    "301238ef-01c9-4549-b8b8-be0b483f4ebe#rs3",
+    "833ff6b6-e815-44d1-b7d1-962a3a95962c#rs3"
+   ],
+   "stoettende": [
+    "acd876d8-23e7-412f-bc2c-bf032e8acef0#rs5",
+    "f2de819b-fb8e-41cc-b76d-49f99bbf1734#rs2",
+    "8221a08e-297e-4537-ac41-af2d7639133c#rs3"
+   ],
+   "afvigende": [
+    "278e2455-cedb-4029-b8a0-7127c6df0db0#rs3"
+   ],
+   "id": "pl-3367dcbc1e87e0d27b66-4",
+   "periode_fra": "2010-01-21",
+   "periode_til": "2026-03-16",
+   "senest_bekraeftet": "2026-03-16",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Lempelse af vejledende støjgrænser for bestående virksomheder — forudsætninger, tidsbegrænsning og revision",
+   "gaeldende_praksis": "Nævnet kan tiltræde støjgrænser svarende til de vejledende grænser og lempelser inden for støjvejledningens rammer [51ea4d0a-c3c1-456d-b1bd-8a9e3e47a671#rs3]. Større lempelser kræver efter supplementsvejledningen en konkret teknisk-økonomisk vurdering. Tillæg over 10 dB er accepteret for en bestående virksomhed af stor samfundsmæssig betydning med meget store dæmpningsomkostninger [d09cce59-7fc5-466a-a392-2f6c646427b6#rs6]. Klageinstansen skal forholde sig til, om betingelserne for lempelse er opfyldt. Det er tvivlsomt, om støjreduktion kan overlades til en senere successiv handlingsplan i en rammegodkendelse [56278717-7353-4afa-a2a9-34f3fdcf951f#rs3]. Overskrides grænserne fra mange kilder, kræves en detaljeret kortlægning med kildestyrkebestemmelse, før endelige lempede grænser fastsættes. Indtil da bør lempelsen tidsbegrænses og suppleres med krav om redegørelse [aafe895b-c86a-4960-ab1b-53ea247c4af1#rs2]. Ved tillæg over 10 dB(A) eller andre væsentlige lempelser skal vilkårene tages op til fornyet behandling senest efter ca. 4 år [f77450af-7335-41cd-99e9-0eb60e046a7e#rs5]. En virksomheds særlige historie og karakter kan begrunde en noget lempeligere vurdering. Det giver dog ikke grundlag for vilkår mere end 10 dB(A) over de vejledende grænser [b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs2]. Støj fra andre kilder kan som udgangspunkt hverken begrunde en fravigelse af grænserne eller accept af manglende overholdelse [8bc955cb-3418-4cbf-9d2f-f6336b73db07#rs2]. Udfaldet afhænger af omkostninger, samfundsmæssig betydning, dokumentationens detaljeringsgrad og omfanget af overskridelsen.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -298,7 +305,6 @@
    ],
    "stoettende": [
     "56278717-7353-4afa-a2a9-34f3fdcf951f#rs3",
-    "e42b4690-fa89-4501-9614-64bdee2f0138#rs5",
     "b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs2",
     "51ea4d0a-c3c1-456d-b1bd-8a9e3e47a671#rs3"
    ],
@@ -310,20 +316,22 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Støj fra forlystelsesparker — publikumsstøj, scenestøj og vejledningens anvendelse",
-   "gaeldende_praksis": "Vejledning nr. 5/1984 om ekstern støj fra virksomheder finder efter sit indhold også anvendelse på forlystelsesparker [825c423c-e597-4f71-9774-f60f3a68a50a#rs2]. Publikumsstøj og anden ikke-mekanisk støj bør medtages ved fastsættelse af støjvilkår [a66b540e-e7d6-4c84-8361-f16439d0cf64#rs2][825c423c-e597-4f71-9774-f60f3a68a50a#rs3][b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs4]. Det er bl.a. begrundet med, at publikumsstøjens bidrag ikke enkelt kan udskilles, og at nye forlystelser giver mere publikumsstøj [b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs4]. Et samlet støjvilkår og et særskilt vilkår for en enkelt kilde, fx en scene, skal overholdes samtidigt [b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs6]. Virksomhedens ønske om et højt, stemningsskabende niveau skal afvejes over for naboerne. Nævnet har derfor fastsat konkret reduktion af scenestøj og færre arrangementer uden støjbegrænsning [b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs7]. Praksis bygger på få afgørelser fra 2001-2002.",
+   "titel": "Forlystelsesparker — publikumsstøj og forstærket lyd",
+   "gaeldende_praksis": "Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder finder også anvendelse på forlystelsesparker [825c423c-e597-4f71-9774-f60f3a68a50a#rs2]. Det er ikke i strid med praksis at indregne publikumsstøj [a66b540e-e7d6-4c84-8361-f16439d0cf64#rs2]. Publikumsstøj og anden ikke-mekanisk støj bør medtages ved fastsættelse af støjvilkår [825c423c-e597-4f71-9774-f60f3a68a50a#rs3]. Det er begrundet med, at publikumsstøjens bidrag ikke enkelt kan udskilles, og at nye forlystelser giver mere publikumsstøj [b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs4]; det udsagn bygger dog på et ikke-verificeret citat. Et samlet støjvilkår og et særskilt vilkår for en enkelt kildes lydniveau skal overholdes samtidigt [b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs6]. Virksomhedens ønske om et højt, stemningsskabende lydniveau skal afvejes over for naboerne. Nævnet har derfor krævet reduktion af scenens bidrag og færre arrangementer uden støjbegrænsning [b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs7]. Parkens historie og sæsonkarakter kan give en noget lempeligere vurdering, men ikke over 10 dB(A) over de vejledende grænser [b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs2]. Afvigende beregningsmetoder skal være mindst lige så veldokumenterede som den nordiske beregningsmetode [b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs8].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse om forlystelsesparker er fra 2002.",
+   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2001-2002 og er ikke bekræftet senere.",
    "ledende": [
     "825c423c-e597-4f71-9774-f60f3a68a50a#rs3",
-    "a66b540e-e7d6-4c84-8361-f16439d0cf64#rs2",
-    "b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs7"
+    "b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs7",
+    "b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs6"
    ],
    "stoettende": [
+    "a66b540e-e7d6-4c84-8361-f16439d0cf64#rs2",
+    "b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs2",
     "b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs4",
-    "b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs6",
+    "b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs8",
     "825c423c-e597-4f71-9774-f60f3a68a50a#rs2"
    ],
    "afvigende": [],
@@ -334,35 +342,35 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Hvilke støjkilder skal indgå — samlet støj, driftsforudsætninger og ingen detailregulering af enkeltkilder",
-   "gaeldende_praksis": "Støjvejledningens grænseværdier omfatter virksomhedens samlede støj. Alle væsentlige støjkilder skal derfor indgå i dokumentationen, herunder intern transport, afkast, ventilation og udendørs aktiviteter [0ffa9abf-4580-44c5-88ce-c8c620ef393b#rs2][23a52cda-37d2-444f-9f12-4b43f47514dc#rs5][a4ce0e42-a909-4b73-b86c-d1063cf55655#rs5]. Har klagerne peget på konkrete støjende aktiviteter, eller tillader vilkårene drift, der ikke er dokumenteret, skal myndigheden forholde sig hertil [23a52cda-37d2-444f-9f12-4b43f47514dc#rs5][a4ce0e42-a909-4b73-b86c-d1063cf55655#rs5]. Støj fra et nødstrømsanlæg, der kun sjældent og ikke planlagt er i drift, behøver ikke medregnes [c9f32a85-6d0f-4f99-83aa-8d41a31e3046#rs3]. Når der er fastsat støjgrænser, er der ikke praksis for detailregulering af de enkelte kilder, fordi virksomheden selv har ansvaret for at overholde grænserne [578983b3-d249-4ad8-af8c-6e4c65357989#rs3]. Det gælder især, når aktiviteten er medregnet i beregningen. Driftsforudsætninger og foranstaltninger, som indgår i støjdokumentationen, binder virksomheden uden særskilte vilkår [c707a386-9ed9-402f-ab1f-7577b9874e74#rs12][f21e7bc8-717c-49a9-af40-c052d11383a6#rs7]. Det er tilsynsmyndighedens opgave at påse, at driften svarer til forudsætningerne [aa4c6d65-1f03-47bb-99c8-9688c47ca6b2#rs2]. Er der flere mulige støjdæmpende tiltag, skal valget foretages af førsteinstansen, og nævnet hjemviser derfor [a4ce0e42-a909-4b73-b86c-d1063cf55655#rs3].",
+   "titel": "Genetillæg for tydeligt hørbare toner og impulser",
+   "gaeldende_praksis": "Efter støjvejledningen gives et tillæg på 5 dB for tydeligt hørbare toner eller impulser [d73779cd-daf4-4f1f-a97a-c8114277a01d#rs3][ae868ef8-5d07-4017-bbc1-469cc0fce317#rs3][a63cf180-3e51-4ada-a79a-5101b6956ae9#rs6]. Impulser vurderes subjektivt, idet der ikke foreligger en almindeligt anerkendt objektiv målemetode eller retningslinjer for hyppighed [a63cf180-3e51-4ada-a79a-5101b6956ae9#rs6]. Støj fra fx faldende stålplader på stålprofiler eller stansemaskiner har karakter af impulsstøj [bb53d2f6-e936-41b6-9b1d-ccb8b6c7ce63#rs3][ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs2]. Nævnet tilsidesætter ikke en kommunes vurdering af, at der ikke skal gives tonetillæg, når støjrapporten bygger på subjektiv vurdering og toneanalyser [ae868ef8-5d07-4017-bbc1-469cc0fce317#rs3]. Tillæg indgår ikke, når toner kun er konstateret ved en ældre måling [278e2455-cedb-4029-b8a0-7127c6df0db0#rs4]. Det samme gælder, når tilsynsmyndigheden ikke selv har konstateret impulsgivende hændelser [3c28db1b-7a9f-457d-8376-e1111cd68915#rs3]. Det er tilstrækkeligt, at tillægget er givet i en række relevante målepunkter [d73779cd-daf4-4f1f-a97a-c8114277a01d#rs3]. Ligger målt støj tæt på grænseværdien, og angiver rapporten ikke grundlaget for at afvise rene toner, er oplysningsgrundlaget utilstrækkeligt. Rene toner bestemmes bedst objektivt efter vejledning 6/1984 [a11f8d48-2b17-49c4-baf0-4034887ddf64#rs5]. I én sag krævede nævnet en objektiv metode for impulser på grund af vedvarende tvivl [bb53d2f6-e936-41b6-9b1d-ccb8b6c7ce63#rs3]. Det står i et vist modsætningsforhold til senere udtalelse om, at der ikke findes en anerkendt objektiv metode for impulser [a63cf180-3e51-4ada-a79a-5101b6956ae9#rs6].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "0ffa9abf-4580-44c5-88ce-c8c620ef393b#rs2",
-    "a4ce0e42-a909-4b73-b86c-d1063cf55655#rs5",
-    "578983b3-d249-4ad8-af8c-6e4c65357989#rs3",
-    "c9f32a85-6d0f-4f99-83aa-8d41a31e3046#rs3"
+    "ae868ef8-5d07-4017-bbc1-469cc0fce317#rs3",
+    "a63cf180-3e51-4ada-a79a-5101b6956ae9#rs6",
+    "a11f8d48-2b17-49c4-baf0-4034887ddf64#rs5",
+    "ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs2"
    ],
    "stoettende": [
-    "c707a386-9ed9-402f-ab1f-7577b9874e74#rs12",
-    "23a52cda-37d2-444f-9f12-4b43f47514dc#rs5",
-    "a4ce0e42-a909-4b73-b86c-d1063cf55655#rs3",
-    "aa4c6d65-1f03-47bb-99c8-9688c47ca6b2#rs2",
-    "f21e7bc8-717c-49a9-af40-c052d11383a6#rs7"
+    "278e2455-cedb-4029-b8a0-7127c6df0db0#rs4",
+    "3c28db1b-7a9f-457d-8376-e1111cd68915#rs3",
+    "d73779cd-daf4-4f1f-a97a-c8114277a01d#rs3"
    ],
-   "afvigende": [],
+   "afvigende": [
+    "bb53d2f6-e936-41b6-9b1d-ccb8b6c7ce63#rs3"
+   ],
    "id": "pl-3367dcbc1e87e0d27b66-7",
-   "periode_fra": "2013-03-20",
-   "periode_til": "2021-11-05",
-   "senest_bekraeftet": "2021-11-05",
+   "periode_fra": "2003-05-13",
+   "periode_til": "2026-03-20",
+   "senest_bekraeftet": "2026-03-20",
    "lovskift_efter": []
   },
   {
-   "titel": "Støjrapporter for virksomheder — beregninger, kildestyrkemetoden og kvalitetskrav",
-   "gaeldende_praksis": "Støjberegninger udført efter Miljøstyrelsens vejledninger anses som et tilstrækkeligt grundlag, også når laboratoriet er rekvireret af virksomheden selv [4812ca62-b8fb-433a-b5fa-30d16c5108b9#rs2]. Beregninger fra en certificeret person eller et akkrediteret laboratorium kan normalt lægges til grund, selv om de er behæftet med usikkerhed [faeb53d7-f584-498f-b4d5-c8a29fbc98a2#rs4]. En miljømåling kan udføres som beregning [ad83f415-932b-4d1f-b0c8-319629178fc1#rs7]. Kildestyrkemålinger med efterfølgende beregning er i overensstemmelse med Miljøstyrelsens anbefalinger og ofte mere retvisende end immissionsmålinger, fordi beregningen sker under meteorologiske standardbetingelser [1105b95e-1ed7-4836-8a83-e21baa60e5ae#rs3][ae868ef8-5d07-4017-bbc1-469cc0fce317#rs4][091df2cb-4ef5-4d17-a999-4ba86198b350#rs1]. Støj fra projekter med skiftende aktiviteter bestemmes bedst ved beregning [624970b5-a136-4c9c-9542-8313304ecec1#rs4]. Rapporter, der følger støjvejledningen og kvalitetsbekendtgørelsens bilag 4, anvender relevante referencepunkter og angiver usikkerheden, anses for retvisende. Nævnet tilsidesætter ikke måleteknikerens faglige vurderinger uden grundlag [624970b5-a136-4c9c-9542-8313304ecec1#rs2][0f29365c-0f40-40e7-9d12-0352bd3d349f#rs3][90f7f1ab-dd7e-428d-ad36-ddcd546868ff#rs2][51f4e17d-f3e7-441d-9102-d2bc2171eee6#rs1]. Nævnet accepterer bl.a. erfarings- og standarddata med worst case [624970b5-a136-4c9c-9542-8313304ecec1#rs2], kildestyrker fra standardrapporter [c6b5d32d-c84e-45bf-9fa9-387e913512b4#rs3][bb5bbe61-6d31-4b89-a398-5355f4cf013c#rs4], kildestyrkemålinger i dagtimerne korrigeret for baggrundsstøj [239b6b52-98d8-4764-9fb1-214382c8062e#rs2] og reviderede beregninger, hvor afskærmning kan verificeres [f9988b54-6218-483e-b076-8209cd9dad09#rs3]. Nævnet kan selv efterprøve kalibrering [239b6b52-98d8-4764-9fb1-214382c8062e#rs3]. Afvigende beregningsmetoder skal være mindst lige så veldokumenterede som den nordiske metode [b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs8]. Beregninger efter den fællesnordiske metode var tilstrækkelige i en miljøkonsekvensrapport, når der også stilles krav om kontrol [e095d380-6d40-488b-b087-39b26f0ca405#rs7]. Beregninger skal bygge på realistiske driftsforudsætninger og kildestyrker svarende til standarddata. Ellers hjemvises sagen [666cce8c-b008-4de6-b43f-8f65439c1ade#rs3].",
+   "titel": "Støjdokumentation efter kvalitetsbekendtgørelsen og vejledningerne lægges til grund — beregning ud fra kildestyrker",
+   "gaeldende_praksis": "Beregninger gennemført efter Miljøstyrelsens vejledninger anses generelt for tilstrækkeligt grundlag, også når laboratoriet er rekvireret af virksomheden [4812ca62-b8fb-433a-b5fa-30d16c5108b9#rs2]. Beregninger udført af akkrediteret laboratorium eller certificeret person kan normalt lægges til grund, trods usikkerhed [faeb53d7-f584-498f-b4d5-c8a29fbc98a2#rs4]. En miljømåling kan udføres som beregning [ad83f415-932b-4d1f-b0c8-319629178fc1#rs7]. Kildestyrkemålinger med efterfølgende beregning er i overensstemmelse med Miljøstyrelsens anbefalinger. Metoden beregner under meteorologiske standardbetingelser (gråvejr og medvind i alle retninger) og er derfor ofte mere retvisende end immissionsmålinger [1105b95e-1ed7-4836-8a83-e21baa60e5ae#rs3][ae868ef8-5d07-4017-bbc1-469cc0fce317#rs4][091df2cb-4ef5-4d17-a999-4ba86198b350#rs1]. Rapporter udført efter støjvejledningen og kvalitetsbekendtgørelsens bilag 4 med relevante referencepunkter, meteorologi og usikkerhed anses for retvisende. Nævnet tilsidesætter ikke måleteknikerens faglige vurderinger uden grundlag [90f7f1ab-dd7e-428d-ad36-ddcd546868ff#rs2][51f4e17d-f3e7-441d-9102-d2bc2171eee6#rs1][93349daa-54c7-4f23-ad65-15c6f54f5464#rs2][624970b5-a136-4c9c-9542-8313304ecec1#rs2]. Det gælder også ved korte måleperioder på fluktuerende kilder [0f29365c-0f40-40e7-9d12-0352bd3d349f#rs3], ved målinger i dagtimer med korrektion for baggrundsstøj [239b6b52-98d8-4764-9fb1-214382c8062e#rs2] og ved kalibreret udstyr [239b6b52-98d8-4764-9fb1-214382c8062e#rs3]. Generelle kildestyrkedata kan bruges, fx Kløvermarksrapporten for boldbaner [c6b5d32d-c84e-45bf-9fa9-387e913512b4#rs3][bb5bbe61-6d31-4b89-a398-5355f4cf013c#rs4]. Mindre fejl hindrer ikke anvendelse [13fe585c-5e30-42e5-ab14-21e401275937#rs5]. Reviderede beregninger kan lægges til grund, når forskellen er forklaret [f9988b54-6218-483e-b076-8209cd9dad09#rs3]. Afvigende metoder skal være mindst lige så veldokumenterede [b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs8]. Beregninger skal bygge på realistiske driftsforudsætninger og kildestyrker svarende til standarddata. Ellers hjemvises sagen [666cce8c-b008-4de6-b43f-8f65439c1ade#rs3].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -371,7 +379,6 @@
     "ae868ef8-5d07-4017-bbc1-469cc0fce317#rs4",
     "091df2cb-4ef5-4d17-a999-4ba86198b350#rs1",
     "90f7f1ab-dd7e-428d-ad36-ddcd546868ff#rs2",
-    "0f29365c-0f40-40e7-9d12-0352bd3d349f#rs3",
     "4812ca62-b8fb-433a-b5fa-30d16c5108b9#rs2",
     "666cce8c-b008-4de6-b43f-8f65439c1ade#rs3"
    ],
@@ -379,16 +386,17 @@
     "b602f10e-b6dc-4a2b-9ad0-8e77eaa6fc33#rs8",
     "faeb53d7-f584-498f-b4d5-c8a29fbc98a2#rs4",
     "ad83f415-932b-4d1f-b0c8-319629178fc1#rs7",
+    "13fe585c-5e30-42e5-ab14-21e401275937#rs5",
     "f9988b54-6218-483e-b076-8209cd9dad09#rs3",
     "1105b95e-1ed7-4836-8a83-e21baa60e5ae#rs3",
     "624970b5-a136-4c9c-9542-8313304ecec1#rs2",
-    "624970b5-a136-4c9c-9542-8313304ecec1#rs4",
+    "0f29365c-0f40-40e7-9d12-0352bd3d349f#rs3",
     "c6b5d32d-c84e-45bf-9fa9-387e913512b4#rs3",
     "bb5bbe61-6d31-4b89-a398-5355f4cf013c#rs4",
     "51f4e17d-f3e7-441d-9102-d2bc2171eee6#rs1",
+    "93349daa-54c7-4f23-ad65-15c6f54f5464#rs2",
     "239b6b52-98d8-4764-9fb1-214382c8062e#rs2",
-    "239b6b52-98d8-4764-9fb1-214382c8062e#rs3",
-    "e095d380-6d40-488b-b087-39b26f0ca405#rs7"
+    "239b6b52-98d8-4764-9fb1-214382c8062e#rs3"
    ],
    "afvigende": [],
    "id": "pl-3367dcbc1e87e0d27b66-8",
@@ -398,76 +406,54 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Dokumentation for, at fastsatte støjgrænser kan overholdes",
-   "gaeldende_praksis": "Der bør ikke fastsættes støjgrænser uden dokumentation for, at de kan overholdes. Fremkommer dokumentationen efterfølgende, kan afgørelsen dog opretholdes [d73779cd-daf4-4f1f-a97a-c8114277a01d#rs2]. Dokumentationen skal sandsynliggøre overholdelse fra afgørelsestidspunktet ved alle relevante positioner, der svarer til vilkårets ordlyd. Grænser kan derfor ikke bygge på en tredjeparts endnu ikke etablerede støjvold [ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs4]. Kræver vilkåret overholdelse ved vinduer og altaner på etagebygninger, er målinger alene i 1,5 m højde utilstrækkelige [ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs3]. Ved en udvidelse kan der ikke gives tilladelse, når beregningen viser overskridelse uden hensyn til usikkerheden [9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs2]. Beregningerne skal kunne sammenlignes med vilkårene og bruge samme vægtning [565137cd-8802-47f3-8439-ac17880a9d89#rs3]. Et vilkår om støjvolde kan ikke begrundes, så længe støjbelastningen og aktivitetsniveauet ikke er belyst [be61a277-415b-49e5-9580-a327b05e88b9#rs8]. Afgørelserne om etagehøjde og tredjepartstiltag stammer fra samme sag i 2023.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs4",
-    "9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs2",
-    "ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs3"
-   ],
-   "stoettende": [
-    "be61a277-415b-49e5-9580-a327b05e88b9#rs8",
-    "d73779cd-daf4-4f1f-a97a-c8114277a01d#rs2",
-    "565137cd-8802-47f3-8439-ac17880a9d89#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-3367dcbc1e87e0d27b66-9",
-   "periode_fra": "2012-03-01",
-   "periode_til": "2023-03-27",
-   "senest_bekraeftet": "2023-03-27",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Genetillæg for tydeligt hørbare toner og impulser",
-   "gaeldende_praksis": "Der gives et tillæg på 5 dB for tydeligt hørbare toner eller impulser [d73779cd-daf4-4f1f-a97a-c8114277a01d#rs3][ae868ef8-5d07-4017-bbc1-469cc0fce317#rs3][a63cf180-3e51-4ada-a79a-5101b6956ae9#rs6]. Impulser bedømmes normalt subjektivt, fordi der ikke findes en almindeligt anerkendt objektiv metode eller retningslinjer for hyppighed [a63cf180-3e51-4ada-a79a-5101b6956ae9#rs6]. Ved vedvarende tvivl om impulser fra stansemaskiner fandt nævnet det dog rigtigst at kræve en objektiv målemetode [bb53d2f6-e936-41b6-9b1d-ccb8b6c7ce63#rs3]. Ligger støjen tæt på grænsen, og angiver målerapporten ikke, hvordan rene toner er vurderet, er grundlaget utilstrækkeligt. Rene toner bestemmes bedst objektivt [a11f8d48-2b17-49c4-baf0-4034887ddf64#rs5]. Nævnet tilsidesætter ikke en vurdering baseret på subjektiv vurdering og toneanalyser [ae868ef8-5d07-4017-bbc1-469cc0fce317#rs3]. Toner, der kun er konstateret ved en ældre måling, indgår ikke [278e2455-cedb-4029-b8a0-7127c6df0db0#rs4]. Impulstillæg kræver konstaterede hændelser og ikke kun klagernes oplysninger [3c28db1b-7a9f-457d-8376-e1111cd68915#rs3]. Det er tilstrækkeligt, at tillægget er givet i en række målepunkter [d73779cd-daf4-4f1f-a97a-c8114277a01d#rs3]. Støjkildens karakter, fx stålplader der falder på stålprofiler, kan begrunde tillægget [ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs2]. Udfaldet afhænger af, hvor tæt støjen ligger på grænsen, og om der er dokumenteret tvivl.",
+   "titel": "Støjdokumentationens omfang og sandsynliggørelse af overholdelse",
+   "gaeldende_praksis": "Støjvejledningens grænser omfatter virksomhedens samlede støj. Alle væsentlige støjkilder skal derfor indgå, herunder intern transport, afkast, ventilation og udendørs aktiviteter [0ffa9abf-4580-44c5-88ce-c8c620ef393b#rs2]. Myndigheden skal forholde sig til de kilder, klagerne peger på, og til drift, som vilkårene tillader uden dokumentation [23a52cda-37d2-444f-9f12-4b43f47514dc#rs5][a4ce0e42-a909-4b73-b86c-d1063cf55655#rs5]. Sjældne, ikke-planlagte driftsformer som nødstrømsanlæg kan holdes ude [c9f32a85-6d0f-4f99-83aa-8d41a31e3046#rs3]. Støjgrænser bør ikke fastsættes uden dokumentation for, at de kan overholdes [d73779cd-daf4-4f1f-a97a-c8114277a01d#rs2]. Dokumentationen skal sandsynliggøre overholdelse fra afgørelsens tidspunkt ved alle relevante positioner efter vilkårets ordlyd. Den kan ikke bygge på uetablerede tiltag hos tredjemand [ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs4], og målepositioner skal svare til vilkåret, fx vinduer og altaner [ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs3]. Når grænseværdier er fastsat, er der ikke praksis for detailregulering af enkelte kilder [578983b3-d249-4ad8-af8c-6e4c65357989#rs3]. Det er virksomhedens ansvar at drive i overensstemmelse med de driftsforudsætninger, der indgår i støjberegningen, uden særskilte vilkår [c707a386-9ed9-402f-ab1f-7577b9874e74#rs12][f21e7bc8-717c-49a9-af40-c052d11383a6#rs7].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "ae868ef8-5d07-4017-bbc1-469cc0fce317#rs3",
-    "a63cf180-3e51-4ada-a79a-5101b6956ae9#rs6",
-    "bb53d2f6-e936-41b6-9b1d-ccb8b6c7ce63#rs3",
-    "a11f8d48-2b17-49c4-baf0-4034887ddf64#rs5"
+    "0ffa9abf-4580-44c5-88ce-c8c620ef393b#rs2",
+    "a4ce0e42-a909-4b73-b86c-d1063cf55655#rs5",
+    "ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs4",
+    "578983b3-d249-4ad8-af8c-6e4c65357989#rs3"
    ],
    "stoettende": [
-    "278e2455-cedb-4029-b8a0-7127c6df0db0#rs4",
-    "3c28db1b-7a9f-457d-8376-e1111cd68915#rs3",
-    "d73779cd-daf4-4f1f-a97a-c8114277a01d#rs3",
-    "ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs2"
+    "d73779cd-daf4-4f1f-a97a-c8114277a01d#rs2",
+    "c707a386-9ed9-402f-ab1f-7577b9874e74#rs12",
+    "c9f32a85-6d0f-4f99-83aa-8d41a31e3046#rs3",
+    "23a52cda-37d2-444f-9f12-4b43f47514dc#rs5",
+    "f21e7bc8-717c-49a9-af40-c052d11383a6#rs7",
+    "ea2dde18-d9c2-4d7b-a7b6-722544649bf2#rs3"
    ],
    "afvigende": [],
-   "id": "pl-3367dcbc1e87e0d27b66-10",
-   "periode_fra": "2003-05-13",
-   "periode_til": "2026-03-20",
-   "senest_bekraeftet": "2026-03-20",
+   "id": "pl-3367dcbc1e87e0d27b66-9",
+   "periode_fra": "2013-03-20",
+   "periode_til": "2023-03-27",
+   "senest_bekraeftet": "2023-03-27",
    "lovskift_efter": []
   },
   {
-   "titel": "Egenkontrol- og målevilkår for støj",
-   "gaeldende_praksis": "Kontrol med støjvilkår er et naturligt led i tilsynet. Når godkendelsen giver tilsynsmyndigheden adgang til at kræve målinger eller beregninger, tilføjer nævnet ikke særskilte målevilkår [ee6e4e72-f0fe-41a9-b6de-8c903eff036f#rs6][c707a386-9ed9-402f-ab1f-7577b9874e74#rs10]. Det gælder også ved en etape, der kun omfatter forureningsbegrænsende tiltag og ingen nye støjkilder [c707a386-9ed9-402f-ab1f-7577b9874e74#rs10]. Et krav om, at dokumentationen udarbejdes af et firma, der er godkendt af Miljøstyrelsen eller akkrediteret af DANAK, sikrer uvildighed [8b9787eb-f7b2-44ea-8458-7b0a6577cec8#rs3]. Eksisterende vilkår om kontinuerte målere med dataopbevaring og indsendelse er ikke skærpet [4fe49420-c6a4-4330-bace-4ec468ef9d45#rs7]. Permanente uovervågede målere ved alle ejendomme er afvist [624970b5-a136-4c9c-9542-8313304ecec1#rs4]. Ved skydebaner er egenkontrol ved beregning eller måling [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs11] og krav om både beregninger og målinger [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs7] i overensstemmelse med vejledningen. Der skal fastsættes frister for vilkår om støjdæmpning, og sådanne vilkår har karakter af påbud [13fe585c-5e30-42e5-ab14-21e401275937#rs7].",
+   "titel": "Vilkår om støjmålinger og egenkontrol",
+   "gaeldende_praksis": "Nævnet har generelt ikke skærpet egenkontrolvilkår ud over det, myndigheden har fastsat, når tilsynsmyndigheden kan kræve dokumentation. Kontrol er et naturligt led i tilsynet. Et særskilt målevilkår er unødvendigt, når godkendelsen giver adgang til at kræve målinger eller beregninger [ee6e4e72-f0fe-41a9-b6de-8c903eff036f#rs6][c707a386-9ed9-402f-ab1f-7577b9874e74#rs10]. Krav om kontinuerte støjmålere med datalagring og indsendelse efter frister er fundet tilstrækkelige uden plomberede målere med direkte dataoverførsel [4fe49420-c6a4-4330-bace-4ec468ef9d45#rs7]. Dokumentation fra firma godkendt af Miljøstyrelsen eller akkrediteret af DANAK sikrer uvildighed [8b9787eb-f7b2-44ea-8458-7b0a6577cec8#rs3]. Permanente, uovervågede målere er afvist ved anlægsarbejder med skiftende aktiviteter [624970b5-a136-4c9c-9542-8313304ecec1#rs4]. Ved skydebaner er vilkår om dokumentation ved beregning eller måling, eventuelt begge, i overensstemmelse med vejledningen [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs11][304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs7]. Krav om kontrolmåling efter idriftsættelse kan indgå i grundlaget for, at støj er tilstrækkeligt belyst [e095d380-6d40-488b-b087-39b26f0ca405#rs7].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "ee6e4e72-f0fe-41a9-b6de-8c903eff036f#rs6",
-    "c707a386-9ed9-402f-ab1f-7577b9874e74#rs10",
+    "4fe49420-c6a4-4330-bace-4ec468ef9d45#rs7",
+    "624970b5-a136-4c9c-9542-8313304ecec1#rs4",
     "304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs7"
    ],
    "stoettende": [
-    "4fe49420-c6a4-4330-bace-4ec468ef9d45#rs7",
     "8b9787eb-f7b2-44ea-8458-7b0a6577cec8#rs3",
-    "13fe585c-5e30-42e5-ab14-21e401275937#rs7",
-    "624970b5-a136-4c9c-9542-8313304ecec1#rs4",
-    "77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs11"
+    "c707a386-9ed9-402f-ab1f-7577b9874e74#rs10",
+    "77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs11",
+    "e095d380-6d40-488b-b087-39b26f0ca405#rs7"
    ],
    "afvigende": [],
-   "id": "pl-3367dcbc1e87e0d27b66-11",
+   "id": "pl-3367dcbc1e87e0d27b66-10",
    "periode_fra": "2003-02-26",
    "periode_til": "2025-09-09",
    "senest_bekraeftet": "2025-09-09",
@@ -475,9 +461,9 @@
   },
   {
    "titel": "Genoptagelse af støjsager — nye oplysninger af væsentlig betydning",
-   "gaeldende_praksis": "Genoptagelse forudsætter nye faktiske oplysninger af væsentlig betydning for sagens resultat [6fb95653-3b08-419f-989b-eaac03ac8510#rs1][a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs2]. Dokumentation for forhold, som nævnet allerede har inddraget, fx periodevise støjudsving, er ikke nyt [6fb95653-3b08-419f-989b-eaac03ac8510#rs1]. Det samme gælder fjernelse af beplantning uden mærkbar støjdæmpende effekt [6fb95653-3b08-419f-989b-eaac03ac8510#rs2] og oplysninger om behov for natkørsel [a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs2]. En dom om væsentligt andre forhold er ikke et nyt retligt forhold, der kan begrunde genoptagelse [a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs3]. Manglende omtale af et indsendt bevis er ikke en væsentlig sagsbehandlingsfejl, når det ikke ville have ændret resultatet [f2de819b-fb8e-41cc-b76d-49f99bbf1734#rs2]. Flytning af et kontrolmålepunkt uden ændring af støjvilkårene begrunder heller ikke genoptagelse [cf7d50cc-8e9c-4965-a7c6-833b234c5e8e#rs3]. Har de faktiske forhold ændret sig væsentligt, kan tilsynsmyndigheden i stedet træffe en ny afgørelse, som kan påklages [aca7ad73-6939-431d-9bec-6ae29c242e87#rs2].",
+   "gaeldende_praksis": "Genoptagelse forudsætter nye faktiske oplysninger af væsentlig betydning for resultatet [a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs2]. Dokumentation for forhold, nævnet allerede har inddraget, fx periodevise støjudsving, er ikke nyt [6fb95653-3b08-419f-989b-eaac03ac8510#rs1]. Fjernelse af beplantning uden mærkbar støjdæmpende effekt er heller ikke af væsentlig betydning [6fb95653-3b08-419f-989b-eaac03ac8510#rs2]. En dom om væsentligt andre forhold, fx trafikstøj, kan ikke begrunde genoptagelse [a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs3]. En korrektion af et kontrolmålepunkt, der ikke ændrer støjvilkårene, gør heller ikke [cf7d50cc-8e9c-4965-a7c6-833b234c5e8e#rs3]. Manglende omtale af en orienterende måling, der ikke ville have ført til andet resultat, er ingen væsentlig sagsbehandlingsfejl [f2de819b-fb8e-41cc-b76d-49f99bbf1734#rs2]; det udsagn bygger dog på et ikke-verificeret citat. Ved væsentligt ændrede faktiske forhold henvises til, at tilsynsmyndigheden kan træffe ny påklagelig afgørelse [aca7ad73-6939-431d-9bec-6ae29c242e87#rs2].",
    "udvikling": null,
-   "styrke": "fast_praksis",
+   "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
@@ -492,19 +478,42 @@
     "a4991fe9-ff83-4003-9c65-e2a962caa3fb#rs3"
    ],
    "afvigende": [],
-   "id": "pl-3367dcbc1e87e0d27b66-12",
+   "id": "pl-3367dcbc1e87e0d27b66-11",
    "periode_fra": "2001-10-05",
    "periode_til": "2022-06-23",
    "senest_bekraeftet": "2022-06-23",
    "lovskift_efter": []
   },
   {
+   "titel": "Vindmøllestøj — bekendtgørelsens ordning og kumulativ støj",
+   "gaeldende_praksis": "Stiller en VVM-tilladelse alene vilkår om dokumentation for overholdelse af vindmøllebekendtgørelsens støjkrav, følger kravene af bekendtgørelsen, og tilsynet sker efter den [aaf4b8e2-79c2-4592-81a3-d8575b969206#rs2]. Vilkår skal henvise til den bekendtgørelse, der gælder, når plangrundlag og tilladelse foreligger, selv om grænseværdierne er identiske [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs12]. Det følger af lovskiftet i 2015 og er ikke en praksisændring. Påbud om målinger skal følge bekendtgørelsens ordning [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs12]. Påbud om støjmålinger kan bygge på tilsynsmyndighedens orienterende målinger, men ved lavfrekvent støj skal orientering nr. 9/1997 inddrages [8221a08e-297e-4537-ac41-af2d7639133c#rs3]. Ved kumulativ støj kan kildestyrkedata fra et støjkatalog over ældre møller anvendes, når en eksisterende måling mangler oktavbåndsfordelinger [2df9fcfe-9fac-47ce-8f3b-54b281883d7a#rs3][75c5dd5a-ad21-410a-9222-f7732c847d63#rs4].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs12",
+    "2df9fcfe-9fac-47ce-8f3b-54b281883d7a#rs3",
+    "8221a08e-297e-4537-ac41-af2d7639133c#rs3"
+   ],
+   "stoettende": [
+    "aaf4b8e2-79c2-4592-81a3-d8575b969206#rs2",
+    "75c5dd5a-ad21-410a-9222-f7732c847d63#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-3367dcbc1e87e0d27b66-12",
+   "periode_fra": "2016-02-03",
+   "periode_til": "2021-12-22",
+   "senest_bekraeftet": "2021-12-22",
+   "lovskift_efter": []
+  },
+  {
    "titel": "Lavfrekvent støj, infralyd og vibrationer",
-   "gaeldende_praksis": "Infralyd kan vurderes ved omregning af allerede målte værdier til G-vægtet niveau uden særskilt måling [a11f8d48-2b17-49c4-baf0-4034887ddf64#rs4]. Klages der over lavfrekvent støj, bør tilsynsmyndigheden måle vibrationer og efterprøve godkendelsens vibrationsvilkår, da vibrationer erfaringsvis kan være årsag [a11f8d48-2b17-49c4-baf0-4034887ddf64#rs6]. Overholdelse af grænseværdierne for lavfrekvent støj, infralyd og vibrationer forudsætter, at målte værdier er mindre end eller lig med grænseværdien, også i kontrolsituationen. Jævnligt forekommende situationer som nødstop anses som normal drift [4fe37d1a-4a1b-4a47-ab40-69cfbb780dc6#rs5]. Vilkår om vibrationer er ikke krævet, hvor en ændring ikke sandsynligt giver vibrationsgivende aktiviteter [dc69de14-98c3-49bc-8a52-c13969e7dbb7#rs4]. Praksis er sparsom.",
+   "gaeldende_praksis": "Infralyd kan vurderes ved omregning af allerede målte lavfrekvente værdier til G-vægtet niveau uden særskilt måling [a11f8d48-2b17-49c4-baf0-4034887ddf64#rs4]. Da vibrationer erfaringsvis kan give lavfrekvent støj, bør tilsynsmyndigheden ved klager efterprøve vibrationsvilkår ved målinger [a11f8d48-2b17-49c4-baf0-4034887ddf64#rs6]. Overholdelse af grænser for lavfrekvent støj, infralyd og vibrationer kræver, at målte værdier er mindre end eller lig med grænseværdien. Jævnligt forekommende driftssituationer, fx nødstop, anses som normal drift [4fe37d1a-4a1b-4a47-ab40-69cfbb780dc6#rs5]. Der fastsættes ikke vilkår om vibrationer, når der ikke er sandsynlighed for vibrationsgivende aktiviteter [dc69de14-98c3-49bc-8a52-c13969e7dbb7#rs4].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse i linjen er fra 2014.",
+   "aktualitet_begrundelse": "Den nyeste afgørelse på området er fra 2014.",
    "ledende": [
     "4fe37d1a-4a1b-4a47-ab40-69cfbb780dc6#rs5",
     "a11f8d48-2b17-49c4-baf0-4034887ddf64#rs6"
@@ -521,25 +530,24 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Støj fra vindmøller — bekendtgørelsens krav og beregningsgrundlag",
-   "gaeldende_praksis": "Når en VVM-tilladelse alene stiller vilkår om dokumentation for overholdelse af vindmøllebekendtgørelsen, følger støjkravene af bekendtgørelsen. Tilsynet sker derfor efter denne [aaf4b8e2-79c2-4592-81a3-d8575b969206#rs2]. Er plangrundlag og tilladelse vedtaget efter ikrafttrædelsen af en ny vindmøllebekendtgørelse, skal vilkårene henvise til den nye bekendtgørelse, også selv om grænseværdierne er identiske. Målepåbud skal følge bekendtgørelsens ordning [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs12]. Ved beregning af kumulativ støj kan myndigheden bruge kildestyrkedata fra et støjkatalog over ældre møller af samme type. Det gælder, når en eksisterende måling mangler oktavbåndsfordelinger [2df9fcfe-9fac-47ce-8f3b-54b281883d7a#rs3][75c5dd5a-ad21-410a-9222-f7732c847d63#rs4]. Praksis er sparsom.",
+   "titel": "Diffuse lugtkilder — kontrol og OML-beregning",
+   "gaeldende_praksis": "Lugt fra diffuse kilder, fx planlagre, kontrolleres ved tilsynsmyndighedens vurdering af, om der er væsentlige lugtgener uden for virksomheden. Kontrollen sker ikke ved repræsentative luftprøver, da standardiserede metoder mangler [c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs3][15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4]. Diffuse kilder indgår derfor ikke i OML-beregningen [ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs6][15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4]. OML-beregningen foretages ud fra lugtcentrum ved afkastet [15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs12",
-    "2df9fcfe-9fac-47ce-8f3b-54b281883d7a#rs3"
+    "15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4",
+    "c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs3"
    ],
    "stoettende": [
-    "aaf4b8e2-79c2-4592-81a3-d8575b969206#rs2",
-    "75c5dd5a-ad21-410a-9222-f7732c847d63#rs4"
+    "ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs6"
    ],
    "afvigende": [],
    "id": "pl-3367dcbc1e87e0d27b66-14",
-   "periode_fra": "2016-02-03",
-   "periode_til": "2021-12-22",
-   "senest_bekraeftet": "2021-12-22",
+   "periode_fra": "2021-01-29",
+   "periode_til": "2024-08-09",
+   "senest_bekraeftet": "2024-08-09",
    "lovskift_efter": []
   }
  ]

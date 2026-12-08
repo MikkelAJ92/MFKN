@@ -6,7 +6,7 @@
   "key": "klagenaevn",
   "klynge": 4
  },
- "antal_udsagn": 82,
+ "antal_udsagn": 85,
  "input_ids": [
   "e97d9a60-bece-4e46-bb98-69b0da359868#rs7",
   "b7f30b00-39ef-4086-b851-eb6e09acd26b#rs8",
@@ -16,6 +16,9 @@
   "2e84b23d-52cc-4cec-9e2a-cc68fe2caa99#rs3",
   "52384b25-f219-49d0-a952-48f9adfb88e5#rs1",
   "21367075-0081-4d1a-b88f-6942f0995ffb#rs2",
+  "d198bd4e-d642-4cf6-90ae-db9038177734#rs3",
+  "7a9b48be-a582-4582-8896-19072e1882bd#rs1",
+  "c52917ec-fe7a-43e7-bd24-1a4ab76591d7#rs4",
   "a03637cb-5b5b-487d-a9f8-c70a773d0a3f#rs4",
   "233aa491-335e-4606-8509-2a82debbc924#rs1",
   "558f1771-1ad8-49f1-b9b0-01f70831b545#rs2",
@@ -91,48 +94,72 @@
   "32b145cd-7f2f-4a56-84ed-bc41d04ae8a9#rs1",
   "5e1a4a18-72ab-4f08-8a0e-04b6d36fb134#rs1"
  ],
- "input_hash": "cfd3d2453cc0790e",
+ "input_hash": "222e79f4e2b76390",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_01839Zz1sK7yFxP3Y5GPqsRF",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 35706,
-  "output_tokens": 8850,
+  "input_tokens": 36981,
+  "output_tokens": 10636,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-08T06:57:01",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Prøvelsens omfang ved screeningsafgørelser og afgørelser om, at et projekt ikke er omfattet af miljøvurderingsloven – kun retlige spørgsmål\",\"gaeldende_praksis\":\"Ved klager over screeningsafgørelser efter miljøvurderingslovens § 21 prøver nævnet efter § 49, stk. 1, kun retlige spørgsmål [U14][U19][U20][U30][U42][U52][U69]. De retlige spørgsmål omfatter afgørelsens lovlighed og gyldighed, herunder fortolkning af lovbestemmelser og overholdelse af forvaltningsretlige regler om saglighed, lighed, proportionalitet, habilitet, begrundelse og sagens oplysning [U34][U38][U39][U41][U46][U49][U66][U75][U79]. Nævnet kan ikke prøve myndighedens skønsmæssige vurdering og afvejning eller tage stilling til, om en lovlig afgørelse er hensigtsmæssig eller rimelig, fx over for omboendes interesser [U40][U50][U77][U80]. Begrundelsen er, at miljøvurderingsloven ikke sætter grænser for, hvad myndigheden kan beslutte af politiske, økonomiske eller andre grunde, men alene stiller krav til beslutningsgrundlaget og procedurerne [U12][U13][U73][U80]. Derfor afvises klagepunkter om alternative løsninger og placeringer, projektets hensigtsmæssighed og nødvendighed, ejendomsværditab, erstatning og ekspropriation [U9][U12][U21][U73]. Det samme gælder placering i OSD og forholdet til fingerplan, lokalplan og kommunal grundvandsstrategi [U13], ønsker om andre spredningsberegninger end vejledningens [U21] og spørgsmålet om, hvorvidt der i stedet burde vedtages et nyt vandløbsregulativ [U38]. En screening er en foreløbig vurdering, hvor myndigheden har et vist spillerum. Behov for mere indgående undersøgelser taler dog for miljøvurderingspligt [U14][U47]. Nævnet kan begrænse prøvelsen til de påklagede eller væsentligste forhold [U30][U39][U79]. Efter nævnets praksis kan også afgørelser om, at et projekt ikke er omfattet af miljøvurderingsloven, påklages, herunder indirekte afgørelser. Prøvelsen er her ligeledes retlig [U27][U28][U31][U60]. Samme retlige prøvelse blev anvendt på screeningsafgørelser efter den dagældende planlovs § 58 c, stk. 1, nr. 2 [U11]. Udfaldet afhænger i praksis af, om klagepunkterne kan henføres til retlige mangler, især i begrundelse eller sagsoplysning, eller kun angår hensigtsmæssighed.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U38\",\"U34\",\"U47\",\"U79\",\"U80\"],\"stoettende\":[\"U9\",\"U11\",\"U12\",\"U13\",\"U14\",\"U19\",\"U20\",\"U21\",\"U27\",\"U28\",\"U30\",\"U31\",\"U39\",\"U40\",\"U41\",\"U42\",\"U46\",\"U49\",\"U50\",\"U52\",\"U60\",\"U66\",\"U69\",\"U73\",\"U75\",\"U77\"],\"afvigende\":[]},{\"titel\":\"Prøvelse af miljøvurdering og ikke-omfattet-afgørelser for planer, der ikke er udarbejdet i henhold til lov (miljøvurderingslovens § 48, stk. 4)\",\"gaeldende_praksis\":\"Er en plan ikke udarbejdet i henhold til lov, eller giver den underliggende lov ikke klageadgang, prøver nævnet kun retlige spørgsmål. Det gælder både klager over miljøvurderingen eller screeningen af planen og klager over afgørelser om, at planen ikke er omfattet af loven [U5][U15][U24][U43][U45][U71][U72]. Prøvelsen omfatter lovlighed og gyldighed, herunder lovfortolkning og grundsætninger om saglighed, lighed og proportionalitet [U33][U82]. Det omfatter også, om miljørapporten opfylder § 12 og bilag 4 [U24]. Planens indhold, dens tilblivelse, dens hensigtsmæssighed og myndighedens skønsmæssige afvejninger prøves ikke [U15][U24][U44][U45][U71][U72]. Det gælder også, når klagen angår en bekendtgørelses proportionalitet [U15]. Om et dokument (strategi, udviklingsplan mv.) er en plan i lovens forstand, er derimod et retligt spørgsmål, som nævnet prøver [U43][U44][U45][U71]. Nævnet kan begrænse prøvelsen til de væsentligste forhold [U33].\",\"udvikling\":\"Linjen blev anvendt efter den dagældende lov om miljøvurdering af planer og programmer i 2018 [U5]. Den er videreført uændret efter miljøvurderingslovens §§ 48, stk. 3 og 4, fra 2021 [U15][U24] og frem til 2026 [U82]. Skiftet af lovgrundlag har ikke ændret prøvelsens indhold.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U44\",\"U71\",\"U33\",\"U24\"],\"stoettende\":[\"U5\",\"U15\",\"U43\",\"U45\",\"U72\",\"U82\"],\"afvigende\":[]},{\"titel\":\"Prøvelse af VVM-tilladelser og VVM-redegørelser efter de dagældende planlovsregler (overgangssager)\",\"gaeldende_praksis\":\"For projekter, der er omfattet af de dagældende VVM-regler i planloven, kan nævnet prøve VVM-tilladelsen fuldt ud, dvs. både retlige og skønsmæssige spørgsmål. VVM-redegørelsen kan derimod alene prøves retligt [U3][U8][U18][U22]. Det er et retligt spørgsmål, om VVM-bekendtgørelsens mindstekrav til redegørelsen er opfyldt, også som fastlagt i EU-Domstolens praksis [U22]. Det samme gælder, om habitat- og fuglebeskyttelsesdirektivet er overholdt [U3][U17][U18]. Hensigtsmæssighed og rimelighed over for omboendes interesser kan ikke prøves retligt [U8][U17]. Efter miljøvurderingslovens § 57, stk. 8, gælder de dagældende regler også for nævnets prøvelse, når ansøgningen er indgivet før lovens ikrafttræden [U17]. Tilsvarende behandles klager over screeningsafgørelser efter havmiljøloven, der er truffet før miljøvurderingslovens ikrafttræden, efter de hidtidige regler. Her omfattede prøvelsen også skønsmæssige spørgsmål, fordi havmiljøloven ikke begrænsede prøvelsen [U6]. Afgørende er således tidspunktet for anmeldelse eller afgørelse og den dagældende hjemmels udformning.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Praksis er bekræftet senest i 2022, men angår alene overgangssager efter de regler, der gjaldt før miljøvurderingslovens ikrafttræden i 2017, og har derfor aftagende betydning.\",\"ledende\":[\"U17\",\"U22\",\"U18\"],\"stoettende\":[\"U3\",\"U8\",\"U6\"],\"afvigende\":[]},{\"titel\":\"Afgørelsesbegrebet – procesledende beslutninger, varslinger og orienteringer kan ikke påklages\",\"gaeldende_praksis\":\"Nævnet kan kun behandle en sag, hvis der er truffet en afgørelse i forvaltningsretlig forstand i første instans, som kan påklages efter den øvrige lovgivning. Det vil sige en retsakt, der fastsætter, hvad der er eller skal være ret i det foreliggende tilfælde [U7][U25][U54][U81]. Beslutninger, der træffes som led i forberedelsen og tilrettelæggelsen af en sag, herunder om sagsoplysningsskridt, er procesledende og ikke afgørelser. Der lægges navnlig vægt på, om beslutningen i sig selv afslutter sagen og har selvstændig retsvirkning for klager [U54][U59]. Som ikke-afgørelser er anset: varsling af geotekniske undersøgelser og feltundersøgelser til brug for en VVM-undersøgelse [U7]; et undersøgelsespåbud efter miljøbeskyttelseslovens § 72 forud for en eventuel afgørelse efter § 42 [U23]; en generel orientering om ændret screeningspraksis uden stillingtagen til konkrete planer [U25]; en beslutning om at gennemføre en habitatkonsekvensvurdering [U54][U55][U56][U57]; en beslutning om forberedende undersøgelser forud for ekspropriation [U59]; og udsendelse af ansøgningsmateriale i høring [U81]. Klager henvises til at påklage den senere afgørelse [U23]. Det bemærkes, at U54–U57 er truffet samme dag om samme havbrug og reelt udtrykker én stillingtagen.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U54\",\"U59\",\"U81\",\"U25\",\"U7\"],\"stoettende\":[\"U23\",\"U55\",\"U56\",\"U57\"],\"afvigende\":[]},{\"titel\":\"Klagefrist for afgørelser om, at et projekt eller en plan ikke er omfattet af miljøvurderingsloven, herunder indirekte afgørelser\",\"gaeldende_praksis\":\"Miljøvurderingsloven fastsætter ikke en klagefrist for afgørelser om, at et projekt eller en plan ikke er omfattet af loven. Nævnet anvender derfor den generelle 4-ugersfrist i forretningsordenens § 7, stk. 1 [U62][U64][U65][U74]. Fristen regnes fra meddelelsen. Ved offentlig bekendtgørelse regnes den altid fra bekendtgørelsen [U62][U63][U74]. Har kommunen ikke truffet en udtrykkelig afgørelse efter loven, anses en indirekte afgørelse om, at der ikke er tale om et projekt, for truffet senest ved kommunens afgørelse om projektet. Det kan være en landzonetilladelse [U63], en byggetilladelse [U65][U76] eller en afgørelse om jordforbedring [U70]. Det kan også være kommunens tilkendegivelse [U64]. Fristen løber fra byggetilladelsen, også for projektdele som udledning af kølevand, der først senere får særskilt tilladelse [U78]. Praksis om fristoverskridelse er restriktiv. Der ses kun i særlige tilfælde bort fra en overskridelse, og der kan lægges vægt på overskridelsens længde, undskyldelige omstændigheder som mangelfuld klagevejledning og hensynet til parter med modstående interesser [U70]. I alle sager var overskridelsen betydelig, og klagen blev afvist.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U78\",\"U70\",\"U63\",\"U62\"],\"stoettende\":[\"U64\",\"U65\",\"U74\",\"U76\"],\"afvigende\":[]},{\"titel\":\"Rammerne for prøvelsen efter mfkn-lovens § 11 – begrænsning til påklagede forhold og inddragelse af egen drift\",\"gaeldende_praksis\":\"Nævnet kan begrænse sin prøvelse til de påklagede og de væsentligste forhold. Efter forarbejderne har nævnet dog mulighed for og efter omstændighederne pligt til at inddrage andre forhold, navnlig overholdelse af EU-ret [U10][U26][U35]. Nævnet har således af egen drift prøvet beskyttelsen af bilag IV-arter [U10]. Det har også prøvet, om et dokument overhovedet er en plan i miljøvurderingslovens forstand, og har i så fald undladt at behandle de øvrige klagepunkter [U26][U35]. Desuden har nævnet af egen drift inddraget en manglende habitatvurdering efter habitatbekendtgørelsens § 6, som anses for en væsentlig retlig mangel [U16], og prøvet begrundelseskravet i forvaltningslovens §§ 22 og 24 [U4]. Omvendt er prøvelsen afgrænset til genstanden for den påklagede afgørelse. Klagepunkter om en anden afgørelse, fx en separat udledningstilladelse, prøves ikke [U58]. Det samme gælder forhold uden for afgørelsens tema, fx myndighedens målehyppighed i en sag om miljøskade efter miljøbeskyttelseslovens § 73 f [U37]. Om nævnet inddrager et forhold af egen drift, afhænger af, om forholdet er afgørende for sagen eller angår væsentlige EU-retlige krav.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U16\",\"U10\",\"U35\",\"U58\"],\"stoettende\":[\"U4\",\"U26\",\"U37\"],\"afvigende\":[]},{\"titel\":\"Ophævelse af screenings- og ikke-omfattet-afgørelser som uaktuelle\",\"gaeldende_praksis\":\"Nævnet ophæver en screeningsafgørelse eller en (indirekte) ikke-omfattet-afgørelse som ikke længere aktuel, når projektet som ansøgt ikke længere kan realiseres. Det gælder, når nævnet har ophævet den tilladelse efter miljøbeskyttelseslovens § 19, som projektet forudsætter [U51][U53]. Det gælder også, når nævnet har ophævet tilladelsen med henblik på behandling efter en anden procedure, her kystbeskyttelseslovens kapitel 1 a [U68]. Endelig gælder det, når myndigheden har oplyst, at den vil træffe en ny afgørelse efter loven, som kan påklages selvstændigt [U29]. Nævnet kan tage stilling til aktualiteten af egen drift [U53][U68]. Det afgørende er, om projektet som ansøgt fortsat kan realiseres, eller om en ny afgørelse vil afløse den påklagede.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U53\",\"U68\",\"U29\"],\"stoettende\":[\"U51\"],\"afvigende\":[]},{\"titel\":\"Klagepunkter om projektets udformning og hensigtsmæssighed ved § 25-tilladelser\",\"gaeldende_praksis\":\"Ved klager over § 25-tilladelser efter miljøvurderingsloven ligger klagepunkter om projektets udformning og hensigtsmæssighed uden for nævnets prøvelse. Det gælder fx afstand til naboer, placering af transformere og afgræsning [U36], arealets egnethed til solceller og alternative anvendelser [U67]. Begrundelsen er, at miljøvurderingsreglerne ikke fastlægger grænser for, hvad myndigheden kan beslutte af politiske, økonomiske eller andre grunde, men alene stiller krav til beslutningsgrundlaget og procedurerne [U36][U67]. Praksis bygger på få afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U67\",\"U36\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Begrænset prøvelse og betydelig vægt til førsteinstansen ved VE-projekter (mfkn-lovens § 11, stk. 1, 2.–3. pkt.)\",\"gaeldende_praksis\":\"Ved klager over afgørelser med betydning for vindmølle- eller solcelleprojekter skal nævnet begrænse prøvelsen til de påklagede forhold. Førsteinstansens vurdering af hensynet til behovet for vedvarende energianlæg skal indgå med betydelig vægt. Det er anvendt på en § 25-tilladelse til et landanlæg til en havvindmøllepark [U61]. Praksis består af én afgørelse.\",\"udvikling\":\"Reglen følger af lovændringen pr. 1. juli 2024 (lov nr. 640 af 11. juni 2024) og er ikke en ændring af nævnets praksis. Den er første gang anvendt i 2026 [U61].\",\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U61\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Nævnets sammensætning i større og principielle sager (Natur- og Miljøklagenævnet)\",\"gaeldende_praksis\":\"Under Natur- og Miljøklagenævnet blev sager med overvejende komplicerede tekniske problemstillinger efter den klare hovedregel behandlet af de sagkyndige medlemmer. Et kombinationsnævn kunne kun nedsættes i ganske særlige tilfælde [U2]. Ved større og principielle afgørelser forstod nævnet afgørelser, hvor væsentlige miljø- eller naturværdier skal afvejes mod andre væsentlige beskyttelsesværdige interesser, herunder afgørelser af særligt vidtrækkende økonomisk betydning. Det var ikke tilfældet, hvor afgørelsen alene indebar krav om supplerende dokumentation [U1]. Praksis er sparsom og knyttet til den dagældende nævnslov.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2015 og 2016 og bygger på lov om Natur- og Miljøklagenævnet, som blev afløst af Miljø- og Fødevareklagenævnet i 2017.\",\"ledende\":[\"U2\",\"U1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Prøvelse af regionale råstofplaner\",\"gaeldende_praksis\":\"Regionsrådets vedtagelse af en råstofplan kan efter råstoflovens § 13, stk. 1, 2. pkt., kun påklages for så vidt angår retlige spørgsmål. Nævnet prøver, om planen er lovligt vedtaget og tilvejebragt efter råstoflovens kapitel 3 [U32][U48], og om den tilhørende miljøvurdering overholder miljøvurderingsloven [U48]. Klager over, at planen burde have et andet indhold, over dens hensigtsmæssighed eller over den konkrete interesseafvejning er skønsmæssige og kan ikke efterprøves [U32][U48].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U48\",\"U32\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:32",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Afgørelsesbegrebet – procesledende beslutninger, varslinger og orienteringer kan ikke påklages\",\"gaeldende_praksis\":\"Nævnet kan kun behandle en sag, når der i første instans er truffet en afgørelse i forvaltningsretlig forstand, som kan påklages efter den øvrige lovgivning, dvs. en retsakt, der fastsætter, hvad der er eller skal være ret i det foreliggende tilfælde [U7] [U28] [U84]. Beslutninger truffet som led i forberedelsen og tilrettelæggelsen af en sag, herunder om sagsoplysningsskridt, er procesledende beslutninger og ikke afgørelser. Der lægges navnlig vægt på, om beslutningen i sig selv afslutter sagen, og om den har selvstændig retsvirkning for klager [U57] [U58] [U59] [U60] [U62]. Som ikke-afgørelser er anset: varsling af geotekniske undersøgelser og feltundersøgelser til brug for en VVM-undersøgelse [U7], et undersøgelsespåbud efter miljøbeskyttelseslovens § 72 forud for en eventuel afgørelse efter § 42 [U26], en generel orientering om ændret screeningspraksis uden stillingtagen til konkrete planer [U28], en beslutning om at gennemføre en habitatkonsekvensvurdering [U57] [U58] [U59] [U60], en beslutning om at igangsætte forberedende undersøgelser forud for ekspropriation [U62] og udsendelse af ansøgningsmateriale i høring [U84]. Det afgørende er, om myndigheden har taget endelig stilling til retsforholdet. Klager over de materielle spørgsmål henvises til den senere afgørelse, som kan påklages selvstændigt [U26]. Udfaldet har i alle sager været afvisning.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U57\",\"U62\",\"U84\",\"U7\",\"U28\"],\"stoettende\":[\"U26\",\"U58\",\"U59\",\"U60\"],\"afvigende\":[]},{\"titel\":\"Prøvelsesintensitet ved screeningsafgørelser og ikke-omfattet-afgørelser for projekter (miljøvurderingslovens § 49, stk. 1)\",\"gaeldende_praksis\":\"Ved klager over screeningsafgørelser efter miljøvurderingslovens § 21 prøver nævnet kun retlige spørgsmål. Det er afgørelsens lovlighed og gyldighed, herunder fortolkning af lovbestemmelser og overholdelse af forvaltningsretlige regler om saglighed, lighed, proportionalitet, habilitet, begrundelse og sagens oplysning [U9] [U22] [U37] [U41] [U69] [U78] [U82]. Nævnet kan ikke tage stilling til myndighedens skønsmæssige vurdering og afvejning eller til, om en lovlig afgørelse er hensigtsmæssig eller rimelig, fx over for omboendes interesser [U23] [U43] [U44] [U45] [U49] [U52] [U53] [U55] [U72] [U80]. En screening er en foreløbig vurdering på grundlag af bygherrens oplysninger og foreliggende viden. Myndigheden har derfor et vist spillerum, men et behov for mere indgående undersøgelser taler for miljøvurderingspligt [U17] [U50]. Nævnet kan begrænse prøvelsen til de påklagede eller de væsentligste forhold [U33] [U42] [U52] [U82]. Samme retlige prøvelse gælder afgørelser om, at et projekt ikke er omfattet af miljøvurderingsloven. Sådanne afgørelser – også indirekte afgørelser – kan efter nævnets praksis påklages [U30] [U31] [U34] [U63]. Den samme ramme blev anvendt på screeningsafgørelser efter den dagældende planlovs § 58 c, stk. 1, nr. 2 [U14]. Den retlige prøvelse kan føre til ophævelse, når kravene til begrundelse eller sagens oplysning ikke er opfyldt [U33] [U42] [U82] [U63].\",\"udvikling\":\"Praksis er formuleret ensartet fra 2021 til 2026. Henvisningen til den dagældende planlovs § 58 c i 2021 [U14] afspejler alene de hidtil gældende regler og er ikke en praksisændring. Opregningen af de omfattede forvaltningsretlige krav (habilitet, begrundelse, sagens oplysning) er blevet mere udførlig i nyere afgørelser [U41] [U69] [U78], uden at rammen er ændret.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U41\",\"U50\",\"U17\",\"U82\",\"U31\",\"U69\"],\"stoettende\":[\"U9\",\"U14\",\"U22\",\"U23\",\"U30\",\"U33\",\"U34\",\"U37\",\"U42\",\"U43\",\"U44\",\"U45\",\"U49\",\"U52\",\"U53\",\"U55\",\"U63\",\"U72\",\"U78\",\"U80\"],\"afvigende\":[]},{\"titel\":\"Alternativer, hensigtsmæssighed og projektudformning falder uden for prøvelsen af miljøvurderingsafgørelser\",\"gaeldende_praksis\":\"Miljøvurderingsloven sætter ikke grænser for, hvad myndighederne kan beslutte af politiske, økonomiske eller andre grunde. Loven stiller alene krav til beslutningsgrundlaget og procedurerne [U11] [U15] [U16] [U83]. Klagepunkter af den karakter kan derfor ikke føre til et andet resultat ved prøvelse af screeningsafgørelser. Det gælder klagepunkter om alternative løsninger eller placeringer, et projekts hensigtsmæssighed eller nødvendighed, affaldshierarkiet, ejendomsværditab, erstatning eller ekspropriation, placering i OSD i forhold til fingerplan, lokalplan og grundvandsstrategi samt behov for andre generelle spredningsberegninger end vejledningens [U11] [U12] [U15] [U16] [U24] [U76]. Samme tilgang anvendes ved klager over § 25-tilladelser. Klagepunkter om projektets udformning (afstand til naboer, placering af transformere, afgræsning) og om arealets egnethed til solceller eller alternative anvendelser anses for hensigtsmæssighedsspørgsmål uden for nævnets prøvelse [U39] [U70]. Afgørende er, om klagepunktet angår beslutningsgrundlaget og proceduren eller selve indholdet af myndighedens valg.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U11\",\"U16\",\"U70\",\"U76\"],\"stoettende\":[\"U12\",\"U15\",\"U24\",\"U39\",\"U83\"],\"afvigende\":[]},{\"titel\":\"Planer, der ikke er udarbejdet i henhold til lov (miljøvurderingslovens § 48, stk. 4) – alene retlig prøvelse\",\"gaeldende_praksis\":\"Er en plan eller et program ikke udarbejdet i henhold til lov, eller kan den ikke påklages efter den pågældende lov, prøver nævnet kun retlige spørgsmål. Det gælder både klager over miljøvurderingen eller miljørapporten og klager over afgørelser om, at planen ikke skal miljøvurderes eller ikke er omfattet af loven [U5] [U18] [U27] [U36] [U46] [U75] [U85]. Prøvelsen omfatter lovlighed og gyldighed, herunder lovfortolkning, grundsætninger om saglighed, lighed og proportionalitet samt om miljørapporten indeholder de krævede oplysninger efter § 12 og bilag 4 [U27] [U36] [U85]. Nævnet prøver ikke planens indhold, tilblivelse, hensigtsmæssighed eller myndighedens skønsmæssige afvejninger [U18] [U27] [U47] [U48] [U74] [U75]. Om et dokument er en plan i miljøvurderingslovens forstand, er et retligt spørgsmål, som nævnet prøver [U46] [U47] [U48] [U74]. Nævnet kan begrænse prøvelsen til de væsentligste forhold [U36].\",\"udvikling\":\"Allerede i 2018 prøvede nævnet efter den dagældende lov om miljøvurdering af planer og programmer § 16, stk. 2, kun retlige spørgsmål ved planer, der ikke var udarbejdet i henhold til lov [U5]. Efter miljøvurderingsloven (§ 48, stk. 3 og 4) er samme ramme fulgt fra 2021 til 2026 [U18] [U85]. Skiftet af hjemmel er ikke en praksisændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U47\",\"U74\",\"U27\",\"U85\"],\"stoettende\":[\"U5\",\"U18\",\"U36\",\"U46\",\"U48\",\"U75\"],\"afvigende\":[]},{\"titel\":\"Klagefrist for afgørelser om, at et projekt eller en plan ikke er omfattet af miljøvurderingsloven – herunder indirekte afgørelser\",\"gaeldende_praksis\":\"Miljøvurderingsloven fastsætter ikke en klagefrist for afgørelser om, at et projekt eller en plan ikke er omfattet af loven. Nævnet anvender derfor den generelle 4-ugersfrist i forretningsordenens § 7, stk. 1. Fristen regnes fra meddelelsen eller, ved offentlig bekendtgørelse, altid fra bekendtgørelsen [U65] [U77] [U66]. Hvornår en indirekte afgørelse anses for truffet, afhænger af de konkrete tilladelser. Har kommunen ikke truffet en udtrykkelig afgørelse efter miljøvurderingsloven, anses den indirekte afgørelse om, at der ikke er tale om et projekt, for truffet senest ved meddelelsen af landzonetilladelsen [U66], byggetilladelsen [U68] [U79] eller kommunens afgørelse om projektet [U73]. I et konkret tilfælde fastlagde nævnet tidspunktet til senest datoen for kommunens tilkendegivelse [U67]. Den indirekte afgørelse anses for truffet ved byggetilladelsen, også for dele af projektet, der først senere får særskilt tilladelse, fx udledning af kølevand [U81]. Praksis om fristoverskridelser er restriktiv, og der ses kun bort fra en overskridelse i særlige tilfælde. Der kan lægges vægt på overskridelsens længde, undskyldelige omstændigheder, herunder korrekt klagevejledning, og hensynet til parter med modstående interesser [U73]. I alle sager var fristen overskredet med måneder eller år, og klagen blev afvist.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U73\",\"U81\",\"U66\",\"U65\"],\"stoettende\":[\"U67\",\"U68\",\"U77\",\"U79\"],\"afvigende\":[]},{\"titel\":\"Ophævelse af screenings- og ikke-omfattet-afgørelser som uaktuelle\",\"gaeldende_praksis\":\"Nævnet kan af egen drift tage stilling til, om en screeningsafgørelse eller en indirekte ikke-omfattet-afgørelse fortsat er aktuel, og i så fald ophæve den [U56] [U71]. En screeningsafgørelse er anset for uaktuel, når nævnet har ophævet den tilladelse efter anden lovgivning, som projektet forudsætter, fx en tilladelse efter miljøbeskyttelseslovens § 19 [U54] [U56]. Det samme gælder, når nævnet har ophævet tilladelsen med henblik på, at projektet behandles efter en anden procedure [U71]. Afgørende er, at projektet som ansøgt ikke længere kan realiseres af bygherren. En indirekte ikke-omfattet-afgørelse er ligeledes ophævet som uaktuel, når myndigheden har oplyst, at den vil træffe en ny afgørelse efter miljøvurderingsloven, der kan påklages selvstændigt [U32]. Praksis bygger på få og faktuelt beslægtede sager.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U56\",\"U71\",\"U32\"],\"stoettende\":[\"U54\"],\"afvigende\":[]},{\"titel\":\"Begrænsning af prøvelsen og inddragelse af forhold af egen drift (mfkn-lovens § 11)\",\"gaeldende_praksis\":\"Nævnet kan efter § 11 begrænse prøvelsen til de påklagede og de væsentligste forhold. Efter forarbejderne har nævnet dog mulighed for og efter omstændighederne pligt til at inddrage andre forhold, navnlig overholdelse af EU-ret [U13] [U29] [U38]. På den baggrund har nævnet af egen drift prøvet beskyttelsen af bilag IV-arter ved en VVM-tilladelse [U13] og, om et dokument er en plan i miljøvurderingslovens forstand [U29] [U38]. Hvis det sidste er afgørende, kan nævnet undlade at behandle de øvrige klagepunkter [U38]. En manglende habitatvurdering efter habitatbekendtgørelsens § 6 er en væsentlig retlig mangel, som nævnet kan inddrage uden klage herover [U19]. Det samme gælder begrundelseskravet efter forvaltningsloven, hvor en mangelfuld begrundelse af analysevilkår generelt fører til ugyldighed [U4]. Omvendt har nævnet i flere sager afgrænset prøvelsen til enkelte væsentlige spørgsmål, fx støj, påvirkning af vandløb, screeningens omfang eller inddragelse af høringssvar [U33] [U36] [U42] [U82]. Hvornår der er pligt til at inddrage et forhold, beror på dets retlige vægt i den konkrete sag.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U13\",\"U19\",\"U38\",\"U4\"],\"stoettende\":[\"U29\",\"U33\",\"U36\",\"U42\",\"U82\"],\"afvigende\":[]},{\"titel\":\"Prøvelsens genstand – afgrænsning til den påklagede afgørelse\",\"gaeldende_praksis\":\"Nævnets prøvelse er afgrænset til det ansøgte, som det er behandlet i den påklagede afgørelse. Klagepunkter om en anden afgørelse, fx habitatkonsekvensvurderingen i en separat udledningstilladelse, kan ikke prøves i en klage over en tilslutningstilladelse [U61]. Tilsvarende omfatter prøvelsen af en afgørelse om miljøskade efter miljøbeskyttelseslovens § 73 f, stk. 1, kun spørgsmålet om, hvorvidt der foreligger en miljøskade, og ikke myndighedens overholdelse af krav til målehyppighed i vandområdet [U40]. Hvis en klage over en miljøgodkendelse alene bygger på påståede mangler ved en særskilt påklaget screeningsafgørelse, lægger nævnet sit resultat i screeningssagen til grund [U10]. Praksis er sparsom og knytter sig til konkrete sagskonstellationer.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U61\",\"U10\"],\"stoettende\":[\"U40\"],\"afvigende\":[]},{\"titel\":\"VVM-tilladelse og VVM-redegørelse efter de dagældende planlovsregler – fuld henholdsvis retlig prøvelse\",\"gaeldende_praksis\":\"Efter de dagældende planlovsregler (§ 58 c, stk. 1, henholdsvis § 58, stk. 1, nr. 3 og 4) prøver nævnet en VVM-tilladelse fuldt ud, dvs. både retlige og skønsmæssige spørgsmål. Den underliggende VVM-redegørelse prøves alene retligt [U3] [U8] [U20] [U21] [U25]. Det er et retligt spørgsmål, om VVM-bekendtgørelsens mindstekrav til redegørelsen, som fastlagt bl.a. i EU-Domstolens praksis, samt habitat- og fuglebeskyttelsesdirektivet er overholdt [U3] [U21] [U25]. Hensigtsmæssighed og rimelighed i forhold til omboendes interesser kan ikke prøves ved den retlige vurdering [U8] [U20] [U21].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Praksis angår kun sager behandlet efter de dagældende regler i overgangsperioden og er senest bekræftet i 2022.\",\"ledende\":[\"U21\",\"U25\",\"U3\"],\"stoettende\":[\"U8\",\"U20\"],\"afvigende\":[]},{\"titel\":\"Overgangsregler ved miljøvurderingslovens ikrafttræden – hvilke prøvelsesregler gælder\",\"gaeldende_praksis\":\"For klager over afgørelser truffet eller projekter anmeldt før miljøvurderingslovens ikrafttræden den 16. maj 2017 anvender nævnet de hidtil gældende regler, også om prøvelsens omfang. Nævnet har lagt overgangsbestemmelsernes formål til grund og anvendt miljøvurderingslovens § 57, stk. 8, på sin egen prøvelse, når ansøgningen er indgivet før lovens ikrafttræden [U20]. Hvis den dagældende hjemmel ikke begrænsede prøvelsen, som havmiljølovens § 51, stk. 1, nr. 1, omfatter prøvelsen af en screeningsafgørelse både retlige og skønsmæssige spørgsmål [U6]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Spørgsmålet har kun betydning for sager med afgørelser eller ansøgninger fra før maj 2017, og de seneste afgørelser er fra 2020-2021.\",\"ledende\":[\"U20\",\"U6\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Prøvelse af regionale råstofplaner\",\"gaeldende_praksis\":\"Regionsrådets vedtagelse af en råstofplan kan kun påklages for så vidt angår retlige spørgsmål, herunder om planen er lovligt vedtaget og tilvejebragt efter råstoflovens kapitel 3 [U35] [U51]. Nævnet prøver også, om den tilhørende miljøvurdering overholder miljøvurderingsloven [U51]. Klagepunkter om, at planen burde have haft et andet indhold, om dens hensigtsmæssighed eller om den konkrete interesseafvejning, er skønsmæssige og efterprøves ikke [U35] [U51]. Inden for den retlige prøvelse er der givet helt eller delvist medhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U51\",\"U35\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Begrænset prøvelse og betydelig vægt til første instans ved VE-projekter (mfkn-lovens § 11, stk. 1, 2.-3. pkt.)\",\"gaeldende_praksis\":\"Ved klager over afgørelser med betydning for vindmølle- eller solcelleprojekter skal nævnet begrænse prøvelsen til de påklagede forhold. Førsteinstansens vurdering af hensynet til behovet for vedvarende energianlæg skal indgå med betydelig vægt. Det er anvendt på en § 25-tilladelse til et landanlæg, der er en del af en havvindmøllepark [U64]. Praksis består af én afgørelse.\",\"udvikling\":\"Reglen følger af lovændringen pr. 1. juli 2024 og gælder kun førsteinstansafgørelser truffet efter ikrafttræden. Den er anvendt første gang i de foreliggende udsagn i 2026 [U64]. Før lovændringen blev hensigtsmæssighedsindsigelser mod solcelleprojekter afvist med henvisning til miljøvurderingsreglernes karakter af procedureregler [U39].\",\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U64\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Nævnets sammensætning – store nævn og kombinationsnævn (Natur- og Miljøklagenævnet)\",\"gaeldende_praksis\":\"Efter loven om Natur- og Miljøklagenævnet forstås ved større og principielle sager afgørelser, hvor hensynet til væsentlige miljø- eller naturværdier skal afvejes med andre væsentlige beskyttelsesværdige interesser, herunder afgørelser af særligt vidtrækkende økonomisk betydning. Det var ikke tilfældet, hvor afgørelsen alene indebar krav om supplerende dokumentation [U1]. Sager med overvejende komplicerede tekniske problemstillinger behandles efter den klare hovedregel af de sagkyndige medlemmer, og et kombinationsnævn kan kun nedsættes i ganske særlige tilfælde [U2]. Begge afgørelser har anlagt en restriktiv tilgang til de særlige sammensætninger.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2015-2016 efter loven om Natur- og Miljøklagenævnet, som blev afløst af Miljø- og Fødevareklagenævnet i 2017.\",\"ledende\":[\"U2\",\"U1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Prøvelsens omfang ved screeningsafgørelser og afgørelser om, at et projekt ikke er omfattet af miljøvurderingsloven – kun retlige spørgsmål",
-   "gaeldende_praksis": "Ved klager over screeningsafgørelser efter miljøvurderingslovens § 21 prøver nævnet efter § 49, stk. 1, kun retlige spørgsmål [6c5b4284-a943-440a-ac83-f45abf605c8b#rs5][46cd3a83-ed5f-4de1-bf24-f9be634e3197#rs1][ba30556e-7d10-4843-8607-f6118e6ef4fd#rs1][6b8ec3a1-b36e-40e6-ad10-acf1dccc1251#rs3][d5af14b2-0385-457d-a634-ce0617157e01#rs6][cb82a716-7f23-4601-b9b5-a34e09dc0389#rs5][84290a4c-4a49-469f-bbea-832579afcbed#rs2]. De retlige spørgsmål omfatter afgørelsens lovlighed og gyldighed, herunder fortolkning af lovbestemmelser og overholdelse af forvaltningsretlige regler om saglighed, lighed, proportionalitet, habilitet, begrundelse og sagens oplysning [57ee362c-8269-4490-afb3-dcd6a0c686b3#rs1][78032a15-4165-4b5c-a3e4-6af9b52c4355#rs1][c110062f-0c4b-4f39-96e4-600e82d3b662#rs3][1f50c8c1-f860-4fd3-8570-2a1c894c0e1e#rs2][c96e6d73-b5a1-4a7a-bb2c-787e8cba28f1#rs6][df57f506-3875-4bac-a4cb-00da6414df70#rs2][1a8a7efe-8b24-4835-add6-9a4d06c8150f#rs2][fe1f3f9b-08c6-498a-b28a-2c0489f22207#rs3][3e959c0c-a2be-487b-999e-bee51badab44#rs3]. Nævnet kan ikke prøve myndighedens skønsmæssige vurdering og afvejning eller tage stilling til, om en lovlig afgørelse er hensigtsmæssig eller rimelig, fx over for omboendes interesser [2b5f9eba-32dd-4612-be66-b89b4cd32e8c#rs2][fd49a932-5687-4213-93ee-506c30b15554#rs4][44ebdc4c-d41f-4613-9796-827eb3c5d59d#rs7][ea4faf0b-13d5-4c96-8bdf-cf516271f7e3#rs4]. Begrundelsen er, at miljøvurderingsloven ikke sætter grænser for, hvad myndigheden kan beslutte af politiske, økonomiske eller andre grunde, men alene stiller krav til beslutningsgrundlaget og procedurerne [b94e7c95-e714-4e01-9f75-63d13ae8c738#rs1][41878763-87b8-48b1-8cea-a1b74b134fbf#rs1][b2686b0b-0cb7-4334-af52-77adcc09cf48#rs1][ea4faf0b-13d5-4c96-8bdf-cf516271f7e3#rs4]. Derfor afvises klagepunkter om alternative løsninger og placeringer, projektets hensigtsmæssighed og nødvendighed, ejendomsværditab, erstatning og ekspropriation [a03637cb-5b5b-487d-a9f8-c70a773d0a3f#rs4][b94e7c95-e714-4e01-9f75-63d13ae8c738#rs1][053fa67d-f033-41ad-a79c-24e71cfc8bbd#rs5][b2686b0b-0cb7-4334-af52-77adcc09cf48#rs1]. Det samme gælder placering i OSD og forholdet til fingerplan, lokalplan og kommunal grundvandsstrategi [41878763-87b8-48b1-8cea-a1b74b134fbf#rs1], ønsker om andre spredningsberegninger end vejledningens [053fa67d-f033-41ad-a79c-24e71cfc8bbd#rs5] og spørgsmålet om, hvorvidt der i stedet burde vedtages et nyt vandløbsregulativ [78032a15-4165-4b5c-a3e4-6af9b52c4355#rs1]. En screening er en foreløbig vurdering, hvor myndigheden har et vist spillerum. Behov for mere indgående undersøgelser taler dog for miljøvurderingspligt [6c5b4284-a943-440a-ac83-f45abf605c8b#rs5][9fc1dee4-578e-4934-8c27-475ae04419ec#rs8]. Nævnet kan begrænse prøvelsen til de påklagede eller væsentligste forhold [6b8ec3a1-b36e-40e6-ad10-acf1dccc1251#rs3][c110062f-0c4b-4f39-96e4-600e82d3b662#rs3][3e959c0c-a2be-487b-999e-bee51badab44#rs3]. Efter nævnets praksis kan også afgørelser om, at et projekt ikke er omfattet af miljøvurderingsloven, påklages, herunder indirekte afgørelser. Prøvelsen er her ligeledes retlig [cb64ed77-9999-44ce-b5c4-04f31bd577e4#rs1][9eb8fdeb-411a-482d-a6f6-0e3c26e94e65#rs1][aa6ad7df-f231-4738-8b53-dc2fcddcfcb7#rs1][26bac803-90db-4328-a0f7-c5cae0a3a8dc#rs1]. Samme retlige prøvelse blev anvendt på screeningsafgørelser efter den dagældende planlovs § 58 c, stk. 1, nr. 2 [558f1771-1ad8-49f1-b9b0-01f70831b545#rs2]. Udfaldet afhænger i praksis af, om klagepunkterne kan henføres til retlige mangler, især i begrundelse eller sagsoplysning, eller kun angår hensigtsmæssighed.",
+   "titel": "Afgørelsesbegrebet – procesledende beslutninger, varslinger og orienteringer kan ikke påklages",
+   "gaeldende_praksis": "Nævnet kan kun behandle en sag, når der i første instans er truffet en afgørelse i forvaltningsretlig forstand, som kan påklages efter den øvrige lovgivning, dvs. en retsakt, der fastsætter, hvad der er eller skal være ret i det foreliggende tilfælde [52384b25-f219-49d0-a952-48f9adfb88e5#rs1] [f63963b0-aba3-47e3-97a8-7132f16512b4#rs1] [32b145cd-7f2f-4a56-84ed-bc41d04ae8a9#rs1]. Beslutninger truffet som led i forberedelsen og tilrettelæggelsen af en sag, herunder om sagsoplysningsskridt, er procesledende beslutninger og ikke afgørelser. Der lægges navnlig vægt på, om beslutningen i sig selv afslutter sagen, og om den har selvstændig retsvirkning for klager [03f1d68f-b999-4b90-8586-135895a6fc7c#rs1] [1b6124f4-9d07-4699-8e30-39f47b3081ca#rs1] [2c037c17-5a74-49fe-992b-7fd89f268f03#rs1] [6d512eb9-e055-4c22-a19c-0cefc36fa08f#rs1] [c12c1dcb-d620-4d65-a90e-a1d9394ab502#rs1]. Som ikke-afgørelser er anset: varsling af geotekniske undersøgelser og feltundersøgelser til brug for en VVM-undersøgelse [52384b25-f219-49d0-a952-48f9adfb88e5#rs1], et undersøgelsespåbud efter miljøbeskyttelseslovens § 72 forud for en eventuel afgørelse efter § 42 [1847d935-dc80-4b97-a13b-63655985b048#rs1], en generel orientering om ændret screeningspraksis uden stillingtagen til konkrete planer [f63963b0-aba3-47e3-97a8-7132f16512b4#rs1], en beslutning om at gennemføre en habitatkonsekvensvurdering [03f1d68f-b999-4b90-8586-135895a6fc7c#rs1] [1b6124f4-9d07-4699-8e30-39f47b3081ca#rs1] [2c037c17-5a74-49fe-992b-7fd89f268f03#rs1] [6d512eb9-e055-4c22-a19c-0cefc36fa08f#rs1], en beslutning om at igangsætte forberedende undersøgelser forud for ekspropriation [c12c1dcb-d620-4d65-a90e-a1d9394ab502#rs1] og udsendelse af ansøgningsmateriale i høring [32b145cd-7f2f-4a56-84ed-bc41d04ae8a9#rs1]. Det afgørende er, om myndigheden har taget endelig stilling til retsforholdet. Klager over de materielle spørgsmål henvises til den senere afgørelse, som kan påklages selvstændigt [1847d935-dc80-4b97-a13b-63655985b048#rs1]. Udfaldet har i alle sager været afvisning.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "78032a15-4165-4b5c-a3e4-6af9b52c4355#rs1",
-    "57ee362c-8269-4490-afb3-dcd6a0c686b3#rs1",
-    "9fc1dee4-578e-4934-8c27-475ae04419ec#rs8",
-    "3e959c0c-a2be-487b-999e-bee51badab44#rs3",
-    "ea4faf0b-13d5-4c96-8bdf-cf516271f7e3#rs4"
+    "03f1d68f-b999-4b90-8586-135895a6fc7c#rs1",
+    "c12c1dcb-d620-4d65-a90e-a1d9394ab502#rs1",
+    "32b145cd-7f2f-4a56-84ed-bc41d04ae8a9#rs1",
+    "52384b25-f219-49d0-a952-48f9adfb88e5#rs1",
+    "f63963b0-aba3-47e3-97a8-7132f16512b4#rs1"
    ],
    "stoettende": [
-    "a03637cb-5b5b-487d-a9f8-c70a773d0a3f#rs4",
-    "558f1771-1ad8-49f1-b9b0-01f70831b545#rs2",
-    "b94e7c95-e714-4e01-9f75-63d13ae8c738#rs1",
-    "41878763-87b8-48b1-8cea-a1b74b134fbf#rs1",
+    "1847d935-dc80-4b97-a13b-63655985b048#rs1",
+    "1b6124f4-9d07-4699-8e30-39f47b3081ca#rs1",
+    "2c037c17-5a74-49fe-992b-7fd89f268f03#rs1",
+    "6d512eb9-e055-4c22-a19c-0cefc36fa08f#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-f617eb891f5819603852-1",
+   "periode_fra": "2020-05-25",
+   "periode_til": "2026-10-09",
+   "senest_bekraeftet": "2026-10-09",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Prøvelsesintensitet ved screeningsafgørelser og ikke-omfattet-afgørelser for projekter (miljøvurderingslovens § 49, stk. 1)",
+   "gaeldende_praksis": "Ved klager over screeningsafgørelser efter miljøvurderingslovens § 21 prøver nævnet kun retlige spørgsmål. Det er afgørelsens lovlighed og gyldighed, herunder fortolkning af lovbestemmelser og overholdelse af forvaltningsretlige regler om saglighed, lighed, proportionalitet, habilitet, begrundelse og sagens oplysning [d198bd4e-d642-4cf6-90ae-db9038177734#rs3] [46cd3a83-ed5f-4de1-bf24-f9be634e3197#rs1] [57ee362c-8269-4490-afb3-dcd6a0c686b3#rs1] [78032a15-4165-4b5c-a3e4-6af9b52c4355#rs1] [1a8a7efe-8b24-4835-add6-9a4d06c8150f#rs2] [fe1f3f9b-08c6-498a-b28a-2c0489f22207#rs3] [3e959c0c-a2be-487b-999e-bee51badab44#rs3]. Nævnet kan ikke tage stilling til myndighedens skønsmæssige vurdering og afvejning eller til, om en lovlig afgørelse er hensigtsmæssig eller rimelig, fx over for omboendes interesser [ba30556e-7d10-4843-8607-f6118e6ef4fd#rs1] [2b5f9eba-32dd-4612-be66-b89b4cd32e8c#rs2] [1f50c8c1-f860-4fd3-8570-2a1c894c0e1e#rs2] [d5af14b2-0385-457d-a634-ce0617157e01#rs6] [c96e6d73-b5a1-4a7a-bb2c-787e8cba28f1#rs6] [df57f506-3875-4bac-a4cb-00da6414df70#rs2] [fd49a932-5687-4213-93ee-506c30b15554#rs4] [cb82a716-7f23-4601-b9b5-a34e09dc0389#rs5] [84290a4c-4a49-469f-bbea-832579afcbed#rs2] [44ebdc4c-d41f-4613-9796-827eb3c5d59d#rs7]. En screening er en foreløbig vurdering på grundlag af bygherrens oplysninger og foreliggende viden. Myndigheden har derfor et vist spillerum, men et behov for mere indgående undersøgelser taler for miljøvurderingspligt [6c5b4284-a943-440a-ac83-f45abf605c8b#rs5] [9fc1dee4-578e-4934-8c27-475ae04419ec#rs8]. Nævnet kan begrænse prøvelsen til de påklagede eller de væsentligste forhold [6b8ec3a1-b36e-40e6-ad10-acf1dccc1251#rs3] [c110062f-0c4b-4f39-96e4-600e82d3b662#rs3] [df57f506-3875-4bac-a4cb-00da6414df70#rs2] [3e959c0c-a2be-487b-999e-bee51badab44#rs3]. Samme retlige prøvelse gælder afgørelser om, at et projekt ikke er omfattet af miljøvurderingsloven. Sådanne afgørelser – også indirekte afgørelser – kan efter nævnets praksis påklages [cb64ed77-9999-44ce-b5c4-04f31bd577e4#rs1] [9eb8fdeb-411a-482d-a6f6-0e3c26e94e65#rs1] [aa6ad7df-f231-4738-8b53-dc2fcddcfcb7#rs1] [26bac803-90db-4328-a0f7-c5cae0a3a8dc#rs1]. Den samme ramme blev anvendt på screeningsafgørelser efter den dagældende planlovs § 58 c, stk. 1, nr. 2 [558f1771-1ad8-49f1-b9b0-01f70831b545#rs2]. Den retlige prøvelse kan føre til ophævelse, når kravene til begrundelse eller sagens oplysning ikke er opfyldt [6b8ec3a1-b36e-40e6-ad10-acf1dccc1251#rs3] [c110062f-0c4b-4f39-96e4-600e82d3b662#rs3] [3e959c0c-a2be-487b-999e-bee51badab44#rs3] [26bac803-90db-4328-a0f7-c5cae0a3a8dc#rs1].",
+   "udvikling": "Praksis er formuleret ensartet fra 2021 til 2026. Henvisningen til den dagældende planlovs § 58 c i 2021 [558f1771-1ad8-49f1-b9b0-01f70831b545#rs2] afspejler alene de hidtil gældende regler og er ikke en praksisændring. Opregningen af de omfattede forvaltningsretlige krav (habilitet, begrundelse, sagens oplysning) er blevet mere udførlig i nyere afgørelser [78032a15-4165-4b5c-a3e4-6af9b52c4355#rs1] [1a8a7efe-8b24-4835-add6-9a4d06c8150f#rs2] [fe1f3f9b-08c6-498a-b28a-2c0489f22207#rs3], uden at rammen er ændret.",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "78032a15-4165-4b5c-a3e4-6af9b52c4355#rs1",
+    "9fc1dee4-578e-4934-8c27-475ae04419ec#rs8",
     "6c5b4284-a943-440a-ac83-f45abf605c8b#rs5",
+    "3e959c0c-a2be-487b-999e-bee51badab44#rs3",
+    "9eb8fdeb-411a-482d-a6f6-0e3c26e94e65#rs1",
+    "1a8a7efe-8b24-4835-add6-9a4d06c8150f#rs2"
+   ],
+   "stoettende": [
+    "d198bd4e-d642-4cf6-90ae-db9038177734#rs3",
+    "558f1771-1ad8-49f1-b9b0-01f70831b545#rs2",
     "46cd3a83-ed5f-4de1-bf24-f9be634e3197#rs1",
     "ba30556e-7d10-4843-8607-f6118e6ef4fd#rs1",
-    "053fa67d-f033-41ad-a79c-24e71cfc8bbd#rs5",
     "cb64ed77-9999-44ce-b5c4-04f31bd577e4#rs1",
-    "9eb8fdeb-411a-482d-a6f6-0e3c26e94e65#rs1",
     "6b8ec3a1-b36e-40e6-ad10-acf1dccc1251#rs3",
     "aa6ad7df-f231-4738-8b53-dc2fcddcfcb7#rs1",
+    "57ee362c-8269-4490-afb3-dcd6a0c686b3#rs1",
     "c110062f-0c4b-4f39-96e4-600e82d3b662#rs3",
     "2b5f9eba-32dd-4612-be66-b89b4cd32e8c#rs2",
     "1f50c8c1-f860-4fd3-8570-2a1c894c0e1e#rs2",
@@ -142,110 +169,82 @@
     "fd49a932-5687-4213-93ee-506c30b15554#rs4",
     "cb82a716-7f23-4601-b9b5-a34e09dc0389#rs5",
     "26bac803-90db-4328-a0f7-c5cae0a3a8dc#rs1",
-    "1a8a7efe-8b24-4835-add6-9a4d06c8150f#rs2",
     "84290a4c-4a49-469f-bbea-832579afcbed#rs2",
-    "b2686b0b-0cb7-4334-af52-77adcc09cf48#rs1",
     "fe1f3f9b-08c6-498a-b28a-2c0489f22207#rs3",
     "44ebdc4c-d41f-4613-9796-827eb3c5d59d#rs7"
    ],
    "afvigende": [],
-   "id": "pl-f617eb891f5819603852-1",
-   "periode_fra": "2021-04-28",
+   "id": "pl-f617eb891f5819603852-2",
+   "periode_fra": "2021-03-10",
+   "periode_til": "2026-09-28",
+   "senest_bekraeftet": "2026-09-28",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Alternativer, hensigtsmæssighed og projektudformning falder uden for prøvelsen af miljøvurderingsafgørelser",
+   "gaeldende_praksis": "Miljøvurderingsloven sætter ikke grænser for, hvad myndighederne kan beslutte af politiske, økonomiske eller andre grunde. Loven stiller alene krav til beslutningsgrundlaget og procedurerne [c52917ec-fe7a-43e7-bd24-1a4ab76591d7#rs4] [b94e7c95-e714-4e01-9f75-63d13ae8c738#rs1] [41878763-87b8-48b1-8cea-a1b74b134fbf#rs1] [ea4faf0b-13d5-4c96-8bdf-cf516271f7e3#rs4]. Klagepunkter af den karakter kan derfor ikke føre til et andet resultat ved prøvelse af screeningsafgørelser. Det gælder klagepunkter om alternative løsninger eller placeringer, et projekts hensigtsmæssighed eller nødvendighed, affaldshierarkiet, ejendomsværditab, erstatning eller ekspropriation, placering i OSD i forhold til fingerplan, lokalplan og grundvandsstrategi samt behov for andre generelle spredningsberegninger end vejledningens [c52917ec-fe7a-43e7-bd24-1a4ab76591d7#rs4] [a03637cb-5b5b-487d-a9f8-c70a773d0a3f#rs4] [b94e7c95-e714-4e01-9f75-63d13ae8c738#rs1] [41878763-87b8-48b1-8cea-a1b74b134fbf#rs1] [053fa67d-f033-41ad-a79c-24e71cfc8bbd#rs5] [b2686b0b-0cb7-4334-af52-77adcc09cf48#rs1]. Samme tilgang anvendes ved klager over § 25-tilladelser. Klagepunkter om projektets udformning (afstand til naboer, placering af transformere, afgræsning) og om arealets egnethed til solceller eller alternative anvendelser anses for hensigtsmæssighedsspørgsmål uden for nævnets prøvelse [f0f6527e-eb1b-4e31-95f0-9c97eca7c09a#rs1] [0ee79be0-6dbe-4fbf-a2c1-b83104e6f10d#rs1]. Afgørende er, om klagepunktet angår beslutningsgrundlaget og proceduren eller selve indholdet af myndighedens valg.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "c52917ec-fe7a-43e7-bd24-1a4ab76591d7#rs4",
+    "41878763-87b8-48b1-8cea-a1b74b134fbf#rs1",
+    "0ee79be0-6dbe-4fbf-a2c1-b83104e6f10d#rs1",
+    "b2686b0b-0cb7-4334-af52-77adcc09cf48#rs1"
+   ],
+   "stoettende": [
+    "a03637cb-5b5b-487d-a9f8-c70a773d0a3f#rs4",
+    "b94e7c95-e714-4e01-9f75-63d13ae8c738#rs1",
+    "053fa67d-f033-41ad-a79c-24e71cfc8bbd#rs5",
+    "f0f6527e-eb1b-4e31-95f0-9c97eca7c09a#rs1",
+    "ea4faf0b-13d5-4c96-8bdf-cf516271f7e3#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-f617eb891f5819603852-3",
+   "periode_fra": "2021-03-12",
    "periode_til": "2026-09-29",
    "senest_bekraeftet": "2026-09-29",
    "lovskift_efter": []
   },
   {
-   "titel": "Prøvelse af miljøvurdering og ikke-omfattet-afgørelser for planer, der ikke er udarbejdet i henhold til lov (miljøvurderingslovens § 48, stk. 4)",
-   "gaeldende_praksis": "Er en plan ikke udarbejdet i henhold til lov, eller giver den underliggende lov ikke klageadgang, prøver nævnet kun retlige spørgsmål. Det gælder både klager over miljøvurderingen eller screeningen af planen og klager over afgørelser om, at planen ikke er omfattet af loven [44b568ae-687d-488b-8fbe-a14a3685c043#rs1][dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs1][47e62265-07a7-41e6-8775-7beae353bf72#rs1][5f06d8e1-69b0-4dc3-bd36-395a224023f7#rs1][de40666a-69c1-474f-b88d-5843d13483a1#rs1][03aa47e6-f056-4af7-bf87-bc3b5e6a401c#rs1][137fa17a-a42e-42fa-8be9-c921b2c4ebf2#rs1]. Prøvelsen omfatter lovlighed og gyldighed, herunder lovfortolkning og grundsætninger om saglighed, lighed og proportionalitet [a89731ae-5597-44b4-a8bf-5cea7e4c059d#rs3][5e1a4a18-72ab-4f08-8a0e-04b6d36fb134#rs1]. Det omfatter også, om miljørapporten opfylder § 12 og bilag 4 [47e62265-07a7-41e6-8775-7beae353bf72#rs1]. Planens indhold, dens tilblivelse, dens hensigtsmæssighed og myndighedens skønsmæssige afvejninger prøves ikke [dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs1][47e62265-07a7-41e6-8775-7beae353bf72#rs1][97805e1f-37c7-4007-801e-7e1093835399#rs1][de40666a-69c1-474f-b88d-5843d13483a1#rs1][03aa47e6-f056-4af7-bf87-bc3b5e6a401c#rs1][137fa17a-a42e-42fa-8be9-c921b2c4ebf2#rs1]. Det gælder også, når klagen angår en bekendtgørelses proportionalitet [dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs1]. Om et dokument (strategi, udviklingsplan mv.) er en plan i lovens forstand, er derimod et retligt spørgsmål, som nævnet prøver [5f06d8e1-69b0-4dc3-bd36-395a224023f7#rs1][97805e1f-37c7-4007-801e-7e1093835399#rs1][de40666a-69c1-474f-b88d-5843d13483a1#rs1][03aa47e6-f056-4af7-bf87-bc3b5e6a401c#rs1]. Nævnet kan begrænse prøvelsen til de væsentligste forhold [a89731ae-5597-44b4-a8bf-5cea7e4c059d#rs3].",
-   "udvikling": "Linjen blev anvendt efter den dagældende lov om miljøvurdering af planer og programmer i 2018 [44b568ae-687d-488b-8fbe-a14a3685c043#rs1]. Den er videreført uændret efter miljøvurderingslovens §§ 48, stk. 3 og 4, fra 2021 [dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs1][47e62265-07a7-41e6-8775-7beae353bf72#rs1] og frem til 2026 [5e1a4a18-72ab-4f08-8a0e-04b6d36fb134#rs1]. Skiftet af lovgrundlag har ikke ændret prøvelsens indhold.",
+   "titel": "Planer, der ikke er udarbejdet i henhold til lov (miljøvurderingslovens § 48, stk. 4) – alene retlig prøvelse",
+   "gaeldende_praksis": "Er en plan eller et program ikke udarbejdet i henhold til lov, eller kan den ikke påklages efter den pågældende lov, prøver nævnet kun retlige spørgsmål. Det gælder både klager over miljøvurderingen eller miljørapporten og klager over afgørelser om, at planen ikke skal miljøvurderes eller ikke er omfattet af loven [44b568ae-687d-488b-8fbe-a14a3685c043#rs1] [dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs1] [47e62265-07a7-41e6-8775-7beae353bf72#rs1] [a89731ae-5597-44b4-a8bf-5cea7e4c059d#rs3] [5f06d8e1-69b0-4dc3-bd36-395a224023f7#rs1] [137fa17a-a42e-42fa-8be9-c921b2c4ebf2#rs1] [5e1a4a18-72ab-4f08-8a0e-04b6d36fb134#rs1]. Prøvelsen omfatter lovlighed og gyldighed, herunder lovfortolkning, grundsætninger om saglighed, lighed og proportionalitet samt om miljørapporten indeholder de krævede oplysninger efter § 12 og bilag 4 [47e62265-07a7-41e6-8775-7beae353bf72#rs1] [a89731ae-5597-44b4-a8bf-5cea7e4c059d#rs3] [5e1a4a18-72ab-4f08-8a0e-04b6d36fb134#rs1]. Nævnet prøver ikke planens indhold, tilblivelse, hensigtsmæssighed eller myndighedens skønsmæssige afvejninger [dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs1] [47e62265-07a7-41e6-8775-7beae353bf72#rs1] [97805e1f-37c7-4007-801e-7e1093835399#rs1] [de40666a-69c1-474f-b88d-5843d13483a1#rs1] [03aa47e6-f056-4af7-bf87-bc3b5e6a401c#rs1] [137fa17a-a42e-42fa-8be9-c921b2c4ebf2#rs1]. Om et dokument er en plan i miljøvurderingslovens forstand, er et retligt spørgsmål, som nævnet prøver [5f06d8e1-69b0-4dc3-bd36-395a224023f7#rs1] [97805e1f-37c7-4007-801e-7e1093835399#rs1] [de40666a-69c1-474f-b88d-5843d13483a1#rs1] [03aa47e6-f056-4af7-bf87-bc3b5e6a401c#rs1]. Nævnet kan begrænse prøvelsen til de væsentligste forhold [a89731ae-5597-44b4-a8bf-5cea7e4c059d#rs3].",
+   "udvikling": "Allerede i 2018 prøvede nævnet efter den dagældende lov om miljøvurdering af planer og programmer § 16, stk. 2, kun retlige spørgsmål ved planer, der ikke var udarbejdet i henhold til lov [44b568ae-687d-488b-8fbe-a14a3685c043#rs1]. Efter miljøvurderingsloven (§ 48, stk. 3 og 4) er samme ramme fulgt fra 2021 til 2026 [dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs1] [5e1a4a18-72ab-4f08-8a0e-04b6d36fb134#rs1]. Skiftet af hjemmel er ikke en praksisændring.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "97805e1f-37c7-4007-801e-7e1093835399#rs1",
     "03aa47e6-f056-4af7-bf87-bc3b5e6a401c#rs1",
-    "a89731ae-5597-44b4-a8bf-5cea7e4c059d#rs3",
-    "47e62265-07a7-41e6-8775-7beae353bf72#rs1"
+    "47e62265-07a7-41e6-8775-7beae353bf72#rs1",
+    "5e1a4a18-72ab-4f08-8a0e-04b6d36fb134#rs1"
    ],
    "stoettende": [
     "44b568ae-687d-488b-8fbe-a14a3685c043#rs1",
     "dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs1",
+    "a89731ae-5597-44b4-a8bf-5cea7e4c059d#rs3",
     "5f06d8e1-69b0-4dc3-bd36-395a224023f7#rs1",
     "de40666a-69c1-474f-b88d-5843d13483a1#rs1",
-    "137fa17a-a42e-42fa-8be9-c921b2c4ebf2#rs1",
-    "5e1a4a18-72ab-4f08-8a0e-04b6d36fb134#rs1"
+    "137fa17a-a42e-42fa-8be9-c921b2c4ebf2#rs1"
    ],
    "afvigende": [],
-   "id": "pl-f617eb891f5819603852-2",
+   "id": "pl-f617eb891f5819603852-4",
    "periode_fra": "2018-07-26",
    "periode_til": "2026-10-21",
    "senest_bekraeftet": "2026-10-21",
    "lovskift_efter": []
   },
   {
-   "titel": "Prøvelse af VVM-tilladelser og VVM-redegørelser efter de dagældende planlovsregler (overgangssager)",
-   "gaeldende_praksis": "For projekter, der er omfattet af de dagældende VVM-regler i planloven, kan nævnet prøve VVM-tilladelsen fuldt ud, dvs. både retlige og skønsmæssige spørgsmål. VVM-redegørelsen kan derimod alene prøves retligt [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs1][21367075-0081-4d1a-b88f-6942f0995ffb#rs2][ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs2][b5fd5339-b8e2-4802-ab2c-64a52e54bf12#rs2]. Det er et retligt spørgsmål, om VVM-bekendtgørelsens mindstekrav til redegørelsen er opfyldt, også som fastlagt i EU-Domstolens praksis [b5fd5339-b8e2-4802-ab2c-64a52e54bf12#rs2]. Det samme gælder, om habitat- og fuglebeskyttelsesdirektivet er overholdt [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs1][73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs1][ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs2]. Hensigtsmæssighed og rimelighed over for omboendes interesser kan ikke prøves retligt [21367075-0081-4d1a-b88f-6942f0995ffb#rs2][73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs1]. Efter miljøvurderingslovens § 57, stk. 8, gælder de dagældende regler også for nævnets prøvelse, når ansøgningen er indgivet før lovens ikrafttræden [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs1]. Tilsvarende behandles klager over screeningsafgørelser efter havmiljøloven, der er truffet før miljøvurderingslovens ikrafttræden, efter de hidtidige regler. Her omfattede prøvelsen også skønsmæssige spørgsmål, fordi havmiljøloven ikke begrænsede prøvelsen [2e84b23d-52cc-4cec-9e2a-cc68fe2caa99#rs3]. Afgørende er således tidspunktet for anmeldelse eller afgørelse og den dagældende hjemmels udformning.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Praksis er bekræftet senest i 2022, men angår alene overgangssager efter de regler, der gjaldt før miljøvurderingslovens ikrafttræden i 2017, og har derfor aftagende betydning.",
-   "ledende": [
-    "73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs1",
-    "b5fd5339-b8e2-4802-ab2c-64a52e54bf12#rs2",
-    "ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs2"
-   ],
-   "stoettende": [
-    "9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs1",
-    "21367075-0081-4d1a-b88f-6942f0995ffb#rs2",
-    "2e84b23d-52cc-4cec-9e2a-cc68fe2caa99#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-f617eb891f5819603852-3",
-   "periode_fra": "2017-11-22",
-   "periode_til": "2022-11-16",
-   "senest_bekraeftet": "2022-11-16",
-   "lovskift_efter": [
-    "2024-07-01: Lov nr. 640 af 11. juni 2024: begrænset prøvelse og betydelig vægt til 1. instans ved VE-projekter (mfkn-lovens § 11) og frister (§ 11 a); gælder ikke 1. instans-afgørelser truffet før ikrafttræden."
-   ]
-  },
-  {
-   "titel": "Afgørelsesbegrebet – procesledende beslutninger, varslinger og orienteringer kan ikke påklages",
-   "gaeldende_praksis": "Nævnet kan kun behandle en sag, hvis der er truffet en afgørelse i forvaltningsretlig forstand i første instans, som kan påklages efter den øvrige lovgivning. Det vil sige en retsakt, der fastsætter, hvad der er eller skal være ret i det foreliggende tilfælde [52384b25-f219-49d0-a952-48f9adfb88e5#rs1][f63963b0-aba3-47e3-97a8-7132f16512b4#rs1][03f1d68f-b999-4b90-8586-135895a6fc7c#rs1][32b145cd-7f2f-4a56-84ed-bc41d04ae8a9#rs1]. Beslutninger, der træffes som led i forberedelsen og tilrettelæggelsen af en sag, herunder om sagsoplysningsskridt, er procesledende og ikke afgørelser. Der lægges navnlig vægt på, om beslutningen i sig selv afslutter sagen og har selvstændig retsvirkning for klager [03f1d68f-b999-4b90-8586-135895a6fc7c#rs1][c12c1dcb-d620-4d65-a90e-a1d9394ab502#rs1]. Som ikke-afgørelser er anset: varsling af geotekniske undersøgelser og feltundersøgelser til brug for en VVM-undersøgelse [52384b25-f219-49d0-a952-48f9adfb88e5#rs1]; et undersøgelsespåbud efter miljøbeskyttelseslovens § 72 forud for en eventuel afgørelse efter § 42 [1847d935-dc80-4b97-a13b-63655985b048#rs1]; en generel orientering om ændret screeningspraksis uden stillingtagen til konkrete planer [f63963b0-aba3-47e3-97a8-7132f16512b4#rs1]; en beslutning om at gennemføre en habitatkonsekvensvurdering [03f1d68f-b999-4b90-8586-135895a6fc7c#rs1][1b6124f4-9d07-4699-8e30-39f47b3081ca#rs1][2c037c17-5a74-49fe-992b-7fd89f268f03#rs1][6d512eb9-e055-4c22-a19c-0cefc36fa08f#rs1]; en beslutning om forberedende undersøgelser forud for ekspropriation [c12c1dcb-d620-4d65-a90e-a1d9394ab502#rs1]; og udsendelse af ansøgningsmateriale i høring [32b145cd-7f2f-4a56-84ed-bc41d04ae8a9#rs1]. Klager henvises til at påklage den senere afgørelse [1847d935-dc80-4b97-a13b-63655985b048#rs1]. Det bemærkes, at 03f1d68f-b999-4b90-8586-135895a6fc7c#rs1–6d512eb9-e055-4c22-a19c-0cefc36fa08f#rs1 er truffet samme dag om samme havbrug og reelt udtrykker én stillingtagen.",
+   "titel": "Klagefrist for afgørelser om, at et projekt eller en plan ikke er omfattet af miljøvurderingsloven – herunder indirekte afgørelser",
+   "gaeldende_praksis": "Miljøvurderingsloven fastsætter ikke en klagefrist for afgørelser om, at et projekt eller en plan ikke er omfattet af loven. Nævnet anvender derfor den generelle 4-ugersfrist i forretningsordenens § 7, stk. 1. Fristen regnes fra meddelelsen eller, ved offentlig bekendtgørelse, altid fra bekendtgørelsen [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs1] [fc33fb37-9c80-4fd6-b025-aa825a88adc8#rs1] [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1]. Hvornår en indirekte afgørelse anses for truffet, afhænger af de konkrete tilladelser. Har kommunen ikke truffet en udtrykkelig afgørelse efter miljøvurderingsloven, anses den indirekte afgørelse om, at der ikke er tale om et projekt, for truffet senest ved meddelelsen af landzonetilladelsen [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1], byggetilladelsen [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs1] [61318d8a-8efa-46e5-943a-7bbabf50d388#rs1] eller kommunens afgørelse om projektet [7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1]. I et konkret tilfælde fastlagde nævnet tidspunktet til senest datoen for kommunens tilkendegivelse [40da083c-a622-4961-9634-e69f399d082c#rs1]. Den indirekte afgørelse anses for truffet ved byggetilladelsen, også for dele af projektet, der først senere får særskilt tilladelse, fx udledning af kølevand [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs1]. Praksis om fristoverskridelser er restriktiv, og der ses kun bort fra en overskridelse i særlige tilfælde. Der kan lægges vægt på overskridelsens længde, undskyldelige omstændigheder, herunder korrekt klagevejledning, og hensynet til parter med modstående interesser [7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1]. I alle sager var fristen overskredet med måneder eller år, og klagen blev afvist.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "03f1d68f-b999-4b90-8586-135895a6fc7c#rs1",
-    "c12c1dcb-d620-4d65-a90e-a1d9394ab502#rs1",
-    "32b145cd-7f2f-4a56-84ed-bc41d04ae8a9#rs1",
-    "f63963b0-aba3-47e3-97a8-7132f16512b4#rs1",
-    "52384b25-f219-49d0-a952-48f9adfb88e5#rs1"
-   ],
-   "stoettende": [
-    "1847d935-dc80-4b97-a13b-63655985b048#rs1",
-    "1b6124f4-9d07-4699-8e30-39f47b3081ca#rs1",
-    "2c037c17-5a74-49fe-992b-7fd89f268f03#rs1",
-    "6d512eb9-e055-4c22-a19c-0cefc36fa08f#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-f617eb891f5819603852-4",
-   "periode_fra": "2020-05-25",
-   "periode_til": "2026-10-09",
-   "senest_bekraeftet": "2026-10-09",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Klagefrist for afgørelser om, at et projekt eller en plan ikke er omfattet af miljøvurderingsloven, herunder indirekte afgørelser",
-   "gaeldende_praksis": "Miljøvurderingsloven fastsætter ikke en klagefrist for afgørelser om, at et projekt eller en plan ikke er omfattet af loven. Nævnet anvender derfor den generelle 4-ugersfrist i forretningsordenens § 7, stk. 1 [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs1][40da083c-a622-4961-9634-e69f399d082c#rs1][c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs1][fc33fb37-9c80-4fd6-b025-aa825a88adc8#rs1]. Fristen regnes fra meddelelsen. Ved offentlig bekendtgørelse regnes den altid fra bekendtgørelsen [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs1][5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1][fc33fb37-9c80-4fd6-b025-aa825a88adc8#rs1]. Har kommunen ikke truffet en udtrykkelig afgørelse efter loven, anses en indirekte afgørelse om, at der ikke er tale om et projekt, for truffet senest ved kommunens afgørelse om projektet. Det kan være en landzonetilladelse [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1], en byggetilladelse [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs1][61318d8a-8efa-46e5-943a-7bbabf50d388#rs1] eller en afgørelse om jordforbedring [7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1]. Det kan også være kommunens tilkendegivelse [40da083c-a622-4961-9634-e69f399d082c#rs1]. Fristen løber fra byggetilladelsen, også for projektdele som udledning af kølevand, der først senere får særskilt tilladelse [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs1]. Praksis om fristoverskridelse er restriktiv. Der ses kun i særlige tilfælde bort fra en overskridelse, og der kan lægges vægt på overskridelsens længde, undskyldelige omstændigheder som mangelfuld klagevejledning og hensynet til parter med modstående interesser [7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1]. I alle sager var overskridelsen betydelig, og klagen blev afvist.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs1",
     "7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1",
+    "914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs1",
     "5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1",
     "5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs1"
    ],
@@ -263,33 +262,8 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Rammerne for prøvelsen efter mfkn-lovens § 11 – begrænsning til påklagede forhold og inddragelse af egen drift",
-   "gaeldende_praksis": "Nævnet kan begrænse sin prøvelse til de påklagede og de væsentligste forhold. Efter forarbejderne har nævnet dog mulighed for og efter omstændighederne pligt til at inddrage andre forhold, navnlig overholdelse af EU-ret [233aa491-335e-4606-8509-2a82debbc924#rs1][c5e67072-313a-4cea-95ba-52c796781bc5#rs1][847934c4-d0a8-41f3-9e00-57202562d060#rs3]. Nævnet har således af egen drift prøvet beskyttelsen af bilag IV-arter [233aa491-335e-4606-8509-2a82debbc924#rs1]. Det har også prøvet, om et dokument overhovedet er en plan i miljøvurderingslovens forstand, og har i så fald undladt at behandle de øvrige klagepunkter [c5e67072-313a-4cea-95ba-52c796781bc5#rs1][847934c4-d0a8-41f3-9e00-57202562d060#rs3]. Desuden har nævnet af egen drift inddraget en manglende habitatvurdering efter habitatbekendtgørelsens § 6, som anses for en væsentlig retlig mangel [14cdf6a1-f831-4be1-a289-983b5f909ff1#rs1], og prøvet begrundelseskravet i forvaltningslovens §§ 22 og 24 [c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs1]. Omvendt er prøvelsen afgrænset til genstanden for den påklagede afgørelse. Klagepunkter om en anden afgørelse, fx en separat udledningstilladelse, prøves ikke [d51834fb-c408-41ef-a33b-c725e4a6b39f#rs3]. Det samme gælder forhold uden for afgørelsens tema, fx myndighedens målehyppighed i en sag om miljøskade efter miljøbeskyttelseslovens § 73 f [fa31399c-a56e-4b02-89f4-f6351eb869ae#rs1]. Om nævnet inddrager et forhold af egen drift, afhænger af, om forholdet er afgørende for sagen eller angår væsentlige EU-retlige krav.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "14cdf6a1-f831-4be1-a289-983b5f909ff1#rs1",
-    "233aa491-335e-4606-8509-2a82debbc924#rs1",
-    "847934c4-d0a8-41f3-9e00-57202562d060#rs3",
-    "d51834fb-c408-41ef-a33b-c725e4a6b39f#rs3"
-   ],
-   "stoettende": [
-    "c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs1",
-    "c5e67072-313a-4cea-95ba-52c796781bc5#rs1",
-    "fa31399c-a56e-4b02-89f4-f6351eb869ae#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-f617eb891f5819603852-6",
-   "periode_fra": "2018-07-10",
-   "periode_til": "2025-10-09",
-   "senest_bekraeftet": "2025-10-09",
-   "lovskift_efter": []
-  },
-  {
    "titel": "Ophævelse af screenings- og ikke-omfattet-afgørelser som uaktuelle",
-   "gaeldende_praksis": "Nævnet ophæver en screeningsafgørelse eller en (indirekte) ikke-omfattet-afgørelse som ikke længere aktuel, når projektet som ansøgt ikke længere kan realiseres. Det gælder, når nævnet har ophævet den tilladelse efter miljøbeskyttelseslovens § 19, som projektet forudsætter [e0727e9b-b01d-4fc7-a513-57de2eb93a85#rs1][2ee1c97d-dc50-43e9-9105-d7d523282fc9#rs1]. Det gælder også, når nævnet har ophævet tilladelsen med henblik på behandling efter en anden procedure, her kystbeskyttelseslovens kapitel 1 a [ecd4a468-c310-4f41-9e29-cb1a7f7c1e77#rs1]. Endelig gælder det, når myndigheden har oplyst, at den vil træffe en ny afgørelse efter loven, som kan påklages selvstændigt [ff887347-6cb6-41a6-a6c8-46d56f198674#rs2]. Nævnet kan tage stilling til aktualiteten af egen drift [2ee1c97d-dc50-43e9-9105-d7d523282fc9#rs1][ecd4a468-c310-4f41-9e29-cb1a7f7c1e77#rs1]. Det afgørende er, om projektet som ansøgt fortsat kan realiseres, eller om en ny afgørelse vil afløse den påklagede.",
+   "gaeldende_praksis": "Nævnet kan af egen drift tage stilling til, om en screeningsafgørelse eller en indirekte ikke-omfattet-afgørelse fortsat er aktuel, og i så fald ophæve den [2ee1c97d-dc50-43e9-9105-d7d523282fc9#rs1] [ecd4a468-c310-4f41-9e29-cb1a7f7c1e77#rs1]. En screeningsafgørelse er anset for uaktuel, når nævnet har ophævet den tilladelse efter anden lovgivning, som projektet forudsætter, fx en tilladelse efter miljøbeskyttelseslovens § 19 [e0727e9b-b01d-4fc7-a513-57de2eb93a85#rs1] [2ee1c97d-dc50-43e9-9105-d7d523282fc9#rs1]. Det samme gælder, når nævnet har ophævet tilladelsen med henblik på, at projektet behandles efter en anden procedure [ecd4a468-c310-4f41-9e29-cb1a7f7c1e77#rs1]. Afgørende er, at projektet som ansøgt ikke længere kan realiseres af bygherren. En indirekte ikke-omfattet-afgørelse er ligeledes ophævet som uaktuel, når myndigheden har oplyst, at den vil træffe en ny afgørelse efter miljøvurderingsloven, der kan påklages selvstændigt [ff887347-6cb6-41a6-a6c8-46d56f198674#rs2]. Praksis bygger på få og faktuelt beslægtede sager.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -303,74 +277,109 @@
     "e0727e9b-b01d-4fc7-a513-57de2eb93a85#rs1"
    ],
    "afvigende": [],
-   "id": "pl-f617eb891f5819603852-7",
+   "id": "pl-f617eb891f5819603852-6",
    "periode_fra": "2023-10-31",
    "periode_til": "2026-06-01",
    "senest_bekraeftet": "2026-06-01",
    "lovskift_efter": []
   },
   {
-   "titel": "Klagepunkter om projektets udformning og hensigtsmæssighed ved § 25-tilladelser",
-   "gaeldende_praksis": "Ved klager over § 25-tilladelser efter miljøvurderingsloven ligger klagepunkter om projektets udformning og hensigtsmæssighed uden for nævnets prøvelse. Det gælder fx afstand til naboer, placering af transformere og afgræsning [f0f6527e-eb1b-4e31-95f0-9c97eca7c09a#rs1], arealets egnethed til solceller og alternative anvendelser [0ee79be0-6dbe-4fbf-a2c1-b83104e6f10d#rs1]. Begrundelsen er, at miljøvurderingsreglerne ikke fastlægger grænser for, hvad myndigheden kan beslutte af politiske, økonomiske eller andre grunde, men alene stiller krav til beslutningsgrundlaget og procedurerne [f0f6527e-eb1b-4e31-95f0-9c97eca7c09a#rs1][0ee79be0-6dbe-4fbf-a2c1-b83104e6f10d#rs1]. Praksis bygger på få afgørelser.",
+   "titel": "Begrænsning af prøvelsen og inddragelse af forhold af egen drift (mfkn-lovens § 11)",
+   "gaeldende_praksis": "Nævnet kan efter § 11 begrænse prøvelsen til de påklagede og de væsentligste forhold. Efter forarbejderne har nævnet dog mulighed for og efter omstændighederne pligt til at inddrage andre forhold, navnlig overholdelse af EU-ret [233aa491-335e-4606-8509-2a82debbc924#rs1] [c5e67072-313a-4cea-95ba-52c796781bc5#rs1] [847934c4-d0a8-41f3-9e00-57202562d060#rs3]. På den baggrund har nævnet af egen drift prøvet beskyttelsen af bilag IV-arter ved en VVM-tilladelse [233aa491-335e-4606-8509-2a82debbc924#rs1] og, om et dokument er en plan i miljøvurderingslovens forstand [c5e67072-313a-4cea-95ba-52c796781bc5#rs1] [847934c4-d0a8-41f3-9e00-57202562d060#rs3]. Hvis det sidste er afgørende, kan nævnet undlade at behandle de øvrige klagepunkter [847934c4-d0a8-41f3-9e00-57202562d060#rs3]. En manglende habitatvurdering efter habitatbekendtgørelsens § 6 er en væsentlig retlig mangel, som nævnet kan inddrage uden klage herover [14cdf6a1-f831-4be1-a289-983b5f909ff1#rs1]. Det samme gælder begrundelseskravet efter forvaltningsloven, hvor en mangelfuld begrundelse af analysevilkår generelt fører til ugyldighed [c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs1]. Omvendt har nævnet i flere sager afgrænset prøvelsen til enkelte væsentlige spørgsmål, fx støj, påvirkning af vandløb, screeningens omfang eller inddragelse af høringssvar [6b8ec3a1-b36e-40e6-ad10-acf1dccc1251#rs3] [a89731ae-5597-44b4-a8bf-5cea7e4c059d#rs3] [c110062f-0c4b-4f39-96e4-600e82d3b662#rs3] [3e959c0c-a2be-487b-999e-bee51badab44#rs3]. Hvornår der er pligt til at inddrage et forhold, beror på dets retlige vægt i den konkrete sag.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "233aa491-335e-4606-8509-2a82debbc924#rs1",
+    "14cdf6a1-f831-4be1-a289-983b5f909ff1#rs1",
+    "847934c4-d0a8-41f3-9e00-57202562d060#rs3",
+    "c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs1"
+   ],
+   "stoettende": [
+    "c5e67072-313a-4cea-95ba-52c796781bc5#rs1",
+    "6b8ec3a1-b36e-40e6-ad10-acf1dccc1251#rs3",
+    "a89731ae-5597-44b4-a8bf-5cea7e4c059d#rs3",
+    "c110062f-0c4b-4f39-96e4-600e82d3b662#rs3",
+    "3e959c0c-a2be-487b-999e-bee51badab44#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-f617eb891f5819603852-7",
+   "periode_fra": "2018-07-10",
+   "periode_til": "2026-09-28",
+   "senest_bekraeftet": "2026-09-28",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Prøvelsens genstand – afgrænsning til den påklagede afgørelse",
+   "gaeldende_praksis": "Nævnets prøvelse er afgrænset til det ansøgte, som det er behandlet i den påklagede afgørelse. Klagepunkter om en anden afgørelse, fx habitatkonsekvensvurderingen i en separat udledningstilladelse, kan ikke prøves i en klage over en tilslutningstilladelse [d51834fb-c408-41ef-a33b-c725e4a6b39f#rs3]. Tilsvarende omfatter prøvelsen af en afgørelse om miljøskade efter miljøbeskyttelseslovens § 73 f, stk. 1, kun spørgsmålet om, hvorvidt der foreligger en miljøskade, og ikke myndighedens overholdelse af krav til målehyppighed i vandområdet [fa31399c-a56e-4b02-89f4-f6351eb869ae#rs1]. Hvis en klage over en miljøgodkendelse alene bygger på påståede mangler ved en særskilt påklaget screeningsafgørelse, lægger nævnet sit resultat i screeningssagen til grund [7a9b48be-a582-4582-8896-19072e1882bd#rs1]. Praksis er sparsom og knytter sig til konkrete sagskonstellationer.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "0ee79be0-6dbe-4fbf-a2c1-b83104e6f10d#rs1",
-    "f0f6527e-eb1b-4e31-95f0-9c97eca7c09a#rs1"
+    "d51834fb-c408-41ef-a33b-c725e4a6b39f#rs3",
+    "7a9b48be-a582-4582-8896-19072e1882bd#rs1"
    ],
-   "stoettende": [],
+   "stoettende": [
+    "fa31399c-a56e-4b02-89f4-f6351eb869ae#rs1"
+   ],
    "afvigende": [],
    "id": "pl-f617eb891f5819603852-8",
-   "periode_fra": "2024-02-28",
-   "periode_til": "2026-05-29",
-   "senest_bekraeftet": "2026-05-29",
+   "periode_fra": "2021-03-12",
+   "periode_til": "2025-10-09",
+   "senest_bekraeftet": "2025-10-09",
    "lovskift_efter": []
   },
   {
-   "titel": "Begrænset prøvelse og betydelig vægt til førsteinstansen ved VE-projekter (mfkn-lovens § 11, stk. 1, 2.–3. pkt.)",
-   "gaeldende_praksis": "Ved klager over afgørelser med betydning for vindmølle- eller solcelleprojekter skal nævnet begrænse prøvelsen til de påklagede forhold. Førsteinstansens vurdering af hensynet til behovet for vedvarende energianlæg skal indgå med betydelig vægt. Det er anvendt på en § 25-tilladelse til et landanlæg til en havvindmøllepark [afcb4459-c12e-4a2a-aa5a-cca43b027851#rs1]. Praksis består af én afgørelse.",
-   "udvikling": "Reglen følger af lovændringen pr. 1. juli 2024 (lov nr. 640 af 11. juni 2024) og er ikke en ændring af nævnets praksis. Den er første gang anvendt i 2026 [afcb4459-c12e-4a2a-aa5a-cca43b027851#rs1].",
-   "styrke": "enkeltstaaende",
+   "titel": "VVM-tilladelse og VVM-redegørelse efter de dagældende planlovsregler – fuld henholdsvis retlig prøvelse",
+   "gaeldende_praksis": "Efter de dagældende planlovsregler (§ 58 c, stk. 1, henholdsvis § 58, stk. 1, nr. 3 og 4) prøver nævnet en VVM-tilladelse fuldt ud, dvs. både retlige og skønsmæssige spørgsmål. Den underliggende VVM-redegørelse prøves alene retligt [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs1] [21367075-0081-4d1a-b88f-6942f0995ffb#rs2] [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs1] [ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs2] [b5fd5339-b8e2-4802-ab2c-64a52e54bf12#rs2]. Det er et retligt spørgsmål, om VVM-bekendtgørelsens mindstekrav til redegørelsen, som fastlagt bl.a. i EU-Domstolens praksis, samt habitat- og fuglebeskyttelsesdirektivet er overholdt [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs1] [ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs2] [b5fd5339-b8e2-4802-ab2c-64a52e54bf12#rs2]. Hensigtsmæssighed og rimelighed i forhold til omboendes interesser kan ikke prøves ved den retlige vurdering [21367075-0081-4d1a-b88f-6942f0995ffb#rs2] [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs1] [ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs2].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
+   "aktualitet_begrundelse": "Praksis angår kun sager behandlet efter de dagældende regler i overgangsperioden og er senest bekræftet i 2022.",
    "ledende": [
-    "afcb4459-c12e-4a2a-aa5a-cca43b027851#rs1"
+    "ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs2",
+    "b5fd5339-b8e2-4802-ab2c-64a52e54bf12#rs2",
+    "9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs1"
    ],
-   "stoettende": [],
+   "stoettende": [
+    "21367075-0081-4d1a-b88f-6942f0995ffb#rs2",
+    "73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs1"
+   ],
    "afvigende": [],
    "id": "pl-f617eb891f5819603852-9",
-   "periode_fra": "2026-01-22",
-   "periode_til": "2026-01-22",
-   "senest_bekraeftet": "2026-01-22",
-   "lovskift_efter": []
+   "periode_fra": "2017-11-22",
+   "periode_til": "2022-11-16",
+   "senest_bekraeftet": "2022-11-16",
+   "lovskift_efter": [
+    "2024-07-01: Lov nr. 640 af 11. juni 2024: begrænset prøvelse og betydelig vægt til 1. instans ved VE-projekter (mfkn-lovens § 11) og frister (§ 11 a); gælder ikke 1. instans-afgørelser truffet før ikrafttræden."
+   ]
   },
   {
-   "titel": "Nævnets sammensætning i større og principielle sager (Natur- og Miljøklagenævnet)",
-   "gaeldende_praksis": "Under Natur- og Miljøklagenævnet blev sager med overvejende komplicerede tekniske problemstillinger efter den klare hovedregel behandlet af de sagkyndige medlemmer. Et kombinationsnævn kunne kun nedsættes i ganske særlige tilfælde [b7f30b00-39ef-4086-b851-eb6e09acd26b#rs8]. Ved større og principielle afgørelser forstod nævnet afgørelser, hvor væsentlige miljø- eller naturværdier skal afvejes mod andre væsentlige beskyttelsesværdige interesser, herunder afgørelser af særligt vidtrækkende økonomisk betydning. Det var ikke tilfældet, hvor afgørelsen alene indebar krav om supplerende dokumentation [e97d9a60-bece-4e46-bb98-69b0da359868#rs7]. Praksis er sparsom og knyttet til den dagældende nævnslov.",
+   "titel": "Overgangsregler ved miljøvurderingslovens ikrafttræden – hvilke prøvelsesregler gælder",
+   "gaeldende_praksis": "For klager over afgørelser truffet eller projekter anmeldt før miljøvurderingslovens ikrafttræden den 16. maj 2017 anvender nævnet de hidtil gældende regler, også om prøvelsens omfang. Nævnet har lagt overgangsbestemmelsernes formål til grund og anvendt miljøvurderingslovens § 57, stk. 8, på sin egen prøvelse, når ansøgningen er indgivet før lovens ikrafttræden [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs1]. Hvis den dagældende hjemmel ikke begrænsede prøvelsen, som havmiljølovens § 51, stk. 1, nr. 1, omfatter prøvelsen af en screeningsafgørelse både retlige og skønsmæssige spørgsmål [2e84b23d-52cc-4cec-9e2a-cc68fe2caa99#rs3]. Praksis er sparsom.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2015 og 2016 og bygger på lov om Natur- og Miljøklagenævnet, som blev afløst af Miljø- og Fødevareklagenævnet i 2017.",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": "Spørgsmålet har kun betydning for sager med afgørelser eller ansøgninger fra før maj 2017, og de seneste afgørelser er fra 2020-2021.",
    "ledende": [
-    "b7f30b00-39ef-4086-b851-eb6e09acd26b#rs8",
-    "e97d9a60-bece-4e46-bb98-69b0da359868#rs7"
+    "73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs1",
+    "2e84b23d-52cc-4cec-9e2a-cc68fe2caa99#rs3"
    ],
    "stoettende": [],
    "afvigende": [],
    "id": "pl-f617eb891f5819603852-10",
-   "periode_fra": "2015-01-21",
-   "periode_til": "2016-12-06",
-   "senest_bekraeftet": "2016-12-06",
+   "periode_fra": "2020-05-01",
+   "periode_til": "2021-12-21",
+   "senest_bekraeftet": "2021-12-21",
    "lovskift_efter": [
-    "2017-02-01: Miljø- og Fødevareklagenævnet (lov nr. 1715 af 27. december 2016) afløser Natur- og Miljøklagenævnet og Klagecenter for Fødevarer, Landbrug og Fiskeri; sager efter planloven går til Planklagenævnet (lov nr. 1658 af 20. december 2016).",
     "2024-07-01: Lov nr. 640 af 11. juni 2024: begrænset prøvelse og betydelig vægt til 1. instans ved VE-projekter (mfkn-lovens § 11) og frister (§ 11 a); gælder ikke 1. instans-afgørelser truffet før ikrafttræden."
    ]
   },
   {
    "titel": "Prøvelse af regionale råstofplaner",
-   "gaeldende_praksis": "Regionsrådets vedtagelse af en råstofplan kan efter råstoflovens § 13, stk. 1, 2. pkt., kun påklages for så vidt angår retlige spørgsmål. Nævnet prøver, om planen er lovligt vedtaget og tilvejebragt efter råstoflovens kapitel 3 [016e6490-8f61-4059-945f-a6b8774c2abd#rs3][ad3c2b80-80f5-4a20-9857-e964f994a196#rs1], og om den tilhørende miljøvurdering overholder miljøvurderingsloven [ad3c2b80-80f5-4a20-9857-e964f994a196#rs1]. Klager over, at planen burde have et andet indhold, over dens hensigtsmæssighed eller over den konkrete interesseafvejning er skønsmæssige og kan ikke efterprøves [016e6490-8f61-4059-945f-a6b8774c2abd#rs3][ad3c2b80-80f5-4a20-9857-e964f994a196#rs1].",
+   "gaeldende_praksis": "Regionsrådets vedtagelse af en råstofplan kan kun påklages for så vidt angår retlige spørgsmål, herunder om planen er lovligt vedtaget og tilvejebragt efter råstoflovens kapitel 3 [016e6490-8f61-4059-945f-a6b8774c2abd#rs3] [ad3c2b80-80f5-4a20-9857-e964f994a196#rs1]. Nævnet prøver også, om den tilhørende miljøvurdering overholder miljøvurderingsloven [ad3c2b80-80f5-4a20-9857-e964f994a196#rs1]. Klagepunkter om, at planen burde have haft et andet indhold, om dens hensigtsmæssighed eller om den konkrete interesseafvejning, er skønsmæssige og efterprøves ikke [016e6490-8f61-4059-945f-a6b8774c2abd#rs3] [ad3c2b80-80f5-4a20-9857-e964f994a196#rs1]. Inden for den retlige prøvelse er der givet helt eller delvist medhold.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -386,6 +395,46 @@
    "periode_til": "2025-06-27",
    "senest_bekraeftet": "2025-06-27",
    "lovskift_efter": []
+  },
+  {
+   "titel": "Begrænset prøvelse og betydelig vægt til første instans ved VE-projekter (mfkn-lovens § 11, stk. 1, 2.-3. pkt.)",
+   "gaeldende_praksis": "Ved klager over afgørelser med betydning for vindmølle- eller solcelleprojekter skal nævnet begrænse prøvelsen til de påklagede forhold. Førsteinstansens vurdering af hensynet til behovet for vedvarende energianlæg skal indgå med betydelig vægt. Det er anvendt på en § 25-tilladelse til et landanlæg, der er en del af en havvindmøllepark [afcb4459-c12e-4a2a-aa5a-cca43b027851#rs1]. Praksis består af én afgørelse.",
+   "udvikling": "Reglen følger af lovændringen pr. 1. juli 2024 og gælder kun førsteinstansafgørelser truffet efter ikrafttræden. Den er anvendt første gang i de foreliggende udsagn i 2026 [afcb4459-c12e-4a2a-aa5a-cca43b027851#rs1]. Før lovændringen blev hensigtsmæssighedsindsigelser mod solcelleprojekter afvist med henvisning til miljøvurderingsreglernes karakter af procedureregler [f0f6527e-eb1b-4e31-95f0-9c97eca7c09a#rs1].",
+   "styrke": "enkeltstaaende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "afcb4459-c12e-4a2a-aa5a-cca43b027851#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-f617eb891f5819603852-12",
+   "periode_fra": "2026-01-22",
+   "periode_til": "2026-01-22",
+   "senest_bekraeftet": "2026-01-22",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Nævnets sammensætning – store nævn og kombinationsnævn (Natur- og Miljøklagenævnet)",
+   "gaeldende_praksis": "Efter loven om Natur- og Miljøklagenævnet forstås ved større og principielle sager afgørelser, hvor hensynet til væsentlige miljø- eller naturværdier skal afvejes med andre væsentlige beskyttelsesværdige interesser, herunder afgørelser af særligt vidtrækkende økonomisk betydning. Det var ikke tilfældet, hvor afgørelsen alene indebar krav om supplerende dokumentation [e97d9a60-bece-4e46-bb98-69b0da359868#rs7]. Sager med overvejende komplicerede tekniske problemstillinger behandles efter den klare hovedregel af de sagkyndige medlemmer, og et kombinationsnævn kan kun nedsættes i ganske særlige tilfælde [b7f30b00-39ef-4086-b851-eb6e09acd26b#rs8]. Begge afgørelser har anlagt en restriktiv tilgang til de særlige sammensætninger.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelserne er fra 2015-2016 efter loven om Natur- og Miljøklagenævnet, som blev afløst af Miljø- og Fødevareklagenævnet i 2017.",
+   "ledende": [
+    "b7f30b00-39ef-4086-b851-eb6e09acd26b#rs8",
+    "e97d9a60-bece-4e46-bb98-69b0da359868#rs7"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-f617eb891f5819603852-13",
+   "periode_fra": "2015-01-21",
+   "periode_til": "2016-12-06",
+   "senest_bekraeftet": "2016-12-06",
+   "lovskift_efter": [
+    "2017-02-01: Miljø- og Fødevareklagenævnet (lov nr. 1715 af 27. december 2016) afløser Natur- og Miljøklagenævnet og Klagecenter for Fødevarer, Landbrug og Fiskeri; sager efter planloven går til Planklagenævnet (lov nr. 1658 af 20. december 2016).",
+    "2024-07-01: Lov nr. 640 af 11. juni 2024: begrænset prøvelse og betydelig vægt til 1. instans ved VE-projekter (mfkn-lovens § 11) og frister (§ 11 a); gælder ikke 1. instans-afgørelser truffet før ikrafttræden."
+   ]
   }
  ]
 }

@@ -6,7 +6,7 @@
   "key": "miljøbeskyttelsesloven § 30",
   "klynge": 2
  },
- "antal_udsagn": 18,
+ "antal_udsagn": 20,
  "input_ids": [
   "7b1418a6-e908-4172-8881-9904ef71a524#rs3",
   "7b1418a6-e908-4172-8881-9904ef71a524#rs6",
@@ -19,6 +19,8 @@
   "20a9f178-15ab-40cf-927f-c1a34347b4a8#rs2",
   "8934016f-b70a-4d8c-9296-1a2d8a7c244b#rs2",
   "ecebce52-2bce-4ba4-aa59-bbe48c384116#rs2",
+  "2a82aeb6-7fe8-4e01-b585-66571d876489#rs1",
+  "ff178d6c-a43b-4e10-8d97-00cd06c7fa00#rs1",
   "b2a4f9eb-b77c-4761-9cf9-6ccfd9c47d83#rs1",
   "f2723319-1732-456a-ad67-a24571ae207c#rs3",
   "4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs4",
@@ -27,24 +29,24 @@
   "4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs8",
   "b76cc5f8-71e0-4fed-8901-69d9cc0ec1ce#rs2"
  ],
- "input_hash": "80f08f7dba877636",
+ "input_hash": "c387cb8156730dbf",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 8528,
-  "output_tokens": 4787,
+  "input_tokens": 9146,
+  "output_tokens": 4115,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Kontrol- og egenkontrolvilkår i tilslutnings- og udledningstilladelser (prøvetagning, indberetning, journal)\",\"gaeldende_praksis\":\"Ved revision eller fastsættelse af vilkår efter § 30 accepterer nævnet som udgangspunkt kommunens kontrolvilkår, når de er begrundet i et konkret kontrolbehov og ikke er uproportionale. Nævnet har selv indsat et vilkår om skærpet prøvetagning ved konstaterede overskridelser. Begrundelsen er, at en endelig afklaring af en overskridelse kræver flere analyseresultater for at opnå statistisk sikkerhed, og at overholdelsen bør vurderes efter de statistiske kontrolregler i DS 2399, som spildevandsvejledningen anbefaler. Grundprøvetagningen var i disse sager to stikprøver om året, og der var behov for at kunne håndhæve udledning af tungmetaller [684beb2e-6819-47d8-8c0a-4d5861b862b5#rs3] [fe45c0be-8c85-4d95-a530-d9df83483048#rs3]. Proportionalitetsprincippet giver fleksibilitet ved fastsættelse af antallet af prøver inden for et fastsat kontrolniveau. Nedsat prøveantal er godtaget, når anlægget fungerede upåklageligt, målinger lå under detektionsgrænsen og der ikke var risiko for det pågældende stof. Det indgik også, at myndigheden efter § 30 kan påbyde skærpet kontrol ved mistanke om utilfredsstillende funktion [b7ba8af0-a1a7-4697-bc79-d4216328a919#rs3]. Omvendt er supplerende døgnprøver opretholdt for en delstrøm, der kan give spidsbelastninger og dermed risiko for overbelastning hos forsyningen. Her lagde nævnet vægt på, at vilkårene regulerede forskellige forhold, og at virksomheden efter to år kan søge om nedsat prøvefrekvens [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs4]. Nævnet har ligeledes opretholdt vilkår om indberetning af egenkontrolresultater inden 14 dage, fordi faste indberetningsfrister er almindelig praksis og giver kommunen mulighed for at gribe ind [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs6]. Det samme gælder vilkår om driftsjournal [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs7] og årsrapport [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs8], når oplysningerne bruges til at kontrollere andre vilkår. Det afgørende er således kontrolbehovet set i forhold til den konkrete risiko, herunder spidsbelastninger, problematiske stoffer og anlæggets dokumenterede funktion. Praksis bygger på få afgørelser, og fire af udsagnene stammer fra samme afgørelse fra 2024.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs4\",\"684beb2e-6819-47d8-8c0a-4d5861b862b5#rs3\",\"b7ba8af0-a1a7-4697-bc79-d4216328a919#rs3\"],\"stoettende\":[\"fe45c0be-8c85-4d95-a530-d9df83483048#rs3\",\"4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs6\",\"4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs7\",\"4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs8\"],\"afvigende\":[]},{\"titel\":\"Genoptagelse af klagesager om spildevandsvilkår efter § 30\",\"gaeldende_praksis\":\"Genoptagelse forudsætter, at der påvises fejl ved sagens behandling, nye faktiske oplysninger af væsentlig betydning for resultatet eller nye retlige forhold [b2a4f9eb-b77c-4761-9cf9-6ccfd9c47d83#rs1]. En opdateret kloakplan, der viser etablerede sandfang, er ikke anset for en sådan ny oplysning. Det skyldes, at det kræver detailkendskab til lokaliteten at afgøre, om processpildevandet faktisk ledes gennem sandfanget. Oplysninger, der alene kan belyse, om gældende vilkår overholdes, hører under kommunen som tilsynsmyndighed [ecebce52-2bce-4ba4-aa59-bbe48c384116#rs2] [20a9f178-15ab-40cf-927f-c1a34347b4a8#rs2] [8934016f-b70a-4d8c-9296-1a2d8a7c244b#rs2]. Henvisninger til tidligere afgørelser truffet efter § 28, stk. 3, uden prøver fra det konkrete anlæg begrunder heller ikke genoptagelse af en revision efter § 30. I den sag havde kommunen fastsat prøvefrekvensen på grundlag af konkrete spildevandsprøver, og afgørelserne er derfor ikke sammenlignelige [b2a4f9eb-b77c-4761-9cf9-6ccfd9c47d83#rs1]. Udsagnene fra 2017 er tre parallelle afgørelser fra samme dag om samme spørgsmål og tæller derfor reelt som én linje.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"ecebce52-2bce-4ba4-aa59-bbe48c384116#rs2\",\"b2a4f9eb-b77c-4761-9cf9-6ccfd9c47d83#rs1\"],\"stoettende\":[\"20a9f178-15ab-40cf-927f-c1a34347b4a8#rs2\",\"8934016f-b70a-4d8c-9296-1a2d8a7c244b#rs2\"],\"afvigende\":[]},{\"titel\":\"Fastlæggelse af mål frem for metode – virksomhedens valg af tekniske løsninger\",\"gaeldende_praksis\":\"Kravet om bestemthed betyder, at et påbud præcist, udtømmende og definitivt skal gøre op med adressatens pligter og kunne opfyldes inden for en fastsat frist. Det indebærer dog ikke nødvendigvis, at myndigheden skal fastlægge detaljerne i undersøgelsens udførelse. Af proportionalitetshensyn er det ofte mere hensigtsmæssigt at fastlægge målet og overlade metoden til adressaten. Et undersøgelsesvilkår med fastlagt mål (COD-reduktion), indhold og frist var derfor tilstrækkelig bestemt. En senere kravværdi forudsætter en ny, konkret begrundet og påklagelig afgørelse efter § 30 [f2723319-1732-456a-ad67-a24571ae207c#rs3]. I samme retning har nævnet ophævet et vilkår om en bestemt teknisk løsning (forrensning), fordi det var overflødigt: et andet vilkår fastsatte allerede kravværdien for COD. Det er op til virksomheden at vælge de tekniske og indretningsmæssige løsninger, der sikrer overholdelse [b76cc5f8-71e0-4fed-8901-69d9cc0ec1ce#rs2]. Praksis bygger på to afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"b76cc5f8-71e0-4fed-8901-69d9cc0ec1ce#rs2\",\"f2723319-1732-456a-ad67-a24571ae207c#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Recipienthensyn og plangrundlag ved revision af udledningstilladelser\",\"gaeldende_praksis\":\"Ved vurdering af udledningskrav efter § 30 lægger nævnet vægt på recipientens faktiske forhold og plangrundlaget. En målsætning for en sø, der først forventes opfyldt i næste generation, tilgodeser ikke i tilstrækkelig grad intentionerne bag målsætningssystemet. Nævnet henviste her til vandrammedirektivets 15-årsfrist og til regionplanperioden. Målsætningen havde indgået i planlægningen siden 1989-1993 uden at være opfyldt, og nævnet gav en tidsbegrænset tilladelse med henblik på senere stillingtagen [7b1418a6-e908-4172-8881-9904ef71a524#rs3]. Har myndighederne lagt en forkert recipient og et forkert plangrundlag til grund, ophæver og hjemviser nævnet sagen, så kravenes recipientmæssige relevans kan vurderes på ny. Revurderingen skal omfatte både den primære recipient og fjernrecipienter med uopfyldt målsætning [f7c43a31-4daf-4edd-8a98-11a37b871804#rs3]. Om der skal fastsættes en absolut maksimalværdi for suspenderet stof som supplement til tilstandskontrol efter DS 2399, beror ifølge et udsagn, hvis citat ikke kunne verificeres, på recipienthensynet afvejet over for udlederens tekniske og økonomiske muligheder [f7c43a31-4daf-4edd-8a98-11a37b871804#rs2]. Praksis er sparsom og meget afhængig af de konkrete recipient- og planforhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på afgørelser fra 2001-2002, som henviser til det daværende regionplangrundlag, og er ikke bekræftet siden.\",\"ledende\":[\"f7c43a31-4daf-4edd-8a98-11a37b871804#rs3\",\"7b1418a6-e908-4172-8881-9904ef71a524#rs3\"],\"stoettende\":[\"f7c43a31-4daf-4edd-8a98-11a37b871804#rs2\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:32",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Kontrol- og egenkontrolvilkår i tilslutningstilladelser – prøvetagning, indberetning og proportionalitet\",\"gaeldende_praksis\":\"Nævnet accepterer, at kommunen i medfør af § 30 fastsætter kontrol- og egenkontrolvilkår, når de har en konkret kontrolfunktion. Nævnet har selv indsat et vilkår om skærpet prøvetagning ved konstateret overskridelse. Begrundelsen er, at en endelig afklaring af en overskridelse kræver flere analyseresultater for at opnå statistisk sikkerhed, og at overholdelsen bør vurderes efter de statistiske kontrolregler i DS 2399, som spildevandsvejledningen anbefaler [U6] [U7]. Antallet af prøver kan omvendt nedsættes inden for det fastsatte kontrolniveau ud fra en proportionalitetsvurdering. Det skete, hvor rensningsanlægget fungerede upåklageligt, PAH-målingerne lå under detektionsgrænsen, og parterne var enige om, at der ikke var risiko. Nævnet lagde også vægt på, at myndigheden kan påbyde skærpet kontrol ved mistanke om utilfredsstillende funktion [U8]. I en nyere sag har nævnet ikke tilsidesat følgende vilkår: krav om supplerende døgnprøver for en delstrøm, der kan give spidsbelastninger [U16], faste indberetningsfrister for egenkontrolresultater [U17], driftsjournal [U18] og årsrapportering [U19]. Det gælder også, selv om klager anførte, at vilkårene var uproportionale, overlappende eller bureaukratiske. Afgørende har været:\\n- risikoen for overbelastning hos forsyningsselskabet,\\n- at vilkårene regulerer forskellige forhold eller tjener til kontrol af andre vilkår,\\n- at det er almindelig praksis at fastsætte indberetningsfrister,\\n- at virksomheden efter to år kan søge om nedsat prøvefrekvens [U16] [U17] [U18] [U19].\\nUdfaldet beror på en konkret vurdering af risikoen for overskridelser og af vilkårets kontrolfunktion.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U16\",\"U6\",\"U8\"],\"stoettende\":[\"U7\",\"U17\",\"U18\",\"U19\"],\"afvigende\":[]},{\"titel\":\"Recipient- og planhensyn ved fastsættelse af udlederkrav\",\"gaeldende_praksis\":\"Ved vurdering af udledningstilladelser og påbud om skærpede udlederkrav har nævnet lagt vægt på, at kravene skal vurderes ud fra de faktiske recipient- og planforhold. En målsætning, der først forventes opfyldt i næste generation, tilgodeser ikke i tilstrækkelig grad intentionerne bag målsætningssystemet. Nævnet henviste her til vandrammedirektivets 15-årsfrist og til regionplanperioden. I den sag blev endelig stillingtagen udskudt, og der blev givet en tidsbegrænset tilladelse med henblik på revurdering [U1]. Har underinstanserne lagt en forkert recipient eller et forkert plangrundlag til grund, ophæves og hjemvises afgørelsen. Ved den nye vurdering skal både den primære recipient og fjernrecipienter indgå [U5]. Om der bør fastsættes en absolut maksimalværdi for suspenderet stof som supplement til tilstandskontrol efter DS 2399, beror først og fremmest på recipienthensynet afvejet over for udlederens tekniske og økonomiske muligheder [U4]. Dette udsagn bygger dog på et citat, der ikke kunne verificeres. Praksis er sparsom og afhænger af de konkrete recipientforhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"De seneste afgørelser er fra 2002 og er truffet under det daværende regionplansystem, så praksis er ikke bekræftet i nyere tid.\",\"ledende\":[\"U1\",\"U5\"],\"stoettende\":[\"U4\"],\"afvigende\":[]},{\"titel\":\"Førsteinstansens bundethed af klageinstansens afgørelse om vilkår\",\"gaeldende_praksis\":\"Efter almindelige forvaltningsretlige grundsætninger er førsteinstansen bundet af rekursinstansens afgørelse. Den kan kun træffe ny afgørelse om samme forhold, hvis der foreligger væsentlige nye faktiske eller retlige oplysninger [U12] [U13]. Afslår kommunen en ansøgning om lempelse af et vilkår, som nævnet tidligere har fastsat, alene med henvisning til manglende kompetence og uden konkret at vurdere, om der foreligger sådanne nye oplysninger, lider afgørelsen af en væsentlig retlig mangel og ophæves [U12] [U13]. I sagen forelå bl.a. nye prøveresultater og nyere tilladelser til tilsvarende anlæg med andre kravværdier. Tilsvarende kan en ny tilladelse, som underinstansen meddeler under en verserende klagesag, ikke uhjemlet gribe ind i grundlaget for klagesagen. Dens vilkår gælder kun, i det omfang nævnet ikke træffer anden afgørelse [U2]. Praksis bygger på få afgørelser; U12 og U13 stammer fra samme sag.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U12\",\"U13\"],\"stoettende\":[\"U2\"],\"afvigende\":[]},{\"titel\":\"Genoptagelse af klagesager om tilslutningsvilkår – nye væsentlige oplysninger\",\"gaeldende_praksis\":\"Genoptagelse forudsætter, at der påvises fejl ved sagens behandling, nye faktiske oplysninger af væsentlig betydning for resultatet eller nye retlige forhold [U14]. Oplysninger, der alene kan belyse, om gældende vilkår faktisk overholdes, begrunder ikke genoptagelse. Det gælder fx en opdateret kloakplan, der viser etablerede sandfang, når det kræver detailkendskab til lokaliteten at vurdere, om processpildevandet faktisk ledes gennem sandfanget. Vurderingen af vilkårsoverholdelse hører under kommunen som tilsynsmyndighed [U9] [U11] [U10]. Henvisning til tidligere afgørelser truffet efter § 28, stk. 3, uden prøver fra det konkrete anlæg begrunder heller ikke genoptagelse. Sådanne afgørelser er ikke sammenlignelige med en revision efter § 30, hvor prøvefrekvensen er fastsat på baggrund af konkrete spildevandsprøver [U14]. Praksis bygger reelt på to sager, da U9, U10 og U11 vedrører samme afgørelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U14\",\"U9\"],\"stoettende\":[\"U11\",\"U10\"],\"afvigende\":[]},{\"titel\":\"Vilkårs bestemthed – fastlæggelse af mål frem for metode\",\"gaeldende_praksis\":\"Et påbud eller vilkår skal præcist, udtømmende og definitivt gøre op med adressatens pligter og kunne opfyldes inden for en fastsat frist. Bestemthedskravet indebærer dog ikke, at myndigheden skal fastlægge detaljerne i udførelsen. Det er ofte mere hensigtsmæssigt og proportionalt at fastlægge målet og overlade metoden til adressaten. En eventuel senere kravværdi forudsætter en ny, konkret begrundet og påklagelig afgørelse efter § 30 [U15]. I samme retning har nævnet ophævet et vilkår om en bestemt teknisk løsning (forrensning) som overflødigt, når et andet vilkår allerede fastsætter den kravværdi, der skal overholdes. Det er op til virksomheden selv at vælge de tekniske og indretningsmæssige løsninger [U20]. Praksis er endnu sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U20\",\"U15\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Kontrol- og egenkontrolvilkår i tilslutnings- og udledningstilladelser (prøvetagning, indberetning, journal)",
-   "gaeldende_praksis": "Ved revision eller fastsættelse af vilkår efter § 30 accepterer nævnet som udgangspunkt kommunens kontrolvilkår, når de er begrundet i et konkret kontrolbehov og ikke er uproportionale. Nævnet har selv indsat et vilkår om skærpet prøvetagning ved konstaterede overskridelser. Begrundelsen er, at en endelig afklaring af en overskridelse kræver flere analyseresultater for at opnå statistisk sikkerhed, og at overholdelsen bør vurderes efter de statistiske kontrolregler i DS 2399, som spildevandsvejledningen anbefaler. Grundprøvetagningen var i disse sager to stikprøver om året, og der var behov for at kunne håndhæve udledning af tungmetaller [684beb2e-6819-47d8-8c0a-4d5861b862b5#rs3] [fe45c0be-8c85-4d95-a530-d9df83483048#rs3]. Proportionalitetsprincippet giver fleksibilitet ved fastsættelse af antallet af prøver inden for et fastsat kontrolniveau. Nedsat prøveantal er godtaget, når anlægget fungerede upåklageligt, målinger lå under detektionsgrænsen og der ikke var risiko for det pågældende stof. Det indgik også, at myndigheden efter § 30 kan påbyde skærpet kontrol ved mistanke om utilfredsstillende funktion [b7ba8af0-a1a7-4697-bc79-d4216328a919#rs3]. Omvendt er supplerende døgnprøver opretholdt for en delstrøm, der kan give spidsbelastninger og dermed risiko for overbelastning hos forsyningen. Her lagde nævnet vægt på, at vilkårene regulerede forskellige forhold, og at virksomheden efter to år kan søge om nedsat prøvefrekvens [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs4]. Nævnet har ligeledes opretholdt vilkår om indberetning af egenkontrolresultater inden 14 dage, fordi faste indberetningsfrister er almindelig praksis og giver kommunen mulighed for at gribe ind [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs6]. Det samme gælder vilkår om driftsjournal [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs7] og årsrapport [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs8], når oplysningerne bruges til at kontrollere andre vilkår. Det afgørende er således kontrolbehovet set i forhold til den konkrete risiko, herunder spidsbelastninger, problematiske stoffer og anlæggets dokumenterede funktion. Praksis bygger på få afgørelser, og fire af udsagnene stammer fra samme afgørelse fra 2024.",
+   "titel": "Kontrol- og egenkontrolvilkår i tilslutningstilladelser – prøvetagning, indberetning og proportionalitet",
+   "gaeldende_praksis": "Nævnet accepterer, at kommunen i medfør af § 30 fastsætter kontrol- og egenkontrolvilkår, når de har en konkret kontrolfunktion. Nævnet har selv indsat et vilkår om skærpet prøvetagning ved konstateret overskridelse. Begrundelsen er, at en endelig afklaring af en overskridelse kræver flere analyseresultater for at opnå statistisk sikkerhed, og at overholdelsen bør vurderes efter de statistiske kontrolregler i DS 2399, som spildevandsvejledningen anbefaler [684beb2e-6819-47d8-8c0a-4d5861b862b5#rs3] [fe45c0be-8c85-4d95-a530-d9df83483048#rs3]. Antallet af prøver kan omvendt nedsættes inden for det fastsatte kontrolniveau ud fra en proportionalitetsvurdering. Det skete, hvor rensningsanlægget fungerede upåklageligt, PAH-målingerne lå under detektionsgrænsen, og parterne var enige om, at der ikke var risiko. Nævnet lagde også vægt på, at myndigheden kan påbyde skærpet kontrol ved mistanke om utilfredsstillende funktion [b7ba8af0-a1a7-4697-bc79-d4216328a919#rs3]. I en nyere sag har nævnet ikke tilsidesat følgende vilkår: krav om supplerende døgnprøver for en delstrøm, der kan give spidsbelastninger [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs4], faste indberetningsfrister for egenkontrolresultater [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs6], driftsjournal [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs7] og årsrapportering [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs8]. Det gælder også, selv om klager anførte, at vilkårene var uproportionale, overlappende eller bureaukratiske. Afgørende har været:\n- risikoen for overbelastning hos forsyningsselskabet,\n- at vilkårene regulerer forskellige forhold eller tjener til kontrol af andre vilkår,\n- at det er almindelig praksis at fastsætte indberetningsfrister,\n- at virksomheden efter to år kan søge om nedsat prøvefrekvens [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs4] [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs6] [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs7] [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs8].\nUdfaldet beror på en konkret vurdering af risikoen for overskridelser og af vilkårets kontrolfunktion.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -68,30 +70,75 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Genoptagelse af klagesager om spildevandsvilkår efter § 30",
-   "gaeldende_praksis": "Genoptagelse forudsætter, at der påvises fejl ved sagens behandling, nye faktiske oplysninger af væsentlig betydning for resultatet eller nye retlige forhold [b2a4f9eb-b77c-4761-9cf9-6ccfd9c47d83#rs1]. En opdateret kloakplan, der viser etablerede sandfang, er ikke anset for en sådan ny oplysning. Det skyldes, at det kræver detailkendskab til lokaliteten at afgøre, om processpildevandet faktisk ledes gennem sandfanget. Oplysninger, der alene kan belyse, om gældende vilkår overholdes, hører under kommunen som tilsynsmyndighed [ecebce52-2bce-4ba4-aa59-bbe48c384116#rs2] [20a9f178-15ab-40cf-927f-c1a34347b4a8#rs2] [8934016f-b70a-4d8c-9296-1a2d8a7c244b#rs2]. Henvisninger til tidligere afgørelser truffet efter § 28, stk. 3, uden prøver fra det konkrete anlæg begrunder heller ikke genoptagelse af en revision efter § 30. I den sag havde kommunen fastsat prøvefrekvensen på grundlag af konkrete spildevandsprøver, og afgørelserne er derfor ikke sammenlignelige [b2a4f9eb-b77c-4761-9cf9-6ccfd9c47d83#rs1]. Udsagnene fra 2017 er tre parallelle afgørelser fra samme dag om samme spørgsmål og tæller derfor reelt som én linje.",
+   "titel": "Recipient- og planhensyn ved fastsættelse af udlederkrav",
+   "gaeldende_praksis": "Ved vurdering af udledningstilladelser og påbud om skærpede udlederkrav har nævnet lagt vægt på, at kravene skal vurderes ud fra de faktiske recipient- og planforhold. En målsætning, der først forventes opfyldt i næste generation, tilgodeser ikke i tilstrækkelig grad intentionerne bag målsætningssystemet. Nævnet henviste her til vandrammedirektivets 15-årsfrist og til regionplanperioden. I den sag blev endelig stillingtagen udskudt, og der blev givet en tidsbegrænset tilladelse med henblik på revurdering [7b1418a6-e908-4172-8881-9904ef71a524#rs3]. Har underinstanserne lagt en forkert recipient eller et forkert plangrundlag til grund, ophæves og hjemvises afgørelsen. Ved den nye vurdering skal både den primære recipient og fjernrecipienter indgå [f7c43a31-4daf-4edd-8a98-11a37b871804#rs3]. Om der bør fastsættes en absolut maksimalværdi for suspenderet stof som supplement til tilstandskontrol efter DS 2399, beror først og fremmest på recipienthensynet afvejet over for udlederens tekniske og økonomiske muligheder [f7c43a31-4daf-4edd-8a98-11a37b871804#rs2]. Dette udsagn bygger dog på et citat, der ikke kunne verificeres. Praksis er sparsom og afhænger af de konkrete recipientforhold.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "De seneste afgørelser er fra 2002 og er truffet under det daværende regionplansystem, så praksis er ikke bekræftet i nyere tid.",
+   "ledende": [
+    "7b1418a6-e908-4172-8881-9904ef71a524#rs3",
+    "f7c43a31-4daf-4edd-8a98-11a37b871804#rs3"
+   ],
+   "stoettende": [
+    "f7c43a31-4daf-4edd-8a98-11a37b871804#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-bb005008aa04b1b6c33a-2",
+   "periode_fra": "2001-11-02",
+   "periode_til": "2002-11-20",
+   "senest_bekraeftet": "2002-11-20",
+   "lovskift_efter": [
+    "2007-01-01: Kommunalreformen (lov nr. 569 af 24. juni 2005): opgaver flyttes fra amterne.",
+    "2013-01-07: IE-direktivet gennemføres (lov nr. 446 af 23. maj 2012): ny godkendelses- og revurderingsordning for IE-virksomheder."
+   ]
+  },
+  {
+   "titel": "Førsteinstansens bundethed af klageinstansens afgørelse om vilkår",
+   "gaeldende_praksis": "Efter almindelige forvaltningsretlige grundsætninger er førsteinstansen bundet af rekursinstansens afgørelse. Den kan kun træffe ny afgørelse om samme forhold, hvis der foreligger væsentlige nye faktiske eller retlige oplysninger [2a82aeb6-7fe8-4e01-b585-66571d876489#rs1] [ff178d6c-a43b-4e10-8d97-00cd06c7fa00#rs1]. Afslår kommunen en ansøgning om lempelse af et vilkår, som nævnet tidligere har fastsat, alene med henvisning til manglende kompetence og uden konkret at vurdere, om der foreligger sådanne nye oplysninger, lider afgørelsen af en væsentlig retlig mangel og ophæves [2a82aeb6-7fe8-4e01-b585-66571d876489#rs1] [ff178d6c-a43b-4e10-8d97-00cd06c7fa00#rs1]. I sagen forelå bl.a. nye prøveresultater og nyere tilladelser til tilsvarende anlæg med andre kravværdier. Tilsvarende kan en ny tilladelse, som underinstansen meddeler under en verserende klagesag, ikke uhjemlet gribe ind i grundlaget for klagesagen. Dens vilkår gælder kun, i det omfang nævnet ikke træffer anden afgørelse [7b1418a6-e908-4172-8881-9904ef71a524#rs6]. Praksis bygger på få afgørelser; 2a82aeb6-7fe8-4e01-b585-66571d876489#rs1 og ff178d6c-a43b-4e10-8d97-00cd06c7fa00#rs1 stammer fra samme sag.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "ecebce52-2bce-4ba4-aa59-bbe48c384116#rs2",
-    "b2a4f9eb-b77c-4761-9cf9-6ccfd9c47d83#rs1"
+    "2a82aeb6-7fe8-4e01-b585-66571d876489#rs1",
+    "ff178d6c-a43b-4e10-8d97-00cd06c7fa00#rs1"
    ],
    "stoettende": [
-    "20a9f178-15ab-40cf-927f-c1a34347b4a8#rs2",
+    "7b1418a6-e908-4172-8881-9904ef71a524#rs6"
+   ],
+   "afvigende": [],
+   "id": "pl-bb005008aa04b1b6c33a-3",
+   "periode_fra": "2001-11-02",
+   "periode_til": "2021-02-02",
+   "senest_bekraeftet": "2021-02-02",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Genoptagelse af klagesager om tilslutningsvilkår – nye væsentlige oplysninger",
+   "gaeldende_praksis": "Genoptagelse forudsætter, at der påvises fejl ved sagens behandling, nye faktiske oplysninger af væsentlig betydning for resultatet eller nye retlige forhold [b2a4f9eb-b77c-4761-9cf9-6ccfd9c47d83#rs1]. Oplysninger, der alene kan belyse, om gældende vilkår faktisk overholdes, begrunder ikke genoptagelse. Det gælder fx en opdateret kloakplan, der viser etablerede sandfang, når det kræver detailkendskab til lokaliteten at vurdere, om processpildevandet faktisk ledes gennem sandfanget. Vurderingen af vilkårsoverholdelse hører under kommunen som tilsynsmyndighed [20a9f178-15ab-40cf-927f-c1a34347b4a8#rs2] [ecebce52-2bce-4ba4-aa59-bbe48c384116#rs2] [8934016f-b70a-4d8c-9296-1a2d8a7c244b#rs2]. Henvisning til tidligere afgørelser truffet efter § 28, stk. 3, uden prøver fra det konkrete anlæg begrunder heller ikke genoptagelse. Sådanne afgørelser er ikke sammenlignelige med en revision efter § 30, hvor prøvefrekvensen er fastsat på baggrund af konkrete spildevandsprøver [b2a4f9eb-b77c-4761-9cf9-6ccfd9c47d83#rs1]. Praksis bygger reelt på to sager, da 20a9f178-15ab-40cf-927f-c1a34347b4a8#rs2, 8934016f-b70a-4d8c-9296-1a2d8a7c244b#rs2 og ecebce52-2bce-4ba4-aa59-bbe48c384116#rs2 vedrører samme afgørelse.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "b2a4f9eb-b77c-4761-9cf9-6ccfd9c47d83#rs1",
+    "20a9f178-15ab-40cf-927f-c1a34347b4a8#rs2"
+   ],
+   "stoettende": [
+    "ecebce52-2bce-4ba4-aa59-bbe48c384116#rs2",
     "8934016f-b70a-4d8c-9296-1a2d8a7c244b#rs2"
    ],
    "afvigende": [],
-   "id": "pl-bb005008aa04b1b6c33a-2",
+   "id": "pl-bb005008aa04b1b6c33a-4",
    "periode_fra": "2017-04-12",
    "periode_til": "2021-11-05",
    "senest_bekraeftet": "2021-11-05",
    "lovskift_efter": []
   },
   {
-   "titel": "Fastlæggelse af mål frem for metode – virksomhedens valg af tekniske løsninger",
-   "gaeldende_praksis": "Kravet om bestemthed betyder, at et påbud præcist, udtømmende og definitivt skal gøre op med adressatens pligter og kunne opfyldes inden for en fastsat frist. Det indebærer dog ikke nødvendigvis, at myndigheden skal fastlægge detaljerne i undersøgelsens udførelse. Af proportionalitetshensyn er det ofte mere hensigtsmæssigt at fastlægge målet og overlade metoden til adressaten. Et undersøgelsesvilkår med fastlagt mål (COD-reduktion), indhold og frist var derfor tilstrækkelig bestemt. En senere kravværdi forudsætter en ny, konkret begrundet og påklagelig afgørelse efter § 30 [f2723319-1732-456a-ad67-a24571ae207c#rs3]. I samme retning har nævnet ophævet et vilkår om en bestemt teknisk løsning (forrensning), fordi det var overflødigt: et andet vilkår fastsatte allerede kravværdien for COD. Det er op til virksomheden at vælge de tekniske og indretningsmæssige løsninger, der sikrer overholdelse [b76cc5f8-71e0-4fed-8901-69d9cc0ec1ce#rs2]. Praksis bygger på to afgørelser.",
+   "titel": "Vilkårs bestemthed – fastlæggelse af mål frem for metode",
+   "gaeldende_praksis": "Et påbud eller vilkår skal præcist, udtømmende og definitivt gøre op med adressatens pligter og kunne opfyldes inden for en fastsat frist. Bestemthedskravet indebærer dog ikke, at myndigheden skal fastlægge detaljerne i udførelsen. Det er ofte mere hensigtsmæssigt og proportionalt at fastlægge målet og overlade metoden til adressaten. En eventuel senere kravværdi forudsætter en ny, konkret begrundet og påklagelig afgørelse efter § 30 [f2723319-1732-456a-ad67-a24571ae207c#rs3]. I samme retning har nævnet ophævet et vilkår om en bestemt teknisk løsning (forrensning) som overflødigt, når et andet vilkår allerede fastsætter den kravværdi, der skal overholdes. Det er op til virksomheden selv at vælge de tekniske og indretningsmæssige løsninger [b76cc5f8-71e0-4fed-8901-69d9cc0ec1ce#rs2]. Praksis er endnu sparsom.",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -102,31 +149,10 @@
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-bb005008aa04b1b6c33a-3",
+   "id": "pl-bb005008aa04b1b6c33a-5",
    "periode_fra": "2023-03-27",
    "periode_til": "2026-08-25",
    "senest_bekraeftet": "2026-08-25",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Recipienthensyn og plangrundlag ved revision af udledningstilladelser",
-   "gaeldende_praksis": "Ved vurdering af udledningskrav efter § 30 lægger nævnet vægt på recipientens faktiske forhold og plangrundlaget. En målsætning for en sø, der først forventes opfyldt i næste generation, tilgodeser ikke i tilstrækkelig grad intentionerne bag målsætningssystemet. Nævnet henviste her til vandrammedirektivets 15-årsfrist og til regionplanperioden. Målsætningen havde indgået i planlægningen siden 1989-1993 uden at være opfyldt, og nævnet gav en tidsbegrænset tilladelse med henblik på senere stillingtagen [7b1418a6-e908-4172-8881-9904ef71a524#rs3]. Har myndighederne lagt en forkert recipient og et forkert plangrundlag til grund, ophæver og hjemviser nævnet sagen, så kravenes recipientmæssige relevans kan vurderes på ny. Revurderingen skal omfatte både den primære recipient og fjernrecipienter med uopfyldt målsætning [f7c43a31-4daf-4edd-8a98-11a37b871804#rs3]. Om der skal fastsættes en absolut maksimalværdi for suspenderet stof som supplement til tilstandskontrol efter DS 2399, beror ifølge et udsagn, hvis citat ikke kunne verificeres, på recipienthensynet afvejet over for udlederens tekniske og økonomiske muligheder [f7c43a31-4daf-4edd-8a98-11a37b871804#rs2]. Praksis er sparsom og meget afhængig af de konkrete recipient- og planforhold.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger alene på afgørelser fra 2001-2002, som henviser til det daværende regionplangrundlag, og er ikke bekræftet siden.",
-   "ledende": [
-    "f7c43a31-4daf-4edd-8a98-11a37b871804#rs3",
-    "7b1418a6-e908-4172-8881-9904ef71a524#rs3"
-   ],
-   "stoettende": [
-    "f7c43a31-4daf-4edd-8a98-11a37b871804#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-bb005008aa04b1b6c33a-4",
-   "periode_fra": "2001-11-02",
-   "periode_til": "2002-11-20",
-   "senest_bekraeftet": "2002-11-20",
    "lovskift_efter": []
   }
  ]

@@ -6,7 +6,7 @@
   "key": "miljoevurdering",
   "klynge": 5
  },
- "antal_udsagn": 121,
+ "antal_udsagn": 124,
  "input_ids": [
   "b6926037-6760-46eb-9506-4f09cd56d049#rs2",
   "6391cf29-4a23-49cc-86fe-19a69b2629a7#rs3",
@@ -43,11 +43,14 @@
   "d8c8e569-13ff-4a9e-9004-3d2a14a3cf18#rs1",
   "20ac019a-9ded-421c-bc21-9979f4a9ba80#rs1",
   "4c25a2f9-9922-4b07-be2c-80f9cc80ab2c#rs1",
+  "4bfb45c3-13f4-4017-82ed-9c21e68f3a44#rs2",
   "e7c048ba-6259-4562-81eb-cccc9c50d1ce#rs1",
   "e7c048ba-6259-4562-81eb-cccc9c50d1ce#rs3",
   "8ffa93ab-9f1b-4b37-b623-cf1bb303b685#rs2",
   "5339f816-0aff-4b87-b5c4-8bce0b6bf8cd#rs1",
   "42f3a3ae-ba07-49c0-b00f-781fa1c4262a#rs3",
+  "3c178cb2-007b-48b6-8587-937c0b643e55#rs1",
+  "3c178cb2-007b-48b6-8587-937c0b643e55#rs2",
   "9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs1",
   "3e7bf3e8-f03d-440c-90bc-c954dea9047d#rs2",
   "b3059f89-8182-44de-98ad-52e7068f8750#rs2",
@@ -130,38 +133,37 @@
   "281f8d3e-d746-493a-a6a9-fe67a8feb9e3#rs5",
   "5a313620-6b9c-40d8-ab9b-05d4aca9f18b#rs2"
  ],
- "input_hash": "9727b83873f02ad1",
+ "input_hash": "c2cfefc4e8f648db",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_01839Zz1sK7yFxP3Y5GPqsRF",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 61608,
-  "output_tokens": 17638,
+  "input_tokens": 63096,
+  "output_tokens": 17674,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-08T06:57:01",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Bilag 1 og 2 er udtømmende – projekter uden for bilagene er ikke omfattet af miljøvurderingsloven\",\"gaeldende_praksis\":\"Nævnet lægger fast til grund, at bilag 1 og 2 udtømmende angiver, hvilke projekter der er eller kan være miljøvurderings- eller screeningspligtige [U28][U30][U36][U38][U53][U107]. Det afgørende er derfor alene, om projektet er oplistet på bilagene. Klagers henvisning til væsentlig visuel påvirkning, placering i et Natura 2000-område, trafik, påvirkning af natur og dyreliv, forekomst af bilag IV-arter eller risiko for sætningsskader gør ikke et projekt uden for bilagene omfattet [U53][U107][U67][U69][U108]. Når et projekt ikke er omfattet af bilagene, gælder lovens øvrige krav heller ikke, herunder kravet om at vurdere kumulative påvirkninger [U79]. Det har ingen selvstændig betydning, hvordan projektet benævnes eller vurderes efter anden lovgivning [U84][U86]. Det udtømmende udgangspunkt kombineres med en bred, formålsorienteret fortolkning af de enkelte bilagspunkter (se de særskilte linjer). Udfaldet afhænger derfor af, om projektet konkret kan henføres til et bilagspunkt, fx er en legeplads ved en skole og en antennemast i landzone ikke omfattet [U28][U38], og tilbagevendende havneoprensning uden landindvinding er heller ikke omfattet [U42].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U38\",\"U53\",\"U107\",\"U28\"],\"stoettende\":[\"U30\",\"U36\",\"U42\",\"U67\",\"U69\",\"U79\",\"U84\",\"U86\",\"U108\"],\"afvigende\":[]},{\"titel\":\"Ændringer og udvidelser af eksisterende projekter – bilag 2, pkt. 13, litra a\",\"gaeldende_praksis\":\"En ændring eller udvidelse af et allerede godkendt, udført eller igangværende bilag 1- eller bilag 2-projekt er screeningspligtig efter bilag 2, pkt. 13 a, hvis det ikke kan udelukkes, at ændringen kan have væsentlige skadelige indvirkninger på miljøet. Afgørende er miljøpåvirkningen og ikke ændringens størrelse, og bilaget må ikke fortolkes snævert [U43][U49]. Nævnet undersøger, hvilke typer miljøpåvirkninger det eksisterende anlæg giver, og om de forstærkes, formindskes eller ændres [U102][U103][U111]. Der er kun ingen screeningspligt, hvis det på forhånd er utvivlsomt, at ændringen ikke kan påvirke miljøet negativt eller kun helt ubetydeligt [U56][U63][U103]. Myndigheden skal selv undersøge og vurdere dette og kan ikke blot lægge bygherrens vurdering til grund [U49].\\n\\nScreeningspligt er fundet ved:\\n- nye anlæg i en lystbådehavn, selv uden havneudvidelse [U43];\\n- renovering af et vandindvindingsanlæg med registrerede bilag IV-arter [U49];\\n- forøgede grænseværdier for stoffer i indbygget jord kombineret med et kalkstabiliseringsanlæg, selv om nogle værdier blev reduceret [U102];\\n- anlægsarbejder, der muliggør 20.000 flere tilskuere [U103];\\n- rørlægning af 44 m vandløb [U111].\\n\\nScreeningspligt er ikke fundet ved:\\n- renovering af en trappe [U56];\\n- en mindre velfærdsbygning ved et dambrug [U63];\\n- en begrænset udvidelse af et regnvandsbassin uden for § 3-natur [U73];\\n- ændret design af et biogasanlæg uden ændring af rumfang, mængder og transporter og med lavere støj og lugt [U74];\\n- en mindre stiforbindelse [U76];\\n- ændrede driftstider med støjændring kun ved et ikke-støjfølsomt område [U89];\\n- tre motorløse husbåde i en lystbådehavn [U94].\\n\\nNyetableringer er ikke omfattet af pkt. 13 a [U72]. Er en udvidelse ikke i sig selv over en tærskel i bilag 1, kan den henføres til pkt. 13 a [U50]. Udskiftning af luftledning, ændring af udledning fra et eksisterende bassin og lysanlæg ved en eksisterende boldbane er henført hertil [U34][U101][U31]. Udfaldet beror i høj grad på konkrete fakta om placering, beskyttet natur, støj og trafik.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U49\",\"U103\",\"U102\",\"U56\",\"U111\"],\"stoettende\":[\"U34\",\"U37\",\"U43\",\"U50\",\"U63\",\"U72\",\"U73\",\"U74\",\"U76\",\"U89\",\"U94\",\"U101\",\"U31\"],\"afvigende\":[]},{\"titel\":\"Anlægsarbejder i byzone og andre infrastrukturprojekter – bilag 2, pkt. 10\",\"gaeldende_praksis\":\"Ved vurderingen af, om et anlæg er omfattet af bilag 2, pkt. 10 b (anlægsarbejder i byzone), lægger nævnet vægt på, om anlægget i størrelse og mulige påvirkninger svarer til bilagspunktets anlægstyper. Nævnet støtter sig her til VVM-vejledningen [U28][U78][U116][U121]. De typiske påvirkninger, der indgår, er:\\n- støj;\\n- trafikmængde;\\n- arealanvendelse;\\n- visuelle gener;\\n- brugerkreds;\\n- anlæggets omfang.\\n\\nIkke omfattet er fundet:\\n- en legeplads ved en skole [U28];\\n- et lille springvand [U78];\\n- ombygning af en værkstedsbygning til event- og spisested, idet ændret anvendelse ikke i sig selv er afgørende [U90];\\n- en tilbygning på 80 m² [U116];\\n- en privat kunstgræsbane på 100 m² [U121].\\n\\nOmfattet er derimod fundet:\\n- etageboliger med dagligvarebutik, hvor punktet ikke er udtømmende i sin ordlyd og skal fortolkes bredt [U55];\\n- lysmaster ved en eksisterende boldbane [U31].\\n\\nPunktet dækker ikke landzone. Projekttyperne under pkt. 10 er karakteriseret ved fysiske forbindelser, og pkt. 11 ved forureningsrisiko, hvorfor en antennemast i landzone ikke er omfattet [U38]. Infrastrukturbegrebet fortolkes bredt med vægt på anlæggets infrastrukturelle karakter, men en stibro uden karakter af vej er ikke omfattet af pkt. 10 e [U117].\",\"udvikling\":\"U38 (2020) bemærker, at det tidligere Natur- og Miljøklagenævn havde fundet en antennemast screeningspligtig efter byzonepunktet, men nævnet afgrænsede punktet til byzone. Der er tale om en præcisering, ikke en egentlig praksisændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U116\",\"U121\",\"U78\",\"U38\"],\"stoettende\":[\"U28\",\"U31\",\"U55\",\"U90\",\"U117\"],\"afvigende\":[]},{\"titel\":\"Screeningen skal omfatte hele projektet, herunder integrerede og forberedende dele samt kumulation\",\"gaeldende_praksis\":\"Ved screening skal der efter bilag 6 tages hensyn til hele projektets dimensioner og udformning. Screeningen skal baseres på bygherrens anmeldelse og det samlede projekt og må ikke begrænses til en delstrækning eller en isoleret del af et integreret projekt [U23][U24][U41][U64]. Integrerede dele skal med, selv om de ikke selv er omfattet af et bilagspunkt [U41][U55]. Det samme gælder forberedende anlægsarbejder, der er en forudsætning for hovedprojektet, fx kabelomlægning og fjernelse af forurenet jord. Udeladelse heraf er en væsentlig retlig mangel [U97]. Kumulation med andre eksisterende og godkendte projekter skal inddrages [U1][U23][U24]. At anvendelsen er vurderet ved screening eller miljøvurdering af plangrundlaget, fritager ikke for at inddrage den i projektscreeningen, da en plan-miljøvurdering ikke kan erstatte en projektvurdering [U65]. Efter de dagældende regler fandt nævnet, at udeladelse af en integreret, men meget lille anlægsdel (en tunnel), ikke medførte ugyldighed [U9].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U41\",\"U64\",\"U97\",\"U65\"],\"stoettende\":[\"U1\",\"U9\",\"U23\",\"U24\",\"U55\"],\"afvigende\":[]},{\"titel\":\"Projektopdeling – hvornår er projekter nødvendigt forbundne\",\"gaeldende_praksis\":\"Et projekt må ikke opdeles, så delprojekterne og helheden undtages fra vurdering. Ved flere projekter skal det overvejes, om de er nødvendige forudsætninger for hinanden [U66][U82][U91]. Projekter, der kan realiseres selvstændigt og ikke forudsætter hinanden, er ikke nødvendigt forbundne og kan vurderes hver for sig [U66][U82][U93][U115]. Et vist samspil er ikke i sig selv tilstrækkeligt [U115].\\n\\nIkke nødvendigt forbundne er fundet:\\n- havneetaper, hvor den ene kan realiseres alene [U66];\\n- skovrejsning og et tidligere planlagt solcelleanlæg [U82];\\n- en virksomhedsudvidelse og et kommunalt renseanlæg med anden bygherre og andre brugere [U91];\\n- geografisk adskilte ledningsprojekter og et uafklaret varmeanlæg [U93];\\n- et slamforbrændingsanlæg og et renseanlæg [U115];\\n- en bækomlægning med andre parter, hvor kumulation var vurderet [U70].\\n\\nByggeri efter flere byggetilladelser blev derimod anset som ét samlet projekt. Nævnet lagde vægt på samlet projektering, fælles infrastruktur, samme bygherre og samtidig ansøgning [U100]. Udfaldet afhænger af disse konkrete forbindelsesfaktorer.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U100\",\"U82\",\"U115\",\"U66\"],\"stoettende\":[\"U70\",\"U91\",\"U93\"],\"afvigende\":[]},{\"titel\":\"Screeningsafgørelser kan ikke indeholde vilkår eller bygge på ikke-ansøgte afværgeforanstaltninger\",\"gaeldende_praksis\":\"En screeningsafgørelse er ikke en tilladelse, og der kan ikke stilles vilkår i den. Kræver det en tilpasning af projektet eller vilkår at holde det under grænsen for væsentlig indvirkning, skal der træffes afgørelse om miljøvurderingspligt, eller bygherren må indsende en ny, tilrettet ansøgning [U61][U118]. Afværgeforanstaltninger kan kun indgå, hvis bygherren har beskrevet dem som sådanne, og de skal anføres i begrundelsen [U61]. Er afværgeforanstaltninger påkrævede for at sikre den økologiske funktionalitet for bilag IV-arter, fx tidsbegrænsning af anlægsperioden og valg af anlægsmetode, forudsætter vilkår herom en miljøkonsekvensrapport [U118]. Et paddehegn, der alene skal undgå individdrab, er ikke en afværgeforanstaltning [U83]. Har myndigheden i screeningsskemaet selv vurderet, at projektet vil få væsentlig indvirkning, er projektet miljøvurderingspligtigt [U57][U58].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U61\",\"U118\"],\"stoettende\":[\"U83\",\"U57\",\"U58\"],\"afvigende\":[]},{\"titel\":\"Bilag IV-arter i screeningen\",\"gaeldende_praksis\":\"Ved screening skal myndigheden efter bilag 6, pkt. 2, være særligt opmærksom på områder udpeget efter habitatdirektivet. Det omfatter også yngle- og rasteområder for bilag IV-arter [U29]. Tilstedeværelse af bilag IV-arter fører til miljøvurderingspligt, hvis projektet kan antages at forstyrre arterne væsentligt, både inden for og uden for internationale beskyttelsesområder [U83][U87]. Myndigheden skal selv vurdere påvirkningen og kan ikke lægge bygherrens vurdering til grund [U49]. Nævnet tilsidesætter ikke vurderingen, når der er foretaget en konkret vurdering af egnede levesteder og registreringer, fx tidligere landbrugsareal uden registrerede arter eller fravær af egnede yngle- og rasteområder [U83][U87].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U29\",\"U87\"],\"stoettende\":[\"U49\",\"U83\"],\"afvigende\":[]},{\"titel\":\"Beskyttelse af bilag IV-arters yngle- og rasteområder ved § 25-tilladelser\",\"gaeldende_praksis\":\"Habitatbekendtgørelsens §§ 7 og 8 nævner ikke § 25-tilladelser. Alligevel skal myndigheden efter habitatdirektivets art. 12, stk. 1, litra d, sikre sig, at projektet ikke kan beskadige eller ødelægge yngle- eller rasteområder for bilag IV-arter [U45][U46]. Afgørende er, om den økologiske funktionalitet af netværket af lokaliteter opretholdes på mindst samme niveau. Omfanget af de nødvendige oplysninger afhænger af situationen [U96][U113].\\n\\nNævnet har godkendt tilladelser, der byggede på:\\n- målrettede kortlægninger [U96];\\n- vilkår om omlægning eller styret underboring og paddehegn [U96];\\n- respektafstande og anlægsperioder svarende til bilag IV-håndbogen [U113];\\n- en vurdering af kendte forekomster, dagtimearbejde, fravær af direkte indgreb og afstand til ynglevandhuller [U120].\\n\\nErstatningsrasteområder skal være indført i rette tid. Det kan være tilstrækkeligt, at de er tilgængelige før anlægsstart, når de fagligt vurderes funktionelle umiddelbart [U52].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U45\",\"U96\",\"U113\"],\"stoettende\":[\"U46\",\"U52\",\"U120\"],\"afvigende\":[]},{\"titel\":\"Anlæg til bortskaffelse af affald – bilag 2, pkt. 11 b (og 11 e)\",\"gaeldende_praksis\":\"Begrebet bortskaffelse af affald i VVM-reglerne er selvstændigt og bredt. Det omfatter både bortskaffelse i streng forstand og nyttiggørelse/genanvendelse [U19][U47]. Affaldsbegrebet afgøres efter indehaverens adfærd, hensigt eller forpligtelse. Indsamlet husdyrgødning, der forarbejdes før udspredning, er således affald, og anlægget er omfattet [U47]. Anlæg til behandling, neddeling og sortering uden forbrænding, kemisk behandling eller deponering henføres til bilag 2, pkt. 11 b, uanset den daglige affaldsmængde [U30].\\n\\nUden for punktet falder:\\n- klapning af oprensnings- og uddybningsmateriale efter havmiljølovens § 26, der er undtaget fra affaldsbegrebet [U95];\\n- faciliteter til kortvarig opbevaring forud for transport til behandling, fx en miljøstation med nedgravede containere [U106].\\n\\nEn udlosningsplads for skrot er henført til pkt. 11 e [U33]. Biogasanlæg kan efter kapacitet og indretning henføres til bilag 1, pkt. 10, eller bilag 2, pkt. 11 b [U50].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U47\",\"U95\",\"U106\",\"U30\"],\"stoettende\":[\"U19\",\"U33\",\"U50\"],\"afvigende\":[]},{\"titel\":\"Regnvandsbassiner og grundvandsindvinding – bilag 2, pkt. 10 g, 10 m og 11 c\",\"gaeldende_praksis\":\"Bilagspunkterne om vandprojekter fortolkes bredt i lyset af formålet og har ingen nedre grænseværdi [U21][U62][U112]. Rense- og forsinkelsesbassiner er sjældent omfattet af bilag 1, men ofte af bilag 2. Bassiner, der opstuver vand for at forsinke udledning, er omfattet af pkt. 10 g, og bassiner, der renser overfladevand, af pkt. 11 c [U20][U21][U80]. Mangler en screeningsafgørelse forud for udledningstilladelsen, ophæves tilladelsen [U20][U21]. Et bassin etableret efter tilladelser, som er ophævet, er ikke et eksisterende anlæg [U22]. En ændring af udledningen fra et eksisterende bassin henføres til pkt. 13 a [U101]. Pkt. 10 m omfatter alle arbejder i forbindelse med grundvandsindvinding uanset formål, herunder midlertidig grundvandssænkning ved ledningsomlægning [U62]. Fortsat indvinding fra en eksisterende boring er i sig selv et projekt omfattet af punktet, selv uden fysiske ændringer [U112].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U21\",\"U62\",\"U112\"],\"stoettende\":[\"U20\",\"U22\",\"U80\",\"U101\"],\"afvigende\":[]},{\"titel\":\"Projektbegrebet – fornyelse af tilladelser uden fysiske indgreb\",\"gaeldende_praksis\":\"Begrebet projekt sigter til arbejder eller fysisk indgriben, der ændrer områdets fysiske karakteristika. En revurdering eller fornyelse af en eksisterende råstoftilladelse, der ikke forudsætter arbejder eller indgreb i det oprindelige projekts fysiske aspekter, er ikke et projekt [U75]. Grundvandsindvinding er derimod i sig selv et indgreb i det naturlige miljø og et projekt, også uden fysiske ændringer af boringen [U112]. Forskellen beror på, om aktiviteten selv udgør et indgreb i naturen. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U75\",\"U112\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Rydning af skov – bilag 2, pkt. 1, litra d\",\"gaeldende_praksis\":\"Nævnet anser som hovedregel et areal for skov, hvis det er bevokset med træer, der danner eller inden for rimelig tid ville danne sluttet skov af højstammede træer. Arealet skal som hovedregel være over 0,5 ha og mere end 20 m bredt [U68][U71][U109]. Rydning af krat, buske og enkelte træer, eng med spredt bevoksning eller marker og bebyggelse er ikke omfattet [U68][U71][U109]. Punktet fortolkes bredt, og projektets formål er uden betydning. Fældning af plantageskov med omlægning til lysåben naturskov med græsning er rydning med henblik på anden arealudnyttelse, også selv om arealet fortsat er skov efter skovloven [U85].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U85\",\"U109\"],\"stoettende\":[\"U68\",\"U71\"],\"afvigende\":[]},{\"titel\":\"Råstofindvinding – opgørelse af minestedets areal efter bilag 1, pkt. 19\",\"gaeldende_praksis\":\"Minestedets areal omfatter alle sammenhængende arealer med gyldig indvindingstilladelse, uanset om indvinding er påbegyndt eller arealet er færdiggravet men ikke efterbehandlet. Hertil kommer funktionelt tilknyttede arealer som sorteringsanlæg, oplag og transportveje [U44]. En adgangsvej uden for indvindingstilladelsen medregnes ikke. Det er det ansøgte projekt, ikke bygherrens øvrige planer, der vurderes. En tilgrænsende grusgrav med en anden tilladelsesindehaver gør ikke projektet til en udvidelse efter bilag 1, pkt. 29 [U54]. Nærhed til tærsklen på 25 ha medfører ikke i sig selv bilag 1-pligt, og projektet screenes da efter bilag 2, pkt. 2 a [U88].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U44\",\"U54\"],\"stoettende\":[\"U88\"],\"afvigende\":[]},{\"titel\":\"Planer og programmer – hvornår fastlægger en plan rammer for fremtidige anlægstilladelser\",\"gaeldende_praksis\":\"Miljøvurderingspligt for planer forudsætter, at planen fastlægger rammer for fremtidige anlægstilladelser [U12]. Rammer foreligger, når planen fastlægger en betydningsfuld helhed af kriterier og fremgangsmåder for tilladelse og iværksættelse af projekter [U60].\\n\\nOmfattet er fundet:\\n- et kommuneplantillæg for et midlertidigt jordrensningsanlæg, der har styrende karakter [U3];\\n- udpegning af råstofinteresseområder, som skal screenes eller miljøvurderes allerede ved udpegningen. Udpegningen gør en senere interesseafvejning uundgåelig, og fx landskab og kulturarv kan vurderes på dette tidspunkt [U25][U26].\\n\\nIkke omfattet er fundet:\\n- et tillæg, der alene ophæver et rammeområde [U12];\\n- ændring af miljøklasser, idet godkendelser afgøres efter miljøbeskyttelseslovens regler [U6];\\n- generelle forbud i fredningsbestemmelser [U60].\\n\\nFor generel arealregulering, fx efterafgrødekrav, kræver nævnet forholdsvis sikre holdepunkter for at antage, at den udgør rammer for anlægstilladelser til husdyrbrug. Tilknytning til nitrathandlingsprogrammet er ikke afgørende [U51]. Er planen omfattet, men ikke obligatorisk, beror screeningen på en faglig vurdering efter bilag 2, som nævnet sjældent tilsidesætter [U18].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U60\",\"U51\",\"U25\",\"U12\"],\"stoettende\":[\"U3\",\"U6\",\"U18\",\"U26\"],\"afvigende\":[]},{\"titel\":\"Fredningsforslag som planer – screening efter § 8, stk. 2, nr. 2\",\"gaeldende_praksis\":\"Fredningsforslag, der fastlægger rammerne for fremtidige anlægstilladelser til projekter uden at være omfattet af bilag 1 og 2, skal miljøscreenes efter miljøvurderingslovens § 8, stk. 2, nr. 2 [U27][U35][U39][U59]. Det gælder fx et fredningsforslag med rammer for anlæg af en sti [U59]. Fredningsbestemmelser, der alene har karakter af generelle forbud mod bilag 2-projekter, udløser ikke obligatorisk miljøvurdering efter § 8, stk. 1, nr. 1 [U60].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U59\",\"U60\"],\"stoettende\":[\"U27\",\"U35\",\"U39\"],\"afvigende\":[]},{\"titel\":\"Spildevandsplaner og miljøvurderingspligt\",\"gaeldende_praksis\":\"Spildevandsplaner og -tillæg er omfattet af kravet om miljøvurdering af planer, når de rummer konkrete anlæg, der svarer til bilagsprojekter. Det gælder nedlæggelse af et renseanlæg og afledning til et eksisterende anlæg [U11]. Det gælder også kloakering med nedlæggelse af nedsivningsanlæg og drift af kloakanlæg (bilag 2, pkt. 11 c og 13 a) [U77]. Endelig gælder det separatkloakering med regnvandsbassiner, pumpestationer, nye oplande og trykledninger [U80]. Ved vurderingen af, om et tillæg alene angår et mindre område på lokalt plan eller mindre ændringer, ser nævnet på:\\n- antallet af oplande og matrikler;\\n- arealet;\\n- antallet af projekter;\\n- de nye anlægs kapacitet.\\n\\nKommunen skal tage konkret stilling hertil i begrundelsen [U81]. I 2013 fandt nævnet dog, at spildevandsplaner ikke var omfattet af de relevante dagældende bilagspunkter, og at der derfor ikke var obligatorisk miljøvurderingspligt [U10].\",\"udvikling\":\"U10 (2013) og U11 (2013) er truffet efter den dagældende lov med bilag 3 og 4. Efter miljøvurderingsloven af 2017 knytter § 8, stk. 1, nr. 1, an til bilag 1 og 2, og nævnet har siden 2024 fundet spildevandsplaner med kloak- og bassinanlæg omfattet [U77][U80][U81]. Forskellen skyldes i hvert fald delvis lovskiftet og planernes konkrete indhold.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U77\",\"U80\",\"U81\"],\"stoettende\":[\"U11\"],\"afvigende\":[\"U10\"]},{\"titel\":\"Mindre ændringer og mindre områder på lokalt plan – screening og begrundelseskrav\",\"gaeldende_praksis\":\"En plan, der alene indeholder mindre ændringer i det eksisterende plangrundlag, skal kun miljøvurderes, hvis den kan få væsentlig indvirkning på miljøet. Nævnet tilsidesatte ikke kommunens faglige vurdering af et tillæg med små ændringer i allerede planlagte rammer [U5]. Henfører kommunen en plan under reglen om mindre ændringer eller mindre område på lokalt plan, skal den i screeningsafgørelsen konkret begrunde det. Mangler det, hjemvises sagen [U81][U99]. Omfanget af oplande, matrikler, areal, projekter og kapacitet indgår i vurderingen [U81].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U81\",\"U99\"],\"stoettende\":[\"U5\"],\"afvigende\":[]},{\"titel\":\"Planers henførelse til bilagspunkter og til § 3, stk. 1, nr. 1 eller nr. 3 (dagældende planmiljøvurderingslov)\",\"gaeldende_praksis\":\"Under den dagældende lov om miljøvurdering af planer og programmer var en plan obligatorisk miljøvurderingspligtig uden væsentlighedsvurdering, hvis den fastlagde rammer for bilag 4-projekter, fx en metrolinje som undergrundsbane [U13]. Begrebet industrizoner i bilag 4, pkt. 10 a, omfatter ikke alle erhvervsområder, men områder med egentlige industrianlæg [U2]. Om et erhvervsudlæg er omfattet, beror på en konkret vurdering af areal, virksomhedstyper og navnlig indflydelsen på infrastruktur [U4]. Fastsætter planen ikke virksomhedstyper, men kun miljøklasser, vurderes den efter § 3, stk. 1, nr. 3, med bilag 2-kriterierne [U14]. En forkert henføring til nr. 1 eller nr. 3 har ikke haft betydning for udfaldet, fordi screeningskriterierne er de samme [U2][U7][U11]. Samme betragtning er senere anvendt for projekter screenet efter et forkert bilag 2-punkt [U37].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis for planer bygger på afgørelser fra 2006-2015 efter den dagældende lov, og den er ikke bekræftet for planer efter miljøvurderingsloven af 2017 med ændrede paragraffer og bilag.\",\"ledende\":[\"U4\",\"U14\",\"U11\"],\"stoettende\":[\"U2\",\"U7\",\"U13\"],\"afvigende\":[]},{\"titel\":\"Udskydelse af miljøvurderinger og rapportens fortsatte dækning\",\"gaeldende_praksis\":\"Der er ganske snævre grænser for at udskyde en nærmere vurdering af miljøpåvirkninger. Ved en projektlokalplan med detaljerede bestemmelser og fastlagte byggefelter er kravene til miljørapporten strengere, og vurderingen af påvirkning af et § 3-område kunne ikke udskydes til en senere forundersøgelse [U8]. Ved § 25-tilladelser skal alle dele af det ansøgte projekt beskrives og vurderes ved ansøgningen. Et vilkår om senere særskilt miljøvurdering af øget vandindvinding kan ikke opretholdes [U105]. Den strategiske plan-miljøvurdering er dog mere overordnet end projektvurderingen, og en kommuneplan kan pege på potentielle biogasområder, før VVM af et konkret anlæg er gennemført [U16]. Ændres et planforslag efter miljørapporten, er rapporten fortsat dækkende ved begrænsede ændringer, der samlet reducerer projektet [U17].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U8\",\"U105\"],\"stoettende\":[\"U16\",\"U17\"],\"afvigende\":[]},{\"titel\":\"Alternativer og 0-alternativet\",\"gaeldende_praksis\":\"Kravet til alternativer er først og fremmest et krav om at beskrive 0-alternativet. 0-alternativet er ikke nødvendigvis status quo, men en fremskrivning af den forventede udvikling uden planen [U15]. Alternativer skal behandles mere eller mindre indgående, men der kan ikke kræves indgående belysning af alle alternativer. Afgørende er, om der er tilvejebragt det fornødne beslutningsgrundlag. Ved et allerede etableret projekt er 0-alternativet fysisk lovliggørelse, og nævnet tager ikke stilling til hensigtsmæssigheden af valget [U98]. Ved screening er alternative placeringer ikke et bilag 6-kriterium og skal ikke inddrages [U48].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U98\",\"U15\"],\"stoettende\":[\"U48\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:33",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Bilag 1 og 2 er udtømmende – projekter uden for bilagene er ikke omfattet\",\"gaeldende_praksis\":\"Nævnet lægger fast til grund, at bilag 1 og 2 til miljøvurderingsloven udtømmende angiver, hvilke projekter der er eller kan være miljøvurderings- eller screeningspligtige [U28][U30][U37][U39][U56][U110]. Det afgørende er derfor, om projektet er oplistet på bilagene, og ikke hvor store miljøpåvirkninger klager mener, projektet har. Et projekt uden for bilagene bliver ikke omfattet, fordi det påvirker landskabet visuelt, ligger i et Natura 2000-område [U56], medfører trafik eller påvirker natur og dyreliv [U110], fordi der forekommer bilag IV-arter [U70][U72] eller fordi der er risiko for sætningsskader på nabobygninger [U111]. Er projektet ikke omfattet, gælder lovens øvrige krav heller ikke, fx kravet om at vurdere kumulative påvirkninger [U82]. Hvordan projektet benævnes eller vurderes efter anden lovgivning, fx naturbeskyttelsesloven, har ikke selvstændig betydning [U87][U89]. Udgangspunktet hænger sammen med, at bilagspunkterne fortolkes bredt (se linjerne om de enkelte bilagspunkter). Afgrænsningen sker derfor ved en konkret vurdering af projekttypen, fx for en antennemast i landzone [U39], NORM-oplag på produktionsstedet [U37] og en legeplads [U28].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U56\",\"U110\",\"U39\",\"U28\"],\"stoettende\":[\"U30\",\"U37\",\"U70\",\"U72\",\"U82\",\"U87\",\"U89\",\"U111\"],\"afvigende\":[]},{\"titel\":\"Ændringer og udvidelser af eksisterende projekter – bilag 2, pkt. 13 a\",\"gaeldende_praksis\":\"En ændring eller udvidelse af et allerede godkendt, udført eller igangværende projekt henføres til bilag 2, pkt. 13 a, hvis ændringen ikke selv er omfattet af bilag 1 [U34][U38][U53]. En nyetablering er ikke en ændring [U75]. Ved udvidelse af et eksisterende anlæg ser nævnet på, om udvidelsen i sig selv overstiger tærsklen i bilag 1 [U53].\\n\\nAfgørende er ikke ændringens størrelse, men dens mulige miljøpåvirkning, og bilaget må ikke fortolkes snævert [U46][U52]. Ændringen er screeningspligtig, medmindre det på forhånd er utvivlsomt, at den ikke kan påvirke miljøet negativt eller kun helt ubetydeligt [U59][U66][U106]. Nævnet undersøger, hvilke typer påvirkninger det eksisterende anlæg giver, og om de forstærkes, formindskes eller ændres [U105][U106][U114]. Myndigheden skal selv foretage undersøgelsen og kan ikke blot lægge bygherrens vurdering til grund [U52].\\n\\nScreeningspligt er fastslået ved:\\n- rekreative anlæg i en lystbådehavn [U46]\\n- renovering af vandindvindingsanlæg med bilag IV-arter i området [U52]\\n- ændret udledning fra regnvandsbassin [U104]\\n- forøgede grænseværdier og nyt kalkstabiliseringsanlæg [U105]\\n- kapacitetsforøgelse med mere trafik og støj [U106]\\n- rørlægning af 44 m vandløb [U114]\\n\\nIngen screeningspligt er fundet ved:\\n- renovering af trappe [U59]\\n- mindre velfærdsbygning uden for beskyttet natur [U66]\\n- udvidelse af regnvandsbassin uden for § 3-eng [U76]\\n- ændret design af biogasanlæg uden øget rumfang, biomasse eller transporter og med lavere støj og lugt [U77]\\n- mindre stiforbindelse [U79]\\n- ændrede driftstider uden støj ved støjfølsom anvendelse [U92]\\n- husbåde i lystbådehavn [U97]\\n\\nUdfaldet beror altså på konkrete fakta om påvirkningstyperne.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U52\",\"U106\",\"U105\",\"U66\",\"U59\"],\"stoettende\":[\"U34\",\"U38\",\"U46\",\"U53\",\"U75\",\"U76\",\"U77\",\"U79\",\"U92\",\"U97\",\"U104\",\"U114\"],\"afvigende\":[]},{\"titel\":\"Anlægsarbejder i byzone og infrastrukturanlæg – bilag 2, pkt. 10\",\"gaeldende_praksis\":\"Om et anlæg er et infrastrukturanlæg eller et anlægsarbejde i byzone efter bilag 2, pkt. 10, litra b, vurderer nævnet ud fra, om anlægget i størrelse og mulige påvirkninger svarer til de anlægstyper, bilagspunktet sigter til, fx butikscentre, hospitaler, forlystelsescentre og idrætsanlæg [U28][U81]. Nævnet inddrager med støtte i VVM-vejledningen de typiske påvirkninger: støj, trafik, arealanvendelse og visuelle gener [U93][U119][U124]. Projekter, der ikke har en sådan karakter, falder uden for, fx:\\n- en legeplads ved en skole [U28]\\n- et lille springvand [U81]\\n- ombygning af en værkstedsbygning til event- og spisested [U93]\\n- en tilbygning på 80 m² [U119]\\n- en privat kunstgræsbane på 100 m² [U124]\\n\\nEn ændret anvendelse af en eksisterende bygning er ikke i sig selv nok [U93]. Omvendt kan lysanlæg til en boldbane [U31] og etageboliger med dagligvarebutik [U58] være omfattet; punktet oplister ikke udtømmende, hvilke anlægsarbejder der er omfattet [U58].\\n\\nProjekttyperne under pkt. 10 er generelt kendetegnet ved fysiske forbindelser. Punktet om byzone dækker ikke landzone, og en antennemast er ikke omfattet [U39]. Begrebet infrastruktur fortolkes bredt ud fra anlæggets karakter i omgivelserne, men en stibro uden vejkarakter er ikke en vej efter litra e [U120].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U124\",\"U119\",\"U93\",\"U81\",\"U28\"],\"stoettende\":[\"U31\",\"U39\",\"U58\",\"U120\"],\"afvigende\":[]},{\"titel\":\"Affaldsbegrebet – anlæg til bortskaffelse af affald (bilag 2, pkt. 11 b, tidl. bilag 4, pkt. 11 b)\",\"gaeldende_praksis\":\"Bortskaffelse af affald forstås bredt og omfatter også genanvendelse og nyttiggørelse; at nyttiggørelse bevarer ressourcer, udelukker ikke væsentlige påvirkninger på andre parametre [U19][U50]. Affaldsbegrebet afgøres efter indehaverens adfærd, hensigt eller forpligtelse. Indsamlet husdyrgødning, der forarbejdes før udspredning, er affald [U50], og det samme kan opbrudt genbrugsasfalt være [U42]. At asfaltværker ikke længere står udtrykkeligt i bilaget, udelukker ikke, at de er omfattet af andre punkter [U43]. Affaldsanlæg uden forbrænding, kemisk behandling eller deponering hører under bilag 2, pkt. 11 b, uanset den daglige mængde [U30]. Biogasanlæg kan efter kapacitet og indretning høre under bilag 1, pkt. 10, eller bilag 2, pkt. 11 b [U53]. Nævnet afgrænser begrebet med støtte i EU-retten: klapning af oprensningsmateriale efter havmiljøloven er undtaget fra affaldsbegrebet [U98], og en miljøstation til kortvarig indsamling forud for transport til behandling er ikke omfattet [U109].\",\"udvikling\":\"Den brede forståelse blev lagt til grund under de dagældende planregler i 2016 [U19] og er videreført efter miljøvurderingsloven af 2017 [U42][U50]. Der er alene tale om et nyt retsgrundlag, ikke ændret praksis. I 2025-2026 er der tilføjet EU-retligt begrundede afgrænsninger [U98][U109].\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U50\",\"U98\",\"U109\",\"U19\"],\"stoettende\":[\"U30\",\"U42\",\"U43\",\"U53\"],\"afvigende\":[]},{\"titel\":\"Rydning af skov – bilag 2, pkt. 1, litra d\",\"gaeldende_praksis\":\"Nævnet anser som hovedregel et areal for skov, hvis det er bevokset med træer, der danner eller inden for rimelig tid vil danne sluttet skov af højstammede træer, og som er over 0,5 ha og mere end 20 m bredt [U71][U74][U112]. Følgende er ikke omfattet:\\n- rydning af krat, buske og enkelte træer [U71]\\n- eng med spredt bevoksning [U74]\\n- marker og bebyggelse [U112]\\n\\nBilagspunktet fortolkes bredt, og projektets formål er uden betydning. Fældning af nåletræsplantager med omlægning til lysåben naturskov med græsning er rydning med henblik på anden arealudnyttelse. Det gælder, selv om arealet fortsat er skov efter skovloven [U88].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U88\",\"U71\"],\"stoettende\":[\"U74\",\"U112\"],\"afvigende\":[]},{\"titel\":\"Regnvandsbassiner og grundvandsindvinding – bilag 2, pkt. 10 g og 10 m\",\"gaeldende_praksis\":\"Rense- og forsinkelsesbassiner er sjældent omfattet af bilag 1, men ofte af bilag 2. Bassiner, der opstuver vand for at forsinke udledningen, hører under pkt. 10 g, der skal fortolkes bredt og ikke har nogen nedre grænse [U20][U21]. Bassiner, der renser overfladevand før udledning, hører under pkt. 11 c [U83]. Mangler en screeningsafgørelse forud for udledningstilladelsen, fører det til ophævelse [U20][U21]. Et anlæg etableret efter tilladelser, som siden er ophævet, er ikke et eksisterende anlæg [U22]. Pkt. 10 m omfatter alle arbejder i forbindelse med indvinding af grundvand uanset formål. Det gælder midlertidig grundvandssænkning ved anlægsarbejder [U65] og fortsat indvinding fra en eksisterende boring uden fysiske ændringer, idet indvindingen i sig selv er et indgreb i det naturlige miljø [U115].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U21\",\"U65\",\"U115\"],\"stoettende\":[\"U20\",\"U22\",\"U83\"],\"afvigende\":[]},{\"titel\":\"Råstofindvinding – opgørelse af minestedets areal (bilag 1, pkt. 19)\",\"gaeldende_praksis\":\"Ved opgørelsen af minestedets areal medregnes alle sammenhængende arealer omfattet af gyldig indvindingstilladelse, uanset om de er påbegyndt eller færdiggravede men ikke efterbehandlede. Arealer med funktionel sammenhæng, som sorteringsanlæg, oplag og transportveje, medregnes også [U47]. En adgangsvej uden for indvindingstilladelsen indgår ikke, og det er det ansøgte projekt og ikke bygherrens øvrige planer, der vurderes. En tilgrænsende grusgrav med en anden tilladelsesindehaver gør ikke projektet til en udvidelse [U57]. Nærhed til tærsklen på 25 ha bringer ikke i sig selv projektet under bilag 1; det screenes efter bilag 2, pkt. 2 a [U91]. Klager skal påvise konkrete arealer, der burde medregnes [U47][U57].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U57\",\"U47\"],\"stoettende\":[\"U91\"],\"afvigende\":[]},{\"titel\":\"Screeningens genstand – hele projektet, integrerede dele og kumulation\",\"gaeldende_praksis\":\"Screeningen skal omfatte hele det anmeldte projekt og dets dimensioner og udformning (bilag 6, pkt. 1 a). Det gælder også integrerede dele, der ikke selv er omfattet af et bilagspunkt [U44][U58][U67]. Tilknyttede forberedende anlægsarbejder, der er en forudsætning for hovedprojektet, skal indgå, og undladelse er en væsentlig retlig mangel [U100]. Kumulation med andre eksisterende og godkendte projekter skal inddrages, og hele vejprojektet skal screenes, ikke kun en delstrækning [U23][U24]. Dette blev også lagt til grund under den ældre regulering [U1]. Plan-miljøvurdering og projekt-VVM er forskellige vurderinger [U16]. At en anvendelse er screenet ved plangrundlaget, fritager ikke for at inddrage den i projektscreeningen [U68]. Et særskilt projekt med andre parter skal ikke indgå, når kumulative påvirkninger er vurderet [U73]. I en ældre sag førte manglende vurdering af en meget lille integreret del (en tunnel) ikke til ugyldighed [U9]; i de nyere sager var de udeladte dele væsentlige.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U44\",\"U67\",\"U100\",\"U68\"],\"stoettende\":[\"U1\",\"U9\",\"U16\",\"U23\",\"U24\",\"U58\",\"U73\"],\"afvigende\":[]},{\"titel\":\"Projektopdeling – nødvendigt forbundne projekter\",\"gaeldende_praksis\":\"Et projekt må ikke opdeles, så delprojekterne og helheden undtages fra vurdering. Nævnet undersøger, om projekterne er nødvendige forudsætninger for hinanden eller kan realiseres selvstændigt [U69][U85]. Følgende er ikke anset for nødvendigt forbundne:\\n- havneetaper, der kan realiseres hver for sig [U69]\\n- skovrejsning og et ikke konkretiseret solcelleanlæg [U85]\\n- en virksomhedsudvidelse og et kommunalt renseanlæg med andre brugere og en anden bygherre [U94]\\n- geografisk adskilte ledningsprojekter og et uafklaret varmeanlæg [U96]\\n- et slamforbrændingsanlæg og et renseanlæg, der leverer slam [U118]\\n\\nEt vist samspil er ikke nok [U118]. Byggeri efter flere byggetilladelser blev derimod anset for ét projekt. Nævnet lagde vægt på samlet projektering, fælles infrastruktur, samme bygherre og samtidig ansøgning [U103]. Forskellige parter taler imod sammenhæng [U73][U94].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U103\",\"U94\",\"U85\",\"U118\"],\"stoettende\":[\"U69\",\"U73\",\"U96\"],\"afvigende\":[]},{\"titel\":\"Screeningsafgørelser kan ikke indeholde vilkår – afværgeforanstaltninger\",\"gaeldende_praksis\":\"En screeningsafgørelse er ikke en tilladelse, og der kan ikke stilles vilkår i den. Kræver det en tilpasning af projektet at holde det under grænsen for væsentlig indvirkning, skal der træffes afgørelse om miljøvurderingspligt, medmindre bygherren indsender en tilrettet ansøgning [U64][U121]. Afværgeforanstaltninger kan kun indgå, hvis bygherren har beskrevet dem som sådanne, og de skal fremgå af begrundelsen [U64]. Er afværgeforanstaltninger nødvendige for at sikre den økologiske funktionalitet for bilag IV-arter, fx en tidsmæssig begrænsning af anlægsarbejdet, forudsætter vilkår herom en miljøkonsekvensrapport [U121]. Et paddehegn, der alene skal hindre individdrab, er ikke en afværgeforanstaltning [U86]. Viser myndighedens screening, at projektet vil få væsentlig indvirkning, er det miljøvurderingspligtigt [U60][U61].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U64\",\"U121\"],\"stoettende\":[\"U86\",\"U60\",\"U61\"],\"afvigende\":[]},{\"titel\":\"Bilag IV-arter ved § 25-tilladelser\",\"gaeldende_praksis\":\"Selv om habitatbekendtgørelsens §§ 7 og 8 ikke nævner § 25-tilladelser, følger det af habitatdirektivets art. 12, stk. 1, litra d, at myndigheden skal sikre, at projektet ikke beskadiger eller ødelægger yngle- eller rasteområder for bilag IV-arter [U48][U49]. Afgørende er, om den økologiske funktionalitet af netværket af lokaliteter opretholdes på mindst samme niveau. Omfanget af de nødvendige oplysninger afhænger af situationen [U99][U116]. Nævnet har godtaget:\\n- målrettede kortlægninger med vilkår om omlægning eller underboring og paddehegn [U99]\\n- vilkår om respektafstand og anlægsperioder svarende til bilag IV-håndbogen [U116]\\n- dagtimearbejde uden indgreb i levesteder og med fjerntliggende vandhuller [U123]\\n- erstatningsrasteområder, der er tilgængelige før anlægsstart, når de er funktionelle straks [U55]\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U48\",\"U99\",\"U116\"],\"stoettende\":[\"U49\",\"U55\",\"U123\"],\"afvigende\":[]},{\"titel\":\"Bilag IV-arter ved screening\",\"gaeldende_praksis\":\"Ved screening skal myndigheden efter bilag 6, pkt. 2, være særligt opmærksom på områder udpeget efter habitatdirektivet, hvilket også omfatter yngle- og rasteområder for bilag IV-arter [U29]. Forekomst af bilag IV-arter fører til miljøvurderingspligt, hvis projektet kan forstyrre arterne væsentligt, både inden for og uden for beskyttede områder [U86][U90]. Nævnet tilsidesætter ikke myndighedens vurdering, når den bygger på fravær af egnede levesteder eller registrerede arter [U86][U90]. Kræver opretholdelse af funktionaliteten afværgeforanstaltninger, kan projektet ikke screenes fri [U121]. Forekomst af bilag IV-arter gør ikke et projekt uden for bilag 1 og 2 omfattet af loven [U70][U72].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U29\",\"U90\",\"U121\"],\"stoettende\":[\"U86\",\"U70\",\"U72\"],\"afvigende\":[]},{\"titel\":\"Planer – hvornår fastlægger en plan rammer for fremtidige anlægstilladelser\",\"gaeldende_praksis\":\"En plan er omfattet, når den fastlægger rammer for fremtidige anlægstilladelser. Det er tilfældet, når den fastlægger en betydningsfuld helhed af kriterier og fremgangsmåder for tilladelse og iværksættelse af projekter [U63]. En plan med styrende karakter for et midlertidigt anlæg til jordrensning var omfattet [U3]. Det samme gjaldt udpegning af råstofinteresseområder, fordi udpegningen hindrer anden anvendelse og gør en senere interesseafvejning uundgåelig; miljøforhold, der allerede kan vurderes, skal vurderes ved udpegningen [U25][U26]. Følgende er ikke omfattet:\\n- en plan, der alene ophæver et rammeområde [U12]\\n- generelle forbud mod bilag 2-projekter i et fredningsforslag [U63]\\n- ændring af miljøklasser, når godkendelsen afgøres efter miljøbeskyttelsesloven [U6]\\n- en generel arealbekendtgørelse i nitrathandlingsprogrammet; der kræves forholdsvis sikre holdepunkter for, at generel arealregulering indgår i rammerne for husdyranlæg [U54]\\n\\nSkærpelsen af screeningens omfang afhænger af planens indhold [U18].\",\"udvikling\":\"Praksis er udviklet under lov om miljøvurdering af planer og programmer (§ 3) [U3][U12][U25] og videreført under miljøvurderingslovens § 8 fra 2017 [U54][U63]. Paragrafskiftet er ikke en praksisændring.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U25\",\"U63\",\"U54\",\"U12\"],\"stoettende\":[\"U3\",\"U26\",\"U6\",\"U18\"],\"afvigende\":[]},{\"titel\":\"Fredningsforslag – screening efter § 8, stk. 2, nr. 2\",\"gaeldende_praksis\":\"Et fredningsforslag, der fastlægger rammerne for fremtidige anlægstilladelser til projekter, men ikke for projekter på bilag 1 eller 2, skal miljøscreenes efter § 8, stk. 2, nr. 2, hvis det kan få væsentlig indvirkning på miljøet [U27][U35][U40][U62]. Det gælder fx rammer for mindre anlægsarbejder, der kræver byggetilladelse, eller for en sti [U36][U62]. Om området er et mindre område på lokalt plan, er da uden betydning [U36]. Generelle forbud mod bilag 2-projekter udløser ikke obligatorisk miljøvurdering efter § 8, stk. 1, nr. 1 [U63].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U36\",\"U62\",\"U63\"],\"stoettende\":[\"U27\",\"U35\",\"U40\"],\"afvigende\":[]},{\"titel\":\"Rubricering af planer – obligatorisk (bilagsplaner) eller screening, herunder industrizoner og forkert hjemmel\",\"gaeldende_praksis\":\"Om en erhvervsplan er omfattet af bilagspunktet om anlægsarbejder i industrizoner, beror på en konkret vurdering af områdets størrelse og virksomhedstypernes omfang og karakter. Planens indflydelse på infrastrukturen er central [U4]. Ikke alle erhvervsområder er industrizoner [U2]. Angiver planen kun miljøklasser og ikke virksomhedstyper, vurderes den efter den generelle screeningsregel [U14]. Det samme gælder planer uden for bilagene [U7]. Da screeningskriterierne er de samme, har en forkert henføring ikke betydning for udfaldet [U2][U7][U11]. Samme tanke er lagt til grund for projekter screenet efter et forkert bilag 2-punkt [U38].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis for planer bygger på afgørelser fra 2006-2015 efter lov om miljøvurdering af planer og programmer og er ikke bekræftet for planer efter miljøvurderingsloven af 2017, om end en afgørelse fra 2020 anvender samme ræsonnement for projekter.\",\"ledende\":[\"U4\",\"U14\",\"U11\"],\"stoettende\":[\"U2\",\"U7\",\"U38\"],\"afvigende\":[]},{\"titel\":\"Spildevandsplaner – rammer for anlægstilladelser\",\"gaeldende_praksis\":\"Spildevandsplaner og -tillæg er omfattet af obligatorisk miljøvurdering, når de indeholder konkrete anlæg, der fastlægger rammer for fremtidige anlægstilladelser til bilagsprojekter. Eksempler er:\\n- nedlæggelse af et renseanlæg med afledning til et eksisterende anlæg [U11]\\n- kloakering med nedlæggelse af nedsivningsanlæg [U80]\\n- separatkloakering med regnvandsbassiner, pumpestationer og trykledninger [U83]\\n\\nAt planen kan behandles som en mindre ændring eller et mindre område, kræver en konkret begrundelse, hvor omfanget af oplande, matrikler, projekter og kapacitet indgår [U84]. En tidlig afgørelse udtalte generelt, at spildevandsplaner ikke er omfattet af bilagspunkterne [U10]. Det står i modsætning til den senere praksis, men kan muligvis forklares ved planens indhold, som ikke fremgår.\",\"udvikling\":\"I 2013 fandt nævnet i én sag, at spildevandsplaner ikke var omfattet af obligatorisk miljøvurdering [U10]. Samme år blev et tillæg med konkrete anlæg anset for omfattet [U11]. Efter miljøvurderingsloven af 2017 har nævnet i 2024 fastholdt, at spildevandsplaner med konkrete anlæg er omfattet af § 8, stk. 1, nr. 1 [U80][U83].\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U80\",\"U83\",\"U11\"],\"stoettende\":[\"U84\"],\"afvigende\":[\"U10\"]},{\"titel\":\"Mindre ændringer og mindre områder på lokalt plan – begrundelseskrav\",\"gaeldende_praksis\":\"En plan, der alene indeholder mindre ændringer, skal kun miljøvurderes, hvis den kan få væsentlig indvirkning på miljøet. Nævnet tilsidesatte ikke en faglig vurdering af et kommuneplantillæg, der byggede på en VVM-redegørelse og kun ændrede rammerne for et allerede planlagt område lidt [U5]. Henfører kommunen en plan under reglen om mindre ændringer, skal screeningsafgørelsen konkret begrunde det; ellers ophæves afgørelsen [U84][U102]. I vurderingen indgår antallet af oplande og matrikler, arealets størrelse, antallet af projekter og anlæggenes kapacitet [U84].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U84\",\"U102\"],\"stoettende\":[\"U5\"],\"afvigende\":[]},{\"titel\":\"Udskydelse af miljøvurderinger\",\"gaeldende_praksis\":\"Der er ganske snævre grænser for at udskyde vurderingen af miljøpåvirkninger til et senere stadie. For en projektlokalplan med detaljerede bestemmelser og byggefelter kunne påvirkningen af et § 3-område ikke udskydes til en senere forundersøgelse [U8]. Ved en § 25-tilladelse skal alle dele af projektet beskrives og vurderes ved ansøgningen. Et vilkår om senere miljøvurdering af øget vandindvinding er derfor ikke lovligt og udgår, når indvindingen ikke længere er aktuel [U108]. Er en miljørapport fortsat dækkende efter mindre ændringer, der samlet reducerer projektet, kræves ingen ny vurdering [U17].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U8\",\"U108\"],\"stoettende\":[\"U17\"],\"afvigende\":[]},{\"titel\":\"Alternativer og 0-alternativet\",\"gaeldende_praksis\":\"Kravet til alternativer er først og fremmest et krav om at beskrive 0-alternativet. Det er en fremskrivning af den udvikling, der kan forventes uden planen, og ikke nødvendigvis status quo [U15]. Ved retlig lovliggørelse af et allerede etableret projekt er 0-alternativet fysisk lovliggørelse. Alternativer skal behandles mere eller mindre indgående, men ikke alle alternativer skal belyses indgående. Det afgørende er, om der er et fornødent beslutningsgrundlag, og nævnet prøver ikke hensigtsmæssigheden af valget [U101]. Alternative placeringer indgår ikke i screeningskriterierne i bilag 6 [U51].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U101\",\"U15\"],\"stoettende\":[\"U51\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Bilag 1 og 2 er udtømmende – projekter uden for bilagene er ikke omfattet af miljøvurderingsloven",
-   "gaeldende_praksis": "Nævnet lægger fast til grund, at bilag 1 og 2 udtømmende angiver, hvilke projekter der er eller kan være miljøvurderings- eller screeningspligtige [9c307af3-996d-42d5-bf46-1b14ba425831#rs3][04415b90-8158-4430-8518-a6e8be23e202#rs2][e7c048ba-6259-4562-81eb-cccc9c50d1ce#rs1][8ffa93ab-9f1b-4b37-b623-cf1bb303b685#rs2][a887d73c-2f52-44da-9625-7405048e3d6d#rs3][1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs4]. Det afgørende er derfor alene, om projektet er oplistet på bilagene. Klagers henvisning til væsentlig visuel påvirkning, placering i et Natura 2000-område, trafik, påvirkning af natur og dyreliv, forekomst af bilag IV-arter eller risiko for sætningsskader gør ikke et projekt uden for bilagene omfattet [a887d73c-2f52-44da-9625-7405048e3d6d#rs3][1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs4][087740e7-bc8b-4eab-9767-c88f9902f6e6#rs3][f938926a-b506-4496-a1d8-67c85725f543#rs5][ace326cd-76a6-4aa3-9580-3b1777d85e7c#rs3]. Når et projekt ikke er omfattet af bilagene, gælder lovens øvrige krav heller ikke, herunder kravet om at vurdere kumulative påvirkninger [4c191245-494a-46c9-9e0f-444286defcf6#rs4]. Det har ingen selvstændig betydning, hvordan projektet benævnes eller vurderes efter anden lovgivning [78032a15-4165-4b5c-a3e4-6af9b52c4355#rs2][97bbb18a-ae4b-4054-a7bd-a48948b3facc#rs3]. Det udtømmende udgangspunkt kombineres med en bred, formålsorienteret fortolkning af de enkelte bilagspunkter (se de særskilte linjer). Udfaldet afhænger derfor af, om projektet konkret kan henføres til et bilagspunkt, fx er en legeplads ved en skole og en antennemast i landzone ikke omfattet [9c307af3-996d-42d5-bf46-1b14ba425831#rs3][8ffa93ab-9f1b-4b37-b623-cf1bb303b685#rs2], og tilbagevendende havneoprensning uden landindvinding er heller ikke omfattet [3e7bf3e8-f03d-440c-90bc-c954dea9047d#rs2].",
+   "titel": "Bilag 1 og 2 er udtømmende – projekter uden for bilagene er ikke omfattet",
+   "gaeldende_praksis": "Nævnet lægger fast til grund, at bilag 1 og 2 til miljøvurderingsloven udtømmende angiver, hvilke projekter der er eller kan være miljøvurderings- eller screeningspligtige [9c307af3-996d-42d5-bf46-1b14ba425831#rs3][04415b90-8158-4430-8518-a6e8be23e202#rs2][e7c048ba-6259-4562-81eb-cccc9c50d1ce#rs1][8ffa93ab-9f1b-4b37-b623-cf1bb303b685#rs2][a887d73c-2f52-44da-9625-7405048e3d6d#rs3][1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs4]. Det afgørende er derfor, om projektet er oplistet på bilagene, og ikke hvor store miljøpåvirkninger klager mener, projektet har. Et projekt uden for bilagene bliver ikke omfattet, fordi det påvirker landskabet visuelt, ligger i et Natura 2000-område [a887d73c-2f52-44da-9625-7405048e3d6d#rs3], medfører trafik eller påvirker natur og dyreliv [1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs4], fordi der forekommer bilag IV-arter [087740e7-bc8b-4eab-9767-c88f9902f6e6#rs3][f938926a-b506-4496-a1d8-67c85725f543#rs5] eller fordi der er risiko for sætningsskader på nabobygninger [ace326cd-76a6-4aa3-9580-3b1777d85e7c#rs3]. Er projektet ikke omfattet, gælder lovens øvrige krav heller ikke, fx kravet om at vurdere kumulative påvirkninger [4c191245-494a-46c9-9e0f-444286defcf6#rs4]. Hvordan projektet benævnes eller vurderes efter anden lovgivning, fx naturbeskyttelsesloven, har ikke selvstændig betydning [78032a15-4165-4b5c-a3e4-6af9b52c4355#rs2][97bbb18a-ae4b-4054-a7bd-a48948b3facc#rs3]. Udgangspunktet hænger sammen med, at bilagspunkterne fortolkes bredt (se linjerne om de enkelte bilagspunkter). Afgrænsningen sker derfor ved en konkret vurdering af projekttypen, fx for en antennemast i landzone [8ffa93ab-9f1b-4b37-b623-cf1bb303b685#rs2], NORM-oplag på produktionsstedet [e7c048ba-6259-4562-81eb-cccc9c50d1ce#rs1] og en legeplads [9c307af3-996d-42d5-bf46-1b14ba425831#rs3].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "8ffa93ab-9f1b-4b37-b623-cf1bb303b685#rs2",
     "a887d73c-2f52-44da-9625-7405048e3d6d#rs3",
     "1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs4",
+    "8ffa93ab-9f1b-4b37-b623-cf1bb303b685#rs2",
     "9c307af3-996d-42d5-bf46-1b14ba425831#rs3"
    ],
    "stoettende": [
     "04415b90-8158-4430-8518-a6e8be23e202#rs2",
     "e7c048ba-6259-4562-81eb-cccc9c50d1ce#rs1",
-    "3e7bf3e8-f03d-440c-90bc-c954dea9047d#rs2",
     "087740e7-bc8b-4eab-9767-c88f9902f6e6#rs3",
     "f938926a-b506-4496-a1d8-67c85725f543#rs5",
     "4c191245-494a-46c9-9e0f-444286defcf6#rs4",
@@ -177,8 +179,8 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Ændringer og udvidelser af eksisterende projekter – bilag 2, pkt. 13, litra a",
-   "gaeldende_praksis": "En ændring eller udvidelse af et allerede godkendt, udført eller igangværende bilag 1- eller bilag 2-projekt er screeningspligtig efter bilag 2, pkt. 13 a, hvis det ikke kan udelukkes, at ændringen kan have væsentlige skadelige indvirkninger på miljøet. Afgørende er miljøpåvirkningen og ikke ændringens størrelse, og bilaget må ikke fortolkes snævert [b3059f89-8182-44de-98ad-52e7068f8750#rs2][d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs5]. Nævnet undersøger, hvilke typer miljøpåvirkninger det eksisterende anlæg giver, og om de forstærkes, formindskes eller ændres [3b126a5d-ffa6-47f9-a419-85153a523d62#rs1][708e69b3-bd50-41a6-bca2-49760a90349c#rs5][20ab54ba-0499-47c5-a98c-576e62674718#rs1]. Der er kun ingen screeningspligt, hvis det på forhånd er utvivlsomt, at ændringen ikke kan påvirke miljøet negativt eller kun helt ubetydeligt [42fa243e-fa89-4817-b2ff-28c5c9b7f866#rs4][9fbefd26-50b1-45eb-a13d-ab0dcca1ca93#rs6][708e69b3-bd50-41a6-bca2-49760a90349c#rs5]. Myndigheden skal selv undersøge og vurdere dette og kan ikke blot lægge bygherrens vurdering til grund [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs5].\n\nScreeningspligt er fundet ved:\n- nye anlæg i en lystbådehavn, selv uden havneudvidelse [b3059f89-8182-44de-98ad-52e7068f8750#rs2];\n- renovering af et vandindvindingsanlæg med registrerede bilag IV-arter [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs5];\n- forøgede grænseværdier for stoffer i indbygget jord kombineret med et kalkstabiliseringsanlæg, selv om nogle værdier blev reduceret [3b126a5d-ffa6-47f9-a419-85153a523d62#rs1];\n- anlægsarbejder, der muliggør 20.000 flere tilskuere [708e69b3-bd50-41a6-bca2-49760a90349c#rs5];\n- rørlægning af 44 m vandløb [20ab54ba-0499-47c5-a98c-576e62674718#rs1].\n\nScreeningspligt er ikke fundet ved:\n- renovering af en trappe [42fa243e-fa89-4817-b2ff-28c5c9b7f866#rs4];\n- en mindre velfærdsbygning ved et dambrug [9fbefd26-50b1-45eb-a13d-ab0dcca1ca93#rs6];\n- en begrænset udvidelse af et regnvandsbassin uden for § 3-natur [9eb8fdeb-411a-482d-a6f6-0e3c26e94e65#rs2];\n- ændret design af et biogasanlæg uden ændring af rumfang, mængder og transporter og med lavere støj og lugt [447bfb2e-9da8-4e50-8a3e-65b1ace84d10#rs1];\n- en mindre stiforbindelse [5d73dd61-916b-40d1-a3de-64fa5ed9c4bf#rs3];\n- ændrede driftstider med støjændring kun ved et ikke-støjfølsomt område [643df4d9-cc0f-46e4-b7a1-6b41b0dc1ffd#rs2];\n- tre motorløse husbåde i en lystbådehavn [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs3].\n\nNyetableringer er ikke omfattet af pkt. 13 a [e58870b1-25ef-469c-bfa5-7be66a88a49c#rs6]. Er en udvidelse ikke i sig selv over en tærskel i bilag 1, kan den henføres til pkt. 13 a [3b3d1318-40a7-42be-a92e-b7c4465e2687#rs1]. Udskiftning af luftledning, ændring af udledning fra et eksisterende bassin og lysanlæg ved en eksisterende boldbane er henført hertil [20ac019a-9ded-421c-bc21-9979f4a9ba80#rs1][9a2269be-1c3a-4924-b77d-624797b47719#rs1][0b2f9030-b0cd-456e-891d-740c2ef7d109#rs1]. Udfaldet beror i høj grad på konkrete fakta om placering, beskyttet natur, støj og trafik.",
+   "titel": "Ændringer og udvidelser af eksisterende projekter – bilag 2, pkt. 13 a",
+   "gaeldende_praksis": "En ændring eller udvidelse af et allerede godkendt, udført eller igangværende projekt henføres til bilag 2, pkt. 13 a, hvis ændringen ikke selv er omfattet af bilag 1 [20ac019a-9ded-421c-bc21-9979f4a9ba80#rs1][e7c048ba-6259-4562-81eb-cccc9c50d1ce#rs3][3b3d1318-40a7-42be-a92e-b7c4465e2687#rs1]. En nyetablering er ikke en ændring [e58870b1-25ef-469c-bfa5-7be66a88a49c#rs6]. Ved udvidelse af et eksisterende anlæg ser nævnet på, om udvidelsen i sig selv overstiger tærsklen i bilag 1 [3b3d1318-40a7-42be-a92e-b7c4465e2687#rs1].\n\nAfgørende er ikke ændringens størrelse, men dens mulige miljøpåvirkning, og bilaget må ikke fortolkes snævert [b3059f89-8182-44de-98ad-52e7068f8750#rs2][d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs5]. Ændringen er screeningspligtig, medmindre det på forhånd er utvivlsomt, at den ikke kan påvirke miljøet negativt eller kun helt ubetydeligt [42fa243e-fa89-4817-b2ff-28c5c9b7f866#rs4][9fbefd26-50b1-45eb-a13d-ab0dcca1ca93#rs6][708e69b3-bd50-41a6-bca2-49760a90349c#rs5]. Nævnet undersøger, hvilke typer påvirkninger det eksisterende anlæg giver, og om de forstærkes, formindskes eller ændres [3b126a5d-ffa6-47f9-a419-85153a523d62#rs1][708e69b3-bd50-41a6-bca2-49760a90349c#rs5][20ab54ba-0499-47c5-a98c-576e62674718#rs1]. Myndigheden skal selv foretage undersøgelsen og kan ikke blot lægge bygherrens vurdering til grund [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs5].\n\nScreeningspligt er fastslået ved:\n- rekreative anlæg i en lystbådehavn [b3059f89-8182-44de-98ad-52e7068f8750#rs2]\n- renovering af vandindvindingsanlæg med bilag IV-arter i området [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs5]\n- ændret udledning fra regnvandsbassin [9a2269be-1c3a-4924-b77d-624797b47719#rs1]\n- forøgede grænseværdier og nyt kalkstabiliseringsanlæg [3b126a5d-ffa6-47f9-a419-85153a523d62#rs1]\n- kapacitetsforøgelse med mere trafik og støj [708e69b3-bd50-41a6-bca2-49760a90349c#rs5]\n- rørlægning af 44 m vandløb [20ab54ba-0499-47c5-a98c-576e62674718#rs1]\n\nIngen screeningspligt er fundet ved:\n- renovering af trappe [42fa243e-fa89-4817-b2ff-28c5c9b7f866#rs4]\n- mindre velfærdsbygning uden for beskyttet natur [9fbefd26-50b1-45eb-a13d-ab0dcca1ca93#rs6]\n- udvidelse af regnvandsbassin uden for § 3-eng [9eb8fdeb-411a-482d-a6f6-0e3c26e94e65#rs2]\n- ændret design af biogasanlæg uden øget rumfang, biomasse eller transporter og med lavere støj og lugt [447bfb2e-9da8-4e50-8a3e-65b1ace84d10#rs1]\n- mindre stiforbindelse [5d73dd61-916b-40d1-a3de-64fa5ed9c4bf#rs3]\n- ændrede driftstider uden støj ved støjfølsom anvendelse [643df4d9-cc0f-46e4-b7a1-6b41b0dc1ffd#rs2]\n- husbåde i lystbådehavn [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs3]\n\nUdfaldet beror altså på konkrete fakta om påvirkningstyperne.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -187,15 +189,14 @@
     "d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs5",
     "708e69b3-bd50-41a6-bca2-49760a90349c#rs5",
     "3b126a5d-ffa6-47f9-a419-85153a523d62#rs1",
-    "42fa243e-fa89-4817-b2ff-28c5c9b7f866#rs4",
-    "20ab54ba-0499-47c5-a98c-576e62674718#rs1"
+    "9fbefd26-50b1-45eb-a13d-ab0dcca1ca93#rs6",
+    "42fa243e-fa89-4817-b2ff-28c5c9b7f866#rs4"
    ],
    "stoettende": [
     "20ac019a-9ded-421c-bc21-9979f4a9ba80#rs1",
     "e7c048ba-6259-4562-81eb-cccc9c50d1ce#rs3",
     "b3059f89-8182-44de-98ad-52e7068f8750#rs2",
     "3b3d1318-40a7-42be-a92e-b7c4465e2687#rs1",
-    "9fbefd26-50b1-45eb-a13d-ab0dcca1ca93#rs6",
     "e58870b1-25ef-469c-bfa5-7be66a88a49c#rs6",
     "9eb8fdeb-411a-482d-a6f6-0e3c26e94e65#rs2",
     "447bfb2e-9da8-4e50-8a3e-65b1ace84d10#rs1",
@@ -203,33 +204,33 @@
     "643df4d9-cc0f-46e4-b7a1-6b41b0dc1ffd#rs2",
     "0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs3",
     "9a2269be-1c3a-4924-b77d-624797b47719#rs1",
-    "0b2f9030-b0cd-456e-891d-740c2ef7d109#rs1"
+    "20ab54ba-0499-47c5-a98c-576e62674718#rs1"
    ],
    "afvigende": [],
    "id": "pl-b7f1c74cbef54018bed5-2",
-   "periode_fra": "2020-05-28",
+   "periode_fra": "2020-06-02",
    "periode_til": "2026-05-18",
    "senest_bekraeftet": "2026-05-18",
    "lovskift_efter": []
   },
   {
-   "titel": "Anlægsarbejder i byzone og andre infrastrukturprojekter – bilag 2, pkt. 10",
-   "gaeldende_praksis": "Ved vurderingen af, om et anlæg er omfattet af bilag 2, pkt. 10 b (anlægsarbejder i byzone), lægger nævnet vægt på, om anlægget i størrelse og mulige påvirkninger svarer til bilagspunktets anlægstyper. Nævnet støtter sig her til VVM-vejledningen [9c307af3-996d-42d5-bf46-1b14ba425831#rs3][4c191245-494a-46c9-9e0f-444286defcf6#rs2][a61009f8-31fb-4fea-8cee-498f044f2819#rs1][5a313620-6b9c-40d8-ab9b-05d4aca9f18b#rs2]. De typiske påvirkninger, der indgår, er:\n- støj;\n- trafikmængde;\n- arealanvendelse;\n- visuelle gener;\n- brugerkreds;\n- anlæggets omfang.\n\nIkke omfattet er fundet:\n- en legeplads ved en skole [9c307af3-996d-42d5-bf46-1b14ba425831#rs3];\n- et lille springvand [4c191245-494a-46c9-9e0f-444286defcf6#rs2];\n- ombygning af en værkstedsbygning til event- og spisested, idet ændret anvendelse ikke i sig selv er afgørende [d3bfd683-ddcf-4273-a38b-26582d25dff8#rs2];\n- en tilbygning på 80 m² [a61009f8-31fb-4fea-8cee-498f044f2819#rs1];\n- en privat kunstgræsbane på 100 m² [5a313620-6b9c-40d8-ab9b-05d4aca9f18b#rs2].\n\nOmfattet er derimod fundet:\n- etageboliger med dagligvarebutik, hvor punktet ikke er udtømmende i sin ordlyd og skal fortolkes bredt [c4ef0ab3-07e0-4023-8a13-e4940e62aac6#rs2];\n- lysmaster ved en eksisterende boldbane [0b2f9030-b0cd-456e-891d-740c2ef7d109#rs1].\n\nPunktet dækker ikke landzone. Projekttyperne under pkt. 10 er karakteriseret ved fysiske forbindelser, og pkt. 11 ved forureningsrisiko, hvorfor en antennemast i landzone ikke er omfattet [8ffa93ab-9f1b-4b37-b623-cf1bb303b685#rs2]. Infrastrukturbegrebet fortolkes bredt med vægt på anlæggets infrastrukturelle karakter, men en stibro uden karakter af vej er ikke omfattet af pkt. 10 e [b4ccc923-35a5-4d5e-ba4b-995318d9ba87#rs2].",
-   "udvikling": "8ffa93ab-9f1b-4b37-b623-cf1bb303b685#rs2 (2020) bemærker, at det tidligere Natur- og Miljøklagenævn havde fundet en antennemast screeningspligtig efter byzonepunktet, men nævnet afgrænsede punktet til byzone. Der er tale om en præcisering, ikke en egentlig praksisændring.",
+   "titel": "Anlægsarbejder i byzone og infrastrukturanlæg – bilag 2, pkt. 10",
+   "gaeldende_praksis": "Om et anlæg er et infrastrukturanlæg eller et anlægsarbejde i byzone efter bilag 2, pkt. 10, litra b, vurderer nævnet ud fra, om anlægget i størrelse og mulige påvirkninger svarer til de anlægstyper, bilagspunktet sigter til, fx butikscentre, hospitaler, forlystelsescentre og idrætsanlæg [9c307af3-996d-42d5-bf46-1b14ba425831#rs3][4c191245-494a-46c9-9e0f-444286defcf6#rs2]. Nævnet inddrager med støtte i VVM-vejledningen de typiske påvirkninger: støj, trafik, arealanvendelse og visuelle gener [d3bfd683-ddcf-4273-a38b-26582d25dff8#rs2][a61009f8-31fb-4fea-8cee-498f044f2819#rs1][5a313620-6b9c-40d8-ab9b-05d4aca9f18b#rs2]. Projekter, der ikke har en sådan karakter, falder uden for, fx:\n- en legeplads ved en skole [9c307af3-996d-42d5-bf46-1b14ba425831#rs3]\n- et lille springvand [4c191245-494a-46c9-9e0f-444286defcf6#rs2]\n- ombygning af en værkstedsbygning til event- og spisested [d3bfd683-ddcf-4273-a38b-26582d25dff8#rs2]\n- en tilbygning på 80 m² [a61009f8-31fb-4fea-8cee-498f044f2819#rs1]\n- en privat kunstgræsbane på 100 m² [5a313620-6b9c-40d8-ab9b-05d4aca9f18b#rs2]\n\nEn ændret anvendelse af en eksisterende bygning er ikke i sig selv nok [d3bfd683-ddcf-4273-a38b-26582d25dff8#rs2]. Omvendt kan lysanlæg til en boldbane [0b2f9030-b0cd-456e-891d-740c2ef7d109#rs1] og etageboliger med dagligvarebutik [c4ef0ab3-07e0-4023-8a13-e4940e62aac6#rs2] være omfattet; punktet oplister ikke udtømmende, hvilke anlægsarbejder der er omfattet [c4ef0ab3-07e0-4023-8a13-e4940e62aac6#rs2].\n\nProjekttyperne under pkt. 10 er generelt kendetegnet ved fysiske forbindelser. Punktet om byzone dækker ikke landzone, og en antennemast er ikke omfattet [8ffa93ab-9f1b-4b37-b623-cf1bb303b685#rs2]. Begrebet infrastruktur fortolkes bredt ud fra anlæggets karakter i omgivelserne, men en stibro uden vejkarakter er ikke en vej efter litra e [b4ccc923-35a5-4d5e-ba4b-995318d9ba87#rs2].",
+   "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "a61009f8-31fb-4fea-8cee-498f044f2819#rs1",
     "5a313620-6b9c-40d8-ab9b-05d4aca9f18b#rs2",
+    "a61009f8-31fb-4fea-8cee-498f044f2819#rs1",
+    "d3bfd683-ddcf-4273-a38b-26582d25dff8#rs2",
     "4c191245-494a-46c9-9e0f-444286defcf6#rs2",
-    "8ffa93ab-9f1b-4b37-b623-cf1bb303b685#rs2"
+    "9c307af3-996d-42d5-bf46-1b14ba425831#rs3"
    ],
    "stoettende": [
-    "9c307af3-996d-42d5-bf46-1b14ba425831#rs3",
     "0b2f9030-b0cd-456e-891d-740c2ef7d109#rs1",
+    "8ffa93ab-9f1b-4b37-b623-cf1bb303b685#rs2",
     "c4ef0ab3-07e0-4023-8a13-e4940e62aac6#rs2",
-    "d3bfd683-ddcf-4273-a38b-26582d25dff8#rs2",
     "b4ccc923-35a5-4d5e-ba4b-995318d9ba87#rs2"
    ],
    "afvigende": [],
@@ -240,8 +241,103 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Screeningen skal omfatte hele projektet, herunder integrerede og forberedende dele samt kumulation",
-   "gaeldende_praksis": "Ved screening skal der efter bilag 6 tages hensyn til hele projektets dimensioner og udformning. Screeningen skal baseres på bygherrens anmeldelse og det samlede projekt og må ikke begrænses til en delstrækning eller en isoleret del af et integreret projekt [8b5d4a20-52ab-4828-aaea-7b90c790b5f5#rs5][fe53fff6-31e8-48bf-88ba-0633492037cb#rs5][9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs1][9f7451d1-0c83-4b53-b469-692e53df27ce#rs1]. Integrerede dele skal med, selv om de ikke selv er omfattet af et bilagspunkt [9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs1][c4ef0ab3-07e0-4023-8a13-e4940e62aac6#rs2]. Det samme gælder forberedende anlægsarbejder, der er en forudsætning for hovedprojektet, fx kabelomlægning og fjernelse af forurenet jord. Udeladelse heraf er en væsentlig retlig mangel [0a8994d5-3257-4c07-abaf-bcfa6133332f#rs2]. Kumulation med andre eksisterende og godkendte projekter skal inddrages [b6926037-6760-46eb-9506-4f09cd56d049#rs2][8b5d4a20-52ab-4828-aaea-7b90c790b5f5#rs5][fe53fff6-31e8-48bf-88ba-0633492037cb#rs5]. At anvendelsen er vurderet ved screening eller miljøvurdering af plangrundlaget, fritager ikke for at inddrage den i projektscreeningen, da en plan-miljøvurdering ikke kan erstatte en projektvurdering [9f7451d1-0c83-4b53-b469-692e53df27ce#rs2]. Efter de dagældende regler fandt nævnet, at udeladelse af en integreret, men meget lille anlægsdel (en tunnel), ikke medførte ugyldighed [a3677c0d-12ca-4387-b87f-38fb511c5f64#rs5].",
+   "titel": "Affaldsbegrebet – anlæg til bortskaffelse af affald (bilag 2, pkt. 11 b, tidl. bilag 4, pkt. 11 b)",
+   "gaeldende_praksis": "Bortskaffelse af affald forstås bredt og omfatter også genanvendelse og nyttiggørelse; at nyttiggørelse bevarer ressourcer, udelukker ikke væsentlige påvirkninger på andre parametre [e361e7b4-8171-4316-a47f-2bb29b8df7f5#rs1][c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2]. Affaldsbegrebet afgøres efter indehaverens adfærd, hensigt eller forpligtelse. Indsamlet husdyrgødning, der forarbejdes før udspredning, er affald [c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2], og det samme kan opbrudt genbrugsasfalt være [3c178cb2-007b-48b6-8587-937c0b643e55#rs1]. At asfaltværker ikke længere står udtrykkeligt i bilaget, udelukker ikke, at de er omfattet af andre punkter [3c178cb2-007b-48b6-8587-937c0b643e55#rs2]. Affaldsanlæg uden forbrænding, kemisk behandling eller deponering hører under bilag 2, pkt. 11 b, uanset den daglige mængde [04415b90-8158-4430-8518-a6e8be23e202#rs2]. Biogasanlæg kan efter kapacitet og indretning høre under bilag 1, pkt. 10, eller bilag 2, pkt. 11 b [3b3d1318-40a7-42be-a92e-b7c4465e2687#rs1]. Nævnet afgrænser begrebet med støtte i EU-retten: klapning af oprensningsmateriale efter havmiljøloven er undtaget fra affaldsbegrebet [3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs2], og en miljøstation til kortvarig indsamling forud for transport til behandling er ikke omfattet [1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs2].",
+   "udvikling": "Den brede forståelse blev lagt til grund under de dagældende planregler i 2016 [e361e7b4-8171-4316-a47f-2bb29b8df7f5#rs1] og er videreført efter miljøvurderingsloven af 2017 [3c178cb2-007b-48b6-8587-937c0b643e55#rs1][c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2]. Der er alene tale om et nyt retsgrundlag, ikke ændret praksis. I 2025-2026 er der tilføjet EU-retligt begrundede afgrænsninger [3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs2][1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs2].",
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2",
+    "3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs2",
+    "1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs2",
+    "e361e7b4-8171-4316-a47f-2bb29b8df7f5#rs1"
+   ],
+   "stoettende": [
+    "04415b90-8158-4430-8518-a6e8be23e202#rs2",
+    "3c178cb2-007b-48b6-8587-937c0b643e55#rs1",
+    "3c178cb2-007b-48b6-8587-937c0b643e55#rs2",
+    "3b3d1318-40a7-42be-a92e-b7c4465e2687#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-b7f1c74cbef54018bed5-4",
+   "periode_fra": "2016-09-27",
+   "periode_til": "2026-05-08",
+   "senest_bekraeftet": "2026-05-08",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Rydning af skov – bilag 2, pkt. 1, litra d",
+   "gaeldende_praksis": "Nævnet anser som hovedregel et areal for skov, hvis det er bevokset med træer, der danner eller inden for rimelig tid vil danne sluttet skov af højstammede træer, og som er over 0,5 ha og mere end 20 m bredt [f938926a-b506-4496-a1d8-67c85725f543#rs2][e58870b1-25ef-469c-bfa5-7be66a88a49c#rs3][53c8584c-1dda-453d-a23d-549d74c3917a#rs2]. Følgende er ikke omfattet:\n- rydning af krat, buske og enkelte træer [f938926a-b506-4496-a1d8-67c85725f543#rs2]\n- eng med spredt bevoksning [e58870b1-25ef-469c-bfa5-7be66a88a49c#rs3]\n- marker og bebyggelse [53c8584c-1dda-453d-a23d-549d74c3917a#rs2]\n\nBilagspunktet fortolkes bredt, og projektets formål er uden betydning. Fældning af nåletræsplantager med omlægning til lysåben naturskov med græsning er rydning med henblik på anden arealudnyttelse. Det gælder, selv om arealet fortsat er skov efter skovloven [ab021da2-0827-4166-85fd-a36b068a9bdb#rs2].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "ab021da2-0827-4166-85fd-a36b068a9bdb#rs2",
+    "f938926a-b506-4496-a1d8-67c85725f543#rs2"
+   ],
+   "stoettende": [
+    "e58870b1-25ef-469c-bfa5-7be66a88a49c#rs3",
+    "53c8584c-1dda-453d-a23d-549d74c3917a#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-b7f1c74cbef54018bed5-5",
+   "periode_fra": "2023-09-26",
+   "periode_til": "2026-05-12",
+   "senest_bekraeftet": "2026-05-12",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Regnvandsbassiner og grundvandsindvinding – bilag 2, pkt. 10 g og 10 m",
+   "gaeldende_praksis": "Rense- og forsinkelsesbassiner er sjældent omfattet af bilag 1, men ofte af bilag 2. Bassiner, der opstuver vand for at forsinke udledningen, hører under pkt. 10 g, der skal fortolkes bredt og ikke har nogen nedre grænse [c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs7][543190a2-08cc-4c93-9e51-8e3e55884ec6#rs1]. Bassiner, der renser overfladevand før udledning, hører under pkt. 11 c [dc595285-4c55-4d97-9949-3ccc3bcce516#rs2]. Mangler en screeningsafgørelse forud for udledningstilladelsen, fører det til ophævelse [c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs7][543190a2-08cc-4c93-9e51-8e3e55884ec6#rs1]. Et anlæg etableret efter tilladelser, som siden er ophævet, er ikke et eksisterende anlæg [543190a2-08cc-4c93-9e51-8e3e55884ec6#rs2]. Pkt. 10 m omfatter alle arbejder i forbindelse med indvinding af grundvand uanset formål. Det gælder midlertidig grundvandssænkning ved anlægsarbejder [d34245e5-a46c-468b-9709-3a424d1ed5e9#rs2] og fortsat indvinding fra en eksisterende boring uden fysiske ændringer, idet indvindingen i sig selv er et indgreb i det naturlige miljø [e43c7305-496d-47a6-9ea5-16fbb4ad90f3#rs1].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "543190a2-08cc-4c93-9e51-8e3e55884ec6#rs1",
+    "d34245e5-a46c-468b-9709-3a424d1ed5e9#rs2",
+    "e43c7305-496d-47a6-9ea5-16fbb4ad90f3#rs1"
+   ],
+   "stoettende": [
+    "c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs7",
+    "543190a2-08cc-4c93-9e51-8e3e55884ec6#rs2",
+    "dc595285-4c55-4d97-9949-3ccc3bcce516#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-b7f1c74cbef54018bed5-6",
+   "periode_fra": "2018-07-10",
+   "periode_til": "2026-05-18",
+   "senest_bekraeftet": "2026-05-18",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Råstofindvinding – opgørelse af minestedets areal (bilag 1, pkt. 19)",
+   "gaeldende_praksis": "Ved opgørelsen af minestedets areal medregnes alle sammenhængende arealer omfattet af gyldig indvindingstilladelse, uanset om de er påbegyndt eller færdiggravede men ikke efterbehandlede. Arealer med funktionel sammenhæng, som sorteringsanlæg, oplag og transportveje, medregnes også [a03637cb-5b5b-487d-a9f8-c70a773d0a3f#rs1]. En adgangsvej uden for indvindingstilladelsen indgår ikke, og det er det ansøgte projekt og ikke bygherrens øvrige planer, der vurderes. En tilgrænsende grusgrav med en anden tilladelsesindehaver gør ikke projektet til en udvidelse [26feb28a-877d-4c22-858d-4740639ac7c7#rs2]. Nærhed til tærsklen på 25 ha bringer ikke i sig selv projektet under bilag 1; det screenes efter bilag 2, pkt. 2 a [d5af14b2-0385-457d-a634-ce0617157e01#rs1]. Klager skal påvise konkrete arealer, der burde medregnes [a03637cb-5b5b-487d-a9f8-c70a773d0a3f#rs1][26feb28a-877d-4c22-858d-4740639ac7c7#rs2].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "26feb28a-877d-4c22-858d-4740639ac7c7#rs2",
+    "a03637cb-5b5b-487d-a9f8-c70a773d0a3f#rs1"
+   ],
+   "stoettende": [
+    "d5af14b2-0385-457d-a634-ce0617157e01#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-b7f1c74cbef54018bed5-7",
+   "periode_fra": "2021-04-28",
+   "periode_til": "2024-09-25",
+   "senest_bekraeftet": "2024-09-25",
+   "lovskift_efter": [
+    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
+   ]
+  },
+  {
+   "titel": "Screeningens genstand – hele projektet, integrerede dele og kumulation",
+   "gaeldende_praksis": "Screeningen skal omfatte hele det anmeldte projekt og dets dimensioner og udformning (bilag 6, pkt. 1 a). Det gælder også integrerede dele, der ikke selv er omfattet af et bilagspunkt [9aff1d5f-ce79-4c08-8dc7-8af4a1a47d9d#rs1][c4ef0ab3-07e0-4023-8a13-e4940e62aac6#rs2][9f7451d1-0c83-4b53-b469-692e53df27ce#rs1]. Tilknyttede forberedende anlægsarbejder, der er en forudsætning for hovedprojektet, skal indgå, og undladelse er en væsentlig retlig mangel [0a8994d5-3257-4c07-abaf-bcfa6133332f#rs2]. Kumulation med andre eksisterende og godkendte projekter skal inddrages, og hele vejprojektet skal screenes, ikke kun en delstrækning [8b5d4a20-52ab-4828-aaea-7b90c790b5f5#rs5][fe53fff6-31e8-48bf-88ba-0633492037cb#rs5]. Dette blev også lagt til grund under den ældre regulering [b6926037-6760-46eb-9506-4f09cd56d049#rs2]. Plan-miljøvurdering og projekt-VVM er forskellige vurderinger [7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs2]. At en anvendelse er screenet ved plangrundlaget, fritager ikke for at inddrage den i projektscreeningen [9f7451d1-0c83-4b53-b469-692e53df27ce#rs2]. Et særskilt projekt med andre parter skal ikke indgå, når kumulative påvirkninger er vurderet [bb47c20f-8bf4-43ab-803c-39c2d32f32cf#rs6]. I en ældre sag førte manglende vurdering af en meget lille integreret del (en tunnel) ikke til ugyldighed [a3677c0d-12ca-4387-b87f-38fb511c5f64#rs5]; i de nyere sager var de udeladte dele væsentlige.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -255,12 +351,14 @@
    "stoettende": [
     "b6926037-6760-46eb-9506-4f09cd56d049#rs2",
     "a3677c0d-12ca-4387-b87f-38fb511c5f64#rs5",
+    "7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs2",
     "8b5d4a20-52ab-4828-aaea-7b90c790b5f5#rs5",
     "fe53fff6-31e8-48bf-88ba-0633492037cb#rs5",
-    "c4ef0ab3-07e0-4023-8a13-e4940e62aac6#rs2"
+    "c4ef0ab3-07e0-4023-8a13-e4940e62aac6#rs2",
+    "bb47c20f-8bf4-43ab-803c-39c2d32f32cf#rs6"
    ],
    "afvigende": [],
-   "id": "pl-b7f1c74cbef54018bed5-4",
+   "id": "pl-b7f1c74cbef54018bed5-8",
    "periode_fra": "2000-06-26",
    "periode_til": "2025-05-27",
    "senest_bekraeftet": "2025-05-27",
@@ -269,33 +367,33 @@
    ]
   },
   {
-   "titel": "Projektopdeling – hvornår er projekter nødvendigt forbundne",
-   "gaeldende_praksis": "Et projekt må ikke opdeles, så delprojekterne og helheden undtages fra vurdering. Ved flere projekter skal det overvejes, om de er nødvendige forudsætninger for hinanden [22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs7][80d3f6e6-d10f-4cf6-97e6-450a3f09263f#rs2][b7ebb50e-b2f7-4dab-b7f2-0e1a47915dbf#rs2]. Projekter, der kan realiseres selvstændigt og ikke forudsætter hinanden, er ikke nødvendigt forbundne og kan vurderes hver for sig [22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs7][80d3f6e6-d10f-4cf6-97e6-450a3f09263f#rs2][34714364-05e9-48ec-b288-c80f2565ae43#rs2][44ebdc4c-d41f-4613-9796-827eb3c5d59d#rs4]. Et vist samspil er ikke i sig selv tilstrækkeligt [44ebdc4c-d41f-4613-9796-827eb3c5d59d#rs4].\n\nIkke nødvendigt forbundne er fundet:\n- havneetaper, hvor den ene kan realiseres alene [22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs7];\n- skovrejsning og et tidligere planlagt solcelleanlæg [80d3f6e6-d10f-4cf6-97e6-450a3f09263f#rs2];\n- en virksomhedsudvidelse og et kommunalt renseanlæg med anden bygherre og andre brugere [b7ebb50e-b2f7-4dab-b7f2-0e1a47915dbf#rs2];\n- geografisk adskilte ledningsprojekter og et uafklaret varmeanlæg [34714364-05e9-48ec-b288-c80f2565ae43#rs2];\n- et slamforbrændingsanlæg og et renseanlæg [44ebdc4c-d41f-4613-9796-827eb3c5d59d#rs4];\n- en bækomlægning med andre parter, hvor kumulation var vurderet [bb47c20f-8bf4-43ab-803c-39c2d32f32cf#rs6].\n\nByggeri efter flere byggetilladelser blev derimod anset som ét samlet projekt. Nævnet lagde vægt på samlet projektering, fælles infrastruktur, samme bygherre og samtidig ansøgning [56149a35-d986-4eb8-b45f-9c1497aa9803#rs2]. Udfaldet afhænger af disse konkrete forbindelsesfaktorer.",
+   "titel": "Projektopdeling – nødvendigt forbundne projekter",
+   "gaeldende_praksis": "Et projekt må ikke opdeles, så delprojekterne og helheden undtages fra vurdering. Nævnet undersøger, om projekterne er nødvendige forudsætninger for hinanden eller kan realiseres selvstændigt [22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs7][80d3f6e6-d10f-4cf6-97e6-450a3f09263f#rs2]. Følgende er ikke anset for nødvendigt forbundne:\n- havneetaper, der kan realiseres hver for sig [22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs7]\n- skovrejsning og et ikke konkretiseret solcelleanlæg [80d3f6e6-d10f-4cf6-97e6-450a3f09263f#rs2]\n- en virksomhedsudvidelse og et kommunalt renseanlæg med andre brugere og en anden bygherre [b7ebb50e-b2f7-4dab-b7f2-0e1a47915dbf#rs2]\n- geografisk adskilte ledningsprojekter og et uafklaret varmeanlæg [34714364-05e9-48ec-b288-c80f2565ae43#rs2]\n- et slamforbrændingsanlæg og et renseanlæg, der leverer slam [44ebdc4c-d41f-4613-9796-827eb3c5d59d#rs4]\n\nEt vist samspil er ikke nok [44ebdc4c-d41f-4613-9796-827eb3c5d59d#rs4]. Byggeri efter flere byggetilladelser blev derimod anset for ét projekt. Nævnet lagde vægt på samlet projektering, fælles infrastruktur, samme bygherre og samtidig ansøgning [56149a35-d986-4eb8-b45f-9c1497aa9803#rs2]. Forskellige parter taler imod sammenhæng [bb47c20f-8bf4-43ab-803c-39c2d32f32cf#rs6][b7ebb50e-b2f7-4dab-b7f2-0e1a47915dbf#rs2].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "56149a35-d986-4eb8-b45f-9c1497aa9803#rs2",
+    "b7ebb50e-b2f7-4dab-b7f2-0e1a47915dbf#rs2",
     "80d3f6e6-d10f-4cf6-97e6-450a3f09263f#rs2",
-    "44ebdc4c-d41f-4613-9796-827eb3c5d59d#rs4",
-    "22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs7"
+    "44ebdc4c-d41f-4613-9796-827eb3c5d59d#rs4"
    ],
    "stoettende": [
+    "22b267f6-1b76-47be-8470-f4ecfd3a3a50#rs7",
     "bb47c20f-8bf4-43ab-803c-39c2d32f32cf#rs6",
-    "b7ebb50e-b2f7-4dab-b7f2-0e1a47915dbf#rs2",
     "34714364-05e9-48ec-b288-c80f2565ae43#rs2"
    ],
    "afvigende": [],
-   "id": "pl-b7f1c74cbef54018bed5-5",
+   "id": "pl-b7f1c74cbef54018bed5-9",
    "periode_fra": "2023-07-14",
    "periode_til": "2026-08-07",
    "senest_bekraeftet": "2026-08-07",
    "lovskift_efter": []
   },
   {
-   "titel": "Screeningsafgørelser kan ikke indeholde vilkår eller bygge på ikke-ansøgte afværgeforanstaltninger",
-   "gaeldende_praksis": "En screeningsafgørelse er ikke en tilladelse, og der kan ikke stilles vilkår i den. Kræver det en tilpasning af projektet eller vilkår at holde det under grænsen for væsentlig indvirkning, skal der træffes afgørelse om miljøvurderingspligt, eller bygherren må indsende en ny, tilrettet ansøgning [73038768-db48-47d3-8865-2a4ddd047658#rs1][5a934cad-b812-480c-9c8f-b4b20544ad54#rs1]. Afværgeforanstaltninger kan kun indgå, hvis bygherren har beskrevet dem som sådanne, og de skal anføres i begrundelsen [73038768-db48-47d3-8865-2a4ddd047658#rs1]. Er afværgeforanstaltninger påkrævede for at sikre den økologiske funktionalitet for bilag IV-arter, fx tidsbegrænsning af anlægsperioden og valg af anlægsmetode, forudsætter vilkår herom en miljøkonsekvensrapport [5a934cad-b812-480c-9c8f-b4b20544ad54#rs1]. Et paddehegn, der alene skal undgå individdrab, er ikke en afværgeforanstaltning [ba77b463-ccc4-4ea3-9026-474a04965139#rs2]. Har myndigheden i screeningsskemaet selv vurderet, at projektet vil få væsentlig indvirkning, er projektet miljøvurderingspligtigt [011d3f34-4576-4153-b620-32f6c973d231#rs4][8cd03212-cffd-49f7-a6b0-7afd048e11d4#rs4].",
+   "titel": "Screeningsafgørelser kan ikke indeholde vilkår – afværgeforanstaltninger",
+   "gaeldende_praksis": "En screeningsafgørelse er ikke en tilladelse, og der kan ikke stilles vilkår i den. Kræver det en tilpasning af projektet at holde det under grænsen for væsentlig indvirkning, skal der træffes afgørelse om miljøvurderingspligt, medmindre bygherren indsender en tilrettet ansøgning [73038768-db48-47d3-8865-2a4ddd047658#rs1][5a934cad-b812-480c-9c8f-b4b20544ad54#rs1]. Afværgeforanstaltninger kan kun indgå, hvis bygherren har beskrevet dem som sådanne, og de skal fremgå af begrundelsen [73038768-db48-47d3-8865-2a4ddd047658#rs1]. Er afværgeforanstaltninger nødvendige for at sikre den økologiske funktionalitet for bilag IV-arter, fx en tidsmæssig begrænsning af anlægsarbejdet, forudsætter vilkår herom en miljøkonsekvensrapport [5a934cad-b812-480c-9c8f-b4b20544ad54#rs1]. Et paddehegn, der alene skal hindre individdrab, er ikke en afværgeforanstaltning [ba77b463-ccc4-4ea3-9026-474a04965139#rs2]. Viser myndighedens screening, at projektet vil få væsentlig indvirkning, er det miljøvurderingspligtigt [011d3f34-4576-4153-b620-32f6c973d231#rs4][8cd03212-cffd-49f7-a6b0-7afd048e11d4#rs4].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -310,39 +408,15 @@
     "8cd03212-cffd-49f7-a6b0-7afd048e11d4#rs4"
    ],
    "afvigende": [],
-   "id": "pl-b7f1c74cbef54018bed5-6",
+   "id": "pl-b7f1c74cbef54018bed5-10",
    "periode_fra": "2022-05-31",
    "periode_til": "2026-10-28",
    "senest_bekraeftet": "2026-10-28",
    "lovskift_efter": []
   },
   {
-   "titel": "Bilag IV-arter i screeningen",
-   "gaeldende_praksis": "Ved screening skal myndigheden efter bilag 6, pkt. 2, være særligt opmærksom på områder udpeget efter habitatdirektivet. Det omfatter også yngle- og rasteområder for bilag IV-arter [8b5f0c67-9bc3-4205-927e-864d7d76721d#rs1]. Tilstedeværelse af bilag IV-arter fører til miljøvurderingspligt, hvis projektet kan antages at forstyrre arterne væsentligt, både inden for og uden for internationale beskyttelsesområder [ba77b463-ccc4-4ea3-9026-474a04965139#rs2][418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs7]. Myndigheden skal selv vurdere påvirkningen og kan ikke lægge bygherrens vurdering til grund [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs5]. Nævnet tilsidesætter ikke vurderingen, når der er foretaget en konkret vurdering af egnede levesteder og registreringer, fx tidligere landbrugsareal uden registrerede arter eller fravær af egnede yngle- og rasteområder [ba77b463-ccc4-4ea3-9026-474a04965139#rs2][418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs7].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "8b5f0c67-9bc3-4205-927e-864d7d76721d#rs1",
-    "418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs7"
-   ],
-   "stoettende": [
-    "d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs5",
-    "ba77b463-ccc4-4ea3-9026-474a04965139#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-b7f1c74cbef54018bed5-7",
-   "periode_fra": "2020-03-04",
-   "periode_til": "2024-08-12",
-   "senest_bekraeftet": "2024-08-12",
-   "lovskift_efter": [
-    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
-   ]
-  },
-  {
-   "titel": "Beskyttelse af bilag IV-arters yngle- og rasteområder ved § 25-tilladelser",
-   "gaeldende_praksis": "Habitatbekendtgørelsens §§ 7 og 8 nævner ikke § 25-tilladelser. Alligevel skal myndigheden efter habitatdirektivets art. 12, stk. 1, litra d, sikre sig, at projektet ikke kan beskadige eller ødelægge yngle- eller rasteområder for bilag IV-arter [8027f331-6db4-4b88-9876-e7e4767c19e9#rs1][e095d380-6d40-488b-b087-39b26f0ca405#rs1]. Afgørende er, om den økologiske funktionalitet af netværket af lokaliteter opretholdes på mindst samme niveau. Omfanget af de nødvendige oplysninger afhænger af situationen [40ed9f3f-094d-4751-9a87-770fe06747cb#rs1][0ee79be0-6dbe-4fbf-a2c1-b83104e6f10d#rs2].\n\nNævnet har godkendt tilladelser, der byggede på:\n- målrettede kortlægninger [40ed9f3f-094d-4751-9a87-770fe06747cb#rs1];\n- vilkår om omlægning eller styret underboring og paddehegn [40ed9f3f-094d-4751-9a87-770fe06747cb#rs1];\n- respektafstande og anlægsperioder svarende til bilag IV-håndbogen [0ee79be0-6dbe-4fbf-a2c1-b83104e6f10d#rs2];\n- en vurdering af kendte forekomster, dagtimearbejde, fravær af direkte indgreb og afstand til ynglevandhuller [281f8d3e-d746-493a-a6a9-fe67a8feb9e3#rs5].\n\nErstatningsrasteområder skal være indført i rette tid. Det kan være tilstrækkeligt, at de er tilgængelige før anlægsstart, når de fagligt vurderes funktionelle umiddelbart [4f7bacbd-9cbf-4b03-bec3-5709be636d1c#rs5].",
+   "titel": "Bilag IV-arter ved § 25-tilladelser",
+   "gaeldende_praksis": "Selv om habitatbekendtgørelsens §§ 7 og 8 ikke nævner § 25-tilladelser, følger det af habitatdirektivets art. 12, stk. 1, litra d, at myndigheden skal sikre, at projektet ikke beskadiger eller ødelægger yngle- eller rasteområder for bilag IV-arter [8027f331-6db4-4b88-9876-e7e4767c19e9#rs1][e095d380-6d40-488b-b087-39b26f0ca405#rs1]. Afgørende er, om den økologiske funktionalitet af netværket af lokaliteter opretholdes på mindst samme niveau. Omfanget af de nødvendige oplysninger afhænger af situationen [40ed9f3f-094d-4751-9a87-770fe06747cb#rs1][0ee79be0-6dbe-4fbf-a2c1-b83104e6f10d#rs2]. Nævnet har godtaget:\n- målrettede kortlægninger med vilkår om omlægning eller underboring og paddehegn [40ed9f3f-094d-4751-9a87-770fe06747cb#rs1]\n- vilkår om respektafstand og anlægsperioder svarende til bilag IV-håndbogen [0ee79be0-6dbe-4fbf-a2c1-b83104e6f10d#rs2]\n- dagtimearbejde uden indgreb i levesteder og med fjerntliggende vandhuller [281f8d3e-d746-493a-a6a9-fe67a8feb9e3#rs5]\n- erstatningsrasteområder, der er tilgængelige før anlægsstart, når de er funktionelle straks [4f7bacbd-9cbf-4b03-bec3-5709be636d1c#rs5]",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -358,147 +432,57 @@
     "281f8d3e-d746-493a-a6a9-fe67a8feb9e3#rs5"
    ],
    "afvigende": [],
-   "id": "pl-b7f1c74cbef54018bed5-8",
+   "id": "pl-b7f1c74cbef54018bed5-11",
    "periode_fra": "2021-05-31",
    "periode_til": "2026-10-30",
    "senest_bekraeftet": "2026-10-30",
    "lovskift_efter": []
   },
   {
-   "titel": "Anlæg til bortskaffelse af affald – bilag 2, pkt. 11 b (og 11 e)",
-   "gaeldende_praksis": "Begrebet bortskaffelse af affald i VVM-reglerne er selvstændigt og bredt. Det omfatter både bortskaffelse i streng forstand og nyttiggørelse/genanvendelse [e361e7b4-8171-4316-a47f-2bb29b8df7f5#rs1][c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2]. Affaldsbegrebet afgøres efter indehaverens adfærd, hensigt eller forpligtelse. Indsamlet husdyrgødning, der forarbejdes før udspredning, er således affald, og anlægget er omfattet [c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2]. Anlæg til behandling, neddeling og sortering uden forbrænding, kemisk behandling eller deponering henføres til bilag 2, pkt. 11 b, uanset den daglige affaldsmængde [04415b90-8158-4430-8518-a6e8be23e202#rs2].\n\nUden for punktet falder:\n- klapning af oprensnings- og uddybningsmateriale efter havmiljølovens § 26, der er undtaget fra affaldsbegrebet [3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs2];\n- faciliteter til kortvarig opbevaring forud for transport til behandling, fx en miljøstation med nedgravede containere [1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs2].\n\nEn udlosningsplads for skrot er henført til pkt. 11 e [d8c8e569-13ff-4a9e-9004-3d2a14a3cf18#rs1]. Biogasanlæg kan efter kapacitet og indretning henføres til bilag 1, pkt. 10, eller bilag 2, pkt. 11 b [3b3d1318-40a7-42be-a92e-b7c4465e2687#rs1].",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "c0c22ca5-a018-4555-aea7-7423d9e1248a#rs2",
-    "3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs2",
-    "1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs2",
-    "04415b90-8158-4430-8518-a6e8be23e202#rs2"
-   ],
-   "stoettende": [
-    "e361e7b4-8171-4316-a47f-2bb29b8df7f5#rs1",
-    "d8c8e569-13ff-4a9e-9004-3d2a14a3cf18#rs1",
-    "3b3d1318-40a7-42be-a92e-b7c4465e2687#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-b7f1c74cbef54018bed5-9",
-   "periode_fra": "2016-09-27",
-   "periode_til": "2026-05-08",
-   "senest_bekraeftet": "2026-05-08",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Regnvandsbassiner og grundvandsindvinding – bilag 2, pkt. 10 g, 10 m og 11 c",
-   "gaeldende_praksis": "Bilagspunkterne om vandprojekter fortolkes bredt i lyset af formålet og har ingen nedre grænseværdi [543190a2-08cc-4c93-9e51-8e3e55884ec6#rs1][d34245e5-a46c-468b-9709-3a424d1ed5e9#rs2][e43c7305-496d-47a6-9ea5-16fbb4ad90f3#rs1]. Rense- og forsinkelsesbassiner er sjældent omfattet af bilag 1, men ofte af bilag 2. Bassiner, der opstuver vand for at forsinke udledning, er omfattet af pkt. 10 g, og bassiner, der renser overfladevand, af pkt. 11 c [c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs7][543190a2-08cc-4c93-9e51-8e3e55884ec6#rs1][dc595285-4c55-4d97-9949-3ccc3bcce516#rs2]. Mangler en screeningsafgørelse forud for udledningstilladelsen, ophæves tilladelsen [c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs7][543190a2-08cc-4c93-9e51-8e3e55884ec6#rs1]. Et bassin etableret efter tilladelser, som er ophævet, er ikke et eksisterende anlæg [543190a2-08cc-4c93-9e51-8e3e55884ec6#rs2]. En ændring af udledningen fra et eksisterende bassin henføres til pkt. 13 a [9a2269be-1c3a-4924-b77d-624797b47719#rs1]. Pkt. 10 m omfatter alle arbejder i forbindelse med grundvandsindvinding uanset formål, herunder midlertidig grundvandssænkning ved ledningsomlægning [d34245e5-a46c-468b-9709-3a424d1ed5e9#rs2]. Fortsat indvinding fra en eksisterende boring er i sig selv et projekt omfattet af punktet, selv uden fysiske ændringer [e43c7305-496d-47a6-9ea5-16fbb4ad90f3#rs1].",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "543190a2-08cc-4c93-9e51-8e3e55884ec6#rs1",
-    "d34245e5-a46c-468b-9709-3a424d1ed5e9#rs2",
-    "e43c7305-496d-47a6-9ea5-16fbb4ad90f3#rs1"
-   ],
-   "stoettende": [
-    "c8e6fb75-2bcb-4be2-9fe5-4338738fd172#rs7",
-    "543190a2-08cc-4c93-9e51-8e3e55884ec6#rs2",
-    "dc595285-4c55-4d97-9949-3ccc3bcce516#rs2",
-    "9a2269be-1c3a-4924-b77d-624797b47719#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-b7f1c74cbef54018bed5-10",
-   "periode_fra": "2018-07-10",
-   "periode_til": "2026-05-18",
-   "senest_bekraeftet": "2026-05-18",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Projektbegrebet – fornyelse af tilladelser uden fysiske indgreb",
-   "gaeldende_praksis": "Begrebet projekt sigter til arbejder eller fysisk indgriben, der ændrer områdets fysiske karakteristika. En revurdering eller fornyelse af en eksisterende råstoftilladelse, der ikke forudsætter arbejder eller indgreb i det oprindelige projekts fysiske aspekter, er ikke et projekt [aa6ad7df-f231-4738-8b53-dc2fcddcfcb7#rs2]. Grundvandsindvinding er derimod i sig selv et indgreb i det naturlige miljø og et projekt, også uden fysiske ændringer af boringen [e43c7305-496d-47a6-9ea5-16fbb4ad90f3#rs1]. Forskellen beror på, om aktiviteten selv udgør et indgreb i naturen. Praksis er sparsom.",
+   "titel": "Bilag IV-arter ved screening",
+   "gaeldende_praksis": "Ved screening skal myndigheden efter bilag 6, pkt. 2, være særligt opmærksom på områder udpeget efter habitatdirektivet, hvilket også omfatter yngle- og rasteområder for bilag IV-arter [8b5f0c67-9bc3-4205-927e-864d7d76721d#rs1]. Forekomst af bilag IV-arter fører til miljøvurderingspligt, hvis projektet kan forstyrre arterne væsentligt, både inden for og uden for beskyttede områder [ba77b463-ccc4-4ea3-9026-474a04965139#rs2][418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs7]. Nævnet tilsidesætter ikke myndighedens vurdering, når den bygger på fravær af egnede levesteder eller registrerede arter [ba77b463-ccc4-4ea3-9026-474a04965139#rs2][418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs7]. Kræver opretholdelse af funktionaliteten afværgeforanstaltninger, kan projektet ikke screenes fri [5a934cad-b812-480c-9c8f-b4b20544ad54#rs1]. Forekomst af bilag IV-arter gør ikke et projekt uden for bilag 1 og 2 omfattet af loven [087740e7-bc8b-4eab-9767-c88f9902f6e6#rs3][f938926a-b506-4496-a1d8-67c85725f543#rs5].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "aa6ad7df-f231-4738-8b53-dc2fcddcfcb7#rs2",
-    "e43c7305-496d-47a6-9ea5-16fbb4ad90f3#rs1"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-b7f1c74cbef54018bed5-11",
-   "periode_fra": "2023-12-04",
-   "periode_til": "2026-05-18",
-   "senest_bekraeftet": "2026-05-18",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Rydning af skov – bilag 2, pkt. 1, litra d",
-   "gaeldende_praksis": "Nævnet anser som hovedregel et areal for skov, hvis det er bevokset med træer, der danner eller inden for rimelig tid ville danne sluttet skov af højstammede træer. Arealet skal som hovedregel være over 0,5 ha og mere end 20 m bredt [f938926a-b506-4496-a1d8-67c85725f543#rs2][e58870b1-25ef-469c-bfa5-7be66a88a49c#rs3][53c8584c-1dda-453d-a23d-549d74c3917a#rs2]. Rydning af krat, buske og enkelte træer, eng med spredt bevoksning eller marker og bebyggelse er ikke omfattet [f938926a-b506-4496-a1d8-67c85725f543#rs2][e58870b1-25ef-469c-bfa5-7be66a88a49c#rs3][53c8584c-1dda-453d-a23d-549d74c3917a#rs2]. Punktet fortolkes bredt, og projektets formål er uden betydning. Fældning af plantageskov med omlægning til lysåben naturskov med græsning er rydning med henblik på anden arealudnyttelse, også selv om arealet fortsat er skov efter skovloven [ab021da2-0827-4166-85fd-a36b068a9bdb#rs2].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "ab021da2-0827-4166-85fd-a36b068a9bdb#rs2",
-    "53c8584c-1dda-453d-a23d-549d74c3917a#rs2"
+    "8b5f0c67-9bc3-4205-927e-864d7d76721d#rs1",
+    "418edbc2-62ab-4fdb-a4e6-4a9644dc963b#rs7",
+    "5a934cad-b812-480c-9c8f-b4b20544ad54#rs1"
    ],
    "stoettende": [
-    "f938926a-b506-4496-a1d8-67c85725f543#rs2",
-    "e58870b1-25ef-469c-bfa5-7be66a88a49c#rs3"
+    "ba77b463-ccc4-4ea3-9026-474a04965139#rs2",
+    "087740e7-bc8b-4eab-9767-c88f9902f6e6#rs3",
+    "f938926a-b506-4496-a1d8-67c85725f543#rs5"
    ],
    "afvigende": [],
    "id": "pl-b7f1c74cbef54018bed5-12",
-   "periode_fra": "2023-09-26",
-   "periode_til": "2026-05-12",
-   "senest_bekraeftet": "2026-05-12",
+   "periode_fra": "2020-03-04",
+   "periode_til": "2026-10-28",
+   "senest_bekraeftet": "2026-10-28",
    "lovskift_efter": []
   },
   {
-   "titel": "Råstofindvinding – opgørelse af minestedets areal efter bilag 1, pkt. 19",
-   "gaeldende_praksis": "Minestedets areal omfatter alle sammenhængende arealer med gyldig indvindingstilladelse, uanset om indvinding er påbegyndt eller arealet er færdiggravet men ikke efterbehandlet. Hertil kommer funktionelt tilknyttede arealer som sorteringsanlæg, oplag og transportveje [a03637cb-5b5b-487d-a9f8-c70a773d0a3f#rs1]. En adgangsvej uden for indvindingstilladelsen medregnes ikke. Det er det ansøgte projekt, ikke bygherrens øvrige planer, der vurderes. En tilgrænsende grusgrav med en anden tilladelsesindehaver gør ikke projektet til en udvidelse efter bilag 1, pkt. 29 [26feb28a-877d-4c22-858d-4740639ac7c7#rs2]. Nærhed til tærsklen på 25 ha medfører ikke i sig selv bilag 1-pligt, og projektet screenes da efter bilag 2, pkt. 2 a [d5af14b2-0385-457d-a634-ce0617157e01#rs1].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "a03637cb-5b5b-487d-a9f8-c70a773d0a3f#rs1",
-    "26feb28a-877d-4c22-858d-4740639ac7c7#rs2"
-   ],
-   "stoettende": [
-    "d5af14b2-0385-457d-a634-ce0617157e01#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-b7f1c74cbef54018bed5-13",
-   "periode_fra": "2021-04-28",
-   "periode_til": "2024-09-25",
-   "senest_bekraeftet": "2024-09-25",
-   "lovskift_efter": [
-    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
-   ]
-  },
-  {
-   "titel": "Planer og programmer – hvornår fastlægger en plan rammer for fremtidige anlægstilladelser",
-   "gaeldende_praksis": "Miljøvurderingspligt for planer forudsætter, at planen fastlægger rammer for fremtidige anlægstilladelser [e84d1454-3f29-47ca-8acf-241a596989e4#rs2]. Rammer foreligger, når planen fastlægger en betydningsfuld helhed af kriterier og fremgangsmåder for tilladelse og iværksættelse af projekter [86def506-fa74-4b2a-bcc2-84897146b6dc#rs2].\n\nOmfattet er fundet:\n- et kommuneplantillæg for et midlertidigt jordrensningsanlæg, der har styrende karakter [427e19db-67cf-4fc1-bb62-5178abc095fd#rs6];\n- udpegning af råstofinteresseområder, som skal screenes eller miljøvurderes allerede ved udpegningen. Udpegningen gør en senere interesseafvejning uundgåelig, og fx landskab og kulturarv kan vurderes på dette tidspunkt [41fc95a2-10a9-44dd-bcff-daad14f5900a#rs2][4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs1].\n\nIkke omfattet er fundet:\n- et tillæg, der alene ophæver et rammeområde [e84d1454-3f29-47ca-8acf-241a596989e4#rs2];\n- ændring af miljøklasser, idet godkendelser afgøres efter miljøbeskyttelseslovens regler [938f1a8e-4bdd-41cc-8888-14d8f2c1d7a3#rs3];\n- generelle forbud i fredningsbestemmelser [86def506-fa74-4b2a-bcc2-84897146b6dc#rs2].\n\nFor generel arealregulering, fx efterafgrødekrav, kræver nævnet forholdsvis sikre holdepunkter for at antage, at den udgør rammer for anlægstilladelser til husdyrbrug. Tilknytning til nitrathandlingsprogrammet er ikke afgørende [dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs3]. Er planen omfattet, men ikke obligatorisk, beror screeningen på en faglig vurdering efter bilag 2, som nævnet sjældent tilsidesætter [ae7ec5f2-910d-42cb-80e1-66b49a87ee8c#rs3].",
-   "udvikling": null,
+   "titel": "Planer – hvornår fastlægger en plan rammer for fremtidige anlægstilladelser",
+   "gaeldende_praksis": "En plan er omfattet, når den fastlægger rammer for fremtidige anlægstilladelser. Det er tilfældet, når den fastlægger en betydningsfuld helhed af kriterier og fremgangsmåder for tilladelse og iværksættelse af projekter [86def506-fa74-4b2a-bcc2-84897146b6dc#rs2]. En plan med styrende karakter for et midlertidigt anlæg til jordrensning var omfattet [427e19db-67cf-4fc1-bb62-5178abc095fd#rs6]. Det samme gjaldt udpegning af råstofinteresseområder, fordi udpegningen hindrer anden anvendelse og gør en senere interesseafvejning uundgåelig; miljøforhold, der allerede kan vurderes, skal vurderes ved udpegningen [41fc95a2-10a9-44dd-bcff-daad14f5900a#rs2][4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs1]. Følgende er ikke omfattet:\n- en plan, der alene ophæver et rammeområde [e84d1454-3f29-47ca-8acf-241a596989e4#rs2]\n- generelle forbud mod bilag 2-projekter i et fredningsforslag [86def506-fa74-4b2a-bcc2-84897146b6dc#rs2]\n- ændring af miljøklasser, når godkendelsen afgøres efter miljøbeskyttelsesloven [938f1a8e-4bdd-41cc-8888-14d8f2c1d7a3#rs3]\n- en generel arealbekendtgørelse i nitrathandlingsprogrammet; der kræves forholdsvis sikre holdepunkter for, at generel arealregulering indgår i rammerne for husdyranlæg [dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs3]\n\nSkærpelsen af screeningens omfang afhænger af planens indhold [ae7ec5f2-910d-42cb-80e1-66b49a87ee8c#rs3].",
+   "udvikling": "Praksis er udviklet under lov om miljøvurdering af planer og programmer (§ 3) [427e19db-67cf-4fc1-bb62-5178abc095fd#rs6][e84d1454-3f29-47ca-8acf-241a596989e4#rs2][41fc95a2-10a9-44dd-bcff-daad14f5900a#rs2] og videreført under miljøvurderingslovens § 8 fra 2017 [dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs3][86def506-fa74-4b2a-bcc2-84897146b6dc#rs2]. Paragrafskiftet er ikke en praksisændring.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
+    "41fc95a2-10a9-44dd-bcff-daad14f5900a#rs2",
     "86def506-fa74-4b2a-bcc2-84897146b6dc#rs2",
     "dd5f04f7-602e-4df8-86aa-372fa1bc5b7c#rs3",
-    "41fc95a2-10a9-44dd-bcff-daad14f5900a#rs2",
     "e84d1454-3f29-47ca-8acf-241a596989e4#rs2"
    ],
    "stoettende": [
     "427e19db-67cf-4fc1-bb62-5178abc095fd#rs6",
+    "4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs1",
     "938f1a8e-4bdd-41cc-8888-14d8f2c1d7a3#rs3",
-    "ae7ec5f2-910d-42cb-80e1-66b49a87ee8c#rs3",
-    "4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs1"
+    "ae7ec5f2-910d-42cb-80e1-66b49a87ee8c#rs3"
    ],
    "afvigende": [],
-   "id": "pl-b7f1c74cbef54018bed5-14",
+   "id": "pl-b7f1c74cbef54018bed5-13",
    "periode_fra": "2008-06-17",
    "periode_til": "2022-08-22",
    "senest_bekraeftet": "2022-08-22",
@@ -507,13 +491,14 @@
    ]
   },
   {
-   "titel": "Fredningsforslag som planer – screening efter § 8, stk. 2, nr. 2",
-   "gaeldende_praksis": "Fredningsforslag, der fastlægger rammerne for fremtidige anlægstilladelser til projekter uden at være omfattet af bilag 1 og 2, skal miljøscreenes efter miljøvurderingslovens § 8, stk. 2, nr. 2 [ecd02169-a38e-4fd9-b69d-ebf4f96037b2#rs1][4c25a2f9-9922-4b07-be2c-80f9cc80ab2c#rs1][5339f816-0aff-4b87-b5c4-8bce0b6bf8cd#rs1][9a50195f-e567-4716-ba3f-7faeb2e6359d#rs1]. Det gælder fx et fredningsforslag med rammer for anlæg af en sti [9a50195f-e567-4716-ba3f-7faeb2e6359d#rs1]. Fredningsbestemmelser, der alene har karakter af generelle forbud mod bilag 2-projekter, udløser ikke obligatorisk miljøvurdering efter § 8, stk. 1, nr. 1 [86def506-fa74-4b2a-bcc2-84897146b6dc#rs2].",
+   "titel": "Fredningsforslag – screening efter § 8, stk. 2, nr. 2",
+   "gaeldende_praksis": "Et fredningsforslag, der fastlægger rammerne for fremtidige anlægstilladelser til projekter, men ikke for projekter på bilag 1 eller 2, skal miljøscreenes efter § 8, stk. 2, nr. 2, hvis det kan få væsentlig indvirkning på miljøet [ecd02169-a38e-4fd9-b69d-ebf4f96037b2#rs1][4c25a2f9-9922-4b07-be2c-80f9cc80ab2c#rs1][5339f816-0aff-4b87-b5c4-8bce0b6bf8cd#rs1][9a50195f-e567-4716-ba3f-7faeb2e6359d#rs1]. Det gælder fx rammer for mindre anlægsarbejder, der kræver byggetilladelse, eller for en sti [4bfb45c3-13f4-4017-82ed-9c21e68f3a44#rs2][9a50195f-e567-4716-ba3f-7faeb2e6359d#rs1]. Om området er et mindre område på lokalt plan, er da uden betydning [4bfb45c3-13f4-4017-82ed-9c21e68f3a44#rs2]. Generelle forbud mod bilag 2-projekter udløser ikke obligatorisk miljøvurdering efter § 8, stk. 1, nr. 1 [86def506-fa74-4b2a-bcc2-84897146b6dc#rs2].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
+    "4bfb45c3-13f4-4017-82ed-9c21e68f3a44#rs2",
     "9a50195f-e567-4716-ba3f-7faeb2e6359d#rs1",
     "86def506-fa74-4b2a-bcc2-84897146b6dc#rs2"
    ],
@@ -523,7 +508,7 @@
     "5339f816-0aff-4b87-b5c4-8bce0b6bf8cd#rs1"
    ],
    "afvigende": [],
-   "id": "pl-b7f1c74cbef54018bed5-15",
+   "id": "pl-b7f1c74cbef54018bed5-14",
    "periode_fra": "2020-02-18",
    "periode_til": "2022-08-22",
    "senest_bekraeftet": "2022-08-22",
@@ -532,19 +517,46 @@
    ]
   },
   {
-   "titel": "Spildevandsplaner og miljøvurderingspligt",
-   "gaeldende_praksis": "Spildevandsplaner og -tillæg er omfattet af kravet om miljøvurdering af planer, når de rummer konkrete anlæg, der svarer til bilagsprojekter. Det gælder nedlæggelse af et renseanlæg og afledning til et eksisterende anlæg [a7de3b6d-acbc-4f27-b56d-4c055fd9bb57#rs2]. Det gælder også kloakering med nedlæggelse af nedsivningsanlæg og drift af kloakanlæg (bilag 2, pkt. 11 c og 13 a) [d7c0f43a-8409-4b68-bfd3-9f74fef18811#rs2]. Endelig gælder det separatkloakering med regnvandsbassiner, pumpestationer, nye oplande og trykledninger [dc595285-4c55-4d97-9949-3ccc3bcce516#rs2]. Ved vurderingen af, om et tillæg alene angår et mindre område på lokalt plan eller mindre ændringer, ser nævnet på:\n- antallet af oplande og matrikler;\n- arealet;\n- antallet af projekter;\n- de nye anlægs kapacitet.\n\nKommunen skal tage konkret stilling hertil i begrundelsen [dc595285-4c55-4d97-9949-3ccc3bcce516#rs3]. I 2013 fandt nævnet dog, at spildevandsplaner ikke var omfattet af de relevante dagældende bilagspunkter, og at der derfor ikke var obligatorisk miljøvurderingspligt [06254251-0f85-4e8c-8077-6a33ee15bde5#rs2].",
-   "udvikling": "06254251-0f85-4e8c-8077-6a33ee15bde5#rs2 (2013) og a7de3b6d-acbc-4f27-b56d-4c055fd9bb57#rs2 (2013) er truffet efter den dagældende lov med bilag 3 og 4. Efter miljøvurderingsloven af 2017 knytter § 8, stk. 1, nr. 1, an til bilag 1 og 2, og nævnet har siden 2024 fundet spildevandsplaner med kloak- og bassinanlæg omfattet [d7c0f43a-8409-4b68-bfd3-9f74fef18811#rs2][dc595285-4c55-4d97-9949-3ccc3bcce516#rs2][dc595285-4c55-4d97-9949-3ccc3bcce516#rs3]. Forskellen skyldes i hvert fald delvis lovskiftet og planernes konkrete indhold.",
+   "titel": "Rubricering af planer – obligatorisk (bilagsplaner) eller screening, herunder industrizoner og forkert hjemmel",
+   "gaeldende_praksis": "Om en erhvervsplan er omfattet af bilagspunktet om anlægsarbejder i industrizoner, beror på en konkret vurdering af områdets størrelse og virksomhedstypernes omfang og karakter. Planens indflydelse på infrastrukturen er central [1df12b0c-921d-46d2-9289-69ba4a74508e#rs1]. Ikke alle erhvervsområder er industrizoner [6391cf29-4a23-49cc-86fe-19a69b2629a7#rs3]. Angiver planen kun miljøklasser og ikke virksomhedstyper, vurderes den efter den generelle screeningsregel [8e7ba1dc-8b0a-408e-8ea7-327533f2f568#rs3]. Det samme gælder planer uden for bilagene [e7224eda-8d09-4710-a25c-8e426e57de86#rs2]. Da screeningskriterierne er de samme, har en forkert henføring ikke betydning for udfaldet [6391cf29-4a23-49cc-86fe-19a69b2629a7#rs3][e7224eda-8d09-4710-a25c-8e426e57de86#rs2][a7de3b6d-acbc-4f27-b56d-4c055fd9bb57#rs2]. Samme tanke er lagt til grund for projekter screenet efter et forkert bilag 2-punkt [e7c048ba-6259-4562-81eb-cccc9c50d1ce#rs3].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Praksis for planer bygger på afgørelser fra 2006-2015 efter lov om miljøvurdering af planer og programmer og er ikke bekræftet for planer efter miljøvurderingsloven af 2017, om end en afgørelse fra 2020 anvender samme ræsonnement for projekter.",
+   "ledende": [
+    "1df12b0c-921d-46d2-9289-69ba4a74508e#rs1",
+    "8e7ba1dc-8b0a-408e-8ea7-327533f2f568#rs3",
+    "a7de3b6d-acbc-4f27-b56d-4c055fd9bb57#rs2"
+   ],
+   "stoettende": [
+    "6391cf29-4a23-49cc-86fe-19a69b2629a7#rs3",
+    "e7224eda-8d09-4710-a25c-8e426e57de86#rs2",
+    "e7c048ba-6259-4562-81eb-cccc9c50d1ce#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-b7f1c74cbef54018bed5-15",
+   "periode_fra": "2006-09-28",
+   "periode_til": "2020-08-20",
+   "senest_bekraeftet": "2020-08-20",
+   "lovskift_efter": [
+    "2021-01-01: Lov nr. 2192 af 29. december 2020 ændrer miljøvurderingsloven (bl.a. §§ 4, 15, 17-28) og husdyrbrugloven for at gennemføre VVM-direktivet korrekt.",
+    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
+   ]
+  },
+  {
+   "titel": "Spildevandsplaner – rammer for anlægstilladelser",
+   "gaeldende_praksis": "Spildevandsplaner og -tillæg er omfattet af obligatorisk miljøvurdering, når de indeholder konkrete anlæg, der fastlægger rammer for fremtidige anlægstilladelser til bilagsprojekter. Eksempler er:\n- nedlæggelse af et renseanlæg med afledning til et eksisterende anlæg [a7de3b6d-acbc-4f27-b56d-4c055fd9bb57#rs2]\n- kloakering med nedlæggelse af nedsivningsanlæg [d7c0f43a-8409-4b68-bfd3-9f74fef18811#rs2]\n- separatkloakering med regnvandsbassiner, pumpestationer og trykledninger [dc595285-4c55-4d97-9949-3ccc3bcce516#rs2]\n\nAt planen kan behandles som en mindre ændring eller et mindre område, kræver en konkret begrundelse, hvor omfanget af oplande, matrikler, projekter og kapacitet indgår [dc595285-4c55-4d97-9949-3ccc3bcce516#rs3]. En tidlig afgørelse udtalte generelt, at spildevandsplaner ikke er omfattet af bilagspunkterne [06254251-0f85-4e8c-8077-6a33ee15bde5#rs2]. Det står i modsætning til den senere praksis, men kan muligvis forklares ved planens indhold, som ikke fremgår.",
+   "udvikling": "I 2013 fandt nævnet i én sag, at spildevandsplaner ikke var omfattet af obligatorisk miljøvurdering [06254251-0f85-4e8c-8077-6a33ee15bde5#rs2]. Samme år blev et tillæg med konkrete anlæg anset for omfattet [a7de3b6d-acbc-4f27-b56d-4c055fd9bb57#rs2]. Efter miljøvurderingsloven af 2017 har nævnet i 2024 fastholdt, at spildevandsplaner med konkrete anlæg er omfattet af § 8, stk. 1, nr. 1 [d7c0f43a-8409-4b68-bfd3-9f74fef18811#rs2][dc595285-4c55-4d97-9949-3ccc3bcce516#rs2].",
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
     "d7c0f43a-8409-4b68-bfd3-9f74fef18811#rs2",
     "dc595285-4c55-4d97-9949-3ccc3bcce516#rs2",
-    "dc595285-4c55-4d97-9949-3ccc3bcce516#rs3"
+    "a7de3b6d-acbc-4f27-b56d-4c055fd9bb57#rs2"
    ],
    "stoettende": [
-    "a7de3b6d-acbc-4f27-b56d-4c055fd9bb57#rs2"
+    "dc595285-4c55-4d97-9949-3ccc3bcce516#rs3"
    ],
    "afvigende": [
     "06254251-0f85-4e8c-8077-6a33ee15bde5#rs2"
@@ -558,8 +570,8 @@
    ]
   },
   {
-   "titel": "Mindre ændringer og mindre områder på lokalt plan – screening og begrundelseskrav",
-   "gaeldende_praksis": "En plan, der alene indeholder mindre ændringer i det eksisterende plangrundlag, skal kun miljøvurderes, hvis den kan få væsentlig indvirkning på miljøet. Nævnet tilsidesatte ikke kommunens faglige vurdering af et tillæg med små ændringer i allerede planlagte rammer [30d08239-fdc1-4410-b9ac-85a4a975309c#rs2]. Henfører kommunen en plan under reglen om mindre ændringer eller mindre område på lokalt plan, skal den i screeningsafgørelsen konkret begrunde det. Mangler det, hjemvises sagen [dc595285-4c55-4d97-9949-3ccc3bcce516#rs3][6a617c9f-7b68-4a81-9275-5f11dc347631#rs3]. Omfanget af oplande, matrikler, areal, projekter og kapacitet indgår i vurderingen [dc595285-4c55-4d97-9949-3ccc3bcce516#rs3].",
+   "titel": "Mindre ændringer og mindre områder på lokalt plan – begrundelseskrav",
+   "gaeldende_praksis": "En plan, der alene indeholder mindre ændringer, skal kun miljøvurderes, hvis den kan få væsentlig indvirkning på miljøet. Nævnet tilsidesatte ikke en faglig vurdering af et kommuneplantillæg, der byggede på en VVM-redegørelse og kun ændrede rammerne for et allerede planlagt område lidt [30d08239-fdc1-4410-b9ac-85a4a975309c#rs2]. Henfører kommunen en plan under reglen om mindre ændringer, skal screeningsafgørelsen konkret begrunde det; ellers ophæves afgørelsen [dc595285-4c55-4d97-9949-3ccc3bcce516#rs3][6a617c9f-7b68-4a81-9275-5f11dc347631#rs3]. I vurderingen indgår antallet af oplande og matrikler, arealets størrelse, antallet af projekter og anlæggenes kapacitet [dc595285-4c55-4d97-9949-3ccc3bcce516#rs3].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -579,36 +591,8 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Planers henførelse til bilagspunkter og til § 3, stk. 1, nr. 1 eller nr. 3 (dagældende planmiljøvurderingslov)",
-   "gaeldende_praksis": "Under den dagældende lov om miljøvurdering af planer og programmer var en plan obligatorisk miljøvurderingspligtig uden væsentlighedsvurdering, hvis den fastlagde rammer for bilag 4-projekter, fx en metrolinje som undergrundsbane [ac7bcb97-cbaa-425e-bcd0-2ea768e20209#rs3]. Begrebet industrizoner i bilag 4, pkt. 10 a, omfatter ikke alle erhvervsområder, men områder med egentlige industrianlæg [6391cf29-4a23-49cc-86fe-19a69b2629a7#rs3]. Om et erhvervsudlæg er omfattet, beror på en konkret vurdering af areal, virksomhedstyper og navnlig indflydelsen på infrastruktur [1df12b0c-921d-46d2-9289-69ba4a74508e#rs1]. Fastsætter planen ikke virksomhedstyper, men kun miljøklasser, vurderes den efter § 3, stk. 1, nr. 3, med bilag 2-kriterierne [8e7ba1dc-8b0a-408e-8ea7-327533f2f568#rs3]. En forkert henføring til nr. 1 eller nr. 3 har ikke haft betydning for udfaldet, fordi screeningskriterierne er de samme [6391cf29-4a23-49cc-86fe-19a69b2629a7#rs3][e7224eda-8d09-4710-a25c-8e426e57de86#rs2][a7de3b6d-acbc-4f27-b56d-4c055fd9bb57#rs2]. Samme betragtning er senere anvendt for projekter screenet efter et forkert bilag 2-punkt [e7c048ba-6259-4562-81eb-cccc9c50d1ce#rs3].",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis for planer bygger på afgørelser fra 2006-2015 efter den dagældende lov, og den er ikke bekræftet for planer efter miljøvurderingsloven af 2017 med ændrede paragraffer og bilag.",
-   "ledende": [
-    "1df12b0c-921d-46d2-9289-69ba4a74508e#rs1",
-    "8e7ba1dc-8b0a-408e-8ea7-327533f2f568#rs3",
-    "a7de3b6d-acbc-4f27-b56d-4c055fd9bb57#rs2"
-   ],
-   "stoettende": [
-    "6391cf29-4a23-49cc-86fe-19a69b2629a7#rs3",
-    "e7224eda-8d09-4710-a25c-8e426e57de86#rs2",
-    "ac7bcb97-cbaa-425e-bcd0-2ea768e20209#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-b7f1c74cbef54018bed5-18",
-   "periode_fra": "2006-09-28",
-   "periode_til": "2015-05-18",
-   "senest_bekraeftet": "2015-05-18",
-   "lovskift_efter": [
-    "2017-05-16: Miljøvurderingsloven (lov nr. 425 af 18. maj 2016) træder i kraft (gennemfører direktiv 2014/52/EU) og afløser planlovens §§ 11 g-11 i/VVM-bekendtgørelsen, VVM-reglerne i sektorlove (bl.a. råstofloven og VE-loven) og lov om miljøvurdering af planer og programmer; paragrafnumre ændres. VVM for husdyrbrug ligger herefter i husdyrbrugloven. De gamle regler gælder fortsat for klager over 1. instans-afgørelser truffet før 16. maj 2017 (§ 57).",
-    "2021-01-01: Lov nr. 2192 af 29. december 2020 ændrer miljøvurderingsloven (bl.a. §§ 4, 15, 17-28) og husdyrbrugloven for at gennemføre VVM-direktivet korrekt.",
-    "2025-07-01: Lov nr. 560 af 27. maj 2025: loven hedder herefter \"lov om miljøvurderinger\" og omfatter også planlagte aktiviteter i havområder uden for national jurisdiktion."
-   ]
-  },
-  {
-   "titel": "Udskydelse af miljøvurderinger og rapportens fortsatte dækning",
-   "gaeldende_praksis": "Der er ganske snævre grænser for at udskyde en nærmere vurdering af miljøpåvirkninger. Ved en projektlokalplan med detaljerede bestemmelser og fastlagte byggefelter er kravene til miljørapporten strengere, og vurderingen af påvirkning af et § 3-område kunne ikke udskydes til en senere forundersøgelse [e7224eda-8d09-4710-a25c-8e426e57de86#rs5]. Ved § 25-tilladelser skal alle dele af det ansøgte projekt beskrives og vurderes ved ansøgningen. Et vilkår om senere særskilt miljøvurdering af øget vandindvinding kan ikke opretholdes [73a33a3c-5a57-4492-8366-dbc4e008d741#rs14]. Den strategiske plan-miljøvurdering er dog mere overordnet end projektvurderingen, og en kommuneplan kan pege på potentielle biogasområder, før VVM af et konkret anlæg er gennemført [7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs2]. Ændres et planforslag efter miljørapporten, er rapporten fortsat dækkende ved begrænsede ændringer, der samlet reducerer projektet [daf86e34-683f-4438-a875-4cf445c6ec64#rs3].",
+   "titel": "Udskydelse af miljøvurderinger",
+   "gaeldende_praksis": "Der er ganske snævre grænser for at udskyde vurderingen af miljøpåvirkninger til et senere stadie. For en projektlokalplan med detaljerede bestemmelser og byggefelter kunne påvirkningen af et § 3-område ikke udskydes til en senere forundersøgelse [e7224eda-8d09-4710-a25c-8e426e57de86#rs5]. Ved en § 25-tilladelse skal alle dele af projektet beskrives og vurderes ved ansøgningen. Et vilkår om senere miljøvurdering af øget vandindvinding er derfor ikke lovligt og udgår, når indvindingen ikke længere er aktuel [73a33a3c-5a57-4492-8366-dbc4e008d741#rs14]. Er en miljørapport fortsat dækkende efter mindre ændringer, der samlet reducerer projektet, kræves ingen ny vurdering [daf86e34-683f-4438-a875-4cf445c6ec64#rs3].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -618,11 +602,10 @@
     "73a33a3c-5a57-4492-8366-dbc4e008d741#rs14"
    ],
    "stoettende": [
-    "7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs2",
     "daf86e34-683f-4438-a875-4cf445c6ec64#rs3"
    ],
    "afvigende": [],
-   "id": "pl-b7f1c74cbef54018bed5-19",
+   "id": "pl-b7f1c74cbef54018bed5-18",
    "periode_fra": "2013-03-12",
    "periode_til": "2026-04-09",
    "senest_bekraeftet": "2026-04-09",
@@ -630,7 +613,7 @@
   },
   {
    "titel": "Alternativer og 0-alternativet",
-   "gaeldende_praksis": "Kravet til alternativer er først og fremmest et krav om at beskrive 0-alternativet. 0-alternativet er ikke nødvendigvis status quo, men en fremskrivning af den forventede udvikling uden planen [ffa3267b-6edf-48b2-b8c5-33b4e1ce4517#rs12]. Alternativer skal behandles mere eller mindre indgående, men der kan ikke kræves indgående belysning af alle alternativer. Afgørende er, om der er tilvejebragt det fornødne beslutningsgrundlag. Ved et allerede etableret projekt er 0-alternativet fysisk lovliggørelse, og nævnet tager ikke stilling til hensigtsmæssigheden af valget [5c86bba2-e696-44cc-8679-fa2cb8350a7d#rs5]. Ved screening er alternative placeringer ikke et bilag 6-kriterium og skal ikke inddrages [215f4f15-b0ba-4623-b34c-cbf5789b828c#rs5].",
+   "gaeldende_praksis": "Kravet til alternativer er først og fremmest et krav om at beskrive 0-alternativet. Det er en fremskrivning af den udvikling, der kan forventes uden planen, og ikke nødvendigvis status quo [ffa3267b-6edf-48b2-b8c5-33b4e1ce4517#rs12]. Ved retlig lovliggørelse af et allerede etableret projekt er 0-alternativet fysisk lovliggørelse. Alternativer skal behandles mere eller mindre indgående, men ikke alle alternativer skal belyses indgående. Det afgørende er, om der er et fornødent beslutningsgrundlag, og nævnet prøver ikke hensigtsmæssigheden af valget [5c86bba2-e696-44cc-8679-fa2cb8350a7d#rs5]. Alternative placeringer indgår ikke i screeningskriterierne i bilag 6 [215f4f15-b0ba-4623-b34c-cbf5789b828c#rs5].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -643,7 +626,7 @@
     "215f4f15-b0ba-4623-b34c-cbf5789b828c#rs5"
    ],
    "afvigende": [],
-   "id": "pl-b7f1c74cbef54018bed5-20",
+   "id": "pl-b7f1c74cbef54018bed5-19",
    "periode_fra": "2015-06-25",
    "periode_til": "2025-06-26",
    "senest_bekraeftet": "2025-06-26",

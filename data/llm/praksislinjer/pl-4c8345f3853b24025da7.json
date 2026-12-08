@@ -6,7 +6,7 @@
   "key": "lugt",
   "klynge": 2
  },
- "antal_udsagn": 75,
+ "antal_udsagn": 77,
  "input_ids": [
   "a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs6",
   "a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs8",
@@ -77,6 +77,8 @@
   "21357c43-0b8a-465b-a2c2-0dc8817e47dc#rs8",
   "1df561fb-23d1-4cde-a57e-c1f132431abe#rs1",
   "d591a2d5-16cb-45df-be10-4fe782f8aa46#rs2",
+  "71478f01-b1f7-4240-bf81-57bd2400513e#rs1",
+  "71478f01-b1f7-4240-bf81-57bd2400513e#rs2",
   "08631307-3eac-4547-bc52-fa0fca079126#rs3",
   "039d9d53-baa8-4925-944c-60c4c4e36762#rs1",
   "c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs1",
@@ -84,25 +86,51 @@
   "dc2dad00-69f0-4150-acbe-4b7708ec3170#rs6",
   "dc2dad00-69f0-4150-acbe-4b7708ec3170#rs7"
  ],
- "input_hash": "38603f6276478568",
+ "input_hash": "ab6c53e7ef89946a",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_016EDRac9R7x28FsdzjTr4jH",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 23265,
-  "output_tokens": 8906,
+  "input_tokens": 24096,
+  "output_tokens": 8166,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T18:13:50",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Værdiforringelse af naboejendomme og erstatning falder uden for nævnets prøvelse\",\"gaeldende_praksis\":\"Nævnet tager ikke stilling til krav om erstatning for gener fra forurenende virksomheder; sådanne spørgsmål henvises til de almindelige domstole [U2]. Ejendomsværdiforringelse hos omboende er ikke et kriterium ved vurderingen af, om der kan meddeles godkendelse, og et klagepunkt herom falder uden for nævnets kompetence [U28]. Begrundelsen er, at der ved afgørelser efter miljøbeskyttelsesloven kun kan inddrages forhold, der er omfattet af loven [U57][U72]. Spørgsmålet må afgøres af domstolene efter almindelige erstatningsretlige regler, herunder naboretten [U55][U72]. Linjen gælder både for husdyrbrug og for listevirksomheder. Udfaldet afhænger ikke af konkrete faktiske forhold.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U72\",\"U55\",\"U28\"],\"stoettende\":[\"U2\",\"U57\"],\"afvigende\":[]},{\"titel\":\"Klagepunkter om forhold, der ikke er reguleret af den lov, afgørelsen er truffet efter\",\"gaeldende_praksis\":\"Nævnet kan kun inddrage forhold, der er omfattet af den lov, som afgørelsen er truffet efter [U68][U67]. Følgende forhold er derfor afvist som uden for nævnets kompetence: trafik på offentlig vej, som politiet regulerer efter færdselsloven [U18]; en verserende sag ved Jordbrugskommissionen [U22]; generelle gener fra overnattende chaufførers adfærd [U68]; smittefare i en sag efter husdyrbrugloven [U67]. Der er heller ikke hjemmel til at tage hensyn til visuelle gener i en miljøgodkendelse eller til at pålægge en virksomhed at flytte i forbindelse med en revision [U48]. Endelig kan nævnet i en godkendelsessag ikke tage stilling til et samlet planlægningsmæssigt grundlag for placering af anlæg eller til vilkår for slamudbringning, som er fastlagt i slambekendtgørelsen [U4]. Afgørende er, om genen eller forholdet hører under en anden lovgivning eller en anden myndighed.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U68\",\"U67\",\"U48\",\"U18\"],\"stoettende\":[\"U4\",\"U22\"],\"afvigende\":[]},{\"titel\":\"Klager over kommunens sagsbehandling og tilsyn\",\"gaeldende_praksis\":\"Nævnet tager ikke stilling til klager over kommunens generelle sagsbehandling, herunder sagsbehandlingstiden. Disse hører under den statslige tilsynsmyndighed med kommunerne, som selv beslutter, om der skal rejses en tilsynssag [U39][U42][U70]. Spørgsmål om, hvorvidt virksomheden overholder vilkår i en godkendelse eller dispensation, er et tilsynsspørgsmål for kommunen og ligger uden for nævnets kompetence [U42][U61]. Fastsætter den påklagede afgørelse ikke støjgrænser eller driftstider, hører overholdelsen af sådanne vilkår i en anden godkendelse under kommunens tilsyn [U69]. Ophæves en godkendelse som ufornøden, overlades spørgsmål om fortsatte lugt-, støj- og trafikgener til kommunen som tilsynsmyndighed [U38].\",\"udvikling\":\"I 2010 henviste nævnet til Statsforvaltningen [U39][U42], fra 2017 til Ankestyrelsen [U61][U70]. Ændringen afspejler alene, at tilsynet med kommunerne er flyttet til en anden myndighed. Der er ikke tale om en ændring af nævnets praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U70\",\"U61\",\"U42\"],\"stoettende\":[\"U39\",\"U69\",\"U38\"],\"afvigende\":[]},{\"titel\":\"Genoptagelse af afsluttede klagesager\",\"gaeldende_praksis\":\"Nævnet skal vurdere en partsanmodning om genoptagelse. Der er pligt til at genoptage, når der foreligger nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet resultat. Pligt til genoptagelse kan også foreligge ved væsentlige sagsbehandlingsfejl eller væsentlige nye retlige forhold [U62][U45]. Følgende er ikke anset for tilstrækkeligt: generelle påstande om forkert grundlag og om overskridelse af grænseværdier for lugt og H2S [U45]; synspunkter, der allerede fremgik af klagen og var indgået i behandlingen [U63]; en anmodning, der alene angår, at nævnet ikke tog stilling til et klagepunkt, når der ikke er nye oplysninger [U25]; en korrektion af en OML-beregning, der er uden betydning for resultatet [U64]. Nævnet har også konstateret, at der ikke var begået sagsbehandlingsfejl [U65]. Oplysninger om senere ændrede forhold på virksomheden, fx et nyt luftrenseanlæg, er ikke nye oplysninger om de oprindelige forhold. Sådanne ændringer skal vurderes af godkendelsesmyndigheden [U71]. Nævnet har derimod genoptaget en sag, da nye oplysninger om afstanden mellem virksomhed og anlæg havde betydning for, hvem der er kompetent myndighed [U60].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U71\",\"U62\",\"U45\"],\"stoettende\":[\"U25\",\"U63\",\"U64\",\"U65\",\"U60\"],\"afvigende\":[]},{\"titel\":\"Afgrænsning af klagesagens genstand – kun den påklagede afgørelse\",\"gaeldende_praksis\":\"Nævnets prøvelse er begrænset til den påklagede afgørelse. Følgende behandles derfor ikke: tidligere stillingtagen til godkendelsespligt [U8]; forhold vedrørende den oprindelige godkendelse i en revurderingssag [U67]; nye temaer, fx fluer og sundhedsrisici, som rejses under nævnsbehandlingen i en sag om lugtpåbud. Det tilkommer tilsynsmyndigheden som første instans at tage stilling til disse og om nødvendigt tilvejebringe oplysninger [U31]. Fastsætter afgørelsen ikke støjgrænser, behandles støjklagepunkter ikke [U69]. Har kommunen endnu ikke truffet afgørelse om lugt- og støjgener, foreligger der intet, der kan påklages [U16]. Et notat, der alene præciserer kommunens opfattelse, er ikke en afgørelse [U52]. Angiver en klage ikke, hvilken afgørelse der klages over, foretager nævnet sig ikke yderligere [U66]. En verserende klagesag kan ikke begrunde, at nævnet realitetsbehandler en senere afgørelse uden en klageberettiget klager. Det tilkommer i almindelighed første instans at tage stilling til nye ansøgninger [U5].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U31\",\"U52\",\"U16\",\"U67\"],\"stoettende\":[\"U5\",\"U8\",\"U66\",\"U69\"],\"afvigende\":[]},{\"titel\":\"Bortfald og uaktualitet af klagesager\",\"gaeldende_praksis\":\"Klager over en miljøgodkendelse bortfalder, hvis der meddeles en ny godkendelse til samme ejendom, før nævnet træffer afgørelse [U30]. Nævnet behandler da klagen over den nye godkendelse. De oprindelige klagepunkter behandles kun, i det omfang de fortsat er relevante og aktuelle [U32]. Det er en forudsætning for behandling, at klageberettigelsen til stadighed er aktuel. En klage fra et amt, der siden er nedlagt ved kommunalreformen, færdigbehandles derfor ikke [U29]. En berostillet klage over kommunens afvisning af en lugtklage kan anses for uaktuel, når nævnet har behandlet lugtgenerne i en senere sag om miljøgodkendelse af samme husdyrbrug [U50]. Ophæves en godkendelse som ufornøden, tages der ikke stilling til klagepunkterne om gener [U38].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2010-2011 og er ikke bekræftet siden.\",\"ledende\":[\"U30\",\"U32\",\"U50\"],\"stoettende\":[\"U29\",\"U38\"],\"afvigende\":[]},{\"titel\":\"Sagsbehandlingsfejl uden væsentlig betydning fører ikke til ugyldighed eller hjemvisning\",\"gaeldende_praksis\":\"Fejl i myndighedens sagsbehandling fører ikke til hjemvisning eller ugyldighed, når de ikke har haft væsentlig betydning for afgørelsens tilblivelse. Det gælder bl.a.:\\n- en annonceringsmangel, når det klart fremgik af sagens akter, at anlægget ville blive vurderet, og klagerne havde haft lejlighed til at udtale sig [U14][U17];\\n- manglende direkte kontakt til en nabo, der faktisk har gjort indsigelse [U6];\\n- manglende høring over uvæsentlige oplysninger [U7];\\n- en forkert stedsbetegnelse, når der ikke var tvivl om området [U33];\\n- en manglende VVM-screening, når omlægningen ikke øgede miljøgenerne [U35].\\nFornyet partshøring er ikke nødvendig, når en allerede fremsat indsigelse dækker det rettede forhold [U24]. Forvaltningslovens krav er opfyldt, når klager har fået alt relevant materiale og er partshørt [U49]. Loven kræver ikke, at ansøger orienterer naboer forud for ansøgningen [U27]. Myndighedsinhabilitet, hvor kommunen ikke kunne lade en anden myndighed træffe afgørelsen, fører ikke til ugyldighed, men til en intensiveret prøvelse [U19]. Afgørende er, om fejlen konkret kan have påvirket afgørelsens indhold eller klagernes mulighed for at udtale sig.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse i linjen er fra 2011.\",\"ledende\":[\"U14\",\"U35\",\"U33\"],\"stoettende\":[\"U17\",\"U6\",\"U7\",\"U24\",\"U27\",\"U49\",\"U19\"],\"afvigende\":[]},{\"titel\":\"Nævnets berigtigelse og tilpasning af vilkår\",\"gaeldende_praksis\":\"Nævnet retter selv åbenbare skrivefejl i vilkår, så de svarer til ansøgningen og det vurderingsgrundlag, afgørelsen bygger på. Det gælder fx et dyreholdsvilkår, der afveg fra ansøgningen [U12], og en udledningsgrænse, der afveg fra VVM-redegørelsen [U34]. Nævnet sletter eller ophæver vilkår om udbringning på egne arealer, når bedriften ikke har eller ikke længere bruger sådanne arealer [U20][U36]. Genoptagelse af udspredning på egne arealer anses for en godkendelsespligtig ændring [U20]. Nævnet tilpasser vilkår om gyllelevering til ændrede faktiske forhold [U41]. Har en klage haft opsættende virkning, forlænges fristerne for at overholde vilkårene med den tid, klagesagen har varet [U47]. Praksis er knyttet til konkrete forhold og spredt over forskellige vilkårstyper.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2009-2011 og ikke bekræftet senere.\",\"ledende\":[\"U12\",\"U34\",\"U20\",\"U47\"],\"stoettende\":[\"U36\",\"U41\"],\"afvigende\":[]},{\"titel\":\"Ophævelse med udskudt virkning og nævnets egen oplysning af sagen frem for hjemvisning\",\"gaeldende_praksis\":\"Ved ophævelse af en mangelfuld miljøgodkendelse til et anlæg i drift har nævnet ladet ophævelsen få udskudt virkning, så godkendelsen gælder i en overgangsperiode. Det er sket, så et eksisterende husdyrbrug kan vurderes efter husdyrbrugloven [U23], og med et års udskydelse uden nærmere begrundelse [U51]. Nævnet kan efter omstændighederne også selv indhente de nødvendige oplysninger og realitetsbehandle sagen i stedet for at hjemvise. Det er sket, hvor ansøgers tilskud var betinget af igangsætning inden en frist [U56]. Praksis er sparsom og afhænger af konkrete hensyn.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2015.\",\"ledende\":[\"U23\",\"U56\"],\"stoettende\":[\"U51\"],\"afvigende\":[]},{\"titel\":\"Oplysninger og egenkontrol tilvejebragt af virksomheden selv\",\"gaeldende_praksis\":\"Det påhviler virksomheden at fremskaffe de fornødne oplysninger og afholde udgifterne hertil. Oplysninger, fx lugtmålinger og spredningsberegninger, er ikke mangelfulde, blot fordi virksomheden har tilvejebragt dem. Nævnet har lagt vægt på, at de var udført af en akkrediteret og dermed uafhængig virksomhed [U46]. Om egenkontrol skal udføres af uvildige, afhænger som udgangspunkt af, om virksomheden har tilstrækkelige kvalifikationer. Tilsynsmyndigheden vurderer efterfølgende, om kontrollen er udført betryggende [U1]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 1998 og 2011.\",\"ledende\":[\"U46\",\"U1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Manglende klageadgang for gener fra restauranter m.v. og tilknyttet aktindsigt\",\"gaeldende_praksis\":\"Nævnet anser sig ikke for kompetent til at behandle klager over afgørelser om aktindsigt i sager, hvor hovedafgørelsen ikke kan påklages til nævnet [U11]. I samme sag afviste nævnet klagen over kommunens behandling af lugtgener fra en pub. Begrundelsen var, at kommunale afgørelser om gener fra restauranter, diskoteker, grillbarer og lignende ikke kan påklages efter bekendtgørelsen om miljøregulering af visse aktiviteter [U10]. Det udsagn bygger dog på et citat, der ikke kunne verificeres. Linjen hviler på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger alene på en afgørelse fra 2007 efter bekendtgørelse nr. 1517 af 2006.\",\"ledende\":[\"U11\"],\"stoettende\":[\"U10\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:32",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Genoptagelse af afsluttede klagesager\",\"gaeldende_praksis\":\"Nævnet genoptager kun en afsluttet klagesag, hvis afgørelsen har retlige mangler, eller hvis der er kommet relevante nye faktiske oplysninger, som ikke forelå ved afgørelsen og må antages at ville have haft væsentlig betydning for udfaldet [U45][U25]. Nævnet skal vurdere en partsanmodning om genoptagelse. Der er pligt til at genoptage ved nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet resultat, og der kan være pligt ved væsentlige sagsbehandlingsfejl eller væsentlige nye retlige forhold [U62]. Følgende begrunder ikke genoptagelse: synspunkter, der i det væsentlige allerede fremgik af klagen og indgik i behandlingen [U63], generelle påstande om forkert grundlag eller om overskridelse af grænseværdier for lugt og H2S [U45], en anmodning, der alene angår et klagepunkt om lugt, som nævnet ikke tog stilling til, når der ikke kommer nye oplysninger [U25], og en korrektion af en OML-beregning uden betydning for resultatet [U64]. Nævnet har også konstateret, at der ikke var begået sagsbehandlingsfejl, uden at begrunde det nærmere [U65]. Oplysninger om senere ændrede forhold på virksomheden, fx et efterfølgende etableret luftrenseanlæg, er ikke nye oplysninger om de oprindelige forhold. Sådanne ændringer skal vurderes af godkendelsesmyndigheden [U73]. Nye faktiske oplysninger af betydning for, hvem der er kompetent myndighed (afstand mellem listevirksomhed og tilknyttet anlæg), har derimod ført til genoptagelse [U60]. Afgørende er altså, om oplysningerne er nye, vedrører de oprindelige forhold og kan påvirke resultatet.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U45\",\"U62\",\"U73\",\"U63\"],\"stoettende\":[\"U25\",\"U64\",\"U65\",\"U60\"],\"afvigende\":[]},{\"titel\":\"Værdiforringelse af naboejendomme og erstatning falder uden for nævnets prøvelse\",\"gaeldende_praksis\":\"Nævnet tager ikke stilling til erstatning for gener fra forurenende virksomhed [U2]. Det tager heller ikke stilling til værdiforringelse af naboejendomme, da dette ikke er et kriterium ved godkendelsen og ikke er omfattet af miljøbeskyttelsesloven [U28][U57][U74]. Sådanne spørgsmål henvises til domstolene efter almindelige erstatningsretlige regler, herunder naboretten [U55][U74]. Praksis er ensartet og uafhængig af de konkrete fakta.\",\"udvikling\":\"Linjen er fastholdt uændret fra 1998 [U2] over Miljøklagenævnets afgørelser i 2010 og 2015 [U28][U55][U57] til Miljø- og Fødevareklagenævnet i 2025 [U74]. Skiftet af klagenævn har ikke ændret praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U74\",\"U55\",\"U28\"],\"stoettende\":[\"U2\",\"U57\"],\"afvigende\":[]},{\"titel\":\"Forhold uden for det anvendte lovgrundlag (trafik på offentlig vej, smittefare, visuelle gener m.v.)\",\"gaeldende_praksis\":\"Ved afgørelser efter miljøbeskyttelsesloven eller husdyrbrugloven kan nævnet kun inddrage forhold, der er omfattet af den pågældende lov [U68][U67]. Nævnet har derfor afvist at tage stilling til følgende: trafikstøj fra transporter på offentlig vej, som alene reguleres af politiet efter færdselsloven [U18], en verserende sag ved Jordbrugskommissionen [U22], smittefare efter husdyrbrugloven [U67] og generelle gener fra overnattende chaufførers adfærd [U68]. Der er heller ikke hjemmel til at tage hensyn til visuelle gener eller til at pålægge relokalisering ved revision af en godkendelse [U48]. Afgørende er, om den påberåbte gene er reguleret af den lov, afgørelsen er truffet efter.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U68\",\"U67\",\"U18\"],\"stoettende\":[\"U22\",\"U48\"],\"afvigende\":[]},{\"titel\":\"Klager over kommunens sagsbehandling og tilsyn\",\"gaeldende_praksis\":\"Nævnet tager ikke stilling til klager over kommunens generelle sagsbehandling, herunder sagsbehandlingstid. Sådanne klager hører under det kommunale tilsyn [U39][U42][U72]. Spørgsmål om kommunens tilsyn med, om virksomheden overholder vilkår, fx vilkår om lugt og støj eller beplantningsvilkår i en dispensation, falder ligeledes uden for nævnets kompetence. Det er en tilsynsopgave for kommunen [U42][U61][U69]. Er godkendelsen ophævet som ufornøden, overlades spørgsmål om fortsatte lugtgener m.v. til kommunen som tilsynsmyndighed [U38].\",\"udvikling\":\"I 2010 henviste nævnet til Statsforvaltningen [U39][U42], og fra 2017 til Ankestyrelsen [U61][U72]. Det afspejler en ændring i, hvem der fører tilsyn med kommunerne, og er ikke en ændring i nævnets praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U72\",\"U61\",\"U42\"],\"stoettende\":[\"U39\",\"U69\",\"U38\"],\"afvigende\":[]},{\"titel\":\"Krav om en påklagelig afgørelse og afgrænsning af prøvelsen til den påklagede afgørelse\",\"gaeldende_praksis\":\"Nævnet foretager sig ikke yderligere, når kommunen endnu ikke har truffet afgørelse om fx lugt- og støjgener [U16], og heller ikke, når det ikke fremgår af klagen, hvilken afgørelse der klages over [U66]. Et notat, hvori kommunen præciserer sin opfattelse af gældende krav, er ikke en påklagelig afgørelse [U52]. Prøvelsen er begrænset til den påklagede afgørelse. Nævnet behandler ikke tidligere afgørelser eller godkendelser [U8][U67], forhold som underinstansen ikke har behandlet, eller nye klagetemaer som fluegener og sundhedsrisici, der først rejses under klagesagen. Disse skal behandles af førsteinstansen [U31]. Fastsætter den påklagede afgørelse ikke støjgrænser, behandles klagepunkter om støj ikke [U69]. Nævnet kan heller ikke tage stilling til et samlet planlægningsgrundlag eller til vilkår, der er fastlagt i slambekendtgørelsen [U4]. En verserende klagesag kan ikke begrunde realitetsbehandling af en senere førsteinstansafgørelse uden en klageberettiget klager [U5]. Inden for den påklagede afgørelse kan nævnet dog tage hensyn til gener for andre end klageren [U3].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U16\",\"U31\",\"U52\",\"U67\"],\"stoettende\":[\"U66\",\"U8\",\"U69\",\"U4\",\"U5\",\"U3\"],\"afvigende\":[]},{\"titel\":\"Afskåret klageadgang for gener fra restauranter m.v. og dertil knyttet aktindsigt\",\"gaeldende_praksis\":\"Nævnet har afvist klager over kommunale afgørelser om lugtgener fra en pub, da sådanne afgørelser efter bekendtgørelsen om miljøregulering af visse aktiviteter ikke kan påklages [U10]. Nævnet anser sig heller ikke for kompetent til at behandle klager over aktindsigt i sager, hvor hovedafgørelsen ikke kan påklages til nævnet [U11]. Praksis bygger på én afgørelse, og udsagnet om klageadgangen [U10] bygger på et citat, der ikke kunne genfindes i afgørelsen.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på en afgørelse fra 2007 efter bekendtgørelse nr. 1517 af 2006.\",\"ledende\":[\"U11\"],\"stoettende\":[\"U10\"],\"afvigende\":[]},{\"titel\":\"Klagesagers bortfald og uaktualitet\",\"gaeldende_praksis\":\"En klage over en miljøgodkendelse bortfalder, hvis der meddeles en ny godkendelse til samme ejendom, før nævnet træffer afgørelse [U30]. Nævnet behandler da klagen over den nye godkendelse og de oprindelige klagepunkter, i det omfang de fortsat er aktuelle [U32]. En berostillet klage over kommunens afvisning af en lugtklage kan anses for uaktuel, når nævnet har behandlet lugtgenerne i en senere klagesag om godkendelse af samme husdyrbrug [U50]. Det er desuden en forudsætning, at klageberettigelsen til stadighed er aktuel. En klage fra et amt, der er nedlagt ved kommunalreformen, færdigbehandles derfor ikke [U29].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse i linjen er fra 2011.\",\"ledende\":[\"U30\",\"U50\",\"U29\"],\"stoettende\":[\"U32\"],\"afvigende\":[]},{\"titel\":\"Sagsbehandlingsfejl uden væsentlig betydning medfører ikke ugyldighed eller hjemvisning\",\"gaeldende_praksis\":\"Nævnet ophæver eller hjemviser ikke, når en sagsbehandlingsfejl ikke har haft væsentlig betydning for afgørelsens tilblivelse. En mangelfuld annoncering af en revurdering, hvor en samtidig ansøgning om et halmfyr ikke blev nævnt, førte ikke til hjemvisning. Det fremgik klart af akterne, at anlægget ville blive vurderet, og klagerne havde haft lejlighed til at udtale sig [U14][U17]. Manglende direkte kontakt til en nabo var uden betydning, da naboen havde gjort indsigelse i offentlighedsfasen [U6]. Manglende høring over uvæsentlige oplysninger var heller uden betydning [U7]. En forkert stedsbetegnelse var konkret uvæsentlig [U33]. En manglende VVM-screening hos den kompetente myndighed førte ikke til hjemvisning, når omlægningen ikke gav øgede miljøgener [U35]. Fornyet partshøring efter en skrivefejl i nævnets udkast var unødvendig, når den allerede fremsatte indsigelse dækkede forholdet [U24]. Udfaldet afhænger af en konkret vurdering af, om fejlen kan have påvirket afgørelsens indhold eller partens mulighed for at varetage sine interesser.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse i linjen er fra 2010.\",\"ledende\":[\"U17\",\"U35\",\"U6\"],\"stoettende\":[\"U14\",\"U7\",\"U33\",\"U24\"],\"afvigende\":[]},{\"titel\":\"Rettelse af skrivefejl og tilpasning af vilkår til det ansøgte og de faktiske forhold\",\"gaeldende_praksis\":\"Nævnet berigtiger åbenbare skrivefejl i vilkår, så de svarer til ansøgningen og de underliggende vurderinger. Det gælder fx dyreholdets sammensætning [U12] og en udledningsgrænse i forhold til VVM-redegørelsen [U34]. Vilkår, der regulerer aktiviteter, som ikke er ansøgt eller godkendt, ophæves, herunder standardvilkår [U71]. Vilkår om udbringningsarealer slettes, når bedriften ikke har sådanne arealer [U36][U20]. Aftalearealer er som hovedregel ikke omfattet af godkendelsen [U20]. Vilkår tilpasses ændrede faktiske forhold, fx levering af gylle til et andet separationsanlæg [U41].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U71\",\"U20\",\"U12\"],\"stoettende\":[\"U34\",\"U36\",\"U41\"],\"afvigende\":[]},{\"titel\":\"Udskudt virkning af ophævelse, fristforlængelse og nævnets egen oplysning af sagen\",\"gaeldende_praksis\":\"Ved ophævelse af en mangelfuld godkendelse kan nævnet udskyde virkningen, så godkendelsen gælder i en overgangsperiode. Det er sket med henblik på en ny vurdering efter husdyrbrugloven [U23] og med 1 års virkning uden nærmere begrundelse [U51]. Har en klage haft opsættende virkning, forlænges fristerne for overholdelse af vilkår med klagesagens varighed [U47]. I stedet for at ophæve og hjemvise kan nævnet efter omstændighederne selv indhente oplysninger og realitetsbehandle sagen. Det skete under hensyn til ansøgers tidsfrist for et tilskud [U56]. Praksis er sparsom og konkret begrundet.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse i linjen er fra 2015.\",\"ledende\":[\"U23\",\"U47\",\"U56\"],\"stoettende\":[\"U51\"],\"afvigende\":[]},{\"titel\":\"Regelgrundlag for verserende klagesager ved regelændringer\",\"gaeldende_praksis\":\"Verserende klagesager behandles efter de hidtil gældende regler i henhold til overgangsbestemmelserne. Det gælder en klage over et påbud efter ændringen af godkendelsesbekendtgørelsen i 2012 [U53][U54]. Det gælder også klagesager om standardvilkår indbragt før 1. januar 2016, som færdigbehandles efter de dagældende standardvilkår i bekendtgørelse nr. 682/2014 [U70].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U70\",\"U53\"],\"stoettende\":[\"U54\"],\"afvigende\":[]},{\"titel\":\"Virksomhedens egne oplysninger og egenkontrol\",\"gaeldende_praksis\":\"Om egenkontrol skal udføres af uvildige laboratorier, afgøres som udgangspunkt af, om virksomheden har tilstrækkelige kvalifikationer. Tilsynsmyndigheden vurderer efterfølgende, om kontrollen er betryggende [U1]. Det påhviler virksomheden at fremskaffe og betale de fornødne oplysninger. At oplysningerne er tilvejebragt af virksomheden, er ikke en mangel, særligt når målinger og beregninger er udført af en akkrediteret virksomhed [U46].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse i linjen er fra 2011.\",\"ledende\":[\"U1\",\"U46\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Værdiforringelse af naboejendomme og erstatning falder uden for nævnets prøvelse",
-   "gaeldende_praksis": "Nævnet tager ikke stilling til krav om erstatning for gener fra forurenende virksomheder; sådanne spørgsmål henvises til de almindelige domstole [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs8]. Ejendomsværdiforringelse hos omboende er ikke et kriterium ved vurderingen af, om der kan meddeles godkendelse, og et klagepunkt herom falder uden for nævnets kompetence [cc78db63-bfb0-4aca-b1ff-3c77a8776c22#rs4]. Begrundelsen er, at der ved afgørelser efter miljøbeskyttelsesloven kun kan inddrages forhold, der er omfattet af loven [0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs7][c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs1]. Spørgsmålet må afgøres af domstolene efter almindelige erstatningsretlige regler, herunder naboretten [e6e0264b-23f6-4294-8f7a-0509c5300434#rs4][c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs1]. Linjen gælder både for husdyrbrug og for listevirksomheder. Udfaldet afhænger ikke af konkrete faktiske forhold.",
+   "titel": "Genoptagelse af afsluttede klagesager",
+   "gaeldende_praksis": "Nævnet genoptager kun en afsluttet klagesag, hvis afgørelsen har retlige mangler, eller hvis der er kommet relevante nye faktiske oplysninger, som ikke forelå ved afgørelsen og må antages at ville have haft væsentlig betydning for udfaldet [e5fe356f-8486-41fb-a2fa-0c9356bf8f26#rs1][5d3f01da-0e54-499c-a5f9-0dd7ea7e03ea#rs1]. Nævnet skal vurdere en partsanmodning om genoptagelse. Der er pligt til at genoptage ved nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet resultat, og der kan være pligt ved væsentlige sagsbehandlingsfejl eller væsentlige nye retlige forhold [b0185164-3208-40c3-b9be-cbf9426f4a28#rs1]. Følgende begrunder ikke genoptagelse: synspunkter, der i det væsentlige allerede fremgik af klagen og indgik i behandlingen [b0185164-3208-40c3-b9be-cbf9426f4a28#rs2], generelle påstande om forkert grundlag eller om overskridelse af grænseværdier for lugt og H2S [e5fe356f-8486-41fb-a2fa-0c9356bf8f26#rs1], en anmodning, der alene angår et klagepunkt om lugt, som nævnet ikke tog stilling til, når der ikke kommer nye oplysninger [5d3f01da-0e54-499c-a5f9-0dd7ea7e03ea#rs1], og en korrektion af en OML-beregning uden betydning for resultatet [b0185164-3208-40c3-b9be-cbf9426f4a28#rs4]. Nævnet har også konstateret, at der ikke var begået sagsbehandlingsfejl, uden at begrunde det nærmere [b0185164-3208-40c3-b9be-cbf9426f4a28#rs5]. Oplysninger om senere ændrede forhold på virksomheden, fx et efterfølgende etableret luftrenseanlæg, er ikke nye oplysninger om de oprindelige forhold. Sådanne ændringer skal vurderes af godkendelsesmyndigheden [039d9d53-baa8-4925-944c-60c4c4e36762#rs1]. Nye faktiske oplysninger af betydning for, hvem der er kompetent myndighed (afstand mellem listevirksomhed og tilknyttet anlæg), har derimod ført til genoptagelse [a186f980-7ecd-4c4e-b02e-5fdb1480cf32#rs1]. Afgørende er altså, om oplysningerne er nye, vedrører de oprindelige forhold og kan påvirke resultatet.",
    "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "e5fe356f-8486-41fb-a2fa-0c9356bf8f26#rs1",
+    "b0185164-3208-40c3-b9be-cbf9426f4a28#rs1",
+    "039d9d53-baa8-4925-944c-60c4c4e36762#rs1",
+    "b0185164-3208-40c3-b9be-cbf9426f4a28#rs2"
+   ],
+   "stoettende": [
+    "5d3f01da-0e54-499c-a5f9-0dd7ea7e03ea#rs1",
+    "b0185164-3208-40c3-b9be-cbf9426f4a28#rs4",
+    "b0185164-3208-40c3-b9be-cbf9426f4a28#rs5",
+    "a186f980-7ecd-4c4e-b02e-5fdb1480cf32#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-4c8345f3853b24025da7-1",
+   "periode_fra": "2010-02-17",
+   "periode_til": "2023-12-11",
+   "senest_bekraeftet": "2023-12-11",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Værdiforringelse af naboejendomme og erstatning falder uden for nævnets prøvelse",
+   "gaeldende_praksis": "Nævnet tager ikke stilling til erstatning for gener fra forurenende virksomhed [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs8]. Det tager heller ikke stilling til værdiforringelse af naboejendomme, da dette ikke er et kriterium ved godkendelsen og ikke er omfattet af miljøbeskyttelsesloven [cc78db63-bfb0-4aca-b1ff-3c77a8776c22#rs4][0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs7][c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs1]. Sådanne spørgsmål henvises til domstolene efter almindelige erstatningsretlige regler, herunder naboretten [e6e0264b-23f6-4294-8f7a-0509c5300434#rs4][c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs1]. Praksis er ensartet og uafhængig af de konkrete fakta.",
+   "udvikling": "Linjen er fastholdt uændret fra 1998 [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs8] over Miljøklagenævnets afgørelser i 2010 og 2015 [cc78db63-bfb0-4aca-b1ff-3c77a8776c22#rs4][e6e0264b-23f6-4294-8f7a-0509c5300434#rs4][0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs7] til Miljø- og Fødevareklagenævnet i 2025 [c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs1]. Skiftet af klagenævn har ikke ændret praksis.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
@@ -116,15 +144,15 @@
     "0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs7"
    ],
    "afvigende": [],
-   "id": "pl-4c8345f3853b24025da7-1",
+   "id": "pl-4c8345f3853b24025da7-2",
    "periode_fra": "1998-01-08",
    "periode_til": "2025-12-08",
    "senest_bekraeftet": "2025-12-08",
    "lovskift_efter": []
   },
   {
-   "titel": "Klagepunkter om forhold, der ikke er reguleret af den lov, afgørelsen er truffet efter",
-   "gaeldende_praksis": "Nævnet kan kun inddrage forhold, der er omfattet af den lov, som afgørelsen er truffet efter [1df561fb-23d1-4cde-a57e-c1f132431abe#rs1][21357c43-0b8a-465b-a2c2-0dc8817e47dc#rs8]. Følgende forhold er derfor afvist som uden for nævnets kompetence: trafik på offentlig vej, som politiet regulerer efter færdselsloven [add053ef-ad42-4bc2-b30c-08e4ae111dad#rs6]; en verserende sag ved Jordbrugskommissionen [d48d29d8-2f55-4557-8e00-eaaa0767d01d#rs9]; generelle gener fra overnattende chaufførers adfærd [1df561fb-23d1-4cde-a57e-c1f132431abe#rs1]; smittefare i en sag efter husdyrbrugloven [21357c43-0b8a-465b-a2c2-0dc8817e47dc#rs8]. Der er heller ikke hjemmel til at tage hensyn til visuelle gener i en miljøgodkendelse eller til at pålægge en virksomhed at flytte i forbindelse med en revision [09d73878-695b-4018-af51-bab774c7aa21#rs6]. Endelig kan nævnet i en godkendelsessag ikke tage stilling til et samlet planlægningsmæssigt grundlag for placering af anlæg eller til vilkår for slamudbringning, som er fastlagt i slambekendtgørelsen [be1d0478-0b09-4e4d-8905-8df0e60e165a#rs2]. Afgørende er, om genen eller forholdet hører under en anden lovgivning eller en anden myndighed.",
+   "titel": "Forhold uden for det anvendte lovgrundlag (trafik på offentlig vej, smittefare, visuelle gener m.v.)",
+   "gaeldende_praksis": "Ved afgørelser efter miljøbeskyttelsesloven eller husdyrbrugloven kan nævnet kun inddrage forhold, der er omfattet af den pågældende lov [1df561fb-23d1-4cde-a57e-c1f132431abe#rs1][21357c43-0b8a-465b-a2c2-0dc8817e47dc#rs8]. Nævnet har derfor afvist at tage stilling til følgende: trafikstøj fra transporter på offentlig vej, som alene reguleres af politiet efter færdselsloven [add053ef-ad42-4bc2-b30c-08e4ae111dad#rs6], en verserende sag ved Jordbrugskommissionen [d48d29d8-2f55-4557-8e00-eaaa0767d01d#rs9], smittefare efter husdyrbrugloven [21357c43-0b8a-465b-a2c2-0dc8817e47dc#rs8] og generelle gener fra overnattende chaufførers adfærd [1df561fb-23d1-4cde-a57e-c1f132431abe#rs1]. Der er heller ikke hjemmel til at tage hensyn til visuelle gener eller til at pålægge relokalisering ved revision af en godkendelse [09d73878-695b-4018-af51-bab774c7aa21#rs6]. Afgørende er, om den påberåbte gene er reguleret af den lov, afgørelsen er truffet efter.",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
@@ -132,24 +160,23 @@
    "ledende": [
     "1df561fb-23d1-4cde-a57e-c1f132431abe#rs1",
     "21357c43-0b8a-465b-a2c2-0dc8817e47dc#rs8",
-    "09d73878-695b-4018-af51-bab774c7aa21#rs6",
     "add053ef-ad42-4bc2-b30c-08e4ae111dad#rs6"
    ],
    "stoettende": [
-    "be1d0478-0b09-4e4d-8905-8df0e60e165a#rs2",
-    "d48d29d8-2f55-4557-8e00-eaaa0767d01d#rs9"
+    "d48d29d8-2f55-4557-8e00-eaaa0767d01d#rs9",
+    "09d73878-695b-4018-af51-bab774c7aa21#rs6"
    ],
    "afvigende": [],
-   "id": "pl-4c8345f3853b24025da7-2",
-   "periode_fra": "1999-10-20",
+   "id": "pl-4c8345f3853b24025da7-3",
+   "periode_fra": "2009-09-24",
    "periode_til": "2020-08-19",
    "senest_bekraeftet": "2020-08-19",
    "lovskift_efter": []
   },
   {
    "titel": "Klager over kommunens sagsbehandling og tilsyn",
-   "gaeldende_praksis": "Nævnet tager ikke stilling til klager over kommunens generelle sagsbehandling, herunder sagsbehandlingstiden. Disse hører under den statslige tilsynsmyndighed med kommunerne, som selv beslutter, om der skal rejses en tilsynssag [e89aad8b-3c5b-4727-8d06-bbcd61039e55#rs3][c7592f83-0998-42ef-bcf2-e14911bdb932#rs3][08631307-3eac-4547-bc52-fa0fca079126#rs3]. Spørgsmål om, hvorvidt virksomheden overholder vilkår i en godkendelse eller dispensation, er et tilsynsspørgsmål for kommunen og ligger uden for nævnets kompetence [c7592f83-0998-42ef-bcf2-e14911bdb932#rs3][b3237df2-09c4-4bfb-8111-a90006a03e33#rs3]. Fastsætter den påklagede afgørelse ikke støjgrænser eller driftstider, hører overholdelsen af sådanne vilkår i en anden godkendelse under kommunens tilsyn [d591a2d5-16cb-45df-be10-4fe782f8aa46#rs2]. Ophæves en godkendelse som ufornøden, overlades spørgsmål om fortsatte lugt-, støj- og trafikgener til kommunen som tilsynsmyndighed [b6fd28bd-67db-4db4-8eb6-0f16ffc05f78#rs2].",
-   "udvikling": "I 2010 henviste nævnet til Statsforvaltningen [e89aad8b-3c5b-4727-8d06-bbcd61039e55#rs3][c7592f83-0998-42ef-bcf2-e14911bdb932#rs3], fra 2017 til Ankestyrelsen [b3237df2-09c4-4bfb-8111-a90006a03e33#rs3][08631307-3eac-4547-bc52-fa0fca079126#rs3]. Ændringen afspejler alene, at tilsynet med kommunerne er flyttet til en anden myndighed. Der er ikke tale om en ændring af nævnets praksis.",
+   "gaeldende_praksis": "Nævnet tager ikke stilling til klager over kommunens generelle sagsbehandling, herunder sagsbehandlingstid. Sådanne klager hører under det kommunale tilsyn [e89aad8b-3c5b-4727-8d06-bbcd61039e55#rs3][c7592f83-0998-42ef-bcf2-e14911bdb932#rs3][08631307-3eac-4547-bc52-fa0fca079126#rs3]. Spørgsmål om kommunens tilsyn med, om virksomheden overholder vilkår, fx vilkår om lugt og støj eller beplantningsvilkår i en dispensation, falder ligeledes uden for nævnets kompetence. Det er en tilsynsopgave for kommunen [c7592f83-0998-42ef-bcf2-e14911bdb932#rs3][b3237df2-09c4-4bfb-8111-a90006a03e33#rs3][d591a2d5-16cb-45df-be10-4fe782f8aa46#rs2]. Er godkendelsen ophævet som ufornøden, overlades spørgsmål om fortsatte lugtgener m.v. til kommunen som tilsynsmyndighed [b6fd28bd-67db-4db4-8eb6-0f16ffc05f78#rs2].",
+   "udvikling": "I 2010 henviste nævnet til Statsforvaltningen [e89aad8b-3c5b-4727-8d06-bbcd61039e55#rs3][c7592f83-0998-42ef-bcf2-e14911bdb932#rs3], og fra 2017 til Ankestyrelsen [b3237df2-09c4-4bfb-8111-a90006a03e33#rs3][08631307-3eac-4547-bc52-fa0fca079126#rs3]. Det afspejler en ændring i, hvem der fører tilsyn med kommunerne, og er ikke en ændring i nævnets praksis.",
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
@@ -164,186 +191,47 @@
     "b6fd28bd-67db-4db4-8eb6-0f16ffc05f78#rs2"
    ],
    "afvigende": [],
-   "id": "pl-4c8345f3853b24025da7-3",
+   "id": "pl-4c8345f3853b24025da7-4",
    "periode_fra": "2010-04-23",
    "periode_til": "2022-03-14",
    "senest_bekraeftet": "2022-03-14",
    "lovskift_efter": []
   },
   {
-   "titel": "Genoptagelse af afsluttede klagesager",
-   "gaeldende_praksis": "Nævnet skal vurdere en partsanmodning om genoptagelse. Der er pligt til at genoptage, når der foreligger nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet resultat. Pligt til genoptagelse kan også foreligge ved væsentlige sagsbehandlingsfejl eller væsentlige nye retlige forhold [b0185164-3208-40c3-b9be-cbf9426f4a28#rs1][e5fe356f-8486-41fb-a2fa-0c9356bf8f26#rs1]. Følgende er ikke anset for tilstrækkeligt: generelle påstande om forkert grundlag og om overskridelse af grænseværdier for lugt og H2S [e5fe356f-8486-41fb-a2fa-0c9356bf8f26#rs1]; synspunkter, der allerede fremgik af klagen og var indgået i behandlingen [b0185164-3208-40c3-b9be-cbf9426f4a28#rs2]; en anmodning, der alene angår, at nævnet ikke tog stilling til et klagepunkt, når der ikke er nye oplysninger [5d3f01da-0e54-499c-a5f9-0dd7ea7e03ea#rs1]; en korrektion af en OML-beregning, der er uden betydning for resultatet [b0185164-3208-40c3-b9be-cbf9426f4a28#rs4]. Nævnet har også konstateret, at der ikke var begået sagsbehandlingsfejl [b0185164-3208-40c3-b9be-cbf9426f4a28#rs5]. Oplysninger om senere ændrede forhold på virksomheden, fx et nyt luftrenseanlæg, er ikke nye oplysninger om de oprindelige forhold. Sådanne ændringer skal vurderes af godkendelsesmyndigheden [039d9d53-baa8-4925-944c-60c4c4e36762#rs1]. Nævnet har derimod genoptaget en sag, da nye oplysninger om afstanden mellem virksomhed og anlæg havde betydning for, hvem der er kompetent myndighed [a186f980-7ecd-4c4e-b02e-5fdb1480cf32#rs1].",
+   "titel": "Krav om en påklagelig afgørelse og afgrænsning af prøvelsen til den påklagede afgørelse",
+   "gaeldende_praksis": "Nævnet foretager sig ikke yderligere, når kommunen endnu ikke har truffet afgørelse om fx lugt- og støjgener [a525e433-9a21-40e8-95f3-4be3e9e6cc52#rs2], og heller ikke, når det ikke fremgår af klagen, hvilken afgørelse der klages over [04048a06-d1f7-4ab6-be67-c125875ed29d#rs2]. Et notat, hvori kommunen præciserer sin opfattelse af gældende krav, er ikke en påklagelig afgørelse [35cd41ed-19d4-43c5-9477-680e6ec57d39#rs1]. Prøvelsen er begrænset til den påklagede afgørelse. Nævnet behandler ikke tidligere afgørelser eller godkendelser [7270cba6-4993-412d-ae22-1b9136ac39cb#rs9][21357c43-0b8a-465b-a2c2-0dc8817e47dc#rs8], forhold som underinstansen ikke har behandlet, eller nye klagetemaer som fluegener og sundhedsrisici, der først rejses under klagesagen. Disse skal behandles af førsteinstansen [e75f6050-95f4-4307-996a-ffb21c262f68#rs6]. Fastsætter den påklagede afgørelse ikke støjgrænser, behandles klagepunkter om støj ikke [d591a2d5-16cb-45df-be10-4fe782f8aa46#rs2]. Nævnet kan heller ikke tage stilling til et samlet planlægningsgrundlag eller til vilkår, der er fastlagt i slambekendtgørelsen [be1d0478-0b09-4e4d-8905-8df0e60e165a#rs2]. En verserende klagesag kan ikke begrunde realitetsbehandling af en senere førsteinstansafgørelse uden en klageberettiget klager [700e6b0d-507f-4f40-856a-c92c50f94ddf#rs2]. Inden for den påklagede afgørelse kan nævnet dog tage hensyn til gener for andre end klageren [0b7ef126-2359-456b-a5a9-9b7a360b669a#rs2].",
    "udvikling": null,
    "styrke": "fast_praksis",
    "aktualitet": "gaeldende",
    "aktualitet_begrundelse": null,
    "ledende": [
-    "039d9d53-baa8-4925-944c-60c4c4e36762#rs1",
-    "b0185164-3208-40c3-b9be-cbf9426f4a28#rs1",
-    "e5fe356f-8486-41fb-a2fa-0c9356bf8f26#rs1"
-   ],
-   "stoettende": [
-    "5d3f01da-0e54-499c-a5f9-0dd7ea7e03ea#rs1",
-    "b0185164-3208-40c3-b9be-cbf9426f4a28#rs2",
-    "b0185164-3208-40c3-b9be-cbf9426f4a28#rs4",
-    "b0185164-3208-40c3-b9be-cbf9426f4a28#rs5",
-    "a186f980-7ecd-4c4e-b02e-5fdb1480cf32#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-4c8345f3853b24025da7-4",
-   "periode_fra": "2010-02-17",
-   "periode_til": "2023-12-11",
-   "senest_bekraeftet": "2023-12-11",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Afgrænsning af klagesagens genstand – kun den påklagede afgørelse",
-   "gaeldende_praksis": "Nævnets prøvelse er begrænset til den påklagede afgørelse. Følgende behandles derfor ikke: tidligere stillingtagen til godkendelsespligt [7270cba6-4993-412d-ae22-1b9136ac39cb#rs9]; forhold vedrørende den oprindelige godkendelse i en revurderingssag [21357c43-0b8a-465b-a2c2-0dc8817e47dc#rs8]; nye temaer, fx fluer og sundhedsrisici, som rejses under nævnsbehandlingen i en sag om lugtpåbud. Det tilkommer tilsynsmyndigheden som første instans at tage stilling til disse og om nødvendigt tilvejebringe oplysninger [e75f6050-95f4-4307-996a-ffb21c262f68#rs6]. Fastsætter afgørelsen ikke støjgrænser, behandles støjklagepunkter ikke [d591a2d5-16cb-45df-be10-4fe782f8aa46#rs2]. Har kommunen endnu ikke truffet afgørelse om lugt- og støjgener, foreligger der intet, der kan påklages [a525e433-9a21-40e8-95f3-4be3e9e6cc52#rs2]. Et notat, der alene præciserer kommunens opfattelse, er ikke en afgørelse [35cd41ed-19d4-43c5-9477-680e6ec57d39#rs1]. Angiver en klage ikke, hvilken afgørelse der klages over, foretager nævnet sig ikke yderligere [04048a06-d1f7-4ab6-be67-c125875ed29d#rs2]. En verserende klagesag kan ikke begrunde, at nævnet realitetsbehandler en senere afgørelse uden en klageberettiget klager. Det tilkommer i almindelighed første instans at tage stilling til nye ansøgninger [700e6b0d-507f-4f40-856a-c92c50f94ddf#rs2].",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
+    "a525e433-9a21-40e8-95f3-4be3e9e6cc52#rs2",
     "e75f6050-95f4-4307-996a-ffb21c262f68#rs6",
     "35cd41ed-19d4-43c5-9477-680e6ec57d39#rs1",
-    "a525e433-9a21-40e8-95f3-4be3e9e6cc52#rs2",
     "21357c43-0b8a-465b-a2c2-0dc8817e47dc#rs8"
    ],
    "stoettende": [
-    "700e6b0d-507f-4f40-856a-c92c50f94ddf#rs2",
-    "7270cba6-4993-412d-ae22-1b9136ac39cb#rs9",
     "04048a06-d1f7-4ab6-be67-c125875ed29d#rs2",
-    "d591a2d5-16cb-45df-be10-4fe782f8aa46#rs2"
+    "7270cba6-4993-412d-ae22-1b9136ac39cb#rs9",
+    "d591a2d5-16cb-45df-be10-4fe782f8aa46#rs2",
+    "be1d0478-0b09-4e4d-8905-8df0e60e165a#rs2",
+    "700e6b0d-507f-4f40-856a-c92c50f94ddf#rs2",
+    "0b7ef126-2359-456b-a5a9-9b7a360b669a#rs2"
    ],
    "afvigende": [],
    "id": "pl-4c8345f3853b24025da7-5",
-   "periode_fra": "1999-12-03",
+   "periode_fra": "1998-06-19",
    "periode_til": "2020-08-31",
    "senest_bekraeftet": "2020-08-31",
    "lovskift_efter": []
   },
   {
-   "titel": "Bortfald og uaktualitet af klagesager",
-   "gaeldende_praksis": "Klager over en miljøgodkendelse bortfalder, hvis der meddeles en ny godkendelse til samme ejendom, før nævnet træffer afgørelse [6267fdb2-4bed-4dd7-905e-4453b722ddad#rs2]. Nævnet behandler da klagen over den nye godkendelse. De oprindelige klagepunkter behandles kun, i det omfang de fortsat er relevante og aktuelle [1358ce78-ce3a-4b34-b423-21781a5a5f63#rs1]. Det er en forudsætning for behandling, at klageberettigelsen til stadighed er aktuel. En klage fra et amt, der siden er nedlagt ved kommunalreformen, færdigbehandles derfor ikke [6267fdb2-4bed-4dd7-905e-4453b722ddad#rs1]. En berostillet klage over kommunens afvisning af en lugtklage kan anses for uaktuel, når nævnet har behandlet lugtgenerne i en senere sag om miljøgodkendelse af samme husdyrbrug [d5ad86de-43af-48da-a0ed-dcfdcceb64fa#rs1]. Ophæves en godkendelse som ufornøden, tages der ikke stilling til klagepunkterne om gener [b6fd28bd-67db-4db4-8eb6-0f16ffc05f78#rs2].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2010-2011 og er ikke bekræftet siden.",
-   "ledende": [
-    "6267fdb2-4bed-4dd7-905e-4453b722ddad#rs2",
-    "1358ce78-ce3a-4b34-b423-21781a5a5f63#rs1",
-    "d5ad86de-43af-48da-a0ed-dcfdcceb64fa#rs1"
-   ],
-   "stoettende": [
-    "6267fdb2-4bed-4dd7-905e-4453b722ddad#rs1",
-    "b6fd28bd-67db-4db4-8eb6-0f16ffc05f78#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-4c8345f3853b24025da7-6",
-   "periode_fra": "2010-03-08",
-   "periode_til": "2011-12-09",
-   "senest_bekraeftet": "2011-12-09",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Sagsbehandlingsfejl uden væsentlig betydning fører ikke til ugyldighed eller hjemvisning",
-   "gaeldende_praksis": "Fejl i myndighedens sagsbehandling fører ikke til hjemvisning eller ugyldighed, når de ikke har haft væsentlig betydning for afgørelsens tilblivelse. Det gælder bl.a.:\n- en annonceringsmangel, når det klart fremgik af sagens akter, at anlægget ville blive vurderet, og klagerne havde haft lejlighed til at udtale sig [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs7][e86c6ebb-7fce-4ff9-8e83-671357227e24#rs7];\n- manglende direkte kontakt til en nabo, der faktisk har gjort indsigelse [7270cba6-4993-412d-ae22-1b9136ac39cb#rs7];\n- manglende høring over uvæsentlige oplysninger [7270cba6-4993-412d-ae22-1b9136ac39cb#rs8];\n- en forkert stedsbetegnelse, når der ikke var tvivl om området [1358ce78-ce3a-4b34-b423-21781a5a5f63#rs6];\n- en manglende VVM-screening, når omlægningen ikke øgede miljøgenerne [f14379f3-648f-4c70-8d03-dcdca0641522#rs4].\nFornyet partshøring er ikke nødvendig, når en allerede fremsat indsigelse dækker det rettede forhold [9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs5]. Forvaltningslovens krav er opfyldt, når klager har fået alt relevant materiale og er partshørt [61362a2c-9f43-440b-ab20-60944b2d1867#rs2]. Loven kræver ikke, at ansøger orienterer naboer forud for ansøgningen [e2c404c9-0291-455a-9cbf-773330abb285#rs6]. Myndighedsinhabilitet, hvor kommunen ikke kunne lade en anden myndighed træffe afgørelsen, fører ikke til ugyldighed, men til en intensiveret prøvelse [6bdef7c6-ffed-49f0-ab33-2793ba9c14cf#rs1]. Afgørende er, om fejlen konkret kan have påvirket afgørelsens indhold eller klagernes mulighed for at udtale sig.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse i linjen er fra 2011.",
-   "ledende": [
-    "60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs7",
-    "f14379f3-648f-4c70-8d03-dcdca0641522#rs4",
-    "1358ce78-ce3a-4b34-b423-21781a5a5f63#rs6"
-   ],
-   "stoettende": [
-    "e86c6ebb-7fce-4ff9-8e83-671357227e24#rs7",
-    "7270cba6-4993-412d-ae22-1b9136ac39cb#rs7",
-    "7270cba6-4993-412d-ae22-1b9136ac39cb#rs8",
-    "9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs5",
-    "e2c404c9-0291-455a-9cbf-773330abb285#rs6",
-    "61362a2c-9f43-440b-ab20-60944b2d1867#rs2",
-    "6bdef7c6-ffed-49f0-ab33-2793ba9c14cf#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-4c8345f3853b24025da7-7",
-   "periode_fra": "2003-12-02",
-   "periode_til": "2011-08-30",
-   "senest_bekraeftet": "2011-08-30",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Nævnets berigtigelse og tilpasning af vilkår",
-   "gaeldende_praksis": "Nævnet retter selv åbenbare skrivefejl i vilkår, så de svarer til ansøgningen og det vurderingsgrundlag, afgørelsen bygger på. Det gælder fx et dyreholdsvilkår, der afveg fra ansøgningen [2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs1], og en udledningsgrænse, der afveg fra VVM-redegørelsen [af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs6]. Nævnet sletter eller ophæver vilkår om udbringning på egne arealer, når bedriften ikke har eller ikke længere bruger sådanne arealer [19cce433-5c89-475d-b80a-472b938a84be#rs4][f14379f3-648f-4c70-8d03-dcdca0641522#rs5]. Genoptagelse af udspredning på egne arealer anses for en godkendelsespligtig ændring [19cce433-5c89-475d-b80a-472b938a84be#rs4]. Nævnet tilpasser vilkår om gyllelevering til ændrede faktiske forhold [799740dc-0fa2-4dae-8418-28c096096c1e#rs4]. Har en klage haft opsættende virkning, forlænges fristerne for at overholde vilkårene med den tid, klagesagen har varet [09d73878-695b-4018-af51-bab774c7aa21#rs5]. Praksis er knyttet til konkrete forhold og spredt over forskellige vilkårstyper.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2009-2011 og ikke bekræftet senere.",
-   "ledende": [
-    "2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs1",
-    "af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs6",
-    "19cce433-5c89-475d-b80a-472b938a84be#rs4",
-    "09d73878-695b-4018-af51-bab774c7aa21#rs5"
-   ],
-   "stoettende": [
-    "f14379f3-648f-4c70-8d03-dcdca0641522#rs5",
-    "799740dc-0fa2-4dae-8418-28c096096c1e#rs4"
-   ],
-   "afvigende": [],
-   "id": "pl-4c8345f3853b24025da7-8",
-   "periode_fra": "2009-06-23",
-   "periode_til": "2011-05-03",
-   "senest_bekraeftet": "2011-05-03",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Ophævelse med udskudt virkning og nævnets egen oplysning af sagen frem for hjemvisning",
-   "gaeldende_praksis": "Ved ophævelse af en mangelfuld miljøgodkendelse til et anlæg i drift har nævnet ladet ophævelsen få udskudt virkning, så godkendelsen gælder i en overgangsperiode. Det er sket, så et eksisterende husdyrbrug kan vurderes efter husdyrbrugloven [6066ff6b-47db-4c7b-a8c2-0b58330833e3#rs3], og med et års udskydelse uden nærmere begrundelse [4288400e-012e-44a0-8822-521b6fc61dc2#rs2]. Nævnet kan efter omstændighederne også selv indhente de nødvendige oplysninger og realitetsbehandle sagen i stedet for at hjemvise. Det er sket, hvor ansøgers tilskud var betinget af igangsætning inden en frist [0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs3]. Praksis er sparsom og afhænger af konkrete hensyn.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2015.",
-   "ledende": [
-    "6066ff6b-47db-4c7b-a8c2-0b58330833e3#rs3",
-    "0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs3"
-   ],
-   "stoettende": [
-    "4288400e-012e-44a0-8822-521b6fc61dc2#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-4c8345f3853b24025da7-9",
-   "periode_fra": "2009-11-30",
-   "periode_til": "2015-04-14",
-   "senest_bekraeftet": "2015-04-14",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Oplysninger og egenkontrol tilvejebragt af virksomheden selv",
-   "gaeldende_praksis": "Det påhviler virksomheden at fremskaffe de fornødne oplysninger og afholde udgifterne hertil. Oplysninger, fx lugtmålinger og spredningsberegninger, er ikke mangelfulde, blot fordi virksomheden har tilvejebragt dem. Nævnet har lagt vægt på, at de var udført af en akkrediteret og dermed uafhængig virksomhed [09d73878-695b-4018-af51-bab774c7aa21#rs3]. Om egenkontrol skal udføres af uvildige, afhænger som udgangspunkt af, om virksomheden har tilstrækkelige kvalifikationer. Tilsynsmyndigheden vurderer efterfølgende, om kontrollen er udført betryggende [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs6]. Praksis er sparsom.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 1998 og 2011.",
-   "ledende": [
-    "09d73878-695b-4018-af51-bab774c7aa21#rs3",
-    "a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs6"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-4c8345f3853b24025da7-10",
-   "periode_fra": "1998-01-08",
-   "periode_til": "2011-05-03",
-   "senest_bekraeftet": "2011-05-03",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Manglende klageadgang for gener fra restauranter m.v. og tilknyttet aktindsigt",
-   "gaeldende_praksis": "Nævnet anser sig ikke for kompetent til at behandle klager over afgørelser om aktindsigt i sager, hvor hovedafgørelsen ikke kan påklages til nævnet [a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs2]. I samme sag afviste nævnet klagen over kommunens behandling af lugtgener fra en pub. Begrundelsen var, at kommunale afgørelser om gener fra restauranter, diskoteker, grillbarer og lignende ikke kan påklages efter bekendtgørelsen om miljøregulering af visse aktiviteter [a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs1]. Det udsagn bygger dog på et citat, der ikke kunne verificeres. Linjen hviler på én afgørelse.",
+   "titel": "Afskåret klageadgang for gener fra restauranter m.v. og dertil knyttet aktindsigt",
+   "gaeldende_praksis": "Nævnet har afvist klager over kommunale afgørelser om lugtgener fra en pub, da sådanne afgørelser efter bekendtgørelsen om miljøregulering af visse aktiviteter ikke kan påklages [a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs1]. Nævnet anser sig heller ikke for kompetent til at behandle klager over aktindsigt i sager, hvor hovedafgørelsen ikke kan påklages til nævnet [a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs2]. Praksis bygger på én afgørelse, og udsagnet om klageadgangen [a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs1] bygger på et citat, der ikke kunne genfindes i afgørelsen.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger alene på en afgørelse fra 2007 efter bekendtgørelse nr. 1517 af 2006.",
+   "aktualitet_begrundelse": "Linjen bygger alene på en afgørelse fra 2007 efter bekendtgørelse nr. 1517 af 2006.",
    "ledende": [
     "a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs2"
    ],
@@ -351,10 +239,143 @@
     "a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs1"
    ],
    "afvigende": [],
-   "id": "pl-4c8345f3853b24025da7-11",
+   "id": "pl-4c8345f3853b24025da7-6",
    "periode_fra": "2007-10-01",
    "periode_til": "2007-10-01",
    "senest_bekraeftet": "2007-10-01",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Klagesagers bortfald og uaktualitet",
+   "gaeldende_praksis": "En klage over en miljøgodkendelse bortfalder, hvis der meddeles en ny godkendelse til samme ejendom, før nævnet træffer afgørelse [6267fdb2-4bed-4dd7-905e-4453b722ddad#rs2]. Nævnet behandler da klagen over den nye godkendelse og de oprindelige klagepunkter, i det omfang de fortsat er aktuelle [1358ce78-ce3a-4b34-b423-21781a5a5f63#rs1]. En berostillet klage over kommunens afvisning af en lugtklage kan anses for uaktuel, når nævnet har behandlet lugtgenerne i en senere klagesag om godkendelse af samme husdyrbrug [d5ad86de-43af-48da-a0ed-dcfdcceb64fa#rs1]. Det er desuden en forudsætning, at klageberettigelsen til stadighed er aktuel. En klage fra et amt, der er nedlagt ved kommunalreformen, færdigbehandles derfor ikke [6267fdb2-4bed-4dd7-905e-4453b722ddad#rs1].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse i linjen er fra 2011.",
+   "ledende": [
+    "6267fdb2-4bed-4dd7-905e-4453b722ddad#rs2",
+    "d5ad86de-43af-48da-a0ed-dcfdcceb64fa#rs1",
+    "6267fdb2-4bed-4dd7-905e-4453b722ddad#rs1"
+   ],
+   "stoettende": [
+    "1358ce78-ce3a-4b34-b423-21781a5a5f63#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-4c8345f3853b24025da7-7",
+   "periode_fra": "2010-03-08",
+   "periode_til": "2011-12-09",
+   "senest_bekraeftet": "2011-12-09",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Sagsbehandlingsfejl uden væsentlig betydning medfører ikke ugyldighed eller hjemvisning",
+   "gaeldende_praksis": "Nævnet ophæver eller hjemviser ikke, når en sagsbehandlingsfejl ikke har haft væsentlig betydning for afgørelsens tilblivelse. En mangelfuld annoncering af en revurdering, hvor en samtidig ansøgning om et halmfyr ikke blev nævnt, førte ikke til hjemvisning. Det fremgik klart af akterne, at anlægget ville blive vurderet, og klagerne havde haft lejlighed til at udtale sig [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs7][e86c6ebb-7fce-4ff9-8e83-671357227e24#rs7]. Manglende direkte kontakt til en nabo var uden betydning, da naboen havde gjort indsigelse i offentlighedsfasen [7270cba6-4993-412d-ae22-1b9136ac39cb#rs7]. Manglende høring over uvæsentlige oplysninger var heller uden betydning [7270cba6-4993-412d-ae22-1b9136ac39cb#rs8]. En forkert stedsbetegnelse var konkret uvæsentlig [1358ce78-ce3a-4b34-b423-21781a5a5f63#rs6]. En manglende VVM-screening hos den kompetente myndighed førte ikke til hjemvisning, når omlægningen ikke gav øgede miljøgener [f14379f3-648f-4c70-8d03-dcdca0641522#rs4]. Fornyet partshøring efter en skrivefejl i nævnets udkast var unødvendig, når den allerede fremsatte indsigelse dækkede forholdet [9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs5]. Udfaldet afhænger af en konkret vurdering af, om fejlen kan have påvirket afgørelsens indhold eller partens mulighed for at varetage sine interesser.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse i linjen er fra 2010.",
+   "ledende": [
+    "e86c6ebb-7fce-4ff9-8e83-671357227e24#rs7",
+    "f14379f3-648f-4c70-8d03-dcdca0641522#rs4",
+    "7270cba6-4993-412d-ae22-1b9136ac39cb#rs7"
+   ],
+   "stoettende": [
+    "60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs7",
+    "7270cba6-4993-412d-ae22-1b9136ac39cb#rs8",
+    "1358ce78-ce3a-4b34-b423-21781a5a5f63#rs6",
+    "9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-4c8345f3853b24025da7-8",
+   "periode_fra": "2003-12-02",
+   "periode_til": "2010-04-16",
+   "senest_bekraeftet": "2010-04-16",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Rettelse af skrivefejl og tilpasning af vilkår til det ansøgte og de faktiske forhold",
+   "gaeldende_praksis": "Nævnet berigtiger åbenbare skrivefejl i vilkår, så de svarer til ansøgningen og de underliggende vurderinger. Det gælder fx dyreholdets sammensætning [2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs1] og en udledningsgrænse i forhold til VVM-redegørelsen [af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs6]. Vilkår, der regulerer aktiviteter, som ikke er ansøgt eller godkendt, ophæves, herunder standardvilkår [71478f01-b1f7-4240-bf81-57bd2400513e#rs2]. Vilkår om udbringningsarealer slettes, når bedriften ikke har sådanne arealer [f14379f3-648f-4c70-8d03-dcdca0641522#rs5][19cce433-5c89-475d-b80a-472b938a84be#rs4]. Aftalearealer er som hovedregel ikke omfattet af godkendelsen [19cce433-5c89-475d-b80a-472b938a84be#rs4]. Vilkår tilpasses ændrede faktiske forhold, fx levering af gylle til et andet separationsanlæg [799740dc-0fa2-4dae-8418-28c096096c1e#rs4].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "71478f01-b1f7-4240-bf81-57bd2400513e#rs2",
+    "19cce433-5c89-475d-b80a-472b938a84be#rs4",
+    "2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs1"
+   ],
+   "stoettende": [
+    "af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs6",
+    "f14379f3-648f-4c70-8d03-dcdca0641522#rs5",
+    "799740dc-0fa2-4dae-8418-28c096096c1e#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-4c8345f3853b24025da7-9",
+   "periode_fra": "2009-06-23",
+   "periode_til": "2020-12-18",
+   "senest_bekraeftet": "2020-12-18",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Udskudt virkning af ophævelse, fristforlængelse og nævnets egen oplysning af sagen",
+   "gaeldende_praksis": "Ved ophævelse af en mangelfuld godkendelse kan nævnet udskyde virkningen, så godkendelsen gælder i en overgangsperiode. Det er sket med henblik på en ny vurdering efter husdyrbrugloven [6066ff6b-47db-4c7b-a8c2-0b58330833e3#rs3] og med 1 års virkning uden nærmere begrundelse [4288400e-012e-44a0-8822-521b6fc61dc2#rs2]. Har en klage haft opsættende virkning, forlænges fristerne for overholdelse af vilkår med klagesagens varighed [09d73878-695b-4018-af51-bab774c7aa21#rs5]. I stedet for at ophæve og hjemvise kan nævnet efter omstændighederne selv indhente oplysninger og realitetsbehandle sagen. Det skete under hensyn til ansøgers tidsfrist for et tilskud [0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs3]. Praksis er sparsom og konkret begrundet.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse i linjen er fra 2015.",
+   "ledende": [
+    "6066ff6b-47db-4c7b-a8c2-0b58330833e3#rs3",
+    "09d73878-695b-4018-af51-bab774c7aa21#rs5",
+    "0c3089bc-8c87-440f-b1c1-c297950f4f2a#rs3"
+   ],
+   "stoettende": [
+    "4288400e-012e-44a0-8822-521b6fc61dc2#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-4c8345f3853b24025da7-10",
+   "periode_fra": "2009-11-30",
+   "periode_til": "2015-04-14",
+   "senest_bekraeftet": "2015-04-14",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Regelgrundlag for verserende klagesager ved regelændringer",
+   "gaeldende_praksis": "Verserende klagesager behandles efter de hidtil gældende regler i henhold til overgangsbestemmelserne. Det gælder en klage over et påbud efter ændringen af godkendelsesbekendtgørelsen i 2012 [cf2d1384-90b7-4a54-9463-298610bacdc5#rs4][dd1f7ac8-5225-4b0a-a9ee-47a67b366a60#rs4]. Det gælder også klagesager om standardvilkår indbragt før 1. januar 2016, som færdigbehandles efter de dagældende standardvilkår i bekendtgørelse nr. 682/2014 [71478f01-b1f7-4240-bf81-57bd2400513e#rs1].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "71478f01-b1f7-4240-bf81-57bd2400513e#rs1",
+    "cf2d1384-90b7-4a54-9463-298610bacdc5#rs4"
+   ],
+   "stoettende": [
+    "dd1f7ac8-5225-4b0a-a9ee-47a67b366a60#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-4c8345f3853b24025da7-11",
+   "periode_fra": "2013-12-19",
+   "periode_til": "2020-12-18",
+   "senest_bekraeftet": "2020-12-18",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Virksomhedens egne oplysninger og egenkontrol",
+   "gaeldende_praksis": "Om egenkontrol skal udføres af uvildige laboratorier, afgøres som udgangspunkt af, om virksomheden har tilstrækkelige kvalifikationer. Tilsynsmyndigheden vurderer efterfølgende, om kontrollen er betryggende [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs6]. Det påhviler virksomheden at fremskaffe og betale de fornødne oplysninger. At oplysningerne er tilvejebragt af virksomheden, er ikke en mangel, særligt når målinger og beregninger er udført af en akkrediteret virksomhed [09d73878-695b-4018-af51-bab774c7aa21#rs3].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse i linjen er fra 2011.",
+   "ledende": [
+    "a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs6",
+    "09d73878-695b-4018-af51-bab774c7aa21#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-4c8345f3853b24025da7-12",
+   "periode_fra": "1998-01-08",
+   "periode_til": "2011-05-03",
+   "senest_bekraeftet": "2011-05-03",
    "lovskift_efter": []
   }
  ]

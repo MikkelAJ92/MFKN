@@ -6,7 +6,7 @@
   "key": "miljøgodkendelse",
   "klynge": 12
  },
- "antal_udsagn": 64,
+ "antal_udsagn": 65,
  "input_ids": [
   "65749cec-06f3-4549-a5da-0393b015ac7b#rs4",
   "65749cec-06f3-4549-a5da-0393b015ac7b#rs5",
@@ -66,6 +66,7 @@
   "364ec574-9ee8-4424-9fdf-c77c27b59562#rs6",
   "2b06014c-4601-4413-a264-b3533330b8b7#rs9",
   "12bd4423-06d6-4bdd-b2f8-4a22da63748c#rs7",
+  "71478f01-b1f7-4240-bf81-57bd2400513e#rs5",
   "0730bd90-f5e4-403a-8342-4c76901c5e70#rs4",
   "d549c8e0-e44a-4a32-89d4-245c25100bc9#rs4",
   "4fab157d-d835-4f97-af06-eb325e328da2#rs3",
@@ -73,40 +74,36 @@
   "3098d99e-dc6f-45fa-8b44-af120f065f96#rs4",
   "d5d648f5-7eb2-4d83-9f38-52860f38562c#rs3"
  ],
- "input_hash": "fcb28d5e0c654eed",
+ "input_hash": "81da20a73bef3e40",
  "model": "claude-opus-5-5",
  "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
  "usage": {
-  "input_tokens": 26767,
-  "output_tokens": 15062,
+  "input_tokens": 25446,
+  "output_tokens": 11707,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 2195
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Dambrug — beregningsgrundlag, målopfyldelse og kontrol ved udlederkrav for organisk stof og næringsstoffer\",\"gaeldende_praksis\":\"Udlederkrav knyttes til det, dambruget selv udleder, og ikke til den vand- og stofmængde, der kommer fra opstrøms [c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs6]. Når koncentrationskrav omregnes til mængdekrav, er udgangspunktet den vandmængde, dambruget har tilladelse til at indvinde. Krav baseret på en væsentligt større vandmængde er reelt en lempelse, og der er ingen velerhvervede rettigheder ud over den meddelte indvindingstilladelse [a7180364-acfb-48c6-8558-cf779b873296#rs6]. Udlederkrav kan fastsættes ud fra det maksimalt tilladte vandindtag, også selvom indtaget i perioder er lavere. Nævnet lagde her vægt på, at negative påvirkninger ved lav vandføring vil vise sig i manglende DVFI-målopfyldelse, som kommunen kan gribe ind over for efter et vilkår [77e1b5d1-3607-47a6-810c-0dcfa36c50f7#rs3]. Ved usikkert datagrundlag om vandføring har nævnet accepteret medianminimumsvandføringen og gjort kravene vejledende i en forsøgsperiode [c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs6]. Der kan ikke stilles krav om målopfyldelse nedstrøms, når forhold uden for dambrugets indflydelse kan medvirke til manglende målopfyldelse, men dambruget må ikke selv være medvirkende årsag [00718abb-f773-461d-8f15-539c6a370bd1#rs5]. Langvarig manglende målopfyldelse kan begrunde øget egenkontrol [00718abb-f773-461d-8f15-539c6a370bd1#rs6]. Omvendt er der ikke rimelig miljømæssig begrundelse for at skærpe BI5-kravet ud over bekendtgørelsen, når målsætningen nedstrøms har været opfyldt i en længere årrække [1741958b-2a25-44ab-a1a1-c662625f6958#rs3]. Dambrugsbekendtgørelsen giver hjemmel til vilkår om årlige maksimale nettoudledninger [00718abb-f773-461d-8f15-539c6a370bd1#rs7], og den maksimale årlige kvælstofudledning skal være entydigt beskrevet [3c9aed1d-4c99-482a-af14-852b7e331042#rs4]. Kontrollen skal følge bekendtgørelsens bilag og den heri henviste faglige rapport, dvs. tilstandskontrol for organisk stof og ammonium og transportkontrol for kvælstof og fosfor [953004fa-61aa-4d28-84de-677f7eb381e1#rs2]. Udfaldet afhænger især af tilgængelige data om vandføring, indvindingstilladelsens størrelse og den dokumenterede målopfyldelse i vandløbet.\",\"udvikling\":\"Afgørelserne er truffet under skiftende dambrugsbekendtgørelser (1998, 2006 og bekendtgørelse nr. 130 af 2012). Udsagnene viser ikke en egentlig praksisændring; de nyere afgørelser fra 2012-2014 præciserer, hvordan målopfyldelse og kontrol indgår.\",\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2014 og anvender dagældende dambrugsbekendtgørelser, så praksis er ikke bekræftet i nyere tid.\",\"ledende\":[\"a7180364-acfb-48c6-8558-cf779b873296#rs6\",\"77e1b5d1-3607-47a6-810c-0dcfa36c50f7#rs3\",\"00718abb-f773-461d-8f15-539c6a370bd1#rs5\"],\"stoettende\":[\"c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs6\",\"1741958b-2a25-44ab-a1a1-c662625f6958#rs3\",\"3c9aed1d-4c99-482a-af14-852b7e331042#rs4\",\"953004fa-61aa-4d28-84de-677f7eb381e1#rs2\",\"00718abb-f773-461d-8f15-539c6a370bd1#rs6\",\"00718abb-f773-461d-8f15-539c6a370bd1#rs7\"],\"afvigende\":[]},{\"titel\":\"Dambrug — modeldambrugsstatus, plantelagune og beregning af rensegrad og foderforbrug\",\"gaeldende_praksis\":\"Et dambrug kan kun sidestilles med et modeldambrug og benytte modeldambrugsbekendtgørelsens beregningsregler for rensegrader, hvis indretningen opfylder bekendtgørelsens krav. En lystfiskersø, der er dybere end dybdekravet på 0,7-0,9 m, er ikke en plantelagune og kan ikke tilskrives tilsvarende renseeffekt. Desuden skal alt afløbsvand passere partikelfjernelse før lagunen [5ced35ca-3e34-47c5-be08-3df6550d9535#rs3]. Opfylder plantelagunen ikke kravene (fx kun ca. 7 timers opholdstid), skal rensegraden ved foderopskrivning dokumenteres ved målinger over et års drift [e4e92066-2637-4ea9-b6d0-e2740497e70d#rs3]. Dækker bekendtgørelsens korrektionstabel ikke foder med fosforindhold under 1 % af tørvægten, har nævnet accepteret en beregning af det tilladelige foderforbrug efter den teoretiske formel for fosforudledning [5ced35ca-3e34-47c5-be08-3df6550d9535#rs4]. Praksis er sparsom og knyttet til konkrete tekniske forhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2011-2013 og bygger på dagældende modeldambrugs- og dambrugsbekendtgørelser.\",\"ledende\":[\"5ced35ca-3e34-47c5-be08-3df6550d9535#rs3\",\"e4e92066-2637-4ea9-b6d0-e2740497e70d#rs3\"],\"stoettende\":[\"5ced35ca-3e34-47c5-be08-3df6550d9535#rs4\"],\"afvigende\":[]},{\"titel\":\"Dambrug — vilkår for medicin og hjælpestoffer\",\"gaeldende_praksis\":\"Vilkår for medicin og hjælpestoffer skal bygge på et korrekt fagligt grundlag. Kravværdier for medicin i udløbsvandet må ikke fastsættes ud fra koncentrationer i vandløbet. Det er en væsentlig mangel, der fører til ophævelse og hjemvisning, hvis myndigheden ikke har vurderet, om de tilladte stofmængder svarer til dambrugets behandlingsbehov [b98049ff-9395-42ff-8791-14e2c95d2356#rs2]. Når flere dambrug udleder til samme vandløb, er det en fornuftig og administrerbar metode at give alle en fast andel af miljøkvalitetskravet efter en fordelingsnøgle. Det er problematisk at tillade et forbrug svarende til hele kvalitetskravet, når der er risiko for samtidig behandling [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs5]. Der er aktuelt ikke tilstrækkelig faglig baggrund for at anvende genfindingsprocenter [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs5] eller for at antage betydende omsætning eller sedimentation i mellemliggende søer. Myndigheden skal derfor inddrage opstrøms dambrugs potentielle udledninger og vandets opholdstid [b98049ff-9395-42ff-8791-14e2c95d2356#rs4]. Ved en produktionsudvidelse bør det vurderes, om nærrecipienten kan tåle en øget udledning af salt [2d15fdee-2e12-4f72-b7ad-d0c6e2b648ff#rs3]. I en tidsbegrænset forsøgsordning har nævnet accepteret vilkår uden egentlige udlederkrav for formalin og chloramin-T. Det skete på grundlag af mængdebegrænsning, indretnings- og driftskrav, konservative beregninger og et ringe datagrundlag, uden stillingtagen til permanent anvendelse [c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs8].\",\"udvikling\":\"Afgørelsen fra 1999 accepterede under forsøgsforhold vilkår uden egentlige udlederkrav [c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs8]. Fra 2008 og 2011 stiller nævnet mere præcise krav om fordelingsnøgler, korrekte forbrugsdata og vurdering af behandlingsbehov [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs5, b98049ff-9395-42ff-8791-14e2c95d2356#rs2]. Forskellen kan forklares ved forsøgssituationen i 1999 og kan ikke sikkert betegnes som en praksisændring.\",\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2012, så praksis er ikke bekræftet i nyere tid.\",\"ledende\":[\"b98049ff-9395-42ff-8791-14e2c95d2356#rs2\",\"b98049ff-9395-42ff-8791-14e2c95d2356#rs4\",\"33fc0898-9829-48a0-a8eb-6b4ea5723753#rs5\"],\"stoettende\":[\"c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs8\",\"2d15fdee-2e12-4f72-b7ad-d0c6e2b648ff#rs3\"],\"afvigende\":[]},{\"titel\":\"Planer og allokeringsprincipper giver ikke ret til udledning\",\"gaeldende_praksis\":\"En regionplan eller vandplan, der fastsætter en øvre grænse for fosforbelastningen af en sø, giver ikke dambrug en rettighed til en bestemt fosforudledning [461ec33b-3656-4cba-93c4-78c81d2f9aab#rs3, 6046ae83-9e17-4683-a154-be3ce543847b#rs3]. Tilsvarende kan myndighedens eventuelle mulighed for at allokere en merreduktion af fosfor fra ét HELCOM-havområde til et andet ikke give ansøger et retskrav på tilladelse [3098d99e-dc6f-45fa-8b44-af120f065f96#rs4, d5d648f5-7eb2-4d83-9f38-52860f38562c#rs3]. Linjen bygger på to par parallelle afgørelser med enslydende præmisser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"d5d648f5-7eb2-4d83-9f38-52860f38562c#rs3\",\"461ec33b-3656-4cba-93c4-78c81d2f9aab#rs3\"],\"stoettende\":[\"6046ae83-9e17-4683-a154-be3ce543847b#rs3\",\"3098d99e-dc6f-45fa-8b44-af120f065f96#rs4\"],\"afvigende\":[]},{\"titel\":\"Skydebaner — forurening af jord og grundvand fra hagl, haglskåle, lerduer og patronhylstre\",\"gaeldende_praksis\":\"Nævnet har konsekvent fundet, at jernhagl, plastikhaglskåle og gængse lerduer af kalk og beg/bitumen ikke medfører betydende forurening af jord eller grundvand. Begrundelsen er stoffernes tungtopløselighed eller uopløselighed, at jernhagl omdannes til rust, og at der er vilkår om opsamling [048569dd-f336-481c-a0a0-65205d95e71e#rs5, b4375d6e-b990-423f-b7a5-54cb9778f833#rs4]. Når standardvilkårene for skydebaner er fastsat (nedslagsområde, oprydning, lagring på tæt belægning, opsamling af patronhylstre), anses de generelt at tage højde for forureningen [b242ced1-577d-43b4-b38d-2a443cd37faf#rs8]. Supplerende vilkår mod blyforurening kræver særlige forhold i den konkrete sag [364ec574-9ee8-4424-9fdf-c77c27b59562#rs6]. Afgørende er de tilladte typer hagl og lerduer og vilkår om opsamling.\",\"udvikling\":\"Fra 2015 og 2018 forankres vurderingen i standardvilkårene for skydebaner [b242ced1-577d-43b4-b38d-2a443cd37faf#rs8, 364ec574-9ee8-4424-9fdf-c77c27b59562#rs6]. Det er en ændring af retsgrundlaget og ikke af resultatet.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"364ec574-9ee8-4424-9fdf-c77c27b59562#rs6\",\"b4375d6e-b990-423f-b7a5-54cb9778f833#rs4\"],\"stoettende\":[\"048569dd-f336-481c-a0a0-65205d95e71e#rs5\",\"b242ced1-577d-43b4-b38d-2a443cd37faf#rs8\"],\"afvigende\":[]},{\"titel\":\"Deponeringsanlæg — vilkår om affaldstyper, grundvandsmonitering, perkolat, overfladevand og deponigas\",\"gaeldende_praksis\":\"Vilkår for deponeringsanlæg fastsættes ud fra deponeringsbekendtgørelsen og Miljøstyrelsens vejledning om affaldsdeponering. I områder med drikkevandsinteresser kan affaldstyperne begrænses til affald, hvor det kan sandsynliggøres, at perkolatet er acceptabelt for grundvandet senest efter 30 år [65749cec-06f3-4549-a5da-0393b015ac7b#rs4]. Ved både sekundært og primært grundvandsmagasin skal der som udgangspunkt moniteres i begge, og kravet kan ikke fraviges, så længe der mangler data for det primære magasin [d472d7ae-37c1-4f3d-9fda-f9718b3f001a#rs3]. Klassificering af affald som mineralsk kræver dokumentation for TOC-indholdet [f6e63272-4b80-437b-8e27-71edecdf348d#rs4]. Vilkårskravene afgrænses efter deres formål. Krav om meteorologiske data forudsætter et anlæg med membran og perkolatopsamling [b31f2059-a413-425b-998b-18116b0b20c6#rs2]. Overfladevand fra skråninger afdækket med mindst 1 m lerjord skal ikke behandles som processpildevand [4ac5e68d-f4b1-49d9-93bf-5094b9a07dba#rs2]. Kan dannelse af deponigas ikke udelukkes på grund af organisk materiale, kan tilsynsmyndigheden forbeholdes adgang til at kræve en redegørelse [b31f2059-a413-425b-998b-18116b0b20c6#rs3]. Er myndighedens begrundelse for grundvandsforholdene tilstrækkelig, kan en ny etape godkendes [8e957c48-3235-4f92-8a30-9949eacd469e#rs1]. Proportionalitet indgår også: vægtanlæg blev ikke krævet på en losseplads med kort restlevetid [65749cec-06f3-4549-a5da-0393b015ac7b#rs5].\",\"udvikling\":\"Afgørelserne er truffet under vejledning nr. 9/1997, deponeringsbekendtgørelsen af 2001 og den reviderede bekendtgørelse nr. 252 af 2009. Verserende sager behandles efter den reviderede bekendtgørelse [8e957c48-3235-4f92-8a30-9949eacd469e#rs1]. Udsagnene viser ingen egentlig praksisændring.\",\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2013 og anvender den dagældende deponeringsbekendtgørelse af 2001.\",\"ledende\":[\"d472d7ae-37c1-4f3d-9fda-f9718b3f001a#rs3\",\"65749cec-06f3-4549-a5da-0393b015ac7b#rs4\",\"b31f2059-a413-425b-998b-18116b0b20c6#rs2\"],\"stoettende\":[\"f6e63272-4b80-437b-8e27-71edecdf348d#rs4\",\"8e957c48-3235-4f92-8a30-9949eacd469e#rs1\",\"4ac5e68d-f4b1-49d9-93bf-5094b9a07dba#rs2\",\"b31f2059-a413-425b-998b-18116b0b20c6#rs3\",\"65749cec-06f3-4549-a5da-0393b015ac7b#rs5\"],\"afvigende\":[]},{\"titel\":\"Beskyttelse af jord og grundvand ved oplag og aktiviteter — sårbarhed, tæt belægning og standardvilkår\",\"gaeldende_praksis\":\"Kravene til grundvandsbeskyttelse afhænger af lokalitetens grundvandssårbarhed og aktivitetens risiko. Før godkendelse af udendørs oplag af affald skal grundvandssårbarheden vurderes, fordi oplaget kan give perkolat. Behovet for opsamling af regnvand vurderes sammen med vilkår om affaldets art [1672ba2d-f2d5-4ab3-881a-18af07f33a10#rs5]. Over meget sårbare grundvandsmagasiner er det ikke uproportionalt at kræve tæt belægning under fx en knuseplads for beton og tegl [1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs2] eller en påfyldningsplads for brændstof [8d217cab-d540-4898-be83-2e5b17f06de9#rs6]. Det er tilstrækkeligt ud fra almindelig kendt viden at dokumentere en vis og ikke ubetydelig risiko for udvaskning; en fuld konkret risikovurdering kræves ikke [1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs3]. Er der fastsat forebyggende vilkår og opsamlingsvilkår svarende til standardvilkårene, eller oplagres der på befæstet areal med kontrolleret afledning, anses risikoen under normale omstændigheder for udelukket [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs7, 2b06014c-4601-4413-a264-b3533330b8b7#rs9]. Nævnet tilsidesætter heller ikke myndighedens vurdering af, at vilkår om kemikalie- og affaldsopbevaring er tilstrækkelige [36de3cba-a978-4ffd-89c4-2b1f5360a700#rs7]. Teoretiske risici, fx pH-ændring i slagger, fører ikke til en anden vurdering uden holdepunkter i sagen [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs4]. Afgørende er sårbarhed og drikkevandsinteresser, dokumenteret udvaskningsrisiko og om befæstelse og opsamling er sikret.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs2\",\"1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs3\",\"8d217cab-d540-4898-be83-2e5b17f06de9#rs6\",\"2b06014c-4601-4413-a264-b3533330b8b7#rs9\"],\"stoettende\":[\"36de3cba-a978-4ffd-89c4-2b1f5360a700#rs7\",\"1672ba2d-f2d5-4ab3-881a-18af07f33a10#rs5\",\"b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs7\",\"d549c8e0-e44a-4a32-89d4-245c25100bc9#rs4\"],\"afvigende\":[]},{\"titel\":\"Overfladevand og spild fra virksomheder — behov for vilkår om rensning, analyser og udskillere\",\"gaeldende_praksis\":\"Nævnet vurderer konkret, om eksisterende foranstaltninger og regulering beskytter recipienten tilstrækkeligt. Kemiske analyser af overfladevand kræves ikke, når vandet kun svarer til afløb fra en vejbelægning og renses via sandfang og udskiller med mulighed for isolering ved uheld [58eba328-0914-4a5c-9b8c-4d380102f061#rs3]. Udledning af overskudsvand uden forudgående rensning kan accepteres, når overholdelse af grænseværdierne er sandsynliggjort og rensning er pålagt ved overskridelse [bcc88655-11ee-43b7-b350-fddb2bc5042f#rs4]. Ved biogasanlæg er standardvilkår om forebyggelse af udslip og opsamling uden afløb tilstrækkelige til at beskytte et nærliggende vandløb [9c7a9156-4c1c-48af-afd3-8167b59be074#rs3]. Det samme gælder separat afledning, forsinkelsesbassin med afspærring og volde, hvor tilsynsmyndigheden påser etableringen [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs9]. Henviser godkendelsen til en eksisterende udledningstilladelse, og ændrer udvidelsen ikke befæstelsen, er vilkårene tilstrækkelige [12bd4423-06d6-4bdd-b2f8-4a22da63748c#rs7]. Håndtering af overfladevand, der er omfattet af generel regulering, er et tilsynsspørgsmål, og supplerende vilkår skal begrundes [4fab157d-d835-4f97-af06-eb325e328da2#rs3]. Omvendt kan der stilles krav om benzin- og olieudskiller, når en større parkeringsplads afvandes direkte til et vandløb i ringe økologisk tilstand [8d217cab-d540-4898-be83-2e5b17f06de9#rs7]. Udfaldet afhænger af recipientens tilstand, direkte afledning og eksisterende rense- og sikringsforanstaltninger.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"8d217cab-d540-4898-be83-2e5b17f06de9#rs7\",\"b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs9\",\"4fab157d-d835-4f97-af06-eb325e328da2#rs3\"],\"stoettende\":[\"58eba328-0914-4a5c-9b8c-4d380102f061#rs3\",\"bcc88655-11ee-43b7-b350-fddb2bc5042f#rs4\",\"9c7a9156-4c1c-48af-afd3-8167b59be074#rs3\",\"12bd4423-06d6-4bdd-b2f8-4a22da63748c#rs7\"],\"afvigende\":[]},{\"titel\":\"Udlederkrav for stoffer og baggrundskoncentrationen i recipienten\",\"gaeldende_praksis\":\"Når det skal eftervises, at miljøkvalitetskrav kan opfyldes, skal stoffets eksisterende koncentration i vandområdet indgå. Forhøjede baggrundskoncentrationer giver mindre råderum for yderligere udledning. Udlederkrav, der kun regulerer differensen mellem indtagsvand og udledt vand, er derfor ikke tilstrækkelige [b7f30b00-39ef-4086-b851-eb6e09acd26b#rs2]. Er der ikke fastsat kvalitetskrav for et stof (jern), og afviger koncentrationen i udledningen ikke markant fra fortyndingsvandet, har nævnet ikke tilsidesat vurderingen af, at udlederkrav ikke er nødvendige [a18befff-c791-40f3-a252-37ca59fb83c5#rs10]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"b7f30b00-39ef-4086-b851-eb6e09acd26b#rs2\"],\"stoettende\":[\"a18befff-c791-40f3-a252-37ca59fb83c5#rs10\"],\"afvigende\":[]},{\"titel\":\"Husdyrgodkendelser — vilkår om kvælstof og fosfor af hensyn til vandmiljø og drikkevand\",\"gaeldende_praksis\":\"Nævnet har opretholdt skærpede vilkår, når der er et konkret fagligt grundlag. Vilkår om efterafgrøder ud over det lovpligtige krav blev fastholdt, fordi de var nødvendige for at overholde en fastsat grænse for kvælstofudvaskning til en sø [eb1ca8c6-0c59-4592-8bd0-24bc6f6e6ea6#rs2]. Vilkår om fosforbalance er accepteret ved høj risiko for fosfortab på sandjord [9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs6]. En godkendelse er mangelfuld, hvis den ikke sikrer, at en højt målsat badevandssø ikke tilføres fosfor i væsentligt omfang [afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs4]. Omvendt stilles der ikke yderligere vilkår om grundvandsmålinger, afstande eller kontrol af vådområder, når godkendelsen allerede indeholder kvælstof- og fosforvilkår [bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs6]. Der stilles heller ikke vilkår om beskyttelseszone om en privat drikkevandsboring uden for nitratfølsomt område, da sådanne boringer reguleres efter vandforsyningslovens regler [bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs5]. En begrænset mertilførsel af kvælstof kunne ikke i sig selv hindre opfyldelse af miljømål, og foranstaltninger henvises til vand- og Natura 2000-planlægningen [e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs7].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2008-2010, så praksis er ikke bekræftet i nyere tid.\",\"ledende\":[\"eb1ca8c6-0c59-4592-8bd0-24bc6f6e6ea6#rs2\",\"9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs6\",\"bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs6\"],\"stoettende\":[\"bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs5\",\"afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs4\",\"e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs7\"],\"afvigende\":[]},{\"titel\":\"Afgrænsning af listepunkter og standardvilkår i godkendelsesbekendtgørelsen\",\"gaeldende_praksis\":\"Ved vurderingen af, om et anlæg er omfattet af et listepunkt, lægges den størst sandsynligt mulige kapacitet til grund, uanset om den udnyttes [9029fce2-623e-4700-a23c-8c014acfee73#rs2]; citatet kunne dog ikke verificeres. Oplag af stabiliseret slam til jordbrugsformål for flere brugere, eller i større mængde end brugeren selv kan anvende, er omfattet af standardvilkårene i bilag 5, afsnit 21, og myndigheden er forpligtet til at fastsætte vilkår herefter [5dba9144-e252-4702-ac97-e322832a6873#rs1]. En permanent udbringningstank med pumpehus til kartoffelvaskevand er anset for omfattet af K 212, dog uden nærmere begrundelse [8a911d4d-1ca0-464a-a17f-053ee1972706#rs2]. Opfyld i et inddæmmet og tømt område er hverken deponi eller opfyldning i overfladevand efter 5.1 k. Listepunkt 5.4 er ikke relevant ved nyttiggørelse, 5.5 forudsætter midlertidig opbevaring af farligt affald, og K 201 indeholder ingen 10-tons-grænse [edeb8c53-23ff-42a2-b471-15f4306a0641#rs6]. Hvert listepunkt er kun belyst af en enkelt afgørelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"edeb8c53-23ff-42a2-b471-15f4306a0641#rs6\",\"5dba9144-e252-4702-ac97-e322832a6873#rs1\"],\"stoettende\":[\"8a911d4d-1ca0-464a-a17f-053ee1972706#rs2\",\"9029fce2-623e-4700-a23c-8c014acfee73#rs2\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-08T14:40:32",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Dambrug – ansvar for målopfyldelse i recipienten og skærpede udlederkrav\",\"gaeldende_praksis\":\"Nævnet knytter et dambrugs udlederkrav til det, dambruget selv udleder. Dambruget har ikke indflydelse på vand og stof fra opstrøms, og derfor kan det ikke holdes ansvarligt for disse [U3]. Der kan ikke stilles krav om målopfyldelse nedstrøms, når forhold, som dambruget ikke har indflydelse på, kan være medvirkende årsag til manglende målopfyldelse. Dambruget må dog ikke selv være medvirkende årsag [U44]. Et vilkår, der forbyder dambruget at give anledning til manglende målopfyldelse, er accepteret som sikkerhedsnet. Kommunen kan gribe ind efter vilkåret, hvis lav vandføring giver negative påvirkninger [U31]. Har vandløbets målsætning nedstrøms været opfyldt i en længere årrække (DVFI 7 i 2006-2010), er der ikke en rimelig miljømæssig begrundelse for at skærpe kravet til BI5 ud over dambrugsbekendtgørelsen [U30]. Har der omvendt kun sjældent været målopfyldelse (2 ud af 7 år), er øget egenkontrol relevant for at sandsynliggøre, om dambrugets udledning er årsagen [U45]. Er datagrundlaget om vandføring og målopfyldelse usikkert, kan kravene gøres vejledende i en forsøgsperiode [U3]. Udfaldet afhænger derfor især af den dokumenterede målopfyldelse nedstrøms og af, om andre kilder kan forklare en manglende målopfyldelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2014, og dambrugsreguleringen har skiftet bekendtgørelser flere gange i perioden.\",\"ledende\":[\"U44\",\"U31\",\"U30\"],\"stoettende\":[\"U3\",\"U45\"],\"afvigende\":[]},{\"titel\":\"Dambrug – beregningsgrundlag, hjemmel og kontrol for udlederkrav\",\"gaeldende_praksis\":\"Når koncentrationskrav omregnes til mængdekrav, tager nævnet udgangspunkt i den vandmængde, dambruget har tilladelse til at indvinde. Krav baseret på en væsentligt større vandmængde er reelt en lempelse af bekendtgørelsen, og dambruget har ikke velerhvervede rettigheder ud over de meddelte tilladelser [U5]. Udlederkrav kan fastsættes ud fra det maksimalt tilladte vandindtag, og kontrollen kan justeres i forhold hertil [U31]. Den dagældende dambrugsbekendtgørelses § 5 gav hjemmel til vilkår om årlige maksimale nettoudledninger af organisk stof, fosfor og kvælstof [U46]. Den maksimale årlige kvælstofudledning skal være entydigt beskrevet i godkendelsen [U34]. Kontrollen med udlederkrav for foderregulerede dambrug skal følge DMU's faglige rapport nr. 260 efter bekendtgørelsens bilag 4, dvs. tilstandskontrol for organisk stof og ammonium og transportkontrol for kvælstof og fosfor [U42]. Dækker bekendtgørelsens korrektionstabel ikke foderets fosforindhold (under 1 % af tørvægten), har nævnet accepteret en beregning efter den teoretiske formel for fosforudledning [U24]. Praksis er knyttet tæt til de enkelte dambrugsbekendtgørelsers ordlyd.\",\"udvikling\":\"Afgørelserne anvender skiftende bekendtgørelser: nr. 204/1998 [U5], nr. 1325/2006 [U31, U46] og nr. 130/2012 [U42]. Udsagnene viser ikke en egentlig ændring i nævnets praksis; forskellene følger af bekendtgørelsesteksterne.\",\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2001-2014 efter bekendtgørelser, der siden er afløst, og den nyeste afgørelse er fra 2014.\",\"ledende\":[\"U5\",\"U31\",\"U42\"],\"stoettende\":[\"U46\",\"U34\",\"U24\"],\"afvigende\":[]},{\"titel\":\"Modeldambrug – krav til plantelagune og dokumentation af rensegrad\",\"gaeldende_praksis\":\"Et model 1-dambrug skal være indrettet med en plantelagune, der opfylder bekendtgørelsens krav. En lystfiskersø på 1,75-2,50 m opfylder ikke dybdekravet på 0,7-0,9 m og kan ikke tilskrives en tilsvarende renseeffekt. Alt afløbsvand skal desuden passere et anlæg til partikelfjernelse inden lagunen [U23]. Opfylder indretningen ikke kravene i den tidligere modeldambrugsbekendtgørelse (fx en opholdstid i lagunen på kun ca. 7 timer), kan dambruget ikke bruge dens regler for beregning af rensegrader. Rensegraden skal i stedet dokumenteres ved målinger over en driftsperiode på et år [U33]. Praksis er sparsom og bygger på to hjemvisninger.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne fra 2011 og 2013 bygger på modeldambrugsbekendtgørelser, der var gældende dengang.\",\"ledende\":[\"U23\",\"U33\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Dambrug – vilkår for medicin og hjælpestoffer\",\"gaeldende_praksis\":\"Vilkår for medicin og hjælpestoffer skal sikre, at flere dambrug ved samme vandløb ikke tilsammen overskrider miljøkvalitetskravet. Det er en fornuftig og administrerbar metode at give alle dambrug i en fordelingsnøgle samme faste andel af kravet. Det er problematisk at tillade et forbrug svarende til hele kvalitetskravet, når der er risiko for samtidig behandling [U11]. Nævnet har ikke fundet tilstrækkelig faglig baggrund for at anvende genfindingsprocenter [U11]. Det samme gælder for at antage en betydende omsætning eller sedimentation i mellemliggende søer, så opstrøms udledninger og opholdstid skal inddrages [U22]. Kravværdier for udløbsvandet må ikke fastsættes ud fra koncentrationer i vandløbet. En manglende vurdering af, om de tilladte mængder svarer til dambrugets behandlingsbehov, er en væsentlig mangel, der fører til ophævelse og hjemvisning [U21]. Ved produktionsudvidelser bør myndigheden vurdere recipientens tålegrænse for øget udledning af fx salt [U32]. Under et tidsbegrænset forsøg med ringe datagrundlag har nævnet dog accepteret vilkår uden egentlige udlederkrav. Det skete efter en konkret vurdering af maksimering af mængder og konservative beregninger, og uden stillingtagen til permanent anvendelse [U4].\",\"udvikling\":\"Afgørelsen fra 1999 [U4] var en konkret godkendelse af et tidsbegrænset forsøg. Fra 2008 [U11] og 2011 [U21, U22] stiller nævnet under bekendtgørelse nr. 1669/2006 konkrete krav til fordelingsnøgle, beregningsgrundlag og vurdering af behandlingsbehov. Forskellen kan forklares ved forsøgssituationen og det nye retsgrundlag og er ikke nødvendigvis en praksisændring.\",\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2012.\",\"ledende\":[\"U21\",\"U22\",\"U11\"],\"stoettende\":[\"U32\"],\"afvigende\":[\"U4\"]},{\"titel\":\"Deponeringsanlæg – grundvandsbeskyttelse, monitering og vilkår efter deponeringsbekendtgørelsen\",\"gaeldende_praksis\":\"For deponeringsanlæg i områder med drikkevandsinteresser tager nævnet udgangspunkt i princippet om, at perkolat skal være acceptabelt for grundvandet senest efter 30 år. I områder af regional drikkevandsinteresse kan deponeringen begrænses til affaldstyper, hvor dette kan sandsynliggøres [U1]. Findes der både et sekundært og et primært grundvandsmagasin, skal der som udgangspunkt moniteres i begge. Kravet kan ikke fraviges, så længe der mangler data for det primære magasin [U9]. Har myndigheden begrundet grundvandsforholdene, kan godkendelse af en ny etape opretholdes [U19]. Nævnet har afvist vilkår, som bekendtgørelsen ikke giver grundlag for over for anlæg uden membran og perkolatopsamling, fx indsamling af meteorologiske data [U37]. Det samme gælder opsamling af overfladevand fra skråninger afdækket med mindst 1 m lerjord [U36]. Et vilkår om, at tilsynet kan kræve en redegørelse om deponigas, er accepteret, når der er organisk materiale i affaldet [U38]. Klassificering som mineralsk affald kræver dokumentation for TOC-indholdet [U6]. Udfaldet afhænger af anlæggets indretning, de hydrogeologiske data og den konkrete bestemmelse i bekendtgørelsen.\",\"udvikling\":\"Afgørelserne bygger på vejledning nr. 9/1997 [U1, U9], deponeringsbekendtgørelsen af 2001 [U36, U37, U38] og den reviderede bekendtgørelse nr. 252/2009. Verserende sager er behandlet efter den reviderede bekendtgørelse [U19]. Der ses ikke en egentlig praksisændring.\",\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2013 og anvendte den dagældende bekendtgørelse fra 2001, selv om en revideret bekendtgørelse var udstedt i 2009.\",\"ledende\":[\"U9\",\"U1\",\"U37\"],\"stoettende\":[\"U19\",\"U36\",\"U38\",\"U6\"],\"afvigende\":[]},{\"titel\":\"Skydebaner – forurening af jord og grundvand fra hagl, haglskåle, lerduer og patronhylstre\",\"gaeldende_praksis\":\"Nævnet har konsekvent lagt til grund, at jernhagl, uopløselige plastichaglskåle og gængse lerduer af kalk og beg eller bitumen ikke medfører betydende forurening af jord eller grundvand. Begrundelsen er stoffernes tungtopløselighed eller uopløselighed samt vilkår om opsamling [U20, U28, U51]. Standardvilkårene for skydebaner tager højde for forurening fra lerduer og patronhylstre [U51, U56]. Der stilles kun supplerende krav mod blyforurening, hvis der er særlige forhold i den konkrete sag [U56]. Afgørende er de tilladte typer ammunition og lerduer og vilkår om opsamling og lagring på befæstet areal.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U56\",\"U51\",\"U28\"],\"stoettende\":[\"U20\"],\"afvigende\":[]},{\"titel\":\"Beskyttelse af grundvand ved oplag og håndtering af affald og stoffer – tæt belægning og risikovurdering\",\"gaeldende_praksis\":\"Nævnet accepterer krav om tæt belægning, når aktiviteten indebærer en ikke ubetydelig risiko for udvaskning, og lokaliteten er grundvandssårbar. Det gælder fx en knuseplads for beton og tegl over et meget sårbart grundvandsmagasin, hvor kravet ikke er uproportionalt [U26]. Det gælder også en påfyldningsplads for brændstof i et sårbart område med særlige drikkevandsinteresser, hvor nævnet lagde vægt på standardvilkår og Miljøstyrelsens orientering om belægninger [U52]. Det er tilstrækkeligt ud fra almindelig kendt viden at dokumentere en vis og ikke ubetydelig risiko for udvaskning. Der kræves ikke en konkret, fyldestgørende risikovurdering [U27]. Før godkendelse af udendørs oplag af affald skal grundvandssårbarheden og behovet for opsamling af regnvand vurderes [U16]. Hvor oplaget sker på befæstet areal med kontrolleret afledning i overensstemmelse med standardvilkårene, er risikoen anset for håndteret [U57]. Nævnet anfægter ikke myndighedens vurdering af tilstrækkelige opbevaringsvilkår [U7]. Abstrakte risici, fx mobilisering af tungmetaller ved pH-ændring i slagger, fører ikke til en anden vurdering uden konkrete holdepunkter [U61]. Udfaldet afhænger af grundvandets sårbarhed, aktivitetens udvaskningspotentiale og de fastsatte indretningsvilkår.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U26\",\"U27\",\"U52\"],\"stoettende\":[\"U16\",\"U57\",\"U7\",\"U61\"],\"afvigende\":[]},{\"titel\":\"Overfladevand fra virksomheder – krav om rensning, udskiller og analyser\",\"gaeldende_praksis\":\"Nævnet vurderer konkret, om afledning af overfladevand kræver yderligere vilkår. Udledes vandet direkte til et vandløb i ringe økologisk tilstand fra en større parkeringsplads uden olieudskiller, kan der kræves benzin- og olieudskiller på grund af risikoen for spild ved uheld [U53]. Kemiske analyser kræves ikke, når vandet kun forventes at indeholde stoffer fra en vejbelægning og renses via sandfang og udskiller med mulighed for isolering ved uheld [U18]. Udledning uden forudgående rensning er acceptabel, når det er sandsynliggjort, at grænseværdierne kan overholdes, og rensning skal ske, hvis de overskrides [U35]. Spildevandsvilkår, der henviser til en eksisterende udledningstilladelse, er tilstrækkelige, når en udvidelse ikke ændrer befæstningsgraden [U58]. Udfaldet afhænger af recipientens tilstand, forureningspotentialet og eksisterende rensning og regulering.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U53\",\"U35\",\"U18\"],\"stoettende\":[\"U58\"],\"afvigende\":[]},{\"titel\":\"Biogasanlæg – standardvilkår som tilstrækkelig beskyttelse af jord, grundvand og vandløb\",\"gaeldende_praksis\":\"Nævnet finder, at standardvilkår om forebyggelse af udslip fra tankudstyr og om opsamling af spild i et system uden afløb til omgivelserne under normale omstændigheder udelukker risiko for forurening. Det gælder både nærliggende vandløb [U41] og jord og grundvand i udkanten af et område med særlige drikkevandsinteresser. Placeringsspørgsmålet henvises til VVM-behandlingen [U49]. Separat afledning af belastet vand, et forsinkelsesbassin med afspærring og volde er tilstrækkeligt i forhold til uheld og skybrud. Det tilkommer tilsynet at påse, at systemet etableres som forudsat [U50]. Håndtering af overfladevand er omfattet af generel regulering og er et tilsynsspørgsmål. Supplerende vilkår skal begrundes [U62].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U49\",\"U50\",\"U62\"],\"stoettende\":[\"U41\"],\"afvigende\":[]},{\"titel\":\"Husdyrbrug – vilkår til beskyttelse af vandmiljø og drikkevand mod næringsstoffer\",\"gaeldende_praksis\":\"Nævnet stiller eller fastholder næringsstofvilkår, når der er en konkret, dokumenteret risiko for vandmiljøet. Det gælder fx fosforbalance ved høj risiko for fosfortab på sandjord [U14]. Det gælder også efterafgrøder ud over det lovpligtige, når det fagligt er nødvendigt for at overholde en fastsat grænse for kvælstofudvaskning til en sø [U17]. En godkendelse uden vilkår, der sikrer en højt målsat badevandssø mod væsentlig fosfortilførsel, er mangelfuld [U15]. Indeholder godkendelsen allerede vilkår og kontrolkrav for kvælstof og fosfor, stilles der ikke yderligere vilkår om grundvandsmålinger, afstande eller vådområder [U13]. Der kræves ikke beskyttelseszone om en privat drikkevandsboring uden for nitratfølsomt område, da sådanne boringer er reguleret særskilt efter vandforsyningsloven [U12]. En begrænset mertilførsel af kvælstof er ikke i sig selv til hinder for miljømål, som håndteres i vand- og Natura 2000-planlægningen [U10].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger alene på afgørelser fra 2008-2010.\",\"ledende\":[\"U14\",\"U17\",\"U13\"],\"stoettende\":[\"U15\",\"U12\",\"U10\"],\"afvigende\":[]},{\"titel\":\"Planers grænseværdier og allokeringsprincipper giver ikke retskrav på udledning\",\"gaeldende_praksis\":\"En regionplan eller vandplan, der fastsætter en øvre grænse for fosforbelastningen af en sø, giver ikke dambrug en rettighed til en bestemt fosforudledning [U47, U48]. Tilsvarende kan en eventuel mulighed for myndigheden til at allokere en merreduktion af fosfor fra ét HELCOM-område til et andet ikke give ansøger et retskrav på tilladelse [U64, U65].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U65\",\"U47\"],\"stoettende\":[\"U48\",\"U64\"],\"afvigende\":[]},{\"titel\":\"Oplag af stabiliseret slam – anvendelse af standardvilkår\",\"gaeldende_praksis\":\"Oplag af stabiliseret slam til jordbrugsformål for flere brugere, eller i større mængder end brugeren selv kan anvende i indeværende og kommende vækstsæson, er omfattet af standardvilkårene i godkendelsesbekendtgørelsens bilag 5, afsnit 21. Myndigheden er forpligtet til at fastsætte vilkår i overensstemmelse hermed [U40]. Et standardvilkår i kantet parentes fastsættes efter en konkret vurdering. Vilkåret om overdækning efter fyldning og tømning forudsætter dog en tidsgrænse i hele dage og ikke krav om straks-overdækning [U59]. En tømningsgrænse fastsat ud fra ansøgers oplyste tømningstid er accepteret, uden grænse for løbende fyldning [U29].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse fra 2020 anvendte den dagældende standardvilkårsbekendtgørelse fra 2014.\",\"ledende\":[\"U40\",\"U59\"],\"stoettende\":[\"U29\"],\"afvigende\":[]},{\"titel\":\"Udlederkrav og eksisterende baggrundskoncentration i recipienten\",\"gaeldende_praksis\":\"Når det skal eftervises, at miljøkvalitetskrav kan opfyldes, skal stoffets eksisterende koncentration i vandområdet indgå. Udlederkrav, der kun regulerer differensen mellem indtagsvand og udledt vand, sikrer ikke mod signifikante effekter og kan ikke opretholdes [U54]. Hvor der ikke er fastsat kvalitetskrav for stoffet (jern), og koncentrationen i udledningen ikke afviger markant fra fortyndingsvandet, har nævnet accepteret, at der ikke fastsættes udlederkrav [U39]. Praksis bygger på én central afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den centrale afgørelse er fra 2016.\",\"ledende\":[\"U54\"],\"stoettende\":[\"U39\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Dambrug — beregningsgrundlag, målopfyldelse og kontrol ved udlederkrav for organisk stof og næringsstoffer",
-   "gaeldende_praksis": "Udlederkrav knyttes til det, dambruget selv udleder, og ikke til den vand- og stofmængde, der kommer fra opstrøms [c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs6]. Når koncentrationskrav omregnes til mængdekrav, er udgangspunktet den vandmængde, dambruget har tilladelse til at indvinde. Krav baseret på en væsentligt større vandmængde er reelt en lempelse, og der er ingen velerhvervede rettigheder ud over den meddelte indvindingstilladelse [a7180364-acfb-48c6-8558-cf779b873296#rs6]. Udlederkrav kan fastsættes ud fra det maksimalt tilladte vandindtag, også selvom indtaget i perioder er lavere. Nævnet lagde her vægt på, at negative påvirkninger ved lav vandføring vil vise sig i manglende DVFI-målopfyldelse, som kommunen kan gribe ind over for efter et vilkår [77e1b5d1-3607-47a6-810c-0dcfa36c50f7#rs3]. Ved usikkert datagrundlag om vandføring har nævnet accepteret medianminimumsvandføringen og gjort kravene vejledende i en forsøgsperiode [c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs6]. Der kan ikke stilles krav om målopfyldelse nedstrøms, når forhold uden for dambrugets indflydelse kan medvirke til manglende målopfyldelse, men dambruget må ikke selv være medvirkende årsag [00718abb-f773-461d-8f15-539c6a370bd1#rs5]. Langvarig manglende målopfyldelse kan begrunde øget egenkontrol [00718abb-f773-461d-8f15-539c6a370bd1#rs6]. Omvendt er der ikke rimelig miljømæssig begrundelse for at skærpe BI5-kravet ud over bekendtgørelsen, når målsætningen nedstrøms har været opfyldt i en længere årrække [1741958b-2a25-44ab-a1a1-c662625f6958#rs3]. Dambrugsbekendtgørelsen giver hjemmel til vilkår om årlige maksimale nettoudledninger [00718abb-f773-461d-8f15-539c6a370bd1#rs7], og den maksimale årlige kvælstofudledning skal være entydigt beskrevet [3c9aed1d-4c99-482a-af14-852b7e331042#rs4]. Kontrollen skal følge bekendtgørelsens bilag og den heri henviste faglige rapport, dvs. tilstandskontrol for organisk stof og ammonium og transportkontrol for kvælstof og fosfor [953004fa-61aa-4d28-84de-677f7eb381e1#rs2]. Udfaldet afhænger især af tilgængelige data om vandføring, indvindingstilladelsens størrelse og den dokumenterede målopfyldelse i vandløbet.",
-   "udvikling": "Afgørelserne er truffet under skiftende dambrugsbekendtgørelser (1998, 2006 og bekendtgørelse nr. 130 af 2012). Udsagnene viser ikke en egentlig praksisændring; de nyere afgørelser fra 2012-2014 præciserer, hvordan målopfyldelse og kontrol indgår.",
+   "titel": "Dambrug – ansvar for målopfyldelse i recipienten og skærpede udlederkrav",
+   "gaeldende_praksis": "Nævnet knytter et dambrugs udlederkrav til det, dambruget selv udleder. Dambruget har ikke indflydelse på vand og stof fra opstrøms, og derfor kan det ikke holdes ansvarligt for disse [c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs6]. Der kan ikke stilles krav om målopfyldelse nedstrøms, når forhold, som dambruget ikke har indflydelse på, kan være medvirkende årsag til manglende målopfyldelse. Dambruget må dog ikke selv være medvirkende årsag [00718abb-f773-461d-8f15-539c6a370bd1#rs5]. Et vilkår, der forbyder dambruget at give anledning til manglende målopfyldelse, er accepteret som sikkerhedsnet. Kommunen kan gribe ind efter vilkåret, hvis lav vandføring giver negative påvirkninger [77e1b5d1-3607-47a6-810c-0dcfa36c50f7#rs3]. Har vandløbets målsætning nedstrøms været opfyldt i en længere årrække (DVFI 7 i 2006-2010), er der ikke en rimelig miljømæssig begrundelse for at skærpe kravet til BI5 ud over dambrugsbekendtgørelsen [1741958b-2a25-44ab-a1a1-c662625f6958#rs3]. Har der omvendt kun sjældent været målopfyldelse (2 ud af 7 år), er øget egenkontrol relevant for at sandsynliggøre, om dambrugets udledning er årsagen [00718abb-f773-461d-8f15-539c6a370bd1#rs6]. Er datagrundlaget om vandføring og målopfyldelse usikkert, kan kravene gøres vejledende i en forsøgsperiode [c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs6]. Udfaldet afhænger derfor især af den dokumenterede målopfyldelse nedstrøms og af, om andre kilder kan forklare en manglende målopfyldelse.",
+   "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2014 og anvender dagældende dambrugsbekendtgørelser, så praksis er ikke bekræftet i nyere tid.",
+   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2014, og dambrugsreguleringen har skiftet bekendtgørelser flere gange i perioden.",
    "ledende": [
-    "a7180364-acfb-48c6-8558-cf779b873296#rs6",
+    "00718abb-f773-461d-8f15-539c6a370bd1#rs5",
     "77e1b5d1-3607-47a6-810c-0dcfa36c50f7#rs3",
-    "00718abb-f773-461d-8f15-539c6a370bd1#rs5"
+    "1741958b-2a25-44ab-a1a1-c662625f6958#rs3"
    ],
    "stoettende": [
     "c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs6",
-    "1741958b-2a25-44ab-a1a1-c662625f6958#rs3",
-    "3c9aed1d-4c99-482a-af14-852b7e331042#rs4",
-    "953004fa-61aa-4d28-84de-677f7eb381e1#rs2",
-    "00718abb-f773-461d-8f15-539c6a370bd1#rs6",
-    "00718abb-f773-461d-8f15-539c6a370bd1#rs7"
+    "00718abb-f773-461d-8f15-539c6a370bd1#rs6"
    ],
    "afvigende": [],
    "id": "pl-bb14bfe91fd8ca8696c8-1",
@@ -116,52 +113,215 @@
    "lovskift_efter": []
   },
   {
-   "titel": "Dambrug — modeldambrugsstatus, plantelagune og beregning af rensegrad og foderforbrug",
-   "gaeldende_praksis": "Et dambrug kan kun sidestilles med et modeldambrug og benytte modeldambrugsbekendtgørelsens beregningsregler for rensegrader, hvis indretningen opfylder bekendtgørelsens krav. En lystfiskersø, der er dybere end dybdekravet på 0,7-0,9 m, er ikke en plantelagune og kan ikke tilskrives tilsvarende renseeffekt. Desuden skal alt afløbsvand passere partikelfjernelse før lagunen [5ced35ca-3e34-47c5-be08-3df6550d9535#rs3]. Opfylder plantelagunen ikke kravene (fx kun ca. 7 timers opholdstid), skal rensegraden ved foderopskrivning dokumenteres ved målinger over et års drift [e4e92066-2637-4ea9-b6d0-e2740497e70d#rs3]. Dækker bekendtgørelsens korrektionstabel ikke foder med fosforindhold under 1 % af tørvægten, har nævnet accepteret en beregning af det tilladelige foderforbrug efter den teoretiske formel for fosforudledning [5ced35ca-3e34-47c5-be08-3df6550d9535#rs4]. Praksis er sparsom og knyttet til konkrete tekniske forhold.",
-   "udvikling": null,
+   "titel": "Dambrug – beregningsgrundlag, hjemmel og kontrol for udlederkrav",
+   "gaeldende_praksis": "Når koncentrationskrav omregnes til mængdekrav, tager nævnet udgangspunkt i den vandmængde, dambruget har tilladelse til at indvinde. Krav baseret på en væsentligt større vandmængde er reelt en lempelse af bekendtgørelsen, og dambruget har ikke velerhvervede rettigheder ud over de meddelte tilladelser [a7180364-acfb-48c6-8558-cf779b873296#rs6]. Udlederkrav kan fastsættes ud fra det maksimalt tilladte vandindtag, og kontrollen kan justeres i forhold hertil [77e1b5d1-3607-47a6-810c-0dcfa36c50f7#rs3]. Den dagældende dambrugsbekendtgørelses § 5 gav hjemmel til vilkår om årlige maksimale nettoudledninger af organisk stof, fosfor og kvælstof [00718abb-f773-461d-8f15-539c6a370bd1#rs7]. Den maksimale årlige kvælstofudledning skal være entydigt beskrevet i godkendelsen [3c9aed1d-4c99-482a-af14-852b7e331042#rs4]. Kontrollen med udlederkrav for foderregulerede dambrug skal følge DMU's faglige rapport nr. 260 efter bekendtgørelsens bilag 4, dvs. tilstandskontrol for organisk stof og ammonium og transportkontrol for kvælstof og fosfor [953004fa-61aa-4d28-84de-677f7eb381e1#rs2]. Dækker bekendtgørelsens korrektionstabel ikke foderets fosforindhold (under 1 % af tørvægten), har nævnet accepteret en beregning efter den teoretiske formel for fosforudledning [5ced35ca-3e34-47c5-be08-3df6550d9535#rs4]. Praksis er knyttet tæt til de enkelte dambrugsbekendtgørelsers ordlyd.",
+   "udvikling": "Afgørelserne anvender skiftende bekendtgørelser: nr. 204/1998 [a7180364-acfb-48c6-8558-cf779b873296#rs6], nr. 1325/2006 [77e1b5d1-3607-47a6-810c-0dcfa36c50f7#rs3, 00718abb-f773-461d-8f15-539c6a370bd1#rs7] og nr. 130/2012 [953004fa-61aa-4d28-84de-677f7eb381e1#rs2]. Udsagnene viser ikke en egentlig ændring i nævnets praksis; forskellene følger af bekendtgørelsesteksterne.",
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2011-2013 og bygger på dagældende modeldambrugs- og dambrugsbekendtgørelser.",
+   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2001-2014 efter bekendtgørelser, der siden er afløst, og den nyeste afgørelse er fra 2014.",
    "ledende": [
-    "5ced35ca-3e34-47c5-be08-3df6550d9535#rs3",
-    "e4e92066-2637-4ea9-b6d0-e2740497e70d#rs3"
+    "a7180364-acfb-48c6-8558-cf779b873296#rs6",
+    "77e1b5d1-3607-47a6-810c-0dcfa36c50f7#rs3",
+    "953004fa-61aa-4d28-84de-677f7eb381e1#rs2"
    ],
    "stoettende": [
+    "00718abb-f773-461d-8f15-539c6a370bd1#rs7",
+    "3c9aed1d-4c99-482a-af14-852b7e331042#rs4",
     "5ced35ca-3e34-47c5-be08-3df6550d9535#rs4"
    ],
    "afvigende": [],
    "id": "pl-bb14bfe91fd8ca8696c8-2",
+   "periode_fra": "2001-02-06",
+   "periode_til": "2014-06-24",
+   "senest_bekraeftet": "2014-06-24",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Modeldambrug – krav til plantelagune og dokumentation af rensegrad",
+   "gaeldende_praksis": "Et model 1-dambrug skal være indrettet med en plantelagune, der opfylder bekendtgørelsens krav. En lystfiskersø på 1,75-2,50 m opfylder ikke dybdekravet på 0,7-0,9 m og kan ikke tilskrives en tilsvarende renseeffekt. Alt afløbsvand skal desuden passere et anlæg til partikelfjernelse inden lagunen [5ced35ca-3e34-47c5-be08-3df6550d9535#rs3]. Opfylder indretningen ikke kravene i den tidligere modeldambrugsbekendtgørelse (fx en opholdstid i lagunen på kun ca. 7 timer), kan dambruget ikke bruge dens regler for beregning af rensegrader. Rensegraden skal i stedet dokumenteres ved målinger over en driftsperiode på et år [e4e92066-2637-4ea9-b6d0-e2740497e70d#rs3]. Praksis er sparsom og bygger på to hjemvisninger.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Afgørelserne fra 2011 og 2013 bygger på modeldambrugsbekendtgørelser, der var gældende dengang.",
+   "ledende": [
+    "5ced35ca-3e34-47c5-be08-3df6550d9535#rs3",
+    "e4e92066-2637-4ea9-b6d0-e2740497e70d#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-bb14bfe91fd8ca8696c8-3",
    "periode_fra": "2011-07-22",
    "periode_til": "2013-03-06",
    "senest_bekraeftet": "2013-03-06",
    "lovskift_efter": []
   },
   {
-   "titel": "Dambrug — vilkår for medicin og hjælpestoffer",
-   "gaeldende_praksis": "Vilkår for medicin og hjælpestoffer skal bygge på et korrekt fagligt grundlag. Kravværdier for medicin i udløbsvandet må ikke fastsættes ud fra koncentrationer i vandløbet. Det er en væsentlig mangel, der fører til ophævelse og hjemvisning, hvis myndigheden ikke har vurderet, om de tilladte stofmængder svarer til dambrugets behandlingsbehov [b98049ff-9395-42ff-8791-14e2c95d2356#rs2]. Når flere dambrug udleder til samme vandløb, er det en fornuftig og administrerbar metode at give alle en fast andel af miljøkvalitetskravet efter en fordelingsnøgle. Det er problematisk at tillade et forbrug svarende til hele kvalitetskravet, når der er risiko for samtidig behandling [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs5]. Der er aktuelt ikke tilstrækkelig faglig baggrund for at anvende genfindingsprocenter [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs5] eller for at antage betydende omsætning eller sedimentation i mellemliggende søer. Myndigheden skal derfor inddrage opstrøms dambrugs potentielle udledninger og vandets opholdstid [b98049ff-9395-42ff-8791-14e2c95d2356#rs4]. Ved en produktionsudvidelse bør det vurderes, om nærrecipienten kan tåle en øget udledning af salt [2d15fdee-2e12-4f72-b7ad-d0c6e2b648ff#rs3]. I en tidsbegrænset forsøgsordning har nævnet accepteret vilkår uden egentlige udlederkrav for formalin og chloramin-T. Det skete på grundlag af mængdebegrænsning, indretnings- og driftskrav, konservative beregninger og et ringe datagrundlag, uden stillingtagen til permanent anvendelse [c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs8].",
-   "udvikling": "Afgørelsen fra 1999 accepterede under forsøgsforhold vilkår uden egentlige udlederkrav [c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs8]. Fra 2008 og 2011 stiller nævnet mere præcise krav om fordelingsnøgler, korrekte forbrugsdata og vurdering af behandlingsbehov [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs5, b98049ff-9395-42ff-8791-14e2c95d2356#rs2]. Forskellen kan forklares ved forsøgssituationen i 1999 og kan ikke sikkert betegnes som en praksisændring.",
+   "titel": "Dambrug – vilkår for medicin og hjælpestoffer",
+   "gaeldende_praksis": "Vilkår for medicin og hjælpestoffer skal sikre, at flere dambrug ved samme vandløb ikke tilsammen overskrider miljøkvalitetskravet. Det er en fornuftig og administrerbar metode at give alle dambrug i en fordelingsnøgle samme faste andel af kravet. Det er problematisk at tillade et forbrug svarende til hele kvalitetskravet, når der er risiko for samtidig behandling [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs5]. Nævnet har ikke fundet tilstrækkelig faglig baggrund for at anvende genfindingsprocenter [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs5]. Det samme gælder for at antage en betydende omsætning eller sedimentation i mellemliggende søer, så opstrøms udledninger og opholdstid skal inddrages [b98049ff-9395-42ff-8791-14e2c95d2356#rs4]. Kravværdier for udløbsvandet må ikke fastsættes ud fra koncentrationer i vandløbet. En manglende vurdering af, om de tilladte mængder svarer til dambrugets behandlingsbehov, er en væsentlig mangel, der fører til ophævelse og hjemvisning [b98049ff-9395-42ff-8791-14e2c95d2356#rs2]. Ved produktionsudvidelser bør myndigheden vurdere recipientens tålegrænse for øget udledning af fx salt [2d15fdee-2e12-4f72-b7ad-d0c6e2b648ff#rs3]. Under et tidsbegrænset forsøg med ringe datagrundlag har nævnet dog accepteret vilkår uden egentlige udlederkrav. Det skete efter en konkret vurdering af maksimering af mængder og konservative beregninger, og uden stillingtagen til permanent anvendelse [c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs8].",
+   "udvikling": "Afgørelsen fra 1999 [c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs8] var en konkret godkendelse af et tidsbegrænset forsøg. Fra 2008 [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs5] og 2011 [b98049ff-9395-42ff-8791-14e2c95d2356#rs2, b98049ff-9395-42ff-8791-14e2c95d2356#rs4] stiller nævnet under bekendtgørelse nr. 1669/2006 konkrete krav til fordelingsnøgle, beregningsgrundlag og vurdering af behandlingsbehov. Forskellen kan forklares ved forsøgssituationen og det nye retsgrundlag og er ikke nødvendigvis en praksisændring.",
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2012, så praksis er ikke bekræftet i nyere tid.",
+   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2012.",
    "ledende": [
     "b98049ff-9395-42ff-8791-14e2c95d2356#rs2",
     "b98049ff-9395-42ff-8791-14e2c95d2356#rs4",
     "33fc0898-9829-48a0-a8eb-6b4ea5723753#rs5"
    ],
    "stoettende": [
-    "c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs8",
     "2d15fdee-2e12-4f72-b7ad-d0c6e2b648ff#rs3"
    ],
-   "afvigende": [],
-   "id": "pl-bb14bfe91fd8ca8696c8-3",
+   "afvigende": [
+    "c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs8"
+   ],
+   "id": "pl-bb14bfe91fd8ca8696c8-4",
    "periode_fra": "1999-11-11",
    "periode_til": "2012-12-21",
    "senest_bekraeftet": "2012-12-21",
    "lovskift_efter": []
   },
   {
-   "titel": "Planer og allokeringsprincipper giver ikke ret til udledning",
-   "gaeldende_praksis": "En regionplan eller vandplan, der fastsætter en øvre grænse for fosforbelastningen af en sø, giver ikke dambrug en rettighed til en bestemt fosforudledning [461ec33b-3656-4cba-93c4-78c81d2f9aab#rs3, 6046ae83-9e17-4683-a154-be3ce543847b#rs3]. Tilsvarende kan myndighedens eventuelle mulighed for at allokere en merreduktion af fosfor fra ét HELCOM-havområde til et andet ikke give ansøger et retskrav på tilladelse [3098d99e-dc6f-45fa-8b44-af120f065f96#rs4, d5d648f5-7eb2-4d83-9f38-52860f38562c#rs3]. Linjen bygger på to par parallelle afgørelser med enslydende præmisser.",
+   "titel": "Deponeringsanlæg – grundvandsbeskyttelse, monitering og vilkår efter deponeringsbekendtgørelsen",
+   "gaeldende_praksis": "For deponeringsanlæg i områder med drikkevandsinteresser tager nævnet udgangspunkt i princippet om, at perkolat skal være acceptabelt for grundvandet senest efter 30 år. I områder af regional drikkevandsinteresse kan deponeringen begrænses til affaldstyper, hvor dette kan sandsynliggøres [65749cec-06f3-4549-a5da-0393b015ac7b#rs4]. Findes der både et sekundært og et primært grundvandsmagasin, skal der som udgangspunkt moniteres i begge. Kravet kan ikke fraviges, så længe der mangler data for det primære magasin [d472d7ae-37c1-4f3d-9fda-f9718b3f001a#rs3]. Har myndigheden begrundet grundvandsforholdene, kan godkendelse af en ny etape opretholdes [8e957c48-3235-4f92-8a30-9949eacd469e#rs1]. Nævnet har afvist vilkår, som bekendtgørelsen ikke giver grundlag for over for anlæg uden membran og perkolatopsamling, fx indsamling af meteorologiske data [b31f2059-a413-425b-998b-18116b0b20c6#rs2]. Det samme gælder opsamling af overfladevand fra skråninger afdækket med mindst 1 m lerjord [4ac5e68d-f4b1-49d9-93bf-5094b9a07dba#rs2]. Et vilkår om, at tilsynet kan kræve en redegørelse om deponigas, er accepteret, når der er organisk materiale i affaldet [b31f2059-a413-425b-998b-18116b0b20c6#rs3]. Klassificering som mineralsk affald kræver dokumentation for TOC-indholdet [f6e63272-4b80-437b-8e27-71edecdf348d#rs4]. Udfaldet afhænger af anlæggets indretning, de hydrogeologiske data og den konkrete bestemmelse i bekendtgørelsen.",
+   "udvikling": "Afgørelserne bygger på vejledning nr. 9/1997 [65749cec-06f3-4549-a5da-0393b015ac7b#rs4, d472d7ae-37c1-4f3d-9fda-f9718b3f001a#rs3], deponeringsbekendtgørelsen af 2001 [4ac5e68d-f4b1-49d9-93bf-5094b9a07dba#rs2, b31f2059-a413-425b-998b-18116b0b20c6#rs2, b31f2059-a413-425b-998b-18116b0b20c6#rs3] og den reviderede bekendtgørelse nr. 252/2009. Verserende sager er behandlet efter den reviderede bekendtgørelse [8e957c48-3235-4f92-8a30-9949eacd469e#rs1]. Der ses ikke en egentlig praksisændring.",
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2013 og anvendte den dagældende bekendtgørelse fra 2001, selv om en revideret bekendtgørelse var udstedt i 2009.",
+   "ledende": [
+    "d472d7ae-37c1-4f3d-9fda-f9718b3f001a#rs3",
+    "65749cec-06f3-4549-a5da-0393b015ac7b#rs4",
+    "b31f2059-a413-425b-998b-18116b0b20c6#rs2"
+   ],
+   "stoettende": [
+    "8e957c48-3235-4f92-8a30-9949eacd469e#rs1",
+    "4ac5e68d-f4b1-49d9-93bf-5094b9a07dba#rs2",
+    "b31f2059-a413-425b-998b-18116b0b20c6#rs3",
+    "f6e63272-4b80-437b-8e27-71edecdf348d#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-bb14bfe91fd8ca8696c8-5",
+   "periode_fra": "1998-05-27",
+   "periode_til": "2013-08-09",
+   "senest_bekraeftet": "2013-08-09",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Skydebaner – forurening af jord og grundvand fra hagl, haglskåle, lerduer og patronhylstre",
+   "gaeldende_praksis": "Nævnet har konsekvent lagt til grund, at jernhagl, uopløselige plastichaglskåle og gængse lerduer af kalk og beg eller bitumen ikke medfører betydende forurening af jord eller grundvand. Begrundelsen er stoffernes tungtopløselighed eller uopløselighed samt vilkår om opsamling [048569dd-f336-481c-a0a0-65205d95e71e#rs5, b4375d6e-b990-423f-b7a5-54cb9778f833#rs4, b242ced1-577d-43b4-b38d-2a443cd37faf#rs8]. Standardvilkårene for skydebaner tager højde for forurening fra lerduer og patronhylstre [b242ced1-577d-43b4-b38d-2a443cd37faf#rs8, 364ec574-9ee8-4424-9fdf-c77c27b59562#rs6]. Der stilles kun supplerende krav mod blyforurening, hvis der er særlige forhold i den konkrete sag [364ec574-9ee8-4424-9fdf-c77c27b59562#rs6]. Afgørende er de tilladte typer ammunition og lerduer og vilkår om opsamling og lagring på befæstet areal.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "364ec574-9ee8-4424-9fdf-c77c27b59562#rs6",
+    "b242ced1-577d-43b4-b38d-2a443cd37faf#rs8",
+    "b4375d6e-b990-423f-b7a5-54cb9778f833#rs4"
+   ],
+   "stoettende": [
+    "048569dd-f336-481c-a0a0-65205d95e71e#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-bb14bfe91fd8ca8696c8-6",
+   "periode_fra": "2011-06-30",
+   "periode_til": "2018-05-16",
+   "senest_bekraeftet": "2018-05-16",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Beskyttelse af grundvand ved oplag og håndtering af affald og stoffer – tæt belægning og risikovurdering",
+   "gaeldende_praksis": "Nævnet accepterer krav om tæt belægning, når aktiviteten indebærer en ikke ubetydelig risiko for udvaskning, og lokaliteten er grundvandssårbar. Det gælder fx en knuseplads for beton og tegl over et meget sårbart grundvandsmagasin, hvor kravet ikke er uproportionalt [1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs2]. Det gælder også en påfyldningsplads for brændstof i et sårbart område med særlige drikkevandsinteresser, hvor nævnet lagde vægt på standardvilkår og Miljøstyrelsens orientering om belægninger [8d217cab-d540-4898-be83-2e5b17f06de9#rs6]. Det er tilstrækkeligt ud fra almindelig kendt viden at dokumentere en vis og ikke ubetydelig risiko for udvaskning. Der kræves ikke en konkret, fyldestgørende risikovurdering [1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs3]. Før godkendelse af udendørs oplag af affald skal grundvandssårbarheden og behovet for opsamling af regnvand vurderes [1672ba2d-f2d5-4ab3-881a-18af07f33a10#rs5]. Hvor oplaget sker på befæstet areal med kontrolleret afledning i overensstemmelse med standardvilkårene, er risikoen anset for håndteret [2b06014c-4601-4413-a264-b3533330b8b7#rs9]. Nævnet anfægter ikke myndighedens vurdering af tilstrækkelige opbevaringsvilkår [36de3cba-a978-4ffd-89c4-2b1f5360a700#rs7]. Abstrakte risici, fx mobilisering af tungmetaller ved pH-ændring i slagger, fører ikke til en anden vurdering uden konkrete holdepunkter [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs4]. Udfaldet afhænger af grundvandets sårbarhed, aktivitetens udvaskningspotentiale og de fastsatte indretningsvilkår.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs2",
+    "1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs3",
+    "8d217cab-d540-4898-be83-2e5b17f06de9#rs6"
+   ],
+   "stoettende": [
+    "1672ba2d-f2d5-4ab3-881a-18af07f33a10#rs5",
+    "2b06014c-4601-4413-a264-b3533330b8b7#rs9",
+    "36de3cba-a978-4ffd-89c4-2b1f5360a700#rs7",
+    "d549c8e0-e44a-4a32-89d4-245c25100bc9#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-bb14bfe91fd8ca8696c8-7",
+   "periode_fra": "2007-10-04",
+   "periode_til": "2022-01-31",
+   "senest_bekraeftet": "2022-01-31",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Overfladevand fra virksomheder – krav om rensning, udskiller og analyser",
+   "gaeldende_praksis": "Nævnet vurderer konkret, om afledning af overfladevand kræver yderligere vilkår. Udledes vandet direkte til et vandløb i ringe økologisk tilstand fra en større parkeringsplads uden olieudskiller, kan der kræves benzin- og olieudskiller på grund af risikoen for spild ved uheld [8d217cab-d540-4898-be83-2e5b17f06de9#rs7]. Kemiske analyser kræves ikke, når vandet kun forventes at indeholde stoffer fra en vejbelægning og renses via sandfang og udskiller med mulighed for isolering ved uheld [58eba328-0914-4a5c-9b8c-4d380102f061#rs3]. Udledning uden forudgående rensning er acceptabel, når det er sandsynliggjort, at grænseværdierne kan overholdes, og rensning skal ske, hvis de overskrides [bcc88655-11ee-43b7-b350-fddb2bc5042f#rs4]. Spildevandsvilkår, der henviser til en eksisterende udledningstilladelse, er tilstrækkelige, når en udvidelse ikke ændrer befæstningsgraden [12bd4423-06d6-4bdd-b2f8-4a22da63748c#rs7]. Udfaldet afhænger af recipientens tilstand, forureningspotentialet og eksisterende rensning og regulering.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "8d217cab-d540-4898-be83-2e5b17f06de9#rs7",
+    "bcc88655-11ee-43b7-b350-fddb2bc5042f#rs4",
+    "58eba328-0914-4a5c-9b8c-4d380102f061#rs3"
+   ],
+   "stoettende": [
+    "12bd4423-06d6-4bdd-b2f8-4a22da63748c#rs7"
+   ],
+   "afvigende": [],
+   "id": "pl-bb14bfe91fd8ca8696c8-8",
+   "periode_fra": "2010-12-21",
+   "periode_til": "2020-07-13",
+   "senest_bekraeftet": "2020-07-13",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Biogasanlæg – standardvilkår som tilstrækkelig beskyttelse af jord, grundvand og vandløb",
+   "gaeldende_praksis": "Nævnet finder, at standardvilkår om forebyggelse af udslip fra tankudstyr og om opsamling af spild i et system uden afløb til omgivelserne under normale omstændigheder udelukker risiko for forurening. Det gælder både nærliggende vandløb [9c7a9156-4c1c-48af-afd3-8167b59be074#rs3] og jord og grundvand i udkanten af et område med særlige drikkevandsinteresser. Placeringsspørgsmålet henvises til VVM-behandlingen [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs7]. Separat afledning af belastet vand, et forsinkelsesbassin med afspærring og volde er tilstrækkeligt i forhold til uheld og skybrud. Det tilkommer tilsynet at påse, at systemet etableres som forudsat [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs9]. Håndtering af overfladevand er omfattet af generel regulering og er et tilsynsspørgsmål. Supplerende vilkår skal begrundes [4fab157d-d835-4f97-af06-eb325e328da2#rs3].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "gaeldende",
+   "aktualitet_begrundelse": null,
+   "ledende": [
+    "b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs7",
+    "b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs9",
+    "4fab157d-d835-4f97-af06-eb325e328da2#rs3"
+   ],
+   "stoettende": [
+    "9c7a9156-4c1c-48af-afd3-8167b59be074#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-bb14bfe91fd8ca8696c8-9",
+   "periode_fra": "2014-04-01",
+   "periode_til": "2023-09-27",
+   "senest_bekraeftet": "2023-09-27",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Husdyrbrug – vilkår til beskyttelse af vandmiljø og drikkevand mod næringsstoffer",
+   "gaeldende_praksis": "Nævnet stiller eller fastholder næringsstofvilkår, når der er en konkret, dokumenteret risiko for vandmiljøet. Det gælder fx fosforbalance ved høj risiko for fosfortab på sandjord [9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs6]. Det gælder også efterafgrøder ud over det lovpligtige, når det fagligt er nødvendigt for at overholde en fastsat grænse for kvælstofudvaskning til en sø [eb1ca8c6-0c59-4592-8bd0-24bc6f6e6ea6#rs2]. En godkendelse uden vilkår, der sikrer en højt målsat badevandssø mod væsentlig fosfortilførsel, er mangelfuld [afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs4]. Indeholder godkendelsen allerede vilkår og kontrolkrav for kvælstof og fosfor, stilles der ikke yderligere vilkår om grundvandsmålinger, afstande eller vådområder [bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs6]. Der kræves ikke beskyttelseszone om en privat drikkevandsboring uden for nitratfølsomt område, da sådanne boringer er reguleret særskilt efter vandforsyningsloven [bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs5]. En begrænset mertilførsel af kvælstof er ikke i sig selv til hinder for miljømål, som håndteres i vand- og Natura 2000-planlægningen [e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs7].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Praksis bygger alene på afgørelser fra 2008-2010.",
+   "ledende": [
+    "9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs6",
+    "eb1ca8c6-0c59-4592-8bd0-24bc6f6e6ea6#rs2",
+    "bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs6"
+   ],
+   "stoettende": [
+    "afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs4",
+    "bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs5",
+    "e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs7"
+   ],
+   "afvigende": [],
+   "id": "pl-bb14bfe91fd8ca8696c8-10",
+   "periode_fra": "2008-06-09",
+   "periode_til": "2010-11-29",
+   "senest_bekraeftet": "2010-11-29",
+   "lovskift_efter": []
+  },
+  {
+   "titel": "Planers grænseværdier og allokeringsprincipper giver ikke retskrav på udledning",
+   "gaeldende_praksis": "En regionplan eller vandplan, der fastsætter en øvre grænse for fosforbelastningen af en sø, giver ikke dambrug en rettighed til en bestemt fosforudledning [461ec33b-3656-4cba-93c4-78c81d2f9aab#rs3, 6046ae83-9e17-4683-a154-be3ce543847b#rs3]. Tilsvarende kan en eventuel mulighed for myndigheden til at allokere en merreduktion af fosfor fra ét HELCOM-område til et andet ikke give ansøger et retskrav på tilladelse [3098d99e-dc6f-45fa-8b44-af120f065f96#rs4, d5d648f5-7eb2-4d83-9f38-52860f38562c#rs3].",
    "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "gaeldende",
@@ -175,118 +335,40 @@
     "3098d99e-dc6f-45fa-8b44-af120f065f96#rs4"
    ],
    "afvigende": [],
-   "id": "pl-bb14bfe91fd8ca8696c8-4",
+   "id": "pl-bb14bfe91fd8ca8696c8-11",
    "periode_fra": "2014-09-26",
    "periode_til": "2025-03-21",
    "senest_bekraeftet": "2025-03-21",
    "lovskift_efter": []
   },
   {
-   "titel": "Skydebaner — forurening af jord og grundvand fra hagl, haglskåle, lerduer og patronhylstre",
-   "gaeldende_praksis": "Nævnet har konsekvent fundet, at jernhagl, plastikhaglskåle og gængse lerduer af kalk og beg/bitumen ikke medfører betydende forurening af jord eller grundvand. Begrundelsen er stoffernes tungtopløselighed eller uopløselighed, at jernhagl omdannes til rust, og at der er vilkår om opsamling [048569dd-f336-481c-a0a0-65205d95e71e#rs5, b4375d6e-b990-423f-b7a5-54cb9778f833#rs4]. Når standardvilkårene for skydebaner er fastsat (nedslagsområde, oprydning, lagring på tæt belægning, opsamling af patronhylstre), anses de generelt at tage højde for forureningen [b242ced1-577d-43b4-b38d-2a443cd37faf#rs8]. Supplerende vilkår mod blyforurening kræver særlige forhold i den konkrete sag [364ec574-9ee8-4424-9fdf-c77c27b59562#rs6]. Afgørende er de tilladte typer hagl og lerduer og vilkår om opsamling.",
-   "udvikling": "Fra 2015 og 2018 forankres vurderingen i standardvilkårene for skydebaner [b242ced1-577d-43b4-b38d-2a443cd37faf#rs8, 364ec574-9ee8-4424-9fdf-c77c27b59562#rs6]. Det er en ændring af retsgrundlaget og ikke af resultatet.",
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "364ec574-9ee8-4424-9fdf-c77c27b59562#rs6",
-    "b4375d6e-b990-423f-b7a5-54cb9778f833#rs4"
-   ],
-   "stoettende": [
-    "048569dd-f336-481c-a0a0-65205d95e71e#rs5",
-    "b242ced1-577d-43b4-b38d-2a443cd37faf#rs8"
-   ],
-   "afvigende": [],
-   "id": "pl-bb14bfe91fd8ca8696c8-5",
-   "periode_fra": "2011-06-30",
-   "periode_til": "2018-05-16",
-   "senest_bekraeftet": "2018-05-16",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Deponeringsanlæg — vilkår om affaldstyper, grundvandsmonitering, perkolat, overfladevand og deponigas",
-   "gaeldende_praksis": "Vilkår for deponeringsanlæg fastsættes ud fra deponeringsbekendtgørelsen og Miljøstyrelsens vejledning om affaldsdeponering. I områder med drikkevandsinteresser kan affaldstyperne begrænses til affald, hvor det kan sandsynliggøres, at perkolatet er acceptabelt for grundvandet senest efter 30 år [65749cec-06f3-4549-a5da-0393b015ac7b#rs4]. Ved både sekundært og primært grundvandsmagasin skal der som udgangspunkt moniteres i begge, og kravet kan ikke fraviges, så længe der mangler data for det primære magasin [d472d7ae-37c1-4f3d-9fda-f9718b3f001a#rs3]. Klassificering af affald som mineralsk kræver dokumentation for TOC-indholdet [f6e63272-4b80-437b-8e27-71edecdf348d#rs4]. Vilkårskravene afgrænses efter deres formål. Krav om meteorologiske data forudsætter et anlæg med membran og perkolatopsamling [b31f2059-a413-425b-998b-18116b0b20c6#rs2]. Overfladevand fra skråninger afdækket med mindst 1 m lerjord skal ikke behandles som processpildevand [4ac5e68d-f4b1-49d9-93bf-5094b9a07dba#rs2]. Kan dannelse af deponigas ikke udelukkes på grund af organisk materiale, kan tilsynsmyndigheden forbeholdes adgang til at kræve en redegørelse [b31f2059-a413-425b-998b-18116b0b20c6#rs3]. Er myndighedens begrundelse for grundvandsforholdene tilstrækkelig, kan en ny etape godkendes [8e957c48-3235-4f92-8a30-9949eacd469e#rs1]. Proportionalitet indgår også: vægtanlæg blev ikke krævet på en losseplads med kort restlevetid [65749cec-06f3-4549-a5da-0393b015ac7b#rs5].",
-   "udvikling": "Afgørelserne er truffet under vejledning nr. 9/1997, deponeringsbekendtgørelsen af 2001 og den reviderede bekendtgørelse nr. 252 af 2009. Verserende sager behandles efter den reviderede bekendtgørelse [8e957c48-3235-4f92-8a30-9949eacd469e#rs1]. Udsagnene viser ingen egentlig praksisændring.",
+   "titel": "Oplag af stabiliseret slam – anvendelse af standardvilkår",
+   "gaeldende_praksis": "Oplag af stabiliseret slam til jordbrugsformål for flere brugere, eller i større mængder end brugeren selv kan anvende i indeværende og kommende vækstsæson, er omfattet af standardvilkårene i godkendelsesbekendtgørelsens bilag 5, afsnit 21. Myndigheden er forpligtet til at fastsætte vilkår i overensstemmelse hermed [5dba9144-e252-4702-ac97-e322832a6873#rs1]. Et standardvilkår i kantet parentes fastsættes efter en konkret vurdering. Vilkåret om overdækning efter fyldning og tømning forudsætter dog en tidsgrænse i hele dage og ikke krav om straks-overdækning [71478f01-b1f7-4240-bf81-57bd2400513e#rs5]. En tømningsgrænse fastsat ud fra ansøgers oplyste tømningstid er accepteret, uden grænse for løbende fyldning [7e80eb42-f51d-4ba8-8a5c-394b3056619a#rs3].",
+   "udvikling": null,
    "styrke": "begyndende",
    "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2013 og anvender den dagældende deponeringsbekendtgørelse af 2001.",
+   "aktualitet_begrundelse": "Den nyeste afgørelse fra 2020 anvendte den dagældende standardvilkårsbekendtgørelse fra 2014.",
    "ledende": [
-    "d472d7ae-37c1-4f3d-9fda-f9718b3f001a#rs3",
-    "65749cec-06f3-4549-a5da-0393b015ac7b#rs4",
-    "b31f2059-a413-425b-998b-18116b0b20c6#rs2"
+    "5dba9144-e252-4702-ac97-e322832a6873#rs1",
+    "71478f01-b1f7-4240-bf81-57bd2400513e#rs5"
    ],
    "stoettende": [
-    "f6e63272-4b80-437b-8e27-71edecdf348d#rs4",
-    "8e957c48-3235-4f92-8a30-9949eacd469e#rs1",
-    "4ac5e68d-f4b1-49d9-93bf-5094b9a07dba#rs2",
-    "b31f2059-a413-425b-998b-18116b0b20c6#rs3",
-    "65749cec-06f3-4549-a5da-0393b015ac7b#rs5"
+    "7e80eb42-f51d-4ba8-8a5c-394b3056619a#rs3"
    ],
    "afvigende": [],
-   "id": "pl-bb14bfe91fd8ca8696c8-6",
-   "periode_fra": "1998-05-27",
-   "periode_til": "2013-08-09",
-   "senest_bekraeftet": "2013-08-09",
+   "id": "pl-bb14bfe91fd8ca8696c8-12",
+   "periode_fra": "2012-04-23",
+   "periode_til": "2020-12-18",
+   "senest_bekraeftet": "2020-12-18",
    "lovskift_efter": []
   },
   {
-   "titel": "Beskyttelse af jord og grundvand ved oplag og aktiviteter — sårbarhed, tæt belægning og standardvilkår",
-   "gaeldende_praksis": "Kravene til grundvandsbeskyttelse afhænger af lokalitetens grundvandssårbarhed og aktivitetens risiko. Før godkendelse af udendørs oplag af affald skal grundvandssårbarheden vurderes, fordi oplaget kan give perkolat. Behovet for opsamling af regnvand vurderes sammen med vilkår om affaldets art [1672ba2d-f2d5-4ab3-881a-18af07f33a10#rs5]. Over meget sårbare grundvandsmagasiner er det ikke uproportionalt at kræve tæt belægning under fx en knuseplads for beton og tegl [1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs2] eller en påfyldningsplads for brændstof [8d217cab-d540-4898-be83-2e5b17f06de9#rs6]. Det er tilstrækkeligt ud fra almindelig kendt viden at dokumentere en vis og ikke ubetydelig risiko for udvaskning; en fuld konkret risikovurdering kræves ikke [1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs3]. Er der fastsat forebyggende vilkår og opsamlingsvilkår svarende til standardvilkårene, eller oplagres der på befæstet areal med kontrolleret afledning, anses risikoen under normale omstændigheder for udelukket [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs7, 2b06014c-4601-4413-a264-b3533330b8b7#rs9]. Nævnet tilsidesætter heller ikke myndighedens vurdering af, at vilkår om kemikalie- og affaldsopbevaring er tilstrækkelige [36de3cba-a978-4ffd-89c4-2b1f5360a700#rs7]. Teoretiske risici, fx pH-ændring i slagger, fører ikke til en anden vurdering uden holdepunkter i sagen [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs4]. Afgørende er sårbarhed og drikkevandsinteresser, dokumenteret udvaskningsrisiko og om befæstelse og opsamling er sikret.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs2",
-    "1b8e32bb-a306-4fbc-b542-13a89d87c4d1#rs3",
-    "8d217cab-d540-4898-be83-2e5b17f06de9#rs6",
-    "2b06014c-4601-4413-a264-b3533330b8b7#rs9"
-   ],
-   "stoettende": [
-    "36de3cba-a978-4ffd-89c4-2b1f5360a700#rs7",
-    "1672ba2d-f2d5-4ab3-881a-18af07f33a10#rs5",
-    "b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs7",
-    "d549c8e0-e44a-4a32-89d4-245c25100bc9#rs4"
-   ],
-   "afvigende": [],
-   "id": "pl-bb14bfe91fd8ca8696c8-7",
-   "periode_fra": "2007-10-04",
-   "periode_til": "2022-01-31",
-   "senest_bekraeftet": "2022-01-31",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Overfladevand og spild fra virksomheder — behov for vilkår om rensning, analyser og udskillere",
-   "gaeldende_praksis": "Nævnet vurderer konkret, om eksisterende foranstaltninger og regulering beskytter recipienten tilstrækkeligt. Kemiske analyser af overfladevand kræves ikke, når vandet kun svarer til afløb fra en vejbelægning og renses via sandfang og udskiller med mulighed for isolering ved uheld [58eba328-0914-4a5c-9b8c-4d380102f061#rs3]. Udledning af overskudsvand uden forudgående rensning kan accepteres, når overholdelse af grænseværdierne er sandsynliggjort og rensning er pålagt ved overskridelse [bcc88655-11ee-43b7-b350-fddb2bc5042f#rs4]. Ved biogasanlæg er standardvilkår om forebyggelse af udslip og opsamling uden afløb tilstrækkelige til at beskytte et nærliggende vandløb [9c7a9156-4c1c-48af-afd3-8167b59be074#rs3]. Det samme gælder separat afledning, forsinkelsesbassin med afspærring og volde, hvor tilsynsmyndigheden påser etableringen [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs9]. Henviser godkendelsen til en eksisterende udledningstilladelse, og ændrer udvidelsen ikke befæstelsen, er vilkårene tilstrækkelige [12bd4423-06d6-4bdd-b2f8-4a22da63748c#rs7]. Håndtering af overfladevand, der er omfattet af generel regulering, er et tilsynsspørgsmål, og supplerende vilkår skal begrundes [4fab157d-d835-4f97-af06-eb325e328da2#rs3]. Omvendt kan der stilles krav om benzin- og olieudskiller, når en større parkeringsplads afvandes direkte til et vandløb i ringe økologisk tilstand [8d217cab-d540-4898-be83-2e5b17f06de9#rs7]. Udfaldet afhænger af recipientens tilstand, direkte afledning og eksisterende rense- og sikringsforanstaltninger.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "8d217cab-d540-4898-be83-2e5b17f06de9#rs7",
-    "b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs9",
-    "4fab157d-d835-4f97-af06-eb325e328da2#rs3"
-   ],
-   "stoettende": [
-    "58eba328-0914-4a5c-9b8c-4d380102f061#rs3",
-    "bcc88655-11ee-43b7-b350-fddb2bc5042f#rs4",
-    "9c7a9156-4c1c-48af-afd3-8167b59be074#rs3",
-    "12bd4423-06d6-4bdd-b2f8-4a22da63748c#rs7"
-   ],
-   "afvigende": [],
-   "id": "pl-bb14bfe91fd8ca8696c8-8",
-   "periode_fra": "2010-12-21",
-   "periode_til": "2023-09-27",
-   "senest_bekraeftet": "2023-09-27",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Udlederkrav for stoffer og baggrundskoncentrationen i recipienten",
-   "gaeldende_praksis": "Når det skal eftervises, at miljøkvalitetskrav kan opfyldes, skal stoffets eksisterende koncentration i vandområdet indgå. Forhøjede baggrundskoncentrationer giver mindre råderum for yderligere udledning. Udlederkrav, der kun regulerer differensen mellem indtagsvand og udledt vand, er derfor ikke tilstrækkelige [b7f30b00-39ef-4086-b851-eb6e09acd26b#rs2]. Er der ikke fastsat kvalitetskrav for et stof (jern), og afviger koncentrationen i udledningen ikke markant fra fortyndingsvandet, har nævnet ikke tilsidesat vurderingen af, at udlederkrav ikke er nødvendige [a18befff-c791-40f3-a252-37ca59fb83c5#rs10]. Praksis er sparsom.",
+   "titel": "Udlederkrav og eksisterende baggrundskoncentration i recipienten",
+   "gaeldende_praksis": "Når det skal eftervises, at miljøkvalitetskrav kan opfyldes, skal stoffets eksisterende koncentration i vandområdet indgå. Udlederkrav, der kun regulerer differensen mellem indtagsvand og udledt vand, sikrer ikke mod signifikante effekter og kan ikke opretholdes [b7f30b00-39ef-4086-b851-eb6e09acd26b#rs2]. Hvor der ikke er fastsat kvalitetskrav for stoffet (jern), og koncentrationen i udledningen ikke afviger markant fra fortyndingsvandet, har nævnet accepteret, at der ikke fastsættes udlederkrav [a18befff-c791-40f3-a252-37ca59fb83c5#rs10]. Praksis bygger på én central afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
+   "aktualitet": "usikker",
+   "aktualitet_begrundelse": "Den centrale afgørelse er fra 2016.",
    "ledende": [
     "b7f30b00-39ef-4086-b851-eb6e09acd26b#rs2"
    ],
@@ -294,56 +376,10 @@
     "a18befff-c791-40f3-a252-37ca59fb83c5#rs10"
    ],
    "afvigende": [],
-   "id": "pl-bb14bfe91fd8ca8696c8-9",
+   "id": "pl-bb14bfe91fd8ca8696c8-13",
    "periode_fra": "2013-12-20",
    "periode_til": "2016-12-06",
    "senest_bekraeftet": "2016-12-06",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Husdyrgodkendelser — vilkår om kvælstof og fosfor af hensyn til vandmiljø og drikkevand",
-   "gaeldende_praksis": "Nævnet har opretholdt skærpede vilkår, når der er et konkret fagligt grundlag. Vilkår om efterafgrøder ud over det lovpligtige krav blev fastholdt, fordi de var nødvendige for at overholde en fastsat grænse for kvælstofudvaskning til en sø [eb1ca8c6-0c59-4592-8bd0-24bc6f6e6ea6#rs2]. Vilkår om fosforbalance er accepteret ved høj risiko for fosfortab på sandjord [9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs6]. En godkendelse er mangelfuld, hvis den ikke sikrer, at en højt målsat badevandssø ikke tilføres fosfor i væsentligt omfang [afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs4]. Omvendt stilles der ikke yderligere vilkår om grundvandsmålinger, afstande eller kontrol af vådområder, når godkendelsen allerede indeholder kvælstof- og fosforvilkår [bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs6]. Der stilles heller ikke vilkår om beskyttelseszone om en privat drikkevandsboring uden for nitratfølsomt område, da sådanne boringer reguleres efter vandforsyningslovens regler [bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs5]. En begrænset mertilførsel af kvælstof kunne ikke i sig selv hindre opfyldelse af miljømål, og foranstaltninger henvises til vand- og Natura 2000-planlægningen [e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs7].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2008-2010, så praksis er ikke bekræftet i nyere tid.",
-   "ledende": [
-    "eb1ca8c6-0c59-4592-8bd0-24bc6f6e6ea6#rs2",
-    "9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs6",
-    "bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs6"
-   ],
-   "stoettende": [
-    "bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs5",
-    "afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs4",
-    "e5b2d47f-aace-4efc-af73-435e30f5c3f9#rs7"
-   ],
-   "afvigende": [],
-   "id": "pl-bb14bfe91fd8ca8696c8-10",
-   "periode_fra": "2008-06-09",
-   "periode_til": "2010-11-29",
-   "senest_bekraeftet": "2010-11-29",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Afgrænsning af listepunkter og standardvilkår i godkendelsesbekendtgørelsen",
-   "gaeldende_praksis": "Ved vurderingen af, om et anlæg er omfattet af et listepunkt, lægges den størst sandsynligt mulige kapacitet til grund, uanset om den udnyttes [9029fce2-623e-4700-a23c-8c014acfee73#rs2]; citatet kunne dog ikke verificeres. Oplag af stabiliseret slam til jordbrugsformål for flere brugere, eller i større mængde end brugeren selv kan anvende, er omfattet af standardvilkårene i bilag 5, afsnit 21, og myndigheden er forpligtet til at fastsætte vilkår herefter [5dba9144-e252-4702-ac97-e322832a6873#rs1]. En permanent udbringningstank med pumpehus til kartoffelvaskevand er anset for omfattet af K 212, dog uden nærmere begrundelse [8a911d4d-1ca0-464a-a17f-053ee1972706#rs2]. Opfyld i et inddæmmet og tømt område er hverken deponi eller opfyldning i overfladevand efter 5.1 k. Listepunkt 5.4 er ikke relevant ved nyttiggørelse, 5.5 forudsætter midlertidig opbevaring af farligt affald, og K 201 indeholder ingen 10-tons-grænse [edeb8c53-23ff-42a2-b471-15f4306a0641#rs6]. Hvert listepunkt er kun belyst af en enkelt afgørelse.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "edeb8c53-23ff-42a2-b471-15f4306a0641#rs6",
-    "5dba9144-e252-4702-ac97-e322832a6873#rs1"
-   ],
-   "stoettende": [
-    "8a911d4d-1ca0-464a-a17f-053ee1972706#rs2",
-    "9029fce2-623e-4700-a23c-8c014acfee73#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-bb14bfe91fd8ca8696c8-11",
-   "periode_fra": "2008-01-03",
-   "periode_til": "2024-12-17",
-   "senest_bekraeftet": "2024-12-17",
    "lovskift_efter": []
   }
  ]
