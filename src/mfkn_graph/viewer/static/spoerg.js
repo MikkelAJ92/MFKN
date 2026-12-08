@@ -136,8 +136,9 @@ function bm25(ix, q, maks = 10, filter) {
 let SOEGEIX;
 async function soegeindeks() {
   if (SOEGEIX) return SOEGEIX;
-  const ft = await MFKN.hent("fuldtekst");
+  const [ft, nab] = await Promise.all([MFKN.hent("fuldtekst"), MFKN.hent("naboer").catch(() => null)]);
   SOEGEIX = {
+    nab, // semantiske naboer: nab.afg[i] = [[afg, %]..], [[pl, %]..]]; nab.pl[j] = [[pl, %]..], [[afg, %]..]]
     afg: bygBm25(IX.afg.map((r, i) => `${r[3]} ${r[3]} ${r[1]} ${r[5].map(u => IX.lovomraader[u]).join(" ")} ${ft.afg[i] || ""}`)),
     pl: bygBm25(IX.pl.map((r, i) => `${r[1]} ${r[1]} ${ft.pl[i] || ""}`)),
     ft,
@@ -181,7 +182,45 @@ async function bestemmelseInfo(b) {
 }
 
 // lokale søgninger -> materiale til Claude (praksislinjer og afgørelser, med markører)
-async function bygPakke(plan, doc, status) {
+// semantisk udvidelse: de stærkeste træf trækker deres naboer med (vægtet med lighed)
+function udvid(ix, plS, afgS) {
+  if (!ix.nab) return 0;
+  const add = (m, k, v) => m.set(k, (m.get(k) || 0) + v);
+  const topP = [...plS].sort((a, b) => b[1] - a[1]).slice(0, 12), topA = [...afgS].sort((a, b) => b[1] - a[1]).slice(0, 12);
+  const foer = plS.size + afgS.size;
+  for (const [j, sc] of topP) {
+    const [pp, pa] = ix.nab.pl[j] || [[], []];
+    pp.forEach(([k, l]) => { if (IX.pl[k][8] < 0) add(plS, k, sc * .35 * l / 100); });
+    pa.slice(0, 4).forEach(([a, l]) => add(afgS, a, sc * .25 * l / 100));
+  }
+  for (const [a, sc] of topA) {
+    const [aa, ap] = ix.nab.afg[a] || [[], []];
+    aa.slice(0, 5).forEach(([k, l]) => add(afgS, k, sc * .35 * l / 100));
+    ap.forEach(([j, l]) => { if (IX.pl[j][8] < 0) add(plS, j, sc * .3 * l / 100); });
+  }
+  return plS.size + afgS.size - foer;
+}
+
+// Claude (hurtig model) vælger de mest relevante blandt kandidaterne; fejler det, bruges søgescoren
+async function udvaelg(sample, signal, plan, plIds, afgIds, ix) {
+  const pk = plIds.map((j, n) => `p${n}: ${pl(j).titel} — ${afkort(ix.ft.pl[j], 160)}`);
+  const ak = afgIds.map((a, n) => `a${n}: ${afg(a).jnr.split(",")[0]} (${aar(afg(a).dato)}) ${afkort(afg(a).titel, 130)} — ${afkort(ix.ft.afg[a], 120)}`);
+  const svar = await sample.json(`Du udvælger materiale til en juridisk analyse af praksis fra Miljø- og Fødevareklagenævnet.
+SPØRGSMÅL: ${plan.spoergsmaal}
+${plan.beskrivelse ? `SAGEN: ${plan.beskrivelse}\n` : ""}${plan.soegninger?.length ? `PROBLEMSTILLINGER: ${plan.soegninger.join("; ")}\n` : ""}
+Vælg de praksislinjer (højst 24) og afgørelser (højst 16), der er mest relevante for at besvare spørgsmålet, mest relevante først. Udelad det, der kun ligner på ordene. Svar kun med JSON: {"praksislinjer": ["p3", "p0"], "afgoerelser": ["a5"]}
+
+PRAKSISLINJER:
+${pk.join("\n")}
+
+AFGØRELSER:
+${ak.join("\n")}`, { modelTier: "quick", signal });
+  const vaelg = (liste, praefiks, ids, maks) => [...new Set((Array.isArray(liste) ? liste : []).map(x => String(x).trim())
+    .filter(x => x.startsWith(praefiks)).map(x => ids[+x.slice(1)]).filter(x => x != null))].slice(0, maks);
+  return { pl: vaelg(svar && svar.praksislinjer, "p", plIds, 24), afg: vaelg(svar && svar.afgoerelser, "a", afgIds, 16) };
+}
+
+async function bygPakke(plan, doc, status, sample, signal) {
   const ix = await soegeindeks();
   const plS = new Map(), afgS = new Map(), bests = [];
   const add = (m, k, v) => m.set(k, (m.get(k) || 0) + v);
@@ -198,9 +237,24 @@ async function bygPakke(plan, doc, status) {
     bm25(ix.pl, q, 10, j => IX.pl[j][8] < 0).forEach(([j], n) => add(plS, j, 2 - n * .12));
     bm25(ix.afg, q, 8).forEach(([a], n) => add(afgS, a, 1.5 - n * .12));
   }
-  const plIds = [...plS].sort((a, b) => b[1] - a[1]).slice(0, 24).map(x => x[0]);
-  const afgIds = [...afgS].sort((a, b) => b[1] - a[1]).slice(0, 16).map(x => x[0]);
-  status?.(`Fandt ${bests.length} bestemmelser, ${plIds.length} praksislinjer og ${afgIds.length} afgørelser`);
+  const nye = udvid(ix, plS, afgS);
+  const kandP = [...plS].sort((a, b) => b[1] - a[1]).slice(0, 70).map(x => x[0]);
+  const kandA = [...afgS].sort((a, b) => b[1] - a[1]).slice(0, 50).map(x => x[0]);
+  status?.(`Fandt ${bests.length} bestemmelser og ${kandP.length} praksislinjer og ${kandA.length} afgørelser som kandidater` +
+    (nye ? ` (${nye} via lignende sager)` : ""));
+  let plIds = kandP.slice(0, 24), afgIds = kandA.slice(0, 16);
+  if (sample && (kandP.length > 24 || kandA.length > 16)) {
+    status?.("Claude udvælger de mest relevante kandidater");
+    try {
+      const v = await udvaelg(sample, signal, plan, kandP, kandA, ix);
+      if (v.pl.length >= 5) plIds = v.pl;
+      if (v.afg.length >= 3) afgIds = v.afg;
+      status?.(`Udvalgt: ${plIds.length} praksislinjer og ${afgIds.length} afgørelser`);
+    } catch (err) {
+      if (err && (err.code === "cancelled" || LUK_FOR.has(err.code))) throw err;
+      status?.("Udvælgelsen mislykkedes – bruger søgningens rækkefølge");
+    }
+  }
   const linjer = [];
   if (bests.length) linjer.push("BESTEMMELSER (fundet i dokumentet/spørgsmålet):",
     ...bests.map(b => `{best:${IX.best[b][0]}} – ${IX.best[b][2]} afgørelser, ${IX.best[b][3]} praksislinjer`), "");
@@ -244,9 +298,16 @@ function vaerktoejer(st) {
         const ix = await soegeindeks();
         const fra = +inp.fra_aar || 0;
         const lex = soeg(q, 5);
-        const afgIds = [...new Set([...lex.afg.ids.filter(a => !fra || +aar(IX.afg[a][2]) >= fra),
-          ...bm25(ix.afg, q, 12, a => !fra || +aar(IX.afg[a][2]) >= fra).map(x => x[0])])].slice(0, 12);
-        const plIds = [...new Set([...lex.pl.ids, ...bm25(ix.pl, q, 10, j => IX.pl[j][8] < 0).map(x => x[0])])].slice(0, 10);
+        const okAar = a => !fra || +aar(IX.afg[a][2]) >= fra;
+        const afgOrd = [...new Set([...lex.afg.ids.filter(okAar), ...bm25(ix.afg, q, 12, okAar).map(x => x[0])])].slice(0, 9);
+        const plOrd = [...new Set([...lex.pl.ids, ...bm25(ix.pl, q, 10, j => IX.pl[j][8] < 0).map(x => x[0])])].slice(0, 7);
+        // semantisk: naboer til de bedste ordtræf fylder listerne op
+        const nabP = ix.nab ? [...plOrd.slice(0, 3).flatMap(j => ix.nab.pl[j][0]), ...afgOrd.slice(0, 3).flatMap(a => ix.nab.afg[a][1])]
+          .sort((x, y) => y[1] - x[1]).map(x => x[0]).filter(j => IX.pl[j][8] < 0) : [];
+        const nabA = ix.nab ? [...afgOrd.slice(0, 3).flatMap(a => ix.nab.afg[a][0]), ...plOrd.slice(0, 3).flatMap(j => ix.nab.pl[j][1])]
+          .sort((x, y) => y[1] - x[1]).map(x => x[0]).filter(okAar) : [];
+        const afgIds = [...new Set([...afgOrd, ...nabA])].slice(0, 12);
+        const plIds = [...new Set([...plOrd, ...nabP])].slice(0, 10);
         const ud = { praksislinjer: plIds.map(plKort), afgoerelser: afgIds.map(afgKort),
           bestemmelser: lex.best.ids.slice(0, 5).map(b => IX.best[b][0]) };
         sete([...ud.praksislinjer.map(x => x.id), ...ud.afgoerelser.map(x => x.id)]);
@@ -265,6 +326,23 @@ function vaerktoejer(st) {
           nyeste_afgoerelser: afgs.map(([a, hj]) => ({ ...afgKort(a), ...(hj ? { hjemmel: true } : {}) })),
           lovskift: (d.lovskift || []).map(([dato, t]) => `${dato}: ${t}`) };
         sete([...ud.praksislinjer.map(x => x.id), ...ud.nyeste_afgoerelser.map(x => x.id)]);
+        return passer(ud);
+      } },
+    { name: "hent_lignende",
+      description: "Find afgørelser og praksislinjer, der indholdsmæssigt ligner en given afgørelse eller praksislinje (semantisk lighed beregnet ud fra teksternes betydning, ikke ordene). Brug det til at finde sammenlignelige sager, også når de bruger andre ord. Angiv id fra {afg:...} eller {pl:...}.",
+      inputSchema: { type: "object", properties: { id: { type: "string" } }, required: ["id"] },
+      async execute(inp) {
+        const ix = await soegeindeks();
+        if (!ix.nab) throw new Error("Lighedsdata er ikke tilgængelige i denne eksport.");
+        const id = String(inp.id || "").replace(/^\{?(afg|pl):|\}$/g, "").trim();
+        let aa, pp, navn;
+        if (afgIdx.has(id)) { const i = afgIdx.get(id); [aa, pp] = ix.nab.afg[i]; navn = afg(i).jnr.split(",")[0]; }
+        else if (plIdx.has(id)) { const j = plIdx.get(id); [pp, aa] = ix.nab.pl[j]; navn = afkort(pl(j).titel, 60); }
+        else throw new Error(`Ukendt id '${id}'.`);
+        log(`Finder sager, der ligner ${navn}`);
+        const ud = { afgoerelser: aa.slice(0, 8).map(([a, l]) => ({ ...afgKort(a), lighed: l })),
+          praksislinjer: pp.filter(([j]) => IX.pl[j][8] < 0).slice(0, 5).map(([j, l]) => ({ ...plKort(j), lighed: l })) };
+        sete([...ud.afgoerelser.map(x => x.id), ...ud.praksislinjer.map(x => x.id)]);
         return passer(ud);
       } },
     { name: "hent_praksislinjer",
@@ -350,6 +428,7 @@ const REGLER = `Du er research-assistent for miljøkonsulenter og svarer på dan
 Regler:
 - Byg kun udsagn om praksis på praksislinjer og afgørelser, du har set i materialet eller i værktøjssvar. Gæt aldrig id'er, journalnumre eller datoer.
 - Henvis med markørerne præcis som i data: {pl:<id>} for praksislinjer, {afg:<id>} for afgørelser og {best:<nøgle>} for bestemmelser. Siden laver dem om til links med journalnummer og titel, så skriv ikke journalnummeret ved siden af markøren.
+- Søgningen er ordbaseret; brug flere formuleringer og hent_lignende for at finde sammenlignelige sager, der bruger andre ord.
 - Praksislinjer er maskinlavede synteser. Underbyg vigtige konklusioner med konkrete afgørelser (slå dem op med hent_afgoerelser eller hent_praksislinjer, når det betyder noget for svaret).
 - Vær opmærksom på aktualitet: lovskift efter afgørelserne, praksislinjer med "Usikker"/"Forladt" eller advarsler, og gamle afgørelser. Sig det, når det har betydning.
 - Henvis til brugerens dokument med side- eller delnummer, fx "(Side 12)".
@@ -573,7 +652,7 @@ function spoergUI(sample, limits) {
           bestemmelser: Array.isArray(plan.bestemmelser) ? plan.bestemmelser.map(String) : [],
           soegninger: Array.isArray(plan.soegninger) ? plan.soegninger.map(String) : [] };
         trin("Søger i praksisdata" + (SP.plan.soegninger.length ? `: ${SP.plan.soegninger.slice(0, 6).join(" · ")}` : ""));
-        SP.pakke = await bygPakke(SP.plan, SP.doc, trin);
+        SP.pakke = await bygPakke(SP.plan, SP.doc, trin, sample, ctl.signal);
         SP.set = new Set(SP.pakke.set);
         SP.foersteSpm = q;
       }

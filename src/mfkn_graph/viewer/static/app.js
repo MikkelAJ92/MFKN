@@ -309,6 +309,7 @@ async function afgSide(id) {
   const d = await afgDetalje(i);
   const url = `https://mfkn.naevneneshus.dk/afgoerelse/${a.id}`;
   const net = el("div");
+  const lignende = el("div", {}, el("p", { class: "meta" }, "Henter …"));
   const venstre = [
     kort(el("h2", {}, "Henvisninger"), net),
     d.rs ? kort(el("h2", {}, `Retsspørgsmål (${d.rs.length})`), el("p", { class: "meta" }, "Maskinlavet analyse. Citaterne er kontrolleret mod afgørelsens tekst."),
@@ -334,6 +335,7 @@ async function afgSide(id) {
       d.domstol ? el("tr", {}, el("td", { class: "meta" }, "Domstol"), el("td", {}, "Indbragt for domstolene")) : null))) : null,
     d.pl ? kort(el("h2", {}, `Indgår i praksislinjer (${d.pl.length})`), el("ul", { class: "liste" }, d.pl.map(([j, r]) => el("li", {},
       el("div", { class: "meta" }, ROLLE[r] || ""), plLink(j))))) : null,
+    kort(el("h2", {}, "Lignende afgørelser"), el("p", { class: "meta" }, "Ligner i indhold (beregnet ud fra teksternes betydning), uanset om sagerne henviser til hinanden."), lignende),
     d.best ? kort(el("h2", {}, "Bestemmelser"), el("p", { class: "meta" }, "Fed: anvendt som hjemmel."),
       el("div", { class: "chips" }, d.best.slice(0, 30).map(([b, hj]) => el("a", { class: "chip", href: `#/best/${encodeURIComponent(best(b).key)}`, style: hj ? "font-weight:600" : null }, best(b).label)))) : null,
   ];
@@ -344,6 +346,11 @@ async function afgSide(id) {
       el("a", { class: "chip", href: url, target: "_blank", rel: "noopener" }, "Læs afgørelsen på mfkn.naevneneshus.dk ↗")),
     el("div", { class: "gitter" }, el("div", {}, venstre), el("div", {}, hoejre)));
   henvisningsnet(net, i, d);
+  MFKN.hent("naboer").then(nb => {
+    const aa = ((nb.afg || [])[i] || [[]])[0];
+    fyld(lignende, aa.length ? el("ul", { class: "liste" }, aa.slice(0, 6).map(([j]) => afgRaekke(j)))
+      : el("p", { class: "meta" }, "Ingen tydeligt lignende afgørelser."));
+  }).catch(() => lignende.closest(".kort")?.remove());
 }
 
 function henvisningsnet(boks, i, d) {

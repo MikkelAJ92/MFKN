@@ -75,3 +75,17 @@ def test_lovorden_sorterer_efter_lov_og_paragraf():
     assert [r["key"] for r in sorted(rader, key=E.lovorden)] == [
         "affaldsloven § 2", "miljøbeskyttelsesloven § 5", "miljøbeskyttelsesloven § 19", "miljøbeskyttelsesloven § 19 a",
         "miljøbeskyttelsesloven § 42", "miljøbeskyttelsesloven bilag 1", "affaldsbekendtgørelsen § 4", "habitatdirektivet art. 6"]
+
+
+def test_naboer_beregn():
+    import numpy as np
+    from mfkn_graph.viewer import naboer as N
+    afg_vec = N.afg_vektorer(
+        [{"a": "a1", "e": [1, 0, 0]}, {"a": "a1", "e": [1, 0.1, 0]}, {"a": "a2", "e": [0.95, 0.2, 0]}, {"a": "a3", "e": [0, 0, 1]}],
+        [{"a": "a2", "e": [1, 0, 0]}])
+    assert abs(float(np.linalg.norm(afg_vec["a1"])) - 1) < 1e-6
+    r = N.beregn(["a1", "a2", "a3", "a4"], ["p1", "p2"], afg_vec, {"p1": [2, 0, 0], "p2": [0, 0, 3]})
+    assert [j for j, _ in r["afg"][0][0]] == [1]          # a1 ligner a2, ikke sig selv eller a3
+    assert r["afg"][0][1][0][0] == 0 and r["afg"][2][1][0] == [1, 100]  # tværs: a3 -> p2
+    assert r["afg"][3] == [[], []]                         # uden vektor
+    assert r["pl"][0][0] == [] and [j for j, _ in r["pl"][0][1]] == [0, 1]

@@ -325,11 +325,12 @@ def skriv(model: dict[str, Any], ud: Path) -> dict[str, Any]:
                          encoding="utf-8")
             stoerrelse += f.stat().st_size
             filer += 1
-    if "fuld" in model:  # hentes kun af Spørg-siden
-        f = ud / "data" / "fuldtekst.js"
-        f.write_text(_js("fuldtekst", model["fuld"]), encoding="utf-8")
-        stoerrelse += f.stat().st_size
-        filer += 1
+    for navn, noegle in (("fuldtekst", "fuld"), ("naboer", "naboer")):  # hentes først, når de bruges
+        if noegle in model:
+            f = ud / "data" / f"{navn}.js"
+            f.write_text(_js(navn, model[noegle]), encoding="utf-8")
+            stoerrelse += f.stat().st_size
+            filer += 1
     ix = model["indeks"]
     return {"mappe": str(ud), "afgoerelser": len(ix["afg"]), "praksislinjer": len(ix["pl"]),
             "bestemmelser": len(ix["best"]), "eksterne_sager": len(ix["ekstern"]), "datafiler": filer,
@@ -338,6 +339,12 @@ def skriv(model: dict[str, Any], ud: Path) -> dict[str, Any]:
 
 def eksporter(ud: Path) -> dict[str, Any]:
     t0 = time.time()
-    stats = skriv(byg(hent_rader()), ud)
+    model = byg(hent_rader())
+    try:
+        from . import naboer
+        model["naboer"] = naboer.hent_og_beregn([r[0] for r in model["indeks"]["afg"]], [r[0] for r in model["indeks"]["pl"]])
+    except Exception as e:  # siden virker også uden (så falder Spørg tilbage til ordsøgning)
+        log.warning("semantiske naboer kunne ikke beregnes: %s", e)
+    stats = skriv(model, ud)
     stats["sekunder"] = round(time.time() - t0, 1)
     return stats
