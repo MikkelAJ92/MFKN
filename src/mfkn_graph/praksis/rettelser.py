@@ -85,3 +85,46 @@ def anvend(grupper: list[dict[str, Any]], rettelser: list[dict[str, Any]] | None
     if stats["ukendt_linje"]:
         log.warning("%d rettelser til praksislinjer, der ikke findes (længere)", stats["ukendt_linje"])
     return stats
+
+
+_SET_GRAF = """
+UNWIND $rows AS row
+MATCH (p:Praksislinje {id: row.id})
+SET p += row.felter, p.qa = row.qa
+WITH p, row
+CALL (p, row) { WITH p, row WHERE row.embedding IS NOT NULL
+  CALL db.create.setNodeVectorProperty(p, 'embedding', row.embedding) }
+RETURN count(p) AS n"""
+
+
+def anvend_i_graf(uri: str | None = None, user: str | None = None, password: str | None = None,
+                  database: str | None = None) -> dict[str, int]:
+    """Læg rettelserne direkte på Praksislinje-noderne i en graf, der allerede er indlæst (uden at køre hele
+    load-praksis igen). Linjer med ændret titel/gældende praksis får ny embedding."""
+    from neo4j import GraphDatabase
+
+    from . import run
+
+    grupper = run.laes_praksislinjer()
+    stats = anvend(grupper)
+    rows = []
+    for g in grupper:
+        for l in g["linjer"]:
+            if l.get("qa"):
+                felter = {k: l[k] for k in l["qa"]["rettet"]}
+                rows.append({"id": l["id"], "felter": felter, "qa": json.dumps(l["qa"], ensure_ascii=False),
+                             "tekst": f"{l['titel']}\n{l['gaeldende_praksis']}"
+                             if {"titel", "gaeldende_praksis"} & set(felter) else None})
+    tekster = [r["tekst"] for r in rows if r["tekst"]]
+    if tekster:
+        from ..search.embed import embed_passages
+        vecs = iter(embed_passages(tekster))
+        for r in rows:
+            r["embedding"] = list(map(float, next(vecs))) if r["tekst"] else None
+    for r in rows:
+        r.pop("tekst")
+        r.setdefault("embedding", None)
+    drv = GraphDatabase.driver(uri or config.NEO4J_URI, auth=(user or config.NEO4J_USER, password or config.NEO4J_PASSWORD))
+    with drv, drv.session(database=database or config.NEO4J_DATABASE) as s:
+        stats["i_graf"] = s.run(_SET_GRAF, rows=rows).single()["n"]
+    return stats
