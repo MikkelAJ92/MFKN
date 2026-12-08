@@ -50,11 +50,57 @@ def passage_text(c: Chunk) -> str:
     return f"{h}\n{c.tekst}" if h else c.tekst
 
 
+CACHE_FIL = config.DATA_DIR / "cache" / "embeddings.sqlite"
+_CACHE_DEL = 512  # beregnede vektorer gemmes i cachen for hver så mange tekster (overlever afbrydelser)
+
+
+def _cache():
+    """SQLite-cache {sha1(model, tekst): float32-vektor}. None hvis den ikke kan åbnes."""
+    import sqlite3
+
+    try:
+        CACHE_FIL.parent.mkdir(parents=True, exist_ok=True)
+        db = sqlite3.connect(CACHE_FIL)
+        db.execute("CREATE TABLE IF NOT EXISTS emb (k TEXT PRIMARY KEY, v BLOB)")
+        return db
+    except Exception as e:  # pragma: no cover - fx skrivebeskyttet disk
+        log.warning("embedding-cache kan ikke bruges: %s", e)
+        return None
+
+
 def embed_passages(texts: list[str], batch_size: int = 32, model: str | None = None) -> list[list[float]]:
+    """Embeddings for tekster. Allerede beregnede vektorer hentes fra en cache på disken (data/cache), så en
+    afbrudt eller gentaget kørsel (load-praksis, embed) kun beregner det, der mangler."""
+    import hashlib
+
+    import numpy as np
+
     name = model or config.EMBEDDING_MODEL
     pre = "passage: " if _is_e5(name) else ""
-    m = get_model(name)
-    return [v.tolist() for v in m.embed([pre + t for t in texts], batch_size=batch_size)]
+    keys = [hashlib.sha1(f"{name}\0{pre}{t}".encode("utf-8")).hexdigest() for t in texts]
+    db = _cache()
+    fundet: dict[str, list[float]] = {}
+    if db is not None:
+        unikke = list(dict.fromkeys(keys))
+        for i in range(0, len(unikke), 900):
+            del_ = unikke[i:i + 900]
+            for k, v in db.execute(f"SELECT k, v FROM emb WHERE k IN ({','.join('?' * len(del_))})", del_):
+                fundet[k] = np.frombuffer(v, dtype=np.float32).tolist()
+    mangler = [(k, t) for k, t in dict(zip(keys, texts)).items() if k not in fundet]
+    if mangler:
+        log.info("embeddings: %d fra cache, %d beregnes", len(fundet), len(mangler))
+        m = get_model(name)
+        for i in range(0, len(mangler), _CACHE_DEL):
+            del_ = mangler[i:i + _CACHE_DEL]
+            vecs = [np.asarray(v, dtype=np.float32) for v in m.embed([pre + t for _, t in del_], batch_size=batch_size)]
+            for (k, _), v in zip(del_, vecs):
+                fundet[k] = v.tolist()
+            if db is not None:
+                db.executemany("INSERT OR REPLACE INTO emb VALUES (?, ?)", [(k, v.tobytes()) for (k, _), v in zip(del_, vecs)])
+                db.commit()
+    if db is not None:
+        db.close()
+    return [fundet[k] for k in keys]
 
 
 def embed_query(text: str, model: str | None = None) -> list[float]:
