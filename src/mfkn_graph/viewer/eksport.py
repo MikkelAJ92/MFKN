@@ -311,7 +311,7 @@ def skriv(model: dict[str, Any], ud: Path) -> dict[str, Any]:
     for f in STATIC.iterdir():
         if f.is_file():
             shutil.copy2(f, ud / f.name)
-        elif f.is_dir() and not f.name.startswith(("_", ".")):  # lib/: pdf.js og mammoth til Spørg-siden
+        elif f.is_dir() and not f.name.startswith(("_", ".")):  # evt. undermapper med statiske filer
             shutil.copytree(f, ud / f.name, dirs_exist_ok=True)
     stoerrelse = 0
     filer = 1

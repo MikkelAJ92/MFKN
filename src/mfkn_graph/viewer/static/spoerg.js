@@ -6,18 +6,6 @@
 const SAMPLE = window.claude && typeof window.claude.use === "function"
   ? window.claude.use("sample").catch(() => null) : Promise.resolve(null);
 
-// ------------------------------------------------------------------ biblioteker (hentes først ved upload)
-const scripts = {};
-function hentScript(src) {
-  return scripts[src] || (scripts[src] = new Promise((ok, fejl) => {
-    const s = document.createElement("script");
-    s.src = src;
-    s.onload = ok;
-    s.onerror = () => { delete scripts[src]; fejl(new Error(`Kunne ikke hente ${src}`)); };
-    document.head.appendChild(s);
-  }));
-}
-
 // ------------------------------------------------------------------ dokumenter -> dele {nr, titel, tekst}
 const MAKS_DEL = 12000;
 const ryd = t => t.replace(/­/g, "").replace(/[ \t]+/g, " ").replace(/ *\n */g, "\n").replace(/\n{3,}/g, "\n\n").trim();
@@ -37,60 +25,26 @@ function delStor(titel, tekst) { // del for store afsnit op ved afsnitsskift
 function nummerer(dele) { return dele.filter(d => d.tekst.trim()).map((d, n) => ({ nr: n + 1, titel: d.titel, tekst: d.tekst })); }
 
 async function laesPdf(fil) {
-  await hentScript("lib/pdf.min.js");
-  const lib = window.pdfjsLib;
-  lib.GlobalWorkerOptions.workerSrc = "lib/pdf.worker.min.js";
-  const pdf = await lib.getDocument({ data: new Uint8Array(await fil.arrayBuffer()), isEvalSupported: false,
-                                      disableFontFace: true, useSystemFonts: false }).promise;
-  const dele = [];
-  for (let n = 1; n <= pdf.numPages; n++) {
-    const s = await pdf.getPage(n);
-    const tc = await s.getTextContent();
-    let t = "", slut = null, y = null;
-    for (const it of tc.items) {
-      if (!("str" in it)) continue;
-      const x = it.transform[4], ny = it.transform[5];
-      if (y != null && Math.abs(ny - y) > 2 && !t.endsWith("\n")) t += "\n";
-      else if (slut != null && x - slut > 1.5 && !t.endsWith(" ") && !t.endsWith("\n") && !it.str.startsWith(" ")) t += " ";
-      t += it.str;
-      if (it.hasEOL) t += "\n";
-      slut = x + it.width; y = ny;
-    }
-    t = ryd(t).replace(/\n+(?=[a-zæøå(])/g, " "); // linjer, der fortsætter en sætning, samles
+  const sider = await DokumentLaeser.pdf(await fil.arrayBuffer());
+  const dele = sider.map((raa, n) => {
+    const t = ryd(raa).replace(/\n+(?=[a-zæøå(])/g, " "); // linjer, der fortsætter en sætning, samles
     const foerste = (t.split("\n").find(l => l.trim().length > 3) || "").slice(0, 70);
-    dele.push({ titel: `Side ${n}${foerste ? `: ${foerste}` : ""}`, tekst: t });
-    s.cleanup();
-  }
+    return { titel: `Side ${n + 1}${foerste ? `: ${foerste}` : ""}`, tekst: t };
+  });
   const tegn = dele.reduce((s, d) => s + d.tekst.length, 0);
-  if (tegn < 50 * pdf.numPages && tegn < 2000)
-    throw new Error("PDF'en indeholder næsten ingen tekst – den er sandsynligvis scannet. Brug en PDF med tekst eller Word-filen.");
-  await pdf.destroy();
-  return { type: "PDF", enhed: "side", dele: nummerer(dele.map(d => ({ titel: d.titel, tekst: d.tekst }))) };
+  if (!sider.length) throw new Error("Kunne ikke finde siderne i PDF'en. Brug Word-filen, eller indsæt teksten nedenfor.");
+  if (tegn < 50 * sider.length && tegn < 2000)
+    throw new Error("PDF'en indeholder næsten ingen læsbar tekst – den er måske scannet eller bruger skrifttyper, siden ikke kan afkode. Brug Word-filen, eller indsæt teksten nedenfor.");
+  // tjek for uafkodet tekst (mange kontroltegn eller private tegn)
+  const alle = dele.map(d => d.tekst).join("");
+  const skidt = (alle.match(/[\u0000-\u0008\u000e-\u001f\ue000-\uf8ff\ufffd]/g) || []).length;
+  if (skidt > alle.length * .1)
+    throw new Error("Teksten i PDF'en kunne ikke afkodes ordentligt. Brug Word-filen, eller indsæt teksten nedenfor.");
+  return { type: "PDF", enhed: "side", dele: nummerer(dele) };
 }
 
 async function laesDocx(fil) {
-  await hentScript("lib/mammoth.browser.min.js");
-  const m = window.mammoth;
-  const { value } = await m.convertToHtml({ arrayBuffer: await fil.arrayBuffer() },
-    { convertImage: m.images.imgElement(() => ({ src: "" })) });
-  const doc = new DOMParser().parseFromString(value, "text/html"); // fortolkes kun, indsættes aldrig i siden
-  const raa = [];
-  let cur = { titel: "Indledning", tekst: "" };
-  for (const n of doc.body.children) {
-    const t = n.tagName;
-    if (/^H[1-3]$/.test(t)) {
-      if (cur.tekst.trim()) raa.push(cur);
-      cur = { titel: n.textContent.trim().slice(0, 120) || "Afsnit", tekst: "" };
-    } else if (t === "TABLE") {
-      cur.tekst += [...n.querySelectorAll("tr")].map(r => [...r.children].map(c => c.textContent.trim()).join(" | ")).join("\n") + "\n\n";
-    } else if (t === "UL" || t === "OL") {
-      cur.tekst += [...n.querySelectorAll("li")].map(li => "- " + li.textContent.trim()).join("\n") + "\n\n";
-    } else {
-      const x = n.textContent.trim();
-      if (x) cur.tekst += (/^H[4-6]$/.test(t) ? `${x}:` : x) + "\n\n";
-    }
-  }
-  if (cur.tekst.trim()) raa.push(cur);
+  const raa = await DokumentLaeser.docx(await fil.arrayBuffer());
   return { type: "Word", enhed: "del", dele: nummerer(raa.flatMap(d => delStor(d.titel, ryd(d.tekst)))) };
 }
 
@@ -567,12 +521,24 @@ function spoergUI(sample, limits) {
     try {
       SP.doc = await laesFil(fil);
       nulstil();
+      tegnDok();
     } catch (e) {
       SP.doc = null;
-      fejl.replaceChildren(el("p", { class: "advarsler" }, String(e.message || e)));
+      tegnDok();
+      fyld(dokInfo, el("p", { class: "advarsler" }, String(e.message || e)));
+      indsaet.open = true;
     }
-    tegnDok();
   }
+  const indsaetTekst = el("textarea", { rows: 6, placeholder: "Indsæt teksten fra dokumentet her" });
+  const indsaet = el("details", { class: "indsaet" }, el("summary", {}, "Indsæt tekst i stedet"), indsaetTekst,
+    el("div", { class: "raekke" }, el("button", { class: "knap", type: "button", onclick: () => {
+      const t = indsaetTekst.value.trim();
+      if (!t || SP.travl) return;
+      SP.doc = Object.assign(laesTekst(t), { navn: "Indsat tekst" });
+      SP.doc.tegn = SP.doc.dele.reduce((n, x) => n + x.tekst.length, 0);
+      indsaetTekst.value = ""; indsaet.open = false;
+      nulstil(); tegnDok();
+    } }, "Brug teksten")));
   filinput.addEventListener("change", () => vaelgFil(filinput.files[0]));
   drop.addEventListener("dragover", e => { e.preventDefault(); drop.classList.add("over"); });
   drop.addEventListener("dragleave", () => drop.classList.remove("over"));
@@ -657,7 +623,7 @@ function spoergUI(sample, limits) {
   SP.ui.travl(SP.travl);
   tegnDok();
   tegnSamtale();
-  return el("div", {}, kort(el("h2", {}, "Dokument (valgfrit)"), drop, dokInfo),
+  return el("div", {}, kort(el("h2", {}, "Dokument (valgfrit)"), drop, dokInfo, indsaet),
     kort(el("h2", {}, "Spørgsmål"), forslag, form, fejl, kanTools ? null : el("p", { class: "meta" }, "Denne visning kan ikke køre opslagsværktøjerne, så Claude svarer kun ud fra det materiale, siden finder på forhånd.")),
     samtale);
 }
