@@ -46,6 +46,25 @@ const ekstern = e => { const r = IX.ekstern[e]; return { key: r[0], tekst: r[1],
 const afgDetalje = i => MFKN.hent(`a/${pad2(afg(i).spand)}`).then(d => d[i] || {});
 const plDetalje = i => MFKN.hent(`p/${pad2(pl(i).spand)}`).then(d => d[i] || {});
 const bestDetalje = i => MFKN.hent(`b/${pad2(best(i).spand)}`).then(d => d[i] || {});
+// nævnets begrundelse: data/t/NN.js er base64(gzip(json)) for hele spandet; pakkes ud én gang pr. spand
+const _tSpand = new Map();
+async function begrundelse(i) {
+  const sp = afg(i).spand;
+  if (!_tSpand.has(sp)) _tSpand.set(sp, MFKN.hent(`t/${pad2(sp)}`).then(async b64 => {
+    if (typeof b64 !== "string" || !b64 || typeof DecompressionStream === "undefined") return {};
+    const bytes = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+    return JSON.parse(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text());
+  }));
+  const r = (await _tSpand.get(sp))[i];
+  return r ? { tekst: r[0], kunVurdering: !!r[1] } : null;
+}
+function begrundelseVisning(tekst) {
+  return tekst.split("\n\n").flatMap(blok => {
+    const linjer = blok.split("\n");
+    const h = linjer[0].startsWith("## ") ? el("h3", {}, linjer.shift().slice(3)) : null;
+    return [h, ...linjer.filter(Boolean).map(l => el("p", {}, l))];
+  });
+}
 let afgIdx, plIdx, bestIdx;
 
 // ------------------------------------------------------------------ DOM-hjælpere (tekst sættes altid med textContent)
@@ -335,7 +354,21 @@ async function afgSide(id) {
   const url = `https://mfkn.naevneneshus.dk/afgoerelse/${a.id}`;
   const net = el("div");
   const lignende = el("div", {}, el("p", { class: "meta" }, "Henter …"));
+  const begrBoks = el("div", { class: "begrundelse" });
+  const begrKort = kort(el("details", { class: "begr" },
+    el("summary", {}, el("h2", { style: "display:inline" }, "Nævnets begrundelse"), el("span", { class: "meta" }, " · vis teksten")),
+    begrBoks));
+  begrKort.querySelector("details").addEventListener("toggle", function () {
+    if (!this.open || begrBoks.dataset.hentet) return;
+    begrBoks.dataset.hentet = "1";
+    fyld(begrBoks, el("p", { class: "meta" }, "Henter …"));
+    begrundelse(i).then(b => fyld(begrBoks, !b ? el("p", { class: "meta" }, "Teksten er ikke med i eksporten.") : [
+      el("p", { class: "meta" }, b.kunVurdering ? "Nævnets vurdering og afgørelse, uddraget af afgørelsens tekst. Fodnoter er udeladt." : "Afgørelsen har ingen genkendelige afsnitsoverskrifter, så hele teksten vises. Fodnoter er udeladt.",
+        " ", el("a", { href: url, target: "_blank", rel: "noopener" }, "Hele afgørelsen ↗")),
+      begrundelseVisning(b.tekst)])).catch(() => fyld(begrBoks, el("p", { class: "meta" }, "Teksten kunne ikke hentes.")));
+  });
   const venstre = [
+    begrKort,
     kort(el("h2", {}, "Henvisninger"), net),
     d.rs ? kort(el("h2", {}, `Retsspørgsmål (${d.rs.length})`), el("p", { class: "meta" }, "Maskinlavet analyse. Citaterne er kontrolleret mod afgørelsens tekst."),
       d.rs.map((r, n) => el("div", { class: "rs", id: `rs${n + 1}` },

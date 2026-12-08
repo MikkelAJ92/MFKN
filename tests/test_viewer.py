@@ -89,3 +89,20 @@ def test_naboer_beregn():
     assert r["afg"][0][1][0][0] == 0 and r["afg"][2][1][0] == [1, 100]  # tværs: a3 -> p2
     assert r["afg"][3] == [[], []]                         # uden vektor
     assert r["pl"][0][0] == [] and [j for j, _ in r["pl"][0][1]] == [0, 1]
+
+
+def test_begrundelse_tekst_og_pakning():
+    from mfkn_graph.viewer import begrundelse as B
+
+    html = ("<h2>1. Sagens oplysninger</h2><p>Kommunen gav tilladelse.</p>"
+            "<h2>2. Nævnets bemærkninger</h2><p>Nævnet finder, at overløbet kræver tilladelse.[1]</p>"
+            "<h2>3. Nævnets afgørelse</h2><p>Afgørelsen stadfæstes.</p>")
+    t, kun = B.tekst(html)
+    assert kun
+    assert "Kommunen gav" not in t
+    assert "## 2. Nævnets bemærkninger" in t and "kræver tilladelse." in t and "[1]" not in t
+    assert "Afgørelsen stadfæstes." in t
+    t2, kun2 = B.tekst("<p>En kort afgørelse uden overskrifter.</p>")
+    assert not kun2 and "kort afgørelse" in t2
+    d = {3: [t, 1]}
+    assert B.pak_ud(B.pak(d)) == {"3": [t, 1]}

@@ -7,9 +7,10 @@ helst statisk webserver. Data ligger som JavaScript-filer (JSONP), fordi browser
     data/a/NN.js          detaljer for afgørelser (spand NN), fx retsspørgsmål og henvisninger
     data/p/NN.js          detaljer for praksislinjer (udsagn, lovskift, overlap)
     data/b/NN.js          detaljer for bestemmelser (afgørelser og praksislinjer)
+    data/t/NN.js          nævnets begrundelse i fuld tekst (gzip+base64, samme spand som data/a), se begrundelse.py
 
 Afgørelser, praksislinjer og bestemmelser refereres med deres plads i indekset (heltal), så filerne er små.
-Selve afgørelsesteksten eksporteres ikke; viewer'en linker til afgørelsen på mfkn.naevneneshus.dk.
+Af selve afgørelsesteksten eksporteres kun nævnets begrundelse; viewer'en linker til hele afgørelsen på mfkn.naevneneshus.dk.
 """
 from __future__ import annotations
 
@@ -26,6 +27,7 @@ from typing import Any
 
 from ..praksis import efterbehandling, lovhistorik
 from ..tools import db
+from . import begrundelse
 
 log = logging.getLogger(__name__)
 
@@ -325,6 +327,13 @@ def skriv(model: dict[str, Any], ud: Path) -> dict[str, Any]:
                          encoding="utf-8")
             stoerrelse += f.stat().st_size
             filer += 1
+    if "t" in model:  # nævnets begrundelse, komprimeret
+        (ud / "data" / "t").mkdir()
+        for n in range(SPANDE["a"]):
+            f = ud / "data" / "t" / f"{n:02d}.js"
+            f.write_text(_js(f"t/{n:02d}", begrundelse.pak(model["t"].get(n, {}))), encoding="utf-8")
+            stoerrelse += f.stat().st_size
+            filer += 1
     for navn, noegle in (("fuldtekst", "fuld"), ("naboer", "naboer")):  # hentes først, når de bruges
         if noegle in model:
             f = ud / "data" / f"{navn}.js"
@@ -345,6 +354,10 @@ def eksporter(ud: Path) -> dict[str, Any]:
         model["naboer"] = naboer.hent_og_beregn([r[0] for r in model["indeks"]["afg"]], [r[0] for r in model["indeks"]["pl"]])
     except Exception as e:  # siden virker også uden (så falder Spørg tilbage til ordsøgning)
         log.warning("semantiske naboer kunne ikke beregnes: %s", e)
+    try:
+        model["t"] = begrundelse.byg([(r[0], r[8]) for r in model["indeks"]["afg"]])
+    except Exception as e:  # siden virker også uden
+        log.warning("begrundelser kunne ikke bygges: %s", e)
     stats = skriv(model, ud)
     stats["sekunder"] = round(time.time() - t0, 1)
     return stats

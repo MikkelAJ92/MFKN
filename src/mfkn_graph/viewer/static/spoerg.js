@@ -391,6 +391,23 @@ function vaerktoejer(st) {
         }
         return passer(ud);
       } },
+    { name: "hent_begrundelse",
+      description: "Hent nævnets begrundelse (afsnittene med nævnets vurdering og afgørelse) i fuld tekst for én afgørelse. Brug den, når du vil citere eller kontrollere præcis hvad nævnet lagde vægt på. Lange tekster kommer i dele: brug fra_tegn fra svaret for at læse videre.",
+      inputSchema: { type: "object", properties: { id: { type: "string" }, fra_tegn: { type: "integer", description: "Start ved dette tegn (valgfrit, til lange tekster)" } }, required: ["id"] },
+      async execute(inp) {
+        const id = String(inp.id || "").replace(/^\{?afg:|\}$/g, "").trim();
+        const i = afgIdx.get(id);
+        if (i == null) throw new Error("Afgørelsen findes ikke: " + id);
+        const a = afg(i);
+        log(`Læser nævnets begrundelse i ${a.jnr.split(",")[0]}`);
+        const b = await begrundelse(i).catch(() => null);
+        if (!b) return { id, fejl: "Teksten er ikke med i datasættet. Brug hent_afgoerelser for resumé og retsspørgsmål." };
+        sete([a.id]);
+        const fra = Math.max(0, +inp.fra_tegn || 0), DEL = 18000;
+        const del = b.tekst.slice(fra, fra + DEL);
+        return { id: a.id, jnr: a.jnr, dato: a.dato, titel: a.titel, indhold: b.kunVurdering ? "nævnets vurdering og afgørelse" : "hele afgørelsen (ingen afsnitsoverskrifter)",
+          tegn_i_alt: b.tekst.length, fra_tegn: fra, tekst: del, naeste_fra_tegn: fra + DEL < b.tekst.length ? fra + DEL : undefined };
+      } },
   ];
   if (st.doc && st.doc.tegn > HELT_MED) {
     const doc = st.doc;
@@ -431,7 +448,7 @@ Regler:
 - Byg kun udsagn om praksis på praksislinjer og afgørelser, du har set i materialet eller i værktøjssvar. Gæt aldrig id'er, journalnumre eller datoer.
 - Henvis med markørerne præcis som i data: {pl:<id>} for praksislinjer, {afg:<id>} for afgørelser og {best:<nøgle>} for bestemmelser. Siden laver dem om til links med journalnummer og titel, så skriv ikke journalnummeret ved siden af markøren.
 - Søgningen er ordbaseret; brug flere formuleringer og hent_lignende for at finde sammenlignelige sager, der bruger andre ord.
-- Praksislinjer er maskinlavede synteser. Underbyg vigtige konklusioner med konkrete afgørelser (slå dem op med hent_afgoerelser eller hent_praksislinjer, når det betyder noget for svaret).
+- Praksislinjer er maskinlavede synteser. Underbyg vigtige konklusioner med konkrete afgørelser (slå dem op med hent_afgoerelser eller hent_praksislinjer, når det betyder noget for svaret). Brug hent_begrundelse, når du vil citere nævnet ordret eller kontrollere præcis hvad nævnet lagde vægt på; citér kun ordret fra tekst, du har fået.
 - Vær opmærksom på aktualitet: lovskift efter afgørelserne, praksislinjer med "Usikker"/"Forladt" eller advarsler, og gamle afgørelser. Sig det, når det har betydning.
 - Henvis til brugerens dokument med side- eller delnummer, fx "(Side 12)".
 - Siger data ikke noget om spørgsmålet, så sig det klart i stedet for at fylde ud med almen viden. Almen juridisk viden må gerne bruges som baggrund, men skal holdes adskilt fra det, praksis viser.

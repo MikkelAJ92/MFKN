@@ -193,3 +193,8 @@ details.lov .tabel { margin: .4rem 0 .3rem; }
 .indsaet summary { cursor: pointer; color: var(--link); font-size: .9rem; }
 .indsaet textarea { width: 100%; margin-top: .4rem; padding: .5rem .7rem; border: 1px solid var(--axis); border-radius: 8px;
                     background: var(--page); font: inherit; color: inherit; resize: vertical; }
+details.begr > summary { color: var(--ink); list-style-position: outside; }
+details.begr > summary h2 { margin: 0; }
+.begrundelse { max-height: 70vh; overflow: auto; margin-top: .6rem; padding-right: .4rem; }
+.begrundelse h3 { font-size: .98rem; margin: 1rem 0 .3rem; }
+.begrundelse p { margin: 0 0 .55rem; line-height: 1.55; }
