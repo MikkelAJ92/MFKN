@@ -384,10 +384,59 @@ def _rs_vektorer(tekster: dict[str, str], embed_fn=None) -> dict[str, Any]:
     return {i: cache[h[i]] for i in tekster}
 
 
+TOLERANCE = 1.25  # stabil inddeling: en eksisterende gruppe/klynge må vokse hertil (× max_gruppe), før den deles om
+
+
+def eksisterende_anker() -> dict[tuple[str, str], dict[int | None, set[str]]]:
+    """Den inddeling, de gemte trin 2-resultater bygger på: {(type, key): {klynge (None = udelt): {rs-id}}}."""
+    anker: dict[tuple[str, str], dict[int | None, set[str]]] = defaultdict(dict)
+    for r in laes_praksislinjer(kun_ok=False):
+        g = r.get("gruppe") or {}
+        if g.get("type") and g.get("key") is not None and r.get("input_ids"):
+            anker[(g["type"], g["key"])][g.get("klynge")] = set(r["input_ids"])
+    return dict(anker)
+
+
+def _stabil_inddeling(rids: list[str], gamle: dict[int | None, set[str]], vektorer, max_gruppe: int):
+    """Fordel en gruppes udsagn efter den eksisterende inddeling: kendte udsagn bliver i deres klynge, nye lægges i
+    den klynge, hvis centroide de ligner mest. -> (klynger som lister af indeks i rids, antal klynger) eller None,
+    hvis den gamle inddeling ikke kan bruges (ingen overlap, eller en klynge vokser ud over tolerancen)."""
+    import numpy as np
+
+    if None in gamle:  # udelt gruppe: behold udelt, så længe den ikke er vokset for meget
+        return ([list(range(len(rids)))], 0) if len(rids) <= max_gruppe * TOLERANCE else None
+    nr = sorted(k for k in gamle if k is not None)
+    if not nr or max(nr) != len(nr):
+        return None
+    hjem = {i: k for k in nr for i in gamle[k]}
+    klynger: dict[int, list[int]] = {k: [] for k in nr}
+    nye = []
+    for j, i in enumerate(rids):
+        (klynger[hjem[i]] if i in hjem else nye).append(j)
+    if not any(klynger.values()):
+        return None
+    if nye:
+        def norm(v):
+            v = np.asarray(v, dtype="float64")
+            return v / max(np.linalg.norm(v), 1e-12)
+        cen = {k: norm(np.mean([norm(vektorer[rids[j]]) for j in m], axis=0)) for k, m in klynger.items() if m}
+        for j in nye:
+            v = norm(vektorer[rids[j]])
+            klynger[max(cen, key=lambda k: float(cen[k] @ v))].append(j)
+    if max(len(m) for m in klynger.values()) > max_gruppe * TOLERANCE:
+        return None
+    return [sorted(klynger[k]) for k in nr], len(nr)
+
+
 def byg_grupper(analyser: dict[str, dict[str, Any]], min_udsagn: int = 3, embed_fn=None,
-                max_gruppe: int = MAX_GRUPPE) -> list[dict[str, Any]]:
+                max_gruppe: int = MAX_GRUPPE,
+                anker: dict[tuple[str, str], dict[int | None, set[str]]] | None = None) -> list[dict[str, Any]]:
     """Gruppér retsspørgsmål efter lovfamilie (lovhistorik: samme regulering på tværs af reformer), ellers efter
     bestemmelse (dagældende lov), uden bestemmelse efter emne; klyngedel store grupper. Udsagn står kronologisk.
+
+    Med `anker` (se `eksisterende_anker`) er inddelingen stabil: grupper og klynger, der allerede har et resultat,
+    beholdes, og nye udsagn lægges ind i dem, så kun grupper med nye udsagn skal syntetiseres igen. Uden anker
+    (eller når en gruppe er vokset ud over tolerancen) klyngedeles der forfra.
 
     -> [{id, navn, type, key, klynge, udsagn:[{id, dato, udfald, spoergsmaal, praksisudsagn, vaegt, citat_verificeret,
     afgoerende_fakta, bestemmelser}]}]"""
@@ -410,7 +459,8 @@ def byg_grupper(analyser: dict[str, dict[str, Any]], min_udsagn: int = 3, embed_
             else:
                 for e in meta.get("emner") or []:
                     grp[("emne", e)].append(rid)
-    store = {i for rids in grp.values() if len(set(rids)) > max_gruppe for i in rids}
+    anker = anker or {}
+    store = {i for g, rids in grp.items() if len(set(rids)) > max_gruppe or len(anker.get(g, {})) > 1 for i in rids}
     vektorer = _rs_vektorer({i: f"{rader[i]['spoergsmaal']} {rader[i]['praksisudsagn']}" for i in sorted(store)},
                             embed_fn) if store else {}
     ud: list[dict[str, Any]] = []
@@ -418,9 +468,18 @@ def byg_grupper(analyser: dict[str, dict[str, Any]], min_udsagn: int = 3, embed_
         rids = sorted(dict.fromkeys(rids), key=lambda i: (str(rader[i]["dato"] or "9999"), i))  # kronologisk
         if len(rids) < min_udsagn:
             continue
-        if len(rids) > max_gruppe:
-            kl = klyngedel([vektorer[i] for i in rids], max_gruppe)
+        stabil = _stabil_inddeling(rids, anker[(typ, key)], vektorer, max_gruppe) if (typ, key) in anker else None
+        if stabil and stabil[1] == 0:  # udelt gruppe, der stadig er inden for tolerancen
+            navn = _gruppe_navn(typ, key)
+            ud.append({"id": _gruppe_id(navn), "navn": navn, "type": typ, "key": key, "klynge": None,
+                       "udsagn": [rader[i] for i in rids]})
+            continue
+        if stabil or len(rids) > max_gruppe:
+            kl = stabil[0] if stabil else klyngedel([vektorer[i] for i in rids], max_gruppe)
             for j, idxs in enumerate(kl, 1):
+                if not idxs:  # en klynge, hvis udsagn alle er forsvundet
+                    continue
+                idxs = sorted(idxs)  # rids er kronologiske, så indeksorden er kronologisk
                 navn = f"{_gruppe_navn(typ, key)} (klynge {j}/{len(kl)})"
                 ud.append({"id": _gruppe_id(navn), "navn": navn, "type": typ, "key": key, "klynge": j,
                            "udsagn": [rader[rids[i]] for i in idxs]})
@@ -549,7 +608,8 @@ def praksislinjer(min_udsagn: int = 3, model: str | None = None, mode: str = "ba
     max_tokens = max_tokens or config.PRAKSISLINJER_MAX_TOKENS
     llm.pris_for(model)
     an = analyser if analyser is not None else laes_analyser()
-    grupper = byg_grupper(an, min_udsagn, embed_fn)
+    # stabil inddeling: byg videre på de gemte resultaters grupper/klynger (ikke ved --force)
+    grupper = byg_grupper(an, min_udsagn, embed_fn, anker=None if force else eksisterende_anker())
     by_id = {g["id"]: g for g in grupper}
     out(f"{len(an)} analyser → {len(grupper)} grupper/klynger (≥ {min_udsagn} udsagn).")
 

@@ -563,6 +563,34 @@ class TestTrin2:
         assert sum(len(x["udsagn"]) for x in g) == 200
         assert len({x["id"] for x in g}) == len(g)
 
+    def test_stabil_inddeling_beholder_klynger_ved_nye_udsagn(self):
+        import numpy as np
+        def embed(texts):
+            return [np.eye(4)[hash(t) % 4] + 0.01 * (i % 7) for i, t in enumerate(texts)]
+        an = {f"a{i:03d}": _an_rec(f"a{i:03d}") for i in range(200)}
+        g1 = run.byg_grupper(an, 3, embed_fn=embed, max_gruppe=60)
+        anker = {}
+        for g in g1:
+            anker.setdefault((g["type"], g["key"]), {})[g["klynge"]] = {u["id"] for u in g["udsagn"]}
+        nye = {f"b{i:03d}": _an_rec(f"b{i:03d}") for i in range(5)}
+        g2 = run.byg_grupper({**an, **nye}, 3, embed_fn=embed, max_gruppe=60, anker=anker)
+        assert [g["id"] for g in g2] == [g["id"] for g in g1]  # samme klynger og navne
+        foer = {g["id"]: {u["id"] for u in g["udsagn"]} for g in g1}
+        efter = {g["id"]: {u["id"] for u in g["udsagn"]} for g in g2}
+        assert all(foer[k] <= efter[k] for k in foer)  # ingen udsagn er flyttet
+        aendret = [k for k in foer if foer[k] != efter[k]]
+        assert 1 <= len(aendret) <= 5 and sum(len(efter[k] - foer[k]) for k in foer) == 5
+        # uden anker klyngedeles der forfra
+        assert sum(len(g["udsagn"]) for g in run.byg_grupper({**an, **nye}, 3, embed_fn=embed, max_gruppe=60)) == 205
+
+    def test_stabil_udelt_gruppe_inden_for_tolerance(self):
+        an = {f"a{i:02d}": _an_rec(f"a{i:02d}") for i in range(10)}
+        g1 = run.byg_grupper(an, 3, max_gruppe=10)
+        anker = {(g1[0]["type"], g1[0]["key"]): {None: {u["id"] for u in g1[0]["udsagn"]}}}
+        an2 = {**an, "b1": _an_rec("b1"), "b2": _an_rec("b2")}
+        g2 = run.byg_grupper(an2, 3, max_gruppe=10, anker=anker)  # 12 <= 10 * 1,25: forbliver udelt
+        assert len(g2) == 1 and g2[0]["id"] == g1[0]["id"] and len(g2[0]["udsagn"]) == 12
+
     def _linje(self, **kw):
         d = {"titel": "T", "gaeldende_praksis": "Praksis [a0#rs1]", "udvikling": None, "styrke": "begyndende",
              "aktualitet": "gaeldende", "aktualitet_begrundelse": None, "ledende": ["a0#rs1"], "stoettende": ["a1#rs1"], "afvigende": []}
