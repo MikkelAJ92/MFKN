@@ -2,10 +2,10 @@
  "id": "3c178cb2-007b-48b6-8587-937c0b643e55",
  "model": "claude-opus-5-5",
  "prompt_version": "praksis-v3",
- "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "batch_id": "msgbatch_01A1ZsY45UjtQRdcpJs89XsY",
  "usage": {
-  "input_tokens": 294,
-  "output_tokens": 326,
+  "input_tokens": 14180,
+  "output_tokens": 3396,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 5518
  },
@@ -24,27 +24,210 @@
    "Miljøvurdering af planer og programmer"
   ],
   "emner": [
+   "affald",
+   "grundvand/BNBO/pesticider",
    "screeningsafgørelse (ikke miljøvurderingspligt)",
    "industri/virksomhed (listevirksomhed)"
   ]
  },
- "kilde_tegn": 0,
+ "kilde_tegn": 30427,
  "fuld_tekst": true,
- "oprettet": "2026-12-07T16:19:02",
- "svar_tekst": "{\"resume\":\"Sagen angår en klage over en afgørelse om miljøvurderingspligt (screening) for en planlagt produktionsændring af et asfaltfabriksanlæg i Aarhus Kommune. Teksten indeholder ikke afgørelsens indledning eller nævnets vurdering. Ifølge metadata fik klager ikke medhold. Det er derfor ikke muligt at udlede nævnets begrundelse eller retsspørgsmål.\",\"udfald\":\"Ikke medhold\",\"projekttype\":\"asfaltfabriksanlæg (produktionsændring)\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-08T13:36:31",
+ "svar_tekst": "{\"resume\":\"Aarhus Kommune traf afgørelse om, at udskiftning af to asfaltblandeanlæg med et nyt asfaltfabriksanlæg med øget anvendelse og oplag af genbrugsasfalt var omfattet af krav om miljøvurdering og § 25-tilladelse. Bygherre klagede og gjorde gældende, at asfaltværker ikke længere er omfattet af miljøvurderingslovens bilag 2, at projektet ikke udgør en risiko for grundvandet, og at kommunen havde sat skøn under regel. Nævnet fandt, at projektet er omfattet af bilag 2, punkt 11b om anlæg til bortskaffelse af affald, da det anvender og oplagrer opbrudt asfalt og stenmaterialer fra andre projekter. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af, at projektet kan medføre væsentlige påvirkninger, og fandt, at kommunen havde udøvet et reelt skøn. Klagen fik ikke medhold.\",\"udfald\":\"Ikke medhold (stadfæstelse)\",\"projekttype\":\"asfaltfabrik med genbrugsasfalt\",\"klagertyper\":[\"ansoeger\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Er et asfaltfabriksanlæg, der anvender og oplagrer opbrudt genbrugsasfalt og genbrugsstenmaterialer fra andre projekter, omfattet af miljøvurderingslovens bilag 2, punkt 11b om anlæg til bortskaffelse af affald?\",\"svar\":\"Ja. Projektet er omfattet af bilag 2, punkt 11b, fordi det anvender opbrudte asfaltmaterialer, der er affaldsprodukter fra andre projekter, og medfører et fast større oplag af disse og af opbrudte stenmaterialer. Genbrugsmaterialer kan karakteriseres som affald i miljøvurderingslovens forstand.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøvurderingsloven § 2, stk. 1, nr. 2\",\"miljøvurderingsloven bilag 2, punkt 11b\"],\"praksisudsagn\":\"Bilagspunkterne i miljøvurderingsloven skal fortolkes bredt ud fra formålet med miljøvurdering, og et projekt kan være omfattet af flere bilagspunkter. Genbrugsmaterialer kan karakteriseres som affald i henhold til miljøvurderingsloven, og et anlæg, der anvender og oplagrer opbrudte materialer fra andre projekter, kan derfor være omfattet af bilagspunktet om anlæg til bortskaffelse af affald.\",\"afgoerende_fakta\":[\"Projektet anvender opbrudt asfalt fra andre projekter, hvor der er udlagt ny asfalt\",\"Andelen af genbrugsasfalt øges til op til 60 % med et årligt forbrug af ca. 100.000 tons ikke-knust og ca. 100.000 tons knust genbrugsasfalt\",\"Fast større oplag af knust og ikke-knust asfalt samt oplag af genbrugsstenmaterialer på projektområdet\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder, at det ansøgte projektet er omfattet af miljøvurderingslovens bilag 2 punkt 11b, da det ansøgte projekt omfatter bortskaffelse af affald. Herved lægger nævnet vægt på, at det konkret ansøgte projekt anvender opbrudte asfaltmaterialer i produktionen, hvilket er affaldsprodukter fra andre projekter, hvor der er sket udlægning af ny asfalt.\",\"vaegt\":\"central\",\"henviser_til\":[\"C-486/04\"]},{\"spoergsmaal\":\"Medfører den omstændighed, at 'asfaltværker' ikke længere står udtrykkeligt i miljøvurderingslovens bilag 2, at et asfaltværk ikke kan være omfattet af loven?\",\"svar\":\"Nej. Det afhænger af projektets konkrete indhold i forhold til bilagspunkterne, der skal fortolkes bredt.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøvurderingsloven § 2, stk. 1, nr. 2\",\"miljøvurderingsloven bilag 2\"],\"praksisudsagn\":\"Om et projekt er omfattet af miljøvurderingsloven afhænger af en konkret vurdering af projektets indhold i forhold til bilagspunkterne, der skal fortolkes bredt. At en projekttype ikke længere nævnes udtrykkeligt i bilaget, udelukker ikke i sig selv, at projektet er omfattet af andre bilagspunkter.\",\"afgoerende_fakta\":[\"Bilagspunktet om asfaltværker var fjernet ved den seneste lovændring\",\"Klager gjorde gældende, at asfaltværker derfor ikke længere var omfattet\"],\"citat\":\"Den omstændighed at ”asfaltværker” ikke længere fremgår direkte af miljøvurderingslovens ordlyd kan således ikke medføre at et projekt som karakteriseres som et asfaltværk, alene af den årsag, aldrig vil kunne være omfattet. Det afhænger derimod af selve indholdet af projektet i forhold til miljøvurderingslovens bilagspunkter.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er der grundlag for at tilsidesætte kommunens screeningsvurdering af, at et nyt asfaltfabriksanlæg med øget produktion og oplag af genbrugsasfalt i et OSD-område kan medføre væsentlige påvirkninger på miljøet?\",\"svar\":\"Nej. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering, da kommunen havde inddraget relevante forhold om projektet og området. Selve vurderingen af, om projektet er miljøvurderingspligtigt, er et skøn, som nævnet ikke kan efterprøve.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøvurderingsloven § 21\",\"miljøvurderingsloven § 49, stk. 1\",\"miljøvurderingsloven bilag 6\",\"miljøvurderingsloven § 15, stk. 1\"],\"praksisudsagn\":\"Ved klage over en screeningsafgørelse foretager nævnet alene en retlig prøvelse og kan efterprøve, om myndigheden har inddraget relevante oplysninger om projektet. Myndighedens vurdering af, om projektet faktisk er miljøvurderingspligtigt, er et skøn, som nævnet ikke kan efterprøve. En screening er en foreløbig vurdering, hvor der må accepteres et vist spillerum, og behov for mere indgående undersøgelser taler for, at der foretages miljøvurdering.\",\"afgoerende_fakta\":[\"Projektet medfører øget produktion og øget oplag af genbrugsasfalt\",\"Anlægget ligger ifølge en risikovurdering fra 2013 i et OSD-område med sårbare magasiner, der kan være i hydraulisk kontakt\",\"Projektområdet ligger i indvindingsoplandet til en vigtig kildeplads\",\"Overfladevand fra anlægget udledes til en mose med overskridelser af grænseværdier\",\"Kommunen havde inddraget kumulation med det nuværende anlæg og trafikale forhold, herunder nærhed til et boligområde\"],\"citat\":\"Miljø- og Fødevareklagenævnet bemærker, at nævnet ved en klagesag over en screeningsafgørelse for miljøvurderingspligt alene kan foretage en retlig prøvelse jf. ovenfor under indledende bemærkninger. En myndigheds vurdering af, om et projekt faktisk er miljøvurderingspligtigt er udtryk for et skøn, som nævnet ikke kan efterprøve.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Har en myndighed sat skøn under regel, når den forud for en ny ansøgning har tilkendegivet, at en ny screeningsafgørelse vil få samme udfald som en tidligere afgørelse?\",\"svar\":\"Nej, ikke i denne sag. Tilkendegivelsen var konkret uvæsentlig, fordi kommunen ved sin afgørelse faktisk havde foretaget et reelt skøn over den nye ansøgning. Udtalelsen var desuden givet, før den tidligere klage var trukket tilbage og den nye ansøgning var indgivet.\",\"type\":\"proces\",\"bestemmelser\":[],\"praksisudsagn\":\"En forudgående tilkendegivelse om det forventede udfald af en ny screening er ikke afgørende, når myndigheden ved afgørelsen faktisk har foretaget et reelt skøn over den nye ansøgning.\",\"afgoerende_fakta\":[\"Kommunen meddelte den 8. juni 2017, at en ny ansøgning ville få samme udfald som den tidligere\",\"Udtalelsen blev givet, før bygherre havde trukket klagen over den tidligere afgørelse tilbage og før den nye ansøgning var indgivet\",\"Kommunens afgørelse indeholdt en konkret screening af den nye ansøgning\"],\"citat\":\"Nævnet finder dog, at dette er konkret uvæsentligt for sagen, idet kommunen ved sin afgørelse faktisk ses at have foretaget et reelt skøn af den nye ansøgning.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Sagen angår en klage over en afgørelse om miljøvurderingspligt (screening) for en planlagt produktionsændring af et asfaltfabriksanlæg i Aarhus Kommune. Teksten indeholder ikke afgørelsens indledning eller nævnets vurdering. Ifølge metadata fik klager ikke medhold. Det er derfor ikke muligt at udlede nævnets begrundelse eller retsspørgsmål.",
-  "udfald": "Ikke medhold",
-  "projekttype": "asfaltfabriksanlæg (produktionsændring)",
+  "resume": "Aarhus Kommune traf afgørelse om, at udskiftning af to asfaltblandeanlæg med et nyt asfaltfabriksanlæg med øget anvendelse og oplag af genbrugsasfalt var omfattet af krav om miljøvurdering og § 25-tilladelse. Bygherre klagede og gjorde gældende, at asfaltværker ikke længere er omfattet af miljøvurderingslovens bilag 2, at projektet ikke udgør en risiko for grundvandet, og at kommunen havde sat skøn under regel. Nævnet fandt, at projektet er omfattet af bilag 2, punkt 11b om anlæg til bortskaffelse af affald, da det anvender og oplagrer opbrudt asfalt og stenmaterialer fra andre projekter. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering af, at projektet kan medføre væsentlige påvirkninger, og fandt, at kommunen havde udøvet et reelt skøn. Klagen fik ikke medhold.",
+  "udfald": "Ikke medhold (stadfæstelse)",
+  "projekttype": "asfaltfabrik med genbrugsasfalt",
   "klagertyper": [
-   "ukendt"
+   "ansoeger"
   ],
-  "retsspoergsmaal": [],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Er et asfaltfabriksanlæg, der anvender og oplagrer opbrudt genbrugsasfalt og genbrugsstenmaterialer fra andre projekter, omfattet af miljøvurderingslovens bilag 2, punkt 11b om anlæg til bortskaffelse af affald?",
+    "svar": "Ja. Projektet er omfattet af bilag 2, punkt 11b, fordi det anvender opbrudte asfaltmaterialer, der er affaldsprodukter fra andre projekter, og medfører et fast større oplag af disse og af opbrudte stenmaterialer. Genbrugsmaterialer kan karakteriseres som affald i miljøvurderingslovens forstand.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøvurderingsloven § 2, stk. 1, nr. 2",
+     "miljøvurderingsloven bilag 2, punkt 11b"
+    ],
+    "praksisudsagn": "Bilagspunkterne i miljøvurderingsloven skal fortolkes bredt ud fra formålet med miljøvurdering, og et projekt kan være omfattet af flere bilagspunkter. Genbrugsmaterialer kan karakteriseres som affald i henhold til miljøvurderingsloven, og et anlæg, der anvender og oplagrer opbrudte materialer fra andre projekter, kan derfor være omfattet af bilagspunktet om anlæg til bortskaffelse af affald.",
+    "afgoerende_fakta": [
+     "Projektet anvender opbrudt asfalt fra andre projekter, hvor der er udlagt ny asfalt",
+     "Andelen af genbrugsasfalt øges til op til 60 % med et årligt forbrug af ca. 100.000 tons ikke-knust og ca. 100.000 tons knust genbrugsasfalt",
+     "Fast større oplag af knust og ikke-knust asfalt samt oplag af genbrugsstenmaterialer på projektområdet"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet finder, at det ansøgte projektet er omfattet af miljøvurderingslovens bilag 2 punkt 11b, da det ansøgte projekt omfatter bortskaffelse af affald. Herved lægger nævnet vægt på, at det konkret ansøgte projekt anvender opbrudte asfaltmaterialer i produktionen, hvilket er affaldsprodukter fra andre projekter, hvor der er sket udlægning af ny asfalt.",
+    "vaegt": "central",
+    "henviser_til": [
+     "C-486/04"
+    ]
+   },
+   {
+    "spoergsmaal": "Medfører den omstændighed, at 'asfaltværker' ikke længere står udtrykkeligt i miljøvurderingslovens bilag 2, at et asfaltværk ikke kan være omfattet af loven?",
+    "svar": "Nej. Det afhænger af projektets konkrete indhold i forhold til bilagspunkterne, der skal fortolkes bredt.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøvurderingsloven § 2, stk. 1, nr. 2",
+     "miljøvurderingsloven bilag 2"
+    ],
+    "praksisudsagn": "Om et projekt er omfattet af miljøvurderingsloven afhænger af en konkret vurdering af projektets indhold i forhold til bilagspunkterne, der skal fortolkes bredt. At en projekttype ikke længere nævnes udtrykkeligt i bilaget, udelukker ikke i sig selv, at projektet er omfattet af andre bilagspunkter.",
+    "afgoerende_fakta": [
+     "Bilagspunktet om asfaltværker var fjernet ved den seneste lovændring",
+     "Klager gjorde gældende, at asfaltværker derfor ikke længere var omfattet"
+    ],
+    "citat": "Den omstændighed at ”asfaltværker” ikke længere fremgår direkte af miljøvurderingslovens ordlyd kan således ikke medføre at et projekt som karakteriseres som et asfaltværk, alene af den årsag, aldrig vil kunne være omfattet. Det afhænger derimod af selve indholdet af projektet i forhold til miljøvurderingslovens bilagspunkter.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er der grundlag for at tilsidesætte kommunens screeningsvurdering af, at et nyt asfaltfabriksanlæg med øget produktion og oplag af genbrugsasfalt i et OSD-område kan medføre væsentlige påvirkninger på miljøet?",
+    "svar": "Nej. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering, da kommunen havde inddraget relevante forhold om projektet og området. Selve vurderingen af, om projektet er miljøvurderingspligtigt, er et skøn, som nævnet ikke kan efterprøve.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøvurderingsloven § 21",
+     "miljøvurderingsloven § 49, stk. 1",
+     "miljøvurderingsloven bilag 6",
+     "miljøvurderingsloven § 15, stk. 1"
+    ],
+    "praksisudsagn": "Ved klage over en screeningsafgørelse foretager nævnet alene en retlig prøvelse og kan efterprøve, om myndigheden har inddraget relevante oplysninger om projektet. Myndighedens vurdering af, om projektet faktisk er miljøvurderingspligtigt, er et skøn, som nævnet ikke kan efterprøve. En screening er en foreløbig vurdering, hvor der må accepteres et vist spillerum, og behov for mere indgående undersøgelser taler for, at der foretages miljøvurdering.",
+    "afgoerende_fakta": [
+     "Projektet medfører øget produktion og øget oplag af genbrugsasfalt",
+     "Anlægget ligger ifølge en risikovurdering fra 2013 i et OSD-område med sårbare magasiner, der kan være i hydraulisk kontakt",
+     "Projektområdet ligger i indvindingsoplandet til en vigtig kildeplads",
+     "Overfladevand fra anlægget udledes til en mose med overskridelser af grænseværdier",
+     "Kommunen havde inddraget kumulation med det nuværende anlæg og trafikale forhold, herunder nærhed til et boligområde"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet bemærker, at nævnet ved en klagesag over en screeningsafgørelse for miljøvurderingspligt alene kan foretage en retlig prøvelse jf. ovenfor under indledende bemærkninger. En myndigheds vurdering af, om et projekt faktisk er miljøvurderingspligtigt er udtryk for et skøn, som nævnet ikke kan efterprøve.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Har en myndighed sat skøn under regel, når den forud for en ny ansøgning har tilkendegivet, at en ny screeningsafgørelse vil få samme udfald som en tidligere afgørelse?",
+    "svar": "Nej, ikke i denne sag. Tilkendegivelsen var konkret uvæsentlig, fordi kommunen ved sin afgørelse faktisk havde foretaget et reelt skøn over den nye ansøgning. Udtalelsen var desuden givet, før den tidligere klage var trukket tilbage og den nye ansøgning var indgivet.",
+    "type": "proces",
+    "bestemmelser": [],
+    "praksisudsagn": "En forudgående tilkendegivelse om det forventede udfald af en ny screening er ikke afgørende, når myndigheden ved afgørelsen faktisk har foretaget et reelt skøn over den nye ansøgning.",
+    "afgoerende_fakta": [
+     "Kommunen meddelte den 8. juni 2017, at en ny ansøgning ville få samme udfald som den tidligere",
+     "Udtalelsen blev givet, før bygherre havde trukket klagen over den tidligere afgørelse tilbage og før den nye ansøgning var indgivet",
+     "Kommunens afgørelse indeholdt en konkret screening af den nye ansøgning"
+    ],
+    "citat": "Nævnet finder dog, at dette er konkret uvæsentligt for sagen, idet kommunen ved sin afgørelse faktisk ses at have foretaget et reelt skøn af den nye ansøgning.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
   "praksisaendring": {
    "aendres": false,
    "begrundelse": null
   }
  },
- "verifikation": []
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven § 2, stk. 1, nr. 2",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "2",
+     "key": "miljøvurderingsloven § 2",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøvurderingsloven bilag 2, punkt 11b",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": [
+     "EU:C-486/04"
+    ]
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven § 2, stk. 1, nr. 2",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "2",
+     "key": "miljøvurderingsloven § 2",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøvurderingsloven bilag 2",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven § 21",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "21",
+     "key": "miljøvurderingsloven § 21",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøvurderingsloven § 49, stk. 1",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "49",
+     "key": "miljøvurderingsloven § 49",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøvurderingsloven bilag 6",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "miljøvurderingsloven § 15, stk. 1",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "15",
+     "key": "miljøvurderingsloven § 15",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
 }

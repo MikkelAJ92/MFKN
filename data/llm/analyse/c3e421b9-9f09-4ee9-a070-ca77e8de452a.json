@@ -2,10 +2,10 @@
  "id": "c3e421b9-9f09-4ee9-a070-ca77e8de452a",
  "model": "claude-opus-5-5",
  "prompt_version": "praksis-v3",
- "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "batch_id": "msgbatch_01A1ZsY45UjtQRdcpJs89XsY",
  "usage": {
-  "input_tokens": 259,
-  "output_tokens": 279,
+  "input_tokens": 14968,
+  "output_tokens": 3222,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 5518
  },
@@ -24,27 +24,223 @@
    "Miljøbeskyttelsesloven"
   ],
   "emner": [
-   "miljøgodkendelse",
-   "husdyrbrug/biogas"
+   "husdyrbrug/biogas",
+   "støj",
+   "lugt",
+   "miljøgodkendelse"
   ]
  },
- "kilde_tegn": 0,
+ "kilde_tegn": 32201,
  "fuld_tekst": true,
- "oprettet": "2026-12-07T16:19:20",
- "svar_tekst": "{\"resume\":\"Sagen angår en klage over en miljøgodkendelse efter miljøbeskyttelsesloven til et biogasanlæg i Vordingborg Kommune. Ifølge metadata blev miljøgodkendelsen ophævet og sagen hjemvist. Afgørelsens tekst, herunder nævnets begrundelse, foreligger ikke, og der kan derfor ikke udledes retsspørgsmål af afgørelsen.\",\"udfald\":\"Ophævelse og hjemvisning\",\"projekttype\":\"biogasanlæg\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-08T13:36:31",
+ "svar_tekst": "{\"resume\":\"Vordingborg Kommune meddelte miljøgodkendelse til et fællesbiogasanlæg med en kapacitet på 300.000 tons biomasse/år, der endnu ikke var detailprojekteret. En gruppe omboende klagede bl.a. over manglende lugtberegninger for planlageret og over, at et hul i støjvolden ikke var indregnet i støjberegningerne. Nævnet begrænsede sin prøvelse til støj og lugt fra planlageret. Nævnet fandt, at det ikke var sandsynliggjort, at støjgrænserne kunne overholdes, særligt om natten, og at kommunen ikke i tilstrækkeligt omfang havde sikret mod væsentlige lugtgener fra planlageret. Godkendelsen blev derfor ophævet med virkning fra 3 måneder efter nævnets afgørelse og hjemvist.\",\"udfald\":\"Ophævelse og hjemvisning\",\"projekttype\":\"biogasanlæg\",\"klagertyper\":[\"nabo\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan en miljøgodkendelse opretholdes, når det beregnede støjniveau ligger på støjgrænsen, og den støjmæssige betydning af et planlagt hul i en støjvold ikke er belyst?\",\"svar\":\"Nej. Det var ikke sandsynliggjort, at støjgrænserne kunne overholdes, særligt i natperioden. Det var en væsentlig mangel, der førte til ophævelse og hjemvisning.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"godkendelsesbekendtgørelsens § 21, stk. 1, nr. 3 (bekendtgørelse nr. 1317 af 20. november 2018)\",\"godkendelsesbekendtgørelsens § 18, stk. 1, nr. 2 (bekendtgørelse nr. 1317 af 20. november 2018)\",\"standardvilkårsbekendtgørelsens afsnit 25.3 (bekendtgørelse nr. 1474 af 12. december 2017)\",\"Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder\",\"miljøbeskyttelsesloven § 33, stk. 1\"],\"praksisudsagn\":\"Det skal være sandsynliggjort, at virksomheden kan overholde de fastsatte støjgrænser. Ligger de beregnede niveauer på grænseværdien, og er den støjmæssige effekt af et planlagt hul i en støjvold langs den dominerende støjkilde ikke inddraget, er det en væsentlig mangel ved godkendelsen.\",\"afgoerende_fakta\":[\"Beregnet støjniveau op til 40 dB(A) i flere beregningspunkter i natperioden, svarende til grænseværdien\",\"Godkendelsen angav ikke hullets størrelse eller placering i støjvolden\",\"Hullet var ikke vurderet i hverken støjnotatet af 30. oktober 2018 eller støjrapporten af 13. november 2020\",\"Leveringer var den dominerende støjkilde i alle 4 beregningspunkter om natten\",\"Støjvolden skulle placeres langs adgangsvejen\"],\"citat\":\"finder, at det i den konkrete sag ikke er sandsynliggjort, at virksomheden kan overholde de fastsatte støjgrænser særligt i natperioden, hvilket er en væsentlig mangel ved afgørelsen.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Har godkendelsesmyndigheden i tilstrækkelig grad sikret mod væsentlige lugtgener fra et udendørs planlager med industrielt plantebaseret biomasseaffald, når lugtomfanget selv efter myndighedens vurdering er usikkert?\",\"svar\":\"Nej. Kommunen havde ikke i tilstrækkeligt omfang sikret mod væsentlige lugtgener fra planlageret. Ved den fornyede behandling skal kommunen ved driftsvilkår sikre mod væsentlige lugtgener ved ankomst, under opbevaring og ved kørsel fra planlageret.\",\"type\":\"skoen\",\"bestemmelser\":[\"godkendelsesbekendtgørelsens § 21, stk. 1, nr. 9 (bekendtgørelse nr. 1317 af 20. november 2018)\",\"godkendelsesbekendtgørelsens § 18, stk. 1, nr. 2 (bekendtgørelse nr. 1317 af 20. november 2018)\",\"standardvilkårsbekendtgørelsens afsnit 25.3 (bekendtgørelse nr. 1474 af 12. december 2017)\",\"miljøbeskyttelsesloven § 33, stk. 1\"],\"praksisudsagn\":\"Nævnet lagde vægt på, at myndigheden selv havde vurderet lugtomfanget fra planlageret som usikkert, og at industrielt plantebaseret biomasseaffald hurtigt kan gå i forrådnelse, hvis det ikke er tørret ved modtagelsen. Myndigheden skal efter en konkret vurdering ved driftsvilkår sikre mod væsentlige lugtgener fra sådanne oplag; det er ikke tilstrækkeligt at forudsætte senere afhjælpende foranstaltninger.\",\"afgoerende_fakta\":[\"Planlageret på ca. 2 ha skulle rumme roepulp, kartoffelpulp, mask, rødbedeaffald og grøntsagsaffald\",\"Kommunen vurderede, at affaldstyperne kunne begynde at blive omsat biologisk kort efter ankomst\",\"Kommunen vurderede selv lugtomfanget som usikkert og anførte, at virksomheden burde være forberedt på afhjælpende foranstaltninger\",\"Lugtemissionen var estimeret ud fra data for kompoststakke\",\"Vilkår 7 og 10 tillod opbevaring og aflæsning i planlager af affald, der ikke giver anledning til væsentlige/betydende lugtgener\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder, at det er en væsentlig mangel ved afgørelsen, at Vordingborg Kommune ikke i tilstrækkeligt omfang har sikret, at omgivelserne ikke udsættes for væsentlige lugtgener fra planlageret.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan lugt fra diffuse kilder kontrolleres ved udtagning af repræsentative luftprøver?\",\"svar\":\"Nej. Kontrol af diffuse lugtkilder foretages af tilsynsmyndigheden ud fra vilkåret om, at virksomheden ikke må give væsentlige lugtgener uden for virksomhedens område. Repræsentative luftprøver kan ikke anvendes, da der ikke findes standardiserede metoder.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[],\"praksisudsagn\":\"Nævnet bemærkede, at kontrol af lugt fra diffuse kilder sker ved tilsynsmyndighedens vurdering af, om virksomheden giver væsentlige lugtgener uden for sit område. Kontrollen kan ikke ske ved repræsentative luftprøver, fordi der ikke findes standardiserede metoder herfor.\",\"afgoerende_fakta\":[\"Vilkår 11 krævede repræsentative luftprøver fra planlager og indfødningsanlæg til bestemmelse af lugtemission\"],\"citat\":\"Kontrol af diffuse lugtkilder kan ikke foretages ved at udtage repræsentative luftprøver, idet der ikke findes standardiserede metoder herfor.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan nævnet begrænse sin prøvelse til de væsentligste klagepunkter og undlade at tage stilling til de øvrige?\",\"svar\":\"Ja. Nævnet behandlede kun støj og lugt fra planlageret og tog ikke stilling til de øvrige klagepunkter.\",\"type\":\"proces\",\"bestemmelser\":[\"lov om Miljø- og Fødevareklagenævnet § 11, stk. 1\",\"lov om Miljø- og Fødevareklagenævnet § 11, stk. 2\"],\"praksisudsagn\":\"Nævnet kan begrænse prøvelsen til de forhold, der er klaget over, og til de væsentligste forhold. Efter forarbejderne har nævnet dog mulighed for og efter omstændighederne pligt til at inddrage andre forhold, fx EU-ret eller grundlæggende forvaltningsretlige grundsætninger.\",\"afgoerende_fakta\":[\"Klagen indeholdt en lang række klagepunkter\",\"Nævnet fandt væsentlige mangler vedrørende støj og lugt, der førte til ophævelse\"],\"citat\":\"Miljø- og Fødevareklagenævnet har ikke taget stilling til sagens øvrige klagepunkter, jf. herved § 11 i lov om Miljø- og Fødevareklagenævnet.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Sagen angår en klage over en miljøgodkendelse efter miljøbeskyttelsesloven til et biogasanlæg i Vordingborg Kommune. Ifølge metadata blev miljøgodkendelsen ophævet og sagen hjemvist. Afgørelsens tekst, herunder nævnets begrundelse, foreligger ikke, og der kan derfor ikke udledes retsspørgsmål af afgørelsen.",
+  "resume": "Vordingborg Kommune meddelte miljøgodkendelse til et fællesbiogasanlæg med en kapacitet på 300.000 tons biomasse/år, der endnu ikke var detailprojekteret. En gruppe omboende klagede bl.a. over manglende lugtberegninger for planlageret og over, at et hul i støjvolden ikke var indregnet i støjberegningerne. Nævnet begrænsede sin prøvelse til støj og lugt fra planlageret. Nævnet fandt, at det ikke var sandsynliggjort, at støjgrænserne kunne overholdes, særligt om natten, og at kommunen ikke i tilstrækkeligt omfang havde sikret mod væsentlige lugtgener fra planlageret. Godkendelsen blev derfor ophævet med virkning fra 3 måneder efter nævnets afgørelse og hjemvist.",
   "udfald": "Ophævelse og hjemvisning",
   "projekttype": "biogasanlæg",
   "klagertyper": [
-   "ukendt"
+   "nabo"
   ],
-  "retsspoergsmaal": [],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Kan en miljøgodkendelse opretholdes, når det beregnede støjniveau ligger på støjgrænsen, og den støjmæssige betydning af et planlagt hul i en støjvold ikke er belyst?",
+    "svar": "Nej. Det var ikke sandsynliggjort, at støjgrænserne kunne overholdes, særligt i natperioden. Det var en væsentlig mangel, der førte til ophævelse og hjemvisning.",
+    "type": "bevis_oplysning",
+    "bestemmelser": [
+     "godkendelsesbekendtgørelsens § 21, stk. 1, nr. 3 (bekendtgørelse nr. 1317 af 20. november 2018)",
+     "godkendelsesbekendtgørelsens § 18, stk. 1, nr. 2 (bekendtgørelse nr. 1317 af 20. november 2018)",
+     "standardvilkårsbekendtgørelsens afsnit 25.3 (bekendtgørelse nr. 1474 af 12. december 2017)",
+     "Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder",
+     "miljøbeskyttelsesloven § 33, stk. 1"
+    ],
+    "praksisudsagn": "Det skal være sandsynliggjort, at virksomheden kan overholde de fastsatte støjgrænser. Ligger de beregnede niveauer på grænseværdien, og er den støjmæssige effekt af et planlagt hul i en støjvold langs den dominerende støjkilde ikke inddraget, er det en væsentlig mangel ved godkendelsen.",
+    "afgoerende_fakta": [
+     "Beregnet støjniveau op til 40 dB(A) i flere beregningspunkter i natperioden, svarende til grænseværdien",
+     "Godkendelsen angav ikke hullets størrelse eller placering i støjvolden",
+     "Hullet var ikke vurderet i hverken støjnotatet af 30. oktober 2018 eller støjrapporten af 13. november 2020",
+     "Leveringer var den dominerende støjkilde i alle 4 beregningspunkter om natten",
+     "Støjvolden skulle placeres langs adgangsvejen"
+    ],
+    "citat": "finder, at det i den konkrete sag ikke er sandsynliggjort, at virksomheden kan overholde de fastsatte støjgrænser særligt i natperioden, hvilket er en væsentlig mangel ved afgørelsen.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Har godkendelsesmyndigheden i tilstrækkelig grad sikret mod væsentlige lugtgener fra et udendørs planlager med industrielt plantebaseret biomasseaffald, når lugtomfanget selv efter myndighedens vurdering er usikkert?",
+    "svar": "Nej. Kommunen havde ikke i tilstrækkeligt omfang sikret mod væsentlige lugtgener fra planlageret. Ved den fornyede behandling skal kommunen ved driftsvilkår sikre mod væsentlige lugtgener ved ankomst, under opbevaring og ved kørsel fra planlageret.",
+    "type": "skoen",
+    "bestemmelser": [
+     "godkendelsesbekendtgørelsens § 21, stk. 1, nr. 9 (bekendtgørelse nr. 1317 af 20. november 2018)",
+     "godkendelsesbekendtgørelsens § 18, stk. 1, nr. 2 (bekendtgørelse nr. 1317 af 20. november 2018)",
+     "standardvilkårsbekendtgørelsens afsnit 25.3 (bekendtgørelse nr. 1474 af 12. december 2017)",
+     "miljøbeskyttelsesloven § 33, stk. 1"
+    ],
+    "praksisudsagn": "Nævnet lagde vægt på, at myndigheden selv havde vurderet lugtomfanget fra planlageret som usikkert, og at industrielt plantebaseret biomasseaffald hurtigt kan gå i forrådnelse, hvis det ikke er tørret ved modtagelsen. Myndigheden skal efter en konkret vurdering ved driftsvilkår sikre mod væsentlige lugtgener fra sådanne oplag; det er ikke tilstrækkeligt at forudsætte senere afhjælpende foranstaltninger.",
+    "afgoerende_fakta": [
+     "Planlageret på ca. 2 ha skulle rumme roepulp, kartoffelpulp, mask, rødbedeaffald og grøntsagsaffald",
+     "Kommunen vurderede, at affaldstyperne kunne begynde at blive omsat biologisk kort efter ankomst",
+     "Kommunen vurderede selv lugtomfanget som usikkert og anførte, at virksomheden burde være forberedt på afhjælpende foranstaltninger",
+     "Lugtemissionen var estimeret ud fra data for kompoststakke",
+     "Vilkår 7 og 10 tillod opbevaring og aflæsning i planlager af affald, der ikke giver anledning til væsentlige/betydende lugtgener"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet finder, at det er en væsentlig mangel ved afgørelsen, at Vordingborg Kommune ikke i tilstrækkeligt omfang har sikret, at omgivelserne ikke udsættes for væsentlige lugtgener fra planlageret.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan lugt fra diffuse kilder kontrolleres ved udtagning af repræsentative luftprøver?",
+    "svar": "Nej. Kontrol af diffuse lugtkilder foretages af tilsynsmyndigheden ud fra vilkåret om, at virksomheden ikke må give væsentlige lugtgener uden for virksomhedens område. Repræsentative luftprøver kan ikke anvendes, da der ikke findes standardiserede metoder.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [],
+    "praksisudsagn": "Nævnet bemærkede, at kontrol af lugt fra diffuse kilder sker ved tilsynsmyndighedens vurdering af, om virksomheden giver væsentlige lugtgener uden for sit område. Kontrollen kan ikke ske ved repræsentative luftprøver, fordi der ikke findes standardiserede metoder herfor.",
+    "afgoerende_fakta": [
+     "Vilkår 11 krævede repræsentative luftprøver fra planlager og indfødningsanlæg til bestemmelse af lugtemission"
+    ],
+    "citat": "Kontrol af diffuse lugtkilder kan ikke foretages ved at udtage repræsentative luftprøver, idet der ikke findes standardiserede metoder herfor.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan nævnet begrænse sin prøvelse til de væsentligste klagepunkter og undlade at tage stilling til de øvrige?",
+    "svar": "Ja. Nævnet behandlede kun støj og lugt fra planlageret og tog ikke stilling til de øvrige klagepunkter.",
+    "type": "proces",
+    "bestemmelser": [
+     "lov om Miljø- og Fødevareklagenævnet § 11, stk. 1",
+     "lov om Miljø- og Fødevareklagenævnet § 11, stk. 2"
+    ],
+    "praksisudsagn": "Nævnet kan begrænse prøvelsen til de forhold, der er klaget over, og til de væsentligste forhold. Efter forarbejderne har nævnet dog mulighed for og efter omstændighederne pligt til at inddrage andre forhold, fx EU-ret eller grundlæggende forvaltningsretlige grundsætninger.",
+    "afgoerende_fakta": [
+     "Klagen indeholdt en lang række klagepunkter",
+     "Nævnet fandt væsentlige mangler vedrørende støj og lugt, der førte til ophævelse"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet har ikke taget stilling til sagens øvrige klagepunkter, jf. herved § 11 i lov om Miljø- og Fødevareklagenævnet.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
   "praksisaendring": {
    "aendres": false,
    "begrundelse": null
   }
  },
- "verifikation": []
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "godkendelsesbekendtgørelsens § 21, stk. 1, nr. 3 (bekendtgørelse nr. 1317 af 20. november 2018)",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": "21",
+     "key": "miljøgodkendelsesbekendtgørelsen § 21",
+     "i_graf": true
+    },
+    {
+     "raw": "godkendelsesbekendtgørelsens § 18, stk. 1, nr. 2 (bekendtgørelse nr. 1317 af 20. november 2018)",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": "18",
+     "key": "miljøgodkendelsesbekendtgørelsen § 18",
+     "i_graf": true
+    },
+    {
+     "raw": "standardvilkårsbekendtgørelsens afsnit 25.3 (bekendtgørelse nr. 1474 af 12. december 2017)",
+     "retsakt_key": "standardvilkårsbekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "Miljøstyrelsens vejledning nr. 5/1984 om ekstern støj fra virksomheder",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 33, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "godkendelsesbekendtgørelsens § 21, stk. 1, nr. 9 (bekendtgørelse nr. 1317 af 20. november 2018)",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": "21",
+     "key": "miljøgodkendelsesbekendtgørelsen § 21",
+     "i_graf": true
+    },
+    {
+     "raw": "godkendelsesbekendtgørelsens § 18, stk. 1, nr. 2 (bekendtgørelse nr. 1317 af 20. november 2018)",
+     "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
+     "paragraf": "18",
+     "key": "miljøgodkendelsesbekendtgørelsen § 18",
+     "i_graf": true
+    },
+    {
+     "raw": "standardvilkårsbekendtgørelsens afsnit 25.3 (bekendtgørelse nr. 1474 af 12. december 2017)",
+     "retsakt_key": "standardvilkårsbekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 33, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "33",
+     "key": "miljøbeskyttelsesloven § 33",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "lov om Miljø- og Fødevareklagenævnet § 11, stk. 1",
+     "retsakt_key": "mfkn-loven",
+     "paragraf": "11",
+     "key": "mfkn-loven § 11",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
 }

@@ -2,10 +2,10 @@
  "id": "6d70ee1b-e904-4ae7-ae00-d13081b7654b",
  "model": "claude-opus-5-5",
  "prompt_version": "praksis-v3",
- "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "batch_id": "msgbatch_01A1ZsY45UjtQRdcpJs89XsY",
  "usage": {
-  "input_tokens": 297,
-  "output_tokens": 343,
+  "input_tokens": 26904,
+  "output_tokens": 7606,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 5518
  },
@@ -26,26 +26,416 @@
   "emner": [
    "vindmøller",
    "tilladelse",
-   "miljøvurdering/miljørapport"
+   "miljøvurdering/miljørapport",
+   "støj"
   ]
  },
- "kilde_tegn": 0,
+ "kilde_tegn": 58683,
  "fuld_tekst": true,
- "oprettet": "2026-12-07T16:18:58",
- "svar_tekst": "{\"resume\":\"Afgørelsen angår en klage over en VVM-redegørelse og en VVM-tilladelse til opstilling af seks vindmøller i Tønder Kommune. Ifølge titlen fik klager ikke medhold i klagen over VVM-redegørelsen, og VVM-tilladelsen blev stadfæstet. Afgørelsens tekst, herunder nævnets begrundelse, foreligger ikke i det modtagne materiale, og der kan derfor ikke udledes retsspørgsmål.\",\"udfald\":\"Ikke medhold; Stadfæstelse\",\"projekttype\":\"vindmøller\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-08T13:36:31",
+ "svar_tekst": "{\"resume\":\"En omboende klagede over Tønder Kommunes VVM-redegørelse og VVM-tilladelse til opstilling af seks vindmøller på ca. 150 m ved den dansk-tyske grænse. Klagen angik bl.a. mangelfulde visualiseringer (herunder manglende inddragelse af planlagte tyske møller), støjberegningernes datagrundlag, manglende vurdering af vibrationer og overfladevand samt manglende vilkår om grundvandssænkning. Nævnet behandlede sagen efter de dagældende VVM-regler i planloven og bekendtgørelse nr. 957 af 27. juni 2016 og fandt, at VVM-redegørelsen var tilstrækkelig på alle punkter, og at der ikke var grundlag for at ændre tilladelsen. Nævnet afviste at behandle klagepunkter om ophævelse af en § 3-registrering og om værditab, da det ikke havde kompetence hertil.\",\"udfald\":\"Ikke medhold (VVM-redegørelsen); Stadfæstelse (VVM-tilladelsen)\",\"projekttype\":\"vindmøller (seks vindmøller på ca. 150 m)\",\"klagertyper\":[\"nabo\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan en tredjemand i en klage over en VVM-tilladelse få prøvet kommunens ophævelse af en registrering af et areal som beskyttet efter naturbeskyttelseslovens § 3?\",\"svar\":\"Nej. Kommunens meddelelse om et areals § 3-status er en tilkendegivelse, som kun ejer, bruger mv. kan påklage; tredjemand kan ikke klage over den, heller ikke senere i forbindelse med en konkret sag. Nævnet havde derfor ikke kompetence.\",\"type\":\"formalitet\",\"bestemmelser\":[\"naturbeskyttelsesloven § 3\"],\"praksisudsagn\":\"En kommunes meddelelse af, om et areal er omfattet af naturbeskyttelseslovens § 3, er efter nævnets praksis en tilkendegivelse, som alene kan påklages af ejer, bruger mv., og tredjemænd kan ikke klage over, at kommunen ikke registrerer et område som beskyttet. Registreringen af naturtyper er vejledende.\",\"afgoerende_fakta\":[\"Klager var omboende (tredjemand)\",\"Registreringen af engen var ophævet i forbindelse med behandlingen af vindmølleprojektet\"],\"citat\":\"Nævnet henviser til, at en kommunes meddelelse af, om et areal er omfattet af naturbeskyttelseslovens § 3 eller ej, skal betragtes som en tilkendegivelse – og ikke som en afgørelse, der kan påklages til nævnet. Ifølge nævnets praksis kan kommunens meddelelse imidlertid påklages til nævnet af pågældende ejer, bruger mv. Derimod kan tredjemænd, som i øvrigt er klageberettigede, ikke klage over, at kommunen har besluttet ikke at registrere et område som beskyttet område.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan nævnet i en klage over en VVM-tilladelse tage stilling til, om værditabsordningen for vindmøller giver naboer tilstrækkelig erstatning?\",\"svar\":\"Nej. Klagepunktet vedrører ikke et retligt spørgsmål efter VVM-reglerne, og nævnet har ikke kompetence til at behandle det.\",\"type\":\"formalitet\",\"bestemmelser\":[],\"praksisudsagn\":\"Spørgsmål om værditabsordningens tilstrækkelighed vedrører ikke et retligt spørgsmål, der skal behandles efter VVM-reglerne, og ligger uden for nævnets kompetence i en VVM-klagesag.\",\"afgoerende_fakta\":[\"Klager anførte, at værditabsordningen ikke dækker tilstrækkeligt i områder langs landegrænsen\"],\"citat\":\"Desuden bemærker Miljø- og Fødevareklagenævnet i forhold til klagepunktet om værditab, at dette klagepunkt ikke vedrører et retligt\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Medfører en ansvarsfraskrivelse fra den konsulentvirksomhed, der har udarbejdet støjberegningerne, at VVM-redegørelsen er ugyldig?\",\"svar\":\"Nej. Ansvarsfraskrivelsen medfører ikke i sig selv ugyldighed; kommunen må stå inde for redegørelsens indhold, og klausulen regulerer alene det privatretlige forhold mellem konsulent og bestiller.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[],\"praksisudsagn\":\"En konsulents ansvarsfraskrivelse i bilag til en VVM-redegørelse medfører ikke i sig selv, at redegørelsen er ugyldig, da myndigheden under alle omstændigheder må stå inde for indholdet, og klausulen alene regulerer det privatretlige forhold.\",\"afgoerende_fakta\":[\"Bilag med støj- og skyggekastberegninger indeholdt en ansvarsfraskrivelse fra konsulentvirksomheden\"],\"citat\":\"den omstændighed, at den konsulentvirksomhed som har udarbejdet støjberegningerne, har inkluderet en ansvarsfraskrivelse, ikke i sig selv medfører, at VVM-redegørelsen er ugyldig. Tønder Kommune må under alle omstændigheder stå inde for VVM-redegørelsens indhold, og klausulen regulerer alene det privatretlige forhold mellem konsulentvirksomheden og bestilleren af rapporten.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvilke krav stilles til visualiseringer i en VVM-redegørelse for vindmøller, og er redegørelsen mangelfuld, når planlagte vindmøller i nabolandet ikke er visualiseret og et fotopunkt indeholder en fejl?\",\"svar\":\"Der er intet lovkrav om visualiseringer, men foretages de, skal de være korrekte, gennemarbejdede og så vidt muligt renset for fejlkilder. Redegørelsen var her tilstrækkelig, da visualiseringerne gav et tilstrækkeligt dækkende indtryk, uanset at de planlagte tyske møller ikke var visualiseret og at én mølle var fejlagtigt vist bag en skov.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 5, stk. 3\",\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning bilag 4\",\"dagældende planlov § 58, stk. 1, nr. 4\"],\"praksisudsagn\":\"VVM-reglerne kræver en beskrivelse og vurdering af landskabet, men ikke visualiseringer; foretages visualiseringer, skal de være korrekte, gennemarbejdede og så vidt muligt renset for fejlkilder, og usikkerheder bør oplyses. Nævnet lagde vægt på, om redegørelsen samlet beskriver og vurderer påvirkningen af landskab, naboer og andre vindmøller, og om visualiseringerne giver et tilstrækkeligt dækkende indtryk, og fandt ikke grundlag for at tilsidesætte kommunens oplysninger om korrekt målestok.\",\"afgoerende_fakta\":[\"30 fotopunkter fordelt på nær-, mellem- og fjernzone\",\"Redegørelsen vurderede, at møllerne ville være meget markante for naboer og overgå øvrige landskabselementer\",\"De planlagte tyske møller var ikke visualiseret, da det tyske projekt var usikkert ved redegørelsens udarbejdelse\",\"Vindmølle nr. 1 var fejlagtigt vist bag en skov på fotopunkt 4; kommunen fremsendte rettede visualiseringer\"],\"citat\":\"Selvom der ikke er et lovkrav om visualisering, skal en visualisering, såfremt den foretages, være korrekt. De faktiske oplysninger, herunder visualiseringen, skal gøre det muligt for offentligheden og beslutningstagerne at danne sig en selvstændig mening om projektets påvirkning af omgivelserne. VVM-redegørelsens visualiseringer skal være gennemarbejdede og så vidt muligt renset for fejlkilder.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er en VVM-redegørelses belysning af vindmøllestøj utilstrækkelig, fordi kildestøjsdata afviger fra tyske beregninger, og fordi nogle data er behæftet med forbehold om usikkerhed?\",\"svar\":\"Nej. Redegørelsen belyste støjen tilstrækkeligt; VVM-reglerne kræver alene et oplysningsgrundlag, der muliggør en skønsmæssig vurdering, og nævnet fandt ikke grundlag for at tilsidesætte kommunens valg af kildestøjsdata eller for, at forbeholdene gjorde belysningen utilstrækkelig.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 5, stk. 3\",\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning bilag 4\",\"bekendtgørelse om støj fra vindmøller\"],\"praksisudsagn\":\"VVM-reglerne indeholder alene krav om, at oplysningsgrundlaget skal være tilstrækkeligt til en skønsmæssig vurdering af miljøpåvirkningerne, og fastsætter ikke grænseværdier, som følger af særlovgivningen. Nævnet lagde vægt på worst case-beregninger, inddragelse af eksisterende og planlagte møller på begge sider af grænsen, brug af Miljøstyrelsens vejledning og kildestøjsprojektet samt vilkår om kontrolmåling, og fandt ikke grundlag for at tilsidesætte kommunens valg af kildestøjsdata.\",\"afgoerende_fakta\":[\"Beregninger omfattede eksisterende danske og tyske møller, seks planlagte tyske møller og projektets møller\",\"Det tyske projekt omfattede faktisk seks møller\",\"Navhøjde for eksisterende tyske møller var oplyst af tyske myndigheder og projektudvikler\",\"Forskelle i støjtal skyldtes forskellige danske og tyske beregningsregler\",\"Vilkår om støjmåling senest seks måneder efter idriftsættelse med støjdæmpning eller driftsstop ved overskridelse\"],\"citat\":\"Miljø- og Fødevareklagenævnet bemærker desuden, at VVM-reglerne alene indeholder krav om, at oplysningsgrundlaget skal være tilstrækkeligt til, at der kan foretages en skønsmæssig vurdering af de miljømæssige indvirkninger. Nævnet finder ikke grundlag for at krav til oplysningsgrundlaget efter VVM-reglerne ikke er overholdt, og finder desuden ikke grundlag for, at de anførte forbehold medfører, at belysningen af de støjmæssige påvirkninger ikke er tilstrækkeligt.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal en VVM-redegørelse for vindmøller på blød undergrund indeholde en vurdering af vibrationspåvirkninger?\",\"svar\":\"Nej. Nævnet fandt ikke grundlag for, at redegørelsen burde indeholde en vibrationsvurdering, da reglerne alene kræver en beskrivelse af forventede emissioner, og nævnet ikke er bekendt med forskning, der dokumenterer, at undergrundsforholdene har betydning for vibrationer.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 5, stk. 3\",\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning bilag 4\"],\"praksisudsagn\":\"VVM-reglerne kræver en beskrivelse af forventede emissioner. Nævnet fandt ikke grundlag for at kræve en vibrationsvurdering og lagde vægt på, at nævnet ikke var bekendt med forskning, der dokumenterer, at undergrundsforholdene har betydning for vibrationspåvirkninger fra projektet.\",\"afgoerende_fakta\":[\"Møllerne opstilles på lavbundsarealer med blød undergrund\",\"Ingen kendt forskning dokumenterer betydning af undergrunden for vibrationer\"],\"citat\":\"Miljø- og Fødevareklagenævnet har lagt vægt på, at det alene efter VVMreglerne er et krav, at en VVM-redegørelse indeholder en beskrivelse af forventede emissioner. Nævnet har i den forbindelse lagt vægt på, at nævnet ikke er bekendt med forskning der dokumenterer, at projektområdets undergrundsforhold har en betydning i forhold til vibrationsmæssige påvirkninger fra projektet.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er en VVM-redegørelses beskrivelse af påvirkning af jordbund, overfladevand og grundvand tilstrækkelig, når den henviser til, at grundvandssænkning og udledning reguleres ved særskilte tilladelser efter anden lovgivning?\",\"svar\":\"Ja. Redegørelsen var tilstrækkelig, idet den beskrev geologi, grundvandsinteresser, okkerrisiko, forudgående jordbundsundersøgelser, krav om tilladelser efter okkerloven og miljøbeskyttelsesloven samt foranstaltninger mod oliespild. Nævnet kan ikke tage stilling til, om placeringen er hensigtsmæssig.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 5, stk. 3\",\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning bilag 4\",\"dagældende planlov § 58, stk. 1, nr. 4\"],\"praksisudsagn\":\"Nævnet lagde vægt på, at redegørelsen beskrev områdets geologi og grundvandsinteresser, okkerrisiko og afværgeforanstaltninger, og at vilkår mod okkerforurening stilles i særskilte tilladelser efter anden lovgivning. VVM-reglerne stiller alene krav til beslutningsgrundlaget, og nævnet kan ikke tage stilling til, om jordbundsforholdene er optimale for placeringen.\",\"afgoerende_fakta\":[\"Lavbundsarealer kortlagt med lav risiko for okkerudledning (klasse III)\",\"Jordbundsundersøgelser for okker foretages inden opstilling\",\"Grundvandssænkning kræver tilladelse efter okkerloven og udledningstilladelse efter miljøbeskyttelsesloven\",\"Vindmølleproducenten skal fastsætte foranstaltninger mod oliespild\"],\"citat\":\"VVMreglerne fastsætter ikke regler for, hvad en myndighed kan beslutte af politiske, økonomiske eller andre grunde, men stiller alene krav til grundlaget for beslutningerne. Nævnet kan således ikke tage stilling til hvorvidt jordbundsforholdene er optimale, i forhold til de konkrete placeringer af vindmøllerne.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Skal en VVM-tilladelse indeholde vilkår om grundvandssænkning og overfladevand, når disse forhold reguleres ved særskilte tilladelser efter okkerloven og miljøbeskyttelsesloven?\",\"svar\":\"Nej. Der var ikke grundlag for at ændre tilladelsen; øvrig lovgivning skal overholdes, uanset om det fremgår af VVM-tilladelsen, og VVM-reglerne kræver ikke, at væsentlige påvirkninger fjernes eller reduceres for at projektet kan tillades.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 2, stk. 8, nr. 2\",\"dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 7, stk. 1\",\"dagældende planlov § 58, stk. 1, nr. 3\"],\"praksisudsagn\":\"Hverken VVM-direktivet, planloven eller VVM-bekendtgørelsen kræver, at VVM-pligtige projekter kun kan tillades, hvis væsentlige påvirkninger kan fjernes eller reduceres; det kræves alene et tilladelseskrav og en forudgående vurdering. Der er ikke grundlag for at indsætte vilkår om overholdelse af anden lovgivning, da denne skal overholdes uanset VVM-tilladelsens vilkår.\",\"afgoerende_fakta\":[\"Eventuel grundvandssænkning og bortledning kræver særskilte tilladelser efter okkerloven og miljøbeskyttelsesloven, hvor vilkår mod okkerforurening fastsættes\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder ikke grundlag for, at ændre VVMtilladelsen, således at det fremgår, at projektet skal overholde øvrig lovgivning i forbindelse med eventuel tilladelse efter anden lovgivning, herunder okkerloven eller udledningstilladelse efter miljøbeskyttelsesloven. Nævnet bemærker hertil, at øvrig lovgivning skal overholdes uanset om det fremgår af VVM-tilladelsen og dens vilkår.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvilke VVM-regler finder anvendelse på et projekt, hvor idéfasen blev gennemført før miljøvurderingslovens ikrafttræden den 16. maj 2017, og hvilken prøvelse kan nævnet foretage?\",\"svar\":\"De dagældende VVM-regler i planloven og bekendtgørelse nr. 957 af 27. juni 2016 finder anvendelse. Nævnet kan foretage fuld prøvelse af VVM-tilladelsen, men kun retlig prøvelse af VVM-redegørelsen.\",\"type\":\"proces\",\"bestemmelser\":[\"miljøvurderingsloven § 57, stk. 8\",\"dagældende planlov § 58, stk. 1, nr. 3\",\"dagældende planlov § 58, stk. 1, nr. 4\",\"bekendtgørelse nr. 1440 af 23. november 2016 § 17, stk. 1\"],\"praksisudsagn\":\"Har myndigheden indkaldt idéer og forslag før 16. maj 2017, behandles sagen efter det dagældende regelsæt. Efter den dagældende planlov kan nævnet prøve VVM-tilladelsen fuldt ud, mens VVM-redegørelsen alene kan prøves retligt.\",\"afgoerende_fakta\":[\"Indkaldelse af idéer og forslag fandt sted 17. august – 14. september 2016\"],\"citat\":\"Efter planlovens § 58, stk. 1, nr. 3, jf. miljøvurderingslovens § 57, stk. 8, kan Miljø- og Fødevareklagenævnet tage stilling til retlige såvel som skønsmæssige spørgsmål i forbindelse med afgørelser om tilladelser efter regler fastsat af miljøministeren i henhold til planlovens § 11 g, stk. 3. Nævnet kan således foretage en fuld prøvelse af VVM-tilladelsen. Efter planlovens § 58, stk. 1, nr. 4, kan Miljø- og Fødevareklagenævnet alene foretage en retlig efterprøvelse af VVM-redegørelsen.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Afgørelsen angår en klage over en VVM-redegørelse og en VVM-tilladelse til opstilling af seks vindmøller i Tønder Kommune. Ifølge titlen fik klager ikke medhold i klagen over VVM-redegørelsen, og VVM-tilladelsen blev stadfæstet. Afgørelsens tekst, herunder nævnets begrundelse, foreligger ikke i det modtagne materiale, og der kan derfor ikke udledes retsspørgsmål.",
-  "udfald": "Ikke medhold; Stadfæstelse",
-  "projekttype": "vindmøller",
+  "resume": "En omboende klagede over Tønder Kommunes VVM-redegørelse og VVM-tilladelse til opstilling af seks vindmøller på ca. 150 m ved den dansk-tyske grænse. Klagen angik bl.a. mangelfulde visualiseringer (herunder manglende inddragelse af planlagte tyske møller), støjberegningernes datagrundlag, manglende vurdering af vibrationer og overfladevand samt manglende vilkår om grundvandssænkning. Nævnet behandlede sagen efter de dagældende VVM-regler i planloven og bekendtgørelse nr. 957 af 27. juni 2016 og fandt, at VVM-redegørelsen var tilstrækkelig på alle punkter, og at der ikke var grundlag for at ændre tilladelsen. Nævnet afviste at behandle klagepunkter om ophævelse af en § 3-registrering og om værditab, da det ikke havde kompetence hertil.",
+  "udfald": "Ikke medhold (VVM-redegørelsen); Stadfæstelse (VVM-tilladelsen)",
+  "projekttype": "vindmøller (seks vindmøller på ca. 150 m)",
   "klagertyper": [
-   "ukendt"
+   "nabo"
   ],
-  "retsspoergsmaal": [],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Kan en tredjemand i en klage over en VVM-tilladelse få prøvet kommunens ophævelse af en registrering af et areal som beskyttet efter naturbeskyttelseslovens § 3?",
+    "svar": "Nej. Kommunens meddelelse om et areals § 3-status er en tilkendegivelse, som kun ejer, bruger mv. kan påklage; tredjemand kan ikke klage over den, heller ikke senere i forbindelse med en konkret sag. Nævnet havde derfor ikke kompetence.",
+    "type": "formalitet",
+    "bestemmelser": [
+     "naturbeskyttelsesloven § 3"
+    ],
+    "praksisudsagn": "En kommunes meddelelse af, om et areal er omfattet af naturbeskyttelseslovens § 3, er efter nævnets praksis en tilkendegivelse, som alene kan påklages af ejer, bruger mv., og tredjemænd kan ikke klage over, at kommunen ikke registrerer et område som beskyttet. Registreringen af naturtyper er vejledende.",
+    "afgoerende_fakta": [
+     "Klager var omboende (tredjemand)",
+     "Registreringen af engen var ophævet i forbindelse med behandlingen af vindmølleprojektet"
+    ],
+    "citat": "Nævnet henviser til, at en kommunes meddelelse af, om et areal er omfattet af naturbeskyttelseslovens § 3 eller ej, skal betragtes som en tilkendegivelse – og ikke som en afgørelse, der kan påklages til nævnet. Ifølge nævnets praksis kan kommunens meddelelse imidlertid påklages til nævnet af pågældende ejer, bruger mv. Derimod kan tredjemænd, som i øvrigt er klageberettigede, ikke klage over, at kommunen har besluttet ikke at registrere et område som beskyttet område.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan nævnet i en klage over en VVM-tilladelse tage stilling til, om værditabsordningen for vindmøller giver naboer tilstrækkelig erstatning?",
+    "svar": "Nej. Klagepunktet vedrører ikke et retligt spørgsmål efter VVM-reglerne, og nævnet har ikke kompetence til at behandle det.",
+    "type": "formalitet",
+    "bestemmelser": [],
+    "praksisudsagn": "Spørgsmål om værditabsordningens tilstrækkelighed vedrører ikke et retligt spørgsmål, der skal behandles efter VVM-reglerne, og ligger uden for nævnets kompetence i en VVM-klagesag.",
+    "afgoerende_fakta": [
+     "Klager anførte, at værditabsordningen ikke dækker tilstrækkeligt i områder langs landegrænsen"
+    ],
+    "citat": "Desuden bemærker Miljø- og Fødevareklagenævnet i forhold til klagepunktet om værditab, at dette klagepunkt ikke vedrører et retligt",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Medfører en ansvarsfraskrivelse fra den konsulentvirksomhed, der har udarbejdet støjberegningerne, at VVM-redegørelsen er ugyldig?",
+    "svar": "Nej. Ansvarsfraskrivelsen medfører ikke i sig selv ugyldighed; kommunen må stå inde for redegørelsens indhold, og klausulen regulerer alene det privatretlige forhold mellem konsulent og bestiller.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [],
+    "praksisudsagn": "En konsulents ansvarsfraskrivelse i bilag til en VVM-redegørelse medfører ikke i sig selv, at redegørelsen er ugyldig, da myndigheden under alle omstændigheder må stå inde for indholdet, og klausulen alene regulerer det privatretlige forhold.",
+    "afgoerende_fakta": [
+     "Bilag med støj- og skyggekastberegninger indeholdt en ansvarsfraskrivelse fra konsulentvirksomheden"
+    ],
+    "citat": "den omstændighed, at den konsulentvirksomhed som har udarbejdet støjberegningerne, har inkluderet en ansvarsfraskrivelse, ikke i sig selv medfører, at VVM-redegørelsen er ugyldig. Tønder Kommune må under alle omstændigheder stå inde for VVM-redegørelsens indhold, og klausulen regulerer alene det privatretlige forhold mellem konsulentvirksomheden og bestilleren af rapporten.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvilke krav stilles til visualiseringer i en VVM-redegørelse for vindmøller, og er redegørelsen mangelfuld, når planlagte vindmøller i nabolandet ikke er visualiseret og et fotopunkt indeholder en fejl?",
+    "svar": "Der er intet lovkrav om visualiseringer, men foretages de, skal de være korrekte, gennemarbejdede og så vidt muligt renset for fejlkilder. Redegørelsen var her tilstrækkelig, da visualiseringerne gav et tilstrækkeligt dækkende indtryk, uanset at de planlagte tyske møller ikke var visualiseret og at én mølle var fejlagtigt vist bag en skov.",
+    "type": "bevis_oplysning",
+    "bestemmelser": [
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 5, stk. 3",
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning bilag 4",
+     "dagældende planlov § 58, stk. 1, nr. 4"
+    ],
+    "praksisudsagn": "VVM-reglerne kræver en beskrivelse og vurdering af landskabet, men ikke visualiseringer; foretages visualiseringer, skal de være korrekte, gennemarbejdede og så vidt muligt renset for fejlkilder, og usikkerheder bør oplyses. Nævnet lagde vægt på, om redegørelsen samlet beskriver og vurderer påvirkningen af landskab, naboer og andre vindmøller, og om visualiseringerne giver et tilstrækkeligt dækkende indtryk, og fandt ikke grundlag for at tilsidesætte kommunens oplysninger om korrekt målestok.",
+    "afgoerende_fakta": [
+     "30 fotopunkter fordelt på nær-, mellem- og fjernzone",
+     "Redegørelsen vurderede, at møllerne ville være meget markante for naboer og overgå øvrige landskabselementer",
+     "De planlagte tyske møller var ikke visualiseret, da det tyske projekt var usikkert ved redegørelsens udarbejdelse",
+     "Vindmølle nr. 1 var fejlagtigt vist bag en skov på fotopunkt 4; kommunen fremsendte rettede visualiseringer"
+    ],
+    "citat": "Selvom der ikke er et lovkrav om visualisering, skal en visualisering, såfremt den foretages, være korrekt. De faktiske oplysninger, herunder visualiseringen, skal gøre det muligt for offentligheden og beslutningstagerne at danne sig en selvstændig mening om projektets påvirkning af omgivelserne. VVM-redegørelsens visualiseringer skal være gennemarbejdede og så vidt muligt renset for fejlkilder.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er en VVM-redegørelses belysning af vindmøllestøj utilstrækkelig, fordi kildestøjsdata afviger fra tyske beregninger, og fordi nogle data er behæftet med forbehold om usikkerhed?",
+    "svar": "Nej. Redegørelsen belyste støjen tilstrækkeligt; VVM-reglerne kræver alene et oplysningsgrundlag, der muliggør en skønsmæssig vurdering, og nævnet fandt ikke grundlag for at tilsidesætte kommunens valg af kildestøjsdata eller for, at forbeholdene gjorde belysningen utilstrækkelig.",
+    "type": "bevis_oplysning",
+    "bestemmelser": [
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 5, stk. 3",
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning bilag 4",
+     "bekendtgørelse om støj fra vindmøller"
+    ],
+    "praksisudsagn": "VVM-reglerne indeholder alene krav om, at oplysningsgrundlaget skal være tilstrækkeligt til en skønsmæssig vurdering af miljøpåvirkningerne, og fastsætter ikke grænseværdier, som følger af særlovgivningen. Nævnet lagde vægt på worst case-beregninger, inddragelse af eksisterende og planlagte møller på begge sider af grænsen, brug af Miljøstyrelsens vejledning og kildestøjsprojektet samt vilkår om kontrolmåling, og fandt ikke grundlag for at tilsidesætte kommunens valg af kildestøjsdata.",
+    "afgoerende_fakta": [
+     "Beregninger omfattede eksisterende danske og tyske møller, seks planlagte tyske møller og projektets møller",
+     "Det tyske projekt omfattede faktisk seks møller",
+     "Navhøjde for eksisterende tyske møller var oplyst af tyske myndigheder og projektudvikler",
+     "Forskelle i støjtal skyldtes forskellige danske og tyske beregningsregler",
+     "Vilkår om støjmåling senest seks måneder efter idriftsættelse med støjdæmpning eller driftsstop ved overskridelse"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet bemærker desuden, at VVM-reglerne alene indeholder krav om, at oplysningsgrundlaget skal være tilstrækkeligt til, at der kan foretages en skønsmæssig vurdering af de miljømæssige indvirkninger. Nævnet finder ikke grundlag for at krav til oplysningsgrundlaget efter VVM-reglerne ikke er overholdt, og finder desuden ikke grundlag for, at de anførte forbehold medfører, at belysningen af de støjmæssige påvirkninger ikke er tilstrækkeligt.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal en VVM-redegørelse for vindmøller på blød undergrund indeholde en vurdering af vibrationspåvirkninger?",
+    "svar": "Nej. Nævnet fandt ikke grundlag for, at redegørelsen burde indeholde en vibrationsvurdering, da reglerne alene kræver en beskrivelse af forventede emissioner, og nævnet ikke er bekendt med forskning, der dokumenterer, at undergrundsforholdene har betydning for vibrationer.",
+    "type": "bevis_oplysning",
+    "bestemmelser": [
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 5, stk. 3",
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning bilag 4"
+    ],
+    "praksisudsagn": "VVM-reglerne kræver en beskrivelse af forventede emissioner. Nævnet fandt ikke grundlag for at kræve en vibrationsvurdering og lagde vægt på, at nævnet ikke var bekendt med forskning, der dokumenterer, at undergrundsforholdene har betydning for vibrationspåvirkninger fra projektet.",
+    "afgoerende_fakta": [
+     "Møllerne opstilles på lavbundsarealer med blød undergrund",
+     "Ingen kendt forskning dokumenterer betydning af undergrunden for vibrationer"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet har lagt vægt på, at det alene efter VVMreglerne er et krav, at en VVM-redegørelse indeholder en beskrivelse af forventede emissioner. Nævnet har i den forbindelse lagt vægt på, at nævnet ikke er bekendt med forskning der dokumenterer, at projektområdets undergrundsforhold har en betydning i forhold til vibrationsmæssige påvirkninger fra projektet.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er en VVM-redegørelses beskrivelse af påvirkning af jordbund, overfladevand og grundvand tilstrækkelig, når den henviser til, at grundvandssænkning og udledning reguleres ved særskilte tilladelser efter anden lovgivning?",
+    "svar": "Ja. Redegørelsen var tilstrækkelig, idet den beskrev geologi, grundvandsinteresser, okkerrisiko, forudgående jordbundsundersøgelser, krav om tilladelser efter okkerloven og miljøbeskyttelsesloven samt foranstaltninger mod oliespild. Nævnet kan ikke tage stilling til, om placeringen er hensigtsmæssig.",
+    "type": "bevis_oplysning",
+    "bestemmelser": [
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 5, stk. 3",
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning bilag 4",
+     "dagældende planlov § 58, stk. 1, nr. 4"
+    ],
+    "praksisudsagn": "Nævnet lagde vægt på, at redegørelsen beskrev områdets geologi og grundvandsinteresser, okkerrisiko og afværgeforanstaltninger, og at vilkår mod okkerforurening stilles i særskilte tilladelser efter anden lovgivning. VVM-reglerne stiller alene krav til beslutningsgrundlaget, og nævnet kan ikke tage stilling til, om jordbundsforholdene er optimale for placeringen.",
+    "afgoerende_fakta": [
+     "Lavbundsarealer kortlagt med lav risiko for okkerudledning (klasse III)",
+     "Jordbundsundersøgelser for okker foretages inden opstilling",
+     "Grundvandssænkning kræver tilladelse efter okkerloven og udledningstilladelse efter miljøbeskyttelsesloven",
+     "Vindmølleproducenten skal fastsætte foranstaltninger mod oliespild"
+    ],
+    "citat": "VVMreglerne fastsætter ikke regler for, hvad en myndighed kan beslutte af politiske, økonomiske eller andre grunde, men stiller alene krav til grundlaget for beslutningerne. Nævnet kan således ikke tage stilling til hvorvidt jordbundsforholdene er optimale, i forhold til de konkrete placeringer af vindmøllerne.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Skal en VVM-tilladelse indeholde vilkår om grundvandssænkning og overfladevand, når disse forhold reguleres ved særskilte tilladelser efter okkerloven og miljøbeskyttelsesloven?",
+    "svar": "Nej. Der var ikke grundlag for at ændre tilladelsen; øvrig lovgivning skal overholdes, uanset om det fremgår af VVM-tilladelsen, og VVM-reglerne kræver ikke, at væsentlige påvirkninger fjernes eller reduceres for at projektet kan tillades.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 2, stk. 8, nr. 2",
+     "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 7, stk. 1",
+     "dagældende planlov § 58, stk. 1, nr. 3"
+    ],
+    "praksisudsagn": "Hverken VVM-direktivet, planloven eller VVM-bekendtgørelsen kræver, at VVM-pligtige projekter kun kan tillades, hvis væsentlige påvirkninger kan fjernes eller reduceres; det kræves alene et tilladelseskrav og en forudgående vurdering. Der er ikke grundlag for at indsætte vilkår om overholdelse af anden lovgivning, da denne skal overholdes uanset VVM-tilladelsens vilkår.",
+    "afgoerende_fakta": [
+     "Eventuel grundvandssænkning og bortledning kræver særskilte tilladelser efter okkerloven og miljøbeskyttelsesloven, hvor vilkår mod okkerforurening fastsættes"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet finder ikke grundlag for, at ændre VVMtilladelsen, således at det fremgår, at projektet skal overholde øvrig lovgivning i forbindelse med eventuel tilladelse efter anden lovgivning, herunder okkerloven eller udledningstilladelse efter miljøbeskyttelsesloven. Nævnet bemærker hertil, at øvrig lovgivning skal overholdes uanset om det fremgår af VVM-tilladelsen og dens vilkår.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvilke VVM-regler finder anvendelse på et projekt, hvor idéfasen blev gennemført før miljøvurderingslovens ikrafttræden den 16. maj 2017, og hvilken prøvelse kan nævnet foretage?",
+    "svar": "De dagældende VVM-regler i planloven og bekendtgørelse nr. 957 af 27. juni 2016 finder anvendelse. Nævnet kan foretage fuld prøvelse af VVM-tilladelsen, men kun retlig prøvelse af VVM-redegørelsen.",
+    "type": "proces",
+    "bestemmelser": [
+     "miljøvurderingsloven § 57, stk. 8",
+     "dagældende planlov § 58, stk. 1, nr. 3",
+     "dagældende planlov § 58, stk. 1, nr. 4",
+     "bekendtgørelse nr. 1440 af 23. november 2016 § 17, stk. 1"
+    ],
+    "praksisudsagn": "Har myndigheden indkaldt idéer og forslag før 16. maj 2017, behandles sagen efter det dagældende regelsæt. Efter den dagældende planlov kan nævnet prøve VVM-tilladelsen fuldt ud, mens VVM-redegørelsen alene kan prøves retligt.",
+    "afgoerende_fakta": [
+     "Indkaldelse af idéer og forslag fandt sted 17. august – 14. september 2016"
+    ],
+    "citat": "Efter planlovens § 58, stk. 1, nr. 3, jf. miljøvurderingslovens § 57, stk. 8, kan Miljø- og Fødevareklagenævnet tage stilling til retlige såvel som skønsmæssige spørgsmål i forbindelse med afgørelser om tilladelser efter regler fastsat af miljøministeren i henhold til planlovens § 11 g, stk. 3. Nævnet kan således foretage en fuld prøvelse af VVM-tilladelsen. Efter planlovens § 58, stk. 1, nr. 4, kan Miljø- og Fødevareklagenævnet alene foretage en retlig efterprøvelse af VVM-redegørelsen.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
   "praksisaendring": {
    "aendres": false,
    "begrundelse": null
   }
  },
- "verifikation": []
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "naturbeskyttelsesloven § 3",
+     "retsakt_key": "naturbeskyttelsesloven",
+     "paragraf": "3",
+     "key": "naturbeskyttelsesloven § 3",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 5, stk. 3",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "5",
+     "key": "miljøvurderingsloven § 5",
+     "i_graf": true
+    },
+    {
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning bilag 4",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "dagældende planlov § 58, stk. 1, nr. 4",
+     "retsakt_key": "planloven",
+     "paragraf": "58",
+     "key": "planloven § 58",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 5, stk. 3",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "5",
+     "key": "miljøvurderingsloven § 5",
+     "i_graf": true
+    },
+    {
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning bilag 4",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "bekendtgørelse om støj fra vindmøller",
+     "retsakt_key": "vindmøllebekendtgørelsen",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 5, stk. 3",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "5",
+     "key": "miljøvurderingsloven § 5",
+     "i_graf": true
+    },
+    {
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning bilag 4",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 5, stk. 3",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "5",
+     "key": "miljøvurderingsloven § 5",
+     "i_graf": true
+    },
+    {
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning bilag 4",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "dagældende planlov § 58, stk. 1, nr. 4",
+     "retsakt_key": "planloven",
+     "paragraf": "58",
+     "key": "planloven § 58",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 2, stk. 8, nr. 2",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "2",
+     "key": "miljøvurderingsloven § 2",
+     "i_graf": true
+    },
+    {
+     "raw": "dagældende bekendtgørelse nr. 957 af 27. juni 2016 om vurdering af visse offentlige og private anlægs virkning på miljøet (VVM) i medfør af lov om planlægning § 7, stk. 1",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "7",
+     "key": "miljøvurderingsloven § 7",
+     "i_graf": true
+    },
+    {
+     "raw": "dagældende planlov § 58, stk. 1, nr. 3",
+     "retsakt_key": "planloven",
+     "paragraf": "58",
+     "key": "planloven § 58",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven § 57, stk. 8",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "57",
+     "key": "miljøvurderingsloven § 57",
+     "i_graf": true
+    },
+    {
+     "raw": "dagældende planlov § 58, stk. 1, nr. 3",
+     "retsakt_key": "planloven",
+     "paragraf": "58",
+     "key": "planloven § 58",
+     "i_graf": true
+    },
+    {
+     "raw": "bekendtgørelse nr. 1440 af 23. november 2016 § 17, stk. 1",
+     "retsakt_key": null,
+     "paragraf": "17",
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
 }

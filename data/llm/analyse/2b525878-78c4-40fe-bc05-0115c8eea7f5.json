@@ -2,10 +2,10 @@
  "id": "2b525878-78c4-40fe-bc05-0115c8eea7f5",
  "model": "claude-opus-5-5",
  "prompt_version": "praksis-v3",
- "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "batch_id": "msgbatch_01A1ZsY45UjtQRdcpJs89XsY",
  "usage": {
-  "input_tokens": 277,
-  "output_tokens": 346,
+  "input_tokens": 10085,
+  "output_tokens": 2454,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 5518
  },
@@ -24,27 +24,162 @@
    "Miljøvurdering af planer og programmer"
   ],
   "emner": [
+   "screeningsafgørelse (ikke miljøvurderingspligt)",
+   "grundvand/BNBO/pesticider",
    "råstofindvinding",
-   "screeningsafgørelse (ikke miljøvurderingspligt)"
+   "natur/Natura 2000"
   ]
  },
- "kilde_tegn": 0,
+ "kilde_tegn": 21357,
  "fuld_tekst": true,
- "oprettet": "2026-12-07T16:19:09",
- "svar_tekst": "{\"resume\":\"Afgørelsens tekst foreligger ikke; kun metadata er tilgængelige. Ifølge titlen angår sagen en afgørelse om, at en råstofgrav i Region Sjælland ikke er omfattet af krav om miljøvurdering. Ifølge titlen og metadata ophævede nævnet afgørelsen og hjemviste sagen. Nævnets begrundelse fremgår ikke af det foreliggende materiale, og der kan derfor ikke udledes retsspørgsmål.\",\"udfald\":\"Ophævelse og hjemvisning\",\"projekttype\":\"råstofgrav\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-08T13:36:31",
+ "svar_tekst": "{\"resume\":\"Danmarks Naturfredningsforening klagede over Region Sjællands screeningsafgørelse om, at råstofindvinding ned til ca. 4 m under grundvandsspejlet tæt ved Tude Å ikke var miljøvurderingspligtig. Regionen havde i sine bemærkninger til klagen støttet sig på de beregninger og det vilkår om vandspejlskote, der lå til grund for kommunens tilladelse til grundvandssænkning efter vandforsyningsloven. Nævnet havde under klagesagen ophævet denne tilladelse, fordi den ikke inddrog seneste viden om påvirkning af de biologiske kvalitetselementer i åen. Nævnet fandt derfor, at screeningsafgørelsen byggede på forkerte forudsætninger og led af en væsentlig mangel. Afgørelsen blev ophævet og hjemvist, og nævnet tog ikke stilling til de øvrige klagepunkter.\",\"udfald\":\"Ophævelse og hjemvisning\",\"projekttype\":\"råstofindvinding under grundvandsspejlet\",\"klagertyper\":[\"forening\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Lider en screeningsafgørelse af en væsentlig mangel, når vurderingen af projektets påvirkning bygger på beregninger og vilkår i en anden afgørelse, som efterfølgende er ophævet af klagenævnet, fordi den ikke inddrog den seneste viden?\",\"svar\":\"Ja. Screeningsafgørelsen byggede samlet set på forkerte forudsætninger om projektets påvirkning af vandløbet, da den afgørelse om grundvandssænkning, den støttede sig på, var ophævet. Afgørelsen led derfor af en væsentlig mangel og blev ophævet og hjemvist.\",\"type\":\"proces\",\"bestemmelser\":[\"miljøvurderingsloven § 21\",\"miljøvurderingsloven § 15, stk. 1\",\"miljøvurderingsloven bilag 6\",\"miljøvurderingsloven § 49, stk. 1\"],\"praksisudsagn\":\"Bygger en screeningsafgørelse på vurderinger, beregninger og vilkår fra en anden afgørelse, og er denne afgørelse ophævet, fordi den ikke inddrog den seneste viden om påvirkningen, lider screeningsafgørelsen af en væsentlig mangel, idet den bygger på forkerte forudsætninger. Det fører til ophævelse og hjemvisning.\",\"afgoerende_fakta\":[\"Screeningsafgørelsen forholdt sig ikke til påvirkningen af vandføringen i Tude Å.\",\"Regionen henviste i sine bemærkninger til klagen til kommunens beregninger og vilkåret om, at vandspejlet i gravesøen ikke måtte komme under kote 30,27 m DVR90.\",\"Nævnet ophævede den 18. september 2020 kommunens tilladelse til grundvandssænkning efter vandforsyningslovens § 26, stk. 1, fordi den ikke inddrog seneste viden om kvalitetselementerne DVFI, DVPI og DVFFa.\",\"Projektet indebar indvinding ca. 4 m under grundvandsspejlet med en graveafstand på 50 m til åen.\"],\"citat\":\"Miljø- og Fødevareklagenævnet har den 18. september 2020 ophævet Sorø Kommunes tilladelse af 2. maj 2019, fordi det vilkår og de beregninger, som Region Sjællands efterfølgende screeningsafgørelse af 7. maj 2019 bygger på, ikke inddrager den seneste viden med hensyn til påvirkning af kvalitetselementerne DVFI, DVPI og DVFFa i Tude Å. Regionen Sjællands screeningsafgørelse af 7. maj 2019 lider derfor af en væsentlig mangel\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan en screeningsmyndighed nøjes med at begrunde sin vurdering af en mulig miljøpåvirkning i bemærkninger til klagen frem for i selve screeningsafgørelsen?\",\"svar\":\"Nej. Nævnet bemærkede, at begrundelsen for vurderingen af eventuelle påvirkninger skal fremgå af selve screeningsafgørelsen. Ved den fornyede behandling bør regionen inddrage kommunens nye vurderinger og beregninger.\",\"type\":\"proces\",\"bestemmelser\":[\"miljøvurderingsloven § 21\"],\"praksisudsagn\":\"Myndighedens begrundelse for vurderingen af eventuelle påvirkninger fra projektet skal fremgå af screeningsafgørelsen. Ved fornyet behandling bør myndigheden inddrage de vurderinger og beregninger, der indgår i andre myndigheders fornyede behandling af relaterede tilladelser.\",\"afgoerende_fakta\":[\"Påvirkningen af vandføringen i Tude Å var ikke behandlet i screeningsafgørelsen, men alene i regionens senere bemærkninger til klagen.\",\"Kommunens tilladelse til grundvandssænkning skal behandles på ny.\"],\"citat\":\"Miljø- og Fødevareklagenævnet bemærker, at Region Sjællands begrundelse for vurderingen af eventuelle påvirkninger som følge af projektet skal fremgå af screeningsafgørelsen.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan nævnet ved klage over en screeningsafgørelse begrænse sin prøvelse til ét forhold og undlade at tage stilling til de øvrige klagepunkter?\",\"svar\":\"Ja. Nævnet begrænsede prøvelsen til betydningen af, at den forudgående tilladelse til grundvandssænkning var ophævet, og tog ikke stilling til de øvrige klagepunkter.\",\"type\":\"proces\",\"bestemmelser\":[\"lov om Miljø- og Fødevareklagenævnet § 11, stk. 1\",\"lov om Miljø- og Fødevareklagenævnet § 11, stk. 2\"],\"praksisudsagn\":\"Nævnet kan efter lov om Miljø- og Fødevareklagenævnet § 11 begrænse sin prøvelse til de væsentligste forhold. Når en afgørende mangel fører til ophævelse og hjemvisning, kan nævnet undlade at tage stilling til de øvrige klagepunkter.\",\"afgoerende_fakta\":[\"Den forudgående tilladelse til grundvandssænkning var ophævet af nævnet, hvilket i sig selv førte til ophævelse.\"],\"citat\":\"Miljø- og Fødevareklagenævnet har ikke taget stilling til sagens øvrige klagepunkter, jf. herved § 11 i lov om Miljø- og Fødevareklagenævnet.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Afgørelsens tekst foreligger ikke; kun metadata er tilgængelige. Ifølge titlen angår sagen en afgørelse om, at en råstofgrav i Region Sjælland ikke er omfattet af krav om miljøvurdering. Ifølge titlen og metadata ophævede nævnet afgørelsen og hjemviste sagen. Nævnets begrundelse fremgår ikke af det foreliggende materiale, og der kan derfor ikke udledes retsspørgsmål.",
+  "resume": "Danmarks Naturfredningsforening klagede over Region Sjællands screeningsafgørelse om, at råstofindvinding ned til ca. 4 m under grundvandsspejlet tæt ved Tude Å ikke var miljøvurderingspligtig. Regionen havde i sine bemærkninger til klagen støttet sig på de beregninger og det vilkår om vandspejlskote, der lå til grund for kommunens tilladelse til grundvandssænkning efter vandforsyningsloven. Nævnet havde under klagesagen ophævet denne tilladelse, fordi den ikke inddrog seneste viden om påvirkning af de biologiske kvalitetselementer i åen. Nævnet fandt derfor, at screeningsafgørelsen byggede på forkerte forudsætninger og led af en væsentlig mangel. Afgørelsen blev ophævet og hjemvist, og nævnet tog ikke stilling til de øvrige klagepunkter.",
   "udfald": "Ophævelse og hjemvisning",
-  "projekttype": "råstofgrav",
+  "projekttype": "råstofindvinding under grundvandsspejlet",
   "klagertyper": [
-   "ukendt"
+   "forening"
   ],
-  "retsspoergsmaal": [],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Lider en screeningsafgørelse af en væsentlig mangel, når vurderingen af projektets påvirkning bygger på beregninger og vilkår i en anden afgørelse, som efterfølgende er ophævet af klagenævnet, fordi den ikke inddrog den seneste viden?",
+    "svar": "Ja. Screeningsafgørelsen byggede samlet set på forkerte forudsætninger om projektets påvirkning af vandløbet, da den afgørelse om grundvandssænkning, den støttede sig på, var ophævet. Afgørelsen led derfor af en væsentlig mangel og blev ophævet og hjemvist.",
+    "type": "proces",
+    "bestemmelser": [
+     "miljøvurderingsloven § 21",
+     "miljøvurderingsloven § 15, stk. 1",
+     "miljøvurderingsloven bilag 6",
+     "miljøvurderingsloven § 49, stk. 1"
+    ],
+    "praksisudsagn": "Bygger en screeningsafgørelse på vurderinger, beregninger og vilkår fra en anden afgørelse, og er denne afgørelse ophævet, fordi den ikke inddrog den seneste viden om påvirkningen, lider screeningsafgørelsen af en væsentlig mangel, idet den bygger på forkerte forudsætninger. Det fører til ophævelse og hjemvisning.",
+    "afgoerende_fakta": [
+     "Screeningsafgørelsen forholdt sig ikke til påvirkningen af vandføringen i Tude Å.",
+     "Regionen henviste i sine bemærkninger til klagen til kommunens beregninger og vilkåret om, at vandspejlet i gravesøen ikke måtte komme under kote 30,27 m DVR90.",
+     "Nævnet ophævede den 18. september 2020 kommunens tilladelse til grundvandssænkning efter vandforsyningslovens § 26, stk. 1, fordi den ikke inddrog seneste viden om kvalitetselementerne DVFI, DVPI og DVFFa.",
+     "Projektet indebar indvinding ca. 4 m under grundvandsspejlet med en graveafstand på 50 m til åen."
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet har den 18. september 2020 ophævet Sorø Kommunes tilladelse af 2. maj 2019, fordi det vilkår og de beregninger, som Region Sjællands efterfølgende screeningsafgørelse af 7. maj 2019 bygger på, ikke inddrager den seneste viden med hensyn til påvirkning af kvalitetselementerne DVFI, DVPI og DVFFa i Tude Å. Regionen Sjællands screeningsafgørelse af 7. maj 2019 lider derfor af en væsentlig mangel",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan en screeningsmyndighed nøjes med at begrunde sin vurdering af en mulig miljøpåvirkning i bemærkninger til klagen frem for i selve screeningsafgørelsen?",
+    "svar": "Nej. Nævnet bemærkede, at begrundelsen for vurderingen af eventuelle påvirkninger skal fremgå af selve screeningsafgørelsen. Ved den fornyede behandling bør regionen inddrage kommunens nye vurderinger og beregninger.",
+    "type": "proces",
+    "bestemmelser": [
+     "miljøvurderingsloven § 21"
+    ],
+    "praksisudsagn": "Myndighedens begrundelse for vurderingen af eventuelle påvirkninger fra projektet skal fremgå af screeningsafgørelsen. Ved fornyet behandling bør myndigheden inddrage de vurderinger og beregninger, der indgår i andre myndigheders fornyede behandling af relaterede tilladelser.",
+    "afgoerende_fakta": [
+     "Påvirkningen af vandføringen i Tude Å var ikke behandlet i screeningsafgørelsen, men alene i regionens senere bemærkninger til klagen.",
+     "Kommunens tilladelse til grundvandssænkning skal behandles på ny."
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet bemærker, at Region Sjællands begrundelse for vurderingen af eventuelle påvirkninger som følge af projektet skal fremgå af screeningsafgørelsen.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan nævnet ved klage over en screeningsafgørelse begrænse sin prøvelse til ét forhold og undlade at tage stilling til de øvrige klagepunkter?",
+    "svar": "Ja. Nævnet begrænsede prøvelsen til betydningen af, at den forudgående tilladelse til grundvandssænkning var ophævet, og tog ikke stilling til de øvrige klagepunkter.",
+    "type": "proces",
+    "bestemmelser": [
+     "lov om Miljø- og Fødevareklagenævnet § 11, stk. 1",
+     "lov om Miljø- og Fødevareklagenævnet § 11, stk. 2"
+    ],
+    "praksisudsagn": "Nævnet kan efter lov om Miljø- og Fødevareklagenævnet § 11 begrænse sin prøvelse til de væsentligste forhold. Når en afgørende mangel fører til ophævelse og hjemvisning, kan nævnet undlade at tage stilling til de øvrige klagepunkter.",
+    "afgoerende_fakta": [
+     "Den forudgående tilladelse til grundvandssænkning var ophævet af nævnet, hvilket i sig selv førte til ophævelse."
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet har ikke taget stilling til sagens øvrige klagepunkter, jf. herved § 11 i lov om Miljø- og Fødevareklagenævnet.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
   "praksisaendring": {
    "aendres": false,
    "begrundelse": null
   }
  },
- "verifikation": []
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven § 21",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "21",
+     "key": "miljøvurderingsloven § 21",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøvurderingsloven § 15, stk. 1",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "15",
+     "key": "miljøvurderingsloven § 15",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøvurderingsloven bilag 6",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "miljøvurderingsloven § 49, stk. 1",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "49",
+     "key": "miljøvurderingsloven § 49",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven § 21",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "21",
+     "key": "miljøvurderingsloven § 21",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "lov om Miljø- og Fødevareklagenævnet § 11, stk. 1",
+     "retsakt_key": "mfkn-loven",
+     "paragraf": "11",
+     "key": "mfkn-loven § 11",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
 }

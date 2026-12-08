@@ -2,10 +2,10 @@
  "id": "762cc3bd-a46b-47ba-b102-576900864e82",
  "model": "claude-opus-5-5",
  "prompt_version": "praksis-v3",
- "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "batch_id": "msgbatch_01A1ZsY45UjtQRdcpJs89XsY",
  "usage": {
-  "input_tokens": 276,
-  "output_tokens": 352,
+  "input_tokens": 9843,
+  "output_tokens": 3095,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 5518
  },
@@ -25,26 +25,205 @@
   ],
   "emner": [
    "screeningsafgørelse (ikke miljøvurderingspligt)",
-   "affald"
+   "affald",
+   "luft/røg/støv",
+   "spildevand/udledning"
   ]
  },
- "kilde_tegn": 0,
+ "kilde_tegn": 21127,
  "fuld_tekst": true,
- "oprettet": "2026-12-07T16:19:24",
- "svar_tekst": "{\"resume\":\"Afgørelsens tekst foreligger ikke i det modtagne materiale; kun metadata er tilgængelige. Ifølge titlen angår sagen en klage over en afgørelse om, at et projekt om yderligere deponering af blandet affald i Hvidovre Kommune ikke er omfattet af miljøvurderingspligt (screeningsafgørelse). Ifølge titlen fik klager ikke medhold. Nævnets begrundelse fremgår ikke, og der kan derfor ikke udledes retsspørgsmål.\",\"udfald\":\"Ikke medhold\",\"projekttype\":\"deponering af blandet affald\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-08T13:36:30",
+ "svar_tekst": "{\"resume\":\"Danmarks Naturfredningsforening klagede over Miljøstyrelsens screeningsafgørelse om, at en merdeponering af op til 500.000 m3 blandet affald ved forhøjelse af et eksisterende deponi ikke var miljøvurderingspligtig. Klager anførte bl.a., at screeningen manglede vurdering af dioxin, PCB og tungmetaller samt brandrisiko ved shredderaffald, og at projektet var en del af et samlet projekt med forbrændingsanlæg. Nævnet fandt, at projektet ikke var omfattet af bilag 1, punkt 9 eller 10, og at der ikke var en sådan sammenhæng med forbrændingsanlæggene, at projektet skulle vurderes samlet. Projektet var omfattet af bilag 2, punkt 13 a, og nævnet fandt ikke grundlag for at tilsidesætte styrelsens vurdering af, at projektet ikke ville medføre væsentlige indvirkninger på miljøet. Klager fik ikke medhold.\",\"udfald\":\"Ikke medhold (stadfæstelse)\",\"projekttype\":\"deponeringsanlæg for blandet affald (forhøjelse af eksisterende deponi)\",\"klagertyper\":[\"forening\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Er en forhøjelse af et eksisterende deponi med merdeponering af ikke-farligt blandet affald omfattet af miljøvurderingslovens bilag 1, punkt 9 eller 10, med obligatorisk miljøvurderingspligt?\",\"svar\":\"Nej. Projektet omfatter alene deponering af blandet affald. Det omfatter hverken bortskaffelse af farligt affald (punkt 9) eller forbrænding eller kemisk behandling af ikke-farligt affald (punkt 10).\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøvurderingsloven bilag 1, punkt 9\",\"miljøvurderingsloven bilag 1, punkt 10\"],\"praksisudsagn\":\"Et projekt, der alene omfatter deponering af blandet (ikke-farligt) affald, er ikke omfattet af bilag 1, punkt 9, da det ikke omfatter bortskaffelse af farligt affald. Det er heller ikke omfattet af punkt 10, da det ikke omfatter forbrænding eller kemisk behandling af affaldet.\",\"afgoerende_fakta\":[\"Projektet omfatter alene merdeponering af blandet affald ved forhøjelse i terrænet over enheder med blandet affald\",\"Deponiceller med shredderaffald friholdes\",\"Ingen forbrænding eller kemisk behandling indgår i projektet\"],\"citat\":\"Ved vurderingen af, at projektet ikke er omfattet af bilagets punkt 9, har Miljø- og Fødevareklagenævnet lagt vægt på, at det ansøgte projekt alene omfatter deponering af blandet affald, og at projektet således ikke omfatter bortskaffelse af farligt affald ved forbrænding, kemisk behandling eller deponering i jorden.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Udgør et deponeringsprojekt og andre virksomheders affaldsforbrændingsanlæg ét samlet projekt, der skal miljøvurderes samlet?\",\"svar\":\"Nej. Projektet havde ikke en sådan sammenhæng med forbrændingsanlæggene, at det blev omfattet af bilag 1, punkt 10. Nævnet lagde vægt på, at projekterne har forskellige bygherrer, og på den forholdsvis store fysiske afstand mellem anlæggene.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøvurderingsloven bilag 1, punkt 10\"],\"praksisudsagn\":\"Ved vurderingen af, om flere projekter har en sådan sammenhæng, at de skal vurderes samlet, lagde nævnet vægt på, at projekterne havde forskellige bygherrer, og på den forholdsvis store fysiske afstand mellem anlæggene.\",\"afgoerende_fakta\":[\"Deponiet og de to forbrændingsanlæg har tre forskellige bygherrer\",\"Der er forholdsvis stor afstand mellem anlæggenes fysiske placering\"],\"citat\":\"I den sammenhæng har nævnet tillige vurderet, at projektet ikke har en sådan sammenhæng med Vestforbrændingen og ARC, at det bliver omfattet af bilagets punkt 10. Her har nævnet dels lagt vægt på, at de tre projekter har forskellige bygherrer, dels på den forholdsvis store afstand imellem den fysiske placering af de tre forskelige anlæg.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Var screeningsafgørelsen om, at en merdeponering af ikke-farligt affald på et eksisterende deponi ikke er miljøvurderingspligtig, tilstrækkelig og lovlig, herunder når risici fra affaldstyper, der ikke indgår i projektet, ikke er vurderet?\",\"svar\":\"Ja. Projektet er omfattet af bilag 2, punkt 13 a, og nævnet fandt ikke grundlag for at tilsidesætte styrelsens vurdering af, at projektet ikke vil medføre væsentlige indvirkninger på miljøet. Risici ved shredderaffald skulle ikke indgå, da projektet ikke omfatter deponering af shredderaffald.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøvurderingsloven § 21\",\"miljøvurderingsloven bilag 2, punkt 13 a\",\"miljøvurderingsloven bilag 6\",\"miljøvurderingsloven § 49, stk. 1\"],\"praksisudsagn\":\"En screening er en foreløbig vurdering, hvor der må accepteres et vist spillerum. Nævnet fandt ikke grundlag for at tilsidesætte styrelsens vurdering, idet styrelsen havde vurderet det konkret ansøgte projekts indvirkning, herunder luftforurening, spildevand og de miljøbeskyttende foranstaltningers bæreevne. Risici ved affaldstyper, som projektet ikke omfatter, skal ikke indgå i screeningen.\",\"afgoerende_fakta\":[\"Projektet er en ændring af et eksisterende, godkendt deponi og omfatter ikke shredderaffald\",\"Styrelsen vurderede, at de vejledende grænseværdier for luftforurening kan overholdes\",\"Spildevandsmængden og indholdet heri forventes ikke at blive påvirket væsentligt\",\"Perkolatdræn og membraner kan klare den øgede vægt\",\"Vilkår mod forurening kan fastsættes i efterfølgende godkendelse\"],\"citat\":\"Da det ansøgte projekt ikke omfatter deponering af shredderaffald, er nævnet enigt med styrelsen i, at risici forbundet med denne type affald ikke skal indgå i screeningen af projektet. Nævnet har endvidere lagt vægt på styrelsens vurdering af, at projektet kan overholde de vejledende grænseværdier for luftforurening, og at projektet ikke vil påvirke spildevandsmængden og indholdet heri væsentligt.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvilken prøvelseskompetence har nævnet ved klager over screeningsafgørelser efter miljøvurderingsloven?\",\"svar\":\"Nævnet kan kun prøve retlige spørgsmål, herunder fortolkning af lovbestemmelser og overholdelse af forvaltningsretlige grundsætninger. Nævnet kan ikke prøve, om afgørelsen er hensigtsmæssig eller rimelig.\",\"type\":\"formalitet\",\"bestemmelser\":[\"miljøvurderingsloven § 49, stk. 1\"],\"praksisudsagn\":\"Ved klager over screeningsafgørelser prøver nævnet alene retlige spørgsmål, herunder lovfortolkning og forvaltningsretlige grundsætninger om saglige hensyn, lighed og proportionalitet. Nævnet prøver ikke skønsmæssige spørgsmål om afgørelsens hensigtsmæssighed eller rimelighed.\",\"afgoerende_fakta\":[\"Klagen angik en screeningsafgørelse efter § 21\"],\"citat\":\"Efter miljøvurderingslovens § 49, stk. 1, kan Miljø- og Fødevareklagenævnet behandle klager over screeningsafgørelser efter lovens § 21, for så vidt angår retlige spørgsmål\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Afgørelsens tekst foreligger ikke i det modtagne materiale; kun metadata er tilgængelige. Ifølge titlen angår sagen en klage over en afgørelse om, at et projekt om yderligere deponering af blandet affald i Hvidovre Kommune ikke er omfattet af miljøvurderingspligt (screeningsafgørelse). Ifølge titlen fik klager ikke medhold. Nævnets begrundelse fremgår ikke, og der kan derfor ikke udledes retsspørgsmål.",
-  "udfald": "Ikke medhold",
-  "projekttype": "deponering af blandet affald",
+  "resume": "Danmarks Naturfredningsforening klagede over Miljøstyrelsens screeningsafgørelse om, at en merdeponering af op til 500.000 m3 blandet affald ved forhøjelse af et eksisterende deponi ikke var miljøvurderingspligtig. Klager anførte bl.a., at screeningen manglede vurdering af dioxin, PCB og tungmetaller samt brandrisiko ved shredderaffald, og at projektet var en del af et samlet projekt med forbrændingsanlæg. Nævnet fandt, at projektet ikke var omfattet af bilag 1, punkt 9 eller 10, og at der ikke var en sådan sammenhæng med forbrændingsanlæggene, at projektet skulle vurderes samlet. Projektet var omfattet af bilag 2, punkt 13 a, og nævnet fandt ikke grundlag for at tilsidesætte styrelsens vurdering af, at projektet ikke ville medføre væsentlige indvirkninger på miljøet. Klager fik ikke medhold.",
+  "udfald": "Ikke medhold (stadfæstelse)",
+  "projekttype": "deponeringsanlæg for blandet affald (forhøjelse af eksisterende deponi)",
   "klagertyper": [
-   "ukendt"
+   "forening"
   ],
-  "retsspoergsmaal": [],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Er en forhøjelse af et eksisterende deponi med merdeponering af ikke-farligt blandet affald omfattet af miljøvurderingslovens bilag 1, punkt 9 eller 10, med obligatorisk miljøvurderingspligt?",
+    "svar": "Nej. Projektet omfatter alene deponering af blandet affald. Det omfatter hverken bortskaffelse af farligt affald (punkt 9) eller forbrænding eller kemisk behandling af ikke-farligt affald (punkt 10).",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøvurderingsloven bilag 1, punkt 9",
+     "miljøvurderingsloven bilag 1, punkt 10"
+    ],
+    "praksisudsagn": "Et projekt, der alene omfatter deponering af blandet (ikke-farligt) affald, er ikke omfattet af bilag 1, punkt 9, da det ikke omfatter bortskaffelse af farligt affald. Det er heller ikke omfattet af punkt 10, da det ikke omfatter forbrænding eller kemisk behandling af affaldet.",
+    "afgoerende_fakta": [
+     "Projektet omfatter alene merdeponering af blandet affald ved forhøjelse i terrænet over enheder med blandet affald",
+     "Deponiceller med shredderaffald friholdes",
+     "Ingen forbrænding eller kemisk behandling indgår i projektet"
+    ],
+    "citat": "Ved vurderingen af, at projektet ikke er omfattet af bilagets punkt 9, har Miljø- og Fødevareklagenævnet lagt vægt på, at det ansøgte projekt alene omfatter deponering af blandet affald, og at projektet således ikke omfatter bortskaffelse af farligt affald ved forbrænding, kemisk behandling eller deponering i jorden.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Udgør et deponeringsprojekt og andre virksomheders affaldsforbrændingsanlæg ét samlet projekt, der skal miljøvurderes samlet?",
+    "svar": "Nej. Projektet havde ikke en sådan sammenhæng med forbrændingsanlæggene, at det blev omfattet af bilag 1, punkt 10. Nævnet lagde vægt på, at projekterne har forskellige bygherrer, og på den forholdsvis store fysiske afstand mellem anlæggene.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøvurderingsloven bilag 1, punkt 10"
+    ],
+    "praksisudsagn": "Ved vurderingen af, om flere projekter har en sådan sammenhæng, at de skal vurderes samlet, lagde nævnet vægt på, at projekterne havde forskellige bygherrer, og på den forholdsvis store fysiske afstand mellem anlæggene.",
+    "afgoerende_fakta": [
+     "Deponiet og de to forbrændingsanlæg har tre forskellige bygherrer",
+     "Der er forholdsvis stor afstand mellem anlæggenes fysiske placering"
+    ],
+    "citat": "I den sammenhæng har nævnet tillige vurderet, at projektet ikke har en sådan sammenhæng med Vestforbrændingen og ARC, at det bliver omfattet af bilagets punkt 10. Her har nævnet dels lagt vægt på, at de tre projekter har forskellige bygherrer, dels på den forholdsvis store afstand imellem den fysiske placering af de tre forskelige anlæg.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Var screeningsafgørelsen om, at en merdeponering af ikke-farligt affald på et eksisterende deponi ikke er miljøvurderingspligtig, tilstrækkelig og lovlig, herunder når risici fra affaldstyper, der ikke indgår i projektet, ikke er vurderet?",
+    "svar": "Ja. Projektet er omfattet af bilag 2, punkt 13 a, og nævnet fandt ikke grundlag for at tilsidesætte styrelsens vurdering af, at projektet ikke vil medføre væsentlige indvirkninger på miljøet. Risici ved shredderaffald skulle ikke indgå, da projektet ikke omfatter deponering af shredderaffald.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøvurderingsloven § 21",
+     "miljøvurderingsloven bilag 2, punkt 13 a",
+     "miljøvurderingsloven bilag 6",
+     "miljøvurderingsloven § 49, stk. 1"
+    ],
+    "praksisudsagn": "En screening er en foreløbig vurdering, hvor der må accepteres et vist spillerum. Nævnet fandt ikke grundlag for at tilsidesætte styrelsens vurdering, idet styrelsen havde vurderet det konkret ansøgte projekts indvirkning, herunder luftforurening, spildevand og de miljøbeskyttende foranstaltningers bæreevne. Risici ved affaldstyper, som projektet ikke omfatter, skal ikke indgå i screeningen.",
+    "afgoerende_fakta": [
+     "Projektet er en ændring af et eksisterende, godkendt deponi og omfatter ikke shredderaffald",
+     "Styrelsen vurderede, at de vejledende grænseværdier for luftforurening kan overholdes",
+     "Spildevandsmængden og indholdet heri forventes ikke at blive påvirket væsentligt",
+     "Perkolatdræn og membraner kan klare den øgede vægt",
+     "Vilkår mod forurening kan fastsættes i efterfølgende godkendelse"
+    ],
+    "citat": "Da det ansøgte projekt ikke omfatter deponering af shredderaffald, er nævnet enigt med styrelsen i, at risici forbundet med denne type affald ikke skal indgå i screeningen af projektet. Nævnet har endvidere lagt vægt på styrelsens vurdering af, at projektet kan overholde de vejledende grænseværdier for luftforurening, og at projektet ikke vil påvirke spildevandsmængden og indholdet heri væsentligt.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvilken prøvelseskompetence har nævnet ved klager over screeningsafgørelser efter miljøvurderingsloven?",
+    "svar": "Nævnet kan kun prøve retlige spørgsmål, herunder fortolkning af lovbestemmelser og overholdelse af forvaltningsretlige grundsætninger. Nævnet kan ikke prøve, om afgørelsen er hensigtsmæssig eller rimelig.",
+    "type": "formalitet",
+    "bestemmelser": [
+     "miljøvurderingsloven § 49, stk. 1"
+    ],
+    "praksisudsagn": "Ved klager over screeningsafgørelser prøver nævnet alene retlige spørgsmål, herunder lovfortolkning og forvaltningsretlige grundsætninger om saglige hensyn, lighed og proportionalitet. Nævnet prøver ikke skønsmæssige spørgsmål om afgørelsens hensigtsmæssighed eller rimelighed.",
+    "afgoerende_fakta": [
+     "Klagen angik en screeningsafgørelse efter § 21"
+    ],
+    "citat": "Efter miljøvurderingslovens § 49, stk. 1, kan Miljø- og Fødevareklagenævnet behandle klager over screeningsafgørelser efter lovens § 21, for så vidt angår retlige spørgsmål",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
   "praksisaendring": {
    "aendres": false,
    "begrundelse": null
   }
  },
- "verifikation": []
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven bilag 1, punkt 9",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "miljøvurderingsloven bilag 1, punkt 10",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven bilag 1, punkt 10",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven § 21",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "21",
+     "key": "miljøvurderingsloven § 21",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøvurderingsloven bilag 2, punkt 13 a",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "miljøvurderingsloven bilag 6",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "miljøvurderingsloven § 49, stk. 1",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "49",
+     "key": "miljøvurderingsloven § 49",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven § 49, stk. 1",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "49",
+     "key": "miljøvurderingsloven § 49",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
 }

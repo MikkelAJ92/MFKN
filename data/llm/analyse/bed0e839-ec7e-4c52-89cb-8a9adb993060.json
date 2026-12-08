@@ -2,10 +2,10 @@
  "id": "bed0e839-ec7e-4c52-89cb-8a9adb993060",
  "model": "claude-opus-5-5",
  "prompt_version": "praksis-v3",
- "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "batch_id": "msgbatch_01A1ZsY45UjtQRdcpJs89XsY",
  "usage": {
-  "input_tokens": 280,
-  "output_tokens": 324,
+  "input_tokens": 21624,
+  "output_tokens": 8139,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 5518
  },
@@ -21,31 +21,398 @@
    "Stadfæstelse med ændring"
   ],
   "lovomraader": [
-   "Miljøbeskyttelsesloven",
-   "Husdyrbrugloven"
+   "Husdyrbrugloven",
+   "Miljøbeskyttelsesloven"
   ],
   "emner": [
+   "luft/røg/støv",
    "husdyrbrug/biogas",
+   "natur/Natura 2000",
    "miljøgodkendelse"
   ]
  },
- "kilde_tegn": 0,
+ "kilde_tegn": 45821,
  "fuld_tekst": true,
- "oprettet": "2026-12-07T16:19:34",
- "svar_tekst": "{\"resume\":\"Sagen angår revurdering af en miljøgodkendelse til et svinebrug i Frederikshavn Kommune. Ifølge titlen har nævnet stadfæstet revurderingen med ændring. Afgørelsens tekst foreligger ikke, og nævnets begrundelse kan derfor ikke gengives. Der er af samme grund ikke udtrukket retsspørgsmål.\",\"udfald\":\"Stadfæstelse med ændring\",\"projekttype\":\"svinebrug (revurdering af miljøgodkendelse)\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-08T13:36:30",
+ "svar_tekst": "{\"resume\":\"Frederikshavn Kommune revurderede en miljøgodkendelse fra 2007 (meddelt efter miljøbeskyttelseslovens § 33) til et svinebrug, fordi husdyrbruget ikke overholdt kravet om maksimal totaldeposition af ammoniak til kategori 1-natur. Kommunen fastsatte en frist i 2027 for kravets opfyldelse ud fra en restlevetid på 20 år regnet fra en renovering i 2007. Ejeren klagede over fastlæggelsen af det lovlige dyrehold efter kontinuitetsbrud, og Danmarks Naturfredningsforening klagede over, at restlevetiden ikke var sat til 15 år. Nævnet fastsatte totaldepositionskravet til 0,2 kg N/ha/år for alle kategori 1-områder og fandt, at restlevetiden for den ene stald skulle regnes fra 1972 og for den anden fra 2007, begge med 20 år. Vilkår C blev ændret til trinvise emissionskrav i 2021 og 2027, mens klagepunktet om dyreholdet faldt uden for nævnets kompetence.\",\"udfald\":\"Stadfæstelse med ændring; klagepunkt om dyrehold ikke behandlet (manglende kompetence)\",\"projekttype\":\"svinebrug (revurdering af miljøgodkendelse, ammoniakdeposition)\",\"klagertyper\":[\"ansoeger\",\"forening\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Hvordan skal kommunen ved revurdering af et husdyrbrug, der ikke overholder totaldepositionskravet til kategori 1-natur, forholde sig til BAT og fastsættelse af frist?\",\"svar\":\"Kommunen skal først vurdere, om der findes tilgængelig teknik, der kan implementeres, så kravet overholdes, og i så fald påbyde BAT med frist. Kun hvis der ikke findes tilgængelig teknik, skal der fastsættes en frist for kravets overholdelse ud fra staldanlæggets forventede restlevetid. Revurderingen kan ikke indebære en udvidelse eller ændring, der kan øge forureningen.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 2\",\"husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 7\",\"husdyrbrugloven § 39, stk. 1\",\"husdyrbrugloven § 41\",\"husdyrbrugloven § 43 a, stk. 1\"],\"praksisudsagn\":\"Ved revurdering af et husdyrbrug, der ikke overholder totaldepositionskravet, skal kommunen først vurdere, om tilgængelig teknik kan implementeres og i så fald påbyde BAT. Først hvis der ikke findes tilgængelig teknik, fastsættes en frist for kravets overholdelse under hensyn til staldanlæggets forventede restlevetid. En revurdering er ikke en ny godkendelseshandling og kan ikke medføre forøget forurening.\",\"afgoerende_fakta\":[\"Husdyrbruget var godkendt efter miljøbeskyttelseslovens § 33 og var ikke IE-husdyrbrug\",\"Husdyrbruget overholdt ikke totaldepositionskravet til kategori 1-natur\"],\"citat\":\"Det følger således af bestemmelsen, at kommunalbestyrelsen i forbindelse med revurderingen skal vurdere, om der findes tilgængelig teknik, der vil kunne implementeres på husdyrbruget, hvorved totaldepositionskravet vil kunne overholdes. I så fald skal kommunalbestyrelsen ved påbud fastsætte vilkår om implementering af BAT, herunder fastsætte en frist for påbuddets efterlevelse. Kun i de tilfælde, hvor der ikke findes tilgængelig teknik på tidspunktet for revurderingen, skal kommunalbestyrelsen fastsætte en frist for totaldepositionskravets overholdelse.\",\"vaegt\":\"supplerende\",\"henviser_til\":[\"MKN-104-00012\"]},{\"spoergsmaal\":\"Var der grundlag for at tilsidesætte kommunens vurdering af, at der ikke fandtes tilgængelig teknik, som det ville være proportionalt at implementere på husdyrbruget ved revurderingen?\",\"svar\":\"Nej. Flertallet fandt ikke anledning til at tilsidesætte kommunens vurdering, og der skulle derfor fastsættes en frist i stedet for et påbud om BAT.\",\"type\":\"skoen\",\"bestemmelser\":[\"husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 7\"],\"praksisudsagn\":\"Nævnets flertal fandt ikke anledning til at tilsidesætte kommunens vurdering af, at ændret staldindretning, ny teknologi eller overdækning af gyllebeholder ikke ville være proportionalt for en produktion af den konkrete størrelse.\",\"afgoerende_fakta\":[\"Kommunen vurderede, at ændret staldindretning, ny teknologi eller overdækning af gyllebeholderen ikke var proportionalt for en produktion af denne størrelse\",\"Kommunens vurdering byggede på erfaringer fra proportionalitetsberegninger i andre sager, ikke konkrete beregninger for husdyrbruget\",\"Det lovlige dyrehold var nedskrevet til 1.800 slagtesvin\"],\"citat\":\"Flertallet finder ikke anledning til at tilsidesætte Frederikshavn Kommunes vurdering af, at der ikke findes tilgængelig teknik, der ville være proportionalt at implementere på husdyrbruget.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvordan fastlægges totaldepositionskravet til kategori 1-natur ud fra antallet af andre husdyrbrug i nærheden, og hvilke naturpunkter og ruhedsværdier skal anvendes ved beregningen?\",\"svar\":\"Nævnet fandt, at der for samtlige naturområder skulle medregnes kumulation fra mindst tre andre husdyrbrug, så kravet var 0,2 kg N/ha/år for alle kategori 1-områder. Nævnet anvendte opdaterede Natura 2000-grænser og ruheden blandet natur med middel bevoksning (undtagen bøg på mor: skov) og fandt en totaldeposition på 0,7-1,3 kg N/ha/år, dvs. kravet var ikke overholdt.\",\"type\":\"skoen\",\"bestemmelser\":[\"husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 26, stk. 1, nr. 1\",\"husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 26, stk. 2\",\"husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 2, nr. 1\"],\"praksisudsagn\":\"Nævnet efterprøver kommunens fastsættelse af totaldepositionskravet og beregninger og kan selv fastlægge antallet af husdyrbrug i nærheden og dermed kravets niveau. Ved beregningen anvendte nævnet de senest justerede Natura 2000-grænser og fastsatte ruheden for naturpunkterne efter naturtypen.\",\"afgoerende_fakta\":[\"Mindst tre andre husdyrbrug skulle medregnes for samtlige naturområder\",\"Natura 2000-grænsen var justeret pr. 1. november 2018, så kommunens naturpunkt 1 lå uden for området\",\"Nævnets beregninger viste 0,7-1,3 kg N/ha/år til kategori 1-natur\",\"Beregningen skulle foretages efter de nye regler med indregning af hele produktionsarealet\"],\"citat\":\"Miljø- og Fødevareklagenævnet har kontrolleret det af Frederikshavn Kommune fastsatte totaldepositionskrav, og finder, at der for samtlige naturområder omkring husdyrbruget skal medregnes kumulation fra mindst tre andre husdyrbrug, herunder [A2], [A4] og [A3]. Kravet til den maksimale totaldeposition skal derfor fastsættes til 0,2 kg N/ha/år til samtlige kategori 1-naturområder\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Fra hvilket tidspunkt regnes staldanlæggets restlevetid ved fastsættelse af frist for overholdelse af totaldepositionskravet ved revurdering?\",\"svar\":\"Restlevetiden regnes fra anlæggets etablering, medmindre der er gennemført renoveringer så omfattende, at de er godkendelsespligtige og kan sidestilles med etablering. Den ene stald (ombygget fra kyllingestald i 2007) regnes fra 2007, den anden stald (gulvændring i 2015, ikke godkendelsespligtig) fra etableringen i 1972.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 7\",\"husdyrbrugloven § 39\",\"husdyrbrugloven § 41\"],\"praksisudsagn\":\"Flertallet lagde på baggrund af forarbejderne og husdyrvejledningen til grund, at fristen for overholdelse af totaldepositionskravet som udgangspunkt fastlægges ud fra staldanlæggets forventede restlevetid regnet fra etablering, medmindre der er gennemført godkendelsespligtige renoveringer, der kan sidestilles med etablering. Restlevetiden vurderes for de enkelte stalde i anlægget.\",\"afgoerende_fakta\":[\"Stald 1 blev i 2007 ombygget fra kyllingestald til slagtesvinestald med grundlæggende ændring af gulv og gyllesystemer\",\"Stald 4 blev etableret i 1972 og fik i 2015 ændret fuldspaltegulv til delvist spaltegulv, hvilket ikke var godkendelsespligtigt\",\"Kommunen havde regnet restlevetiden for hele anlægget fra 2007\"],\"citat\":\"Restlevetiden skal i den forbindelse regnes fra husdyranlæggets etablering, medmindre der er gennemført renoveringer, der er så omfattende, at de er godkendelsespligtige, således at renoveringen kan sidestilles med en etablering.\",\"vaegt\":\"central\",\"henviser_til\":[\"NMK135-00030\"]},{\"spoergsmaal\":\"Skulle staldanlæggets restlevetid fastsættes til 15 år frem for 20 år ved fastsættelse af frist for totaldepositionskravet?\",\"svar\":\"Nej. Flertallet var enigt med kommunen i en restlevetid på 20 år, da der ikke ud fra lovens ordlyd og forarbejder var grundlag for en kortere restlevetid. To mindretal ville henholdsvis fastsætte en kortere frist og hjemvise for at inddrage belåning og regnskabsmæssig værdi.\",\"type\":\"skoen\",\"bestemmelser\":[\"husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 7\"],\"praksisudsagn\":\"Flertallet lagde vægt på, at der ikke ud fra lovens ordlyd og forarbejder, som angiver en typisk levetid på 15-20 år, var grundlag for at fastsætte en kortere restlevetid end 20 år for et staldanlæg opført i gode materialer.\",\"afgoerende_fakta\":[\"Staldanlægget var opført i mursten/letbeton\",\"Kommunen havde begrundet de 20 år med, at anlægget var opført i gode materialer med lang levetid\",\"Afgørelsen blev truffet med dissens\"],\"citat\":\"Flertallet har i sin vurdering lagt vægt på, at der ikke ud fra lovens ordlyd og forarbejder er grundlag for at fastsætte en kortere restlevetid for staldanlæggene end 20 år.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvordan skal vilkåret om overholdelse af totaldepositionskravet fastsættes, når fristen for en del af staldanlægget allerede er udløbet, men kommunens afgørelse har stillet en senere frist i udsigt?\",\"svar\":\"Nævnet forlængede fristen for den stald, hvis frist var udløbet, til udgangen af 2021, fordi ejeren ved kommunens afgørelse var stillet en frist i 2027 i udsigt. Vilkåret blev formuleret som trinvise krav til samlet ammoniakemission (1.074 kg N/år i 2021 og 398 kg N/år i 2027), fordelt efter staldenes andel af emissionen.\",\"type\":\"skoen\",\"bestemmelser\":[\"husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 7\",\"husdyrbrugloven § 39\",\"husdyrbrugloven § 41\"],\"praksisudsagn\":\"Nævnet lagde vægt på, at ejeren ved kommunens afgørelse var stillet en senere frist i udsigt, og gav derfor en kortere overgangsfrist for den stald, hvis restlevetid var udløbet. Reduktionskravet blev fordelt på staldene ud fra deres andel af den samlede emission og udtrykt som et maksimalt emissionskrav.\",\"afgoerende_fakta\":[\"Restlevetiden for stald 4 (etableret 1972) var udløbet\",\"Kommunens afgørelse havde fastsat 2027 som frist for begge stalde\",\"Samlet emission var 2.014 kg N/år, hvoraf hver stald udgjorde ca. 940 kg N/år og gyllebeholderen ca. 134 kg N/år\",\"Overholdelse af 0,2 kg N/ha/år krævede reduktion til 398 kg N/år\"],\"citat\":\"Henset til, at husdyrbrugets ejer ved Frederikshavn Kommunes afgørelse er blevet stillet i udsigt, at totaldepositionskravet for begge stalde først skal være opfyldt ved udgangen af 2027, ændrer flertallet imidlertid vilkår C i revurderingen, således at fristen for at opfylde kravet for stald 4 forlænges til udgangen af 2021.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan nævnet behandle en klage over kommunens nedskrivning af det lovlige dyrehold som følge af kontinuitetsbrud?\",\"svar\":\"Nej. Nedskrivningen er sket som led i kommunens tilsynsvirksomhed, og tilsynsafgørelser kan ikke påklages til nævnet. Klage kan indgives til Ankestyrelsen.\",\"type\":\"formalitet\",\"bestemmelser\":[\"husdyrbrugloven § 76, stk. 1\",\"miljøbeskyttelsesloven § 91, stk. 1\",\"husdyrbrugloven § 48, stk. 2\",\"miljøbeskyttelsesloven § 69, stk. 3\"],\"praksisudsagn\":\"En kommunes konstatering af, hvad der er det lovlige dyrehold på et husdyrbrug efter kontinuitetsbrud, er sket som led i kommunens tilsyn og kan ikke påklages til nævnet; det gælder også, når dyreholdet derefter indarbejdes i et vilkår i en revurdering.\",\"afgoerende_fakta\":[\"Kommunen konstaterede ved brev af 3. januar 2017, at den lovlige produktion som følge af kontinuitetsbrud var reduceret til 1.800 slagtesvin\",\"Dyreholdet og antal stipladser blev derefter indarbejdet i revurderingens vilkår\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder, at Frederikshavn Kommunes nedskrivning af dyreholdet er sket som et led i kommunens tilsynsvirksomhed, idet kommunen med nedskrivningen har fastslået, hvad der efter kommunens opfattelse er det lovlige dyrehold på husdyrbruget.\",\"vaegt\":\"central\",\"henviser_til\":[\"NMK-10-01274\",\"NMK-134-00035\",\"NMK-134-00096\",\"19/02857\",\"19/02977\",\"19/09380\"]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Sagen angår revurdering af en miljøgodkendelse til et svinebrug i Frederikshavn Kommune. Ifølge titlen har nævnet stadfæstet revurderingen med ændring. Afgørelsens tekst foreligger ikke, og nævnets begrundelse kan derfor ikke gengives. Der er af samme grund ikke udtrukket retsspørgsmål.",
-  "udfald": "Stadfæstelse med ændring",
-  "projekttype": "svinebrug (revurdering af miljøgodkendelse)",
+  "resume": "Frederikshavn Kommune revurderede en miljøgodkendelse fra 2007 (meddelt efter miljøbeskyttelseslovens § 33) til et svinebrug, fordi husdyrbruget ikke overholdt kravet om maksimal totaldeposition af ammoniak til kategori 1-natur. Kommunen fastsatte en frist i 2027 for kravets opfyldelse ud fra en restlevetid på 20 år regnet fra en renovering i 2007. Ejeren klagede over fastlæggelsen af det lovlige dyrehold efter kontinuitetsbrud, og Danmarks Naturfredningsforening klagede over, at restlevetiden ikke var sat til 15 år. Nævnet fastsatte totaldepositionskravet til 0,2 kg N/ha/år for alle kategori 1-områder og fandt, at restlevetiden for den ene stald skulle regnes fra 1972 og for den anden fra 2007, begge med 20 år. Vilkår C blev ændret til trinvise emissionskrav i 2021 og 2027, mens klagepunktet om dyreholdet faldt uden for nævnets kompetence.",
+  "udfald": "Stadfæstelse med ændring; klagepunkt om dyrehold ikke behandlet (manglende kompetence)",
+  "projekttype": "svinebrug (revurdering af miljøgodkendelse, ammoniakdeposition)",
   "klagertyper": [
-   "ukendt"
+   "ansoeger",
+   "forening"
   ],
-  "retsspoergsmaal": [],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Hvordan skal kommunen ved revurdering af et husdyrbrug, der ikke overholder totaldepositionskravet til kategori 1-natur, forholde sig til BAT og fastsættelse af frist?",
+    "svar": "Kommunen skal først vurdere, om der findes tilgængelig teknik, der kan implementeres, så kravet overholdes, og i så fald påbyde BAT med frist. Kun hvis der ikke findes tilgængelig teknik, skal der fastsættes en frist for kravets overholdelse ud fra staldanlæggets forventede restlevetid. Revurderingen kan ikke indebære en udvidelse eller ændring, der kan øge forureningen.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 2",
+     "husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 7",
+     "husdyrbrugloven § 39, stk. 1",
+     "husdyrbrugloven § 41",
+     "husdyrbrugloven § 43 a, stk. 1"
+    ],
+    "praksisudsagn": "Ved revurdering af et husdyrbrug, der ikke overholder totaldepositionskravet, skal kommunen først vurdere, om tilgængelig teknik kan implementeres og i så fald påbyde BAT. Først hvis der ikke findes tilgængelig teknik, fastsættes en frist for kravets overholdelse under hensyn til staldanlæggets forventede restlevetid. En revurdering er ikke en ny godkendelseshandling og kan ikke medføre forøget forurening.",
+    "afgoerende_fakta": [
+     "Husdyrbruget var godkendt efter miljøbeskyttelseslovens § 33 og var ikke IE-husdyrbrug",
+     "Husdyrbruget overholdt ikke totaldepositionskravet til kategori 1-natur"
+    ],
+    "citat": "Det følger således af bestemmelsen, at kommunalbestyrelsen i forbindelse med revurderingen skal vurdere, om der findes tilgængelig teknik, der vil kunne implementeres på husdyrbruget, hvorved totaldepositionskravet vil kunne overholdes. I så fald skal kommunalbestyrelsen ved påbud fastsætte vilkår om implementering af BAT, herunder fastsætte en frist for påbuddets efterlevelse. Kun i de tilfælde, hvor der ikke findes tilgængelig teknik på tidspunktet for revurderingen, skal kommunalbestyrelsen fastsætte en frist for totaldepositionskravets overholdelse.",
+    "vaegt": "supplerende",
+    "henviser_til": [
+     "MKN-104-00012"
+    ]
+   },
+   {
+    "spoergsmaal": "Var der grundlag for at tilsidesætte kommunens vurdering af, at der ikke fandtes tilgængelig teknik, som det ville være proportionalt at implementere på husdyrbruget ved revurderingen?",
+    "svar": "Nej. Flertallet fandt ikke anledning til at tilsidesætte kommunens vurdering, og der skulle derfor fastsættes en frist i stedet for et påbud om BAT.",
+    "type": "skoen",
+    "bestemmelser": [
+     "husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 7"
+    ],
+    "praksisudsagn": "Nævnets flertal fandt ikke anledning til at tilsidesætte kommunens vurdering af, at ændret staldindretning, ny teknologi eller overdækning af gyllebeholder ikke ville være proportionalt for en produktion af den konkrete størrelse.",
+    "afgoerende_fakta": [
+     "Kommunen vurderede, at ændret staldindretning, ny teknologi eller overdækning af gyllebeholderen ikke var proportionalt for en produktion af denne størrelse",
+     "Kommunens vurdering byggede på erfaringer fra proportionalitetsberegninger i andre sager, ikke konkrete beregninger for husdyrbruget",
+     "Det lovlige dyrehold var nedskrevet til 1.800 slagtesvin"
+    ],
+    "citat": "Flertallet finder ikke anledning til at tilsidesætte Frederikshavn Kommunes vurdering af, at der ikke findes tilgængelig teknik, der ville være proportionalt at implementere på husdyrbruget.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvordan fastlægges totaldepositionskravet til kategori 1-natur ud fra antallet af andre husdyrbrug i nærheden, og hvilke naturpunkter og ruhedsværdier skal anvendes ved beregningen?",
+    "svar": "Nævnet fandt, at der for samtlige naturområder skulle medregnes kumulation fra mindst tre andre husdyrbrug, så kravet var 0,2 kg N/ha/år for alle kategori 1-områder. Nævnet anvendte opdaterede Natura 2000-grænser og ruheden blandet natur med middel bevoksning (undtagen bøg på mor: skov) og fandt en totaldeposition på 0,7-1,3 kg N/ha/år, dvs. kravet var ikke overholdt.",
+    "type": "skoen",
+    "bestemmelser": [
+     "husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 26, stk. 1, nr. 1",
+     "husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 26, stk. 2",
+     "husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 2, nr. 1"
+    ],
+    "praksisudsagn": "Nævnet efterprøver kommunens fastsættelse af totaldepositionskravet og beregninger og kan selv fastlægge antallet af husdyrbrug i nærheden og dermed kravets niveau. Ved beregningen anvendte nævnet de senest justerede Natura 2000-grænser og fastsatte ruheden for naturpunkterne efter naturtypen.",
+    "afgoerende_fakta": [
+     "Mindst tre andre husdyrbrug skulle medregnes for samtlige naturområder",
+     "Natura 2000-grænsen var justeret pr. 1. november 2018, så kommunens naturpunkt 1 lå uden for området",
+     "Nævnets beregninger viste 0,7-1,3 kg N/ha/år til kategori 1-natur",
+     "Beregningen skulle foretages efter de nye regler med indregning af hele produktionsarealet"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet har kontrolleret det af Frederikshavn Kommune fastsatte totaldepositionskrav, og finder, at der for samtlige naturområder omkring husdyrbruget skal medregnes kumulation fra mindst tre andre husdyrbrug, herunder [A2], [A4] og [A3]. Kravet til den maksimale totaldeposition skal derfor fastsættes til 0,2 kg N/ha/år til samtlige kategori 1-naturområder",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Fra hvilket tidspunkt regnes staldanlæggets restlevetid ved fastsættelse af frist for overholdelse af totaldepositionskravet ved revurdering?",
+    "svar": "Restlevetiden regnes fra anlæggets etablering, medmindre der er gennemført renoveringer så omfattende, at de er godkendelsespligtige og kan sidestilles med etablering. Den ene stald (ombygget fra kyllingestald i 2007) regnes fra 2007, den anden stald (gulvændring i 2015, ikke godkendelsespligtig) fra etableringen i 1972.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 7",
+     "husdyrbrugloven § 39",
+     "husdyrbrugloven § 41"
+    ],
+    "praksisudsagn": "Flertallet lagde på baggrund af forarbejderne og husdyrvejledningen til grund, at fristen for overholdelse af totaldepositionskravet som udgangspunkt fastlægges ud fra staldanlæggets forventede restlevetid regnet fra etablering, medmindre der er gennemført godkendelsespligtige renoveringer, der kan sidestilles med etablering. Restlevetiden vurderes for de enkelte stalde i anlægget.",
+    "afgoerende_fakta": [
+     "Stald 1 blev i 2007 ombygget fra kyllingestald til slagtesvinestald med grundlæggende ændring af gulv og gyllesystemer",
+     "Stald 4 blev etableret i 1972 og fik i 2015 ændret fuldspaltegulv til delvist spaltegulv, hvilket ikke var godkendelsespligtigt",
+     "Kommunen havde regnet restlevetiden for hele anlægget fra 2007"
+    ],
+    "citat": "Restlevetiden skal i den forbindelse regnes fra husdyranlæggets etablering, medmindre der er gennemført renoveringer, der er så omfattende, at de er godkendelsespligtige, således at renoveringen kan sidestilles med en etablering.",
+    "vaegt": "central",
+    "henviser_til": [
+     "NMK135-00030"
+    ]
+   },
+   {
+    "spoergsmaal": "Skulle staldanlæggets restlevetid fastsættes til 15 år frem for 20 år ved fastsættelse af frist for totaldepositionskravet?",
+    "svar": "Nej. Flertallet var enigt med kommunen i en restlevetid på 20 år, da der ikke ud fra lovens ordlyd og forarbejder var grundlag for en kortere restlevetid. To mindretal ville henholdsvis fastsætte en kortere frist og hjemvise for at inddrage belåning og regnskabsmæssig værdi.",
+    "type": "skoen",
+    "bestemmelser": [
+     "husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 7"
+    ],
+    "praksisudsagn": "Flertallet lagde vægt på, at der ikke ud fra lovens ordlyd og forarbejder, som angiver en typisk levetid på 15-20 år, var grundlag for at fastsætte en kortere restlevetid end 20 år for et staldanlæg opført i gode materialer.",
+    "afgoerende_fakta": [
+     "Staldanlægget var opført i mursten/letbeton",
+     "Kommunen havde begrundet de 20 år med, at anlægget var opført i gode materialer med lang levetid",
+     "Afgørelsen blev truffet med dissens"
+    ],
+    "citat": "Flertallet har i sin vurdering lagt vægt på, at der ikke ud fra lovens ordlyd og forarbejder er grundlag for at fastsætte en kortere restlevetid for staldanlæggene end 20 år.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvordan skal vilkåret om overholdelse af totaldepositionskravet fastsættes, når fristen for en del af staldanlægget allerede er udløbet, men kommunens afgørelse har stillet en senere frist i udsigt?",
+    "svar": "Nævnet forlængede fristen for den stald, hvis frist var udløbet, til udgangen af 2021, fordi ejeren ved kommunens afgørelse var stillet en frist i 2027 i udsigt. Vilkåret blev formuleret som trinvise krav til samlet ammoniakemission (1.074 kg N/år i 2021 og 398 kg N/år i 2027), fordelt efter staldenes andel af emissionen.",
+    "type": "skoen",
+    "bestemmelser": [
+     "husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 7",
+     "husdyrbrugloven § 39",
+     "husdyrbrugloven § 41"
+    ],
+    "praksisudsagn": "Nævnet lagde vægt på, at ejeren ved kommunens afgørelse var stillet en senere frist i udsigt, og gav derfor en kortere overgangsfrist for den stald, hvis restlevetid var udløbet. Reduktionskravet blev fordelt på staldene ud fra deres andel af den samlede emission og udtrykt som et maksimalt emissionskrav.",
+    "afgoerende_fakta": [
+     "Restlevetiden for stald 4 (etableret 1972) var udløbet",
+     "Kommunens afgørelse havde fastsat 2027 som frist for begge stalde",
+     "Samlet emission var 2.014 kg N/år, hvoraf hver stald udgjorde ca. 940 kg N/år og gyllebeholderen ca. 134 kg N/år",
+     "Overholdelse af 0,2 kg N/ha/år krævede reduktion til 398 kg N/år"
+    ],
+    "citat": "Henset til, at husdyrbrugets ejer ved Frederikshavn Kommunes afgørelse er blevet stillet i udsigt, at totaldepositionskravet for begge stalde først skal være opfyldt ved udgangen af 2027, ændrer flertallet imidlertid vilkår C i revurderingen, således at fristen for at opfylde kravet for stald 4 forlænges til udgangen af 2021.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan nævnet behandle en klage over kommunens nedskrivning af det lovlige dyrehold som følge af kontinuitetsbrud?",
+    "svar": "Nej. Nedskrivningen er sket som led i kommunens tilsynsvirksomhed, og tilsynsafgørelser kan ikke påklages til nævnet. Klage kan indgives til Ankestyrelsen.",
+    "type": "formalitet",
+    "bestemmelser": [
+     "husdyrbrugloven § 76, stk. 1",
+     "miljøbeskyttelsesloven § 91, stk. 1",
+     "husdyrbrugloven § 48, stk. 2",
+     "miljøbeskyttelsesloven § 69, stk. 3"
+    ],
+    "praksisudsagn": "En kommunes konstatering af, hvad der er det lovlige dyrehold på et husdyrbrug efter kontinuitetsbrud, er sket som led i kommunens tilsyn og kan ikke påklages til nævnet; det gælder også, når dyreholdet derefter indarbejdes i et vilkår i en revurdering.",
+    "afgoerende_fakta": [
+     "Kommunen konstaterede ved brev af 3. januar 2017, at den lovlige produktion som følge af kontinuitetsbrud var reduceret til 1.800 slagtesvin",
+     "Dyreholdet og antal stipladser blev derefter indarbejdet i revurderingens vilkår"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet finder, at Frederikshavn Kommunes nedskrivning af dyreholdet er sket som et led i kommunens tilsynsvirksomhed, idet kommunen med nedskrivningen har fastslået, hvad der efter kommunens opfattelse er det lovlige dyrehold på husdyrbruget.",
+    "vaegt": "central",
+    "henviser_til": [
+     "NMK-10-01274",
+     "NMK-134-00035",
+     "NMK-134-00096",
+     "19/02857",
+     "19/02977",
+     "19/09380"
+    ]
+   }
+  ],
   "praksisaendring": {
    "aendres": false,
    "begrundelse": null
   }
  },
- "verifikation": []
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": true,
+   "bestemmelser": [
+    {
+     "raw": "husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 2",
+     "retsakt_key": "husdyrgodkendelsesbekendtgørelsen",
+     "paragraf": "39",
+     "key": "husdyrgodkendelsesbekendtgørelsen § 39",
+     "i_graf": true
+    },
+    {
+     "raw": "husdyrbrugloven § 39, stk. 1",
+     "retsakt_key": "husdyrbrugloven",
+     "paragraf": "39",
+     "key": "husdyrbrugloven § 39",
+     "i_graf": true
+    },
+    {
+     "raw": "husdyrbrugloven § 41",
+     "retsakt_key": "husdyrbrugloven",
+     "paragraf": "41",
+     "key": "husdyrbrugloven § 41",
+     "i_graf": true
+    },
+    {
+     "raw": "husdyrbrugloven § 43 a, stk. 1",
+     "retsakt_key": "husdyrbrugloven",
+     "paragraf": "43 a",
+     "key": "husdyrbrugloven § 43 a",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [
+     "MKN-104-00012"
+    ],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 7",
+     "retsakt_key": "husdyrgodkendelsesbekendtgørelsen",
+     "paragraf": "39",
+     "key": "husdyrgodkendelsesbekendtgørelsen § 39",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 26, stk. 1, nr. 1",
+     "retsakt_key": "husdyrgodkendelsesbekendtgørelsen",
+     "paragraf": "26",
+     "key": "husdyrgodkendelsesbekendtgørelsen § 26",
+     "i_graf": true
+    },
+    {
+     "raw": "husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 2, nr. 1",
+     "retsakt_key": "husdyrgodkendelsesbekendtgørelsen",
+     "paragraf": "2",
+     "key": "husdyrgodkendelsesbekendtgørelsen § 2",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 7",
+     "retsakt_key": "husdyrgodkendelsesbekendtgørelsen",
+     "paragraf": "39",
+     "key": "husdyrgodkendelsesbekendtgørelsen § 39",
+     "i_graf": true
+    },
+    {
+     "raw": "husdyrbrugloven § 39",
+     "retsakt_key": "husdyrbrugloven",
+     "paragraf": "39",
+     "key": "husdyrbrugloven § 39",
+     "i_graf": true
+    },
+    {
+     "raw": "husdyrbrugloven § 41",
+     "retsakt_key": "husdyrbrugloven",
+     "paragraf": "41",
+     "key": "husdyrbrugloven § 41",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 7",
+     "retsakt_key": "husdyrgodkendelsesbekendtgørelsen",
+     "paragraf": "39",
+     "key": "husdyrgodkendelsesbekendtgørelsen § 39",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "husdyrgodkendelsesbekendtgørelsen (bekendtgørelse nr. 1261 af 29. november 2019) § 39, stk. 7",
+     "retsakt_key": "husdyrgodkendelsesbekendtgørelsen",
+     "paragraf": "39",
+     "key": "husdyrgodkendelsesbekendtgørelsen § 39",
+     "i_graf": true
+    },
+    {
+     "raw": "husdyrbrugloven § 39",
+     "retsakt_key": "husdyrbrugloven",
+     "paragraf": "39",
+     "key": "husdyrbrugloven § 39",
+     "i_graf": true
+    },
+    {
+     "raw": "husdyrbrugloven § 41",
+     "retsakt_key": "husdyrbrugloven",
+     "paragraf": "41",
+     "key": "husdyrbrugloven § 41",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "husdyrbrugloven § 76, stk. 1",
+     "retsakt_key": "husdyrbrugloven",
+     "paragraf": "76",
+     "key": "husdyrbrugloven § 76",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 91, stk. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "91",
+     "key": "miljøbeskyttelsesloven § 91",
+     "i_graf": true
+    },
+    {
+     "raw": "husdyrbrugloven § 48, stk. 2",
+     "retsakt_key": "husdyrbrugloven",
+     "paragraf": "48",
+     "key": "husdyrbrugloven § 48",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 69, stk. 3",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "69",
+     "key": "miljøbeskyttelsesloven § 69",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [
+     "NMK-10-01274",
+     "NMK-134-00035",
+     "NMK-134-00096",
+     "19/02857",
+     "19/02977",
+     "19/09380"
+    ],
+    "domme": []
+   }
+  }
+ ]
 }

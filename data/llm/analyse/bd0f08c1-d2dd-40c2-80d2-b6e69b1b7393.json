@@ -2,10 +2,10 @@
  "id": "bd0f08c1-d2dd-40c2-80d2-b6e69b1b7393",
  "model": "claude-opus-5-5",
  "prompt_version": "praksis-v3",
- "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "batch_id": "msgbatch_01A1ZsY45UjtQRdcpJs89XsY",
  "usage": {
-  "input_tokens": 287,
-  "output_tokens": 350,
+  "input_tokens": 7222,
+  "output_tokens": 2282,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 5518
  },
@@ -24,27 +24,128 @@
    "Miljøvurdering af planer og programmer"
   ],
   "emner": [
-   "screeningsafgørelse (ikke miljøvurderingspligt)",
-   "natur/Natura 2000"
+   "afslag",
+   "lokalplan/kommuneplan",
+   "natur/Natura 2000",
+   "screeningsafgørelse (ikke miljøvurderingspligt)"
   ]
  },
- "kilde_tegn": 0,
+ "kilde_tegn": 15008,
  "fuld_tekst": true,
- "oprettet": "2026-12-07T16:19:55",
- "svar_tekst": "{\"resume\":\"Sagen angår en afgørelse om ikke at genoptage en tidligere afgørelse om, at skovrejsning i Sorø Kommune ikke var miljøvurderingspligtig. Ifølge titlen ophævede Miljø- og Fødevareklagenævnet afgørelsen og hjemviste sagen. Afgørelsens tekst og nævnets begrundelse foreligger ikke i det modtagne materiale. Der kan derfor ikke udledes retsspørgsmål af afgørelsen.\",\"udfald\":\"Ophævelse og hjemvisning\",\"projekttype\":\"skovrejsning\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-08T13:36:30",
+ "svar_tekst": "{\"resume\":\"En nabo, der bor ca. 30-34 m fra et skovrejsningsprojekt på ca. 4,4 ha, anmodede Sorø Kommune om genoptagelse af kommunens afgørelse om, at projektet ikke var VVM-pligtigt, bl.a. fordi han ikke var blevet partshørt. Kommunen afslog med henvisning til, at klager ikke var part. Nævnet fandt, at klager havde en væsentlig og individuel interesse og derfor var part, og at kommunens afslag hvilede på en forkert retsopfattelse. Da manglende partshøring er en væsentlig sagsbehandlingsfejl, var kommunen forpligtet til at genoptage sagen. Afgørelsen blev ophævet og hjemvist.\",\"udfald\":\"Ophævelse og hjemvisning\",\"projekttype\":\"skovrejsning\",\"klagertyper\":[\"nabo\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Hvad kan nævnet tage stilling til i en klagesag over en myndigheds afslag på genoptagelse af en screeningsafgørelse, og hvornår har myndigheden pligt til at genoptage?\",\"svar\":\"Nævnet kan alene tage stilling til, om myndigheden havde pligt til at genoptage. Pligt foreligger ved væsentlige nye faktiske oplysninger med en vis sandsynlighed for et andet udfald, væsentlige nye retlige forhold med tilbagevirkende kraft eller væsentlige sagsbehandlingsfejl i den oprindelige behandling.\",\"type\":\"proces\",\"bestemmelser\":[],\"praksisudsagn\":\"Ved klage over afslag på genoptagelse prøver nævnet alene, om myndigheden havde pligt til at genoptage. Genoptagelsespligt foreligger ved væsentlige nye faktiske oplysninger, der giver en vis sandsynlighed for et andet udfald, ved væsentlige nye retlige forhold med tilbagevirkende kraft, eller hvis der er begået væsentlige sagsbehandlingsfejl.\",\"afgoerende_fakta\":[\"Klagen angik kommunens afslag på genoptagelse af en tidligere afgørelse om ikke VVM-pligt\"],\"citat\":\"I en sådan klagesag kan Miljø- og Fødevareklagenævnet alene tage stilling til det retlige spørgsmål, om hvorvidt kommunen har haft pligt til at genoptage sin oprindelige afgørelse.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er en nærmeste nabo til et skovrejsningsprojekt part i forvaltningslovens forstand i sagen om VVM-screening af projektet?\",\"svar\":\"Ja. Klager, der er en af de nærmeste naboer og hvor skoven etableres ned til ca. 34 m fra ejendommen, har en væsentlig og individuel interesse og er part; det ændrer ikke herved, at projektet er tilpasset under hensyn til klager.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"forvaltningsloven § 19\"],\"praksisudsagn\":\"Part er den, der har en væsentlig og individuel interesse i afgørelsen, som skal angå den pågældende med en vis styrke og intensitet. Naboskab er ikke i sig selv tilstrækkeligt, men konkrete og væsentlige nabogener kan give partsstatus; nævnet lagde ved sin konkrete vurdering vægt på nærheden til projektet og på, at afgørelsen i særlig grad berørte klager i forhold til øvrige omboende.\",\"afgoerende_fakta\":[\"Klager er en af de nærmeste naboer til projektet\",\"Skovrejsningen etableres ned til ca. 34 m fra klagers ejendom\",\"Afgørelsen berører klager i særlig grad i forhold til områdets øvrige omboende\",\"Projektet var tilpasset med en ubeplantet zone på ca. 3.400 m2 mod klagers ejendom\"],\"citat\":\"Miljø- og Fødevareklagenævnet har ved vurderingen lagt vægt på, at klager er en af de nærmeste naboer til projektet, og at skovrejsningen etableres ned til ca. 34 m fra klagers ejendom. Nævnet har desuden lagt vægt på, at afgørelsen i særlig grad berører klager set i forhold til den påvirkning, som projektet må antages at have for områdets øvrige omboende.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Medfører manglende partshøring af en part forud for en screeningsafgørelse, at myndigheden har pligt til at genoptage sagen, og er det af betydning, at myndigheden mener, at resultatet ikke ville blive anderledes?\",\"svar\":\"Ja. Manglende partshøring er en generelt væsentlig sagsbehandlingsfejl, der normalt medfører genoptagelsespligt; kommunen var forpligtet til at genoptage allerede som følge heraf, og et afslag baseret på en forkert opfattelse af partsstatus er ugyldigt. Kommunens synspunkt om, at genoptagelse ville være en ren formalitet, ændrede ikke herved.\",\"type\":\"proces\",\"bestemmelser\":[\"forvaltningsloven § 19\"],\"praksisudsagn\":\"Partshøringsreglerne er garantiforskrifter, og manglende partshøring udgør en generelt væsentlig sagsbehandlingsfejl, der normalt medfører, at sagen skal genoptages. Et afslag på genoptagelse, der hviler på en forkert retsopfattelse om partsstatus, lider af en væsentlig retlig mangel og er ugyldigt; myndigheden skal herefter konkret vurdere betydningen af den manglende partshøring for den oprindelige afgørelses gyldighed.\",\"afgoerende_fakta\":[\"Klager var ikke partshørt før screeningsafgørelsen af 27. oktober 2016\",\"Kommunens afslag på genoptagelse byggede på, at klager ikke var part\",\"Kommunen havde heller ikke partshørt klager over supplerende oplysninger indhentet til genoptagelsesvurderingen\"],\"citat\":\"Manglende partshøring udgør en generelt væsentlig sagsbehandlingsfejl, der som sådan normalt vil medføre, at sagen skal genoptages.\",\"vaegt\":\"central\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Sagen angår en afgørelse om ikke at genoptage en tidligere afgørelse om, at skovrejsning i Sorø Kommune ikke var miljøvurderingspligtig. Ifølge titlen ophævede Miljø- og Fødevareklagenævnet afgørelsen og hjemviste sagen. Afgørelsens tekst og nævnets begrundelse foreligger ikke i det modtagne materiale. Der kan derfor ikke udledes retsspørgsmål af afgørelsen.",
+  "resume": "En nabo, der bor ca. 30-34 m fra et skovrejsningsprojekt på ca. 4,4 ha, anmodede Sorø Kommune om genoptagelse af kommunens afgørelse om, at projektet ikke var VVM-pligtigt, bl.a. fordi han ikke var blevet partshørt. Kommunen afslog med henvisning til, at klager ikke var part. Nævnet fandt, at klager havde en væsentlig og individuel interesse og derfor var part, og at kommunens afslag hvilede på en forkert retsopfattelse. Da manglende partshøring er en væsentlig sagsbehandlingsfejl, var kommunen forpligtet til at genoptage sagen. Afgørelsen blev ophævet og hjemvist.",
   "udfald": "Ophævelse og hjemvisning",
   "projekttype": "skovrejsning",
   "klagertyper": [
-   "ukendt"
+   "nabo"
   ],
-  "retsspoergsmaal": [],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Hvad kan nævnet tage stilling til i en klagesag over en myndigheds afslag på genoptagelse af en screeningsafgørelse, og hvornår har myndigheden pligt til at genoptage?",
+    "svar": "Nævnet kan alene tage stilling til, om myndigheden havde pligt til at genoptage. Pligt foreligger ved væsentlige nye faktiske oplysninger med en vis sandsynlighed for et andet udfald, væsentlige nye retlige forhold med tilbagevirkende kraft eller væsentlige sagsbehandlingsfejl i den oprindelige behandling.",
+    "type": "proces",
+    "bestemmelser": [],
+    "praksisudsagn": "Ved klage over afslag på genoptagelse prøver nævnet alene, om myndigheden havde pligt til at genoptage. Genoptagelsespligt foreligger ved væsentlige nye faktiske oplysninger, der giver en vis sandsynlighed for et andet udfald, ved væsentlige nye retlige forhold med tilbagevirkende kraft, eller hvis der er begået væsentlige sagsbehandlingsfejl.",
+    "afgoerende_fakta": [
+     "Klagen angik kommunens afslag på genoptagelse af en tidligere afgørelse om ikke VVM-pligt"
+    ],
+    "citat": "I en sådan klagesag kan Miljø- og Fødevareklagenævnet alene tage stilling til det retlige spørgsmål, om hvorvidt kommunen har haft pligt til at genoptage sin oprindelige afgørelse.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er en nærmeste nabo til et skovrejsningsprojekt part i forvaltningslovens forstand i sagen om VVM-screening af projektet?",
+    "svar": "Ja. Klager, der er en af de nærmeste naboer og hvor skoven etableres ned til ca. 34 m fra ejendommen, har en væsentlig og individuel interesse og er part; det ændrer ikke herved, at projektet er tilpasset under hensyn til klager.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "forvaltningsloven § 19"
+    ],
+    "praksisudsagn": "Part er den, der har en væsentlig og individuel interesse i afgørelsen, som skal angå den pågældende med en vis styrke og intensitet. Naboskab er ikke i sig selv tilstrækkeligt, men konkrete og væsentlige nabogener kan give partsstatus; nævnet lagde ved sin konkrete vurdering vægt på nærheden til projektet og på, at afgørelsen i særlig grad berørte klager i forhold til øvrige omboende.",
+    "afgoerende_fakta": [
+     "Klager er en af de nærmeste naboer til projektet",
+     "Skovrejsningen etableres ned til ca. 34 m fra klagers ejendom",
+     "Afgørelsen berører klager i særlig grad i forhold til områdets øvrige omboende",
+     "Projektet var tilpasset med en ubeplantet zone på ca. 3.400 m2 mod klagers ejendom"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet har ved vurderingen lagt vægt på, at klager er en af de nærmeste naboer til projektet, og at skovrejsningen etableres ned til ca. 34 m fra klagers ejendom. Nævnet har desuden lagt vægt på, at afgørelsen i særlig grad berører klager set i forhold til den påvirkning, som projektet må antages at have for områdets øvrige omboende.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Medfører manglende partshøring af en part forud for en screeningsafgørelse, at myndigheden har pligt til at genoptage sagen, og er det af betydning, at myndigheden mener, at resultatet ikke ville blive anderledes?",
+    "svar": "Ja. Manglende partshøring er en generelt væsentlig sagsbehandlingsfejl, der normalt medfører genoptagelsespligt; kommunen var forpligtet til at genoptage allerede som følge heraf, og et afslag baseret på en forkert opfattelse af partsstatus er ugyldigt. Kommunens synspunkt om, at genoptagelse ville være en ren formalitet, ændrede ikke herved.",
+    "type": "proces",
+    "bestemmelser": [
+     "forvaltningsloven § 19"
+    ],
+    "praksisudsagn": "Partshøringsreglerne er garantiforskrifter, og manglende partshøring udgør en generelt væsentlig sagsbehandlingsfejl, der normalt medfører, at sagen skal genoptages. Et afslag på genoptagelse, der hviler på en forkert retsopfattelse om partsstatus, lider af en væsentlig retlig mangel og er ugyldigt; myndigheden skal herefter konkret vurdere betydningen af den manglende partshøring for den oprindelige afgørelses gyldighed.",
+    "afgoerende_fakta": [
+     "Klager var ikke partshørt før screeningsafgørelsen af 27. oktober 2016",
+     "Kommunens afslag på genoptagelse byggede på, at klager ikke var part",
+     "Kommunen havde heller ikke partshørt klager over supplerende oplysninger indhentet til genoptagelsesvurderingen"
+    ],
+    "citat": "Manglende partshøring udgør en generelt væsentlig sagsbehandlingsfejl, der som sådan normalt vil medføre, at sagen skal genoptages.",
+    "vaegt": "central",
+    "henviser_til": []
+   }
+  ],
   "praksisaendring": {
    "aendres": false,
    "begrundelse": null
   }
  },
- "verifikation": []
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "forvaltningsloven § 19",
+     "retsakt_key": "forvaltningsloven",
+     "paragraf": "19",
+     "key": "forvaltningsloven § 19",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "forvaltningsloven § 19",
+     "retsakt_key": "forvaltningsloven",
+     "paragraf": "19",
+     "key": "forvaltningsloven § 19",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
 }

@@ -2,10 +2,10 @@
  "id": "8221a08e-297e-4537-ac41-af2d7639133c",
  "model": "claude-opus-5-5",
  "prompt_version": "praksis-v3",
- "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "batch_id": "msgbatch_01A1ZsY45UjtQRdcpJs89XsY",
  "usage": {
-  "input_tokens": 246,
-  "output_tokens": 320,
+  "input_tokens": 5159,
+  "output_tokens": 2583,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 5518
  },
@@ -25,28 +25,171 @@
   ],
   "emner": [
    "påbud",
+   "støj",
    "vindmøller",
-   "boring/brønd",
-   "støj"
+   "boring/brønd"
   ]
  },
- "kilde_tegn": 0,
+ "kilde_tegn": 9920,
  "fuld_tekst": true,
- "oprettet": "2026-12-07T16:18:55",
- "svar_tekst": "{\"resume\":\"Sagen angår en klage over et påbud fra Brønderslev Kommune om målinger af støj fra vindmøller efter miljøbeskyttelsesloven. Ifølge afgørelsens titel ophævede Miljø- og Fødevareklagenævnet påbuddet. Afgørelsens tekst, herunder nævnets begrundelse, foreligger ikke i det modtagne materiale, og der kan derfor ikke udledes retsspørgsmål.\",\"udfald\":\"Ophævelse\",\"projekttype\":\"vindmøller (påbud om støjmåling)\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-08T13:36:30",
+ "svar_tekst": "{\"resume\":\"Brønderslev Kommune meddelte efter gentagne naboklager påbud til ejerne af tre vindmøller om at udføre nye akkrediterede støjmålinger efter den dagældende vindmøllebekendtgørelses § 12, stk. 1, nr. 3. En af ejerne påklagede påbuddet. Nævnet fandt, at forudsætningen for et påbud er, at kommunen har sandsynliggjort væsentlige støjgener, og at dette ikke var sket, da en akkrediteret støjrapport fra 2014 viste overholdelse af grænseværdierne, møllernes støjmodes var uændrede, og der ikke var indikationer på, at støjen ændres over tid. Påbuddet blev ophævet, og nævnet bemærkede, at kommunen kan foretage orienterende målinger, men at lavfrekvent støj skal vurderes efter Miljøstyrelsens orientering nr. 9/1997.\",\"udfald\":\"Ophævelse\",\"projekttype\":\"vindmøller (påbud om støjmålinger)\",\"klagertyper\":[\"virksomhed\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Hvilken version af vindmøllebekendtgørelsen finder anvendelse på vindmøller, der er sat i drift før den 13. februar 2019?\",\"svar\":\"Den dagældende bekendtgørelse nr. 1736 af 21. december 2015 om støj fra vindmøller finder anvendelse, da møllerne blev opstillet i 2013.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"bekendtgørelse nr. 135 af 7. februar 2019 om støj fra vindmøller § 15, stk. 7\"],\"praksisudsagn\":\"For vindmøller på land, der er sat i drift eller anmeldt inden den 13. februar 2019, behandler nævnet sagen efter den dagældende vindmøllebekendtgørelse fra 2015.\",\"afgoerende_fakta\":[\"Vindmøllerne blev opstillet i 2013\"],\"citat\":\"Idet de i sagen omhandlede vindmøller er opstillet i 2013, skal Miljø- og Fødevareklagenævnet behandle sagen efter den dagældende bekendtgørelse fra 2015.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvad er forudsætningen for, at kommunen kan meddele påbud om støjmålinger efter vindmøllebekendtgørelsen i forbindelse med naboklager over støj, og var den opfyldt, når en tidligere akkrediteret måling viste overholdelse, og støjindstillingerne var uændrede?\",\"svar\":\"Forudsætningen er, at kommunen har sandsynliggjort, at vindmøllerne giver anledning til væsentlige støjgener. Det var ikke sandsynliggjort, og påbuddet blev ophævet.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"dagældende bekendtgørelse nr. 1736 af 21. december 2015 om støj fra vindmøller § 12, stk. 1, nr. 3\",\"dagældende bekendtgørelse nr. 1736 af 21. december 2015 om støj fra vindmøller § 4, stk. 1 og 2\",\"miljøbeskyttelsesloven § 72, stk. 1, nr. 1\"],\"praksisudsagn\":\"Påbud om støjmålinger efter vindmøllebekendtgørelsens § 12, der svarer til et undersøgelsespåbud efter miljøbeskyttelseslovens § 72, forudsætter, at kommunen har sandsynliggjort væsentlige støjgener og dermed nødvendigheden af påbuddet. Nævnet lagde vægt på, at en akkrediteret støjrapport dokumenterede overholdelse af grænseværdierne, at møllernes støjmodes var uændrede, og at der ikke var indikationer på, at støjniveauet ændres over tid.\",\"afgoerende_fakta\":[\"Akkrediteret støjrapport af 13. juni 2014 dokumenterede støjbelastning 1 dB(A) eller mere under grænseværdierne\",\"Dokumentation fra Vestas viste, at møllerne kørte med de oprindeligt godkendte støjmodes\",\"Ingen indikationer på, at støj fra vindmøllerne ændres over tid\",\"Kommunen byggede på naboens orienterende måling af lavfrekvent støj udført med ikke-akkrediteret udstyr\"],\"citat\":\"Forudsætningen for at meddele påbud er, at kommunen har sandsynliggjort, at vindmøllerne giver anledning til væsentlige støjgener. Miljø- og Fødevareklagenævnet finder, at Brønderslev Kommune ikke har sandsynliggjort, at vindmøllerne giver anledning til væsentlige støjgener, og dermed nødvendigheden af, at meddele påbud om nye støjmålinger.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvilket grundlag kan tilsynsmyndigheden anvende til at vurdere, om det er nødvendigt at påbyde vindmølleejeren støjmålinger, herunder ved lavfrekvent støj?\",\"svar\":\"Tilsynsmyndigheden kan foretage orienterende støjmålinger, og sandsynliggør de en overskridelse, kan der gives påbud om en \\\"Miljømåling – ekstern støj\\\". For lavfrekvent støj er orienterende målinger vanskeligt anvendelige, og Miljøstyrelsens orientering nr. 9/1997 skal indgå i vurderingen.\",\"type\":\"bevis_oplysning\",\"bestemmelser\":[\"dagældende bekendtgørelse nr. 1736 af 21. december 2015 om støj fra vindmøller § 12\",\"dagældende bekendtgørelse nr. 1736 af 21. december 2015 om støj fra vindmøller §§ 5 og 6\",\"Miljøstyrelsens orientering nr. 9/1997\"],\"praksisudsagn\":\"Til vurdering af nødvendigheden af et påbud om støjmålinger kan tilsynsmyndigheden selv foretage orienterende målinger; sandsynliggør disse en overskridelse, kan der gives påbud. Ved lavfrekvent støj kan de måletekniske vanskeligheder kun vanskeligt tilgodeses ved orienterende målinger, og anvisningerne i Miljøstyrelsens orientering nr. 9/1997 skal indgå i kommunens vurdering.\",\"afgoerende_fakta\":[\"Kommunens påbud byggede på naboens orienterende måling af lavfrekvent støj\"],\"citat\":\"Særligt i forhold til lavfrekvent støj bemærker nævnet, at de måletekniske vanskeligheder der er forbundet med at måle lavfrekvent støj, kun vanskeligt kan tilgodeses ved enklere fremgangsmåder i form af f.eks. orienterende målinger, og anvisningerne i Miljøstyrelsens orientering nr. 9/1997 skal derfor indgå i kommunens vurdering af, om det er nødvendigt at pålægge ejerne at udføre støjmålinger og beregninger.\",\"vaegt\":\"supplerende\",\"henviser_til\":[\"NMK-10-00598\"]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Sagen angår en klage over et påbud fra Brønderslev Kommune om målinger af støj fra vindmøller efter miljøbeskyttelsesloven. Ifølge afgørelsens titel ophævede Miljø- og Fødevareklagenævnet påbuddet. Afgørelsens tekst, herunder nævnets begrundelse, foreligger ikke i det modtagne materiale, og der kan derfor ikke udledes retsspørgsmål.",
+  "resume": "Brønderslev Kommune meddelte efter gentagne naboklager påbud til ejerne af tre vindmøller om at udføre nye akkrediterede støjmålinger efter den dagældende vindmøllebekendtgørelses § 12, stk. 1, nr. 3. En af ejerne påklagede påbuddet. Nævnet fandt, at forudsætningen for et påbud er, at kommunen har sandsynliggjort væsentlige støjgener, og at dette ikke var sket, da en akkrediteret støjrapport fra 2014 viste overholdelse af grænseværdierne, møllernes støjmodes var uændrede, og der ikke var indikationer på, at støjen ændres over tid. Påbuddet blev ophævet, og nævnet bemærkede, at kommunen kan foretage orienterende målinger, men at lavfrekvent støj skal vurderes efter Miljøstyrelsens orientering nr. 9/1997.",
   "udfald": "Ophævelse",
-  "projekttype": "vindmøller (påbud om støjmåling)",
+  "projekttype": "vindmøller (påbud om støjmålinger)",
   "klagertyper": [
-   "ukendt"
+   "virksomhed"
   ],
-  "retsspoergsmaal": [],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Hvilken version af vindmøllebekendtgørelsen finder anvendelse på vindmøller, der er sat i drift før den 13. februar 2019?",
+    "svar": "Den dagældende bekendtgørelse nr. 1736 af 21. december 2015 om støj fra vindmøller finder anvendelse, da møllerne blev opstillet i 2013.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "bekendtgørelse nr. 135 af 7. februar 2019 om støj fra vindmøller § 15, stk. 7"
+    ],
+    "praksisudsagn": "For vindmøller på land, der er sat i drift eller anmeldt inden den 13. februar 2019, behandler nævnet sagen efter den dagældende vindmøllebekendtgørelse fra 2015.",
+    "afgoerende_fakta": [
+     "Vindmøllerne blev opstillet i 2013"
+    ],
+    "citat": "Idet de i sagen omhandlede vindmøller er opstillet i 2013, skal Miljø- og Fødevareklagenævnet behandle sagen efter den dagældende bekendtgørelse fra 2015.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvad er forudsætningen for, at kommunen kan meddele påbud om støjmålinger efter vindmøllebekendtgørelsen i forbindelse med naboklager over støj, og var den opfyldt, når en tidligere akkrediteret måling viste overholdelse, og støjindstillingerne var uændrede?",
+    "svar": "Forudsætningen er, at kommunen har sandsynliggjort, at vindmøllerne giver anledning til væsentlige støjgener. Det var ikke sandsynliggjort, og påbuddet blev ophævet.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "dagældende bekendtgørelse nr. 1736 af 21. december 2015 om støj fra vindmøller § 12, stk. 1, nr. 3",
+     "dagældende bekendtgørelse nr. 1736 af 21. december 2015 om støj fra vindmøller § 4, stk. 1 og 2",
+     "miljøbeskyttelsesloven § 72, stk. 1, nr. 1"
+    ],
+    "praksisudsagn": "Påbud om støjmålinger efter vindmøllebekendtgørelsens § 12, der svarer til et undersøgelsespåbud efter miljøbeskyttelseslovens § 72, forudsætter, at kommunen har sandsynliggjort væsentlige støjgener og dermed nødvendigheden af påbuddet. Nævnet lagde vægt på, at en akkrediteret støjrapport dokumenterede overholdelse af grænseværdierne, at møllernes støjmodes var uændrede, og at der ikke var indikationer på, at støjniveauet ændres over tid.",
+    "afgoerende_fakta": [
+     "Akkrediteret støjrapport af 13. juni 2014 dokumenterede støjbelastning 1 dB(A) eller mere under grænseværdierne",
+     "Dokumentation fra Vestas viste, at møllerne kørte med de oprindeligt godkendte støjmodes",
+     "Ingen indikationer på, at støj fra vindmøllerne ændres over tid",
+     "Kommunen byggede på naboens orienterende måling af lavfrekvent støj udført med ikke-akkrediteret udstyr"
+    ],
+    "citat": "Forudsætningen for at meddele påbud er, at kommunen har sandsynliggjort, at vindmøllerne giver anledning til væsentlige støjgener. Miljø- og Fødevareklagenævnet finder, at Brønderslev Kommune ikke har sandsynliggjort, at vindmøllerne giver anledning til væsentlige støjgener, og dermed nødvendigheden af, at meddele påbud om nye støjmålinger.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvilket grundlag kan tilsynsmyndigheden anvende til at vurdere, om det er nødvendigt at påbyde vindmølleejeren støjmålinger, herunder ved lavfrekvent støj?",
+    "svar": "Tilsynsmyndigheden kan foretage orienterende støjmålinger, og sandsynliggør de en overskridelse, kan der gives påbud om en \"Miljømåling – ekstern støj\". For lavfrekvent støj er orienterende målinger vanskeligt anvendelige, og Miljøstyrelsens orientering nr. 9/1997 skal indgå i vurderingen.",
+    "type": "bevis_oplysning",
+    "bestemmelser": [
+     "dagældende bekendtgørelse nr. 1736 af 21. december 2015 om støj fra vindmøller § 12",
+     "dagældende bekendtgørelse nr. 1736 af 21. december 2015 om støj fra vindmøller §§ 5 og 6",
+     "Miljøstyrelsens orientering nr. 9/1997"
+    ],
+    "praksisudsagn": "Til vurdering af nødvendigheden af et påbud om støjmålinger kan tilsynsmyndigheden selv foretage orienterende målinger; sandsynliggør disse en overskridelse, kan der gives påbud. Ved lavfrekvent støj kan de måletekniske vanskeligheder kun vanskeligt tilgodeses ved orienterende målinger, og anvisningerne i Miljøstyrelsens orientering nr. 9/1997 skal indgå i kommunens vurdering.",
+    "afgoerende_fakta": [
+     "Kommunens påbud byggede på naboens orienterende måling af lavfrekvent støj"
+    ],
+    "citat": "Særligt i forhold til lavfrekvent støj bemærker nævnet, at de måletekniske vanskeligheder der er forbundet med at måle lavfrekvent støj, kun vanskeligt kan tilgodeses ved enklere fremgangsmåder i form af f.eks. orienterende målinger, og anvisningerne i Miljøstyrelsens orientering nr. 9/1997 skal derfor indgå i kommunens vurdering af, om det er nødvendigt at pålægge ejerne at udføre støjmålinger og beregninger.",
+    "vaegt": "supplerende",
+    "henviser_til": [
+     "NMK-10-00598"
+    ]
+   }
+  ],
   "praksisaendring": {
    "aendres": false,
    "begrundelse": null
   }
  },
- "verifikation": []
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "bekendtgørelse nr. 135 af 7. februar 2019 om støj fra vindmøller § 15, stk. 7",
+     "retsakt_key": null,
+     "paragraf": "15",
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "dagældende bekendtgørelse nr. 1736 af 21. december 2015 om støj fra vindmøller § 12, stk. 1, nr. 3",
+     "retsakt_key": null,
+     "paragraf": "12",
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "dagældende bekendtgørelse nr. 1736 af 21. december 2015 om støj fra vindmøller § 4, stk. 1 og 2",
+     "retsakt_key": null,
+     "paragraf": "4",
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "miljøbeskyttelsesloven § 72, stk. 1, nr. 1",
+     "retsakt_key": "miljøbeskyttelsesloven",
+     "paragraf": "72",
+     "key": "miljøbeskyttelsesloven § 72",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "dagældende bekendtgørelse nr. 1736 af 21. december 2015 om støj fra vindmøller § 12",
+     "retsakt_key": null,
+     "paragraf": "12",
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "dagældende bekendtgørelse nr. 1736 af 21. december 2015 om støj fra vindmøller §§ 5 og 6",
+     "retsakt_key": null,
+     "paragraf": "5",
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "Miljøstyrelsens orientering nr. 9/1997",
+     "retsakt_key": null,
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [
+     "NMK-10-00598"
+    ],
+    "domme": []
+   }
+  }
+ ]
 }

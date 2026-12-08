@@ -2,10 +2,10 @@
  "id": "d198bd4e-d642-4cf6-90ae-db9038177734",
  "model": "claude-opus-5-5",
  "prompt_version": "praksis-v3",
- "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "batch_id": "msgbatch_01A1ZsY45UjtQRdcpJs89XsY",
  "usage": {
-  "input_tokens": 266,
-  "output_tokens": 367,
+  "input_tokens": 6378,
+  "output_tokens": 2342,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 5518
  },
@@ -24,27 +24,177 @@
    "Miljøvurdering af konkrete projekter"
   ],
   "emner": [
+   "industri/virksomhed (listevirksomhed)",
+   "affald",
    "screeningsafgørelse (ikke miljøvurderingspligt)",
-   "affald"
+   "luft/røg/støv"
   ]
  },
- "kilde_tegn": 0,
+ "kilde_tegn": 13127,
  "fuld_tekst": true,
- "oprettet": "2026-12-07T16:19:39",
- "svar_tekst": "{\"resume\":\"Sagen angår en klage over Viborg Kommunes screeningsafgørelse om, at et nyt autoophug ikke er omfattet af krav om miljøvurdering. Ifølge titlen fik klager ikke medhold. Afgørelsens tekst, herunder nævnets begrundelse, foreligger ikke i det modtagne materiale, og der kan derfor ikke udledes retsspørgsmål eller praksis af afgørelsen.\",\"udfald\":\"Ikke medhold\",\"projekttype\":\"autoophug\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-08T13:36:30",
+ "svar_tekst": "{\"resume\":\"Danmarks Naturfredningsforening klagede over Viborg Kommunes screeningsafgørelse om, at etablering af et nyt autoophug med flatning af miljøbehandlede biler ikke var omfattet af krav om miljøvurdering. Klager gjorde gældende, at kommunen ikke havde vurderet risikoen for PCB-emissioner ved flatning, og at screeningsskemaet ikke var udtømmende. Nævnet begrænsede prøvelsen til luftforurening, herunder PCB. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering og fandt, at kommunen i tilstrækkeligt omfang havde vurderet PCB-emissioner med udgangspunkt i standardvilkårene for flatning. Klagen fik ikke medhold.\",\"udfald\":\"Ikke medhold (stadfæstelse)\",\"projekttype\":\"autoophug\",\"klagertyper\":[\"forening\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Har kommunen i tilstrækkeligt omfang vurderet risikoen for luftforurening, herunder PCB-emissioner, ved screening af et autoophug med flatning af biler, når kommunen har taget udgangspunkt i standardvilkårene for flatning?\",\"svar\":\"Ja. Nævnet fandt, at kommunen havde undersøgt risikoen for luftforurening, herunder PCB, og fandt ikke grundlag for at tilsidesætte vurderingen af, at projektet ikke vil medføre væsentlige indvirkninger på miljøet.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøvurderingsloven § 21\",\"miljøvurderingsloven § 15, stk. 1, nr. 2\",\"miljøvurderingsloven bilag 2, punkt 11, litra e\",\"miljøvurderingsloven bilag 6\"],\"praksisudsagn\":\"En screening er en foreløbig vurdering, hvor der må accepteres et vist spillerum. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering, hvor kommunen havde vurderet, at grænseværdierne for luftforurening kunne overholdes, og havde lagt til grund, at standardvilkårene for den ansøgte aktivitet (flatning) ikke regulerer PCB i modsætning til shredding.\",\"afgoerende_fakta\":[\"Aktiviteten var flatning (sammentrykning) af miljøbehandlede biler ca. 4 timer om ugen, ikke shredding\",\"Kommunen vurderede, at de vejledende grænseværdier for luftforurening ville blive overholdt\",\"Standardvilkårene for flatning regulerer ikke PCB, i modsætning til hvad der gælder for shredding\",\"Miljøstyrelsen havde over for kommunen oplyst, at PCB ikke er et problem ved flatning\"],\"citat\":\"Kommunen har således taget udgangspunkt i de standardvilkår, der gælder for den ansøgte aktivitet, som er flatning. Kommunen har i bemærkningerne til klagen herved anført, at det i standardvilkårene for flatning ikke er fundet nødvendigt at regulere emissioner af PCB i modsætning til, hvad der gælder for shredding. Nævnet finder herefter, at kommunen i tilstrækkelig omfang har vurderet, om projektet kan forventes at få væsentlige indvirkninger på miljøet, også for så vidt angår emissioner af PCB.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Har det betydning for lovligheden af en screeningsafgørelse, i hvilken form screeningen er foretaget, fx om det anvendte screeningsskema ikke nævner en bestemt emission?\",\"svar\":\"Nej. Formen er uden betydning, så længe alle relevante oplysninger om projektet er inddraget, og der er taget hensyn til kriterierne i bilag 6.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"miljøvurderingsloven § 21\",\"miljøvurderingsloven bilag 6\"],\"praksisudsagn\":\"Myndigheden skal ved screeningen tage hensyn til kriterierne i miljøvurderingslovens bilag 6, men det er uden betydning for vurderingen af miljøvurderingspligt, i hvilken form screeningen er foretaget, så længe alle relevante oplysninger om projektet er inddraget.\",\"afgoerende_fakta\":[\"Klager anførte, at det anvendte screeningsskema ikke omfattede PCB-emissioner\",\"Kommunen havde vurderet PCB-spørgsmålet i forbindelse med sagen\"],\"citat\":\"Det er uden betydning for vurderingen af, hvorvidt det ansøgte projekt er miljøvurderingspligtigt, i hvilken form screeningen er foretaget, så længe alle relevante oplysninger om projektet er inddraget i screeningen.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Hvilken prøvelseskompetence har nævnet ved klager over screeningsafgørelser efter miljøvurderingsloven?\",\"svar\":\"Nævnet kan kun prøve retlige spørgsmål, herunder lovfortolkning og overholdelse af forvaltningsretlige grundsætninger, ikke skønsmæssige spørgsmål, og kan begrænse prøvelsen til de påklagede forhold.\",\"type\":\"formalitet\",\"bestemmelser\":[\"miljøvurderingsloven § 49, stk. 1\",\"lov om Miljø- og Fødevareklagenævnet § 11, stk. 1\"],\"praksisudsagn\":\"Nævnets prøvelse af screeningsafgørelser omfatter retlige spørgsmål om lovligheden eller gyldigheden af afgørelsen, herunder fortolkning af lovbestemmelser og overholdelse af grundsætninger om saglige hensyn, lighed og proportionalitet, men ikke om afgørelsen er hensigtsmæssig eller rimelig.\",\"afgoerende_fakta\":[\"Klagen angik kommunens vurdering af PCB-emissioner og luftforurening\"],\"citat\":\"Miljø- og Fødevareklagenævnets behandling af retlige spørgsmål omfatter alle spørgsmål om lovligheden eller gyldigheden af trufne afgørelser, herunder fortolkning eller forståelse af lovbestemmelser samt overholdelse af almindelige forvaltningsretlige grundsætninger om saglige hensyn, lighed og proportionalitet.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Sagen angår en klage over Viborg Kommunes screeningsafgørelse om, at et nyt autoophug ikke er omfattet af krav om miljøvurdering. Ifølge titlen fik klager ikke medhold. Afgørelsens tekst, herunder nævnets begrundelse, foreligger ikke i det modtagne materiale, og der kan derfor ikke udledes retsspørgsmål eller praksis af afgørelsen.",
-  "udfald": "Ikke medhold",
+  "resume": "Danmarks Naturfredningsforening klagede over Viborg Kommunes screeningsafgørelse om, at etablering af et nyt autoophug med flatning af miljøbehandlede biler ikke var omfattet af krav om miljøvurdering. Klager gjorde gældende, at kommunen ikke havde vurderet risikoen for PCB-emissioner ved flatning, og at screeningsskemaet ikke var udtømmende. Nævnet begrænsede prøvelsen til luftforurening, herunder PCB. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering og fandt, at kommunen i tilstrækkeligt omfang havde vurderet PCB-emissioner med udgangspunkt i standardvilkårene for flatning. Klagen fik ikke medhold.",
+  "udfald": "Ikke medhold (stadfæstelse)",
   "projekttype": "autoophug",
   "klagertyper": [
-   "ukendt"
+   "forening"
   ],
-  "retsspoergsmaal": [],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Har kommunen i tilstrækkeligt omfang vurderet risikoen for luftforurening, herunder PCB-emissioner, ved screening af et autoophug med flatning af biler, når kommunen har taget udgangspunkt i standardvilkårene for flatning?",
+    "svar": "Ja. Nævnet fandt, at kommunen havde undersøgt risikoen for luftforurening, herunder PCB, og fandt ikke grundlag for at tilsidesætte vurderingen af, at projektet ikke vil medføre væsentlige indvirkninger på miljøet.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøvurderingsloven § 21",
+     "miljøvurderingsloven § 15, stk. 1, nr. 2",
+     "miljøvurderingsloven bilag 2, punkt 11, litra e",
+     "miljøvurderingsloven bilag 6"
+    ],
+    "praksisudsagn": "En screening er en foreløbig vurdering, hvor der må accepteres et vist spillerum. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering, hvor kommunen havde vurderet, at grænseværdierne for luftforurening kunne overholdes, og havde lagt til grund, at standardvilkårene for den ansøgte aktivitet (flatning) ikke regulerer PCB i modsætning til shredding.",
+    "afgoerende_fakta": [
+     "Aktiviteten var flatning (sammentrykning) af miljøbehandlede biler ca. 4 timer om ugen, ikke shredding",
+     "Kommunen vurderede, at de vejledende grænseværdier for luftforurening ville blive overholdt",
+     "Standardvilkårene for flatning regulerer ikke PCB, i modsætning til hvad der gælder for shredding",
+     "Miljøstyrelsen havde over for kommunen oplyst, at PCB ikke er et problem ved flatning"
+    ],
+    "citat": "Kommunen har således taget udgangspunkt i de standardvilkår, der gælder for den ansøgte aktivitet, som er flatning. Kommunen har i bemærkningerne til klagen herved anført, at det i standardvilkårene for flatning ikke er fundet nødvendigt at regulere emissioner af PCB i modsætning til, hvad der gælder for shredding. Nævnet finder herefter, at kommunen i tilstrækkelig omfang har vurderet, om projektet kan forventes at få væsentlige indvirkninger på miljøet, også for så vidt angår emissioner af PCB.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Har det betydning for lovligheden af en screeningsafgørelse, i hvilken form screeningen er foretaget, fx om det anvendte screeningsskema ikke nævner en bestemt emission?",
+    "svar": "Nej. Formen er uden betydning, så længe alle relevante oplysninger om projektet er inddraget, og der er taget hensyn til kriterierne i bilag 6.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "miljøvurderingsloven § 21",
+     "miljøvurderingsloven bilag 6"
+    ],
+    "praksisudsagn": "Myndigheden skal ved screeningen tage hensyn til kriterierne i miljøvurderingslovens bilag 6, men det er uden betydning for vurderingen af miljøvurderingspligt, i hvilken form screeningen er foretaget, så længe alle relevante oplysninger om projektet er inddraget.",
+    "afgoerende_fakta": [
+     "Klager anførte, at det anvendte screeningsskema ikke omfattede PCB-emissioner",
+     "Kommunen havde vurderet PCB-spørgsmålet i forbindelse med sagen"
+    ],
+    "citat": "Det er uden betydning for vurderingen af, hvorvidt det ansøgte projekt er miljøvurderingspligtigt, i hvilken form screeningen er foretaget, så længe alle relevante oplysninger om projektet er inddraget i screeningen.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Hvilken prøvelseskompetence har nævnet ved klager over screeningsafgørelser efter miljøvurderingsloven?",
+    "svar": "Nævnet kan kun prøve retlige spørgsmål, herunder lovfortolkning og overholdelse af forvaltningsretlige grundsætninger, ikke skønsmæssige spørgsmål, og kan begrænse prøvelsen til de påklagede forhold.",
+    "type": "formalitet",
+    "bestemmelser": [
+     "miljøvurderingsloven § 49, stk. 1",
+     "lov om Miljø- og Fødevareklagenævnet § 11, stk. 1"
+    ],
+    "praksisudsagn": "Nævnets prøvelse af screeningsafgørelser omfatter retlige spørgsmål om lovligheden eller gyldigheden af afgørelsen, herunder fortolkning af lovbestemmelser og overholdelse af grundsætninger om saglige hensyn, lighed og proportionalitet, men ikke om afgørelsen er hensigtsmæssig eller rimelig.",
+    "afgoerende_fakta": [
+     "Klagen angik kommunens vurdering af PCB-emissioner og luftforurening"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnets behandling af retlige spørgsmål omfatter alle spørgsmål om lovligheden eller gyldigheden af trufne afgørelser, herunder fortolkning eller forståelse af lovbestemmelser samt overholdelse af almindelige forvaltningsretlige grundsætninger om saglige hensyn, lighed og proportionalitet.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
   "praksisaendring": {
    "aendres": false,
    "begrundelse": null
   }
  },
- "verifikation": []
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": true,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven § 21",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "21",
+     "key": "miljøvurderingsloven § 21",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøvurderingsloven § 15, stk. 1, nr. 2",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "15",
+     "key": "miljøvurderingsloven § 15",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøvurderingsloven bilag 2, punkt 11, litra e",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "miljøvurderingsloven bilag 6",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven § 21",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "21",
+     "key": "miljøvurderingsloven § 21",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøvurderingsloven bilag 6",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven § 49, stk. 1",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "49",
+     "key": "miljøvurderingsloven § 49",
+     "i_graf": true
+    },
+    {
+     "raw": "lov om Miljø- og Fødevareklagenævnet § 11, stk. 1",
+     "retsakt_key": "mfkn-loven",
+     "paragraf": "11",
+     "key": "mfkn-loven § 11",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
 }

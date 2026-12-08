@@ -2,12 +2,12 @@
  "id": "d6f9daef-e478-42ac-82ee-56631fd57b9a",
  "model": "claude-opus-5-5",
  "prompt_version": "praksis-v3",
- "batch_id": "msgbatch_01A46Q67dRuHPnFtzCT1U6bM",
+ "batch_id": "msgbatch_01A1ZsY45UjtQRdcpJs89XsY",
  "usage": {
-  "input_tokens": 269,
-  "output_tokens": 430,
-  "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 5518
+  "input_tokens": 7563,
+  "output_tokens": 3961,
+  "cache_creation_input_tokens": 5518,
+  "cache_read_input_tokens": 0
  },
  "stop_reason": "end_turn",
  "afgoerelse": {
@@ -24,26 +24,289 @@
    "Miljøvurdering af planer og programmer"
   ],
   "emner": [
+   "støj",
+   "tilladelse",
+   "lokalplan/kommuneplan",
    "screeningsafgørelse (ikke miljøvurderingspligt)"
   ]
  },
- "kilde_tegn": 0,
+ "kilde_tegn": 15665,
  "fuld_tekst": true,
- "oprettet": "2026-12-07T16:18:30",
- "svar_tekst": "{\"resume\":\"Afgørelsens tekst foreligger ikke; notatet bygger alene på metadata. Ifølge titlen angik sagen en klage over en afgørelse om, at en plan for etablering af ungdomsboliger i Lyngby-Taarbæk Kommune ikke var omfattet af pligt til miljøvurdering efter lov om miljøvurdering af planer og programmer. Ifølge metadata fik klager ikke medhold. Nævnets begrundelse fremgår ikke af det modtagne materiale, og der er derfor ikke udtrukket retsspørgsmål.\",\"udfald\":\"Ikke medhold (ifølge metadata; afgørelsens tekst foreligger ikke)\",\"projekttype\":\"ungdomsboliger (plan – screening for miljøvurderingspligt)\",\"klagertyper\":[\"ukendt\"],\"retsspoergsmaal\":[],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
+ "oprettet": "2026-12-08T13:36:31",
+ "svar_tekst": "{\"resume\":\"En omboende klagede over Lyngby-Taarbæk Kommunes screeningsafgørelse om, at etablering af 478 ungdomsboliger ikke var omfattet af krav om miljøvurdering. Nævnet så bort fra en overskridelse af klagefristen, fordi klager inden fristens udløb havde anmodet om fritagelse for klageportal og gebyr, og nævnet først tog stilling efter fristens udløb, og fandt klager med bopæl ca. 150 m fra projektet klageberettiget. Nævnet fandt, at kommunens forkerte henvisning til § 22 i stedet for § 21 og henvisninger til afløste bekendtgørelser var uvæsentlige mangler, og at der ikke var grundlag for at tilsidesætte kommunens vurdering. Spørgsmålet om faktiske støjgener fra byggepladsen var et tilsynsspørgsmål uden for nævnets kompetence. Klagen fik ikke medhold.\",\"udfald\":\"Ikke medhold\",\"projekttype\":\"ungdomsboliger (anlægsarbejde i byzone)\",\"klagertyper\":[\"nabo\"],\"retsspoergsmaal\":[{\"spoergsmaal\":\"Kan nævnet se bort fra en overskridelse af klagefristen, når klager inden fristens udløb har anmodet om fritagelse for brug af klageportalen og betaling af klagegebyr, og nævnet først har taget stilling til anmodningen efter fristens udløb?\",\"svar\":\"Ja, der forelå sådanne særlige forhold, at der kunne ses bort fra fristoverskridelsen.\",\"type\":\"formalitet\",\"bestemmelser\":[\"miljøvurderingsloven § 51, stk. 1\"],\"praksisudsagn\":\"Selvom miljøvurderingsloven ikke indeholder hjemmel til at se bort fra fristoverskridelser, kan der efter almindelig forvaltningsretlig praksis i særlige tilfælde ses bort herfra, idet der bl.a. kan lægges vægt på overskridelsens længde, undskyldelige omstændigheder, korrekt klagevejledning og hensynet til parter med modstående interesser. Nævnet lagde vægt på, at klager inden fristens udløb havde anmodet om fritagelse for klageportal og gebyr, og at nævnet først tog stilling hertil efter fristens udløb.\",\"afgoerende_fakta\":[\"Klager anmodede umiddelbart inden klagefristens udløb om fritagelse for klageportalen og klagegebyr\",\"Nævnet tog først stilling til anmodningen efter klagefristens udløb og gav afslag\",\"Klagen blev herefter indgivet via klageportalen\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder, at der foreligger sådanne særlige forhold, at der i den konkrete sag kan ses bort fra en overskridelse af klagefristen. Nævnet har ved vurderingen lagt vægt på, at klager umiddelbart inden klagefristens udløb har anmodet nævnet om fritagelse for anvendelse af klageportalen samt for betaling af klagegebyr, og at nævnet først har taget stilling til anmodningen efter klagefristens udløb.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er en omboende med bopæl ca. 150 m fra et boligbyggeprojekt klageberettiget over en screeningsafgørelse efter miljøvurderingsloven?\",\"svar\":\"Ja, klager må vurderes at blive berørt af de gener, projektet kan medføre, og er klageberettiget.\",\"type\":\"formalitet\",\"bestemmelser\":[\"miljøvurderingsloven § 50, stk. 1\"],\"praksisudsagn\":\"Retlig interesse foreligger normalt hos personer med tilknytning til projektområdet, og i vurderingen indgår særligt afstanden mellem projektområdet og klagers bopæl sammenholdt med projektets genevirkninger; en ideel eller alene moralsk, politisk eller følelsesmæssigt motiveret interesse er ikke tilstrækkelig.\",\"afgoerende_fakta\":[\"Klagers bopæl ligger ca. 150 m fra projektområdet\",\"Projektet omfatter byggeri af 478 ungdomsboliger med byggepladsstøj\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder, at klager er klageberettiget. Nævnet har i sin vurdering lagt vægt på, at klager med en bopæl ca. 150 m fra projektområdet, må vurderes at blive berørt af de gener, som projektet kan medføre.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Medfører det ugyldighed, at en screeningsafgørelse henviser til miljøvurderingslovens § 22 i stedet for § 21?\",\"svar\":\"Nej, den forkerte henvisning er en konkret uvæsentlig retlig mangel, der ikke medfører ugyldighed.\",\"type\":\"proces\",\"bestemmelser\":[\"miljøvurderingsloven § 21\",\"miljøvurderingsloven § 22\"],\"praksisudsagn\":\"En forkert lovhenvisning i en screeningsafgørelse blev anset for en konkret uvæsentlig retlig mangel, der ikke kunne medføre afgørelsens ugyldighed.\",\"afgoerende_fakta\":[\"Kommunen henviste til § 22, men skulle have henvist til § 21\"],\"citat\":\"Kommunen skulle rettelig have henvist til miljøvurderingslovens § 21. Efter nævnets opfattelse udgør den forkerte henvisning dog en konkret uvæsenlig retlig mangel, der ikke kan medføre afgørelsens ugyldighed.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er der grundlag for at tilsidesætte kommunens vurdering af, at et byggeri af ungdomsboliger i byzone ikke vil medføre væsentlige indvirkninger på miljøet?\",\"svar\":\"Nej, nævnet fandt efter en samlet vurdering ikke grundlag for at tilsidesætte kommunens vurdering.\",\"type\":\"skoen\",\"bestemmelser\":[\"miljøvurderingsloven § 15, stk. 1\",\"miljøvurderingsloven § 21\",\"miljøvurderingsloven § 49, stk. 1\",\"miljøvurderingsloven bilag 2, punkt 10b\",\"miljøvurderingsloven bilag 6\"],\"praksisudsagn\":\"Nævnet prøver kun retlige spørgsmål ved screeningsafgørelser; en screening er en foreløbig vurdering, der skal kunne træffes hurtigt, og der må accepteres et vist spillerum, mens behov for mere indgående undersøgelser taler for miljøvurdering. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering, idet anlægsstøj var reguleret af kommunens forskrift og kunne reguleres ved påbud.\",\"afgoerende_fakta\":[\"Projektet er 478 ungdomsboliger i område for blandet bolig og erhverv uden særlige naturinteresser\",\"Lokalplanen indeholder krav om støjberegninger og støjdæmpning\",\"Kommunens forskrift for bygge- og anlægsarbejder forudsættes overholdt, og kommunen kan give påbud efter miljøbeskyttelseslovens § 42, stk. 3\"],\"citat\":\"Miljø- og Fødevareklagenævnet finder efter en samlet vurdering af sagens oplysninger og en gennemgang af klagen ikke grundlag for at tilsidesætte Lyngby-Taarbæk Kommunes vurdering af, at projektet ikke vil medføre væsentlige indvirkninger på miljøet, og dermed ikke udløser krav om udarbejdelse af en miljøkonsekvensrapport.\",\"vaegt\":\"central\",\"henviser_til\":[]},{\"spoergsmaal\":\"Er det en væsentlig mangel ved en screeningsafgørelse, at der henvises til bekendtgørelser, som på afgørelsestidspunktet var afløst af nye bekendtgørelser?\",\"svar\":\"Nej, det er af uvæsentlig betydning, når forskrifter efter den tidligere bekendtgørelse fortsat gælder, og den nye bekendtgørelse viderefører ordningen.\",\"type\":\"materiel_fortolkning\",\"bestemmelser\":[\"bekendtgørelse nr. 884 af 23. juni 2017 om miljøregulering af visse aktiviteter § 25, stk. 5\",\"bekendtgørelse nr. 1019 af 1. oktober 2019 om begrænsning af luftforurening fra mobile ikke-vejgående maskiner § 2\"],\"praksisudsagn\":\"Henvisning til en historisk udgave af en bekendtgørelse er af uvæsentlig betydning, når forskrifter udstedt efter den tidligere bekendtgørelse som udgangspunkt fortsat gælder, og den nye bekendtgørelse viderefører reguleringen.\",\"afgoerende_fakta\":[\"Bekendtgørelse nr. 467/2016 var afløst af bekendtgørelse nr. 884/2017, hvis § 25, stk. 5, opretholder forskrifter\",\"Bekendtgørelse nr. 1458/2015 var afløst af bekendtgørelse nr. 1019/2019, hvorefter Miljøstyrelsen som hidtil fører tilsyn med forordning (EU) 2016/1628\"],\"citat\":\"Det følger imidlertid af § 25, stk. 5, i den nugældende bekendtgørelse, at forskrifter udstedt efter den tidligere bekendtgørelse som udgangspunkt stadig gælder. Det er efter nævnets opfattelse således af uvæsentlig betydning, at der i afgørelsen er henvist til en historisk udgave af bekendtgørelsen.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]},{\"spoergsmaal\":\"Kan nævnet i en klagesag over en screeningsafgørelse tage stilling til, om arbejdet på byggepladsen faktisk har givet anledning til støjgener?\",\"svar\":\"Nej, det er et tilsynsspørgsmål, som nævnet ikke har kompetence til at behandle i sagen.\",\"type\":\"formalitet\",\"bestemmelser\":[\"miljøvurderingsloven § 49, stk. 1\"],\"praksisudsagn\":\"Spørgsmålet om, hvorvidt arbejdet på en byggeplads har givet anledning til støjgener, er et tilsynsspørgsmål, der ikke kan behandles under en klagesag over en screeningsafgørelse.\",\"afgoerende_fakta\":[\"Klager anførte målte støjniveauer på 85/86 dB og overtrædelse af arbejdstidsbestemmelser\"],\"citat\":\"Endelig bemærker Miljø- og Fødevareklagenævnet, at spørgsmålet om hvorvidt arbejdet på byggepladsen i øvrigt har givet anledning til støjgener, er et tilsynsspørgsmål, som nævnet ikke har kompetence til at behandle under denne sag.\",\"vaegt\":\"supplerende\",\"henviser_til\":[]}],\"praksisaendring\":{\"aendres\":false,\"begrundelse\":null}}",
  "status": "ok",
  "analyse": {
-  "resume": "Afgørelsens tekst foreligger ikke; notatet bygger alene på metadata. Ifølge titlen angik sagen en klage over en afgørelse om, at en plan for etablering af ungdomsboliger i Lyngby-Taarbæk Kommune ikke var omfattet af pligt til miljøvurdering efter lov om miljøvurdering af planer og programmer. Ifølge metadata fik klager ikke medhold. Nævnets begrundelse fremgår ikke af det modtagne materiale, og der er derfor ikke udtrukket retsspørgsmål.",
-  "udfald": "Ikke medhold (ifølge metadata; afgørelsens tekst foreligger ikke)",
-  "projekttype": "ungdomsboliger (plan – screening for miljøvurderingspligt)",
+  "resume": "En omboende klagede over Lyngby-Taarbæk Kommunes screeningsafgørelse om, at etablering af 478 ungdomsboliger ikke var omfattet af krav om miljøvurdering. Nævnet så bort fra en overskridelse af klagefristen, fordi klager inden fristens udløb havde anmodet om fritagelse for klageportal og gebyr, og nævnet først tog stilling efter fristens udløb, og fandt klager med bopæl ca. 150 m fra projektet klageberettiget. Nævnet fandt, at kommunens forkerte henvisning til § 22 i stedet for § 21 og henvisninger til afløste bekendtgørelser var uvæsentlige mangler, og at der ikke var grundlag for at tilsidesætte kommunens vurdering. Spørgsmålet om faktiske støjgener fra byggepladsen var et tilsynsspørgsmål uden for nævnets kompetence. Klagen fik ikke medhold.",
+  "udfald": "Ikke medhold",
+  "projekttype": "ungdomsboliger (anlægsarbejde i byzone)",
   "klagertyper": [
-   "ukendt"
+   "nabo"
   ],
-  "retsspoergsmaal": [],
+  "retsspoergsmaal": [
+   {
+    "spoergsmaal": "Kan nævnet se bort fra en overskridelse af klagefristen, når klager inden fristens udløb har anmodet om fritagelse for brug af klageportalen og betaling af klagegebyr, og nævnet først har taget stilling til anmodningen efter fristens udløb?",
+    "svar": "Ja, der forelå sådanne særlige forhold, at der kunne ses bort fra fristoverskridelsen.",
+    "type": "formalitet",
+    "bestemmelser": [
+     "miljøvurderingsloven § 51, stk. 1"
+    ],
+    "praksisudsagn": "Selvom miljøvurderingsloven ikke indeholder hjemmel til at se bort fra fristoverskridelser, kan der efter almindelig forvaltningsretlig praksis i særlige tilfælde ses bort herfra, idet der bl.a. kan lægges vægt på overskridelsens længde, undskyldelige omstændigheder, korrekt klagevejledning og hensynet til parter med modstående interesser. Nævnet lagde vægt på, at klager inden fristens udløb havde anmodet om fritagelse for klageportal og gebyr, og at nævnet først tog stilling hertil efter fristens udløb.",
+    "afgoerende_fakta": [
+     "Klager anmodede umiddelbart inden klagefristens udløb om fritagelse for klageportalen og klagegebyr",
+     "Nævnet tog først stilling til anmodningen efter klagefristens udløb og gav afslag",
+     "Klagen blev herefter indgivet via klageportalen"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet finder, at der foreligger sådanne særlige forhold, at der i den konkrete sag kan ses bort fra en overskridelse af klagefristen. Nævnet har ved vurderingen lagt vægt på, at klager umiddelbart inden klagefristens udløb har anmodet nævnet om fritagelse for anvendelse af klageportalen samt for betaling af klagegebyr, og at nævnet først har taget stilling til anmodningen efter klagefristens udløb.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er en omboende med bopæl ca. 150 m fra et boligbyggeprojekt klageberettiget over en screeningsafgørelse efter miljøvurderingsloven?",
+    "svar": "Ja, klager må vurderes at blive berørt af de gener, projektet kan medføre, og er klageberettiget.",
+    "type": "formalitet",
+    "bestemmelser": [
+     "miljøvurderingsloven § 50, stk. 1"
+    ],
+    "praksisudsagn": "Retlig interesse foreligger normalt hos personer med tilknytning til projektområdet, og i vurderingen indgår særligt afstanden mellem projektområdet og klagers bopæl sammenholdt med projektets genevirkninger; en ideel eller alene moralsk, politisk eller følelsesmæssigt motiveret interesse er ikke tilstrækkelig.",
+    "afgoerende_fakta": [
+     "Klagers bopæl ligger ca. 150 m fra projektområdet",
+     "Projektet omfatter byggeri af 478 ungdomsboliger med byggepladsstøj"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet finder, at klager er klageberettiget. Nævnet har i sin vurdering lagt vægt på, at klager med en bopæl ca. 150 m fra projektområdet, må vurderes at blive berørt af de gener, som projektet kan medføre.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Medfører det ugyldighed, at en screeningsafgørelse henviser til miljøvurderingslovens § 22 i stedet for § 21?",
+    "svar": "Nej, den forkerte henvisning er en konkret uvæsentlig retlig mangel, der ikke medfører ugyldighed.",
+    "type": "proces",
+    "bestemmelser": [
+     "miljøvurderingsloven § 21",
+     "miljøvurderingsloven § 22"
+    ],
+    "praksisudsagn": "En forkert lovhenvisning i en screeningsafgørelse blev anset for en konkret uvæsentlig retlig mangel, der ikke kunne medføre afgørelsens ugyldighed.",
+    "afgoerende_fakta": [
+     "Kommunen henviste til § 22, men skulle have henvist til § 21"
+    ],
+    "citat": "Kommunen skulle rettelig have henvist til miljøvurderingslovens § 21. Efter nævnets opfattelse udgør den forkerte henvisning dog en konkret uvæsenlig retlig mangel, der ikke kan medføre afgørelsens ugyldighed.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er der grundlag for at tilsidesætte kommunens vurdering af, at et byggeri af ungdomsboliger i byzone ikke vil medføre væsentlige indvirkninger på miljøet?",
+    "svar": "Nej, nævnet fandt efter en samlet vurdering ikke grundlag for at tilsidesætte kommunens vurdering.",
+    "type": "skoen",
+    "bestemmelser": [
+     "miljøvurderingsloven § 15, stk. 1",
+     "miljøvurderingsloven § 21",
+     "miljøvurderingsloven § 49, stk. 1",
+     "miljøvurderingsloven bilag 2, punkt 10b",
+     "miljøvurderingsloven bilag 6"
+    ],
+    "praksisudsagn": "Nævnet prøver kun retlige spørgsmål ved screeningsafgørelser; en screening er en foreløbig vurdering, der skal kunne træffes hurtigt, og der må accepteres et vist spillerum, mens behov for mere indgående undersøgelser taler for miljøvurdering. Nævnet fandt ikke grundlag for at tilsidesætte kommunens vurdering, idet anlægsstøj var reguleret af kommunens forskrift og kunne reguleres ved påbud.",
+    "afgoerende_fakta": [
+     "Projektet er 478 ungdomsboliger i område for blandet bolig og erhverv uden særlige naturinteresser",
+     "Lokalplanen indeholder krav om støjberegninger og støjdæmpning",
+     "Kommunens forskrift for bygge- og anlægsarbejder forudsættes overholdt, og kommunen kan give påbud efter miljøbeskyttelseslovens § 42, stk. 3"
+    ],
+    "citat": "Miljø- og Fødevareklagenævnet finder efter en samlet vurdering af sagens oplysninger og en gennemgang af klagen ikke grundlag for at tilsidesætte Lyngby-Taarbæk Kommunes vurdering af, at projektet ikke vil medføre væsentlige indvirkninger på miljøet, og dermed ikke udløser krav om udarbejdelse af en miljøkonsekvensrapport.",
+    "vaegt": "central",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Er det en væsentlig mangel ved en screeningsafgørelse, at der henvises til bekendtgørelser, som på afgørelsestidspunktet var afløst af nye bekendtgørelser?",
+    "svar": "Nej, det er af uvæsentlig betydning, når forskrifter efter den tidligere bekendtgørelse fortsat gælder, og den nye bekendtgørelse viderefører ordningen.",
+    "type": "materiel_fortolkning",
+    "bestemmelser": [
+     "bekendtgørelse nr. 884 af 23. juni 2017 om miljøregulering af visse aktiviteter § 25, stk. 5",
+     "bekendtgørelse nr. 1019 af 1. oktober 2019 om begrænsning af luftforurening fra mobile ikke-vejgående maskiner § 2"
+    ],
+    "praksisudsagn": "Henvisning til en historisk udgave af en bekendtgørelse er af uvæsentlig betydning, når forskrifter udstedt efter den tidligere bekendtgørelse som udgangspunkt fortsat gælder, og den nye bekendtgørelse viderefører reguleringen.",
+    "afgoerende_fakta": [
+     "Bekendtgørelse nr. 467/2016 var afløst af bekendtgørelse nr. 884/2017, hvis § 25, stk. 5, opretholder forskrifter",
+     "Bekendtgørelse nr. 1458/2015 var afløst af bekendtgørelse nr. 1019/2019, hvorefter Miljøstyrelsen som hidtil fører tilsyn med forordning (EU) 2016/1628"
+    ],
+    "citat": "Det følger imidlertid af § 25, stk. 5, i den nugældende bekendtgørelse, at forskrifter udstedt efter den tidligere bekendtgørelse som udgangspunkt stadig gælder. Det er efter nævnets opfattelse således af uvæsentlig betydning, at der i afgørelsen er henvist til en historisk udgave af bekendtgørelsen.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   },
+   {
+    "spoergsmaal": "Kan nævnet i en klagesag over en screeningsafgørelse tage stilling til, om arbejdet på byggepladsen faktisk har givet anledning til støjgener?",
+    "svar": "Nej, det er et tilsynsspørgsmål, som nævnet ikke har kompetence til at behandle i sagen.",
+    "type": "formalitet",
+    "bestemmelser": [
+     "miljøvurderingsloven § 49, stk. 1"
+    ],
+    "praksisudsagn": "Spørgsmålet om, hvorvidt arbejdet på en byggeplads har givet anledning til støjgener, er et tilsynsspørgsmål, der ikke kan behandles under en klagesag over en screeningsafgørelse.",
+    "afgoerende_fakta": [
+     "Klager anførte målte støjniveauer på 85/86 dB og overtrædelse af arbejdstidsbestemmelser"
+    ],
+    "citat": "Endelig bemærker Miljø- og Fødevareklagenævnet, at spørgsmålet om hvorvidt arbejdet på byggepladsen i øvrigt har givet anledning til støjgener, er et tilsynsspørgsmål, som nævnet ikke har kompetence til at behandle under denne sag.",
+    "vaegt": "supplerende",
+    "henviser_til": []
+   }
+  ],
   "praksisaendring": {
    "aendres": false,
    "begrundelse": null
   }
  },
- "verifikation": []
+ "verifikation": [
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven § 51, stk. 1",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "51",
+     "key": "miljøvurderingsloven § 51",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven § 50, stk. 1",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "50",
+     "key": "miljøvurderingsloven § 50",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven § 21",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "21",
+     "key": "miljøvurderingsloven § 21",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøvurderingsloven § 22",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "22",
+     "key": "miljøvurderingsloven § 22",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven § 15, stk. 1",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "15",
+     "key": "miljøvurderingsloven § 15",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøvurderingsloven § 21",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "21",
+     "key": "miljøvurderingsloven § 21",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøvurderingsloven § 49, stk. 1",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "49",
+     "key": "miljøvurderingsloven § 49",
+     "i_graf": true
+    },
+    {
+     "raw": "miljøvurderingsloven bilag 2, punkt 10b",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "miljøvurderingsloven bilag 6",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": null,
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "bekendtgørelse nr. 884 af 23. juni 2017 om miljøregulering af visse aktiviteter § 25, stk. 5",
+     "retsakt_key": null,
+     "paragraf": "25",
+     "key": null,
+     "i_graf": false
+    },
+    {
+     "raw": "bekendtgørelse nr. 1019 af 1. oktober 2019 om begrænsning af luftforurening fra mobile ikke-vejgående maskiner § 2",
+     "retsakt_key": null,
+     "paragraf": "2",
+     "key": null,
+     "i_graf": false
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  },
+  {
+   "citat_verificeret": true,
+   "citat_metode": "ordret",
+   "citat_aarsag": null,
+   "citat_for_langt": false,
+   "bestemmelser": [
+    {
+     "raw": "miljøvurderingsloven § 49, stk. 1",
+     "retsakt_key": "miljøvurderingsloven",
+     "paragraf": "49",
+     "key": "miljøvurderingsloven § 49",
+     "i_graf": true
+    }
+   ],
+   "henvisninger": {
+    "jnr": [],
+    "domme": []
+   }
+  }
+ ]
 }
