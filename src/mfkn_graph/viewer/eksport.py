@@ -216,6 +216,7 @@ def byg(rader: dict[str, list[dict[str, Any]]], eksporteret: str | None = None) 
             return 0
 
     a_sp: dict[int, dict[int, Any]] = defaultdict(dict)
+    fuld_a: list[str] = []
     for i, r in enumerate(afg):
         det: dict[str, Any] = {}
         if r["resume"]:
@@ -246,10 +247,15 @@ def byg(rader: dict[str, list[dict[str, Any]]], eksporteret: str | None = None) 
         if pl_pr_afg.get(i):
             det["pl"] = sorted(pl_pr_afg[i], key=lambda x: (x[1], x[0]))
         a_sp[ba(i)][i] = det
+        # fuldtekst til søgning (Spørg-siden): resumé, emner, retsspørgsmål og praksisudsagn
+        fuld_a.append(" ".join(filter(None, [r["resume"], " ".join(r["emner"] or []), r["projekttype"],
+                                            " ".join(r["myndighed"] or []), " ".join(r["kommuner"] or []),
+                                            *(f'{x["s"] or ""} {x["u"] or ""}' for x in rs)]))[:2000])
 
     # --- praksislinjer
     rs_tekst = {x["id"]: x for x in rader["rs"]}
     p_sp: dict[int, dict[int, Any]] = defaultdict(dict)
+    fuld_p: list[str] = []
     for j, p in enumerate(pls):
         typ, key = efterbehandling.gruppe_fra_navn(p["gruppe"])
         udsagn = []
@@ -269,6 +275,7 @@ def byg(rader: dict[str, list[dict[str, Any]]], eksporteret: str | None = None) 
                "ov": sorted([[pi[q], round(s or 0, 3), bool(d)] for q, s, d in p["ov"] if q in pi],
                             key=lambda x: -x[1])}
         p_sp[spand(p["id"], SPANDE["p"])][j] = {k: v for k, v in det.items() if v not in (None, [], "")}
+        fuld_p.append(_RS_REF.sub("", " ".join(filter(None, [p["gp"], p["udv"], " ".join(det["emner"])]))))
 
     # --- bestemmelser
     b_sp: dict[int, dict[int, Any]] = defaultdict(dict)
@@ -283,7 +290,7 @@ def byg(rader: dict[str, list[dict[str, Any]]], eksporteret: str | None = None) 
         if fam:
             det["familie"] = fam.navn
         b_sp[spand(r["key"], SPANDE["b"])][j] = det
-    return {"indeks": indeks, "a": a_sp, "p": p_sp, "b": b_sp}
+    return {"indeks": indeks, "a": a_sp, "p": p_sp, "b": b_sp, "fuld": {"afg": fuld_a, "pl": fuld_p}}
 
 
 def hent_rader() -> dict[str, list[dict[str, Any]]]:
@@ -304,6 +311,8 @@ def skriv(model: dict[str, Any], ud: Path) -> dict[str, Any]:
     for f in STATIC.iterdir():
         if f.is_file():
             shutil.copy2(f, ud / f.name)
+        elif f.is_dir() and not f.name.startswith(("_", ".")):  # lib/: pdf.js og mammoth til Spørg-siden
+            shutil.copytree(f, ud / f.name, dirs_exist_ok=True)
     stoerrelse = 0
     filer = 1
     (ud / "data" / "indeks.js").write_text(_js("indeks", model["indeks"]), encoding="utf-8")
@@ -316,6 +325,11 @@ def skriv(model: dict[str, Any], ud: Path) -> dict[str, Any]:
                          encoding="utf-8")
             stoerrelse += f.stat().st_size
             filer += 1
+    if "fuld" in model:  # hentes kun af Spørg-siden
+        f = ud / "data" / "fuldtekst.js"
+        f.write_text(_js("fuldtekst", model["fuld"]), encoding="utf-8")
+        stoerrelse += f.stat().st_size
+        filer += 1
     ix = model["indeks"]
     return {"mappe": str(ud), "afgoerelser": len(ix["afg"]), "praksislinjer": len(ix["pl"]),
             "bestemmelser": len(ix["best"]), "eksterne_sager": len(ix["ekstern"]), "datafiler": filer,

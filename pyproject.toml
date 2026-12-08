@@ -28,7 +28,7 @@ mfkn-graph-mcp = "mfkn_graph.mcp_server:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-mfkn_graph = ["graph/*.cypher", "viewer/static/*"]
+mfkn_graph = ["graph/*.cypher", "viewer/static/*", "viewer/static/lib/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

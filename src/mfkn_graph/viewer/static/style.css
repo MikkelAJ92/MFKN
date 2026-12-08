@@ -157,3 +157,35 @@ details.lov { border-top: 1px solid var(--grid); padding: .45rem 0; }
 details.lov > summary { color: var(--ink); font-size: .95rem; }
 details.lov .lovnavn { font-weight: 600; }
 details.lov .tabel { margin: .4rem 0 .3rem; }
+
+/* Spørg med dokument */
+.drop { display: block; border: 1.5px dashed var(--axis); border-radius: 10px; padding: 1rem; text-align: center; cursor: pointer;
+        background: var(--page); }
+.drop:hover, .drop.over { border-color: var(--s1); background: var(--wash); }
+.drop:focus-within { outline: 2px solid var(--s1); outline-offset: 1px; }
+.drop input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.dokinfo { margin-top: .6rem; }
+.spoerg-form textarea { width: 100%; padding: .55rem .7rem; border: 1px solid var(--axis); border-radius: 8px; background: var(--page);
+                        font: inherit; color: inherit; resize: vertical; }
+.spoerg-form textarea:focus { outline: 2px solid var(--s1); outline-offset: 1px; }
+.raekke { display: flex; gap: .6rem; align-items: center; flex-wrap: wrap; margin-top: .5rem; }
+.raekke .fyld { flex: 1; }
+.knap.primaer { background: var(--s1); color: #fff; border-color: transparent; }
+.knap:disabled { opacity: .55; cursor: default; }
+.knapchip { cursor: pointer; }
+.knapchip:hover { border-color: var(--s1); }
+.samtale { display: flex; flex-direction: column; gap: .8rem; }
+.tur { background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; padding: .8rem 1.1rem; }
+.tur.bruger { background: var(--wash); border-color: transparent; }
+.tur.bruger p { margin: .1rem 0 0; white-space: pre-wrap; }
+.svar { line-height: 1.6; }
+.svar h3 { margin: 1rem 0 .3rem; }
+.svar ul, .svar ol { margin: .3rem 0 .5rem; padding-left: 1.3rem; }
+.svar li { margin: .15rem 0; }
+.svar a.ref { background: var(--wash); border-radius: 4px; padding: 0 .25rem; }
+.ref-ukendt { display: inline-flex; align-items: center; gap: .2rem; font-size: .85rem; color: var(--ink-2); }
+.ref-usete { display: inline-flex; vertical-align: -2px; margin-left: .15rem; cursor: help; }
+.trin { font-size: .88rem; color: var(--ink-2); margin-bottom: .4rem; }
+.trin ol { margin: .3rem 0; padding-left: 1.3rem; }
+.kilder { margin-top: .8rem; border-top: 1px solid var(--grid); padding-top: .5rem; }
+.kilder summary { cursor: pointer; color: var(--ink-2); font-size: .9rem; }

@@ -710,6 +710,7 @@ async function rute() {
     else if (del === "principielle") principielleSide(arg);
     else if (del === "praksislinjer") praksislinjerSide();
     else if (del === "bestemmelser") bestemmelserSide();
+    else if (del === "spoerg") await spoergSide();
     else forside();
   } catch (e) {
     side("Fejl", el("h1", {}, "Noget gik galt"), el("p", {}, String(e.message || e)));

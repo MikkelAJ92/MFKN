@@ -45,6 +45,7 @@ def test_byg_indeks_og_detaljer():
     p = next(iter(m["p"].values()))[0]
     assert [u[0] for u in p["udsagn"]] == [0, 1] and p["udsagn"][0][1:] == [0, 1, "Udsagn 1"]
     assert p["best"] == [0] and p["emner"] == ["støj"] and p["lovskift"][0][0] == "1992-01-01"
+    assert m["fuld"]["afg"][0].startswith("Resumé 1 støj Spm Udsagn 1") and m["fuld"]["pl"] == ["Regel gælder. støj"]
     b = next(iter(m["b"].values()))[0]
     assert b["afg"] == [[0, 0], [1, 1]] and b["pl"] == [0]
 
@@ -55,7 +56,9 @@ def test_skriv_side(tmp_path):
     t = (tmp_path / "v" / "data" / "indeks.js").read_text(encoding="utf-8")
     assert t.startswith('MFKN.data("indeks",')
     assert json.loads(t[len('MFKN.data("indeks",'):-3])["eksporteret"] == "nu"
-    assert stats["datafiler"] == 1 + sum(E.SPANDE.values())
+    assert stats["datafiler"] == 2 + sum(E.SPANDE.values())
+    ft = (tmp_path / "v" / "data" / "fuldtekst.js").read_text(encoding="utf-8")
+    assert ft.startswith('MFKN.data("fuldtekst",') and "Resumé 2" in ft
     sp = E.spand("a1", E.SPANDE["a"])
     t = (tmp_path / "v" / "data" / "a" / f"{sp:02d}.js").read_text(encoding="utf-8")
     assert '"0":' in t and "Resumé 1" in t

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MFKN-praksis</title>
-<meta name="claude:search" content="Opslagsværk over afgørelser fra Miljø- og Fødevareklagenævnet og forgængerne. Man søger på journalnummer, titel, praksislinje eller lovbestemmelse og klikker sig videre mellem afgørelser, praksislinjer og bestemmelser. Tidslinjer viser henvisninger mellem sager, praksis over tid og lovskift. Ligner en juridisk database eller et retskildeværk.">
+<meta name="claude:search" content="Opslagsværk over afgørelser fra Miljø- og Fødevareklagenævnet og forgængerne. Man søger på journalnummer, titel, praksislinje eller lovbestemmelse og klikker sig videre mellem afgørelser, praksislinjer og bestemmelser. Tidslinjer viser henvisninger mellem sager, praksis over tid og lovskift. Man kan uploade en rapport og spørge Claude, hvad praksis siger om den. Ligner en juridisk database eller et retskildeværk.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,6 +14,7 @@
     <a href="#/principielle">Principielle afgørelser</a>
     <a href="#/praksislinjer">Praksislinjer</a>
     <a href="#/bestemmelser">Bestemmelser</a>
+    <a href="#/spoerg">Spørg med dokument</a>
   </nav>
   <form id="soegform" role="search">
     <input id="soeg" type="search" placeholder="Søg: jnr, titel, praksislinje, bestemmelse (fx mbl § 42)" autocomplete="off"
@@ -27,6 +28,7 @@
   beregninger på henvisninger). Læs altid selve afgørelsen før juridisk brug. <span id="eksporteret"></span>
 </footer>
 <script src="app.js"></script>
+<script src="spoerg.js"></script>
 <script src="data/indeks.js"></script>
 </body>
 </html>
