@@ -99,7 +99,7 @@ Detaljer, omkostninger og gennemgangsprocessen: [docs/PRAKSIS_KOERSEL.md](docs/P
 
 ## Viewer (uden Neo4j)
 
-`mfkn-graph viewer` eksporterer grafen til en statisk side i `data/viewer/` (ca. 37 MB) og åbner den på
+`mfkn-graph viewer` eksporterer grafen til en statisk side i `data/viewer/` (ca. 47 MB) og åbner den på
 http://127.0.0.1:8765/. Siden kræver hverken Neo4j, Python eller internet: den kan også åbnes direkte ved at
 dobbeltklikke på `index.html`, så kolleger kan få en zip (`mfkn-graph viewer --zip`) eller et delt link.
 
@@ -110,6 +110,11 @@ dobbeltklikke på `index.html`, så kolleger kan få en zip (`mfkn-graph viewer 
 - **Bestemmelse:** afgørelser pr. år med lovskift, praksislinjer og afgørelser.
 - Søgning på journalnummer, titel, praksislinje og bestemmelse (forkortelser som `mbl § 42` virker). Selve
   afgørelsesteksten er ikke med; siden linker til afgørelsen på mfkn.naevneneshus.dk.
+- **Spørg med dokument** (kun når siden er publiceret som Claude-artifact): upload en rapport (PDF, Word eller tekst,
+  eller indsæt teksten) og spørg Claude. Claude udtrækker bestemmelser og søgeord, siden søger lokalt i
+  `data/fuldtekst.js` (BM25), og Claude kan slå praksislinjer, afgørelser, bestemmelser og dokumentet op med
+  værktøjer. Henvisninger vises som links og kontrolleres mod datasættet. Dokumentet læses i browseren
+  (`dokumentlaeser.js`, ingen eksterne biblioteker) og sendes kun til Claude på brugerens egen konto.
 
 `--ingen-eksport` viser en eksisterende eksport uden Neo4j; `--kun-eksport --ud MAPPE` skriver siden uden at starte serveren.
 
