@@ -59,3 +59,16 @@ def test_skriv_side(tmp_path):
     sp = E.spand("a1", E.SPANDE["a"])
     t = (tmp_path / "v" / "data" / "a" / f"{sp:02d}.js").read_text(encoding="utf-8")
     assert '"0":' in t and "Resumé 1" in t
+
+
+def test_lovorden_sorterer_efter_lov_og_paragraf():
+    def b(key, rk, navn, typ):
+        return {"key": key, "retsakt": rk, "retsakt_navn": navn, "retsakt_type": typ}
+    mbl = ("miljøbeskyttelsesloven", "Miljøbeskyttelsesloven", "lov")
+    rader = [b("miljøbeskyttelsesloven § 42", *mbl), b("habitatdirektivet art. 6", "habitatdirektivet", "Habitatdirektivet", "direktiv"),
+             b("miljøbeskyttelsesloven § 19 a", *mbl), b("affaldsbekendtgørelsen § 4", "affaldsbekendtgørelsen", "Affaldsbekendtgørelsen", "bekendtgoerelse"),
+             b("miljøbeskyttelsesloven bilag 1", *mbl), b("miljøbeskyttelsesloven § 5", *mbl), b("miljøbeskyttelsesloven § 19", *mbl),
+             b("affaldsloven § 2", "affaldsloven", "Affaldsloven", "lov")]
+    assert [r["key"] for r in sorted(rader, key=E.lovorden)] == [
+        "affaldsloven § 2", "miljøbeskyttelsesloven § 5", "miljøbeskyttelsesloven § 19", "miljøbeskyttelsesloven § 19 a",
+        "miljøbeskyttelsesloven § 42", "miljøbeskyttelsesloven bilag 1", "affaldsbekendtgørelsen § 4", "habitatdirektivet art. 6"]

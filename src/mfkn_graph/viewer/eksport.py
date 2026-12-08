@@ -79,7 +79,9 @@ MATCH (b:Bestemmelse)
 WITH b, [(b)<-[:HENVISER_TIL]-(a:Afgoerelse) | a.id] AS henv, [(b)<-[:HAR_HJEMMEL]-(a:Afgoerelse) | a.id] AS hj,
      [(b)<-[:VEDROERER]-(p:Praksislinje) | p.id] AS pl
 WHERE size(henv) + size(hj) >= 2 OR size(pl) > 0
-RETURN b.key AS key, b.label AS label, b.retsakt_key AS retsakt, henv, hj, pl
+OPTIONAL MATCH (b)-[:DEL_AF]->(r:Retsakt)
+RETURN b.key AS key, b.label AS label, b.retsakt_key AS retsakt, r.navn AS retsakt_navn, r.type AS retsakt_type,
+       henv, hj, pl
 ORDER BY b.key"""
 
 _RS = """
@@ -110,15 +112,36 @@ ORDER BY p.id"""
 
 # --------------------------------------------------------------------------- opbygning
 
+RETSAKT_TYPER = ["lov", "bekendtgoerelse", "direktiv", "forordning", "konvention"]
+_LED = {"§": 0, "art.": 1, "artikel": 1, "bilag": 2}
+
+
+def lovorden(r: dict[str, Any]) -> tuple:
+    """Sortering efter lovgivning: retsaktens type (love, bekendtgørelser, EU-regler, konventioner), retsaktens navn,
+    og derefter paragrafferne i lovens egen rækkefølge (§ 2 < § 10 < § 19 < § 19 a; §§ før artikler før bilag)."""
+    rk = r.get("retsakt") or ""
+    navn = (r.get("retsakt_navn") or rk).lower()
+    typ = RETSAKT_TYPER.index(r["retsakt_type"]) if r.get("retsakt_type") in RETSAKT_TYPER else len(RETSAKT_TYPER)
+    rest = (r["key"][len(rk):] if rk and r["key"].startswith(rk) else r["key"]).strip()
+    led = next((v for k, v in _LED.items() if rest.lower().startswith(k)), 3)
+    dele = tuple((0, int(t), "") if t.isdigit() else (1, 0, t) for t in re.findall(r"\d+|[a-zæøå]+", rest.lower())
+                 if t not in ("art", "artikel", "bilag", "stk", "nr"))
+    return (typ, navn, rk, led, dele)
+
+
 def byg(rader: dict[str, list[dict[str, Any]]], eksporteret: str | None = None) -> dict[str, Any]:
     """Rå rækker fra forespørgslerne -> {indeks, a: {spand: {i: detalje}}, p: {...}, b: {...}}. Ren funktion (testbar)."""
-    afg, best, pls = rader["afg"], rader["best"], rader["pl"]
+    afg, pls = rader["afg"], rader["pl"]
+    best = sorted(rader["best"], key=lovorden)
     ai = {r["id"]: i for i, r in enumerate(afg)}
     pi = {r["id"]: i for i, r in enumerate(pls)}
     bi = {r["key"]: i for i, r in enumerate(best)}
     udfald = sorted({u for r in afg for u in r["udfald"] or []})
     lovomr = sorted({u for r in afg for u in r["lovomr"] or []})
     ui, li = {u: i for i, u in enumerate(udfald)}, {u: i for i, u in enumerate(lovomr)}
+    retsakter = list(dict.fromkeys((r.get("retsakt") or r["key"], r.get("retsakt_navn") or r.get("retsakt") or r["key"],
+                                    r.get("retsakt_type") or "") for r in best))
+    ra = {k: i for i, (k, _n, _t) in enumerate(retsakter)}
 
     def ba(i: int) -> int:
         return spand(afg[i]["id"], SPANDE["a"])
@@ -135,9 +158,11 @@ def byg(rader: dict[str, list[dict[str, Any]]], eksporteret: str | None = None) 
         "pl": [[r["id"], r["titel"] or "", _kode(r["styrke"], STYRKER), _d(r["fra"]), _d(r["til"]),
                 _kode(r["akt"], AKTUALITET), r["antal"] or 0, len(r["advarsler"] or []),
                 pi.get(r["dublet_af"], -1), spand(r["id"], SPANDE["p"]), _afkort(r["gp"], 220)] for r in pls],
-        # [key, label, antal afgørelser, antal praksislinjer, spand]
+        # [key, label, antal afgørelser, antal praksislinjer, spand, retsakt]; sorteret efter lovgivning (lovorden)
         "best": [[r["key"], r["label"] or r["key"], len(set(r["henv"]) | set(r["hj"])), len(set(r["pl"])),
-                  spand(r["key"], SPANDE["b"])] for r in best],
+                  spand(r["key"], SPANDE["b"]), ra[r.get("retsakt") or r["key"]]] for r in best],
+        # [key, navn, type]
+        "retsakter": [list(x) for x in retsakter],
         "ekstern": [],  # [nøgle, tekst, dato, udsteder, niveau, score, antal henvisninger] for eksterne sager
     }
 
@@ -217,7 +242,7 @@ def byg(rader: dict[str, list[dict[str, Any]]], eksporteret: str | None = None) 
         if ind.get(i):
             det["ind"] = ind[i]
         if henv.get(i):
-            det["best"] = sorted(henv[i], key=lambda x: (-x[1], x[0]))
+            det["best"] = sorted(henv[i])  # indekset er sorteret efter lovgivning
         if pl_pr_afg.get(i):
             det["pl"] = sorted(pl_pr_afg[i], key=lambda x: (x[1], x[0]))
         a_sp[ba(i)][i] = det

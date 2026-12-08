@@ -153,3 +153,7 @@ details > summary { cursor: pointer; color: var(--link); font-size: .88rem; }
 .skjult { display: none; }
 .refs { color: var(--ink-2); font-size: .82rem; white-space: normal; }
 .refs .linkknap { font-size: .82rem; }
+details.lov { border-top: 1px solid var(--grid); padding: .45rem 0; }
+details.lov > summary { color: var(--ink); font-size: .95rem; }
+details.lov .lovnavn { font-weight: 600; }
+details.lov .tabel { margin: .4rem 0 .3rem; }

@@ -67,6 +67,7 @@ function sv(tag, attrs, ...born) {
   for (const b of born.flat(Infinity)) if (b != null) e.append(b instanceof Node ? b : document.createTextNode(String(b)));
   return e;
 }
+const fyld = (node, ...born) => node.replaceChildren(...born.flat(Infinity).filter(b => b != null && b !== false));
 const kort = (...born) => el("div", { class: "kort" }, ...born);
 const fmtDato = d => {
   if (!d) return "";
@@ -550,7 +551,7 @@ async function bestSide(key) {
   const pls = (d.pl || []).slice().sort((x, y) => (Math.max(0, IX.pl[x][2]) - Math.max(0, IX.pl[y][2])) || IX.pl[y][6] - IX.pl[x][6])
     .filter(j => IX.pl[j][8] < 0 || !(d.pl || []).includes(IX.pl[j][8]));
   side(b.label,
-    el("div", { class: "eyebrow" }, "Bestemmelse"),
+    el("div", { class: "eyebrow" }, el("a", { href: "#/bestemmelser" }, "Bestemmelser"), " · ", IX.retsakter[IX.best[i][5]][1]),
     el("h1", {}, b.label),
     el("div", { class: "chips" }, el("span", { class: "chip tal" }, `${tal(afgs.length)} afgørelser`), el("span", { class: "chip tal" }, `${pls.length} praksislinjer`),
       d.familie ? el("span", { class: "chip" }, `Lovfamilie: ${d.familie}`) : null),
@@ -655,19 +656,42 @@ function praksislinjerSide() {
   tegn();
 }
 
+const TYPE_NAVN = { lov: "Love", bekendtgoerelse: "Bekendtgørelser", direktiv: "EU-direktiver", forordning: "EU-forordninger",
+                    konvention: "Konventioner" };
+// "miljøbeskyttelsesloven § 42" -> "§ 42" (under lovens overskrift)
+const kortLabel = b => { const rk = IX.retsakter[IX.best[b][5]][0]; const k = IX.best[b][0];
+                         return k.startsWith(rk) && k.length > rk.length ? k.slice(rk.length).trim() : IX.best[b][1]; };
+
 function bestemmelserSide() {
   const filt = el("input", { type: "text", placeholder: "Filtrér, fx mbl § 42 eller habitatbekendtgørelsen" });
   const ud = el("div");
   const tegn = () => {
     const t = tokens(filt.value), h = hoestak().best;
-    const ids = IX.best.map((r, i) => i).filter(i => t.every(x => har(h[i], x))).sort((a, b) => IX.best[b][2] - IX.best[a][2]);
-    ud.replaceChildren(el("p", { class: "meta" }, `${tal(ids.length)} bestemmelser, efter antal afgørelser.`),
-      el("table", { class: "tabel" }, el("thead", {}, el("tr", {}, el("th", {}, "Bestemmelse"), el("th", { class: "tal" }, "Afgørelser"), el("th", { class: "tal" }, "Praksislinjer"))),
-        el("tbody", {}, ids.slice(0, 300).map(i => el("tr", {}, el("td", {}, bestLink(i)), el("td", { class: "tal" }, best(i).nAfg), el("td", { class: "tal" }, best(i).nPl))))),
-      ids.length > 300 ? el("p", { class: "meta" }, "Viser de 300 første; filtrér for at finde andre.") : null);
+    // indekset er allerede sorteret efter lovgivning: type, lov, paragraf
+    const ids = IX.best.map((r, i) => i).filter(i => t.every(x => har(h[i], x) || har(norm(IX.retsakter[IX.best[i][5]][1]), x)));
+    const love = new Map();
+    for (const i of ids) { const r = IX.best[i][5]; if (!love.has(r)) love.set(r, []); love.get(r).push(i); }
+    const typer = new Map();
+    for (const [r, l] of love) { const ty = IX.retsakter[r][2]; if (!typer.has(ty)) typer.set(ty, []); typer.get(ty).push([r, l]); }
+    const aaben = t.length > 0 || love.size <= 3;
+    fyld(ud,
+      el("p", { class: "meta" }, `${tal(ids.length)} bestemmelser i ${tal(love.size)} ${love.size === 1 ? "retsakt" : "retsakter"}, ordnet efter lovgivning og paragraf.`),
+      el("div", { class: "chips" }, [...typer.keys()].map(ty => el("a", { class: "chip", href: "#", onclick: e => {
+        e.preventDefault(); document.getElementById(`type-${ty}`)?.scrollIntoView({ behavior: "smooth" }); } }, TYPE_NAVN[ty] || "Andre"))),
+      [...typer].map(([ty, l]) => [
+        el("h2", { id: `type-${ty}`, style: "margin-top:1.2rem" }, TYPE_NAVN[ty] || "Andre"),
+        l.map(([r, bs]) => el("details", { class: "lov", open: aaben },
+          el("summary", {}, el("span", { class: "lovnavn" }, IX.retsakter[r][1]),
+            el("span", { class: "meta tal" }, ` · ${bs.length} ${bs.length === 1 ? "bestemmelse" : "bestemmelser"}`)),
+          el("table", { class: "tabel" }, el("thead", {}, el("tr", {}, el("th", {}, "Bestemmelse"), el("th", { class: "tal" }, "Afgørelser"), el("th", { class: "tal" }, "Praksislinjer"))),
+            el("tbody", {}, bs.map(b => el("tr", {}, el("td", {}, el("a", { href: `#/best/${encodeURIComponent(best(b).key)}` }, kortLabel(b))),
+              el("td", { class: "tal" }, best(b).nAfg), el("td", { class: "tal" }, best(b).nPl)))))))]),
+      ids.length ? null : el("p", {}, "Ingen bestemmelser matcher."));
   };
   filt.addEventListener("input", tegn);
-  side("Bestemmelser", el("h1", {}, "Bestemmelser"), kort(el("div", { class: "filtre" }, filt), ud));
+  side("Bestemmelser", el("h1", {}, "Bestemmelser"),
+    el("p", { class: "meta" }, "Bestemmelser, som mindst to afgørelser eller en praksislinje henviser til, ordnet efter lov og paragraf. Klik på en lov for at folde den ud."),
+    kort(el("div", { class: "filtre" }, filt), ud));
   tegn();
 }
 
