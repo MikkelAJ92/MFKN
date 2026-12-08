@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MFKN-praksis</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#/">MFKN-praksis</a>
+  <nav>
+    <a href="#/principielle">Principielle afgørelser</a>
+    <a href="#/praksislinjer">Praksislinjer</a>
+    <a href="#/bestemmelser">Bestemmelser</a>
+  </nav>
+  <form id="soegform" role="search">
+    <input id="soeg" type="search" placeholder="Søg: jnr, titel, praksislinje, bestemmelse (fx mbl § 42)" autocomplete="off"
+           aria-label="Søg">
+  </form>
+</header>
+<main id="app" tabindex="-1"><p class="indlaeser">Indlæser data …</p></main>
+<div id="tip" role="tooltip" hidden></div>
+<footer>
+  Praksislinjer, retsspørgsmål, resuméer og markeringen af principielle afgørelser er maskinlavede (LLM og
+  beregninger på henvisninger). Læs altid selve afgørelsen før juridisk brug. <span id="eksporteret"></span>
+</footer>
+<script src="app.js"></script>
+<script src="data/indeks.js"></script>
+</body>
+</html>

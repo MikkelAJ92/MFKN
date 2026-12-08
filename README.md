@@ -41,6 +41,7 @@ macOS/Linux: samme trin, men `source .venv/bin/activate`.
 | `mfkn-graph load [--keep]` | Loader i Neo4j. **Sletter eksisterende graf** medmindre `--keep` |
 | `mfkn-graph export-csv` | CSV-filer til `neo4j-admin database import` |
 | `mfkn-graph all [--full]` | scrape + extract + load |
+| `mfkn-graph viewer [--zip]` | Eksporterer grafen til en statisk viewer (`data/viewer/`) og åbner den i browseren; se nedenfor |
 
 Forbindelse styres af `NEO4J_URI`, `NEO4J_USER`, `NEO4J_PASSWORD`, `NEO4J_DATABASE`
 (eller `--uri/--user/--password/--database`).
@@ -95,6 +96,22 @@ mfkn-graph load-praksis                    # → Neo4j (ingen API-kald); nye MCP
 ```
 
 Detaljer, omkostninger og gennemgangsprocessen: [docs/PRAKSIS_KOERSEL.md](docs/PRAKSIS_KOERSEL.md).
+
+## Viewer (uden Neo4j)
+
+`mfkn-graph viewer` eksporterer grafen til en statisk side i `data/viewer/` (ca. 37 MB) og åbner den på
+http://127.0.0.1:8765/. Siden kræver hverken Neo4j, Python eller internet: den kan også åbnes direkte ved at
+dobbeltklikke på `index.html`, så kolleger kan få en zip (`mfkn-graph viewer --zip`) eller et delt link.
+
+- **Afgørelse:** henvisninger som tidslinje (tidligere sager, den henviser til, og senere sager, der henviser til den,
+  farvet efter sammenhæng), principiel-markering, resumé, retsspørgsmål med citater, praksislinjer og bestemmelser.
+- **Praksislinje:** gældende praksis med henvisninger til afgørelserne, tidslinje over ledende/støttende/afvigende
+  afgørelser med lovskift, aktualitet og advarsler, overlappende linjer.
+- **Bestemmelse:** afgørelser pr. år med lovskift, praksislinjer og afgørelser.
+- Søgning på journalnummer, titel, praksislinje og bestemmelse (forkortelser som `mbl § 42` virker). Selve
+  afgørelsesteksten er ikke med; siden linker til afgørelsen på mfkn.naevneneshus.dk.
+
+`--ingen-eksport` viser en eksisterende eksport uden Neo4j; `--kun-eksport --ud MAPPE` skriver siden uden at starte serveren.
 
 ## Udvikling
 

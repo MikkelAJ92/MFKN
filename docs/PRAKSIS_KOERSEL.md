@@ -108,6 +108,9 @@ Resultatet står på `Afgoerelse`/`ReferenceAfgoerelse` (`principiel_niveau`, `p
 `principiel_begrundelse`, `citeret_af*`, `citations_pagerank`) og i data/llm/principielle.json. Kildens eget felt
 `is_principle_ruling` er tomt for alle afgørelser, så markeringen er beregnet, ikke officiel. Kør efter `load-praksis`.
 
+Efter `load-praksis` og `principielle`: `mfkn-graph viewer` (eller `--kun-eksport --zip`) laver den statiske viewer til
+kolleger uden Neo4j (se README, "Viewer").
+
 ## 6. MCP
 
 Efter indlæsning svarer `praksislinjer`, `hent_praksislinje` og `soeg_retsspoergsmaal` (og `hent_afgoerelse` med en

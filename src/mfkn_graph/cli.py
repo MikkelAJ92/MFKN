@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import logging
 import sys
+from pathlib import Path
 
 from . import config
 
@@ -72,6 +73,13 @@ def main(argv: list[str] | None = None) -> int:
 
     sub.add_parser("praksis-efterbehandling", help="aktualitetsadvarsler og overlappende praksislinjer (graf → graf); "
                                                    "ingen API-kald (køres også af load-praksis)")
+    vw = sub.add_parser("viewer", help="eksportér grafen til en statisk viewer (virker uden Neo4j) og vis den i browseren")
+    vw.add_argument("--ud", type=Path, default=None, help="mappe til siden (default data/viewer)")
+    vw.add_argument("--port", type=int, default=8765)
+    vw.add_argument("--ingen-eksport", action="store_true", help="vis en eksisterende eksport (kræver ikke Neo4j)")
+    vw.add_argument("--kun-eksport", action="store_true", help="eksportér uden at starte serveren")
+    vw.add_argument("--zip", action="store_true", help="pak siden som zip til deling (kolleger åbner index.html)")
+    vw.add_argument("--ikke-aabn", action="store_true", help="åbn ikke browseren")
     sub.add_parser("principielle", help="principielle afgørelser ud fra henvisninger mellem sager (graf → graf); ingen API-kald")
 
     gg = sub.add_parser("gennemgang", help="HTML-gennemgangsark af analyserne (data/llm/gennemgang.html)")
@@ -117,6 +125,19 @@ def main(argv: list[str] | None = None) -> int:
         from .praksis.run import praksislinjer
         praksislinjer(min_udsagn=a.min_udsagn, model=a.model, mode="direkte" if a.direkte else "batch", yes=a.yes,
                       resume=a.resume, force=a.force, lokalt=True if a.lokalt_estimat else None)
+    if a.cmd == "viewer":
+        from .viewer import eksport, server
+        mappe = a.ud or server.STANDARD_MAPPE
+        if not a.ingen_eksport:
+            print("Eksport:", eksport.eksporter(mappe))
+        elif not (mappe / "index.html").exists():
+            print(f"Ingen eksport i {mappe}; kør uden --ingen-eksport (kræver Neo4j).")
+            return 1
+        if a.zip:
+            print("Zip:", server.zip_mappe(mappe))
+        if not a.kun_eksport:
+            server.serve(mappe, a.port, aabn=not a.ikke_aabn)
+        return 0
     if a.cmd == "principielle":
         from .praksis.principiel import koer
         koer()
