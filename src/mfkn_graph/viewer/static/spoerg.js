@@ -100,7 +100,9 @@ function dokUdtog(doc, maks) {
 const STOP = new Set(("og i at er en et den det de til af på for med som ikke der kan skal har om var eller fra ved efter " +
   "være været blevet blive bliver jf stk nr samt også hvis så da sig sin sine deres dette disse denne hvor hvad når over under " +
   "mod inden uden kun alle andre anden andet mv mm m.v bl.a fx herunder ud op ind men eks dog skulle kunne vil ville have havde " +
-  "nævnet nævnets klagenævnet afgørelse afgørelsen afgørelser kommunen kommunens").split(" "));
+  "nævnet nævnets klagenævnet afgørelse afgørelsen afgørelser kommunen kommunens " +
+  "jeg vi du mig os min mit mine vores hvordan hvorfor hvilke hvilken hvilket hvem hvornår gøre gør gjort håndtere håndteres " +
+  "opmærksom ift iht vedr angående nævnspraksis praksis spørgsmål hej tak bør burde må").split(" "));
 const ENDELSER = ["erne", "ernes", "enes", "ene", "ens", "ets", "ers", "er", "en", "et", "es", "e", "s"];
 function stam(w) {
   for (const e of ENDELSER) if (w.length - e.length >= 3 && w.endsWith(e)) { w = w.slice(0, -e.length); break; }
@@ -447,13 +449,31 @@ function planPrompt(spm, doc) {
 SPØRGSMÅL: ${spm}${dokdel}`;
 }
 
+// ------------------------------------------------------------------ datoer
+const MDR = ["januar", "februar", "marts", "april", "maj", "juni", "juli", "august", "september", "oktober", "november", "december"];
+const datoDK = iso => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || ""); return m ? `${+m[3]}. ${MDR[+m[2] - 1]} ${m[1]}` : (iso || "ukendt"); };
+const nuIso = () => { const d = new Date(), p = n => String(n).padStart(2, "0"); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`; };
+const tidDK = d => `${datoDK(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`)} kl. ${String(d.getHours()).padStart(2, "0")}.${String(d.getMinutes()).padStart(2, "0")}`;
+let _nyeste = null;
+function datagrundlag() {
+  if (!_nyeste) {
+    let max = "";
+    for (const r of IX.afg) if (r[2] && r[2] > max) max = r[2];
+    _nyeste = { nyeste: max, eksporteret: String(IX.eksporteret || "").slice(0, 10) };
+  }
+  return _nyeste;
+}
+const grundlagTekst = () => { const g = datagrundlag(); return `afgørelser til og med ${datoDK(g.nyeste)} (data eksporteret ${datoDK(g.eksporteret)})`; };
+
 function hovedPrompt(st, spm) {
   const doc = st.doc;
+  const g = datagrundlag();
   let dokdel = "Brugeren har ikke uploadet et dokument.";
   if (doc) dokdel = doc.tegn <= HELT_MED
     ? `BRUGERENS DOKUMENT: ${doc.navn} (${doc.type}, ${antalDele(doc)}). Hele teksten:\n${dokFuldt(doc)}`
     : `BRUGERENS DOKUMENT: ${doc.navn} (${doc.type}, ${antalDele(doc)}, ${doc.tegn} tegn – for stort til at sende helt). Læs mere med laes_dokument og soeg_i_dokument.\nOversigt:\n${afkort(dokOversigt(doc), 15000)}\n\nUdtog:\n${dokUdtog(doc, 50000)}`;
-  return `${REGLER}\n\n${st.plan?.beskrivelse ? `Kort om sagen: ${st.plan.beskrivelse}\n\n` : ""}${dokdel}\n\n=== PRAKSISMATERIALE ===\n${st.pakke.tekst}\n=== SLUT PÅ MATERIALE ===\n\nSPØRGSMÅL: ${spm}`;
+  const datoer = `Dags dato: ${datoDK(nuIso())}. Datagrundlaget rummer ${grundlagTekst()}. Afgørelser efter ${datoDK(g.nyeste)} indgår ikke; nævn datagrundlagets dato under "## Forbehold".`;
+  return `${REGLER}\n\n${datoer}\n\n${st.plan?.beskrivelse ? `Kort om sagen: ${st.plan.beskrivelse}\n\n` : ""}${dokdel}\n\n=== PRAKSISMATERIALE ===\n${st.pakke.tekst}\n=== SLUT PÅ MATERIALE ===\n\nSPØRGSMÅL: ${spm}`;
 }
 
 // ------------------------------------------------------------------ visning af svar (aldrig som HTML)
@@ -560,6 +580,7 @@ function spoergUI(sample, limits) {
   const dokInfo = el("div", { class: "dokinfo" });
   const drop = el("label", { class: "drop" }, filinput, el("strong", {}, "Vælg fil"), el("span", { class: "meta" }, " eller træk den hertil · PDF, Word (.docx) eller tekst"));
   const spm = el("textarea", { rows: 3, placeholder: "Skriv dit spørgsmål, fx: Er vores vurdering af bilag IV-arter i tråd med nævnets praksis?" });
+  if (SP.forudfyld) { spm.value = SP.forudfyld; SP.forudfyld = null; }
   const grundig = el("input", { type: "checkbox", checked: SP.grundig || null });
   const send = el("button", { class: "knap primaer", type: "submit" }, "Spørg");
   const stop = el("button", { class: "knap skjult", type: "button" }, "Stop");
@@ -586,7 +607,9 @@ function spoergUI(sample, limits) {
         return el("div", { class: "tur claude" }, el("div", { class: "meta" }, "Claude"),
           t.trin && t.trin.length ? el("details", { class: "trin", open: !t.faerdig || null }, el("summary", {}, t.faerdig ? `Opslag undervejs (${t.trin.length})` : "Arbejder …"),
             el("ol", {}, t.trin.map(x => el("li", {}, x)))) : null,
-          boks, t.note ? el("p", { class: "meta" }, t.note) : null, t.faerdig ? kildeliste(t.tekst || "", SP) : null);
+          boks, t.note ? el("p", { class: "meta" }, t.note) : null,
+          t.faerdig && t.tid ? el("p", { class: "meta svardato" }, `Besvaret ${tidDK(t.tid)} · Datagrundlag: ${grundlagTekst()}`) : null,
+          t.faerdig ? kildeliste(t.tekst || "", SP) : null);
       })()));
   };
   ny.addEventListener("click", () => { if (!SP.travl) { nulstil(); fejl.replaceChildren(); } });
@@ -689,6 +712,7 @@ function spoergUI(sample, limits) {
       if (!svar.tekst && err && err.code === "cancelled") SP.samtale.splice(SP.samtale.indexOf(svar) - 1, 2);
     } finally {
       svar.faerdig = true;
+      svar.tid = new Date();
       SP.travl = false; SP.ctl = null; SP.ui.travl(false);
       SP.ui.tegnSamtale();
     }

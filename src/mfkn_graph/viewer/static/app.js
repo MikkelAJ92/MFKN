@@ -295,10 +295,35 @@ function soegeside(q) {
   const sektion = (titel, res, raekke) => res.antal ? kort(el("h2", {}, `${titel} `, el("span", { class: "meta tal" }, `(${tal(res.antal)})`)),
     el("ul", { class: "liste" }, res.ids.map(raekke)), res.antal > res.ids.length ? el("p", { class: "meta" }, `Viser de ${res.ids.length} bedste. Gør søgningen mere præcis for at se andre.`) : null) : null;
   const ingen = !r.afg.antal && !r.pl.antal && !r.best.antal;
+  // brede søgning (ord kan mangle, rangeret efter relevans) i resuméer, retsspørgsmål og praksislinjer:
+  // bruges når den præcise søgning giver få hits, eller når søgningen er et helt spørgsmål
+  const indholdsord = typeof ordliste === "function" ? ordliste(q) : [];
+  const bred = typeof soegeindeks === "function" && indholdsord.length >= 2 && (ingen || r.afg.antal + r.pl.antal < 5 || indholdsord.length >= 4);
+  const bredBoks = bred ? el("div", {}, kort(el("p", { class: "meta" }, "Søger bredere i resuméer og praksislinjer …"))) : null;
+  const spoergKnap = indholdsord.length >= 3 ? el("p", {}, el("a", { class: "knap", href: "#/spoerg", onclick: () => { if (typeof SP === "object") SP.forudfyld = q; } }, "Spørg Claude om dette"),
+    el("span", { class: "meta" }, " – får et samlet svar med henvisninger til praksis")) : null;
   side(`Søgning: ${q}`, el("h1", {}, "Søgning: ", el("span", {}, q)),
-    ingen ? el("p", {}, "Ingen resultater. Prøv færre eller andre ord. Søgningen finder ord i journalnumre, titler, praksislinjer og bestemmelser – ikke i selve afgørelsesteksten.") : null,
+    ingen && !bred ? el("p", {}, "Ingen resultater. Prøv færre eller andre ord. Søgningen finder ord i journalnumre, titler, resuméer, praksislinjer og bestemmelser – ikke i hele afgørelsesteksten.") : null,
+    ingen && bred ? el("p", { class: "meta" }, "Ingen afgørelser eller praksislinjer indeholder alle ordene. Nedenfor er de bedste match, hvor nogle af ordene kan mangle.") : null,
+    spoergKnap,
     sektion("Bestemmelser", { antal: r.best.antal, ids: r.best.ids.slice(0, 8) }, i => el("li", {}, bestLink(i), el("span", { class: "meta tal" }, ` · ${best(i).nAfg} afgørelser · ${best(i).nPl} praksislinjer`))),
-    el("div", { class: "to-kol" }, sektion("Praksislinjer", r.pl, i => plRaekke(i)), sektion("Afgørelser", r.afg, i => afgRaekke(i))));
+    el("div", { class: "to-kol" }, sektion("Praksislinjer", r.pl, i => plRaekke(i)), sektion("Afgørelser", r.afg, i => afgRaekke(i))),
+    bredBoks);
+  if (bred) {
+    const hash = location.hash;
+    soegeindeks().then(ix => {
+      if (location.hash !== hash || !bredBoks.isConnected) return;
+      const vistA = new Set(r.afg.ids), vistP = new Set(r.pl.ids);
+      const pls = bm25(ix.pl, q, 15, j => !vistP.has(j)).map(x => x[0]);
+      const afgs = bm25(ix.afg, q, 30, i => !vistA.has(i)).map(x => x[0]);
+      fyld(bredBoks, !pls.length && !afgs.length ? el("p", {}, "Heller ikke den brede søgning fandt noget. Prøv andre fagord.") :
+        [el("h2", {}, ingen ? "Bedste match" : "Flere mulige match"),
+         el("p", { class: "meta" }, "Rangeret efter hvor godt resumé, retsspørgsmål og praksislinjer matcher dine ord. Ikke alle ord behøver at indgå."),
+         el("div", { class: "to-kol" },
+           pls.length ? kort(el("h2", {}, "Praksislinjer"), el("ul", { class: "liste" }, pls.map(j => plRaekke(j)))) : null,
+           afgs.length ? kort(el("h2", {}, "Afgørelser"), el("ul", { class: "liste" }, afgs.map(i => afgRaekke(i)))) : null)]);
+    }).catch(() => fyld(bredBoks, el("p", { class: "meta" }, "Den brede søgning kunne ikke indlæses.")));
+  }
 }
 
 // --- afgørelse

@@ -140,6 +140,53 @@ ALIAS: dict[str, str] = {
     "industriemissionsdirektivet": "ie-direktivet",
     "århus-konventionen": "århuskonventionen",
     "støjvejledningen": "støjvejledningen",
+    # stavevarianter (bindeled, bindestreg, tastefejl) fundet ved gennemgang af Retsakt-noderne
+    "husdyrbrugsloven": "husdyrbrugloven",
+    "hysdyrbrugloven": "husdyrbrugloven",
+    "cityringloven": "cityringsloven",
+    "smvdirektivet": "smv-direktivet",
+    "vvmbekendtgørelsen": "vvm-bekendtgørelsen",
+    "vvmvejledningen": "vvm-vejledningen",
+    "motor-sportsvejledningen": "motorsportsvejledningen",
+    "lugt-vejledningen": "lugtvejledningen",
+    "jordvarme-bekendtgørelsen": "jordvarmebekendtgørelsen",
+    "stan-dardvilkårsbekendtgørelsen": "standardvilkårsbekendtgørelsen",
+    "affaldsforbræn-dingsbekendtgørelsen": "affaldsforbrændingsbekendtgørelsen",
+    "affaldsforbrændings-bekendtgørelsen": "affaldsforbrændingsbekendtgørelsen",
+    "affaldsafbrændingsbekendtgørelsen": "affaldsforbrændingsbekendtgørelsen",
+    "restprodukt-bekendtgørelsen": "restproduktbekendtgørelsen",
+    "benzinstationbekendtgørelsen": "benzinstationsbekendtgørelsen",
+    "biproduktsforordningen": "biproduktforordningen",
+    "ramsar-konventionen": "ramsarkonventionen",
+    "gødnings-anvendelsesbekendtgørelsen": "gødningsanvendelsesbekendtgørelsen",
+    "jord-bekendtgørelsen": "jordbekendtgørelsen",
+    "olietanksbekendtgørelsen": "olietankbekendtgørelsen",
+    "affalds-rammedirektivet": "affaldsrammedirektivet",
+    "privatvejloven": "privatvejsloven",
+    "saltholm-bekendtgørelsen": "saltholmbekendtgørelsen",
+    "efterafgrøde-bekendtgørelsen": "efterafgrødebekendtgørelsen",
+    "hegnloven": "hegnsloven",
+    "ied-direktivet": "ie-direktivet",
+    "brøndborerbekendtgørelsen": "brøndborebekendtgørelsen",
+    "fiskvandsdirektivet": "fiskevandsdirektivet",
+    "landplansdirektivet": "landsplandirektivet",
+    "darnbrugsbekendtgørelsen": "dambrugsbekendtgørelsen",
+    "hsudyrgødningsbekendtgørelsen": "husdyrgødningsbekendtgørelsen",
+    "kvalitets-bekendtgørelsen": "kvalitetsbekendtgørelsen",
+    "maturbeskyttelsesloven": "naturbeskyttelsesloven",
+    "miljogodkendelsesvejledningen": "miljøgodkendelsesvejledningen",
+    "miljøbeskyttelsealoven": "miljøbeskyttelsesloven",
+    "miljøbeskytttelsesloven": "miljøbeskyttelsesloven",
+    "miljøbskyttelsesloven": "miljøbeskyttelsesloven",
+    "miløbeskyttelsesloven": "miljøbeskyttelsesloven",
+    "jøbeskyttelsesloven": "miljøbeskyttelsesloven",
+    "miljøvurderigsloven": "miljøvurderingsloven",
+    "milljøvurderingsloven": "miljøvurderingsloven",
+    "riskobekendtgørelsen": "risikobekendtgørelsen",
+    "spildvandsbekendtgørelsen": "spildevandsbekendtgørelsen",
+    "supplementvejledningen": "supplementsvejledningen",
+    "vandkvalitesbekendtgørelsen": "vandkvalitetsbekendtgørelsen",
+    "vinmøllebekendtgørelsen": "vindmøllebekendtgørelsen",
 }
 
 #: direktiv-/forordningsnummer (som "92/43", suffix fjernet) -> key
@@ -342,6 +389,8 @@ def eu_key(nummer: str, typ: str = "direktiv") -> str:
     """'92/43' (suffix valgfrit) -> 'habitatdirektivet'; ukendt -> 'direktiv-2012/99'."""
     n = re.match(r"\s*(\d{2,4}/\d{1,4})", nummer)
     base = n.group(1) if n else nummer.strip()
+    if base.startswith("99/"):  # fra 1999 har EU-retsakter firecifret årstal
+        base = "19" + base
     if base in EU_NUMRE and typ == "direktiv":
         return EU_NUMRE[base]
     return f"{typ}-{base}"
