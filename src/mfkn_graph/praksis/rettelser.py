@@ -7,7 +7,9 @@ kvalitetskontrollen ligger derfor i en separat fil og lægges oven på ved hver 
                     "kilde": "praksislinjer_v3_claude_qa.json", "begrundelse": "…",
                     "felter": {"styrke": "begyndende", "gaeldende_praksis": "… [uuid#rs1] …"}}]}
 
-`felter` kan være tom (linjen er kontrolleret og fundet korrekt). En rettelse afvises (med en advarsel), hvis den
+`felter` kan være tom (linjen er kontrolleret og fundet korrekt). `input_hash` er gruppens fingeraftryk, da linjen blev
+kontrolleret: er gruppen syntetiseret igen (nyt input), kan linjerne være omnummereret, så rettelsen springes over
+og linjen skal kontrolleres igen (tælles som "foraeldet"). En rettelse afvises (med en advarsel), hvis den
 bruger ukendte felter/værdier eller henviser til retsspørgsmål, der ikke er blandt linjens egne kilder.
 """
 from __future__ import annotations
@@ -62,7 +64,7 @@ def anvend(grupper: list[dict[str, Any]], rettelser: list[dict[str, Any]] | None
     """Læg rettelserne oven på praksislinjerne (in place). Hver kontrolleret linje får `qa` med vurdering mm."""
     rettelser = laes() if rettelser is None else rettelser
     pr_id = {r["id"]: r for r in rettelser if r.get("id")}
-    stats = {"kontrolleret": 0, "rettet": 0, "afvist": 0, "ukendt_linje": 0}
+    stats = {"kontrolleret": 0, "rettet": 0, "afvist": 0, "ukendt_linje": 0, "foraeldet": 0}
     set_ = set()
     for g in grupper:
         for l in g.get("linjer", []):
@@ -70,6 +72,10 @@ def anvend(grupper: list[dict[str, Any]], rettelser: list[dict[str, Any]] | None
             if not r:
                 continue
             set_.add(l["id"])
+            if r.get("input_hash") and g.get("input_hash") and r["input_hash"] != g["input_hash"]:
+                stats["foraeldet"] += 1
+                log.warning("rettelse til %s springes over: gruppen er syntetiseret igen siden kontrollen", l["id"])
+                continue
             fejl = fejl_i(r, l)
             if fejl:
                 stats["afvist"] += 1

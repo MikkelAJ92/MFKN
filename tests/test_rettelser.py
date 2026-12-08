@@ -23,7 +23,7 @@ def test_anvend_retter_og_markerer():
     assert l1["styrke"] == "enkeltstaaende" and l1["gaeldende_praksis"].startswith("Ny regel")
     assert l1["qa"]["rettet"] == ["gaeldende_praksis", "styrke"]
     assert l2["qa"]["vurdering"] == "korrekt" and l2["qa"]["rettet"] == []
-    assert st == {"kontrolleret": 2, "rettet": 1, "afvist": 0, "ukendt_linje": 1}
+    assert st == {"kontrolleret": 2, "rettet": 1, "afvist": 0, "ukendt_linje": 1, "foraeldet": 0}
 
 
 def test_anvend_afviser_fremmede_henvisninger_og_ugyldige_vaerdier():
@@ -34,3 +34,10 @@ def test_anvend_afviser_fremmede_henvisninger_og_ugyldige_vaerdier():
     ])
     assert st["afvist"] == 2
     assert g[0]["linjer"][0]["gaeldende_praksis"] == f"Regel [{A}]" and "qa" not in g[0]["linjer"][0]
+
+
+def test_anvend_springer_over_naar_gruppen_er_lavet_om():
+    g = _grupper()
+    g[0]["input_hash"] = "ny"
+    st = R.anvend(g, [{"id": "pl-x-1", "vurdering": "delvist", "input_hash": "gammel", "felter": {"styrke": "begyndende"}}])
+    assert st["foraeldet"] == 1 and g[0]["linjer"][0]["styrke"] == "fast_praksis"
