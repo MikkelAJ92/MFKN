@@ -6,6 +6,7 @@ end `Retsspoergsmaal`/`Praksislinje` (og SÆTTER analyse_*-properties på eksist
 """
 from __future__ import annotations
 
+import json
 import logging
 import time
 from typing import Any, Callable
@@ -85,6 +86,7 @@ SET p.titel = row.titel, p.gaeldende_praksis = row.gaeldende_praksis, p.udviklin
     p.senest_bekraeftet = CASE WHEN row.senest_bekraeftet IS NULL THEN null ELSE date(row.senest_bekraeftet) END,
     p.aktualitet = row.aktualitet, p.aktualitet_begrundelse = row.aktualitet_begrundelse,
     p.lovskift_efter = row.lovskift_efter, p.lovfamilie = row.lovfamilie,
+    p.qa = row.qa,
     p.model = row.model, p.prompt_version = row.version, p.gruppe_id = row.gruppe_id, p.gruppe_navn = row.gruppe_navn,
     p.opdateret = datetime()
 WITH p, row
@@ -131,6 +133,9 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
     analyser = run.laes_analyser() if analyser is None else analyser
     alle_linjer = linjer is None  # fra data/llm: grafens praksislinjer fra grupper uden fil er forældede
     linjer = run.laes_praksislinjer() if linjer is None else linjer
+    if alle_linjer:  # manuelle rettelser fra kvalitetskontrollen (data/llm/qa/rettelser.json)
+        from . import rettelser
+        log.info("rettelser: %s", rettelser.anvend(linjer))
     if embed_fn is None:
         from ..search.embed import embed_passages as embed_fn
 
@@ -160,6 +165,7 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
                 "til": l.get("periode_til") or (datoer[-1] if datoer else None),
                 "senest_bekraeftet": l.get("senest_bekraeftet"), "aktualitet": l.get("aktualitet"),
                 "aktualitet_begrundelse": l.get("aktualitet_begrundelse"), "lovskift_efter": l.get("lovskift_efter") or [],
+                "qa": json.dumps(l["qa"], ensure_ascii=False) if l.get("qa") else None,
                 "lovfamilie": g["gruppe"]["key"] if g["gruppe"]["type"] == "familie" else None, "model": g["model"],
                 "version": g["prompt_version"], "gruppe_id": g["id"], "gruppe_navn": g["gruppe"]["navn"],
                 "gruppe": g["gruppe"], "roller": [(i, rolle) for rolle in ("ledende", "stoettende", "afvigende")

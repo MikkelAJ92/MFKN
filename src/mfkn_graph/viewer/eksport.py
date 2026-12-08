@@ -105,7 +105,7 @@ MATCH (p:Praksislinje)
 RETURN p.id AS id, p.titel AS titel, p.styrke AS styrke, p.periode_fra AS fra, p.periode_til AS til,
        p.senest_bekraeftet AS senest, p.aktualitet AS akt, p.aktualitet_begrundelse AS akt_begr,
        p.aktualitet_advarsler AS advarsler, p.lovskift_efter AS lovskift_efter, p.antal_afgoerelser AS antal,
-       p.gaeldende_praksis AS gp, p.udvikling AS udv, p.dublet_af AS dublet_af, p.gruppe_navn AS gruppe,
+       p.gaeldende_praksis AS gp, p.udvikling AS udv, p.dublet_af AS dublet_af, p.gruppe_navn AS gruppe, p.qa AS qa,
        [(p)-[:VEDROERER]->(x) | coalesce(x.key, 'emne:' + x.navn)] AS vedr,
        [(p)-[b:BASERET_PAA]->(r:Retsspoergsmaal)-[:I_AFGOERELSE]->(a:Afgoerelse) | [a.id, b.rolle, r.id]] AS udsagn,
        [(p)-[o:OVERLAPPER_MED]-(q:Praksislinje) | [q.id, o.score, o.dublet]] AS ov
@@ -275,7 +275,9 @@ def byg(rader: dict[str, list[dict[str, Any]]], eksporteret: str | None = None) 
                "emner": sorted({k[5:] for k in p["vedr"] or [] if k.startswith("emne:")}),
                "udsagn": udsagn,
                "ov": sorted([[pi[q], round(s or 0, 3), bool(d)] for q, s, d in p["ov"] if q in pi],
-                            key=lambda x: -x[1])}
+                            key=lambda x: -x[1]),
+               # manuel kvalitetskontrol: {vurdering, dato, begrundelse, rettet: [felter]}
+               "qa": json.loads(p["qa"]) if p.get("qa") else None}
         p_sp[spand(p["id"], SPANDE["p"])][j] = {k: v for k, v in det.items() if v not in (None, [], "")}
         fuld_p.append(_RS_REF.sub("", " ".join(filter(None, [p["gp"], p["udv"], " ".join(det["emner"])]))))
 

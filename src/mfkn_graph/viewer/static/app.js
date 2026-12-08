@@ -516,6 +516,8 @@ function medHenvisninger(tekst) {
   return ud;
 }
 
+const QA_FELT = { titel: "titel", gaeldende_praksis: "gældende praksis", udvikling: "udvikling", styrke: "styrke", aktualitet: "aktualitet", aktualitet_begrundelse: "aktualitetsbegrundelse" };
+const qaTekst = q => q.rettet && q.rettet.length ? "Kontrolleret og rettet" : q.vurdering === "korrekt" ? "Kontrolleret" : "Kontrolleret: fejl fundet";
 async function plSide(id) {
   const i = plIdx.get(id);
   if (i == null) return side("Ukendt", el("h1", {}, "Praksislinjen findes ikke i eksporten"));
@@ -543,7 +545,12 @@ async function plSide(id) {
     el("h1", {}, p.titel),
     el("div", { class: "chips" }, el("span", { class: "chip" }, STYRKE[p.styrke] || "–"), el("span", { class: "chip tal" }, `${p.antal} afgørelser`),
       el("span", { class: "chip tal" }, `${fmtDato(p.fra)} – ${fmtDato(p.til)}`), aktChip(p.akt),
-      d.senest ? el("span", { class: "chip tal" }, `Senest bekræftet ${fmtDato(d.senest)}`) : null),
+      d.senest ? el("span", { class: "chip tal" }, `Senest bekræftet ${fmtDato(d.senest)}`) : null,
+      d.qa ? el("span", { class: "chip", title: d.qa.begrundelse || "" }, qaTekst(d.qa)) : null),
+    d.qa && d.qa.vurdering !== "korrekt" ? el(d.qa.rettet && d.qa.rettet.length ? "p" : "div", { class: d.qa.rettet && d.qa.rettet.length ? "meta" : "advarsler" },
+      d.qa.rettet && d.qa.rettet.length
+        ? `Linjen er kontrolleret mod afgørelserne${d.qa.dato ? " " + fmtDato(d.qa.dato) : ""} og rettet (${d.qa.rettet.map(f => QA_FELT[f] || f).join(", ")}). `
+        : el("strong", {}, "Kontrollen fandt fejl, som endnu ikke er rettet: "), d.qa.begrundelse || "") : null,
     p.dublet >= 0 ? el("p", { class: "advarsler" }, "Næsten samme regel som ", plLink(p.dublet), ", som har den stærkeste dokumentation.") : null,
     el("div", { class: "gitter" },
       el("div", {},
