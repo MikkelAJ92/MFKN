@@ -31,7 +31,7 @@ def main() -> int:
                             check=True).stdout.strip()
     with tempfile.TemporaryDirectory() as tmp:
         d = Path(tmp) / "d"
-        print(f"Henter {a.branch} (ca. 1,1 GB) ...")
+        print(f"Henter {a.branch} (ca. 1,2 GB) ...")
         r = subprocess.run(["git", "clone", "-q", "--depth", "1", "--single-branch", "--branch", a.branch, remote,
                             str(d)])
         if r.returncode:
