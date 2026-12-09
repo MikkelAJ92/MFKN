@@ -197,7 +197,7 @@ def _bygg_bruger_klagertype(t: dict[str, str]) -> str:
         parts.append("<indledning>\n" + inputs._afkort(intro, 1000) + "\n</indledning>")
     if kl:
         parts.append("<klagen>\n" + inputs._afkort(kl, 2000) + "\n</klagen>")
-    elif not intro and t.get("tekst"):
+    elif t.get("tekst"):
         parts.append("<tekst>\n" + inputs._afkort(t["tekst"], 2500) + "\n</tekst>")
     parts.append("Angiv klagertyper for denne afgørelse.")
     return "\n\n".join(parts)

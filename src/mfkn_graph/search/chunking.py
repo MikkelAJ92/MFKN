@@ -218,11 +218,12 @@ def chunk_afgoerelse(afg_id: str, html: str) -> list[Chunk]:
     if not doc.afsnit:
         return []
     secs, headed = _sections(doc)
-    # Ældre struktur: kun en overskrift "AFGØRELSE" som rummer hele begrundelsen → nævnets vurdering
-    if headed and not any(s.type == "naevnets_vurdering" for s in secs):
-        for s in secs:
-            if s.path and s.type == "afgoerelse":
-                s.type = "naevnets_vurdering"
+    # Ældre struktur: kun hvis en afsluttende overskrift "AFGØRELSE" rummer hele begrundelsen → nævnets vurdering.
+    # Efterfølges "Afgørelse" af fx "Klagen" (hvor begrundelsen ligger sidst uden overskrift), må den IKKE forfremmes,
+    # så praksis-analysen falder tilbage til hele teksten frem for at miste nævnets begrundelse.
+    if headed and secs and not any(s.type == "naevnets_vurdering" for s in secs):
+        if secs[-1].path and secs[-1].type == "afgoerelse":
+            secs[-1].type = "naevnets_vurdering"
 
     # rå stykker pr. sektion
     raw: list[tuple[str, str, str]] = []  # (overskrift, type, tekst)
