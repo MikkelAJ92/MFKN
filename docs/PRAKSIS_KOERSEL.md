@@ -107,6 +107,9 @@ ingen API-kald):
 - Praksislinjer om (næsten) samme regel fra forskellige grupper får `OVERLAPPER_MED` (cosinus ≥ 0,93, eller ≥ 0,90 med
   fælles retsspørgsmål/afgørelser). De stærkeste overlap (≥ 0,95, eller ≥ 0,94 med fælles grundlag) samles om den
   stærkeste linje; de øvrige får `dublet_af` og foldes ind under hovedlinjen i `praksislinjer`-søgninger.
+  Siden overlap/v2 er to linjer også dubletter, når de har cosinus ≥ 0,88 og bygger på næsten de samme afgørelser
+  (mindst 2 fælles, og mindst 80 % af den mindste linjes afgørelser), eller når de har samme titel og cosinus ≥ 0,85.
+  Det fanger den samme regel skrevet i flere grupper, fx under vvm-bekendtgørelsens § 3, bilag 2 og bilag 3.
 
 Lovhistorikken (praksis/lovhistorik.py) er kontrolleret mod retsinformation.dk (december 2026; hvert skift har `kilde`).
 `RETSAKT_SKIFT` indgår ikke i trin 2's gruppering eller input. Ændringer i `FAMILIER` ændrer derimod input-hashen for

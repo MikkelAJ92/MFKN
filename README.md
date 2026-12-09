@@ -132,6 +132,9 @@ og lægges oven på ved hver `load-praksis` (`praksis/rettelser.py`):
   `rettelser: {'kontrolleret': 64, 'rettet': 32, 'afvist': 0, 'ukendt_linje': 0, 'foraeldet': 0}`.
 - Resultatet gemmes som `p.qa` på praksislinjen i Neo4j og vises i vieweren som "Kontrolleret",
   "Kontrolleret og rettet" eller "Kontrolleret: fejl fundet", med de rettede felter og kontrollens begrundelse.
+- Er trin 2 kørt igen, findes de nye efterfølgere af de kontrollerede linjer via fælles kilder og titel, og
+  `scripts/qa_pakker.py` bygger kontrolpakker (linjen, den tidligere kontrol og alle kilder);
+  `scripts/qa_fuldtekst.py` søger i afgørelsernes fulde tekst. De gamle rettelser flyttes til `data/llm/qa/arkiv/`.
 - `rettelser.anvend_i_graf()` lægger rettelserne direkte i en eksisterende graf (og embedder rettede linjer igen)
   uden at køre hele `load-praksis`.
 

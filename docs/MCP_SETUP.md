@@ -23,7 +23,7 @@ Claude Desktop ──(MCP)──▶ mfkn-graph-mcp.exe ──(bolt)──▶ Neo
 |---|---|
 | Repoet er klonet til `C:\Users\<dig>\MFKN` | `cd $HOME\MFKN` virker |
 | Python-miljøet `.venv` findes | `.\.venv\Scripts\python --version` viser ≥ 3.11 |
-| Neo4j kører med MFKN-grafen (Neo4j Desktop fra dump, se trin 0b) | <http://localhost:7474> → `MATCH (p:Praksislinje) RETURN count(p)` giver ca. 3.500 (ældre dump: 0) |
+| Neo4j kører med MFKN-grafen (Neo4j Desktop fra dump, se trin 0b) | <http://localhost:7474> → `MATCH (p:Praksislinje) RETURN count(p)` giver ca. 4.300 (ældre dump: 0) |
 | Claude Desktop er installeret og du er logget ind | – |
 
 > Kun **én** Neo4j må køre på port 7687 ad gangen (Docker *eller* Neo4j Desktop).
@@ -46,7 +46,7 @@ afgørelser. Du skal ikke køre `mfkn-graph all`, `embed` eller noget med Claude
 2. I **Neo4j Desktop** (version 5.26 eller nyere): stop den gamle MFKN-database, hvis du har en. Åbn projektet →
    **Add → File** → vælg `dump\neo4j.dump` → klik **…** ud for filen → **Import dump into existing DBMS** (vælg din
    MFKN-DBMS; det overskriver den) eller **Create new DBMS from dump** (giv den password `mfknmfkn`).
-3. Start databasen og tjek i <http://localhost:7474>: `MATCH (p:Praksislinje) RETURN count(p)` giver ca. 3.500.
+3. Start databasen og tjek i <http://localhost:7474>: `MATCH (p:Praksislinje) RETURN count(p)` giver ca. 4.300.
 4. Genstart Claude Desktop (Quit og åbn igen), så værktøjet forbinder på ny.
 
 Kører du Neo4j uden Desktop (Linux/macOS/cloud), gør `bash scripts/hent_data.sh` det hele.
