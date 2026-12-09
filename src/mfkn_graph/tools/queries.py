@@ -1182,10 +1182,17 @@ def _bestemmelse_keys(tekst: str) -> tuple[list[dict[str, Any]], dict[str, Any]]
 
 
 _PRAKSIS_ROWS = {
+    # også afgørelser, hvis retsspørgsmål angår bestemmelsen (fx bilag og kapitler, som afgørelsernes egne
+    # henvisninger ikke peger på)
     False: f"""
-        MATCH (a:Afgoerelse)-[r:HAR_HJEMMEL|HENVISER_TIL]->(b:Bestemmelse)
-        WHERE b.key IN $keys AND {FILTER}
-        WITH a, any(t IN collect(type(r)) WHERE t = 'HAR_HJEMMEL') AS hjemmel
+        CALL () {{
+          MATCH (a:Afgoerelse)-[:HAR_HJEMMEL|HENVISER_TIL]->(b:Bestemmelse) WHERE b.key IN $keys RETURN a
+          UNION
+          MATCH (a:Afgoerelse)<-[:I_AFGOERELSE]-(:Retsspoergsmaal)-[:VEDROERER]->(b:Bestemmelse) WHERE b.key IN $keys
+          RETURN a
+        }}
+        WITH DISTINCT a WHERE {FILTER}
+        WITH a, EXISTS {{ (a)-[:HAR_HJEMMEL]->(x:Bestemmelse) WHERE x.key IN $keys }} AS hjemmel
         RETURN a.id AS id, a.aar AS aar, a.dato AS dato, hjemmel,
                [(a)-[:HAR_UDFALD]->(u:Udfald) | u.navn] AS udfald,
                count{{ (a)<-[:CITERER_AFGOERELSE]-(:Afgoerelse) }} AS citeret""",
@@ -1267,8 +1274,9 @@ def praksis_for_bestemmelse(bestemmelse: str, som_hjemmel: bool = False, fra_dat
         out["filtre"] = beskr
     out["nyeste"] = _kort_by_ids(nyeste_ids)
     out["mest_citerede"] = _kort_by_ids([r["id"] for r in cit], citeret_af=citmap)
-    noter = ["'antal_afgoerelser' omfatter afgørelser der henviser til bestemmelsen i teksten"
-             + ("" if som_hjemmel else " (sæt som_hjemmel=true for kun dem hvor den er afgørelsens hjemmel)") + "."]
+    noter = ["'antal_afgoerelser' omfatter afgørelser, der har bestemmelsen som hjemmel"
+             + ("" if som_hjemmel else ", henviser til den i teksten, eller hvis retsspørgsmål angår den (sæt "
+                "som_hjemmel=true for kun dem, hvor den er afgørelsens hjemmel)") + "."]
     if len(parsed["paragraffer"]) > 1:
         noter.append("Flere paragraffer blev slået sammen.")
     afl = _afloest_note(parsed.get("retsakt_key"))

@@ -577,6 +577,11 @@ class TestBestemmelse:
         c = q.praksis_for_bestemmelse("mbl § 42", fra_dato="2020", emne="støj", limit=3)
         assert min(int(y) for y in c["antal_pr_aar"]) >= 2020
 
+    def test_bilag_taeller_via_retsspoergsmaal(self, graf):
+        # bilag har ingen direkte henvisninger fra afgørelserne, men retsspørgsmål, der angår dem
+        r = q.praksis_for_bestemmelse("miljøvurderingsloven bilag 6", limit=3)
+        assert r["antal_afgoerelser"] > 50 and r["antal_som_hjemmel"] == 0 and r["nyeste"]
+
     def test_ukendt_bestemmelse_foreslaar(self, graf):
         r = q.praksis_for_bestemmelse("mbl § 24 b")
         assert r["resultater"] == [] and "24 a" in r["bemaerkning"]

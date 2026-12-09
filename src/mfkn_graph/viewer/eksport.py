@@ -78,7 +78,8 @@ ORDER BY a.dato, a.id"""
 
 _BEST = """
 MATCH (b:Bestemmelse)
-WITH b, [(b)<-[:HENVISER_TIL]-(a:Afgoerelse) | a.id] AS henv, [(b)<-[:HAR_HJEMMEL]-(a:Afgoerelse) | a.id] AS hj,
+WITH b, [(b)<-[:HENVISER_TIL]-(a:Afgoerelse) | a.id]
+        + [(b)<-[:VEDROERER]-(:Retsspoergsmaal)-[:I_AFGOERELSE]->(a:Afgoerelse) | a.id] AS henv, [(b)<-[:HAR_HJEMMEL]-(a:Afgoerelse) | a.id] AS hj,
      [(b)<-[:VEDROERER]-(p:Praksislinje) | p.id] AS pl
 WHERE size(henv) + size(hj) >= 2 OR size(pl) > 0
 OPTIONAL MATCH (b)-[:DEL_AF]->(r:Retsakt)

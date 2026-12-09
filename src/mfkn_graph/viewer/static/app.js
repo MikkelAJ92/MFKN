@@ -630,7 +630,7 @@ async function bestSide(key) {
     kort(el("h2", {}, "Afgørelser pr. år"), graf),
     el("div", { class: "to-kol" },
       kort(el("h2", {}, `Praksislinjer (${pls.length})`), pls.length ? flere(pls, j => plRaekke(j), 25) : el("p", { class: "meta" }, "Ingen praksislinjer.")),
-      kort(el("h2", {}, `Afgørelser (${afgs.length})`), el("p", { class: "meta" }, "Nyeste først. «Hjemmel» betyder, at bestemmelsen er anvendt som hjemmel for afgørelsen."),
+      kort(el("h2", {}, `Afgørelser (${afgs.length})`), el("p", { class: "meta" }, "Nyeste først. Afgørelser, der henviser til bestemmelsen, har den som hjemmel, eller hvis retsspørgsmål angår den. «Hjemmel» betyder, at bestemmelsen er anvendt som hjemmel for afgørelsen."),
         flere(afgs, ([a, hj]) => afgRaekke(a, hj ? el("div", { class: "meta" }, "Hjemmel") : null), 25))));
   aarsSoejler(graf, afgs.map(([a, hj]) => [afg(a).dato, hj]), d.lovskift || []);
 }
