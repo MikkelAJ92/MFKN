@@ -2019,8 +2019,6 @@ def hent_praksislinje(id: str, max_udsagn: int = 15) -> dict[str, Any]:
     out["periode"] = f"{str(p['periode_fra'] or '')[:10]} – {str(p['periode_til'] or '')[:10]}"
     out["vedroerer"] = p["vedroerer"]
     out["gruppe"] = p["gruppe"]
-    if p.get("lovskift_efter"):
-        out["lovskift_efter"] = p["lovskift_efter"]
     out["gaeldende_praksis"] = p["gaeldende_praksis"]
     if p.get("udvikling"):
         out["udvikling"] = p["udvikling"]

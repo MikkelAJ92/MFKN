@@ -203,11 +203,12 @@ def _match_tekstafsnit(citat: str, chunks: list[tuple[str, str]]) -> list[str]:
 def load_praksis(uri: str | None = None, user: str | None = None, password: str | None = None,
                  database: str | None = None, analyser: dict[str, dict[str, Any]] | None = None,
                  linjer: list[dict[str, Any]] | None = None, embed_fn: Callable[[list[str]], list[list[float]]] | None = None,
-                 batch_size: int = 200, ryd_foraeldede: bool | None = None,
+                 batch_size: int = 200, ryd_foraeldede: bool | str | None = None,
                  rettelser: dict[str, dict[str, Any]] | None = None) -> dict[str, Any]:
     """Indlæs gemte analyser og praksislinjer. -> tællere.
 
-    `ryd_foraeldede`: slet `Praksislinje`-noder hvis `gruppe_id` ikke længere findes i de indlæste grupper
+    `ryd_foraeldede`: slet `Praksislinje`-noder hvis `gruppe_id` ikke længere findes i de indlæste grupper; en streng
+    begrænser oprydningen til grupper, hvis id starter med den (fx 'test-' i tests mod en rigtig graf)
     (default: True ved fuld indlæsning fra disk, False ved eksplicit del-liste).
     `rettelser`: manuelle QA-rettelser (default: læses fra `data/llm/qa/rettelser.json` hvis filen findes)."""
     from collections import Counter
@@ -433,9 +434,10 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
             aktive_gids = [g["id"] for g in linjer]
             ryddet = s.execute_write(
                 lambda t: t.run(
-                    "MATCH (p:Praksislinje) WHERE p.gruppe_id IS NULL OR NOT p.gruppe_id IN $aktive "
+                    "MATCH (p:Praksislinje) WHERE (p.gruppe_id IS NULL OR NOT p.gruppe_id IN $aktive) "
+                    "AND ($prefix IS NULL OR coalesce(p.gruppe_id, p.id) STARTS WITH $prefix) "
                     "WITH collect(p) AS ps FOREACH (x IN ps | DETACH DELETE x) RETURN size(ps) AS n",
-                    aktive=aktive_gids,
+                    aktive=aktive_gids, prefix=ryd_foraeldede if isinstance(ryd_foraeldede, str) else None,
                 ).single()["n"]
             )
             stats["praksislinjer_ryddet"] = ryddet

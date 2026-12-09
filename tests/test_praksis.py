@@ -916,7 +916,7 @@ class TestLoad:
                          "toString(p.periode_fra) AS f, p.input_hash AS h, p.aktualitet AS akt, p.kontrol_status AS ks, "
                          "p.lovskift_efter AS ls").single().data() \
                 == {"t": "Rettet testlinje", "n": 2, "f": "2021-05-05", "h": "h123", "akt": "usikker",
-                    "ks": "rettet", "ls": ["Lov nr. 123 af 2024"]}
+                    "ks": "rettet", "ls": []}  # lovskift_efter genberegnes af efterbehandlingen ud fra lovhistorikken
             idx = {r["name"] for r in s.run("SHOW INDEXES YIELD name")}
             assert {"retsspoergsmaal_embedding", "praksislinje_embedding", "retsspoergsmaal_tekst",
                     "praksislinje_tekst", "praksislinje_akt", "praksislinje_kontrol"} <= idx
@@ -925,10 +925,10 @@ class TestLoad:
         load.load_praksis(analyser={"test-afg-1": a1b}, linjer=[], rettelser={})
         with graf.session() as s:
             assert s.run("MATCH (r:Retsspoergsmaal) WHERE r.id STARTS WITH 'test-afg-1' RETURN count(r) AS n").single()["n"] == 1
-        # ryd_foraeldede=True fjerner gamle Praksislinje-noder som ikke længere findes i de aktive grupper
+        # ryd_foraeldede fjerner gamle Praksislinje-noder som ikke længere findes i de aktive grupper
         with graf.session() as s:
             s.run("MERGE (p:Praksislinje {id: 'test-stale-1'}) SET p.gruppe_id = 'test-stale-grp'").consume()
-        s_ryd = load.load_praksis(analyser={"test-afg-1": a1b}, linjer=[grp], rettelser=rett, ryd_foraeldede=True)
+        s_ryd = load.load_praksis(analyser={"test-afg-1": a1b}, linjer=[grp], rettelser=rett, ryd_foraeldede="test-")
         assert s_ryd["praksislinjer_ryddet"] >= 1
         with graf.session() as s:
             assert s.run("MATCH (p:Praksislinje {id: 'test-stale-1'}) RETURN count(p) AS n").single()["n"] == 0
@@ -955,18 +955,19 @@ class TestLoad:
         assert not any(x["id"] == "test-pl-2-1" for x in r_tom["resultater"])
         h = q.hent_praksislinje("test-pl-2-1")
         assert h["ledende"][0]["afgoerelse"]["id"] == "test-afg-1" and h["ledende"][0]["citat"]
-        assert h["aktualitet"]["aktualitet"] == "usikker" and h["lovskift_efter"] == ["Bek. nr. 500"]
+        # lovskift_efter genberegnes af efterbehandlingen ud fra lovhistorikken (ikke fra modellens/testens værdi)
+        assert h["aktualitet"]["aktualitet"] == "usikker" and "Bek. nr. 500" not in h["aktualitet"].get("lovskift_efter", [])
         assert h["kontrol"]["status"] == "kontrolleret_korrekt"
-        s = q.soeg_retsspoergsmaal(tekst="nabo klageberettiget", kun_verificerede=True, klagertype="nabo")
+        s = q.soeg_retsspoergsmaal(tekst="Spørgsmål test-afg-1", kun_verificerede=True, klagertype="nabo")  # testtekst (virker også i en fuld graf)
         assert any(x["id"] == "test-afg-1#rs1" for x in s["resultater"])
         s_plain = q.soeg_retsspoergsmaal(klagertype="nabo")
-        assert s_plain["antal_i_alt"] >= 1 and any(x["id"] == "test-afg-1#rs1" for x in s_plain["resultater"])
+        assert s_plain["antal_i_alt"] >= 1  # i en fuld graf er der mange naboklager; testudsagnet er fundet ovenfor
         assert q.hent_afgoerelse(id="00000000-0000-0000-0000-000000000000")["resultater"] == []
-        an = q._analyse_for("test-afg-1", slim=False)
+        an = q._analyse_for("test-afg-1", fuld=True)
         assert an["resume"] and an["udfald"] == "Stadfæstelse" and an["retsspoergsmaal"][0]["citat"] and an["retsspoergsmaal"][0]["bestemmelser"]
         assert an["retsspoergsmaal"][0].get("dokumenteret_i") == ["naevnets_vurdering"]
-        assert "citat" not in q._analyse_for("test-afg-1", slim=True)["retsspoergsmaal"][0]
-        assert q._analyse_for("test-afg-2", slim=False) is None
+        assert "citat" not in q._analyse_for("test-afg-1", fuld=False)["retsspoergsmaal"][0]
+        assert q._analyse_for("test-afg-2", fuld=True) is None
 
 
 # ---------------------------------------------------------------------------- tid og lovhistorik
