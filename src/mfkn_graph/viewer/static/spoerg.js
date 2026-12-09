@@ -551,7 +551,8 @@ function kildeliste(tekst, st) {
 }
 
 // ------------------------------------------------------------------ side og tilstand
-const SP = { doc: null, samtale: [], pakke: null, plan: null, set: new Set(), travl: false, ctl: null, grundig: false };
+const SP = { doc: null, samtale: [], pakke: null, plan: null, set: new Set(), travl: false, ctl: null, grundig: false,
+             samtaleId: null, oprettet: null, gemtDok: null };
 const FEJL = {
   not_granted: "Du har ikke givet siden lov til at bruge Claude. Genindlæs siden, hvis du vil prøve igen.",
   sampling_disabled: "Claude er ikke tilgængelig for din konto eller organisation.",
@@ -606,17 +607,24 @@ function spoergUI(sample, limits) {
   const samtale = el("div", { class: "samtale" });
   const fejl = el("div", { role: "alert" });
   const eksport = el("div", { class: "kort eksport skjult" }, Eksport.knapper(SP),
-    el("p", { class: "meta" }, "Siden gemmer ikke samtalen: den forsvinder, når du lukker siden, genindlæser eller trykker \"Ny samtale\". " +
+    el("p", { class: "meta" }, "Eksportér samtalen for at dele den eller gemme den uden for siden. Er historikken slået fra eller utilgængelig, forsvinder samtalen, når du lukker siden. " +
       "Eksporten indeholder spørgsmål, svar, tidspunkter, datagrundlag og kildeliste med links til afgørelserne – ikke selve dokumentet."));
 
   const tegnDok = () => {
     const d = SP.doc;
+    if (!d && SP.gemtDok) {
+      fyld(dokInfo, el("p", { class: "meta" }, `Genåbnet samtale om dokumentet "${SP.gemtDok.navn}". Dokumentet gemmes ikke i historikken, så nye spørgsmål besvares uden det. ` +
+        "Vil du spørge ud fra dokumentet igen, så upload det – det starter en ny samtale."));
+      fyld(forslag);
+      return;
+    }
     fyld(dokInfo, d ? [el("div", {}, el("strong", {}, d.navn), el("span", { class: "meta" }, ` · ${d.type} · ${antalDele(d)} · ${tal(d.tegn)} tegn`),
       el("button", { class: "linkknap", type: "button", style: "margin-left:.6rem", onclick: () => { if (SP.travl) return; SP.doc = null; nulstil(); tegnDok(); } }, "Fjern")),
       d.tegn > HELT_MED ? el("div", { class: "meta" }, "Stort dokument: Claude får en oversigt og vigtige udtog og kan selv læse videre i det.") : null] : null);
     fyld(forslag, (d ? FORSLAG : []).map(([lbl, q]) => el("button", { class: "chip knapchip", type: "button", onclick: () => { spm.value = q; spm.focus(); } }, lbl)));
   };
-  const nulstil = () => { SP.samtale = []; SP.pakke = null; SP.plan = null; SP.set = new Set(); tegnSamtale(); };
+  const nulstil = () => { SP.samtale = []; SP.pakke = null; SP.plan = null; SP.set = new Set();
+    SP.samtaleId = null; SP.oprettet = null; SP.gemtDok = null; tegnSamtale(); tegnHistorik(); };
   const tegnSamtale = () => {
     fyld(samtale, SP.samtale.map((t, n) => t.rolle === "bruger"
       ? el("div", { class: "tur bruger" }, el("div", { class: "meta" }, "Du"), el("p", {}, afkort(t.tekst, 600)))
@@ -736,18 +744,70 @@ function spoergUI(sample, limits) {
       svar.tid = new Date();
       SP.travl = false; SP.ctl = null; SP.ui.travl(false);
       SP.ui.tegnSamtale();
+      if (svar.tekst) Historik.gem(SP).then(() => SP.ui.tegnHistorik());
     }
   });
 
+  // ---------------------------------------------------------------- historik
+  const histBoks = el("details", { class: "kort historik skjult" });
+  let sletKlar = null;
+  const aabn = async id => {
+    if (SP.travl) return;
+    const r = await Historik.hent(id).catch(() => null);
+    if (!r) { SP.ui.fejl("Samtalen kunne ikke hentes."); return; }
+    fejl.replaceChildren();
+    Object.assign(SP, { samtale: r.samtale, set: r.set, pakke: null, plan: null, doc: null, samtaleId: id, oprettet: r.oprettet, gemtDok: r.dokument });
+    tegnDok(); tegnSamtale(); tegnHistorik();
+    samtale.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+  function tegnHistorik() {
+    const H = Historik.H;
+    if (H.status === "fra" || H.status === "starter") { histBoks.classList.add("skjult"); return; }
+    histBoks.classList.remove("skjult");
+    const aaben = histBoks.open;
+    const raekker = H.liste.map(x => {
+      const sletter = sletKlar === x.id;
+      const antal = (x.ture || []).filter(t => t.rolle === "bruger").length;
+      return el("li", { class: "histraekke" + (x.id === SP.samtaleId ? " aktiv" : "") },
+        el("button", { class: "linkknap histtitel", type: "button", onclick: () => aabn(x.id) }, afkort(x.titel || "Samtale", 140)),
+        el("span", { class: "meta" }, [x.opdateret ? tidDK(new Date(x.opdateret)) : "", flertal(antal, "spørgsmål", "spørgsmål"),
+          x.dokument && x.dokument.navn ? `dokument: ${afkort(x.dokument.navn, 50)}` : "uden dokument"].filter(Boolean).join(" · ")),
+        el("button", { class: "linkknap slet" + (sletter ? " bekraeft" : ""), type: "button", onclick: async () => {
+          if (!sletter) { sletKlar = x.id; tegnHistorik(); return; }
+          sletKlar = null;
+          if (x.id === SP.samtaleId) SP.samtaleId = null;
+          await Historik.slet(x.id);
+          tegnHistorik();
+        } }, sletter ? "Bekræft sletning" : "Slet"));
+    });
+    const valg = el("input", { type: "checkbox", checked: Historik.slaaetTil || null, onchange: e => Historik.saetTil(e.target.checked) });
+    fyld(histBoks,
+      el("summary", {}, el("strong", {}, "Dine tidligere samtaler"), el("span", { class: "meta" }, ` (${H.status === "henter" && !H.liste.length ? "henter …" : H.liste.length})`)),
+      H.liste.length ? el("ul", { class: "histliste" }, raekker) : el("p", { class: "meta" }, H.status === "henter" ? "Henter historik …" : "Ingen gemte samtaler endnu."),
+      H.fejl ? el("p", { class: "advarsler" }, H.fejl) : null,
+      H.status === "laes" ? el("p", { class: "meta" }, "Din adgang til siden tillader ikke at gemme nye samtaler. Bed ejeren om at give dig adgang som bidragyder.")
+        : el("label", { class: "meta histvalg" }, valg, " Gem mine samtaler automatisk efter hvert svar"),
+      el("p", { class: "meta" }, "Historikken gemmes privat på din Claude-konto i denne sides database: kun du kan se den, også sidens ejer kan ikke. " +
+        "Det uploadede dokument gemmes ikke, kun dets navn. Samtaler, du sletter, er væk for altid. De nyeste 100 samtaler vises."));
+    if (H.liste.length && !histBoks.dataset.aabnet) { histBoks.dataset.aabnet = "1"; histBoks.open = aaben || !SP.samtale.length; }
+    else histBoks.open = aaben;
+  }
+  const afmeld = Historik.lyt(() => {
+    if (!histBoks.isConnected) { if (histBoks.dataset.vist) afmeld(); return; }
+    histBoks.dataset.vist = "1"; tegnHistorik();
+  });
+  Historik.klar.then(() => tegnHistorik());
+
   SP.ui = {
-    tegnSamtale,
+    tegnSamtale, tegnHistorik,
     travl: b => { send.disabled = b; stop.classList.toggle("skjult", !b); if (SP.lukket) form.remove(); },
     fejl: t => fejl.replaceChildren(el("p", { class: "advarsler" }, t)),
   };
   SP.ui.travl(SP.travl);
   tegnDok();
   tegnSamtale();
-  return el("div", {}, kort(el("h2", {}, "Dokument (valgfrit)"), drop, dokInfo, indsaet),
+  tegnHistorik();
+  return el("div", {}, histBoks, kort(el("h2", {}, "Dokument (valgfrit)"), drop, dokInfo, indsaet),
     kort(el("h2", {}, "Spørgsmål"), forslag, form, fejl, kanTools ? null : el("p", { class: "meta" }, "Denne visning kan ikke køre opslagsværktøjerne, så Claude svarer kun ud fra det materiale, siden finder på forhånd.")),
     samtale, eksport);
 }

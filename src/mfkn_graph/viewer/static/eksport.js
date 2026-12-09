@@ -75,7 +75,8 @@ const Eksport = (() => {
     return {
       titel: "MFKN-praksis – Spørg med dokument",
       eksporteret: new Date(),
-      dokument: sp.doc ? `${sp.doc.navn} (${sp.doc.type}, ${antalDele(sp.doc)})` : "Intet dokument – kun spørgsmål",
+      dokument: sp.doc ? `${sp.doc.navn} (${sp.doc.type}, ${antalDele(sp.doc)})`
+        : sp.gemtDok ? `${sp.gemtDok.navn} (${[sp.gemtDok.type, sp.gemtDok.dele].filter(Boolean).join(", ")}; genåbnet fra historikken)` : "Intet dokument – kun spørgsmål",
       grundlag: grundlagTekst(),
       ture: ture.map(t => ({ spm: t.spm, tid: t.tid, note: t.svar.note || "", blokke: blokke(t.svar.tekst, sp) })),
       kilder: kilder(ture.map(t => t.svar)),

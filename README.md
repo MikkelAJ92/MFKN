@@ -154,8 +154,13 @@ dobbeltklikke på `index.html`, så kolleger kan få en zip (`mfkn-graph viewer 
   citere ordret). Henvisninger vises som links og kontrolleres mod datasættet. Hvert svar dateres ("Besvaret …") med
   datagrundlagets dato, og Claude får besked om, at nyere afgørelser ikke indgår. Dokumentet læses i browseren
   (`dokumentlaeser.js`, ingen eksterne biblioteker) og sendes kun til Claude på brugerens egen konto.
-- **Eksport af samtalen:** siden gemmer ikke samtaler, så de forsvinder, når siden lukkes. Knapperne "Word",
-  "Markdown" og "Kopiér" gemmer hele samtalen (spørgsmål, svar, tidspunkter, datagrundlag og kildeliste med
+- **Historik pr. bruger** (`historik.js`, capabilities `db` + `user`): hver samtale gemmes automatisk efter hvert svar
+  som ét dokument i brugerens private område i artifactets database (`data/users/<id>/<samtale-id>`). Kun brugeren
+  selv kan læse det, heller ikke sidens ejer. Det uploadede dokument gemmes aldrig, kun dets navn. "Dine tidligere
+  samtaler" viser de nyeste 100; en samtale kan genåbnes og fortsættes (uden dokumentet) eller slettes, og brugeren kan
+  slå automatisk gemning fra. Det kræver adgang som bidragyder eller højere; med læseadgang vises historikken ikke som
+  gemmende. Lokalt (zip/server) er historikken slået fra.
+- **Eksport af samtalen:** knapperne "Word", "Markdown" og "Kopiér" gemmer hele samtalen (spørgsmål, svar, tidspunkter, datagrundlag og kildeliste med
   journalnumre, datoer og links til mfkn.naevneneshus.dk). Selve dokumentet kommer ikke med, kun dets navn. Word-filen
   bygges i browseren uden eksterne biblioteker (`eksport.js`). Som artifact kræver filgemning `downloads`-kapabiliteten.
 

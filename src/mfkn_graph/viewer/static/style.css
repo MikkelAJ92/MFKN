@@ -201,3 +201,12 @@ details.begr > summary h2 { margin: 0; }
 .eksport .eksportbar { display: flex; gap: .6rem; align-items: center; flex-wrap: wrap; }
 .eksport .eksportbar .knap { min-height: 2.25rem; }
 .eksport p.meta { margin: .5rem 0 0; }
+.historik > summary { cursor: pointer; }
+.histliste { list-style: none; margin: .6rem 0 0; padding: 0; }
+.histraekke { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .1rem .8rem; padding: .5rem 0; border-top: 1px solid var(--axis); }
+.histraekke .histtitel { text-align: left; font-weight: 600; font-size: .95rem; }
+.histraekke .meta { grid-column: 1; }
+.histraekke .slet { grid-column: 2; grid-row: 1 / span 2; align-self: center; white-space: nowrap; }
+.histraekke .slet.bekraeft { color: #b3261e; font-weight: 600; }
+.histraekke.aktiv .histtitel::after { content: " · åben"; font-weight: 400; color: var(--ink-2); }
+.histvalg { display: block; margin-top: .6rem; }
