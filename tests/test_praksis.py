@@ -623,6 +623,13 @@ class TestTrin2:
         r = run.praksislinjer(client=FakeClient(blandet), analyser=an, out=out.append)
         assert r["afventer_bekraeftelse"] and any("Estimat" in x for x in out)
 
+    def test_reparer_tekst_refs(self):
+        rigtig = "7eb61587-d273-458c-b321-2df63722a63e#rs3"
+        slafejl = "7eb61587-d433-4f42-9616-51b26327909e#rs3"
+        assert run._reparer_tekst_refs(f"Se [{slafejl}].", {rigtig}) == f"Se [{rigtig}]."
+        # Uden entydig match røres teksten ikke
+        assert run._reparer_tekst_refs(f"Se [{slafejl}].", {"aaaaaaaa-0000-0000-0000-000000000000#rs3"}) == f"Se [{slafejl}]."
+
 
 # --------------------------------------------------------------------------- review (HTML)
 

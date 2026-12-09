@@ -422,6 +422,27 @@ def laes_praksislinjer(kun_ok: bool = True) -> list[dict[str, Any]]:
     return out
 
 
+_INLINE_RS_REF = re.compile(r"\[([0-9a-f]{8}-[0-9a-f-]{27}#rs\d+)\]", re.I)
+
+
+def _reparer_tekst_refs(tekst: str | None, tilladte: set[str]) -> str | None:
+    """Ret entydige UUID-slåfejl i inline `[uuid#rsN]`-referencer (samme 8-tegn præfiks + `#rsN` i input_ids)."""
+    if not tekst:
+        return tekst
+
+    def erstat(m: re.Match[str]) -> str:
+        ref = m.group(1)
+        if ref in tilladte:
+            return m.group(0)
+        pre, rs = ref[:8].lower(), ref.split("#", 1)[1]
+        kand = [t for t in tilladte if t[:8].lower() == pre and t.endswith("#" + rs)]
+        if len(kand) == 1:
+            return f"[{kand[0]}]"
+        return m.group(0)
+
+    return _INLINE_RS_REF.sub(erstat, tekst)
+
+
 def valider_id(linjer: Praksislinjer, tilladte: set[str]) -> list[str]:
     """Id'er i output der ikke findes i input (tom liste = OK)."""
     ukendte = []
@@ -448,13 +469,16 @@ def behandl_svar_trin2(g: dict[str, Any], svar: llm.Svar, *, model: str, prompt_
     except ValidationError as e:
         rec.update(status="fejl", fejltype="skema", fejl=str(e)[:1500])
         return rec
-    ukendte = valider_id(pl, set(rec["input_ids"]))
+    tilladte = set(rec["input_ids"])
+    ukendte = valider_id(pl, tilladte)
     if ukendte:
         rec.update(status="fejl", fejltype="ugyldige_id", fejl="id'er der ikke findes i input: " + ", ".join(ukendte[:20]))
         return rec
     linjer = []
     for n, l in enumerate(pl.linjer, 1):
         d = l.model_dump()
+        d["gaeldende_praksis"] = _reparer_tekst_refs(d["gaeldende_praksis"], tilladte)
+        d["udvikling"] = _reparer_tekst_refs(d.get("udvikling"), tilladte)
         brugt: set[str] = set()
         for k in ("ledende", "stoettende", "afvigende"):  # et id kun på én liste (første vinder)
             d[k] = [i for i in dict.fromkeys(d[k]) if i not in brugt]
