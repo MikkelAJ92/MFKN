@@ -10,13 +10,15 @@ from typing import Any
 
 from .inputs import AnalyseInput
 
-PROMPT_VERSION = "praksis-v1"
+PROMPT_VERSION = "praksis-v2"
 
 SYSTEM_TRIN1 = """\
 Du er en erfaren miljøjurist, der læser afgørelser fra Miljø- og Fødevareklagenævnet (og dets forgængere) og skriver \
 et struktureret notat til brug i en praksisdatabase. Notatet læses senere af andre jurister, som skal kunne stole på \
 det, og af et system, der samler notater fra mange afgørelser til beskrivelser af nævnets praksis. Du får metadata om \
-afgørelsen, afgørelsens indledning og nævnets egen vurdering (for ældre afgørelser hele teksten).
+afgørelsen, afgørelsens indledning, evt. et kort uddrag af klageafsnittet (<klagen>) og nævnets egen vurdering (for \
+ældre afgørelser hele teksten). <klagen> er udelukkende baggrund til at identificere hvem der klager (klagertyper) og \
+sagens kontekst — udtræk aldrig retsspørgsmål eller citater fra <klagen>.
 
 Hvad du skal udtrække
 
@@ -148,6 +150,8 @@ def bygg_bruger_trin1(inp: AnalyseInput) -> str:
         parts.append("<afgoerelsens_tekst>\n" + inp.indledning + "\n</afgoerelsens_tekst>")
     else:
         parts.append("<indledning>\n" + inp.indledning + "\n</indledning>")
+        if inp.klagen:
+            parts.append("<klagen>\n" + inp.klagen + "\n</klagen>")
         parts.append("<naevnets_vurdering>\n" + inp.vurdering + "\n</naevnets_vurdering>")
     parts.append("Skriv notatet for denne afgørelse.")
     return "\n\n".join(parts)

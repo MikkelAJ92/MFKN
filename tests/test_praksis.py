@@ -59,7 +59,7 @@ class TestSkema:
             schema.Afgoerelsesanalyse.model_validate(analyse_dict(ekstra=1))
 
     def test_json_schema_kompatibelt_med_structured_outputs(self):
-        for m in (schema.Afgoerelsesanalyse, schema.Praksislinjer):
+        for m in (schema.Afgoerelsesanalyse, schema.Praksislinjer, schema.KlagertypeSvar):
             s = json.dumps(schema.json_schema(m))
             for forbudt in ("minLength", "maxLength", "minimum", "maximum", "minItems", "maxItems", "default"):
                 assert forbudt not in s
@@ -97,7 +97,7 @@ class TestPromptsOgInput:
         for s in (prompts.SYSTEM_TRIN1, prompts.SYSTEM_TRIN2):
             assert "2026" not in s and len(s) > 1500
         assert prompts.PROMPT_VERSION
-        for ord_ in ("ordret", "retsspørgsmål", "central", "formalitet", "citat"):
+        for ord_ in ("ordret", "retsspørgsmål", "central", "formalitet", "citat", "<klagen>"):
             assert ord_ in prompts.SYSTEM_TRIN1
         blokke = prompts.system_blokke(prompts.SYSTEM_TRIN1)
         assert blokke[0]["cache_control"] == {"type": "ephemeral"}
@@ -118,6 +118,23 @@ class TestPromptsOgInput:
             assert tag in m
         assert "havmiljøloven § 26, stk. 1" in m and "Søfartsstyrelsen" in m
         assert inp.vurdering in m  # ingen afkortning
+
+    def test_klagen_afkortes_og_udelades_fra_kilde_tekst(self):
+        lang_klage = "Afgørelsen er påklaget af en omboende.\n\n" + ("Klager anfører særlig påstand. " * 200)
+        chunks = [
+            {"nr": 0, "overskrift": "", "sektionstype": "afgoerelse", "tekst": "Nævnet stadfæster afgørelsen."},
+            {"nr": 1, "overskrift": "1. Klagen", "sektionstype": "klagen", "tekst": lang_klage},
+            {"nr": 2, "overskrift": "3. Nævnets bemærkninger", "sektionstype": "naevnets_vurdering",
+             "tekst": "Nævnet vurderer, at tilladelsen er lovlig."},
+        ]
+        meta = {"id": "k1", "titel": "T", "dato": "2024-01-01", "jnr": ["24/00001"], "tekst": "alt",
+                "lovomraader": [], "udfald": [], "hjemmel": [], "paaklagede": [], "emner": []}
+        inp = inputs.byg_input(meta, chunks)
+        assert inp.klagen and len(inp.klagen) <= inputs.KLAGEN_MAX_TEGN + 10 and inp.klagen.endswith("[…]")
+        assert "Klager anfører særlig påstand" not in inp.kilde_tekst
+        assert not verify.verificer_citat("Klager anfører særlig påstand.", inp.kilde_tekst).verificeret
+        m = prompts.bygg_bruger_trin1(inp)
+        assert "<klagen>" in m and "påklaget af en omboende" in m
 
     def test_fallback_hele_teksten(self):
         meta = {"id": "x", "titel": "T", "dato": None, "jnr": ["1/2"], "tekst": "Hele afgørelsen her.", "lovomraader": [],
@@ -651,6 +668,111 @@ class TestVaerktoejer:
         assert "analyse" not in r  # ingen analyse indlæst -> ingen nøgle, ingen fejl
 
 
+# --------------------------------------------------------------------------- QA-rettelser
+
+class TestRettelser:
+    def test_laes_og_anvend_rettelser(self, tmp_path):
+        from mfkn_graph.praksis import rettelser as rt
+        p = tmp_path / "rettelser.json"
+        p.write_text(json.dumps({
+            "beskrivelse": "test",
+            "rettelser": [
+                {"id": "pl-1", "vurdering": "delvis_korrekt", "dato": "2026-04-01", "kilde": "review",
+                 "begrundelse": "præciseret", "input_hash": "h1",
+                 "felter": {"titel": "Rettet titel", "aktualitet": "foraeldet", "ledende": ["ignoreres"]}},
+                {"id": "pl-2", "vurdering": "korrekt", "dato": "2026-04-02", "kilde": "review",
+                 "begrundelse": "ok", "input_hash": "h2", "felter": {}},
+            ]
+        }), encoding="utf-8")
+        m = rt.laes_rettelser(p)
+        assert set(m) == {"pl-1", "pl-2"}
+
+        base = {"id": "pl-1", "titel": "Gammel", "gaeldende_praksis": "Tekst", "aktualitet": "gaeldende", "ledende": ["a#rs1"]}
+        # Match på input_hash -> rettelse anvendes, men ikke-tilladt felt ("ledende") ignoreres
+        r1, anv1 = rt.anvend_rettelse(base, m["pl-1"], "h1")
+        assert anv1 is True and r1["titel"] == "Rettet titel" and r1["aktualitet"] == "foraeldet"
+        assert r1["ledende"] == ["a#rs1"] and r1["kontrol_status"] == "rettet" and r1["kontrol_dato"] == "2026-04-01"
+
+        # Ændret input_hash -> foraeldet_kontrol, original tekst bevares
+        r_stale, anv_stale = rt.anvend_rettelse(base, m["pl-1"], "h_ny")
+        assert anv_stale is False and r_stale["titel"] == "Gammel" and r_stale["kontrol_status"] == "foraeldet_kontrol"
+
+        # Bekræftet uden feltrettelser
+        r2, anv2 = rt.anvend_rettelse({"id": "pl-2", "titel": "T2"}, m["pl-2"], "h2")
+        assert anv2 is False and r2["kontrol_status"] == "bekraeftet"
+
+        # Ukontrolleret
+        r3, anv3 = rt.anvend_rettelse({"id": "pl-3", "titel": "T3"}, None, "h3")
+        assert anv3 is False and r3["kontrol_status"] == "ukontrolleret"
+
+
+# --------------------------------------------------------------------------- klagertype backfill
+
+class TestKlagertype:
+    @pytest.mark.parametrize("klagen,forv", [
+        ("Afgørelsen er den 15. december 2020 påklaget til Miljø- og Fødevareklagenævnet af Danmarks Naturfredningsforening.", ["forening"]),
+        ("Afgørelsen er den 13. april 2025 påklaget til Miljø- og Fødevareklagenævnet af en grundejerforening.", ["forening"]),
+        ("Afgørelsen er den 1. maj 2024 påklaget af [Forening1], der er repræsenteret ved advokat.", ["forening"]),
+        ("Afgørelsen er den 31. oktober 2025 påklaget til Miljø- og Fødevareklagenævnet af en omboende.", ["nabo"]),
+        ("Klagen er den 23. juni 2026 indgivet til Miljø- og Fødevareklagenævnet af to naboer til virksomheden (én samlet klage).", ["nabo"]),
+        ("Miljøstyrelsens afgørelse er påklaget af Fredericia Kommune (klager 1) og Danmarks Naturfredningsforening (klager 2).", ["forening", "myndighed"]),
+        ("Aarhus Kommunes afgørelse er den 5. maj 2025 påklaget til nævnet af en borger i Kolding Kommune.", ["borger"]),
+        ("Afgørelsen er påklaget af ansøger, der er repræsenteret ved advokat.", ["ansoeger"]),
+        ("Afgørelsen er påklaget af en omkringliggende virksomhed.", ["virksomhed"]),
+        # Tvetydige klagere overlades bevidst til pas B (returnerer [])
+        ("Afgørelsen er den 5. august 2025 påklaget til Miljø- og Fødevareklagenævnet af ejendommens ejer, der er repræsenteret ved advokat.", []),
+        ("Afgørelsen er den 1. juni 2024 påklaget af vandværket, der er repræsenteret ved advokat.", []),
+        ("Afgørelsen er påklaget af [V2], som er repræsenteret ved advokat.", []),
+        ("Afgørelsen er påklaget af en lodsejer og en lokal forening.", []),
+    ])
+    def test_regex_klagertyper(self, klagen, forv):
+        from mfkn_graph.praksis import klagertype as kt
+        assert kt.gaet_klagertyper_regex(klagen) == forv
+
+    def test_udfyld_pas_a_og_pas_b(self, miljoe):
+        from mfkn_graph.praksis import klagertype as kt
+
+        for aid in ("afg-1", "afg-2", "afg-3"):
+            rec = _an_rec(aid)
+            rec["analyse"]["klagertyper"] = ["ukendt"]
+            llm.skriv_json(run.analyse_fil(aid), rec)
+        # afg-4 er allerede kendt -> må ikke berøres
+        rec4 = _an_rec("afg-4")
+        rec4["analyse"]["klagertyper"] = ["nabo"]
+        llm.skriv_json(run.analyse_fil("afg-4"), rec4)
+
+        tekster = {
+            "afg-1": {"titel": "T1", "indledning": "Stadfæstelse", "klagen": "Afgørelsen er påklaget af Danmarks Naturfredningsforening."},
+            "afg-2": {"titel": "T2", "indledning": "Afslag på ansøgning om tilladelse.", "klagen": "Afgørelsen er påklaget af ejendommens ejer."},
+            "afg-3": {"titel": "T3", "indledning": "Ophævelse", "klagen": "Klagen indeholder ingen oplysning om hvem der klager."},
+        }
+        # Pas A alene (gratis): løser afg-1, lader afg-2 og afg-3 stå til pas B
+        r_a = kt.udfyld_klagertyper(tekst_kilde=lambda ids: {i: tekster[i] for i in ids if i in tekster}, out=lambda s: None)
+        assert r_a["ukendt_foer"] == 3 and r_a["regex_loest"] == 1 and r_a["stadig_ukendt"] == 2
+        a1 = llm.laes_json(run.analyse_fil("afg-1"))
+        assert a1["analyse"]["klagertyper"] == ["forening"] and a1["klagertype_kilde"] == "regex"
+
+        # Pas B uden --yes: returnerer estimat og opretter ingen batch
+        c_est = FakeClient(lambda cid: res(cid, message=msg('{"klagertyper": ["ansoeger"]}')))
+        r_est = kt.udfyld_klagertyper(med_llm=True, yes=False, client=c_est,
+                                      tekst_kilde=lambda ids: {i: tekster[i] for i in ids if i in tekster}, out=lambda s: None)
+        assert r_est["afventer_bekraeftelse"] and not c_est.messages.batches.oprettet
+
+        # Pas B med --yes (Haiku batch): løser afg-2 -> ansoeger, afg-3 forbliver ukendt
+        def haiku_svar(cid):
+            return res(cid, message=msg(json.dumps({"klagertyper": ["ansoeger"] if cid == "afg-2" else ["ukendt"]})))
+        c_b = FakeClient(haiku_svar)
+        r_b = kt.udfyld_klagertyper(med_llm=True, yes=True, client=c_b, sleep=lambda s: None,
+                                    tekst_kilde=lambda ids: {i: tekster[i] for i in ids if i in tekster}, out=lambda s: None)
+        assert r_b["llm_loest"] == 1 and r_b["stadig_ukendt"] == 1 and not r_b["fejl"]
+        (reqs,) = c_b.messages.batches.oprettet.values()
+        assert reqs[0]["params"]["model"] == kt.DEFAULT_KLAGERTYPE_MODEL
+        a2 = llm.laes_json(run.analyse_fil("afg-2"))
+        assert a2["analyse"]["klagertyper"] == ["ansoeger"] and a2["klagertype_kilde"] == f"llm:{kt.DEFAULT_KLAGERTYPE_MODEL}"
+        a3 = llm.laes_json(run.analyse_fil("afg-3"))
+        assert a3["analyse"]["klagertyper"] == ["ukendt"] and "klagertype_kilde" not in a3
+
+
 # --------------------------------------------------------------------------- load mod Neo4j (skriver test-noder)
 
 @LOAD
@@ -667,6 +789,7 @@ class TestLoad:
             s.run("MERGE (a:Afgoerelse {id: 'test-afg-1'}) SET a.jnr = ['99/99999'], a.dato = date('2021-05-05'), "
                   "a.titel = 'Testafgørelse', a.url = 'https://x/test', a.aar = 2021").consume()
             s.run("MERGE (a:Afgoerelse {id: 'test-afg-2'}) SET a.jnr = ['99/99998'], a.dato = date('2023-01-02'), a.titel = 'T2', a.aar = 2023").consume()
+            s.run("MERGE (d:Dom {key: 'UFR:U.2099.999H'}) SET d.navn = 'U.2099.999H'").consume()
             s.run("MERGE (t:Tekstafsnit {id: 'test-afg-1#0'}) SET t.afgoerelse_id = 'test-afg-1', t.nr = 0, "
                   "t.sektionstype = 'naevnets_vurdering', t.tekst = $txt "
                   "WITH t MATCH (a:Afgoerelse {id: 'test-afg-1'}) MERGE (t)-[:I_AFGOERELSE]->(a)", txt=KILDE).consume()
@@ -674,6 +797,7 @@ class TestLoad:
         with d.session() as s:
             s.run("MATCH (n) WHERE (n:Retsspoergsmaal OR n:Praksislinje OR n:Afgoerelse OR n:Tekstafsnit) AND n.id STARTS WITH 'test-' DETACH DELETE n").consume()
             s.run("MATCH (n:Praksislinje) WHERE n.gruppe_id STARTS WITH 'test-' DETACH DELETE n").consume()
+            s.run("MATCH (d:Dom {key: 'UFR:U.2099.999H'}) DETACH DELETE d").consume()
             s.run("MATCH (k:KlagerType) WHERE NOT (k)--() DELETE k").consume()
             s.run("MATCH (m:Meta {key:'praksis'}) WHERE NOT EXISTS { MATCH (:Retsspoergsmaal) } DELETE m").consume()
         d.close()
@@ -681,48 +805,65 @@ class TestLoad:
     def test_load_idempotent_og_erstatter(self, graf):
         from mfkn_graph.praksis import load
         a1 = _an_rec("test-afg-1", n_rs=2, bestemmelser=("miljøbeskyttelsesloven § 33",))
+        a1["analyse"]["udfald"] = "Stadfæstelse"
+        # Simulerer gammel u-normaliseret bilag-reference (key=None) og UfR-henvisning som gen-normaliseres ved load
+        a1["verifikation"][0]["bestemmelser"].append({"raw": "miljøvurderingsloven bilag 6", "key": None, "i_graf": False})
         a1["verifikation"][0]["henvisninger"] = {"jnr": ["99/99998"], "domme": []}
+        a1["analyse"]["retsspoergsmaal"][0]["henviser_til"] = ["99/99998", "U 2099.999 H"]
+        a1["analyse"]["retsspoergsmaal"][1]["henviser_til"] = []
         a2 = _an_rec("test-afg-2", n_rs=1)
+        a2["analyse"]["retsspoergsmaal"][0]["henviser_til"] = []
         a3 = _an_rec("test-findes-ikke", n_rs=1)
         for r in (a1, a2, a3):
             r["analyse"]["praksisaendring"] = {"aendres": r["id"] == "test-afg-2", "begrundelse": "fraviger"}
         linje = {"id": "test-pl-1-1", "titel": "Testlinje", "gaeldende_praksis": "Praksis om støj [test-afg-1#rs1]", "udvikling": None,
-                 "styrke": "begyndende", "ledende": ["test-afg-1#rs1"], "stoettende": ["test-afg-2#rs1"], "afvigende": []}
+                 "styrke": "begyndende", "aktualitet": "usikker", "aktualitet_begrundelse": "Ny lov i 2024",
+                 "senest_bekraeftet": "2023-01-02", "lovskift_efter": ["Lov nr. 123 af 2024"],
+                 "ledende": ["test-afg-1#rs1"], "stoettende": ["test-afg-2#rs1"], "afvigende": []}
         grp = {"id": "test-pl-1", "status": "ok", "model": "m", "prompt_version": "v", "input_hash": "h123",
                "gruppe": {"navn": "bestemmelse:miljøbeskyttelsesloven § 33", "type": "bestemmelse",
                           "key": "miljøbeskyttelsesloven § 33", "klynge": None}, "linjer": [linje]}
+        rett = {"test-pl-1-1": {"id": "test-pl-1-1", "vurdering": "delvis_korrekt", "dato": "2026-04-05",
+                                "kilde": "manuel_qa", "begrundelse": "præciseret titel", "input_hash": "h123",
+                                "felter": {"titel": "Rettet testlinje"}}}
         an = {"test-afg-1": a1, "test-afg-2": a2, "test-findes-ikke": a3}
-        s1 = load.load_praksis(analyser=an, linjer=[grp])
-        s2 = load.load_praksis(analyser=an, linjer=[grp])
+        s1 = load.load_praksis(analyser=an, linjer=[grp], rettelser=rett)
+        s2 = load.load_praksis(analyser=an, linjer=[grp], rettelser=rett)
         assert s1["retsspoergsmaal"] == 3 and s1["afgoerelser"] == 2 and s1["afgoerelser_ikke_i_graf"] == 1
-        assert s1["praksislinjer"] == 1 and s1["baseret_paa"] == 2
-        assert s1["vedroerer_bestemmelse"] == 3  # MERGE opretter Bestemmelse selv hvis regex ikke havde den
+        assert s1["praksislinjer"] == 1 and s1["baseret_paa"] == 2 and s1["rettelser_anvendt"] == 1
+        assert s1["vedroerer_bestemmelse"] == 4  # 3 §-links + 1 re-normaliseret bilag 6
         assert s1["klagertyper"] == 2 and s1["dokumenteret_i"] == 2
-        assert s1["citerer_afgoerelse"] == 1 and s1["henviser_til"] == 1
+        assert s1["citerer_afgoerelse"] == 1 and s1["citerer_dom"] == 1 and s1["henviser_til"] == 2
         assert {k: v for k, v in s1.items() if k != "sekunder"} == {k: v for k, v in s2.items() if k != "sekunder"}
         with graf.session() as s:
             assert s.run("MATCH (r:Retsspoergsmaal) WHERE r.id STARTS WITH 'test-' RETURN count(r) AS n").single()["n"] == 3
             r = s.run("MATCH (r:Retsspoergsmaal {id:'test-afg-1#rs1'})-[:I_AFGOERELSE]->(a) RETURN r, a.analyse_resume AS res, "
-                      "a.praksisaendring AS pa, size(r.embedding) AS dim").single()
-            assert r["res"] and r["pa"] is False and r["dim"] > 100 and r["r"]["citat_verificeret"] is True
+                      "a.analyse_udfald AS audf, a.praksisaendring AS pa, size(r.embedding) AS dim").single()
+            assert r["res"] and r["audf"] == "Stadfæstelse" and r["pa"] is False and r["dim"] > 100 and r["r"]["citat_verificeret"] is True
+            b_keys = {x["k"] for x in s.run("MATCH (:Retsspoergsmaal {id:'test-afg-1#rs1'})-[:VEDROERER]->(b:Bestemmelse) RETURN b.key AS k")}
+            assert "miljøvurderingsloven bilag 6" in b_keys
             assert s.run("MATCH (:Afgoerelse {id:'test-afg-1'})-[:KLAGET_AF]->(k:KlagerType) RETURN k.navn AS n").single()["n"] == "nabo"
             assert s.run("MATCH (:Retsspoergsmaal {id:'test-afg-1#rs1'})-[:DOKUMENTERET_I]->(t:Tekstafsnit) RETURN t.id AS id").single()["id"] == "test-afg-1#0"
             assert s.run("MATCH (p:Praksislinje {id:'test-pl-1-1'})-[x:BASERET_PAA]->(r) RETURN x.rolle AS rolle ORDER BY rolle").data() \
                 == [{"rolle": "ledende"}, {"rolle": "stoettende"}]
             assert s.run("MATCH (:Retsspoergsmaal {id:'test-afg-1#rs1'})-[:CITERER_AFGOERELSE]->(b:Afgoerelse) RETURN b.id AS id").single()["id"] == "test-afg-2"
-            assert s.run("MATCH (p:Praksislinje {id:'test-pl-1-1'}) RETURN p.antal_afgoerelser AS n, toString(p.periode_fra) AS f, p.input_hash AS h").single().data() \
-                == {"n": 2, "f": "2021-05-05", "h": "h123"}
+            assert s.run("MATCH (p:Praksislinje {id:'test-pl-1-1'}) RETURN p.titel AS t, p.antal_afgoerelser AS n, "
+                         "toString(p.periode_fra) AS f, p.input_hash AS h, p.aktualitet AS akt, p.kontrol_status AS ks, "
+                         "p.lovskift_efter AS ls").single().data() \
+                == {"t": "Rettet testlinje", "n": 2, "f": "2021-05-05", "h": "h123", "akt": "usikker",
+                    "ks": "rettet", "ls": ["Lov nr. 123 af 2024"]}
             idx = {r["name"] for r in s.run("SHOW INDEXES YIELD name")}
-            assert {"retsspoergsmaal_embedding", "praksislinje_embedding", "retsspoergsmaal_tekst", "praksislinje_tekst"} <= idx
+            assert {"retsspoergsmaal_embedding", "praksislinje_embedding", "retsspoergsmaal_tekst",
+                    "praksislinje_tekst", "praksislinje_akt", "praksislinje_kontrol"} <= idx
         # genindlæsning med færre retsspørgsmål erstatter de gamle
         a1b = _an_rec("test-afg-1", n_rs=1)
-        load.load_praksis(analyser={"test-afg-1": a1b}, linjer=[])
+        load.load_praksis(analyser={"test-afg-1": a1b}, linjer=[], rettelser={})
         with graf.session() as s:
             assert s.run("MATCH (r:Retsspoergsmaal) WHERE r.id STARTS WITH 'test-afg-1' RETURN count(r) AS n").single()["n"] == 1
         # ryd_foraeldede=True fjerner gamle Praksislinje-noder som ikke længere findes i de aktive grupper
         with graf.session() as s:
             s.run("MERGE (p:Praksislinje {id: 'test-stale-1'}) SET p.gruppe_id = 'test-stale-grp'").consume()
-        s_ryd = load.load_praksis(analyser={"test-afg-1": a1b}, linjer=[grp], ryd_foraeldede=True)
+        s_ryd = load.load_praksis(analyser={"test-afg-1": a1b}, linjer=[grp], rettelser=rett, ryd_foraeldede=True)
         assert s_ryd["praksislinjer_ryddet"] >= 1
         with graf.session() as s:
             assert s.run("MATCH (p:Praksislinje {id: 'test-stale-1'}) RETURN count(p) AS n").single()["n"] == 0
@@ -731,23 +872,31 @@ class TestLoad:
         from mfkn_graph.praksis import load
         from mfkn_graph.tools import queries as q
         a1 = _an_rec("test-afg-1", n_rs=1)
+        a1["analyse"]["udfald"] = "Stadfæstelse"
         linje = {"id": "test-pl-2-1", "titel": "Naboers klageberettigelse ved støj", "gaeldende_praksis": "Naboer er klageberettigede ved væsentlig støj [test-afg-1#rs1]",
-                 "udvikling": None, "styrke": "enkeltstaaende", "ledende": ["test-afg-1#rs1"], "stoettende": [], "afvigende": []}
+                 "udvikling": None, "styrke": "enkeltstaaende", "aktualitet": "usikker",
+                 "aktualitet_begrundelse": "Ændret bekendtgørelse", "senest_bekraeftet": "2021-05-05",
+                 "lovskift_efter": ["Bek. nr. 500"], "ledende": ["test-afg-1#rs1"], "stoettende": [], "afvigende": []}
         grp = {"id": "test-pl-2", "status": "ok", "model": "m", "prompt_version": "v", "gruppe": {"navn": "x", "type": "bestemmelse",
                "key": "miljøbeskyttelsesloven § 33", "klynge": None}, "linjer": [linje]}
-        load.load_praksis(analyser={"test-afg-1": a1}, linjer=[grp])
+        rett2 = {"test-pl-2-1": {"id": "test-pl-2-1", "vurdering": "korrekt", "dato": "2026-04-06",
+                                 "kilde": "manuel_qa", "begrundelse": "verificeret", "felter": {}}}
+        load.load_praksis(analyser={"test-afg-1": a1}, linjer=[grp], rettelser=rett2)
         q.clear_cache()
-        r = q.praksislinjer(bestemmelse="mbl § 33", tekst="naboer klageberettigelse støj")
-        assert any(x["id"] == "test-pl-2-1" for x in r["resultater"])
+        r = q.praksislinjer(bestemmelse="mbl § 33", tekst="naboer klageberettigelse støj", aktualitet="usikker")
+        assert any(x["id"] == "test-pl-2-1" and x["aktualitet"] == "usikker" and x["kontrol_status"] == "bekraeftet" for x in r["resultater"])
+        r_tom = q.praksislinjer(bestemmelse="mbl § 33", aktualitet="foraeldet")
+        assert not any(x["id"] == "test-pl-2-1" for x in r_tom["resultater"])
         h = q.hent_praksislinje("test-pl-2-1")
         assert h["ledende"][0]["afgoerelse"]["id"] == "test-afg-1" and h["ledende"][0]["citat"]
+        assert h["aktualitet"] == "usikker" and h["lovskift_efter"] == ["Bek. nr. 500"] and h["kontrol_status"] == "bekraeftet"
         s = q.soeg_retsspoergsmaal(tekst="nabo klageberettiget", kun_verificerede=True, klagertype="nabo")
         assert any(x["id"] == "test-afg-1#rs1" for x in s["resultater"])
         s_plain = q.soeg_retsspoergsmaal(klagertype="nabo")
         assert s_plain["antal_i_alt"] >= 1 and any(x["id"] == "test-afg-1#rs1" for x in s_plain["resultater"])
         assert q.hent_afgoerelse(id="00000000-0000-0000-0000-000000000000")["resultater"] == []
         an = q._analyse_for("test-afg-1", slim=False)
-        assert an["resume"] and an["retsspoergsmaal"][0]["citat"] and an["retsspoergsmaal"][0]["bestemmelser"]
+        assert an["resume"] and an["udfald"] == "Stadfæstelse" and an["retsspoergsmaal"][0]["citat"] and an["retsspoergsmaal"][0]["bestemmelser"]
         assert an["retsspoergsmaal"][0].get("dokumenteret_i") == ["naevnets_vurdering"]
         assert "citat" not in q._analyse_for("test-afg-1", slim=True)["retsspoergsmaal"][0]
         assert q._analyse_for("test-afg-2", slim=False) is None

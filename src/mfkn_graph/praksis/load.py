@@ -32,6 +32,8 @@ def ensure_indexes(session, dim: int) -> None:
         "CREATE INDEX retsspoergsmaal_verif IF NOT EXISTS FOR (r:Retsspoergsmaal) ON (r.citat_verificeret)",
         "CREATE INDEX praksislinje_gruppe IF NOT EXISTS FOR (p:Praksislinje) ON (p.gruppe_id)",
         "CREATE INDEX praksislinje_styrke IF NOT EXISTS FOR (p:Praksislinje) ON (p.styrke)",
+        "CREATE INDEX praksislinje_akt IF NOT EXISTS FOR (p:Praksislinje) ON (p.aktualitet)",
+        "CREATE INDEX praksislinje_kontrol IF NOT EXISTS FOR (p:Praksislinje) ON (p.kontrol_status)",
     ):
         session.run(stmt).consume()
     for navn, label in ((RS_VECTOR, "Retsspoergsmaal"), (PL_VECTOR, "Praksislinje")):
@@ -55,8 +57,8 @@ MERGE (a)-[:KLAGET_AF {metode: $metode}]->(k)
 RETURN count(k) AS n"""
 _AFG = """
 MATCH (a:Afgoerelse {id: $id})
-SET a.analyse_resume = $resume, a.projekttype = $projekttype, a.klagertyper = $klagertyper,
-    a.praksisaendring = $aendres, a.praksisaendring_begrundelse = $begrundelse,
+SET a.analyse_resume = $resume, a.analyse_udfald = $analyse_udfald, a.projekttype = $projekttype,
+    a.klagertyper = $klagertyper, a.praksisaendring = $aendres, a.praksisaendring_begrundelse = $begrundelse,
     a.analyse_model = $model, a.analyse_version = $version
 RETURN a.id AS id"""
 _RS = """
@@ -115,6 +117,12 @@ SET p.titel = row.titel, p.gaeldende_praksis = row.gaeldende_praksis, p.udviklin
     p.styrke = row.styrke, p.antal_afgoerelser = row.antal_afgoerelser,
     p.periode_fra = CASE WHEN row.fra IS NULL THEN null ELSE date(row.fra) END,
     p.periode_til = CASE WHEN row.til IS NULL THEN null ELSE date(row.til) END,
+    p.aktualitet = row.aktualitet, p.aktualitet_begrundelse = row.aktualitet_begrundelse,
+    p.senest_bekraeftet = CASE WHEN row.senest_bekraeftet IS NULL THEN null ELSE date(row.senest_bekraeftet) END,
+    p.lovskift_efter = row.lovskift_efter,
+    p.kontrol_status = row.kontrol_status,
+    p.kontrol_dato = CASE WHEN row.kontrol_dato IS NULL THEN null ELSE date(row.kontrol_dato) END,
+    p.kontrol_kilde = row.kontrol_kilde, p.kontrol_begrundelse = row.kontrol_begrundelse,
     p.model = row.model, p.prompt_version = row.version, p.gruppe_id = row.gruppe_id, p.gruppe_navn = row.gruppe_navn,
     p.input_hash = row.input_hash, p.opdateret = datetime()
 WITH p, row
@@ -145,13 +153,15 @@ def _dato_str(d: Any) -> str | None:
 
 
 def _split_bestemmelse_key(key: str) -> tuple[str, str]:
-    """'miljøbeskyttelsesloven § 33' -> ('miljøbeskyttelsesloven', '33'); 'habitatdirektivet art. 6' -> (..., 'art. 6')."""
+    """'miljøbeskyttelsesloven § 33' -> ('miljøbeskyttelsesloven', '33');
+    'habitatdirektivet art. 6' -> (..., 'art. 6'); 'miljøvurderingsloven bilag 6' -> (..., 'bilag 6')."""
     if " § " in key:
         rk, p = key.split(" § ", 1)
         return rk, p
-    if " art. " in key:
-        rk, p = key.split(" art. ", 1)
-        return rk, "art. " + p
+    for sep, pref in ((" art. ", "art. "), (" bilag ", "bilag "), (" kap. ", "kap. ")):
+        if sep in key:
+            rk, p = key.split(sep, 1)
+            return rk, pref + p
     parts = key.rsplit(" ", 1)
     return (parts[0], parts[1]) if len(parts) == 2 else (key, "")
 
@@ -180,17 +190,18 @@ def _match_tekstafsnit(citat: str, chunks: list[tuple[str, str]]) -> list[str]:
 def load_praksis(uri: str | None = None, user: str | None = None, password: str | None = None,
                  database: str | None = None, analyser: dict[str, dict[str, Any]] | None = None,
                  linjer: list[dict[str, Any]] | None = None, embed_fn: Callable[[list[str]], list[list[float]]] | None = None,
-                 batch_size: int = 200, ryd_foraeldede: bool | None = None) -> dict[str, Any]:
+                 batch_size: int = 200, ryd_foraeldede: bool | None = None,
+                 rettelser: dict[str, dict[str, Any]] | None = None) -> dict[str, Any]:
     """Indlæs gemte analyser og praksislinjer. -> tællere.
 
     `ryd_foraeldede`: slet `Praksislinje`-noder hvis `gruppe_id` ikke længere findes i de indlæste grupper
-    (default: True ved fuld indlæsning fra disk, False ved eksplicit del-liste)."""
+    (default: True ved fuld indlæsning fra disk, False ved eksplicit del-liste).
+    `rettelser`: manuelle QA-rettelser (default: læses fra `data/llm/qa/rettelser.json` hvis filen findes)."""
     from collections import Counter
     from neo4j import GraphDatabase
 
     from ..extract import law_vocab
-    from . import run
-    from .verify import normaliser
+    from . import rettelser as ret_mod, run, verify
 
     t0 = time.time()
     fra_disk = linjer is None
@@ -198,6 +209,7 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
         ryd_foraeldede = fra_disk
     analyser = run.laes_analyser() if analyser is None else analyser
     linjer = run.laes_praksislinjer() if linjer is None else linjer
+    ret_map = ret_mod.laes_rettelser() if rettelser is None else rettelser
     if embed_fn is None:
         from ..search.embed import embed_passages as embed_fn
 
@@ -209,7 +221,12 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
         for n, (rs, v) in enumerate(zip(r["analyse"]["retsspoergsmaal"], r["verifikation"]), 1):
             best_items: list[dict[str, Any]] = []
             seen_k: set[str] = set()
-            for b in v["bestemmelser"]:
+            # Brug lagrede bestemmelser + gennormalisér evt. tidligere u-normaliserede (fx bilag/kapitel)
+            kandidater = list(v.get("bestemmelser") or [])
+            raa_manglende = [b["raw"] for b in kandidater if not b.get("key") and b.get("raw")]
+            if raa_manglende:
+                kandidater.extend(verify.normaliser_bestemmelser(raa_manglende))
+            for b in kandidater:
                 k = b.get("key")
                 if not k or k in seen_k:
                     continue
@@ -223,6 +240,12 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
                     "rnavn": law_vocab.pretty_navn(rk), "rtyp": law_vocab.type_for_key(rk),
                     "rfork": law_vocab.forkortelse_for_key(rk), "metode": metode,
                 })
+            # Gennormalisér domshenvisninger (fanger også nye UfR-/4-cifrede EU-domme i eksisterende filer)
+            henv_lagret = v.get("henvisninger") or {}
+            henv_ny = verify.parse_henvisninger(rs.get("henviser_til") or []) if rs.get("henviser_til") else {"jnr": [], "domme": []}
+            jnrs = list(dict.fromkeys([*(henv_lagret.get("jnr") or []), *henv_ny["jnr"]]))
+            domme = list(dict.fromkeys([*(henv_lagret.get("domme") or []), *henv_ny["domme"]]))
+
             rid = f"{afg_id}#rs{n}"
             rs_best_map[rid] = [x["key"] for x in best_items]
             rs_rader.append({
@@ -232,13 +255,20 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
                 "bestemmelser_tekst": rs["bestemmelser"], "henviser_til_tekst": rs["henviser_til"],
                 "model": r["model"], "metode": metode, "version": r["prompt_version"],
                 "dato": _dato_str((r.get("afgoerelse") or {}).get("dato")),
-                "best_items": best_items, "jnr": v["henvisninger"]["jnr"], "domme": v["henvisninger"]["domme"]})
+                "best_items": best_items, "jnr": jnrs, "domme": domme})
     pl_rader = []
+    rettelser_anvendt = 0
     rs_dato = {x["id"]: x["dato"] for x in rs_rader}
     for g in linjer:
-        for l in g["linjer"]:
+        for l_raw in g["linjer"]:
+            l, blev_rettet = ret_mod.anvend_rettelse(l_raw, ret_map.get(l_raw["id"]), g.get("input_hash"))
+            if blev_rettet:
+                rettelser_anvendt += 1
             ids = [*l["ledende"], *l["stoettende"], *l["afvigende"]]
             datoer = sorted(d for d in (rs_dato.get(i) for i in ids) if d)
+            fra = _dato_str(l.get("periode_fra")) or (datoer[0] if datoer else None)
+            til = _dato_str(l.get("periode_til")) or (datoer[-1] if datoer else None)
+            senest = _dato_str(l.get("senest_bekraeftet")) or til
             # Udled tværgående bestemmelser som optræder på flere retsspørgsmål i linjen
             b_counts = Counter(k for i in ids for k in rs_best_map.get(i, ()))
             min_hits = max(2, int(len(ids) * 0.3 + 0.99)) if len(ids) >= 2 else 2
@@ -246,11 +276,15 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
             pl_rader.append({
                 "id": l["id"], "titel": l["titel"], "gaeldende_praksis": l["gaeldende_praksis"], "udvikling": l["udvikling"],
                 "styrke": l["styrke"], "antal_afgoerelser": len({i.split("#")[0] for i in ids}),
-                "fra": datoer[0] if datoer else None, "til": datoer[-1] if datoer else None, "model": g["model"],
-                "version": g["prompt_version"], "gruppe_id": g["id"], "gruppe_navn": g["gruppe"]["navn"],
+                "fra": fra, "til": til,
+                "aktualitet": l.get("aktualitet"), "aktualitet_begrundelse": l.get("aktualitet_begrundelse"),
+                "senest_bekraeftet": senest, "lovskift_efter": list(l.get("lovskift_efter") or []),
+                "kontrol_status": l.get("kontrol_status"), "kontrol_dato": _dato_str(l.get("kontrol_dato")),
+                "kontrol_kilde": l.get("kontrol_kilde"), "kontrol_begrundelse": l.get("kontrol_begrundelse"),
+                "model": g["model"], "version": g["prompt_version"], "gruppe_id": g["id"], "gruppe_navn": g["gruppe"]["navn"],
                 "input_hash": g.get("input_hash"), "gruppe": g["gruppe"], "ekstra_best": ekstra_best,
                 "roller": [(i, rolle) for rolle in ("ledende", "stoettende", "afvigende") for i in l[rolle]]})
-    vecs = embed_fn([_rs_tekst(x) for x in rs_rader] + [_pl_tekst(l) for g in linjer for l in g["linjer"]]) \
+    vecs = embed_fn([_rs_tekst(x) for x in rs_rader] + [_pl_tekst(x) for x in pl_rader]) \
         if (rs_rader or pl_rader) else []
     dim = len(vecs[0]) if vecs else 0
     for x, v in zip(rs_rader, vecs[:len(rs_rader)]):
@@ -260,7 +294,8 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
 
     stats = {"afgoerelser": 0, "afgoerelser_ikke_i_graf": 0, "retsspoergsmaal": 0, "vedroerer_bestemmelse": 0,
              "henviser_til": 0, "citerer_afgoerelse": 0, "citerer_dom": 0, "dokumenteret_i": 0, "klagertyper": 0,
-             "praksislinjer": 0, "praksislinjer_ryddet": 0, "baseret_paa": 0, "praksislinjer_vedroerer": 0}
+             "praksislinjer": 0, "praksislinjer_ryddet": 0, "rettelser_anvendt": rettelser_anvendt,
+             "baseret_paa": 0, "praksislinjer_vedroerer": 0}
     drv = GraphDatabase.driver(uri or config.NEO4J_URI, auth=(user or config.NEO4J_USER, password or config.NEO4J_PASSWORD))
     with drv, drv.session(database=database or config.NEO4J_DATABASE) as s:
         if dim:
@@ -277,7 +312,7 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
             chunks: list[tuple[str, str]] = []
             if any(x["citat_verificeret"] for x in rows):
                 chunks = [
-                    (rec["id"], normaliser(rec["tekst"] or ""))
+                    (rec["id"], verify.normaliser(rec["tekst"] or ""))
                     for rec in s.run("MATCH (t:Tekstafsnit {afgoerelse_id: $id}) RETURN t.id AS id, t.tekst AS tekst ORDER BY t.nr",
                                      id=afg_id)
                 ]
@@ -285,7 +320,8 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
             def tx(t, r=r, a=a, rows=rows, afg_id=afg_id, metode=metode, chunks=chunks):
                 t.run(_SLET_RS, id=afg_id).consume()
                 t.run(_SLET_KLAGET, id=afg_id).consume()
-                ok = t.run(_AFG, id=afg_id, resume=a["resume"], projekttype=a["projekttype"], klagertyper=a["klagertyper"],
+                ok = t.run(_AFG, id=afg_id, resume=a["resume"], analyse_udfald=a.get("udfald"),
+                           projekttype=a["projekttype"], klagertyper=a["klagertyper"],
                            aendres=a["praksisaendring"]["aendres"], begrundelse=a["praksisaendring"]["begrundelse"],
                            model=r["model"], version=r["prompt_version"]).single()
                 if ok is None:

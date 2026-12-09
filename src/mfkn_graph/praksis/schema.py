@@ -59,6 +59,10 @@ class Praksislinjer(_Base):
     linjer: list[Praksislinje]
 
 
+class KlagertypeSvar(_Base):
+    klagertyper: list[KlagerType]
+
+
 def json_schema(model: type[BaseModel]) -> dict[str, Any]:
     """Skema til `output_config.format` (SDK'ens transform_schema fjerner/omskriver uunderstøttede dele)."""
     from anthropic import transform_schema

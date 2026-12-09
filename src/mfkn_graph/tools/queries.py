@@ -916,7 +916,7 @@ def hent_afgoerelse(id: str | None = None, jnr: str | None = None, med_tekst: bo
 
 _ANALYSE = """
 MATCH (a:Afgoerelse {id: $id}) WHERE a.analyse_resume IS NOT NULL
-RETURN a.analyse_resume AS resume, a.projekttype AS projekttype, a.klagertyper AS klagertyper,
+RETURN a.analyse_resume AS resume, a.analyse_udfald AS udfald, a.projekttype AS projekttype, a.klagertyper AS klagertyper,
   a.praksisaendring AS praksisaendring, a.praksisaendring_begrundelse AS praksisaendring_begrundelse,
   a.analyse_model AS model, a.analyse_version AS version,
   [(r:Retsspoergsmaal)-[:I_AFGOERELSE]->(a) | {id: r.id, spoergsmaal: r.spoergsmaal, svar: r.svar, type: r.type,
@@ -951,6 +951,8 @@ def _analyse_for(afg_id: str, slim: bool) -> dict[str, Any] | None:
         ud.append(d)
     out = {"resume": r["resume"], "projekttype": r["projekttype"], "klagertyper": r["klagertyper"],
            "retsspoergsmaal": ud, "model": r["model"], "bemaerkning": ANALYSE_NOTE}
+    if r.get("udfald"):
+        out["udfald"] = r["udfald"]
     if r["praksisaendring"]:
         out["praksisaendring"] = r["praksisaendring_begrundelse"] or True
     return out
@@ -978,14 +980,18 @@ def _begraens(sektioner: list[dict[str, Any]], max_tegn: int) -> tuple[list[dict
 
 from ..extract.law_vocab import KORT_ALIAS as RETSAKT_ALIAS  # noqa: E402
 _STOP = {"i", "af", "jf", "efter", "og", "samt", "eller", "lov", "loven", "lovens", "bekendtgørelse", "bek",
-         "stk", "nr", "litra", "den", "det", "til", "for", "om", "paragraf", "artikel", "art", "pkt"}
+         "stk", "nr", "litra", "den", "det", "til", "for", "om", "paragraf", "artikel", "art", "pkt",
+         "bilag", "kap", "kapitel", "dagældende", "tidligere", "nugældende"}
 _PARA = re.compile(r"(?:§+|paragraf)\s*(\d{1,4})\s?([a-h])?(?![\wæøå])", re.I)
 _PARA_MORE = re.compile(r"\s*(?:,|og|samt|eller)\s+(\d{1,4})\s?([a-h])?(?![\wæøå])(?!\.?\s*(?:pkt|stk))", re.I)
 _ART = re.compile(r"(?:artikel|art\.?)\s*(\d{1,3})\s?([a-z])?(?![\wæøå])", re.I)
+_BILAG = re.compile(r"\bbilag\s+(\d{1,3}|[IVX]{1,4})\s?([a-d])?(?![\wæøå])", re.I)
+_KAP = re.compile(r"\b(?:kapitel|kap\.?)\s*(\d{1,3})\s?([a-d])?(?![\wæøå])", re.I)
 
 
 def parse_bestemmelse(tekst: str) -> dict[str, Any]:
-    """Fritekst ('mbl § 24 a', '§ 33 i miljøbeskyttelsesloven', 'habitatdirektivet artikel 6') ->
+    """Fritekst ('mbl § 24 a', '§ 33 i miljøbeskyttelsesloven', 'habitatdirektivet artikel 6',
+    'miljøvurderingsloven bilag 6', 'mbl kapitel 5') ->
     {retsakt_key|None, paragraffer: ['24 a'], artikel: bool, rest}. Rent tekstarbejde, ingen DB."""
     t = (tekst or "").strip()
     paragraffer: list[str] = []
@@ -1002,13 +1008,18 @@ def parse_bestemmelse(tekst: str) -> dict[str, Any]:
             paragraffer.append(m2.group(1) + (f" {m2.group(2).lower()}" if m2.group(2) else ""))
             pos = m2.end()
         rest = t[: m.start()] + " " + t[pos:]
-    else:
-        ma = _ART.search(t)
-        if ma:
-            artikel = True
-            paragraffer.append("art. " + ma.group(1) + (f" {ma.group(2).lower()}" if ma.group(2) else ""))
-            rest = t[: ma.start()] + " " + t[ma.end():]
-    rest = re.sub(r"\b(?:stk|nr|litra)\.?\s*\d+\w*", " ", rest, flags=re.I)
+    elif (ma := _ART.search(t)):
+        artikel = True
+        paragraffer.append("art. " + ma.group(1) + (f" {ma.group(2).lower()}" if ma.group(2) else ""))
+        rest = t[: ma.start()] + " " + t[ma.end():]
+    elif (mb := _BILAG.search(t)):
+        nr = mb.group(1).upper() if not mb.group(1).isdigit() else mb.group(1)
+        paragraffer.append("bilag " + nr + (f" {mb.group(2).lower()}" if mb.group(2) else ""))
+        rest = t[: mb.start()] + " " + t[mb.end():]
+    elif (mk := _KAP.search(t)):
+        paragraffer.append("kap. " + mk.group(1) + (f" {mk.group(2).lower()}" if mk.group(2) else ""))
+        rest = t[: mk.start()] + " " + t[mk.end():]
+    rest = re.sub(r"\b(?:stk|nr|litra|pkt)\.?\s*\d+\w*", " ", rest, flags=re.I)
     rest = re.sub(r"[§,;()]", " ", rest)
     rk = _find_retsakt(rest)
     return {"retsakt_key": rk, "paragraffer": paragraffer, "artikel": artikel, "rest": rest.strip()}
@@ -1027,12 +1038,18 @@ def _find_retsakt(rest: str) -> str | None:
     for w in words:
         if w.lower() in RETSAKT_ALIAS:
             return RETSAKT_ALIAS[w.lower()]
-    # 'lov om ...' / 'bekendtgørelse om ...'
-    mm = re.search(r"(?i)\b(lov(?:bekendtgørelse)?|bekendtgørelse)\s+om\s+.+", rest)
+    # 'lov om ...' / 'bekendtgørelse [nr. X] [af Y] om ...' (bemærk: 'nr. X' kan være fjernet i parse_bestemmelse)
+    mm = re.search(
+        r"(?i)\b(?:lov(?:bekendtgørelse)?|bekendtgørelse)"
+        r"(?:\s+(?:nr\.?\s*)?\d+)?(?:\s+af\s+\d{1,2}\.?\s+[a-zæøå]+\s+\d{4})?\s+om\s+.+",
+        rest,
+    )
     if mm:
-        n = normalize_retsakt(mm.group(0))
-        if n:
-            return n[0]
+        # Prøv både hele frasen og ren 'lov/bekendtgørelse om <titel>' uden nr./dato
+        for cand in (mm.group(0), re.sub(r"(?i)\b(lov(?:bekendtgørelse)?|bekendtgørelse)\s+.*?\s+om\s+", r"\1 om ", mm.group(0), count=1)):
+            n = normalize_retsakt(cand)
+            if n:
+                return n[0]
     for w in words:
         if w.lower() in _STOP:
             continue
@@ -1059,8 +1076,8 @@ def _bestemmelse_keys(tekst: str) -> tuple[list[dict[str, Any]], dict[str, Any]]
             raise _Hjaelp(
                 f"Angiv også en paragraf/artikel for '{rk}', fx '{rk} § 5'. Mest anvendte bestemmelser: "
                 + "; ".join(f"{t['label']} ({t['n']})" for t in top) + ".")
-        raise _Hjaelp(f"Kunne ikke finde en paragraf i '{tekst}'. Skriv fx 'mbl § 24 a', 'miljøvurderingsloven § 21' "
-                      "eller 'habitatdirektivet artikel 6'.")
+        raise _Hjaelp(f"Kunne ikke finde en paragraf i '{tekst}'. Skriv fx 'mbl § 24 a', 'miljøvurderingsloven § 21', "
+                      "'miljøvurderingsloven bilag 6' eller 'habitatdirektivet artikel 6'.")
     if not rk:
         # Kun paragraf: vis hvilke retsakter der har den
         rows = db.read("MATCH (b:Bestemmelse) WHERE b.paragraf IN $p "
@@ -1074,8 +1091,11 @@ def _bestemmelse_keys(tekst: str) -> tuple[list[dict[str, Any]], dict[str, Any]]
     if rows:
         return rows, parsed
     # findes ikke: foreslå nærliggende
-    tal = re.match(r"(?:art\. )?(\d+)", paras[0]).group(1)
-    like = db.read("MATCH (b:Bestemmelse {retsakt_key: $rk}) WHERE b.paragraf STARTS WITH $t OR b.paragraf STARTS WITH 'art. '+$t "
+    m_tal = re.match(r"(?:art\. |bilag |kap\. )?(\d+|[IVX]+)", paras[0], re.I)
+    tal = m_tal.group(1) if m_tal else paras[0]
+    like = db.read("MATCH (b:Bestemmelse {retsakt_key: $rk}) "
+                   "WHERE b.paragraf STARTS WITH $t OR b.paragraf STARTS WITH 'art. '+$t "
+                   "   OR b.paragraf STARTS WITH 'bilag '+$t OR b.paragraf STARTS WITH 'kap. '+$t "
                    "OPTIONAL MATCH (b)<-[:HAR_HJEMMEL|HENVISER_TIL]-(a:Afgoerelse) "
                    "RETURN b.label AS label, count(DISTINCT a) AS n ORDER BY n DESC LIMIT 6", rk=rk, t=tal)
     if like:
@@ -1596,6 +1616,7 @@ _INGEN_PRAKSIS = ("Der er endnu ikke indlæst praksistolkning i grafen (ingen {h
                   "Brug i mellemtiden soeg_afgoerelser, lignende_sager eller praksis_for_bestemmelse.")
 _STYRKE_RANK = {"fast_praksis": 0, "begyndende": 1, "uklar_modstridende": 2, "enkeltstaaende": 3}
 STYRKER = list(_STYRKE_RANK)
+AKTUALITETER = ["gaeldende", "usikker", "foraeldet"]
 RS_TYPER = ["materiel_fortolkning", "skoen", "proces", "formalitet", "bevis_oplysning", "eu_ret"]
 
 
@@ -1628,6 +1649,9 @@ _PL_RETURN = """
   p.id AS id, p.titel AS titel, p.styrke AS styrke, p.antal_afgoerelser AS antal_afgoerelser,
   p.periode_fra AS periode_fra, p.periode_til AS periode_til, p.gaeldende_praksis AS gaeldende_praksis,
   p.udvikling AS udvikling, p.model AS model,
+  p.aktualitet AS aktualitet, p.aktualitet_begrundelse AS aktualitet_begrundelse,
+  p.senest_bekraeftet AS senest_bekraeftet, p.lovskift_efter AS lovskift_efter,
+  p.kontrol_status AS kontrol_status, p.kontrol_dato AS kontrol_dato, p.kontrol_begrundelse AS kontrol_begrundelse,
   [(p)-[:VEDROERER]->(x) | coalesce(x.label, x.navn)] AS vedroerer,
   [(p)-[b:BASERET_PAA {rolle: 'ledende'}]->(r:Retsspoergsmaal)-[:I_AFGOERELSE]->(a:Afgoerelse) |
      {rs: r.id, jnr: a.jnr, dato: a.dato, url: a.url, praksisudsagn: r.praksisudsagn,
@@ -1640,6 +1664,18 @@ def _pl_kort(r: dict[str, Any], score: float | None = None) -> dict[str, Any]:
     out = {"id": r["id"], "titel": r["titel"], "styrke": r["styrke"], "antal_afgoerelser": r["antal_afgoerelser"],
            "periode": f"{str(r['periode_fra'] or '')[:10]} – {str(r['periode_til'] or '')[:10]}",
            "vedroerer": r["vedroerer"], "gaeldende_praksis": afkort(r["gaeldende_praksis"], 900)}
+    if r.get("aktualitet"):
+        out["aktualitet"] = r["aktualitet"]
+    if r.get("aktualitet_begrundelse"):
+        out["aktualitet_begrundelse"] = afkort(r["aktualitet_begrundelse"], 300)
+    if r.get("senest_bekraeftet"):
+        out["senest_bekraeftet"] = str(r["senest_bekraeftet"])[:10]
+    if r.get("lovskift_efter"):
+        out["lovskift_efter"] = r["lovskift_efter"]
+    if r.get("kontrol_status") and r["kontrol_status"] != "ukontrolleret":
+        out["kontrol_status"] = r["kontrol_status"]
+        if r.get("kontrol_dato"):
+            out["kontrol_dato"] = str(r["kontrol_dato"])[:10]
     if r.get("udvikling"):
         out["udvikling"] = afkort(r["udvikling"], 500)
     out["ledende"] = [{"retsspoergsmaal_id": x["rs"],
@@ -1654,7 +1690,8 @@ def _pl_kort(r: dict[str, Any], score: float | None = None) -> dict[str, Any]:
 
 @_safe
 def praksislinjer(bestemmelse: str | None = None, emne: str | None = None, tekst: str | None = None,
-                  styrke: str | None = None, limit: int = DEFAULT_LIMIT) -> dict[str, Any]:
+                  styrke: str | None = None, limit: int = DEFAULT_LIMIT,
+                  aktualitet: str | None = None) -> dict[str, Any]:
     """Maskinlavede praksislinjer (synteser af nævnets afgørelser) for en bestemmelse, et emne og/eller en tekst."""
     if not _antal_praksis("Praksislinje"):
         return _tom(_INGEN_PRAKSIS.format(hvad="praksislinjer"))
@@ -1674,13 +1711,21 @@ def praksislinjer(bestemmelse: str | None = None, emne: str | None = None, tekst
         if not styrker:
             raise _Hjaelp(f"Ukendt styrke '{styrke}'. Gyldige: {', '.join(STYRKER)}.")
         beskr["styrke"] = styrker
+    akt_list = None
+    if aktualitet:
+        norm_a = _norm(aktualitet).replace("æ", "ae").replace("å", "aa").replace(" ", "_")
+        akt_list = [x for x in AKTUALITETER if x == norm_a or norm_a in x]
+        if not akt_list:
+            raise _Hjaelp(f"Ukendt aktualitet '{aktualitet}'. Gyldige: {', '.join(AKTUALITETER)}.")
+        beskr["aktualitet"] = akt_list
     where = """($keys IS NULL OR EXISTS { (p)-[:VEDROERER]->(b:Bestemmelse) WHERE b.key IN $keys })
       AND ($emner IS NULL
            OR EXISTS { (p)-[:VEDROERER]->(e0:Emne) WHERE e0.navn IN $emner }
            OR EXISTS { (p)-[:BASERET_PAA]->(:Retsspoergsmaal)-[:I_AFGOERELSE]->(:Afgoerelse)-[:HAR_EMNE]->(e:Emne)
                        WHERE e.navn IN $emner })
-      AND ($styrker IS NULL OR p.styrke IN $styrker)"""
-    par = {"keys": keys, "emner": emner, "styrker": styrker}
+      AND ($styrker IS NULL OR p.styrke IN $styrker)
+      AND ($akt IS NULL OR p.aktualitet IN $akt)"""
+    par = {"keys": keys, "emner": emner, "styrker": styrker, "akt": akt_list}
     scores: dict[str, float] = {}
     note_v: str | None = None
     if tekst and tekst.strip():
@@ -1796,6 +1841,20 @@ def hent_praksislinje(id: str, max_udsagn: int = 15) -> dict[str, Any]:
     out["periode"] = f"{str(p['periode_fra'] or '')[:10]} – {str(p['periode_til'] or '')[:10]}"
     out["vedroerer"] = p["vedroerer"]
     out["gruppe"] = p["gruppe"]
+    if p.get("aktualitet"):
+        out["aktualitet"] = p["aktualitet"]
+    if p.get("aktualitet_begrundelse"):
+        out["aktualitet_begrundelse"] = p["aktualitet_begrundelse"]
+    if p.get("senest_bekraeftet"):
+        out["senest_bekraeftet"] = str(p["senest_bekraeftet"])[:10]
+    if p.get("lovskift_efter"):
+        out["lovskift_efter"] = p["lovskift_efter"]
+    if p.get("kontrol_status") and p["kontrol_status"] != "ukontrolleret":
+        out["kontrol_status"] = p["kontrol_status"]
+        if p.get("kontrol_dato"):
+            out["kontrol_dato"] = str(p["kontrol_dato"])[:10]
+        if p.get("kontrol_begrundelse"):
+            out["kontrol_begrundelse"] = p["kontrol_begrundelse"]
     out["gaeldende_praksis"] = p["gaeldende_praksis"]
     if p.get("udvikling"):
         out["udvikling"] = p["udvikling"]

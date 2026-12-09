@@ -1,8 +1,9 @@
-"""Byg LLM-input pr. afgørelse fra Neo4j (read-only): metadata + indledning + nævnets vurdering.
+"""Byg LLM-input pr. afgørelse fra Neo4j (read-only): metadata + indledning + (afkortet) klagen + nævnets vurdering.
 
-Intet afkortes. Mangler afgørelsen sektionen `naevnets_vurdering` (ældre afgørelser, eller ingen Tekstafsnit), bruges
-hele `Afgoerelse.tekst`. `kilde_tekst` er præcis den tekst modellen får at se (uden metadata) og bruges til
-citat-verifikation.
+Indledning og nævnets vurdering afkortes aldrig. Sektionen `klagen` medsendes afkortet (højst `KLAGEN_MAX_TEGN` tegn)
+udelukkende som kontekst til bl.a. `klagertyper` — den indgår IKKE i `kilde_tekst`, så citat-verifikation sikrer, at
+citater kun kommer fra indledningen eller nævnets egen vurdering. Mangler afgørelsen `naevnets_vurdering` (ældre
+afgørelser, eller ingen Tekstafsnit), bruges hele `Afgoerelse.tekst`.
 """
 from __future__ import annotations
 
@@ -13,7 +14,9 @@ from typing import Any, Iterable
 from ..tools import db
 
 INDLEDNING = "afgoerelse"
+KLAGEN = "klagen"
 VURDERING = "naevnets_vurdering"
+KLAGEN_MAX_TEGN = 2500
 
 
 @dataclass
@@ -24,10 +27,11 @@ class AnalyseInput:
     vurdering: str  # "" når fallback bruges
     fuld_tekst: bool = False  # True: hele teksten sendt (ingen vurderingssektioner)
     sektioner: list[dict[str, str]] = field(default_factory=list)  # [{overskrift, tekst}] for vurderingen
+    klagen: str = ""  # afkortet klageafsnit (til klagertype/kontekst; indgår ikke i kilde_tekst)
 
     @property
     def kilde_tekst(self) -> str:
-        """Alt hvad modellen kan citere fra."""
+        """Alt hvad modellen kan citere fra (indledning + nævnets vurdering — aldrig klagerens anbringender)."""
         return "\n\n".join(x for x in (self.indledning, self.vurdering) if x)
 
     @property
@@ -81,17 +85,30 @@ def saml_chunks(chunks: Iterable[dict[str, Any]]) -> list[dict[str, str]]:
     return [{"overskrift": s["overskrift"], "tekst": "\n\n".join(s["_p"])} for s in out]
 
 
+def _afkort(tekst: str, maks: int) -> str:
+    if len(tekst) <= maks:
+        return tekst
+    cut = tekst.rfind("\n\n", 0, maks)
+    if cut < maks // 2:
+        cut = tekst.rfind(" ", 0, maks)
+    if cut < maks // 2:
+        cut = maks
+    return tekst[:cut].rstrip() + "\n[…]"
+
+
 def byg_input(meta: dict[str, Any], chunks: list[dict[str, Any]]) -> AnalyseInput:
     """Rent (uden DB): metadata-række + Tekstafsnit-rækker -> AnalyseInput."""
     intro = saml_chunks([c for c in chunks if c["sektionstype"] == INDLEDNING])
     vurd = saml_chunks([c for c in chunks if c["sektionstype"] == VURDERING])
+    kl = saml_chunks([c for c in chunks if c["sektionstype"] == KLAGEN])
     m = {k: meta.get(k) for k in ("titel", "dato", "jnr", "url", "udsteder", "afgjort_af", "lovomraader", "hjemmel",
                                   "udfald", "paaklagede", "emner")}
     m["dato"] = str(m["dato"])[:10] if m["dato"] else None
     if vurd:
+        kl_tekst = "\n\n".join((f"{s['overskrift']}\n" if s["overskrift"] else "") + s["tekst"] for s in kl)
         return AnalyseInput(id=meta["id"], metadata=m, indledning="\n\n".join(s["tekst"] for s in intro),
                             vurdering="\n\n".join((f"{s['overskrift']}\n" if s["overskrift"] else "") + s["tekst"] for s in vurd),
-                            sektioner=vurd)
+                            sektioner=vurd, klagen=_afkort(kl_tekst, KLAGEN_MAX_TEGN) if kl_tekst else "")
     return AnalyseInput(id=meta["id"], metadata=m, indledning=(meta.get("tekst") or "").strip(), vurdering="",
                         fuld_tekst=True)
 
@@ -103,7 +120,7 @@ def byg_inputs(ids: list[str], chunk_size: int = 150) -> dict[str, AnalyseInput]
         part = ids[i:i + chunk_size]
         metas = {r["id"]: r for r in db.read(_META, ids=part)}
         by: dict[str, list[dict]] = {}
-        for r in db.read(_CHUNKS, ids=part, typer=[INDLEDNING, VURDERING]):
+        for r in db.read(_CHUNKS, ids=part, typer=[INDLEDNING, KLAGEN, VURDERING]):
             by.setdefault(r["afg"], []).append(r)
         for id_ in part:
             if id_ in metas:

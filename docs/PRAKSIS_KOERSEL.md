@@ -73,16 +73,35 @@ mfkn-graph praksislinjer --yes             # trin 2: grupperer, klyngedeler stor
 mfkn-graph load-praksis                    # data/llm → Neo4j, ingen API-kald
 ```
 
-Trin 1 er inkrementelt (kun afgørelser uden analyse med samme prompt-version og model). Trin 2 genkører kun grupper, hvis
-inputtet er ændret. `load-praksis` er idempotent; det erstatter en afgørelses gamle retsspørgsmål og en gruppes gamle
-praksislinjer, og kan køres igen uden API-adgang (fx efter en ny dump). Det tilføjer noderne `Retsspoergsmaal` og
-`Praksislinje`, vektorindeksene `retsspoergsmaal_embedding` og `praksislinje_embedding` og fuldtekstindeksene
-`retsspoergsmaal_tekst` og `praksislinje_tekst`, og sætter `analyse_*`-properties på `Afgoerelse`. Eksisterende data slettes aldrig.
+Trin 1 er inkrementelt (kun afgørelser uden analyse med samme prompt-version og model) og medsender nu et afkortet
+`<klagen>`-uddrag (maks. 2.500 tegn, udeladt fra citat-verifikation) så `klagertyper` kan identificeres direkte. Trin 2
+genkører kun grupper, hvis inputtet (id'er eller indhold) er ændret.
+
+`load-praksis` er idempotent; det erstatter en afgørelses gamle retsspørgsmål og en gruppes gamle praksislinjer, rydder
+forældede praksislinjer, gen-normaliserer `bilag`/`kap.`-bestemmelser og `UFR:`-domshenvisninger, og lægger manuelle
+QA-rettelser fra `data/llm/qa/rettelser.json` på (kun når `input_hash` matcher; ellers markeres linjen som
+`foraeldet_kontrol`). Det tilføjer noderne `Retsspoergsmaal` og `Praksislinje`, vektorindeksene
+`retsspoergsmaal_embedding` og `praksislinje_embedding`, fuldtekstindeksene `retsspoergsmaal_tekst` og
+`praksislinje_tekst`, samt range-indeks på `aktualitet` og `kontrol_status`, og sætter `analyse_*`-properties på
+`Afgoerelse`. Eksisterende data slettes aldrig.
+
+### Efterudfyldning af `klagertyper` på ældre analyser
+
+Har eksisterende analyser i `data/llm/analyse/` mange `klagertyper: ["ukendt"]`, kan de efterudfyldes målrettet uden
+at genkøre trin 1:
+
+```
+mfkn-graph klagertyper                     # pas A (gratis regex på klagen-sektionen; løser ~74 % af ukendt)
+mfkn-graph klagertyper --med-llm           # pas A + estimat for pas B (Haiku på resterende tvetydige sager)
+mfkn-graph klagertyper --med-llm --yes     # pas A + pas B (Haiku batch)
+mfkn-graph load-praksis                    # indlæs de opdaterede klagertyper i Neo4j
+```
 
 ## 6. MCP
 
-Efter indlæsning svarer `praksislinjer`, `hent_praksislinje` og `soeg_retsspoergsmaal` (og `hent_afgoerelse` med en
-`analyse`-nøgle). Før indlæsning svarer de med en forklarende bemærkning. Genstart MCP-serveren efter indlæsning.
+Efter indlæsning svarer `praksislinjer` (inkl. `aktualitet`-filter og `kontrol_status`), `hent_praksislinje` og
+`soeg_retsspoergsmaal` (og `hent_afgoerelse` med en `analyse`-nøgle). Før indlæsning svarer de med en forklarende
+bemærkning. Genstart MCP-serveren efter indlæsning.
 
 ## Kendte begrænsninger
 

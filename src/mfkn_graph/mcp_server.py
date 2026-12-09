@@ -275,18 +275,20 @@ def praksislinjer(
     tekst: str | None = None,
     styrke: str | None = None,
     limit: int = 10,
+    aktualitet: str | None = None,
 ) -> dict[str, Any]:
-    """Nævnets PRAKSIS på et retsspørgsmål: maskinlavede praksislinjer (synteser af mange afgørelser) med styrke, ledende
-    afgørelser og kildehenvisninger. Brug til 'hvad er nævnets praksis for naboers klageberettigelse efter mbl § 98',
-    'hvordan vurderes kumulation i screeningssager', 'er praksis ændret'. Giver det mest overblik; gå derefter til
-    hent_praksislinje for citater og afgørelser.
+    """Nævnets PRAKSIS på et retsspørgsmål: maskinlavede praksislinjer (synteser af mange afgørelser) med styrke,
+    aktualitet, evt. QA-kontrolstatus, ledende afgørelser og kildehenvisninger. Brug til 'hvad er nævnets praksis for
+    naboers klageberettigelse efter mbl § 98', 'hvordan vurderes kumulation i screeningssager', 'er praksis ændret'.
+    Giver det mest overblik; gå derefter til hent_praksislinje for citater og afgørelser.
 
-    bestemmelse: fritekst som i praksis_for_bestemmelse ('mbl § 98', 'miljøvurderingsloven § 21').
+    bestemmelse: fritekst som i praksis_for_bestemmelse ('mbl § 98', 'miljøvurderingsloven bilag 6').
     emne: fx 'støj', 'screening' (se vokabular('emner')). tekst: beskrivelse/søgeord (semantisk + fuldtekst).
     styrke: 'fast_praksis' | 'begyndende' | 'enkeltstaaende' | 'uklar_modstridende'.
+    aktualitet: 'gaeldende' | 'usikker' | 'foraeldet' (hvis sat i praksislaget).
     limit: 1-50 (standard 10).
     Svaret er SYNTESER lavet af en sprogmodel: citér de underliggende afgørelser og læs dem før juridisk brug."""
-    return queries.praksislinjer(bestemmelse, emne, tekst, styrke, limit)
+    return queries.praksislinjer(bestemmelse, emne, tekst, styrke, limit, aktualitet)
 
 
 @_tool

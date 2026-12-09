@@ -255,6 +255,12 @@ class TestParseBestemmelse:
         ("vvm-bekendtgørelsen § 2", "vvm-bekendtgørelsen", ["2"]),
         ("lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM) § 8",
          "miljøvurderingsloven", ["8"]),
+        ("miljøvurderingsloven bilag 6", "miljøvurderingsloven", ["bilag 6"]),
+        ("habitatdirektivet bilag IV", "habitatdirektivet", ["bilag IV"]),
+        ("miljøbeskyttelsesloven kap. 5", "miljøbeskyttelsesloven", ["kap. 5"]),
+        ("mbl kapitel 5", "miljøbeskyttelsesloven", ["kap. 5"]),
+        ("bekendtgørelse nr. 1640 af 13. december 2016 om godkendelse af listevirksomhed bilag 2",
+         "miljøgodkendelsesbekendtgørelsen", ["bilag 2"]),
     ])
     def test_forstaar(self, tekst, retsakt, paras):
         p = q.parse_bestemmelse(tekst)
@@ -276,6 +282,10 @@ class TestParseBestemmelse:
         assert bestemmelse_key(p["retsakt_key"], p["paragraffer"][0]) == "miljøbeskyttelsesloven § 24 a"
         p = q.parse_bestemmelse("habitatdirektivet artikel 6")
         assert bestemmelse_key(p["retsakt_key"], p["paragraffer"][0]) == "habitatdirektivet art. 6"
+        p = q.parse_bestemmelse("miljøvurderingsloven bilag 6")
+        assert bestemmelse_key(p["retsakt_key"], p["paragraffer"][0]) == "miljøvurderingsloven bilag 6"
+        p = q.parse_bestemmelse("mbl kapitel 5")
+        assert bestemmelse_key(p["retsakt_key"], p["paragraffer"][0]) == "miljøbeskyttelsesloven kap. 5"
         assert normalize_retsakt("mbl") == ("miljøbeskyttelsesloven", "Miljøbeskyttelsesloven", "lov")
 
     def test_fmt_hjemmel_liste_og_streng(self):

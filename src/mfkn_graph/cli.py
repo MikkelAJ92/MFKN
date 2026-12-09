@@ -77,6 +77,13 @@ def main(argv: list[str] | None = None) -> int:
     gg.add_argument("--ids", nargs="+", metavar="ID", help="kun disse afgørelser (default: alle gyldige analyser)")
     gg.add_argument("--ud", help="uddatafil")
 
+    kt = sub.add_parser("klagertyper",
+                        help="udfyld `klagertyper` på analyser med `ukendt`: gratis regex (pas A) + evt. Haiku (pas B)")
+    kt.add_argument("--ids", nargs="+", metavar="ID", help="kun disse afgørelses-id'er")
+    kt.add_argument("--med-llm", action="store_true", help="kør også Haiku-klassifikation på resterende `ukendt`-sager (pas B)")
+    kt.add_argument("--dry-run", action="store_true", help="vis resultat uden at ændre JSON-filer")
+    _llm_args(kt)
+
     al = sub.add_parser("all", help="scrape + extract + load + embed")
     al.add_argument("--full", action="store_true")
     _neo4j_args(al)
@@ -122,6 +129,10 @@ def main(argv: list[str] | None = None) -> int:
     if a.cmd == "gennemgang":
         from .praksis.review import gennemgang
         print("Skrev", gennemgang(ids=a.ids, ud=a.ud))
+    if a.cmd == "klagertyper":
+        from .praksis.klagertype import udfyld_klagertyper
+        udfyld_klagertyper(ids=a.ids, med_llm=a.med_llm, model=a.model, mode="direkte" if a.direkte else "batch",
+                           yes=a.yes, resume=a.resume, lokalt=True if a.lokalt_estimat else None, dry_run=a.dry_run)
     if a.cmd == "export-csv":
         from .graph.export_csv import export_csv
         from .graph.load_neo4j import iter_extracted

@@ -48,6 +48,8 @@ CREATE INDEX retsspoergsmaal_vaegt IF NOT EXISTS FOR (n:Retsspoergsmaal) ON (n.v
 CREATE INDEX retsspoergsmaal_verif IF NOT EXISTS FOR (n:Retsspoergsmaal) ON (n.citat_verificeret);
 CREATE INDEX praksislinje_gruppe IF NOT EXISTS FOR (n:Praksislinje) ON (n.gruppe_id);
 CREATE INDEX praksislinje_styrke IF NOT EXISTS FOR (n:Praksislinje) ON (n.styrke);
+CREATE INDEX praksislinje_akt IF NOT EXISTS FOR (n:Praksislinje) ON (n.aktualitet);
+CREATE INDEX praksislinje_kontrol IF NOT EXISTS FOR (n:Praksislinje) ON (n.kontrol_status);
 
 // --- Fuldtekstindekser med dansk analyzer (stemming og stopord) ---
 CREATE FULLTEXT INDEX afg_tekst IF NOT EXISTS FOR (n:Afgoerelse) ON EACH [n.titel, n.resume, n.tekst]
