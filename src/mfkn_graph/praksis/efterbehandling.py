@@ -20,13 +20,19 @@ from . import lovhistorik
 
 log = logging.getLogger(__name__)
 
-METODE = "overlap/v1"
+METODE = "overlap/v2"
 # Overlap: cosinus mellem praksislinjernes embeddings, og fælles grundlag (retsspørgsmål eller afgørelser).
 OVERLAP_COS = 0.93  # semantisk næsten ens, også uden fælles afgørelser
 OVERLAP_COS_MED_GRUNDLAG = 0.90  # ... eller ens nok og med fælles grundlag
 DUBLET_COS = 0.95
 DUBLET_COS_MED_GRUNDLAG = 0.94
 FAELLES_ANDEL = 0.5  # fælles afgørelser / den mindste linjes afgørelser
+# v2: samme regel beskrevet i flere grupper (fx under vvm-bekendtgørelsens § 3, bilag 2 og bilag 3, eller
+# genoptagelse under hver bestemmelse) ligger ofte under 0,94 i cosinus. To ekstra veje til dublet:
+SAMME_AFG_COS = 0.88  # ... næsten de samme afgørelser (andel >= SAMME_AFG_ANDEL, mindst 2 fælles)
+SAMME_AFG_ANDEL = 0.8
+SAMME_TITEL_COS = 0.85  # ... eller samme titel (normaliseret)
+KANDIDAT_COS = min(OVERLAP_COS_MED_GRUNDLAG, SAMME_AFG_COS, SAMME_TITEL_COS)
 _STYRKE = {"fast_praksis": 0, "begyndende": 1, "uklar_modstridende": 2, "enkeltstaaende": 3}
 
 _KLYNGE = re.compile(r"\s+\(klynge \d+/\d+\)$")
@@ -56,18 +62,29 @@ def aktualitet(linjer: list[dict[str, Any]], idag: str | None = None) -> list[di
     return ud
 
 
-def _er_overlap(cos: float, faelles_rs: int, andel: float) -> bool:
-    grundlag = faelles_rs > 0 or andel >= FAELLES_ANDEL
-    return cos >= OVERLAP_COS or (cos >= OVERLAP_COS_MED_GRUNDLAG and grundlag)
+def _norm_titel(t: str | None) -> str:
+    return re.sub(r"[^\wæøå§]+", " ", (t or "").lower()).strip()
 
 
-def _er_dublet(cos: float, faelles_rs: int, andel: float) -> bool:
+def _saerlig_dublet(cos: float, faelles_afg: int, andel: float, samme_titel: bool) -> bool:
+    return ((cos >= SAMME_AFG_COS and faelles_afg >= 2 and andel >= SAMME_AFG_ANDEL)
+            or (samme_titel and cos >= SAMME_TITEL_COS))
+
+
+def _er_overlap(cos: float, faelles_rs: int, andel: float, faelles_afg: int = 0, samme_titel: bool = False) -> bool:
     grundlag = faelles_rs > 0 or andel >= FAELLES_ANDEL
-    return cos >= DUBLET_COS or (cos >= DUBLET_COS_MED_GRUNDLAG and grundlag)
+    return (cos >= OVERLAP_COS or (cos >= OVERLAP_COS_MED_GRUNDLAG and grundlag)
+            or _saerlig_dublet(cos, faelles_afg, andel, samme_titel))
+
+
+def _er_dublet(cos: float, faelles_rs: int, andel: float, faelles_afg: int = 0, samme_titel: bool = False) -> bool:
+    grundlag = faelles_rs > 0 or andel >= FAELLES_ANDEL
+    return (cos >= DUBLET_COS or (cos >= DUBLET_COS_MED_GRUNDLAG and grundlag)
+            or _saerlig_dublet(cos, faelles_afg, andel, samme_titel))
 
 
 def overlap(linjer: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], dict[str, str]]:
-    """[{id, embedding, afg:[...], rs:[...], styrke, antal_afgoerelser}] -> (par, dublet_af).
+    """[{id, embedding, afg:[...], rs:[...], styrke, antal_afgoerelser, titel}] -> (par, dublet_af).
 
     par: [{a, b, score, faelles_afgoerelser, faelles_rs, dublet}] (a < b); dublet_af: {linje-id: hovedlinje-id}.
     Hovedlinjen er den stærkeste (styrke, antal afgørelser, id); hver hovedlinje samler kun sine egne direkte
@@ -82,17 +99,19 @@ def overlap(linjer: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], dict[st
     S = E @ E.T
     afg = [set(x.get("afg") or ()) for x in linjer]
     rs = [set(x.get("rs") or ()) for x in linjer]
+    tit = [_norm_titel(x.get("titel")) for x in linjer]
     par = []
     naboer: dict[int, set[int]] = {}
-    for i, j in np.argwhere(np.triu(S >= OVERLAP_COS_MED_GRUNDLAG, k=1)):
+    for i, j in np.argwhere(np.triu(S >= KANDIDAT_COS, k=1)):
         i, j = int(i), int(j)
         cos = float(S[i, j])
         fa = len(afg[i] & afg[j])
         andel = fa / max(1, min(len(afg[i]), len(afg[j])))
         fr = len(rs[i] & rs[j])
-        if not _er_overlap(cos, fr, andel):
+        st = bool(tit[i]) and tit[i] == tit[j]
+        if not _er_overlap(cos, fr, andel, fa, st):
             continue
-        dub = _er_dublet(cos, fr, andel)
+        dub = _er_dublet(cos, fr, andel, fa, st)
         a, b = sorted((linjer[i]["id"], linjer[j]["id"]))
         par.append({"a": a, "b": b, "score": round(cos, 4), "faelles_afgoerelser": fa, "faelles_rs": fr,
                     "dublet": dub})
@@ -118,7 +137,7 @@ _HENT = """
 MATCH (p:Praksislinje)
 OPTIONAL MATCH (p)-[:BASERET_PAA]->(r:Retsspoergsmaal)
 OPTIONAL MATCH (r)-[:I_AFGOERELSE]->(a:Afgoerelse)
-RETURN p.id AS id, p.gruppe_navn AS gruppe_navn, toString(p.senest_bekraeftet) AS senest_bekraeftet,
+RETURN p.id AS id, p.titel AS titel, p.gruppe_navn AS gruppe_navn, toString(p.senest_bekraeftet) AS senest_bekraeftet,
        p.styrke AS styrke, p.antal_afgoerelser AS antal_afgoerelser, p.embedding AS embedding,
        collect(DISTINCT r.id) AS rs, collect(DISTINCT a.id) AS afg"""
 
