@@ -626,6 +626,10 @@ class TestTrin2:
     def test_reparer_tekst_refs(self):
         rigtig = "7eb61587-d273-458c-b321-2df63722a63e#rs3"
         slafejl = "7eb61587-d433-4f42-9616-51b26327909e#rs3"
+        uden_bindestreg = "7eb61587-d273458c-b321-2df63722a63e#rs3"
+        assert run._reparer_id(slafejl, {rigtig}) == rigtig
+        assert run._reparer_id(uden_bindestreg, {rigtig}) == rigtig
+        assert run._reparer_id("7eb61587#rs3", {rigtig}) == "7eb61587#rs3"  # forkortet id rettes ikke
         assert run._reparer_tekst_refs(f"Se [{slafejl}].", {rigtig}) == f"Se [{rigtig}]."
         # Uden entydig match røres teksten ikke
         assert run._reparer_tekst_refs(f"Se [{slafejl}].", {"aaaaaaaa-0000-0000-0000-000000000000#rs3"}) == f"Se [{slafejl}]."

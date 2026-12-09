@@ -422,25 +422,38 @@ def laes_praksislinjer(kun_ok: bool = True) -> list[dict[str, Any]]:
     return out
 
 
-_INLINE_RS_REF = re.compile(r"\[([0-9a-f]{8}-[0-9a-f-]{27}#rs\d+)\]", re.I)
+_INLINE_RS_REF = re.compile(r"\[([0-9a-f]{8}-[0-9a-f-]{25,29}#rs\d+)\]", re.I)
+
+
+def _reparer_id(ref: str, tilladte: set[str]) -> str:
+    """Ret entydig UUID-slåfejl (fx manglende bindestreg eller 1-2 tegns drift) hvis præcis ét input-id matcher."""
+    if ref in tilladte or "#" not in ref:
+        return ref
+    uuid_del, rs = ref.split("#", 1)
+    if len(uuid_del) < 20:  # ret aldrig korte/forkortede id'er
+        return ref
+    pre = uuid_del[:8].lower()
+    kand = [t for t in tilladte if t[:8].lower() == pre and t.endswith("#" + rs)]
+    if len(kand) == 1:
+        return kand[0]
+    if not kand:
+        suf = uuid_del[-12:].lower()
+        kand = [t for t in tilladte if t.split("#", 1)[0][-12:].lower() == suf and t.endswith("#" + rs)]
+        if len(kand) == 1:
+            return kand[0]
+    if not kand:
+        # Eksakt fuld UUID med ét enkelt retsspørgsmål i gruppen (fx #rs1 i stedet for #rs3)
+        kand = [t for t in tilladte if t.split("#", 1)[0].lower() == uuid_del.lower()]
+        if len(kand) == 1:
+            return kand[0]
+    return ref
 
 
 def _reparer_tekst_refs(tekst: str | None, tilladte: set[str]) -> str | None:
-    """Ret entydige UUID-slåfejl i inline `[uuid#rsN]`-referencer (samme 8-tegn præfiks + `#rsN` i input_ids)."""
+    """Ret entydige UUID-slåfejl i inline `[uuid#rsN]`-referencer."""
     if not tekst:
         return tekst
-
-    def erstat(m: re.Match[str]) -> str:
-        ref = m.group(1)
-        if ref in tilladte:
-            return m.group(0)
-        pre, rs = ref[:8].lower(), ref.split("#", 1)[1]
-        kand = [t for t in tilladte if t[:8].lower() == pre and t.endswith("#" + rs)]
-        if len(kand) == 1:
-            return f"[{kand[0]}]"
-        return m.group(0)
-
-    return _INLINE_RS_REF.sub(erstat, tekst)
+    return _INLINE_RS_REF.sub(lambda m: f"[{_reparer_id(m.group(1), tilladte)}]", tekst)
 
 
 def valider_id(linjer: Praksislinjer, tilladte: set[str]) -> list[str]:
@@ -470,6 +483,10 @@ def behandl_svar_trin2(g: dict[str, Any], svar: llm.Svar, *, model: str, prompt_
         rec.update(status="fejl", fejltype="skema", fejl=str(e)[:1500])
         return rec
     tilladte = set(rec["input_ids"])
+    for l in pl.linjer:
+        l.ledende = [_reparer_id(i, tilladte) for i in l.ledende]
+        l.stoettende = [_reparer_id(i, tilladte) for i in l.stoettende]
+        l.afvigende = [_reparer_id(i, tilladte) for i in l.afvigende]
     ukendte = valider_id(pl, tilladte)
     if ukendte:
         rec.update(status="fejl", fejltype="ugyldige_id", fejl="id'er der ikke findes i input: " + ", ".join(ukendte[:20]))
