@@ -128,6 +128,16 @@ def test_pseudo_overskrifter_i_aeldre_afgoerelser():
     assert {"afgoerelse", "klagen", "sagens_oplysninger", "naevnets_vurdering"} <= typer
 
 
+def test_afgoerelse_foer_klagen_forfremmes_ikke():
+    # Ældre struktur med 'Afgørelse' (amtets afgørelse) efterfulgt af 'Klagen' (hvor nævnets begrundelse ligger sidst)
+    html = _html(
+        h(2, "Afgørelse"), p("Amtet gav etårig tilladelse til klapning. " * 20),
+        h(2, "Klagen"), p("Foreningen klagede over tilladelsen. Nævnet stadfæster afgørelsen. " * 20),
+    )
+    cs = chunk_afgoerelse("old", html)
+    assert not any(c.sektionstype == "naevnets_vurdering" for c in cs)
+
+
 def test_tom_krop():
     assert chunk_afgoerelse("e", "") == []
     assert chunk_afgoerelse("e", None) == []
