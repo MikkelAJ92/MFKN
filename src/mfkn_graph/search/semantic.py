@@ -29,6 +29,10 @@ WHERE ($typer IS NULL OR node.sektionstype IN $typer)
   AND ($fra IS NULL OR a.dato >= date($fra))
   AND ($til IS NULL OR a.dato <= date($til))
   AND ($lov IS NULL OR EXISTS { (a)-[:I_LOVOMRAADE]->(l:Lovomraade) WHERE toLower(l.navn) CONTAINS $lov })
+  AND ($lovs IS NULL OR EXISTS { (a)-[:I_LOVOMRAADE]->(l2:Lovomraade) WHERE l2.navn IN $lovs })
+  AND ($emner IS NULL OR EXISTS { (a)-[:HAR_EMNE]->(e:Emne) WHERE e.navn IN $emner })
+  AND ($udfald IS NULL OR EXISTS { (a)-[:HAR_UDFALD]->(u:Udfald) WHERE u.navn IN $udfald })
+  AND ($myn IS NULL OR EXISTS { (a)-[:PAAKLAGET_AFGOERELSE_FRA]->(m:Myndighed) WHERE m.key IN $myn })
 RETURN node.id AS id, a.id AS afg, node.overskrift AS overskrift, node.sektionstype AS sektionstype,
        node.tekst AS tekst, score
 ORDER BY score DESC
@@ -41,6 +45,10 @@ WHERE ($typer IS NULL OR node.sektionstype IN $typer)
   AND ($fra IS NULL OR a.dato >= date($fra))
   AND ($til IS NULL OR a.dato <= date($til))
   AND ($lov IS NULL OR EXISTS { (a)-[:I_LOVOMRAADE]->(l:Lovomraade) WHERE toLower(l.navn) CONTAINS $lov })
+  AND ($lovs IS NULL OR EXISTS { (a)-[:I_LOVOMRAADE]->(l2:Lovomraade) WHERE l2.navn IN $lovs })
+  AND ($emner IS NULL OR EXISTS { (a)-[:HAR_EMNE]->(e:Emne) WHERE e.navn IN $emner })
+  AND ($udfald IS NULL OR EXISTS { (a)-[:HAR_UDFALD]->(u:Udfald) WHERE u.navn IN $udfald })
+  AND ($myn IS NULL OR EXISTS { (a)-[:PAAKLAGET_AFGOERELSE_FRA]->(m:Myndighed) WHERE m.key IN $myn })
 RETURN node.id AS id, a.id AS afg, node.overskrift AS overskrift, node.sektionstype AS sektionstype,
        node.tekst AS tekst, score
 ORDER BY score DESC
@@ -84,10 +92,12 @@ def _run(session, cypher: str, n: int, params: dict) -> list[dict]:
 
 def semantic(query: str, k: int = 10, lovomraade: str | None = None, fra_dato: str | None = None,
              til_dato: str | None = None, sektionstyper: list[str] | None = None, driver=None,
-             hybrid: bool = True) -> list[dict]:
+             hybrid: bool = True, lovomraader: list[str] | None = None, emner: list[str] | None = None,
+             udfald: list[str] | None = None, myndigheder: list[str] | None = None) -> list[dict]:
     """Find afgørelser hvis tekstafsnit ligner `query`.
 
     lovomraade: delstreng af lovområdets navn (case-insensitiv), fx "miljøbeskyttelse".
+    lovomraader/emner/udfald/myndigheder: eksakte lister af lovområde-navne, emne-navne, udfald-navne, myndighed-keys.
     fra_dato/til_dato: ISO-datoer "ÅÅÅÅ-MM-DD" (afgørelsens dato, inklusive).
     sektionstyper: delmængde af chunking.SEKTIONSTYPER, fx ["naevnets_vurdering"].
     hybrid: kombinér vektorsøgning med fuldtekst (dansk analyzer) via reciprocal rank fusion (default; måling i
@@ -107,8 +117,16 @@ def semantic(query: str, k: int = 10, lovomraade: str | None = None, fra_dato: s
         with driver.session(database=config.NEO4J_DATABASE, default_access_mode=READ_ACCESS) as s:
             _check_meta(s, id(driver))
             vec = embed_query(query)
-            filt = {"typer": list(sektionstyper) if sektionstyper else None, "fra": fra_dato or None,
-                    "til": til_dato or None, "lov": lovomraade.lower() if lovomraade else None}
+            filt = {
+                "typer": list(sektionstyper) if sektionstyper else None,
+                "fra": fra_dato or None,
+                "til": til_dato or None,
+                "lov": lovomraade.lower() if lovomraade else None,
+                "lovs": list(lovomraader) if lovomraader else None,
+                "emner": list(emner) if emner else None,
+                "udfald": list(udfald) if udfald else None,
+                "myn": list(myndigheder) if myndigheder else None,
+            }
             filtered = any(v is not None for v in filt.values())
             n = k * 8
             while True:

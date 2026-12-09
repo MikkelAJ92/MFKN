@@ -26,10 +26,17 @@ def parsed(r):
 
 def test_vokabular_medhold_for_klager():
     m = vocab.MEDHOLD_FOR_KLAGER
+    k = vocab.UDFALD_KATEGORI
     assert m["Ophævelse"] is True and m["Ophævelse og hjemvisning"] is True and m["Hjemvisning"] is True
-    assert m["Ændring"] is True and m["Medhold"] is True and m["Delvist medhold"] is True
+    assert m["Ændring"] is True and m["Stadfæstelse med ændring"] is True and m["Ugyldighed"] is True
+    assert m["Medhold"] is True and m["Delvist medhold"] is True
     assert m["Stadfæstelse"] is False and m["Ikke medhold"] is False
+    # Formalitet og processuelle delafgørelser indgår ikke i realitets-medholdsandelen
     assert m["Afvisning"] is None and m["Andet"] is None
+    assert m["Afslag på opsættende virkning"] is None and m["Opsættende virkning tillagt"] is None
+    assert m["Afslag på genoptagelse"] is None and m["Genoptagelse"] is None
+    assert k["Ophævelse"] == "realitet" and k["Afvisning"] == "formalitet"
+    assert k["Afslag på opsættende virkning"] == "processuel" and k["Andet"] == "andet"
     # alle udfald fra DESIGN.md §4.3
     for n in [
         "Stadfæstelse", "Stadfæstelse med ændring", "Ændring", "Ophævelse", "Ophævelse og hjemvisning", "Hjemvisning",
@@ -38,6 +45,16 @@ def test_vokabular_medhold_for_klager():
         "Sagen henlagt/bortfaldet", "Andet",
     ]:
         assert n in vocab.UDFALD_BY_NAVN
+
+
+def test_normalize_udsteder():
+    assert vocab.normalize_udsteder("Miljø og Fødevareklagenævnet") == "MFKN"
+    assert vocab.normalize_udsteder("Miljø- og Fødevareklagenævnet") == "MFKN"
+    assert vocab.normalize_udsteder("Natur- og Miljøklagenævnet") == "NMKN"
+    assert vocab.normalize_udsteder("Naturklagenævnet") == "NKN"
+    assert vocab.normalize_udsteder("Miljøklagenævnet") == "MKN"
+    assert vocab.normalize_udsteder("MFKN") == "MFKN"
+    assert vocab.normalize_udsteder(None) is None
 
 
 def test_98_kommuner():

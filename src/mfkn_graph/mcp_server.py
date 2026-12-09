@@ -41,7 +41,8 @@ Arbejdsgang for et juridisk spørgsmål:
 2. Kilderne: hent_afgoerelse(jnr=..., afsnit="naevnets_vurdering") læser nævnets egen begrundelse. Gør det FØR du
    konkluderer: praksislinjer og analyser er SYNTESER, ikke nævnets ord. Er teksten længere end max_tegn, læs videre
    med fra_tegn=tekstdel.naeste_fra_tegn. hent_afgoerelse viser også de praksislinjer, afgørelsen indgår i, og dens rolle.
-3. Bredden: soeg_retsspoergsmaal finder enkelte udsagn på tværs af sager; lignende_sager finder sager med samme faktum;
+3. Bredden: soeg_retsspoergsmaal finder enkelte udsagn på tværs af sager; lignende_sager finder sager med samme faktum
+   (hybrid semantisk + fuldtekst, med filtre);
    relaterede_afgoerelser følger citationer og sager, der ligner i indhold; principielle_afgoerelser giver de sager,
    nævnet selv bygger videre på; praksis_for_bestemmelse og statistik giver tal og fordelinger.
 4. Svaret: citér ALTID afgørelser med journalnummer, dato og url, fx 'MFKN j.nr. 23/04985 af 14. nov. 2025
@@ -55,7 +56,8 @@ Vigtigt om kvaliteten:
   citatet ikke kunne genfindes ordret i afgørelsen.
 - Metadata (udfald, hjemmel, myndighed, emner, områder) er udtrukket automatisk og kan have fejl, især før ca. 2016.
   Tal fra statistik er optællinger i dette korpus, ikke officielle tal.
-- Er du i tvivl om en filterværdi, så kald vokabular. Filtre matcher case-insensitivt på delstreng.
+- Er du i tvivl om en filterværdi (lovområde, emne, udfald, retsakt, klagertype), så kald vokabular. Filtre matcher
+  case-insensitivt på delstreng; ukendte værdier giver forslag.
 - Mangler et resultat, så læs 'bemaerkning': den forklarer hvorfor og foreslår næste skridt.
 """
 
@@ -106,9 +108,10 @@ def soeg_afgoerelser(
     fra_dato: str | None = None,
     til_dato: str | None = None,
     limit: int = 10,
+    klagertype: str | None = None,
 ) -> dict[str, Any]:
     """Søg i MFKN-afgørelser: fuldtekst (dansk stemming) kombineret med filtre. Brug til søgeord, fraser og
-    afgrænsning på lovområde, emne, udfald, påklaget myndighed, kommune og periode. Uden `tekst` returneres nyeste først.
+    afgrænsning på lovområde, emne, udfald, påklaget myndighed, kommune, klagertype og periode. Uden `tekst` returneres nyeste først.
 
     tekst: søgeord eller "frase i citationstegn"; AND/OR/NOT (store bogstaver) virker. Flere ord kræves alle (AND);
       giver det ingen hits, søges med OR. Bøjninger rammes, men ikke sammensætninger: skriv 'solcelle*' for
@@ -119,11 +122,12 @@ def soeg_afgoerelser(
       udfald hvor klager fik medhold).
     myndighed: den påklagede myndighed, fx 'Miljøstyrelsen', 'Aarhus Kommune', 'Naturstyrelsen'.
     kommune: geografisk kommune, fx 'Slagelse'.
+    klagertype: fx 'nabo', 'forening', 'virksomhed' (kræver indlæst praksistolkning; se vokabular('klagertyper')).
     fra_dato / til_dato: 'ÅÅÅÅ', 'ÅÅÅÅ-MM' eller 'ÅÅÅÅ-MM-DD'.
     limit: 1-50 (standard 10).
     Svaret har antal_i_alt, resultater[{id, jnr, dato, titel, udfald, paaklaget_myndighed, lovomraader, url, uddrag}]
     og evt. bemaerkning. Brug hent_afgoerelse for detaljer og nævnets begrundelse."""
-    return queries.soeg_afgoerelser(tekst, lovomraade, emne, udfald, myndighed, kommune, fra_dato, til_dato, limit)
+    return queries.soeg_afgoerelser(tekst, lovomraade, emne, udfald, myndighed, kommune, fra_dato, til_dato, limit, klagertype)
 
 
 @_tool
@@ -131,22 +135,25 @@ def lignende_sager(
     beskrivelse: str,
     lovomraade: str | None = None,
     fra_dato: str | None = None,
-    kun_naevnets_vurdering: bool = True,
+    kun_naevnets_vurdering: bool = False,
     limit: int = 10,
+    emne: str | None = None,
+    udfald: str | None = None,
+    myndighed: str | None = None,
+    til_dato: str | None = None,
 ) -> dict[str, Any]:
-    """Find afgørelser der ligner en beskrevet sag (semantisk søgning i afgørelsernes tekstafsnit). Brug når
-    brugeren beskriver et faktum og vil have sammenlignelig praksis, fx 'biogasanlæg, lugtgener, nabo klager over
-    miljøgodkendelse'. Giver bedre resultater end nøgleordssøgning når ordvalget kan afvige.
+    """Find afgørelser der ligner en beskrevet sag (hybrid semantisk + fuldtekst søgning i afgørelsernes tekstafsnit).
+    Brug når brugeren beskriver et faktum og vil have sammenlignelig praksis, fx 'biogasanlæg, lugtgener, nabo klager
+    over miljøgodkendelse'. Giver bedre resultater end nøgleordssøgning når ordvalget kan afvige.
 
     beskrivelse: 1-3 sætninger om sagens faktum og retlige spørgsmål, på dansk.
-    lovomraade: valgfrit filter, fx 'miljøbeskyttelsesloven' eller 'VVM'.
-    fra_dato: valgfrit, 'ÅÅÅÅ' eller 'ÅÅÅÅ-MM-DD'.
-    kun_naevnets_vurdering: true (standard) søger kun i nævnets egen begrundelse; false søger alle afsnit
-      (inkl. klagen og sagens oplysninger).
+    lovomraade / emne / udfald / myndighed / fra_dato / til_dato: valgfrie filtre som i soeg_afgoerelser.
+    kun_naevnets_vurdering: false (standard, højere recall for faktumbeskrivelser) søger i alle afsnit inkl. klagen
+      og sagens oplysninger; true begrænser til nævnets egen begrundelse.
     limit: 1-50 (standard 10).
     Returnerer afgørelser (samme felter som soeg_afgoerelser) med score og de bedst matchende afsnit som uddrag.
     Er semantisk søgning ikke tilgængelig, falder værktøjet tilbage til fuldtekst og siger det i 'bemaerkning'."""
-    return queries.lignende_sager(beskrivelse, lovomraade, fra_dato, kun_naevnets_vurdering, limit)
+    return queries.lignende_sager(beskrivelse, lovomraade, fra_dato, kun_naevnets_vurdering, limit, emne, udfald, myndighed, til_dato)
 
 
 @_tool
@@ -222,7 +229,7 @@ def praksis_for_omraade(
     Ramsar eller vandområde. Brug til 'hvad har nævnet afgjort om Vadehavet / Natura 2000 nr. 162 / vandområde 206'.
 
     omraade: 'Natura 2000 nr. 162', 'H143', 'F95', 'vandområde 206', 'Ramsar 27' eller (del af) navnet, fx 'Vadehavet'.
-      Et Natura 2000-område består af H- og F-områder med egne numre; søg også på dem for fuld dækning.
+      Tilknyttede H-/F-/Ramsar-delområder medtages automatisk når DEL_AF_OMRAADE-koblingen er registreret i grafen.
     fra_dato / til_dato: 'ÅÅÅÅ' eller 'ÅÅÅÅ-MM-DD'. limit: 1-50 (standard 10).
     Nyeste først, med uddrag af det sted i teksten hvor området nævnes."""
     return queries.praksis_for_omraade(omraade, limit, fra_dato, til_dato)
@@ -242,14 +249,15 @@ def statistik(
     limit: int = 25,
 ) -> dict[str, Any]:
     """Optællinger over afgørelser, opdelt på en dimension, evt. afgrænset med de samme filtre som soeg_afgoerelser.
-    Giver antal og andel hvor klager fik medhold (ophævelse/hjemvisning/ændring) af de afgjorte sager. Brug til 'hvor
-    ofte ophæves ...', 'udvikling over tid', 'hvilke myndigheder får flest ophævelser'.
+    Giver antal og andel hvor klager fik medhold (ophævelse/hjemvisning/ændring) af de afgjorte realitetssager. Brug til
+    'hvor ofte ophæves ...', 'udvikling over tid', 'hvilke myndigheder får flest ophævelser'.
 
-    dimension: 'udfald' | 'myndighedstype' (kommune, styrelse, amt ...) | 'myndighed' | 'emne' | 'lovomraade' | 'aar'.
+    dimension: 'udfald' | 'myndighedstype' (kommune, styrelse, amt ...) | 'myndighed' | 'emne' | 'lovomraade' | 'aar'
+      | 'klagertype' (kræver indlæst praksistolkning).
     Filtre: tekst (fuldtekst), lovomraade, emne, udfald, myndighed, kommune, fra_dato, til_dato — som i soeg_afgoerelser.
     limit: maks. rækker (standard 25; 'aar' viser alle).
     Eksempel: statistik('udfald', myndighed='Miljøstyrelsen', emne='klapning').
-    Afvisninger tæller ikke med i medhold-andelen. Tallene gælder dette korpus og er regex-udtrukket."""
+    Afvisninger og processuelle afgørelser tæller ikke med i medhold-andelen. Tallene gælder dette korpus."""
     return queries.statistik(dimension, tekst, lovomraade, emne, udfald, myndighed, kommune, fra_dato, til_dato, limit)
 
 
@@ -258,8 +266,8 @@ def vokabular(type: str = "lovomraader", limit: int = 50) -> dict[str, Any]:
     """List gyldige filterværdier med antal afgørelser, så du ikke gætter. Kald denne når et filter afvises eller du
     er i tvivl om hvad et lovområde/emne/udfald hedder.
 
-    type: 'lovomraader' | 'emner' | 'udfald' (med medhold_for_klager-flag) | 'myndighedstyper' | 'retsakter'
-      (love/bekendtgørelser/direktiver med antal afgørelser og nøgle til praksis_for_bestemmelse).
+    type: 'lovomraader' | 'emner' (med kategori) | 'udfald' (med medhold_for_klager og kategori) | 'myndighedstyper'
+      | 'retsakter' (med forkortelse og nøgle til praksis_for_bestemmelse) | 'klagertyper' (hvis praksistolkning er indlæst).
     limit: maks. antal (standard 50)."""
     return queries.vokabular(type, limit)
 
@@ -305,21 +313,24 @@ def praksislinjer(
     tekst: str | None = None,
     styrke: str | None = None,
     limit: int = 10,
+    aktualitet: str | None = None,
     kun_kontrollerede: bool = False,
 ) -> dict[str, Any]:
-    """Nævnets PRAKSIS på et retsspørgsmål: maskinlavede praksislinjer (synteser af mange afgørelser) med styrke, ledende
-    afgørelser og kildehenvisninger. Brug til 'hvad er nævnets praksis for naboers klageberettigelse efter mbl § 98',
-    'hvordan vurderes kumulation i screeningssager', 'er praksis ændret'. Giver det mest overblik; gå derefter til
-    hent_praksislinje for citater og afgørelser.
+    """Nævnets PRAKSIS på et retsspørgsmål: maskinlavede praksislinjer (synteser af mange afgørelser) med styrke,
+    aktualitet, evt. QA-kontrolstatus, ledende afgørelser og kildehenvisninger. Brug til 'hvad er nævnets praksis for
+    naboers klageberettigelse efter mbl § 98', 'hvordan vurderes kumulation i screeningssager', 'er praksis ændret'.
+    Giver det mest overblik; gå derefter til hent_praksislinje for citater og afgørelser.
 
-    bestemmelse: fritekst som i praksis_for_bestemmelse ('mbl § 98', 'miljøvurderingsloven § 21').
+    bestemmelse: fritekst som i praksis_for_bestemmelse ('mbl § 98', 'miljøvurderingsloven bilag 6').
     emne: fx 'støj', 'screening' (se vokabular('emner')). tekst: beskrivelse/søgeord (semantisk + fuldtekst).
     styrke: 'fast_praksis' | 'begyndende' | 'enkeltstaaende' | 'uklar_modstridende'.
+    aktualitet: 'gaeldende' | 'usikker' | 'forladt' (praksislinjens vurderede aktualitet).
     limit: 1-50 (standard 10). kun_kontrollerede: true = kun linjer, der er gennemgået manuelt.
     Hver linje kan have 'kontrol' {status, vurdering, dato}: kontrolleret_korrekt, kontrolleret_og_rettet eller
     kontrolleret_fejl_ikke_rettet. Uden 'kontrol' er linjen ikke kontrolleret.
     Svaret er SYNTESER lavet af en sprogmodel: citér de underliggende afgørelser og læs dem før juridisk brug."""
-    return queries.praksislinjer(bestemmelse, emne, tekst, styrke, limit, kun_kontrollerede)
+    return queries.praksislinjer(bestemmelse, emne, tekst, styrke, limit, aktualitet=aktualitet,
+                                 kun_kontrollerede=kun_kontrollerede)
 
 
 @_tool
@@ -344,16 +355,23 @@ def soeg_retsspoergsmaal(
     vaegt: str | None = None,
     kun_verificerede: bool = False,
     limit: int = 10,
+    emne: str | None = None,
+    lovomraade: str | None = None,
+    myndighed: str | None = None,
+    klagertype: str | None = None,
 ) -> dict[str, Any]:
     """Søg (semantisk + fuldtekst) i de enkelte retsspørgsmål og praksisudsagn udtrukket fra afgørelserne — maskinlavet.
     Brug til 'find hvor nævnet har taget stilling til X' på tværs af sager, med filtre. Hvert resultat har spørgsmål,
     praksisudsagn, svar, ordret citat og afgørelsen (jnr, dato, url).
 
     tekst: spørgsmål eller emne i fritekst. bestemmelse: fx 'mbl § 33'. type: 'materiel_fortolkning' | 'skoen' | 'proces'
-    | 'formalitet' | 'bevis_oplysning' | 'eu_ret'. fra_dato/til_dato: 'ÅÅÅÅ' eller 'ÅÅÅÅ-MM-DD'. udfald: som i
-    soeg_afgoerelser. vaegt: 'central' | 'supplerende'. kun_verificerede: true = kun udsagn hvis citat er genfundet
-    ordret i afgørelsen. limit: 1-50."""
-    return queries.soeg_retsspoergsmaal(tekst, bestemmelse, type, fra_dato, til_dato, udfald, vaegt, kun_verificerede, limit)
+    | 'formalitet' | 'bevis_oplysning' | 'eu_ret'. fra_dato/til_dato: 'ÅÅÅÅ' eller 'ÅÅÅÅ-MM-DD'. udfald/emne/lovomraade/
+    myndighed/klagertype: som i soeg_afgoerelser. vaegt: 'central' | 'supplerende'. kun_verificerede: true = kun udsagn
+    hvis citat er genfundet ordret i afgørelsen. limit: 1-50."""
+    return queries.soeg_retsspoergsmaal(
+        tekst, bestemmelse, type, fra_dato, til_dato, udfald, vaegt, kun_verificerede, limit,
+        emne, lovomraade, myndighed, klagertype,
+    )
 
 
 @_tool

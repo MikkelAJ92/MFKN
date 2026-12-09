@@ -104,10 +104,19 @@ def _clean_navn(navn: str) -> str | None:
     return n
 
 
+_DEL_AF_VERB = re.compile(
+    r"\b(?:består\s+af|omfatter|indeholder|udgøres\s+af|inkluderer|herunder)\b",
+    re.IGNORECASE,
+)
+_UNDER_TYPER = {"habitatomraade", "fuglebeskyttelsesomraade", "ramsar"}
+
+
 def extract_omraader(doc: ParsedDoc) -> list[OmraadeRef]:
     text = doc.tekst
     found: dict[str, dict] = {}
     order: list[str] = []
+    # (start, end, typ, key) for alle forekomster til udtræk af del_af-relationer inden for samme sætning
+    spans: list[tuple[int, int, str, str]] = []
     for typ, hdr, prefix in _TYPER:
         for m in hdr.finditer(text):
             nums, end = _parse_numbers(text, m.end(), prefix)
@@ -125,13 +134,40 @@ def extract_omraader(doc: ParsedDoc) -> list[OmraadeRef]:
                     continue
                 nr = f"{lead}{n}"
                 key = f"{typ}:{nr}"
+                spans.append((m.start(), end, typ, key))
                 d = found.get(key)
                 if d is None:
-                    d = {"typ": typ, "nr": nr, "navne": Counter(), "uddrag": uddrag}
+                    d = {"typ": typ, "nr": nr, "navne": Counter(), "uddrag": uddrag, "del_af": []}
                     found[key] = d
                     order.append(key)
                 if navn:
                     d["navne"][navn] += 1
+
+    # Kobl H-/F-/Ramsar-delområder til overordnet Natura 2000-område i samme sætning
+    # fx "Natura 2000-område nr. 162, ..., består af habitatområde H143 og fuglebeskyttelsesområde F95 og F96."
+    spans.sort()
+    for i, (_s, end, typ, parent_key) in enumerate(spans):
+        if typ != "natura2000":
+            continue
+        # Hvis flere Natura 2000-numre står i samme opremsning (samme m.start/end), er tilknytningen tvetydig
+        if sum(1 for s2, e2, t2, _ in spans if t2 == "natura2000" and s2 == _s and e2 == end) > 1:
+            continue
+        sent_end = text.find(". ", end)
+        if sent_end == -1:
+            sent_end = len(text)
+        # Stop også hvis et nyt Natura 2000-område nævnes i samme sætning
+        nxt_n2k = next((s2 for s2, _e2, t2, _k2 in spans[i + 1:] if t2 == "natura2000" and s2 < sent_end), sent_end)
+        window_end = min(sent_end, nxt_n2k, end + 350)
+        seg = text[end:window_end]
+        vm = _DEL_AF_VERB.search(seg)
+        if not vm:
+            continue
+        verb_pos = end + vm.end()
+        for s2, _e2, t2, child_key in spans:
+            if t2 in _UNDER_TYPER and verb_pos <= s2 < window_end:
+                if parent_key not in found[child_key]["del_af"]:
+                    found[child_key]["del_af"].append(parent_key)
+
     out: list[OmraadeRef] = []
     for key in order:
         d = found[key]
@@ -139,7 +175,7 @@ def extract_omraader(doc: ParsedDoc) -> list[OmraadeRef]:
         if d["navne"]:
             # hyppigste; ved lighed det længste
             navn = sorted(d["navne"].items(), key=lambda kv: (-kv[1], -len(kv[0])))[0][0]
-        out.append(OmraadeRef(key=key, type=d["typ"], nr=d["nr"], navn=navn, uddrag=d["uddrag"]))
+        out.append(OmraadeRef(key=key, type=d["typ"], nr=d["nr"], navn=navn, uddrag=d["uddrag"], del_af=d["del_af"]))
     return out
 
 

@@ -46,6 +46,8 @@ class AfgoerelseInfo:
     er_principafgoerelse: bool | None
     klagegebyr_tilbagebetales: bool | None = None
     afgjort_af: Literal["formanden", "naevnet"] | None = None
+    udsteder_kode: str | None = None  # normaliseret nævnskode: "MFKN", "NMKN", "NKN", "MKN", ...
+    har_bilag: bool = False  # True hvis API-objektet har vedhæftede dokumenter/bilag
 
 
 @dataclass
@@ -144,6 +146,7 @@ class OmraadeRef:
     nr: str
     navn: str | None
     uddrag: str
+    del_af: list[str] = field(default_factory=list)  # overordnede områdenøgler, fx ["natura2000:162"]
 
 
 @dataclass
@@ -194,8 +197,9 @@ class Extraction:
 def bestemmelse_key(retsakt_key: str, paragraf: str) -> str:
     """Nøgle for en Bestemmelse-node, fx 'miljøbeskyttelsesloven § 24 a'.
 
-    EU-artikler bruger paragraf='art. 6' → 'habitatdirektivet art. 6'.
+    EU-artikler, bilag og kapitler bruger hhv. 'art. 6', 'bilag 6' og 'kap. 5'
+    → 'habitatdirektivet art. 6', 'miljøvurderingsloven bilag 6', 'miljøbeskyttelsesloven kap. 5'.
     """
-    if paragraf.startswith("art."):
+    if paragraf.startswith(("art.", "bilag ", "kap. ")):
         return f"{retsakt_key} {paragraf}"
     return f"{retsakt_key} § {paragraf}"

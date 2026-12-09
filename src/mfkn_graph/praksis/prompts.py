@@ -18,7 +18,9 @@ SYSTEM_TRIN1 = """\
 Du er en erfaren miljøjurist, der læser afgørelser fra Miljø- og Fødevareklagenævnet (og dets forgængere) og skriver \
 et struktureret notat til brug i en praksisdatabase. Notatet læses senere af andre jurister, som skal kunne stole på \
 det, og af et system, der samler notater fra mange afgørelser til beskrivelser af nævnets praksis. Du får metadata om \
-afgørelsen, afgørelsens indledning og nævnets egen vurdering (for ældre afgørelser hele teksten).
+afgørelsen, afgørelsens indledning, evt. et kort uddrag af klageafsnittet (<klagen>) og nævnets egen vurdering (for \
+ældre afgørelser hele teksten). <klagen> er udelukkende baggrund til at identificere hvem der klager (klagertyper) og \
+sagens kontekst — udtræk aldrig retsspørgsmål eller citater fra <klagen>.
 
 Hvad du skal udtrække
 
@@ -160,19 +162,32 @@ def _liste(xs: list[str] | None) -> str:
 
 def _hjemmel(h: dict[str, Any]) -> str:
     s = h.get("bestemmelse") or ""
-    if h.get("stk"):
-        s += ", stk. " + ", ".join(str(x) for x in h["stk"])
-    if h.get("nr"):
-        s += ", nr. " + ", ".join(str(x) for x in h["nr"])
+    stk = h.get("stk")
+    if stk:
+        s += ", stk. " + (", ".join(str(x) for x in stk) if isinstance(stk, (list, tuple)) else str(stk))
+    nr = h.get("nr")
+    if nr:
+        s += ", nr. " + (", ".join(str(x) for x in nr) if isinstance(nr, (list, tuple)) else str(nr))
+    return s
+
+
+def _paaklaget_str(p: dict[str, Any]) -> str:
+    myn = p.get("myndighed")
+    datoer = [str(d) for d in (p.get("datoer") or []) if d] or ([str(p["dato"])] if p.get("dato") else [])
+    emner = [str(e) for e in (p.get("emner") or []) if e] or ([str(p["emne"])] if p.get("emne") else [])
+    parts = [myn] if myn else []
+    if datoer:
+        parts.append(f"(afgørelse{'r' if len(datoer) > 1 else ''} af {', '.join(datoer)})")
+    s = " ".join(parts)
+    if emner:
+        s += f" om {'; '.join(emner)}"
     return s
 
 
 def bygg_bruger_trin1(inp: AnalyseInput) -> str:
     """Brugerbesked: sagsmetadata + tekst i tydelige XML-lignende afsnit."""
     m = inp.metadata
-    paakl = "; ".join(
-        " ".join(x for x in (p.get("myndighed"), f"(afgørelse af {p['dato']})" if p.get("dato") else None) if x)
-        + (f" om {p['emne']}" if p.get("emne") else "") for p in (m.get("paaklagede") or [])) or "—"
+    paakl = "; ".join(x for x in (_paaklaget_str(p) for p in (m.get("paaklagede") or [])) if x) or "—"
     meta = [
         f"Titel: {m.get('titel') or '—'}",
         f"Dato: {m.get('dato') or '—'}",
@@ -188,6 +203,8 @@ def bygg_bruger_trin1(inp: AnalyseInput) -> str:
         parts.append("<afgoerelsens_tekst>\n" + inp.indledning + "\n</afgoerelsens_tekst>")
     else:
         parts.append("<indledning>\n" + inp.indledning + "\n</indledning>")
+        if inp.klagen:
+            parts.append("<klagen>\n" + inp.klagen + "\n</klagen>")
         parts.append("<naevnets_vurdering>\n" + inp.vurdering + "\n</naevnets_vurdering>")
     parts.append("Skriv notatet for denne afgørelse.")
     return "\n\n".join(parts)
@@ -205,17 +222,27 @@ def kronologisk(udsagn: list[dict[str, Any]]) -> list[dict[str, Any]]:
 def bygg_bruger_trin2(gruppe_navn: str, udsagn: list[dict[str, Any]], lovskift: str = "",
                       alias: dict[str, str] | None = None) -> str:
     """Kompakt input til én gruppe/klynge, kronologisk. udsagn: {id, dato, udfald, spoergsmaal, praksisudsagn, vaegt,
-    citat_verificeret, afgoerende_fakta?, bestemmelser?}. lovskift: linjer 'ÅÅÅÅ-MM-DD: tekst' for emnets lovfamilie.
-    alias: korte id'er (U1, U2 …) i stedet for de lange afgørelses-id'er, som modellen ellers kan skrive forkert."""
+    citat_verificeret, svar?, type?, afgoerelse_id?, jnr?, praksisaendring?, afgoerende_fakta?, bestemmelser?}.
+    lovskift: linjer 'ÅÅÅÅ-MM-DD: tekst' for emnets lovfamilie. alias: korte id'er (U1, U2 …) i stedet for de lange
+    afgørelses-id'er, som modellen ellers kan skrive forkert."""
     alias = alias or {}
     lines = []
     for u in kronologisk(udsagn):
+        # sag: jnr samler udsagn fra samme afgørelse (ikke det lange id, som alias netop undgår)
+        sag = f"sag: {_liste(u.get('jnr'))} | " if u.get("jnr") else ""
+        typ = f" | type: {u['type']}" if u.get("type") else ""
+        pa = u.get("praksisaendring")
+        pa_txt = ""
+        if isinstance(pa, dict) and pa.get("aendres"):
+            begr = pa.get("begrundelse")
+            pa_txt = f"\n  praksisændring: ja{f' — {begr}' if begr else ''}"
+        svar = f"\n  svar: {u['svar']}" if u.get("svar") else ""
         fakta = f"\n  fakta: {_liste(u.get('afgoerende_fakta'))}" if u.get("afgoerende_fakta") else ""
         best = f"\n  bestemmelser: {_liste(u.get('bestemmelser'))}" if u.get("bestemmelser") else ""
         lines.append(
-            f"[{alias.get(u['id'], u['id'])}] {u.get('dato') or '?'} | udfald: {_liste(u.get('udfald'))} | vægt: {u.get('vaegt') or '?'} | "
-            f"citat_verificeret={'ja' if u.get('citat_verificeret') else 'nej'}\n"
-            f"  spørgsmål: {u['spoergsmaal']}\n  udsagn: {u['praksisudsagn']}{fakta}{best}")
+            f"[{alias.get(u['id'], u['id'])}] {sag}{u.get('dato') or '?'} | udfald: {_liste(u.get('udfald'))}{typ} | "
+            f"vægt: {u.get('vaegt') or '?'} | citat_verificeret={'ja' if u.get('citat_verificeret') else 'nej'}\n"
+            f"  spørgsmål: {u['spoergsmaal']}{svar}\n  udsagn: {u['praksisudsagn']}{fakta}{best}{pa_txt}")
     skift = f"<lovskift>\n{lovskift}\n</lovskift>\n\n" if lovskift else ""
     return (f"<emne>{gruppe_navn}</emne>\n\n{skift}<praksisudsagn antal=\"{len(udsagn)}\" orden=\"kronologisk\">\n"
             + "\n".join(lines) + "\n</praksisudsagn>\n\nSkriv praksislinjerne for dette emne.")

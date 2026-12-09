@@ -44,8 +44,8 @@ def _dato(m: re.Match) -> str | None:
 # Domme
 # ---------------------------------------------------------------------------
 
-_EU_SAG = re.compile(r"(?<![\w-])([CT])-(\d{1,4})/(\d{2})(?!\d)")
-_EU_SAG_LIST = re.compile(r"\s*(?:,|og|samt|til)\s+([CT])-(\d{1,4})/(\d{2})(?!\d)")
+_EU_SAG = re.compile(r"(?<![\w-])([CT])-(\d{1,4})/(\d{2,4})(?!\d)")
+_EU_SAG_LIST = re.compile(r"\s*(?:,|og|samt|til)\s+([CT])-(\d{1,4})/(\d{2,4})(?!\d)")
 _EU_DOM_DATO = re.compile(
     rf"(?:dom|kendelse|afgørelse|præjudiciel\w*)\s+(?:af|fra)\s+{_DATO}", re.I
 )
@@ -90,6 +90,12 @@ def _norm_praemis(p: str) -> str:
     return re.sub(r"\s+", " ", p.strip())
 
 
+def norm_eu_sagsnr(ty: str, nr: str, yr: str) -> str:
+    """Normalisér EU-sagsnr.: 'C', '0461', '2013' -> 'C-461/13'."""
+    yr2 = yr[-2:] if len(yr) == 4 and yr.startswith(("19", "20")) else yr
+    return f"{ty.upper()}-{int(nr)}/{yr2}"
+
+
 def _domme_i(text: str, out: dict[str, DomRef]) -> None:
     def add(ref: DomRef) -> None:
         old = out.get(ref.key)
@@ -102,7 +108,7 @@ def _domme_i(text: str, out: dict[str, DomRef]) -> None:
         old.navn = old.navn or ref.navn
         old.sagsnr = old.sagsnr or ref.sagsnr
 
-    # EU-domme: C-xxx/yy
+    # EU-domme: C-xxx/yy (eller C-xxx/yyyy)
     pos = 0
     for m in _EU_SAG.finditer(text):
         if m.start() < pos:
@@ -130,7 +136,7 @@ def _domme_i(text: str, out: dict[str, DomRef]) -> None:
         pm = _PRAEMIS.match(after)
         praemis = _norm_praemis(pm.group(1)) if pm else None
         for ty, nr, yr in sager:
-            sagsnr = f"{ty}-{nr}/{yr}"
+            sagsnr = norm_eu_sagsnr(ty, nr, yr)
             add(DomRef(key=f"EU:{sagsnr}", domstol="EU-Domstolen", sagsnr=sagsnr, dato=dato, navn=navn,
                        ufr=None, praemis=praemis, uddrag=_uddrag(text, m.start(), end)))
 

@@ -438,19 +438,21 @@ def byg_grupper(analyser: dict[str, dict[str, Any]], min_udsagn: int = 3, embed_
     beholdes, og nye udsagn lægges ind i dem, så kun grupper med nye udsagn skal syntetiseres igen. Uden anker
     (eller når en gruppe er vokset ud over tolerancen) klyngedeles der forfra.
 
-    -> [{id, navn, type, key, klynge, udsagn:[{id, dato, udfald, spoergsmaal, praksisudsagn, vaegt, citat_verificeret,
-    afgoerende_fakta, bestemmelser}]}]"""
+    -> [{id, navn, type, key, klynge, udsagn:[{id, afgoerelse_id, jnr, dato, udfald, spoergsmaal, svar, type,
+    praksisudsagn, vaegt, citat_verificeret, afgoerende_fakta, praksisaendring, bestemmelser}]}]"""
     rader: dict[str, dict[str, Any]] = {}
     grp: dict[tuple[str, str], list[str]] = defaultdict(list)
     for afg_id, r in sorted(analyser.items()):
         meta = r.get("afgoerelse") or {}
+        pa = r["analyse"].get("praksisaendring")
         for n, (rs, v) in enumerate(zip(r["analyse"]["retsspoergsmaal"], r["verifikation"]), 1):
             rid = f"{afg_id}#rs{n}"
             best = lovhistorik.tidsret_bestemmelser(v["bestemmelser"], meta.get("dato"))
-            rader[rid] = {"id": rid, "dato": meta.get("dato"), "udfald": meta.get("udfald") or [],
-                          "spoergsmaal": rs["spoergsmaal"], "praksisudsagn": rs["praksisudsagn"], "vaegt": rs["vaegt"],
+            rader[rid] = {"id": rid, "afgoerelse_id": afg_id, "jnr": meta.get("jnr") or [], "dato": meta.get("dato"),
+                          "udfald": meta.get("udfald") or [], "spoergsmaal": rs["spoergsmaal"], "svar": rs.get("svar"),
+                          "type": rs.get("type"), "praksisudsagn": rs["praksisudsagn"], "vaegt": rs["vaegt"],
                           "citat_verificeret": bool(v["citat_verificeret"]), "afgoerende_fakta": rs["afgoerende_fakta"],
-                          "bestemmelser": rs.get("bestemmelser") or []}
+                          "praksisaendring": pa, "bestemmelser": rs.get("bestemmelser") or []}
             keys = list(dict.fromkeys(b["key"] for b in best if b.get("key")))
             if keys:
                 for k in keys:
@@ -497,7 +499,25 @@ def _lovskift_tekst(g: dict[str, Any]) -> str:
     return "\n".join(f"{s.dato}: {s.tekst}" for s in lovhistorik.lovskift(g.get("key")))
 
 
+HASH_VERSION = 2  # 1: udsagns-id'er + lovskift; 2: også udsagnenes indhold
+
+
 def _input_hash(g: dict[str, Any]) -> str:
+    """Hash over udsagnenes id'er OG indhold samt lovskift, så opdaterede trin 1-analyser også udløser ny trin 2-kørsel."""
+    import json
+
+    items = [
+        {k: u.get(k) for k in ("id", "dato", "udfald", "spoergsmaal", "svar", "type", "praksisudsagn",
+                               "vaegt", "citat_verificeret", "afgoerende_fakta", "praksisaendring")}
+        for u in sorted(g["udsagn"], key=lambda x: x["id"])
+    ]
+    return hashlib.sha1((json.dumps(items, ensure_ascii=False, sort_keys=True, default=str) + "|" + _lovskift_tekst(g))
+                        .encode("utf-8")).hexdigest()[:16]
+
+
+def _input_hash_v1(g: dict[str, Any]) -> str:
+    """Den ældre hash (kun id'er + lovskift). Grupper, der er syntetiseret med den, regnes stadig for gyldige, så
+    skiftet til indholdshash ikke i sig selv udløser en ny (betalt) kørsel af alle grupper."""
     return hashlib.sha1(("|".join(sorted(u["id"] for u in g["udsagn"])) + "|" + _lovskift_tekst(g))
                         .encode()).hexdigest()[:16]
 
@@ -567,7 +587,7 @@ def behandl_svar_trin2(g: dict[str, Any], svar: llm.Svar, *, model: str, prompt_
                        batch_id: str | None) -> dict[str, Any]:
     rec: dict[str, Any] = {"id": g["id"], "gruppe": {k: g[k] for k in ("navn", "type", "key", "klynge")},
                            "antal_udsagn": len(g["udsagn"]), "input_ids": [u["id"] for u in g["udsagn"]],
-                           "input_hash": _input_hash(g), "model": model, "prompt_version": prompt_version,
+                           "input_hash": _input_hash(g), "hash_version": HASH_VERSION, "model": model, "prompt_version": prompt_version,
                            "batch_id": batch_id, "usage": svar.usage, "stop_reason": svar.stop_reason,
                            "oprettet": time.strftime("%Y-%m-%dT%H:%M:%S")}
     if not svar.ok:
@@ -619,7 +639,7 @@ def praksislinjer(min_udsagn: int = 3, model: str | None = None, mode: str = "ba
             raise ValueError(f"Batch {resume} findes ikke i {llm.batches_fil()}")
         client = client or llm.make_client()
         llm.vent_paa_batch(client, resume, sleep=sleep, maks_ventetid=maks_ventetid, out=out)
-        return _saml_trin2(client, [resume], by_id, rec["model"], rec["prompt_version"], out)
+        return _saml_trin2(client, [resume], by_id, rec["model"], rec["prompt_version"], out, aktive_ids=set(by_id))
 
     todo = [g for g in grupper if force or not _gyldig_gruppe(llm.laes_json(gruppe_fil(g["id"])), g, model)]
     out(f"{len(grupper) - len(todo)} grupper har allerede gyldigt resultat; {len(todo)} skal køres.")
@@ -652,12 +672,12 @@ def praksislinjer(min_udsagn: int = 3, model: str | None = None, mode: str = "ba
                 svar = llm.Svar(False, "api_fejl", f"{type(e).__name__}: {str(e)[:300]}")
             recs.append(_gem_trin2(by_id[gid], svar, model, PROMPT_VERSION_TRIN2, None))
             out(f"  [{n}/{len(reqs)}] {by_id[gid]['navn']}: {recs[-1]['status']}")
-        return _afslut_trin2(recs, [], out)
+        return _afslut_trin2(recs, [], out, aktive_ids=set(by_id))
     bids = llm.opret_batches(client, reqs, trin="praksislinjer", model=model, prompt_version=PROMPT_VERSION_TRIN2)
     out(f"Batches oprettet: {', '.join(bids)} (genoptag med --resume <id>)")
     for b in bids:
         llm.vent_paa_batch(client, b, sleep=sleep, maks_ventetid=maks_ventetid, out=out)
-    return _saml_trin2(client, bids, {g["id"]: g for g in todo}, model, PROMPT_VERSION_TRIN2, out)
+    return _saml_trin2(client, bids, {g["id"]: g for g in todo}, model, PROMPT_VERSION_TRIN2, out, aktive_ids=set(by_id))
 
 
 def arkiver_foraeldede(grupper: list[dict[str, Any]], out=print) -> list[str]:
@@ -678,7 +698,11 @@ def arkiver_foraeldede(grupper: list[dict[str, Any]], out=print) -> list[str]:
 
 
 def _gyldig_gruppe(rec, g, model) -> bool:
-    return er_gyldig(rec, model, PROMPT_VERSION_TRIN2) and rec.get("input_hash") == _input_hash(g)
+    if not er_gyldig(rec, model, PROMPT_VERSION_TRIN2):
+        return False
+    if rec.get("hash_version") == HASH_VERSION:
+        return rec.get("input_hash") == _input_hash(g)
+    return rec.get("input_hash") in (_input_hash(g), _input_hash_v1(g))
 
 
 def _gem_trin2(g, svar, model, version, batch_id) -> dict[str, Any]:
@@ -687,16 +711,32 @@ def _gem_trin2(g, svar, model, version, batch_id) -> dict[str, Any]:
     return rec
 
 
-def _afslut_trin2(recs, mangler, out) -> dict[str, Any]:
+def _ryd_foraeldede_gruppefiler(aktive_ids: set[str]) -> int:
+    """Slet gamle gruppe-JSON-filer fra data/llm/praksislinjer/, som ikke længere svarer til en aktiv klynge/gruppe."""
+    d = llm.llm_dir("praksislinjer")
+    if not d.exists():
+        return 0
+    ryddet = 0
+    for f in d.glob("*.json"):
+        if f.stem not in aktive_ids:
+            f.unlink(missing_ok=True)
+            ryddet += 1
+    return ryddet
+
+
+def _afslut_trin2(recs, mangler, out, aktive_ids: set[str] | None = None) -> dict[str, Any]:
     fejl = {r["id"]: {"type": r.get("fejltype"), "detalje": r.get("fejl")} for r in recs if r["status"] == "fejl"}
     fejl.update({i: {"type": "intet_resultat", "detalje": None} for i in mangler})
     ok = [r for r in recs if r["status"] == "ok"]
     n_linjer = sum(len(r["linjer"]) for r in ok)
-    out(f"Færdig: {len(ok)} grupper → {n_linjer} praksislinjer gemt, {len(fejl)} fejl (kør igen for at genkøre dem).")
-    return {"koert": len(ok), "praksislinjer": n_linjer, "fejl": fejl}
+    ryddet = _ryd_foraeldede_gruppefiler(aktive_ids) if (aktive_ids and not fejl) else 0
+    out(f"Færdig: {len(ok)} grupper → {n_linjer} praksislinjer gemt, {len(fejl)} fejl"
+        + (f", {ryddet} forældede gruppefiler fjernet" if ryddet else "")
+        + (" (kør igen for at genkøre fejl)." if fejl else "."))
+    return {"koert": len(ok), "praksislinjer": n_linjer, "ryddet": ryddet, "fejl": fejl}
 
 
-def _saml_trin2(client, batch_ids, by_id, model, version, out) -> dict[str, Any]:
+def _saml_trin2(client, batch_ids, by_id, model, version, out, aktive_ids: set[str] | None = None) -> dict[str, Any]:
     recs, set_ = [], set()
     sendt = {i for b in batch_ids for i in ((llm.hent_batch_rec(b) or {}).get("custom_ids") or by_id)}
     for b in batch_ids:
@@ -709,4 +749,4 @@ def _saml_trin2(client, batch_ids, by_id, model, version, out) -> dict[str, Any]
             recs.append(_gem_trin2(g, svar, model, version, b))
         llm.gem_batch(b, behandlet=True)
     # kun grupper, der var med i batchen, kan mangle (ved --resume indeholder by_id alle grupper)
-    return _afslut_trin2(recs, [i for i in by_id if i in sendt and i not in set_], out)
+    return _afslut_trin2(recs, [i for i in by_id if i in sendt and i not in set_], out, aktive_ids=aktive_ids)

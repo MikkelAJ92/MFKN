@@ -189,6 +189,88 @@ ALIAS: dict[str, str] = {
     "vinmøllebekendtgørelsen": "vindmøllebekendtgørelsen",
 }
 
+#: Standardforkortelser for kendte retsakter (lagres på Retsakt.forkortelse)
+FORKORTELSER: dict[str, str] = {
+    "miljøbeskyttelsesloven": "MBL",
+    "miljøvurderingsloven": "MVL",
+    "havmiljøloven": "HML",
+    "planloven": "PL",
+    "naturbeskyttelsesloven": "NBL",
+    "husdyrbrugloven": "HBL",
+    "vandforsyningsloven": "VFL",
+    "jordforureningsloven": "JFL",
+    "råstofloven": "RL",
+    "kystbeskyttelsesloven": "KBL",
+    "vandløbsloven": "VLL",
+    "forvaltningsloven": "FVL",
+    "offentlighedsloven": "OFL",
+    "miljøoplysningsloven": "MOL",
+    "mfkn-loven": "MFKNL",
+    "nmkn-loven": "NMKNL",
+    "vvm-direktivet": "VVM",
+    "smv-direktivet": "SMV",
+    "ie-direktivet": "IED",
+    "vandrammedirektivet": "VRD",
+}
+
+#: Forkortelser og korte aliaser (bruges ved eksplicit opslag via normalize_retsakt_navn / queries)
+KORT_ALIAS: dict[str, str] = {
+    "mbl": "miljøbeskyttelsesloven",
+    "mvl": "miljøvurderingsloven",
+    "vvm": "miljøvurderingsloven",
+    "vvm-loven": "miljøvurderingsloven",
+    "hml": "havmiljøloven",
+    "nbl": "naturbeskyttelsesloven",
+    "husdyrbrugsloven": "husdyrbrugloven",
+    "hbl": "husdyrbrugloven",
+    "jfl": "jordforureningsloven",
+    "vfl": "vandforsyningsloven",
+    "vll": "vandløbsloven",
+    "kbl": "kystbeskyttelsesloven",
+    "rl": "råstofloven",
+    "fvl": "forvaltningsloven",
+    "ofl": "offentlighedsloven",
+    "mol": "miljøoplysningsloven",
+    "pl": "planloven",
+    "vvm-bek": "vvm-bekendtgørelsen",
+    "vvm-bekendtgørelse": "vvm-bekendtgørelsen",
+    "habitatbek": "habitatbekendtgørelsen",
+    "mfkn-loven": "mfkn-loven",
+    "mfknl": "mfkn-loven",
+    "nmkn-loven": "nmkn-loven",
+    "nmknl": "nmkn-loven",
+    "klagenævnsloven": "mfkn-loven",
+    "ied": "ie-direktivet",
+    "vrd": "vandrammedirektivet",
+}
+
+#: Kobling fra portalens Lovomraade.navn til de centrale abstrakte retsakter (HOVEDRETSAKT)
+LOVOMRAADE_HOVEDRETSAKT: dict[str, tuple[str, ...]] = {
+    "Havmiljøloven": ("havmiljøloven",),
+    "Miljøbeskyttelsesloven": ("miljøbeskyttelsesloven",),
+    "Miljøvurdering af konkrete projekter": ("miljøvurderingsloven",),
+    "Miljøvurdering af planer og programmer": ("miljøvurderingsloven",),
+    "Husdyrbrugloven": ("husdyrbrugloven",),
+    "Jordforureningsloven": ("jordforureningsloven",),
+    "Kystbeskyttelsesloven": ("kystbeskyttelsesloven",),
+    "Miljømålsloven og vandplanlægningsloven": ("miljømålsloven", "vandplanlægningsloven"),
+    "NBL - beskyttede naturtyper": ("naturbeskyttelsesloven",),
+    "NBL - beskyttelseslinier": ("naturbeskyttelsesloven",),
+    "NBL - fredningsområdet": ("naturbeskyttelsesloven",),
+    "NBL - øvrige": ("naturbeskyttelsesloven",),
+    "Råstofloven": ("råstofloven",),
+    "Skovloven": ("skovloven",),
+    "Vandforsyningsloven": ("vandforsyningsloven",),
+    "Vandløbsloven": ("vandløbsloven",),
+    "Aktindsigt": ("offentlighedsloven", "miljøoplysningsloven"),
+}
+
+#: Historiske retsaktsafløsninger: (ældre_key, nyere_key, år)
+RETSAKT_AFLOEST_AF: tuple[tuple[str, str, int], ...] = (
+    ("vvm-bekendtgørelsen", "miljøvurderingsloven", 2017),
+    ("nmkn-loven", "mfkn-loven", 2017),
+)
+
 #: direktiv-/forordningsnummer (som "92/43", suffix fjernet) -> key
 EU_NUMRE: dict[str, str] = {
     "2011/92": "vvm-direktivet", "85/337": "vvm-direktivet", "2014/52": "vvm-direktivet",
@@ -362,6 +444,10 @@ def pretty_navn(key: str) -> str:
     return key[:1].upper() + key[1:]
 
 
+def forkortelse_for_key(key: str) -> str | None:
+    return FORKORTELSER.get(key)
+
+
 def normalize_ord(word: str) -> str | None:
     """Ét sammensat retsaktsord ('Miljøbeskyttelseslovens', 'VVM-direktivets') -> key; None hvis støj."""
     w = word.strip().lower().strip(".,;:()")
@@ -406,9 +492,13 @@ def normalize_retsakt_navn(name: str) -> tuple[str, str, str] | None:
     s = re.sub(r"\[\d+\]", "", name or "").strip()
     if not s:
         return None
+    low = s.lower()
+    if low in KORT_ALIAS:
+        key = KORT_ALIAS[low]
+        return key, pretty_navn(key), type_for_key(key)
     m = _EU_RE.search(s)
     if m:
-        typ = "forordning" if s.lower().find("forordning") != -1 and s.lower().find("direktiv") == -1 else "direktiv"
+        typ = "forordning" if low.find("forordning") != -1 and low.find("direktiv") == -1 else "direktiv"
         key = eu_key(m.group(1), typ)
         return key, pretty_navn(key), type_for_key(key)
     bare = re.fullmatch(r"(\d{2,4}/\d{1,4})(?:/(?:EU|EF|EØF|EEC))?", s, flags=re.I)

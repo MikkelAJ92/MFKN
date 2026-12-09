@@ -76,6 +76,10 @@ def test_natura_med_navn_og_habitat_fugl():
     o = omr(doc)
     assert o["natura2000:162"].navn == "Skælskør Fjord og havet og kysten mellem Agersø og Glænø"
     assert set(o) == {"natura2000:162", "habitatomraade:H143", "fuglebeskyttelsesomraade:F95", "fuglebeskyttelsesomraade:F96"}
+    assert o["habitatomraade:H143"].del_af == ["natura2000:162"]
+    assert o["fuglebeskyttelsesomraade:F95"].del_af == ["natura2000:162"]
+    assert o["fuglebeskyttelsesomraade:F96"].del_af == ["natura2000:162"]
+    assert o["natura2000:162"].del_af == []
 
 
 def test_habitat_nr_og_ramsar():

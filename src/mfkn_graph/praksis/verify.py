@@ -11,6 +11,7 @@ from ..models import bestemmelse_key
 
 CITAT_MAX_TEGN = 500
 MIN_DEL_MED_UDELADELSE = 8  # hver del af et citat med "…" skal være mindst så lang (ellers matcher alt)
+MAX_UDELADELSE_SPAEND = 2000  # maks. tegnspænd fra start af første del til slut af sidste del ved "…"
 
 _QUOTES = dict.fromkeys(map(ord, "“”„‟«»″\""), '"')
 _QUOTES.update(dict.fromkeys(map(ord, "‘’‚‛′`´"), "'"))
@@ -39,8 +40,8 @@ class CitatResultat:
     for_langt: bool = False
 
 
-def verificer_citat(citat: str, kilde: str) -> CitatResultat:
-    """Findes `citat` ordret i `kilde`? Delene omkring "…" skal findes i rækkefølge."""
+def verificer_citat(citat: str, kilde: str, max_spaend: int = MAX_UDELADELSE_SPAEND) -> CitatResultat:
+    """Findes `citat` ordret i `kilde`? Delene omkring "…" skal findes i rækkefølge og inden for `max_spaend` tegn."""
     for_langt = len(citat or "") > CITAT_MAX_TEGN
     if not citat or not citat.strip():
         return CitatResultat(False, None, "tomt citat", for_langt)
@@ -58,15 +59,33 @@ def verificer_citat(citat: str, kilde: str) -> CitatResultat:
     if len(dele) == 1:  # citat med ledende/afsluttende "…"
         ok = dele[0] in nk
         return CitatResultat(ok, "med_udeladelser" if ok else None, None if ok else "findes ikke i teksten", for_langt)
-    pos = 0
     for p in dele:
         if len(p) < MIN_DEL_MED_UDELADELSE:
             return CitatResultat(False, None, "del af citat mellem udeladelser er for kort til at verificere", for_langt)
-        i = nk.find(p, pos)
-        if i < 0:
-            return CitatResultat(False, None, "del af citatet findes ikke i teksten (i rækkefølge)", for_langt)
-        pos = i + len(p)
-    return CitatResultat(True, "med_udeladelser", None, for_langt)
+    # Prøv fra hver forekomst af første del, så gentagne fraser tidligere i teksten ikke giver falsk negativ,
+    # men kræv at hele citatet samlet ligger inden for max_spaend tegn.
+    fundet_i_raekkefoelge = False
+    start = 0
+    while True:
+        first = nk.find(dele[0], start)
+        if first < 0:
+            break
+        pos = first + len(dele[0])
+        ok = True
+        for p in dele[1:]:
+            i = nk.find(p, pos)
+            if i < 0:
+                ok = False
+                break
+            pos = i + len(p)
+        if ok:
+            fundet_i_raekkefoelge = True
+            if pos - first <= max_spaend:
+                return CitatResultat(True, "med_udeladelser", None, for_langt)
+        start = first + 1
+    if fundet_i_raekkefoelge:
+        return CitatResultat(False, None, f"delene i citatet ligger mere end {max_spaend} tegn fra hinanden", for_langt)
+    return CitatResultat(False, None, "del af citatet findes ikke i teksten (i rækkefølge)", for_langt)
 
 
 # --------------------------------------------------------------------------- bestemmelser
@@ -117,18 +136,25 @@ def berig_bestemmelser(tekster: Iterable[str], graf: bool = True) -> list[dict[s
 
 _JNR = re.compile(r"\b(\d{2}/\d{3,6}|[A-ZÆØÅ]{2,5}-\d{1,3}-\d{3,6})\b")
 _DOM = re.compile(r"\b([CT])\s*[-–]?\s*(\d{1,4})\s*/\s*(\d{2,4})\b", re.I)
+_UFR = re.compile(r"(?<![\wæøåÆØÅ])(?:UfR|U)[. ]?\s?(\d{4})\s?\.\s?(\d{1,4})(/\d)?\s?([HØV])(?![\wæøåÆØÅ])")
 
 
 def parse_henvisninger(tekster: Iterable[str]) -> dict[str, list[str]]:
-    """-> {'jnr': ['23/04985'], 'domme': ['EU:C-461/13']} (kun det der kan genkendes)."""
+    """-> {'jnr': ['23/04985'], 'domme': ['EU:C-461/13', 'UFR:U.2015.123H']} (kun det der kan genkendes)."""
+    from ..extract.refs import norm_eu_sagsnr
+
     jnr: list[str] = []
     domme: list[str] = []
     for t in tekster:
         for m in _DOM.finditer(t):
-            k = f"EU:{m.group(1).upper()}-{m.group(2)}/{m.group(3)}"
+            k = f"EU:{norm_eu_sagsnr(m.group(1), m.group(2), m.group(3))}"
             if k not in domme:
                 domme.append(k)
-        rest = _DOM.sub(" ", t)
+        for m in _UFR.finditer(t):
+            k = f"UFR:U.{m.group(1)}.{m.group(2)}{m.group(3) or ''}{m.group(4)}"
+            if k not in domme:
+                domme.append(k)
+        rest = _UFR.sub(" ", _DOM.sub(" ", t))
         for m in _JNR.finditer(rest):
             if m.group(1) not in jnr:
                 jnr.append(m.group(1))

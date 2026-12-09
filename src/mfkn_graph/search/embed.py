@@ -124,7 +124,12 @@ def _driver(uri, user, password):
 
 def ensure_indexes(session, dim: int) -> None:
     session.run("CREATE CONSTRAINT tekstafsnit_id IF NOT EXISTS FOR (t:Tekstafsnit) REQUIRE t.id IS UNIQUE").consume()
+    session.run("CREATE CONSTRAINT meta_key IF NOT EXISTS FOR (m:Meta) REQUIRE m.key IS UNIQUE").consume()
     session.run("CREATE INDEX tekstafsnit_afg IF NOT EXISTS FOR (t:Tekstafsnit) ON (t.afgoerelse_id)").consume()
+    session.run("CREATE INDEX tekstafsnit_sektionstype IF NOT EXISTS FOR (t:Tekstafsnit) ON (t.sektionstype)").consume()
+    session.run(
+        "CREATE INDEX tekstafsnit_afg_sek IF NOT EXISTS FOR (t:Tekstafsnit) ON (t.afgoerelse_id, t.sektionstype)"
+    ).consume()
     session.run(
         f"CREATE VECTOR INDEX {VECTOR_INDEX} IF NOT EXISTS FOR (t:Tekstafsnit) ON (t.embedding) "
         "OPTIONS {indexConfig: {`vector.dimensions`: $dim, `vector.similarity_function`: 'cosine'}}",
@@ -137,7 +142,7 @@ def ensure_indexes(session, dim: int) -> None:
 def _reset_tekstafsnit(session) -> None:
     """Slet KUN Tekstafsnit-noder og vektorindekset (ved modelskift)."""
     session.run(f"DROP INDEX {VECTOR_INDEX} IF EXISTS").consume()
-    session.run("MATCH (t:Tekstafsnit) CALL { WITH t DETACH DELETE t } IN TRANSACTIONS OF 5000 ROWS").consume()
+    session.run("MATCH (t:Tekstafsnit) CALL (t) { DETACH DELETE t } IN TRANSACTIONS OF 5000 ROWS").consume()
 
 
 _WRITE = """

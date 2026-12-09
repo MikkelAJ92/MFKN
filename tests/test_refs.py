@@ -84,6 +84,8 @@ def test_eu_dom_forskellige_former():
     assert d["EU:C-594/12"].navn == "Digital Rights Ireland" and d["EU:C-594/12"].praemis == "38"
     d = D("Af EU-Domstolens dom i sag C‑127/02, Waddenzee, fremgår at ...")  # non-breaking hyphen
     assert "EU:C-127/02" in d and d["EU:C-127/02"].navn == "Waddenzee"
+    d = D("Jf. EU-Domstolens dom i sag C-0461/2013.")
+    assert "EU:C-461/13" in d and d["EU:C-461/13"].sagsnr == "C-461/13"
 
 
 def test_eu_dom_navn_kun_hvis_navn():
