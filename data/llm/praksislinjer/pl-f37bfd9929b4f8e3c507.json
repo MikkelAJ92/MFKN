@@ -8,34 +8,32 @@
  },
  "antal_udsagn": 5,
  "input_ids": [
-  "aa113b42-4dd7-4137-9e92-7d035d248ff2#rs3",
-  "ce5378b4-5d0a-4f6d-bfdc-b5a09d09ec69#rs4",
   "25f0bed9-6ec8-4be4-a283-4320e5978323#rs6",
   "84abfd80-a3bf-499c-8b64-189c415cacce#rs1",
-  "84abfd80-a3bf-499c-8b64-189c415cacce#rs3"
+  "84abfd80-a3bf-499c-8b64-189c415cacce#rs3",
+  "aa113b42-4dd7-4137-9e92-7d035d248ff2#rs3",
+  "ce5378b4-5d0a-4f6d-bfdc-b5a09d09ec69#rs4"
  ],
- "input_hash": "ba7800b56e44b375",
+ "input_hash": "a583352e3bb9cb3f",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1849,
-  "output_tokens": 2077,
+  "input_tokens": 2149,
+  "output_tokens": 1667,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Naboers og omkringboendes klageberettigelse efter naturbeskyttelsesloven § 86, stk. 1\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at naboer, ejere af omkringliggende ejendomme og beboere i området, som ikke er ansøgere, ikke er klageberettigede over afgørelser efter naturbeskyttelsesloven [aa113b42-4dd7-4137-9e92-7d035d248ff2#rs3] [ce5378b4-5d0a-4f6d-bfdc-b5a09d09ec69#rs4] [25f0bed9-6ec8-4be4-a283-4320e5978323#rs6]. Det gælder både afgørelser om dispensation [aa113b42-4dd7-4137-9e92-7d035d248ff2#rs3] og afgørelser om, hvorvidt et areal er omfattet af § 3 [ce5378b4-5d0a-4f6d-bfdc-b5a09d09ec69#rs4]. Begrundelsen er, at nabohensyn ikke er beskyttet efter naturbeskyttelsesloven [ce5378b4-5d0a-4f6d-bfdc-b5a09d09ec69#rs4]. Afgørende er alene klagerens egenskab af nabo eller beboer uden at være ansøger eller ejer af den omhandlede ejendom. Praksis er sparsom: alle tre udsagn er supplerende bemærkninger, og i 2015-sagen var bemærkningen fremsat i en plansag, hvor der ikke var truffet afgørelse efter naturbeskyttelsesloven [25f0bed9-6ec8-4be4-a283-4320e5978323#rs6].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Synspunktet fra 1998 under den dagældende lov er bekræftet i 2014 og 2015, og input angiver ikke senere lovskift.\",\"ledende\":[\"ce5378b4-5d0a-4f6d-bfdc-b5a09d09ec69#rs4\"],\"stoettende\":[\"aa113b42-4dd7-4137-9e92-7d035d248ff2#rs3\",\"25f0bed9-6ec8-4be4-a283-4320e5978323#rs6\"],\"afvigende\":[]},{\"titel\":\"Klage- og anmeldelsesberettigelse i miljøskadesager (kapitel 11 a) — krav om individuel, væsentlig interesse\",\"gaeldende_praksis\":\"Anmeldelsesberettigelse efter § 77 h og klageret over afgørelser efter kapitel 11 a om miljøskade forudsætter en individuel, væsentlig interesse i sagen, eller at personen er omfattet af de opregnede kategorier i § 86, stk. 1 [84abfd80-a3bf-499c-8b64-189c415cacce#rs1] [84abfd80-a3bf-499c-8b64-189c415cacce#rs3]. En lodsejer eller beboer i eller nær et stort Natura 2000-område (450 km2), hvis interesse i områdets fuglebestand ikke adskiller sig fra andre lodsejeres eller beboeres, har ikke en sådan interesse [84abfd80-a3bf-499c-8b64-189c415cacce#rs1]. Almene interesser i beskyttelse af en fuglebestand varetages gennem organisationernes klageret [84abfd80-a3bf-499c-8b64-189c415cacce#rs3]. Afgørende fakta var områdets størrelse, at klagers interesse ikke var individualiseret, og at klager hverken var adressat, ejer af den omhandlede ejendom eller en forening/organisation. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Bygger på en enkelt afgørelse fra 2017, og input angiver ikke senere lovskift.\",\"ledende\":[\"84abfd80-a3bf-499c-8b64-189c415cacce#rs1\"],\"stoettende\":[\"84abfd80-a3bf-499c-8b64-189c415cacce#rs3\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Naboers og lokale beboeres klageberettigelse over afgørelser efter naturbeskyttelsesloven (§ 86)\",\"gaeldende_praksis\":\"Nævnet har konsekvent lagt til grund, at naboer, ejere af omkringliggende ejendomme og beboere i området, som ikke er ansøgere, ikke er klageberettigede over afgørelser efter naturbeskyttelsesloven. Det gælder både dispensationsafgørelser [aa113b42-4dd7-4137-9e92-7d035d248ff2#rs3] og afgørelser om, hvorvidt et areal er omfattet af § 3 [ce5378b4-5d0a-4f6d-bfdc-b5a09d09ec69#rs4]. Den bærende begrundelse er, at nabohensyn og naboers interesser ikke er beskyttet efter naturbeskyttelsesloven [ce5378b4-5d0a-4f6d-bfdc-b5a09d09ec69#rs4]. Synspunktet er også gentaget som en bemærkning i en plansag, hvor nævnet i øvrigt ikke tog stilling til dispensation fra skovbyggelinjen, fordi der ikke var truffet afgørelse herom [25f0bed9-6ec8-4be4-a283-4320e5978323#rs6]. Afgørende er klagerens status: Er klageren alene nabo, omkringboende eller beboer i området uden at være ansøger, falder klageretten bort. Afgørelsen fra 1998 vedrører den dagældende § 86 [aa113b42-4dd7-4137-9e92-7d035d248ff2#rs3]. Alle udsagnene har supplerende vægt, og ingen af dem indeholder en nærmere analyse af, om en nabo i særlige tilfælde kan have en individuel, væsentlig interesse. Praksis er derfor kun sparsomt begrundet.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"ce5378b4-5d0a-4f6d-bfdc-b5a09d09ec69#rs4\"],\"stoettende\":[\"aa113b42-4dd7-4137-9e92-7d035d248ff2#rs3\",\"25f0bed9-6ec8-4be4-a283-4320e5978323#rs6\"],\"afvigende\":[]},{\"titel\":\"Klage- og anmeldelsesberettigelse ved miljøskade efter naturbeskyttelseslovens kapitel 11 a — krav om individuel, væsentlig interesse\",\"gaeldende_praksis\":\"Både anmeldelsesberettigelse efter § 77 h og klageret over afgørelser efter kapitel 11 a om miljøskade forudsætter, at personen har en individuel, væsentlig interesse i sagen eller er omfattet af de opregnede kategorier i § 86, stk. 1 [84abfd80-a3bf-499c-8b64-189c415cacce#rs1] [84abfd80-a3bf-499c-8b64-189c415cacce#rs3]. Det er ikke tilstrækkeligt at være lodsejer eller beboer i eller nær et stort Natura 2000-område (450 km2), når interessen i områdets fuglebestand ikke adskiller sig fra andre lodsejeres eller beboeres interesse. Kommunen var derfor ikke forpligtet til at træffe afgørelse på baggrund af anmeldelsen [84abfd80-a3bf-499c-8b64-189c415cacce#rs1]. Almene interesser i beskyttelse af en fuglebestand varetages gennem de klageberettigede organisationers klageret, ikke af den enkelte borger [84abfd80-a3bf-499c-8b64-189c415cacce#rs3]. Afgørende fakta var områdets store udstrækning, at interessen var almen, og at klageren hverken var adressat, ejer af den omhandlede ejendom eller en forening eller organisation. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"84abfd80-a3bf-499c-8b64-189c415cacce#rs3\",\"84abfd80-a3bf-499c-8b64-189c415cacce#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Naboers og omkringboendes klageberettigelse efter naturbeskyttelsesloven § 86, stk. 1",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at naboer, ejere af omkringliggende ejendomme og beboere i området, som ikke er ansøgere, ikke er klageberettigede over afgørelser efter naturbeskyttelsesloven [aa113b42-4dd7-4137-9e92-7d035d248ff2#rs3] [ce5378b4-5d0a-4f6d-bfdc-b5a09d09ec69#rs4] [25f0bed9-6ec8-4be4-a283-4320e5978323#rs6]. Det gælder både afgørelser om dispensation [aa113b42-4dd7-4137-9e92-7d035d248ff2#rs3] og afgørelser om, hvorvidt et areal er omfattet af § 3 [ce5378b4-5d0a-4f6d-bfdc-b5a09d09ec69#rs4]. Begrundelsen er, at nabohensyn ikke er beskyttet efter naturbeskyttelsesloven [ce5378b4-5d0a-4f6d-bfdc-b5a09d09ec69#rs4]. Afgørende er alene klagerens egenskab af nabo eller beboer uden at være ansøger eller ejer af den omhandlede ejendom. Praksis er sparsom: alle tre udsagn er supplerende bemærkninger, og i 2015-sagen var bemærkningen fremsat i en plansag, hvor der ikke var truffet afgørelse efter naturbeskyttelsesloven [25f0bed9-6ec8-4be4-a283-4320e5978323#rs6].",
+   "titel": "Naboers og lokale beboeres klageberettigelse over afgørelser efter naturbeskyttelsesloven (§ 86)",
+   "gaeldende_praksis": "Nævnet har konsekvent lagt til grund, at naboer, ejere af omkringliggende ejendomme og beboere i området, som ikke er ansøgere, ikke er klageberettigede over afgørelser efter naturbeskyttelsesloven. Det gælder både dispensationsafgørelser [aa113b42-4dd7-4137-9e92-7d035d248ff2#rs3] og afgørelser om, hvorvidt et areal er omfattet af § 3 [ce5378b4-5d0a-4f6d-bfdc-b5a09d09ec69#rs4]. Den bærende begrundelse er, at nabohensyn og naboers interesser ikke er beskyttet efter naturbeskyttelsesloven [ce5378b4-5d0a-4f6d-bfdc-b5a09d09ec69#rs4]. Synspunktet er også gentaget som en bemærkning i en plansag, hvor nævnet i øvrigt ikke tog stilling til dispensation fra skovbyggelinjen, fordi der ikke var truffet afgørelse herom [25f0bed9-6ec8-4be4-a283-4320e5978323#rs6]. Afgørende er klagerens status: Er klageren alene nabo, omkringboende eller beboer i området uden at være ansøger, falder klageretten bort. Afgørelsen fra 1998 vedrører den dagældende § 86 [aa113b42-4dd7-4137-9e92-7d035d248ff2#rs3]. Alle udsagnene har supplerende vægt, og ingen af dem indeholder en nærmere analyse af, om en nabo i særlige tilfælde kan have en individuel, væsentlig interesse. Praksis er derfor kun sparsomt begrundet.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Synspunktet fra 1998 under den dagældende lov er bekræftet i 2014 og 2015, og input angiver ikke senere lovskift.",
    "ledende": [
     "ce5378b4-5d0a-4f6d-bfdc-b5a09d09ec69#rs4"
    ],
@@ -44,31 +42,20 @@
     "25f0bed9-6ec8-4be4-a283-4320e5978323#rs6"
    ],
    "afvigende": [],
-   "id": "pl-f37bfd9929b4f8e3c507-1",
-   "periode_fra": "1998-01-08",
-   "periode_til": "2015-02-05",
-   "senest_bekraeftet": "2015-02-05",
-   "lovskift_efter": []
+   "id": "pl-f37bfd9929b4f8e3c507-1"
   },
   {
-   "titel": "Klage- og anmeldelsesberettigelse i miljøskadesager (kapitel 11 a) — krav om individuel, væsentlig interesse",
-   "gaeldende_praksis": "Anmeldelsesberettigelse efter § 77 h og klageret over afgørelser efter kapitel 11 a om miljøskade forudsætter en individuel, væsentlig interesse i sagen, eller at personen er omfattet af de opregnede kategorier i § 86, stk. 1 [84abfd80-a3bf-499c-8b64-189c415cacce#rs1] [84abfd80-a3bf-499c-8b64-189c415cacce#rs3]. En lodsejer eller beboer i eller nær et stort Natura 2000-område (450 km2), hvis interesse i områdets fuglebestand ikke adskiller sig fra andre lodsejeres eller beboeres, har ikke en sådan interesse [84abfd80-a3bf-499c-8b64-189c415cacce#rs1]. Almene interesser i beskyttelse af en fuglebestand varetages gennem organisationernes klageret [84abfd80-a3bf-499c-8b64-189c415cacce#rs3]. Afgørende fakta var områdets størrelse, at klagers interesse ikke var individualiseret, og at klager hverken var adressat, ejer af den omhandlede ejendom eller en forening/organisation. Praksis bygger på én afgørelse.",
+   "titel": "Klage- og anmeldelsesberettigelse ved miljøskade efter naturbeskyttelseslovens kapitel 11 a — krav om individuel, væsentlig interesse",
+   "gaeldende_praksis": "Både anmeldelsesberettigelse efter § 77 h og klageret over afgørelser efter kapitel 11 a om miljøskade forudsætter, at personen har en individuel, væsentlig interesse i sagen eller er omfattet af de opregnede kategorier i § 86, stk. 1 [84abfd80-a3bf-499c-8b64-189c415cacce#rs1] [84abfd80-a3bf-499c-8b64-189c415cacce#rs3]. Det er ikke tilstrækkeligt at være lodsejer eller beboer i eller nær et stort Natura 2000-område (450 km2), når interessen i områdets fuglebestand ikke adskiller sig fra andre lodsejeres eller beboeres interesse. Kommunen var derfor ikke forpligtet til at træffe afgørelse på baggrund af anmeldelsen [84abfd80-a3bf-499c-8b64-189c415cacce#rs1]. Almene interesser i beskyttelse af en fuglebestand varetages gennem de klageberettigede organisationers klageret, ikke af den enkelte borger [84abfd80-a3bf-499c-8b64-189c415cacce#rs3]. Afgørende fakta var områdets store udstrækning, at interessen var almen, og at klageren hverken var adressat, ejer af den omhandlede ejendom eller en forening eller organisation. Praksis bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Bygger på en enkelt afgørelse fra 2017, og input angiver ikke senere lovskift.",
    "ledende": [
+    "84abfd80-a3bf-499c-8b64-189c415cacce#rs3",
     "84abfd80-a3bf-499c-8b64-189c415cacce#rs1"
    ],
-   "stoettende": [
-    "84abfd80-a3bf-499c-8b64-189c415cacce#rs3"
-   ],
+   "stoettende": [],
    "afvigende": [],
-   "id": "pl-f37bfd9929b4f8e3c507-2",
-   "periode_fra": "2017-01-30",
-   "periode_til": "2017-01-30",
-   "senest_bekraeftet": "2017-01-30",
-   "lovskift_efter": []
+   "id": "pl-f37bfd9929b4f8e3c507-2"
   }
  ]
 }

@@ -1,0 +1,136 @@
+{
+ "id": "pl-e837b251ec91ce66a1db",
+ "gruppe": {
+  "navn": "bestemmelse:vvm-direktivet art. 2",
+  "type": "bestemmelse",
+  "key": "vvm-direktivet art. 2",
+  "klynge": null
+ },
+ "antal_udsagn": 20,
+ "input_ids": [
+  "07824e14-74b2-4232-806f-4b293373873e#rs1",
+  "09237bb2-5c3b-41a1-997b-d134d3d2adf9#rs1",
+  "0a8994d5-3257-4c07-abaf-bcfa6133332f#rs2",
+  "20ab54ba-0499-47c5-a98c-576e62674718#rs2",
+  "439269c8-9a1e-499d-9e8b-2893c90e8953#rs1",
+  "44de32fe-a745-41c7-92bc-f733c0cab7dd#rs1",
+  "4ad2c6fc-2bf6-4df1-b8ab-0e687b5a3277#rs1",
+  "54de65dc-8326-445a-9021-3f8fd23da8a3#rs1",
+  "78999eaf-4b94-4684-b06d-440fb71e9c0b#rs2",
+  "80d3f6e6-d10f-4cf6-97e6-450a3f09263f#rs2",
+  "8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs3",
+  "abe45311-2344-4d4f-8c37-b51655cea898#rs1",
+  "ac3ab36a-58ec-4d30-bf02-19553be4dafc#rs1",
+  "bab1a8d9-f503-447e-a81b-657141c1d983#rs8",
+  "c110062f-0c4b-4f39-96e4-600e82d3b662#rs2",
+  "c6b4ef84-b6d5-4ddc-b20c-fbc76ecbe63d#rs1",
+  "ca8e26ae-f8ee-49a1-92c6-4c33ad5184c6#rs1",
+  "d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11",
+  "da2f033e-0ce5-4a1d-b4b6-b43f542066b8#rs1",
+  "f7594c80-7238-4a78-8b4f-381fe55ef763#rs1"
+ ],
+ "input_hash": "5cc264c761c7c07a",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 13014,
+  "output_tokens": 7059,
+  "cache_creation_input_tokens": 1701,
+  "cache_read_input_tokens": 0
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Afledte tilladelser, når den screeningsafgørelse eller ikke-omfattet-afgørelse, de bygger på, ophæves\",\"gaeldende_praksis\":\"Nævnet anser en screeningsafgørelse efter VVM- og miljøvurderingsreglerne for at indeholde de nødvendige rammer for to ting: vurderingen af, om en efterfølgende sektortilladelse kan meddeles, og fastsættelsen af vilkår [54de65dc-8326-445a-9021-3f8fd23da8a3#rs1][ca8e26ae-f8ee-49a1-92c6-4c33ad5184c6#rs1][78999eaf-4b94-4684-b06d-440fb71e9c0b#rs2][4ad2c6fc-2bf6-4df1-b8ab-0e687b5a3277#rs1]. Ophæves screeningsafgørelsen, lider den tilladelse, der bygger på den, selv af en væsentlig retlig mangel. Tilladelsen ophæves og hjemvises [09237bb2-5c3b-41a1-997b-d134d3d2adf9#rs1][8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs3].\\n\\nNævnet har også begrundet det med, at det efter ophævelsen er uafklaret, om projektet er miljøvurderingspligtigt. Det kan få betydning for tilladelsens indhold, og der kan derfor ikke meddeles godkendelse, før en eventuel screening er gennemført [439269c8-9a1e-499d-9e8b-2893c90e8953#rs1][c6b4ef84-b6d5-4ddc-b20c-fbc76ecbe63d#rs1]. Det samme gælder, når kommunens afgørelse om, at projektet slet ikke er omfattet af miljøvurderingsloven, ophæves. Her har nævnet fremhævet, at miljøhensyn skal integreres så tidligt, at de kan indgå i tilladelsens udformning [20ab54ba-0499-47c5-a98c-576e62674718#rs2].\\n\\nLinjen anvendes uden forskel på tilladelsestypen:\\n- miljøgodkendelser og tillæg til dem [54de65dc-8326-445a-9021-3f8fd23da8a3#rs1][ca8e26ae-f8ee-49a1-92c6-4c33ad5184c6#rs1][c6b4ef84-b6d5-4ddc-b20c-fbc76ecbe63d#rs1]\\n- udledningstilladelser efter miljøbeskyttelsesloven [8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs3]\\n- vandløbstilladelser [c110062f-0c4b-4f39-96e4-600e82d3b662#rs2][20ab54ba-0499-47c5-a98c-576e62674718#rs2]\\n\\nAfgørende fakta er alene, at tilladelsen var baseret på den screenings- eller omfattethedsafgørelse, som nævnet har ophævet. Det sker ofte samme dag eller kort forinden [4ad2c6fc-2bf6-4df1-b8ab-0e687b5a3277#rs1][78999eaf-4b94-4684-b06d-440fb71e9c0b#rs2]. Nævnet foretager ingen selvstændig prøvelse af den afledte tilladelses indhold.\\n\\nFor den videre behandling gælder:\\n- Som udgangspunkt skal en ny tilladelse afvente ny screening og om nødvendigt miljøkonsekvensvurdering [54de65dc-8326-445a-9021-3f8fd23da8a3#rs1][c110062f-0c4b-4f39-96e4-600e82d3b662#rs2].\\n- I nogle sager har nævnet angivet, at den nye afgørelse skal afvente miljøkonsekvensvurdering og § 25-tilladelse [4ad2c6fc-2bf6-4df1-b8ab-0e687b5a3277#rs1][09237bb2-5c3b-41a1-997b-d134d3d2adf9#rs1]. Udsagnene oplyser ikke, hvorfor formuleringen er forskellig. Den afhænger formentlig af, hvad nævnet konkluderede i den ophævede screeningssag.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"54de65dc-8326-445a-9021-3f8fd23da8a3#rs1\",\"439269c8-9a1e-499d-9e8b-2893c90e8953#rs1\",\"20ab54ba-0499-47c5-a98c-576e62674718#rs2\",\"8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs3\"],\"stoettende\":[\"ca8e26ae-f8ee-49a1-92c6-4c33ad5184c6#rs1\",\"78999eaf-4b94-4684-b06d-440fb71e9c0b#rs2\",\"4ad2c6fc-2bf6-4df1-b8ab-0e687b5a3277#rs1\",\"09237bb2-5c3b-41a1-997b-d134d3d2adf9#rs1\",\"c110062f-0c4b-4f39-96e4-600e82d3b662#rs2\",\"c6b4ef84-b6d5-4ddc-b20c-fbc76ecbe63d#rs1\"],\"afvigende\":[]},{\"titel\":\"Tilladelser til integrerede delaktiviteter, når § 25-tilladelsen til hovedprojektet ophæves\",\"gaeldende_praksis\":\"Udgør en aktivitet, der kræver tilladelse efter anden lovgivning, en integreret del af et projekt med § 25-tilladelse efter miljøvurderingsloven, forudsætter delaktivitetens tilladelse en gyldig stillingtagen efter miljøvurderingsreglerne. Det gælder fx udledning efter miljøbeskyttelseslovens § 28 og reinjicering af grundvand efter § 19. Ophæves § 25-tilladelsen på grund af en væsentlig retlig mangel, lider den afledte tilladelse selv af en væsentlig retlig mangel og ophæves og hjemvises [44de32fe-a745-41c7-92bc-f733c0cab7dd#rs1][da2f033e-0ce5-4a1d-b4b6-b43f542066b8#rs1][f7594c80-7238-4a78-8b4f-381fe55ef763#rs1][07824e14-74b2-4232-806f-4b293373873e#rs1].\\n\\nNævnet har lagt vægt på tre forhold:\\n- Miljøhensyn skal inddrages på så tidligt et stadie som muligt.\\n- § 25-tilladelsen indeholder rammerne for vurderingen af og vilkårene for den afledte tilladelse.\\n- Tilknyttede anlægsarbejder må efter Kommissionens fortolkningsnote først godkendes efter en miljøvurderingsproces for det samlede projekt, også selv om de ikke i sig selv er omfattet af reglerne [44de32fe-a745-41c7-92bc-f733c0cab7dd#rs1][f7594c80-7238-4a78-8b4f-381fe55ef763#rs1].\\n\\nAfgørende fakta er, at delaktiviteten er en integreret del af hovedprojektet, og at § 25-tilladelsen er ophævet. En ny tilladelse skal afvente en eventuel ny § 25-tilladelse [da2f033e-0ce5-4a1d-b4b6-b43f542066b8#rs1][07824e14-74b2-4232-806f-4b293373873e#rs1].\\n\\nPraksis er konsistent, men grundlaget er smalt. Tre af de fire afgørelser angår vejprojektet med en ny forbindelsesvej. To af dem bygger på samme ophævelse af § 25-tilladelsen af 23. juni 2026 [f7594c80-7238-4a78-8b4f-381fe55ef763#rs1][07824e14-74b2-4232-806f-4b293373873e#rs1]. Linjen svarer i begrundelsen til nævnets praksis om afledte tilladelser ved ophævede screeningsafgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"44de32fe-a745-41c7-92bc-f733c0cab7dd#rs1\",\"da2f033e-0ce5-4a1d-b4b6-b43f542066b8#rs1\",\"f7594c80-7238-4a78-8b4f-381fe55ef763#rs1\"],\"stoettende\":[\"07824e14-74b2-4232-806f-4b293373873e#rs1\"],\"afvigende\":[]},{\"titel\":\"Projektafgrænsning ved screening – tilknyttede anlægsarbejder og forbud mod projektopdeling\",\"gaeldende_praksis\":\"Ved screening skal myndigheden vurdere projektet som helhed, ud fra hele projektets dimensioner og udformning. Et projekt må ikke opdeles, så delene eller helheden undtages fra vurdering [0a8994d5-3257-4c07-abaf-bcfa6133332f#rs2][80d3f6e6-d10f-4cf6-97e6-450a3f09263f#rs2].\\n\\nTilknyttede anlægsarbejder, som er en forudsætning for at etablere hovedprojektet, er en integreret del af det. Ved en lynladestation var det fx omlægning af kabler, fjernelse af forurenet jord og bortskaffelse af betonplader. Udelades deres påvirkning af screeningen, er det en væsentlig retlig mangel [0a8994d5-3257-4c07-abaf-bcfa6133332f#rs2].\\n\\nVed flere projekter afgør nævnet, om de er nødvendige forudsætninger for hinanden eller accessoriske og undværlige. Projekter, der kan realiseres selvstændigt, er ikke nødvendigt forbundne og kræver ikke fælles vurdering. Det gjaldt skovrejsning og et ikke-aktuelt solcelleanlæg på samme ejendom [80d3f6e6-d10f-4cf6-97e6-450a3f09263f#rs2].\\n\\nForskellen i udfald forklares af fakta: om det ene element er en forudsætning for det andet, og om der foreligger aktuelle planer. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"0a8994d5-3257-4c07-abaf-bcfa6133332f#rs2\",\"80d3f6e6-d10f-4cf6-97e6-450a3f09263f#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Vilkår i VVM-tilladelse/§ 25-tilladelse – pligt og bestemthed\",\"gaeldende_praksis\":\"Hverken VVM-direktivet eller de danske regler kræver, at tilladelsen regulerer alle forhold, der er vurderet i VVM-redegørelsen eller miljørapporten. Der er heller ikke krav om, at væsentlige påvirkninger skal kunne fjernes eller reduceres. Der er alene pligt til at fastsætte vilkår, som er en forudsætning for accept af projektet [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11][bab1a8d9-f503-447e-a81b-657141c1d983#rs8].\\n\\nVilkårsfastsættelsen beror på en konkret vurdering under de sædvanlige betingelser, herunder proportionalitet. Nævnet tilsidesætter ikke myndighedens vilkårsvalg uden grundlag [bab1a8d9-f503-447e-a81b-657141c1d983#rs8].\\n\\nVilkår skal dog være tilstrækkeligt bestemte. Nævnet har ændret eller slettet vagt formulerede vilkår:\\n- et placeringsvilkår for vindmøller med forbeholdet \\\"i al væsentlighed\\\", hvor placeringen fremgik af kortbilag og koordinater [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11]\\n- et vilkår om at undgå transporter, når skolebusser kører, hvor køreplaner kunne rekvireres [bab1a8d9-f503-447e-a81b-657141c1d983#rs8]\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11\",\"bab1a8d9-f503-447e-a81b-657141c1d983#rs8\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Overgang fra midlertidigt til permanent plangrundlag som relevant ændring, der udløser screening\",\"gaeldende_praksis\":\"Nævnet har fortolket VVM-reglerne i lyset af VVM-direktivet og EF-domstolens praksis. Efter den praksis kan en ny tilladelse til driften af en allerede godkendt virksomhed udløse krav om miljøvurdering, selv om tilladelsen alene er formel [abe45311-2344-4d4f-8c37-b51655cea898#rs1].\\n\\nEn lokalplan, der gav permanent plangrundlag for en virksomhed hidtil drevet på midlertidige landzonetilladelser, blev efter en samlet vurdering anset for en relevant ændring, der krævede screening. Det gjaldt, selv om der ikke skete fysiske ændringer [abe45311-2344-4d4f-8c37-b51655cea898#rs1].\\n\\nAfgørende var tre forhold:\\n- De midlertidige tilladelser var givet med henblik på afvikling.\\n- Den fortsatte drift afhang af en ny tilladelse efter planloven.\\n- Virksomheden var bekendt med den midlertidige karakter.\\n\\nDer er tale om én ældre afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"abe45311-2344-4d4f-8c37-b51655cea898#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Nævnets kompetence over afgørelser om undtagelse efter miljøvurderingslovens § 4, stk. 4\",\"gaeldende_praksis\":\"Nævnets klagekompetence efter miljøvurderingslovens § 49, stk. 1, omfatter retlige spørgsmål i tre typer afgørelser: screeningsafgørelser efter § 21, § 25-tilladelser og tilsynsafgørelser efter § 46. En afgørelse om at undtage et bilag 1- eller bilag 2-projekt fra lovens bestemmelser efter § 4, stk. 4 (VVM-direktivets art. 2, stk. 4) falder uden for kompetencen. Klagen afvises [ac3ab36a-58ec-4d30-bf02-19553be4dafc#rs1].\\n\\nDe faktiske forhold i sagen var, at afgørelsen var offentliggjort, og at Kommissionen var notificeret og havde konkluderet, at betingelserne var fulgt. Afvisningen bygger dog på kompetencebestemmelsen. Der er kun én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"ac3ab36a-58ec-4d30-bf02-19553be4dafc#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Afledte tilladelser, når den screeningsafgørelse eller ikke-omfattet-afgørelse, de bygger på, ophæves",
+   "gaeldende_praksis": "Nævnet anser en screeningsafgørelse efter VVM- og miljøvurderingsreglerne for at indeholde de nødvendige rammer for to ting: vurderingen af, om en efterfølgende sektortilladelse kan meddeles, og fastsættelsen af vilkår [54de65dc-8326-445a-9021-3f8fd23da8a3#rs1][ca8e26ae-f8ee-49a1-92c6-4c33ad5184c6#rs1][78999eaf-4b94-4684-b06d-440fb71e9c0b#rs2][4ad2c6fc-2bf6-4df1-b8ab-0e687b5a3277#rs1]. Ophæves screeningsafgørelsen, lider den tilladelse, der bygger på den, selv af en væsentlig retlig mangel. Tilladelsen ophæves og hjemvises [09237bb2-5c3b-41a1-997b-d134d3d2adf9#rs1][8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs3].\n\nNævnet har også begrundet det med, at det efter ophævelsen er uafklaret, om projektet er miljøvurderingspligtigt. Det kan få betydning for tilladelsens indhold, og der kan derfor ikke meddeles godkendelse, før en eventuel screening er gennemført [439269c8-9a1e-499d-9e8b-2893c90e8953#rs1][c6b4ef84-b6d5-4ddc-b20c-fbc76ecbe63d#rs1]. Det samme gælder, når kommunens afgørelse om, at projektet slet ikke er omfattet af miljøvurderingsloven, ophæves. Her har nævnet fremhævet, at miljøhensyn skal integreres så tidligt, at de kan indgå i tilladelsens udformning [20ab54ba-0499-47c5-a98c-576e62674718#rs2].\n\nLinjen anvendes uden forskel på tilladelsestypen:\n- miljøgodkendelser og tillæg til dem [54de65dc-8326-445a-9021-3f8fd23da8a3#rs1][ca8e26ae-f8ee-49a1-92c6-4c33ad5184c6#rs1][c6b4ef84-b6d5-4ddc-b20c-fbc76ecbe63d#rs1]\n- udledningstilladelser efter miljøbeskyttelsesloven [8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs3]\n- vandløbstilladelser [c110062f-0c4b-4f39-96e4-600e82d3b662#rs2][20ab54ba-0499-47c5-a98c-576e62674718#rs2]\n\nAfgørende fakta er alene, at tilladelsen var baseret på den screenings- eller omfattethedsafgørelse, som nævnet har ophævet. Det sker ofte samme dag eller kort forinden [4ad2c6fc-2bf6-4df1-b8ab-0e687b5a3277#rs1][78999eaf-4b94-4684-b06d-440fb71e9c0b#rs2]. Nævnet foretager ingen selvstændig prøvelse af den afledte tilladelses indhold.\n\nFor den videre behandling gælder:\n- Som udgangspunkt skal en ny tilladelse afvente ny screening og om nødvendigt miljøkonsekvensvurdering [54de65dc-8326-445a-9021-3f8fd23da8a3#rs1][c110062f-0c4b-4f39-96e4-600e82d3b662#rs2].\n- I nogle sager har nævnet angivet, at den nye afgørelse skal afvente miljøkonsekvensvurdering og § 25-tilladelse [4ad2c6fc-2bf6-4df1-b8ab-0e687b5a3277#rs1][09237bb2-5c3b-41a1-997b-d134d3d2adf9#rs1]. Udsagnene oplyser ikke, hvorfor formuleringen er forskellig. Den afhænger formentlig af, hvad nævnet konkluderede i den ophævede screeningssag.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "54de65dc-8326-445a-9021-3f8fd23da8a3#rs1",
+    "439269c8-9a1e-499d-9e8b-2893c90e8953#rs1",
+    "20ab54ba-0499-47c5-a98c-576e62674718#rs2",
+    "8cad826e-67b6-49f3-b2f0-aa9b85eb85a7#rs3"
+   ],
+   "stoettende": [
+    "ca8e26ae-f8ee-49a1-92c6-4c33ad5184c6#rs1",
+    "78999eaf-4b94-4684-b06d-440fb71e9c0b#rs2",
+    "4ad2c6fc-2bf6-4df1-b8ab-0e687b5a3277#rs1",
+    "09237bb2-5c3b-41a1-997b-d134d3d2adf9#rs1",
+    "c110062f-0c4b-4f39-96e4-600e82d3b662#rs2",
+    "c6b4ef84-b6d5-4ddc-b20c-fbc76ecbe63d#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-e837b251ec91ce66a1db-1"
+  },
+  {
+   "titel": "Tilladelser til integrerede delaktiviteter, når § 25-tilladelsen til hovedprojektet ophæves",
+   "gaeldende_praksis": "Udgør en aktivitet, der kræver tilladelse efter anden lovgivning, en integreret del af et projekt med § 25-tilladelse efter miljøvurderingsloven, forudsætter delaktivitetens tilladelse en gyldig stillingtagen efter miljøvurderingsreglerne. Det gælder fx udledning efter miljøbeskyttelseslovens § 28 og reinjicering af grundvand efter § 19. Ophæves § 25-tilladelsen på grund af en væsentlig retlig mangel, lider den afledte tilladelse selv af en væsentlig retlig mangel og ophæves og hjemvises [44de32fe-a745-41c7-92bc-f733c0cab7dd#rs1][da2f033e-0ce5-4a1d-b4b6-b43f542066b8#rs1][f7594c80-7238-4a78-8b4f-381fe55ef763#rs1][07824e14-74b2-4232-806f-4b293373873e#rs1].\n\nNævnet har lagt vægt på tre forhold:\n- Miljøhensyn skal inddrages på så tidligt et stadie som muligt.\n- § 25-tilladelsen indeholder rammerne for vurderingen af og vilkårene for den afledte tilladelse.\n- Tilknyttede anlægsarbejder må efter Kommissionens fortolkningsnote først godkendes efter en miljøvurderingsproces for det samlede projekt, også selv om de ikke i sig selv er omfattet af reglerne [44de32fe-a745-41c7-92bc-f733c0cab7dd#rs1][f7594c80-7238-4a78-8b4f-381fe55ef763#rs1].\n\nAfgørende fakta er, at delaktiviteten er en integreret del af hovedprojektet, og at § 25-tilladelsen er ophævet. En ny tilladelse skal afvente en eventuel ny § 25-tilladelse [da2f033e-0ce5-4a1d-b4b6-b43f542066b8#rs1][07824e14-74b2-4232-806f-4b293373873e#rs1].\n\nPraksis er konsistent, men grundlaget er smalt. Tre af de fire afgørelser angår vejprojektet med en ny forbindelsesvej. To af dem bygger på samme ophævelse af § 25-tilladelsen af 23. juni 2026 [f7594c80-7238-4a78-8b4f-381fe55ef763#rs1][07824e14-74b2-4232-806f-4b293373873e#rs1]. Linjen svarer i begrundelsen til nævnets praksis om afledte tilladelser ved ophævede screeningsafgørelser.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "44de32fe-a745-41c7-92bc-f733c0cab7dd#rs1",
+    "da2f033e-0ce5-4a1d-b4b6-b43f542066b8#rs1",
+    "f7594c80-7238-4a78-8b4f-381fe55ef763#rs1"
+   ],
+   "stoettende": [
+    "07824e14-74b2-4232-806f-4b293373873e#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-e837b251ec91ce66a1db-2"
+  },
+  {
+   "titel": "Projektafgrænsning ved screening – tilknyttede anlægsarbejder og forbud mod projektopdeling",
+   "gaeldende_praksis": "Ved screening skal myndigheden vurdere projektet som helhed, ud fra hele projektets dimensioner og udformning. Et projekt må ikke opdeles, så delene eller helheden undtages fra vurdering [0a8994d5-3257-4c07-abaf-bcfa6133332f#rs2][80d3f6e6-d10f-4cf6-97e6-450a3f09263f#rs2].\n\nTilknyttede anlægsarbejder, som er en forudsætning for at etablere hovedprojektet, er en integreret del af det. Ved en lynladestation var det fx omlægning af kabler, fjernelse af forurenet jord og bortskaffelse af betonplader. Udelades deres påvirkning af screeningen, er det en væsentlig retlig mangel [0a8994d5-3257-4c07-abaf-bcfa6133332f#rs2].\n\nVed flere projekter afgør nævnet, om de er nødvendige forudsætninger for hinanden eller accessoriske og undværlige. Projekter, der kan realiseres selvstændigt, er ikke nødvendigt forbundne og kræver ikke fælles vurdering. Det gjaldt skovrejsning og et ikke-aktuelt solcelleanlæg på samme ejendom [80d3f6e6-d10f-4cf6-97e6-450a3f09263f#rs2].\n\nForskellen i udfald forklares af fakta: om det ene element er en forudsætning for det andet, og om der foreligger aktuelle planer. Praksis er sparsom.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "0a8994d5-3257-4c07-abaf-bcfa6133332f#rs2",
+    "80d3f6e6-d10f-4cf6-97e6-450a3f09263f#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-e837b251ec91ce66a1db-3"
+  },
+  {
+   "titel": "Vilkår i VVM-tilladelse/§ 25-tilladelse – pligt og bestemthed",
+   "gaeldende_praksis": "Hverken VVM-direktivet eller de danske regler kræver, at tilladelsen regulerer alle forhold, der er vurderet i VVM-redegørelsen eller miljørapporten. Der er heller ikke krav om, at væsentlige påvirkninger skal kunne fjernes eller reduceres. Der er alene pligt til at fastsætte vilkår, som er en forudsætning for accept af projektet [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11][bab1a8d9-f503-447e-a81b-657141c1d983#rs8].\n\nVilkårsfastsættelsen beror på en konkret vurdering under de sædvanlige betingelser, herunder proportionalitet. Nævnet tilsidesætter ikke myndighedens vilkårsvalg uden grundlag [bab1a8d9-f503-447e-a81b-657141c1d983#rs8].\n\nVilkår skal dog være tilstrækkeligt bestemte. Nævnet har ændret eller slettet vagt formulerede vilkår:\n- et placeringsvilkår for vindmøller med forbeholdet \"i al væsentlighed\", hvor placeringen fremgik af kortbilag og koordinater [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11]\n- et vilkår om at undgå transporter, når skolebusser kører, hvor køreplaner kunne rekvireres [bab1a8d9-f503-447e-a81b-657141c1d983#rs8]",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11",
+    "bab1a8d9-f503-447e-a81b-657141c1d983#rs8"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-e837b251ec91ce66a1db-4"
+  },
+  {
+   "titel": "Overgang fra midlertidigt til permanent plangrundlag som relevant ændring, der udløser screening",
+   "gaeldende_praksis": "Nævnet har fortolket VVM-reglerne i lyset af VVM-direktivet og EF-domstolens praksis. Efter den praksis kan en ny tilladelse til driften af en allerede godkendt virksomhed udløse krav om miljøvurdering, selv om tilladelsen alene er formel [abe45311-2344-4d4f-8c37-b51655cea898#rs1].\n\nEn lokalplan, der gav permanent plangrundlag for en virksomhed hidtil drevet på midlertidige landzonetilladelser, blev efter en samlet vurdering anset for en relevant ændring, der krævede screening. Det gjaldt, selv om der ikke skete fysiske ændringer [abe45311-2344-4d4f-8c37-b51655cea898#rs1].\n\nAfgørende var tre forhold:\n- De midlertidige tilladelser var givet med henblik på afvikling.\n- Den fortsatte drift afhang af en ny tilladelse efter planloven.\n- Virksomheden var bekendt med den midlertidige karakter.\n\nDer er tale om én ældre afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "abe45311-2344-4d4f-8c37-b51655cea898#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-e837b251ec91ce66a1db-5"
+  },
+  {
+   "titel": "Nævnets kompetence over afgørelser om undtagelse efter miljøvurderingslovens § 4, stk. 4",
+   "gaeldende_praksis": "Nævnets klagekompetence efter miljøvurderingslovens § 49, stk. 1, omfatter retlige spørgsmål i tre typer afgørelser: screeningsafgørelser efter § 21, § 25-tilladelser og tilsynsafgørelser efter § 46. En afgørelse om at undtage et bilag 1- eller bilag 2-projekt fra lovens bestemmelser efter § 4, stk. 4 (VVM-direktivets art. 2, stk. 4) falder uden for kompetencen. Klagen afvises [ac3ab36a-58ec-4d30-bf02-19553be4dafc#rs1].\n\nDe faktiske forhold i sagen var, at afgørelsen var offentliggjort, og at Kommissionen var notificeret og havde konkluderet, at betingelserne var fulgt. Afvisningen bygger dog på kompetencebestemmelsen. Der er kun én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "ac3ab36a-58ec-4d30-bf02-19553be4dafc#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-e837b251ec91ce66a1db-6"
+  }
+ ]
+}

@@ -8,97 +8,83 @@
  },
  "antal_udsagn": 17,
  "input_ids": [
-  "17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs2",
-  "4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2",
-  "25038dec-40e4-421b-b1c1-778f06f21663#rs1",
-  "5b1b9068-9c8f-4b7c-ab57-8c71ae58450a#rs1",
-  "a48bbac6-e099-450a-bb2c-01acc234adaf#rs1",
-  "c8deefc3-b57c-4307-8206-143591dc0ad9#rs1",
-  "633ac513-ab44-4c25-aa81-b9bdc99afecd#rs1",
-  "6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs1",
-  "2c1fff0d-fb3d-42cc-9eee-260abdcb8234#rs1",
-  "dad64afe-c96f-4ad8-83bf-b9d0e13a7209#rs1",
   "02f54ee3-d90f-4ecd-af96-fe9162aa29db#rs1",
-  "693cb03d-7b24-4121-888f-d9553c1e8bf3#rs2",
-  "8ca021ef-7a86-4aa7-aa9e-fd17b716784c#rs2",
   "11736fb6-df26-429c-940d-4f13fd040599#rs2",
-  "afb9581d-5932-4558-8192-02eb10c9635d#rs2",
+  "17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs2",
+  "25038dec-40e4-421b-b1c1-778f06f21663#rs1",
+  "2c1fff0d-fb3d-42cc-9eee-260abdcb8234#rs1",
+  "4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2",
+  "5b1b9068-9c8f-4b7c-ab57-8c71ae58450a#rs1",
+  "633ac513-ab44-4c25-aa81-b9bdc99afecd#rs1",
+  "693cb03d-7b24-4121-888f-d9553c1e8bf3#rs2",
+  "6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs1",
+  "8ca021ef-7a86-4aa7-aa9e-fd17b716784c#rs2",
   "953d0d89-97ac-47d5-95a0-3765762d046b#rs1",
-  "c34649e5-6249-4d05-94cc-3130a5ada56a#rs1"
+  "a48bbac6-e099-450a-bb2c-01acc234adaf#rs1",
+  "afb9581d-5932-4558-8192-02eb10c9635d#rs2",
+  "c34649e5-6249-4d05-94cc-3130a5ada56a#rs1",
+  "c8deefc3-b57c-4307-8206-143591dc0ad9#rs1",
+  "dad64afe-c96f-4ad8-83bf-b9d0e13a7209#rs1"
  ],
- "input_hash": "77a55b94c3b25e88",
+ "input_hash": "7756bc77ce6d8347",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 11318,
-  "output_tokens": 5257,
+  "input_tokens": 11693,
+  "output_tokens": 4095,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Afslag på jordvarmeanlæg, der opfylder bekendtgørelsens krav – krav om konkret risikovurdering\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at miljøbeskyttelseslovens § 19 sammenholdt med jordvarmebekendtgørelsen betyder, at der som udgangspunkt kan gives tilladelse til jordvarmeanlæg, der opfylder bekendtgørelsens krav til placering og konstruktion [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [633ac513-ab44-4c25-aa81-b9bdc99afecd#rs1] [c34649e5-6249-4d05-94cc-3130a5ada56a#rs1]. I én afgørelse er udgangspunktet formuleret som, at der skal gives tilladelse [dad64afe-c96f-4ad8-83bf-b9d0e13a7209#rs1]. Kommunen kan kun give afslag, hvis to betingelser er opfyldt. For det første skal afslaget bygge på en konkret vurdering af risikoen for forurening af jord eller grundvand på netop den lokalitet, hvor anlægget ønskes etableret. For det andet må risikoen ikke kunne imødegås ved skærpede afstandskrav eller vilkår om særlig indretning efter bekendtgørelsens § 11, stk. 3 [5b1b9068-9c8f-4b7c-ab57-8c71ae58450a#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1] [6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs1] [2c1fff0d-fb3d-42cc-9eee-260abdcb8234#rs1] [953d0d89-97ac-47d5-95a0-3765762d046b#rs1]. En begrundelse, der blot henviser til en generel, mulig risiko, kan ikke bære et afslag. Sådanne afslag er ophævet og hjemvist. Det gælder ved henvisning til: (a) at terrænnære grundvandsmagasiner sandsynligvis er forurenet med DMS fra træbygninger, som et dybt anlæg eventuelt kan sprede til dybere kalklag med drikkevandsindvinding [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [5b1b9068-9c8f-4b7c-ab57-8c71ae58450a#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1] [633ac513-ab44-4c25-aa81-b9bdc99afecd#rs1] [6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs1]; (b) at ejendommen ligger i et område med drikkevandsinteresser uden aktuel indvinding, og at der trods vilkår fortsat ville være en lille risiko [c8deefc3-b57c-4307-8206-143591dc0ad9#rs1]; (c) grundvandsmagasinets generelle sårbarhed og strømningsretning [953d0d89-97ac-47d5-95a0-3765762d046b#rs1] [c34649e5-6249-4d05-94cc-3130a5ada56a#rs1]. Afgørende har været, at kommunen ikke havde foretaget en lokalitetsspecifik risikovurdering og ikke havde overvejet skærpede afstandskrav eller særlige vilkår. Alle sager angik dybe anlæg omfattet af § 2, nr. 1 og 4. Mange af sagerne er parallelsager om samme DMS-problemstilling. Praksis viser derfor, hvad der ikke er tilstrækkeligt, men ingen af udsagnene viser et eksempel på en konkret vurdering, der har kunnet bære et afslag.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"25038dec-40e4-421b-b1c1-778f06f21663#rs1\",\"c8deefc3-b57c-4307-8206-143591dc0ad9#rs1\",\"c34649e5-6249-4d05-94cc-3130a5ada56a#rs1\"],\"stoettende\":[\"5b1b9068-9c8f-4b7c-ab57-8c71ae58450a#rs1\",\"a48bbac6-e099-450a-bb2c-01acc234adaf#rs1\",\"633ac513-ab44-4c25-aa81-b9bdc99afecd#rs1\",\"6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs1\",\"2c1fff0d-fb3d-42cc-9eee-260abdcb8234#rs1\",\"dad64afe-c96f-4ad8-83bf-b9d0e13a7209#rs1\",\"953d0d89-97ac-47d5-95a0-3765762d046b#rs1\"],\"afvigende\":[]},{\"titel\":\"Afstandskrav til almen vandforsyning (§ 9) – ingen hjemmel til tilladelse ved overskridelse\",\"gaeldende_praksis\":\"Ingen del af et jordvarmeanlæg må ligge inden for afstandskravene i jordvarmebekendtgørelsens § 9. Er afstandskravet til en almen vandforsyning ikke overholdt, er der ikke hjemmel til at meddele tilladelse efter miljøbeskyttelseslovens § 19. Nævnet ophæver derfor meddelte tilladelser [8ca021ef-7a86-4aa7-aa9e-fd17b716784c#rs2] [11736fb6-df26-429c-940d-4f13fd040599#rs2] [afb9581d-5932-4558-8192-02eb10c9635d#rs2] og stadfæster i realiteten kommunale afslag [693cb03d-7b24-4121-888f-d9553c1e8bf3#rs2]. Afstanden regnes også til vandforsyningens ledninger, både hovedledninger, forsyningsledninger og stikledninger. Det gælder både terrænnære anlæg [8ca021ef-7a86-4aa7-aa9e-fd17b716784c#rs2] og dybe anlæg (§ 9, stk. 3 og 5) [693cb03d-7b24-4121-888f-d9553c1e8bf3#rs2] [afb9581d-5932-4558-8192-02eb10c9635d#rs2]. Et vilkår om en kortere afstand, fx 2,5 m til hovedledningen, kan ikke lovliggøre en tilladelse [8ca021ef-7a86-4aa7-aa9e-fd17b716784c#rs2]. En vandforsyning, der forsyner mere end 10 ejendomme, er almen [693cb03d-7b24-4121-888f-d9553c1e8bf3#rs2] [afb9581d-5932-4558-8192-02eb10c9635d#rs2]. I alle sagerne lå anlægget under minimumsafstanden på 50 m, nemlig mellem ca. 6 og 18 m fra ledningen. I samme retning har nævnet fastslået, at kommunen af egen drift skal genoptage en meddelt tilladelse, når nye oplysninger viser, at anlægget ligger under 50 m fra en drikkevandsboring, så vilkår og afstandskrav ikke overholdes. Kommunens opfattelse af, at afstandskravet kunne lempes efter § 11, kunne ikke begrunde et afslag på genoptagelse [02f54ee3-d90f-4ecd-af96-fe9162aa29db#rs1]. Udsagnene tager ikke stilling til, hvor langt en lempelse efter § 11 rækker.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"8ca021ef-7a86-4aa7-aa9e-fd17b716784c#rs2\",\"afb9581d-5932-4558-8192-02eb10c9635d#rs2\",\"02f54ee3-d90f-4ecd-af96-fe9162aa29db#rs1\"],\"stoettende\":[\"693cb03d-7b24-4121-888f-d9553c1e8bf3#rs2\",\"11736fb6-df26-429c-940d-4f13fd040599#rs2\"],\"afvigende\":[]},{\"titel\":\"Fordeling af oplysningspligt og hydrogeologisk vurdering mellem ansøger og kommune\",\"gaeldende_praksis\":\"Ansøgerens oplysningspligt efter § 5 omfatter anlæggets placering, tekniske udformning og de anvendte kemiske stoffer. Den hydrogeologiske vurdering er kommunens opgave. Nævnet har derfor kritiseret, at en kommune stillede krav om en hydrogeologisk risikovurdering fra ansøgeren som betingelse for tilladelsen [17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs2]. Når afstanden til et alment vandindvindingsanlæg var under 300 m, påhvilede det kommunen at foretage en konkret hydrogeologisk vurdering af, om afstandskravet kunne nedsættes. Vurderingen kan foretages ud fra almindeligt tilgængelige oplysninger som Jupiter-databasen, indvindingsmængder og data om grundvandsdannelse. Var vurderingen utilstrækkelig, blev et afslag ophævet og sagen hjemvist. I den sag havde ansøgeren indgivet de oplysninger, § 5 kræver [4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2]. Begge afgørelser er truffet efter den tidligere jordvarmebekendtgørelse fra 2006, hvor den hydrogeologiske vurdering og nedsættelse af afstandskrav var reguleret i § 8. Tankegangen om, at kommunen selv skal foretage en konkret vurdering, går dog igen i nævnets nyere praksis om afslag.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger alene på afgørelser fra 2009 efter jordvarmebekendtgørelsen fra 2006, og nyere udsagn bekræfter ikke direkte fordelingen af vurderingspligten under den gældende bekendtgørelse.\",\"ledende\":[\"4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2\"],\"stoettende\":[\"17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs2\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Afslag på jordvarmeanlæg, der opfylder bekendtgørelsens krav – krav om konkret risikovurdering\",\"gaeldende_praksis\":\"Nævnet fortolker miljøbeskyttelseslovens § 19 sammenholdt med jordvarmebekendtgørelsen således, at der som udgangspunkt kan, og i nogle formuleringer skal, gives tilladelse til jordvarmeanlæg, der opfylder bekendtgørelsens krav til placering og konstruktion [c8deefc3-b57c-4307-8206-143591dc0ad9#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1] [dad64afe-c96f-4ad8-83bf-b9d0e13a7209#rs1] [953d0d89-97ac-47d5-95a0-3765762d046b#rs1]. Afslag kan kun gives, hvis det bygger på en konkret vurdering af risikoen for forurening af jord eller grundvand på den ansøgte lokalitet, og hvis risikoen ikke kan imødegås ved skærpede afstandskrav eller vilkår om særlig indretning efter bekendtgørelsens § 11, stk. 3 [2c1fff0d-fb3d-42cc-9eee-260abdcb8234#rs1] [c34649e5-6249-4d05-94cc-3130a5ada56a#rs1]. En begrundelse, der blot henviser til en generel, mulig risiko, kan ikke bære et afslag. En sådan begrundelse er en væsentlig retlig mangel, som fører til ophævelse og hjemvisning [5b1b9068-9c8f-4b7c-ab57-8c71ae58450a#rs1] [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [633ac513-ab44-4c25-aa81-b9bdc99afecd#rs1] [6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs1]. Nævnet har underkendt flere typer generelle begrundelser. Det gælder en formodet DMS-forurening af terrænnære magasiner fra træbygninger i området med en mulig spredning til dybereliggende kalklag med drikkevandsindvinding [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1] [5b1b9068-9c8f-4b7c-ab57-8c71ae58450a#rs1] [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [633ac513-ab44-4c25-aa81-b9bdc99afecd#rs1] [6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs1]. Det gælder også, at ejendommen ligger i et område med drikkevandsinteresser uden aktuel indvinding, og at der trods vilkår fortsat ville være en lille risiko [c8deefc3-b57c-4307-8206-143591dc0ad9#rs1]. Endelig gælder det grundvandsmagasinets generelle sårbarhed og strømningsretning [953d0d89-97ac-47d5-95a0-3765762d046b#rs1] [c34649e5-6249-4d05-94cc-3130a5ada56a#rs1]. Afgørende for udfaldet har i alle sagerne været, at kommunen ikke havde foretaget en lokalitetsspecifik risikovurdering og ikke havde overvejet skærpede afstandskrav eller indretningsvilkår. Alle sagerne angik dybe anlæg omfattet af § 2, nr. 1 og 4. Der foreligger ingen afgørelse i udvalget, hvor et afslag er blevet opretholdt efter denne standard. Det er derfor uafklaret, hvilken konkret vurdering der er tilstrækkelig.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"c8deefc3-b57c-4307-8206-143591dc0ad9#rs1\",\"a48bbac6-e099-450a-bb2c-01acc234adaf#rs1\",\"953d0d89-97ac-47d5-95a0-3765762d046b#rs1\",\"c34649e5-6249-4d05-94cc-3130a5ada56a#rs1\"],\"stoettende\":[\"25038dec-40e4-421b-b1c1-778f06f21663#rs1\",\"5b1b9068-9c8f-4b7c-ab57-8c71ae58450a#rs1\",\"633ac513-ab44-4c25-aa81-b9bdc99afecd#rs1\",\"6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs1\",\"2c1fff0d-fb3d-42cc-9eee-260abdcb8234#rs1\",\"dad64afe-c96f-4ad8-83bf-b9d0e13a7209#rs1\"],\"afvigende\":[]},{\"titel\":\"Manglende overholdelse af afstandskrav til almen vandforsyning (§ 9) – ingen hjemmel til tilladelse\",\"gaeldende_praksis\":\"Ingen del af et jordvarmeanlæg må ligge inden for afstandskravene i jordvarmebekendtgørelsens § 9. Er afstandskravene til en almen vandforsyning ikke overholdt, er der ikke hjemmel til at meddele tilladelse efter miljøbeskyttelseslovens § 19 [11736fb6-df26-429c-940d-4f13fd040599#rs2] [afb9581d-5932-4558-8192-02eb10c9635d#rs2]. For dybe anlæg gælder kravene i § 9, stk. 3 og 5: mindst 300 m, eller under visse betingelser mindst 50 m. Nævnet har ophævet tilladelser til anlæg, der lå ca. 6 m og ca. 18 m fra en ledning tilhørende en almen vandforsyning [11736fb6-df26-429c-940d-4f13fd040599#rs2] [afb9581d-5932-4558-8192-02eb10c9635d#rs2]. Nævnet har også stadfæstet et kommunalt afslag, hvor anlægget lå inden for 10 m af vandledning og stikledning [693cb03d-7b24-4121-888f-d9553c1e8bf3#rs2]. For terrænnære anlæg gælder § 9, stk. 2 med 50 m. En tilladelse, hvis vilkår kun fastsatte 2,5 m til en hovedvandledning, blev ophævet [8ca021ef-7a86-4aa7-aa9e-fd17b716784c#rs2]. Afstanden måles til vandforsyningens ledninger, ikke kun til boringer. Det afgørende er, at forsyningen er almen, dvs. forsyner mere end 10 ejendomme [693cb03d-7b24-4121-888f-d9553c1e8bf3#rs2] [afb9581d-5932-4558-8192-02eb10c9635d#rs2]. Kommunen skal også af egen drift genoptage en tilladelse, når nye oplysninger viser, at et anlæg ligger under 50 m fra en drikkevandsboring i strid med afstandskravet og tilladelsens vilkår. At kommunen mener, kravet kan lempes, kan ikke begrunde et afslag på genoptagelse. Nævnet tog dog ikke stilling til dispensationsadgangen i § 11 [02f54ee3-d90f-4ecd-af96-fe9162aa29db#rs1]. Praksis består af få, ensartede afgørelser fra 2025.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"afb9581d-5932-4558-8192-02eb10c9635d#rs2\",\"8ca021ef-7a86-4aa7-aa9e-fd17b716784c#rs2\",\"693cb03d-7b24-4121-888f-d9553c1e8bf3#rs2\"],\"stoettende\":[\"11736fb6-df26-429c-940d-4f13fd040599#rs2\",\"02f54ee3-d90f-4ecd-af96-fe9162aa29db#rs1\"],\"afvigende\":[]},{\"titel\":\"Fordeling af oplysningspligt: ansøgers oplysninger efter § 5 og kommunens hydrogeologiske vurdering\",\"gaeldende_praksis\":\"Ansøgerens oplysningspligt efter jordvarmebekendtgørelsens § 5 omfatter anlæggets placering, tekniske udformning og de kemiske stoffer, der skal anvendes. Den hydrogeologiske vurdering efter § 8 er derimod kommunens opgave. Nævnet har derfor kritiseret, at en kommune stillede krav om en hydrogeologisk risikovurdering fra ansøgeren som betingelse for tilladelsen [17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs2]. Har ansøgeren indgivet de oplysninger, som § 5 kræver, og ligger anlægget under 300 m fra et alment vandindvindingsanlæg, skal kommunen selv foretage en konkret hydrogeologisk vurdering af, om afstandskravet kan nedsættes. Det kan ske ud fra almindeligt tilgængelige oplysninger, fx Jupiter-databasen, indvindingsmængder og data om grundvandsdannelse. Er vurderingen utilstrækkeligt udbygget, ophæves et afslag, og sagen hjemvises [4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2]. Praksis består af to afgørelser fra 2009, som ligger forud for den nyere afstandsregulering i § 9. Det må derfor vurderes konkret, om de har betydning efter de nu gældende regler.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2\"],\"stoettende\":[\"17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs2\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
    "titel": "Afslag på jordvarmeanlæg, der opfylder bekendtgørelsens krav – krav om konkret risikovurdering",
-   "gaeldende_praksis": "Nævnet lægger til grund, at miljøbeskyttelseslovens § 19 sammenholdt med jordvarmebekendtgørelsen betyder, at der som udgangspunkt kan gives tilladelse til jordvarmeanlæg, der opfylder bekendtgørelsens krav til placering og konstruktion [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [633ac513-ab44-4c25-aa81-b9bdc99afecd#rs1] [c34649e5-6249-4d05-94cc-3130a5ada56a#rs1]. I én afgørelse er udgangspunktet formuleret som, at der skal gives tilladelse [dad64afe-c96f-4ad8-83bf-b9d0e13a7209#rs1]. Kommunen kan kun give afslag, hvis to betingelser er opfyldt. For det første skal afslaget bygge på en konkret vurdering af risikoen for forurening af jord eller grundvand på netop den lokalitet, hvor anlægget ønskes etableret. For det andet må risikoen ikke kunne imødegås ved skærpede afstandskrav eller vilkår om særlig indretning efter bekendtgørelsens § 11, stk. 3 [5b1b9068-9c8f-4b7c-ab57-8c71ae58450a#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1] [6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs1] [2c1fff0d-fb3d-42cc-9eee-260abdcb8234#rs1] [953d0d89-97ac-47d5-95a0-3765762d046b#rs1]. En begrundelse, der blot henviser til en generel, mulig risiko, kan ikke bære et afslag. Sådanne afslag er ophævet og hjemvist. Det gælder ved henvisning til: (a) at terrænnære grundvandsmagasiner sandsynligvis er forurenet med DMS fra træbygninger, som et dybt anlæg eventuelt kan sprede til dybere kalklag med drikkevandsindvinding [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [5b1b9068-9c8f-4b7c-ab57-8c71ae58450a#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1] [633ac513-ab44-4c25-aa81-b9bdc99afecd#rs1] [6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs1]; (b) at ejendommen ligger i et område med drikkevandsinteresser uden aktuel indvinding, og at der trods vilkår fortsat ville være en lille risiko [c8deefc3-b57c-4307-8206-143591dc0ad9#rs1]; (c) grundvandsmagasinets generelle sårbarhed og strømningsretning [953d0d89-97ac-47d5-95a0-3765762d046b#rs1] [c34649e5-6249-4d05-94cc-3130a5ada56a#rs1]. Afgørende har været, at kommunen ikke havde foretaget en lokalitetsspecifik risikovurdering og ikke havde overvejet skærpede afstandskrav eller særlige vilkår. Alle sager angik dybe anlæg omfattet af § 2, nr. 1 og 4. Mange af sagerne er parallelsager om samme DMS-problemstilling. Praksis viser derfor, hvad der ikke er tilstrækkeligt, men ingen af udsagnene viser et eksempel på en konkret vurdering, der har kunnet bære et afslag.",
+   "gaeldende_praksis": "Nævnet fortolker miljøbeskyttelseslovens § 19 sammenholdt med jordvarmebekendtgørelsen således, at der som udgangspunkt kan, og i nogle formuleringer skal, gives tilladelse til jordvarmeanlæg, der opfylder bekendtgørelsens krav til placering og konstruktion [c8deefc3-b57c-4307-8206-143591dc0ad9#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1] [dad64afe-c96f-4ad8-83bf-b9d0e13a7209#rs1] [953d0d89-97ac-47d5-95a0-3765762d046b#rs1]. Afslag kan kun gives, hvis det bygger på en konkret vurdering af risikoen for forurening af jord eller grundvand på den ansøgte lokalitet, og hvis risikoen ikke kan imødegås ved skærpede afstandskrav eller vilkår om særlig indretning efter bekendtgørelsens § 11, stk. 3 [2c1fff0d-fb3d-42cc-9eee-260abdcb8234#rs1] [c34649e5-6249-4d05-94cc-3130a5ada56a#rs1]. En begrundelse, der blot henviser til en generel, mulig risiko, kan ikke bære et afslag. En sådan begrundelse er en væsentlig retlig mangel, som fører til ophævelse og hjemvisning [5b1b9068-9c8f-4b7c-ab57-8c71ae58450a#rs1] [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [633ac513-ab44-4c25-aa81-b9bdc99afecd#rs1] [6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs1]. Nævnet har underkendt flere typer generelle begrundelser. Det gælder en formodet DMS-forurening af terrænnære magasiner fra træbygninger i området med en mulig spredning til dybereliggende kalklag med drikkevandsindvinding [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1] [5b1b9068-9c8f-4b7c-ab57-8c71ae58450a#rs1] [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [633ac513-ab44-4c25-aa81-b9bdc99afecd#rs1] [6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs1]. Det gælder også, at ejendommen ligger i et område med drikkevandsinteresser uden aktuel indvinding, og at der trods vilkår fortsat ville være en lille risiko [c8deefc3-b57c-4307-8206-143591dc0ad9#rs1]. Endelig gælder det grundvandsmagasinets generelle sårbarhed og strømningsretning [953d0d89-97ac-47d5-95a0-3765762d046b#rs1] [c34649e5-6249-4d05-94cc-3130a5ada56a#rs1]. Afgørende for udfaldet har i alle sagerne været, at kommunen ikke havde foretaget en lokalitetsspecifik risikovurdering og ikke havde overvejet skærpede afstandskrav eller indretningsvilkår. Alle sagerne angik dybe anlæg omfattet af § 2, nr. 1 og 4. Der foreligger ingen afgørelse i udvalget, hvor et afslag er blevet opretholdt efter denne standard. Det er derfor uafklaret, hvilken konkret vurdering der er tilstrækkelig.",
    "udvikling": null,
    "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "25038dec-40e4-421b-b1c1-778f06f21663#rs1",
     "c8deefc3-b57c-4307-8206-143591dc0ad9#rs1",
+    "a48bbac6-e099-450a-bb2c-01acc234adaf#rs1",
+    "953d0d89-97ac-47d5-95a0-3765762d046b#rs1",
     "c34649e5-6249-4d05-94cc-3130a5ada56a#rs1"
    ],
    "stoettende": [
+    "25038dec-40e4-421b-b1c1-778f06f21663#rs1",
     "5b1b9068-9c8f-4b7c-ab57-8c71ae58450a#rs1",
-    "a48bbac6-e099-450a-bb2c-01acc234adaf#rs1",
     "633ac513-ab44-4c25-aa81-b9bdc99afecd#rs1",
     "6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs1",
     "2c1fff0d-fb3d-42cc-9eee-260abdcb8234#rs1",
-    "dad64afe-c96f-4ad8-83bf-b9d0e13a7209#rs1",
-    "953d0d89-97ac-47d5-95a0-3765762d046b#rs1"
+    "dad64afe-c96f-4ad8-83bf-b9d0e13a7209#rs1"
    ],
    "afvigende": [],
-   "id": "pl-53b9d3b98e37b440607c-1",
-   "periode_fra": "2024-09-18",
-   "periode_til": "2025-12-19",
-   "senest_bekraeftet": "2025-12-19",
-   "lovskift_efter": []
+   "id": "pl-53b9d3b98e37b440607c-1"
   },
   {
-   "titel": "Afstandskrav til almen vandforsyning (§ 9) – ingen hjemmel til tilladelse ved overskridelse",
-   "gaeldende_praksis": "Ingen del af et jordvarmeanlæg må ligge inden for afstandskravene i jordvarmebekendtgørelsens § 9. Er afstandskravet til en almen vandforsyning ikke overholdt, er der ikke hjemmel til at meddele tilladelse efter miljøbeskyttelseslovens § 19. Nævnet ophæver derfor meddelte tilladelser [8ca021ef-7a86-4aa7-aa9e-fd17b716784c#rs2] [11736fb6-df26-429c-940d-4f13fd040599#rs2] [afb9581d-5932-4558-8192-02eb10c9635d#rs2] og stadfæster i realiteten kommunale afslag [693cb03d-7b24-4121-888f-d9553c1e8bf3#rs2]. Afstanden regnes også til vandforsyningens ledninger, både hovedledninger, forsyningsledninger og stikledninger. Det gælder både terrænnære anlæg [8ca021ef-7a86-4aa7-aa9e-fd17b716784c#rs2] og dybe anlæg (§ 9, stk. 3 og 5) [693cb03d-7b24-4121-888f-d9553c1e8bf3#rs2] [afb9581d-5932-4558-8192-02eb10c9635d#rs2]. Et vilkår om en kortere afstand, fx 2,5 m til hovedledningen, kan ikke lovliggøre en tilladelse [8ca021ef-7a86-4aa7-aa9e-fd17b716784c#rs2]. En vandforsyning, der forsyner mere end 10 ejendomme, er almen [693cb03d-7b24-4121-888f-d9553c1e8bf3#rs2] [afb9581d-5932-4558-8192-02eb10c9635d#rs2]. I alle sagerne lå anlægget under minimumsafstanden på 50 m, nemlig mellem ca. 6 og 18 m fra ledningen. I samme retning har nævnet fastslået, at kommunen af egen drift skal genoptage en meddelt tilladelse, når nye oplysninger viser, at anlægget ligger under 50 m fra en drikkevandsboring, så vilkår og afstandskrav ikke overholdes. Kommunens opfattelse af, at afstandskravet kunne lempes efter § 11, kunne ikke begrunde et afslag på genoptagelse [02f54ee3-d90f-4ecd-af96-fe9162aa29db#rs1]. Udsagnene tager ikke stilling til, hvor langt en lempelse efter § 11 rækker.",
+   "titel": "Manglende overholdelse af afstandskrav til almen vandforsyning (§ 9) – ingen hjemmel til tilladelse",
+   "gaeldende_praksis": "Ingen del af et jordvarmeanlæg må ligge inden for afstandskravene i jordvarmebekendtgørelsens § 9. Er afstandskravene til en almen vandforsyning ikke overholdt, er der ikke hjemmel til at meddele tilladelse efter miljøbeskyttelseslovens § 19 [11736fb6-df26-429c-940d-4f13fd040599#rs2] [afb9581d-5932-4558-8192-02eb10c9635d#rs2]. For dybe anlæg gælder kravene i § 9, stk. 3 og 5: mindst 300 m, eller under visse betingelser mindst 50 m. Nævnet har ophævet tilladelser til anlæg, der lå ca. 6 m og ca. 18 m fra en ledning tilhørende en almen vandforsyning [11736fb6-df26-429c-940d-4f13fd040599#rs2] [afb9581d-5932-4558-8192-02eb10c9635d#rs2]. Nævnet har også stadfæstet et kommunalt afslag, hvor anlægget lå inden for 10 m af vandledning og stikledning [693cb03d-7b24-4121-888f-d9553c1e8bf3#rs2]. For terrænnære anlæg gælder § 9, stk. 2 med 50 m. En tilladelse, hvis vilkår kun fastsatte 2,5 m til en hovedvandledning, blev ophævet [8ca021ef-7a86-4aa7-aa9e-fd17b716784c#rs2]. Afstanden måles til vandforsyningens ledninger, ikke kun til boringer. Det afgørende er, at forsyningen er almen, dvs. forsyner mere end 10 ejendomme [693cb03d-7b24-4121-888f-d9553c1e8bf3#rs2] [afb9581d-5932-4558-8192-02eb10c9635d#rs2]. Kommunen skal også af egen drift genoptage en tilladelse, når nye oplysninger viser, at et anlæg ligger under 50 m fra en drikkevandsboring i strid med afstandskravet og tilladelsens vilkår. At kommunen mener, kravet kan lempes, kan ikke begrunde et afslag på genoptagelse. Nævnet tog dog ikke stilling til dispensationsadgangen i § 11 [02f54ee3-d90f-4ecd-af96-fe9162aa29db#rs1]. Praksis består af få, ensartede afgørelser fra 2025.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "8ca021ef-7a86-4aa7-aa9e-fd17b716784c#rs2",
     "afb9581d-5932-4558-8192-02eb10c9635d#rs2",
-    "02f54ee3-d90f-4ecd-af96-fe9162aa29db#rs1"
+    "8ca021ef-7a86-4aa7-aa9e-fd17b716784c#rs2",
+    "693cb03d-7b24-4121-888f-d9553c1e8bf3#rs2"
    ],
    "stoettende": [
-    "693cb03d-7b24-4121-888f-d9553c1e8bf3#rs2",
-    "11736fb6-df26-429c-940d-4f13fd040599#rs2"
+    "11736fb6-df26-429c-940d-4f13fd040599#rs2",
+    "02f54ee3-d90f-4ecd-af96-fe9162aa29db#rs1"
    ],
    "afvigende": [],
-   "id": "pl-53b9d3b98e37b440607c-2",
-   "periode_fra": "2025-02-04",
-   "periode_til": "2025-09-24",
-   "senest_bekraeftet": "2025-09-24",
-   "lovskift_efter": []
+   "id": "pl-53b9d3b98e37b440607c-2"
   },
   {
-   "titel": "Fordeling af oplysningspligt og hydrogeologisk vurdering mellem ansøger og kommune",
-   "gaeldende_praksis": "Ansøgerens oplysningspligt efter § 5 omfatter anlæggets placering, tekniske udformning og de anvendte kemiske stoffer. Den hydrogeologiske vurdering er kommunens opgave. Nævnet har derfor kritiseret, at en kommune stillede krav om en hydrogeologisk risikovurdering fra ansøgeren som betingelse for tilladelsen [17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs2]. Når afstanden til et alment vandindvindingsanlæg var under 300 m, påhvilede det kommunen at foretage en konkret hydrogeologisk vurdering af, om afstandskravet kunne nedsættes. Vurderingen kan foretages ud fra almindeligt tilgængelige oplysninger som Jupiter-databasen, indvindingsmængder og data om grundvandsdannelse. Var vurderingen utilstrækkelig, blev et afslag ophævet og sagen hjemvist. I den sag havde ansøgeren indgivet de oplysninger, § 5 kræver [4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2]. Begge afgørelser er truffet efter den tidligere jordvarmebekendtgørelse fra 2006, hvor den hydrogeologiske vurdering og nedsættelse af afstandskrav var reguleret i § 8. Tankegangen om, at kommunen selv skal foretage en konkret vurdering, går dog igen i nævnets nyere praksis om afslag.",
+   "titel": "Fordeling af oplysningspligt: ansøgers oplysninger efter § 5 og kommunens hydrogeologiske vurdering",
+   "gaeldende_praksis": "Ansøgerens oplysningspligt efter jordvarmebekendtgørelsens § 5 omfatter anlæggets placering, tekniske udformning og de kemiske stoffer, der skal anvendes. Den hydrogeologiske vurdering efter § 8 er derimod kommunens opgave. Nævnet har derfor kritiseret, at en kommune stillede krav om en hydrogeologisk risikovurdering fra ansøgeren som betingelse for tilladelsen [17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs2]. Har ansøgeren indgivet de oplysninger, som § 5 kræver, og ligger anlægget under 300 m fra et alment vandindvindingsanlæg, skal kommunen selv foretage en konkret hydrogeologisk vurdering af, om afstandskravet kan nedsættes. Det kan ske ud fra almindeligt tilgængelige oplysninger, fx Jupiter-databasen, indvindingsmængder og data om grundvandsdannelse. Er vurderingen utilstrækkeligt udbygget, ophæves et afslag, og sagen hjemvises [4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2]. Praksis består af to afgørelser fra 2009, som ligger forud for den nyere afstandsregulering i § 9. Det må derfor vurderes konkret, om de har betydning efter de nu gældende regler.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger alene på afgørelser fra 2009 efter jordvarmebekendtgørelsen fra 2006, og nyere udsagn bekræfter ikke direkte fordelingen af vurderingspligten under den gældende bekendtgørelse.",
    "ledende": [
     "4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2"
    ],
@@ -106,11 +92,7 @@
     "17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs2"
    ],
    "afvigende": [],
-   "id": "pl-53b9d3b98e37b440607c-3",
-   "periode_fra": "2009-03-02",
-   "periode_til": "2009-07-22",
-   "senest_bekraeftet": "2009-07-22",
-   "lovskift_efter": []
+   "id": "pl-53b9d3b98e37b440607c-3"
   }
  ]
 }

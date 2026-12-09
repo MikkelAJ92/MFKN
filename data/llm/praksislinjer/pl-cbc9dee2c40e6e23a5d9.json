@@ -1,0 +1,70 @@
+{
+ "id": "pl-cbc9dee2c40e6e23a5d9",
+ "gruppe": {
+  "navn": "bestemmelse:udledningsbekendtgørelsen § 15",
+  "type": "bestemmelse",
+  "key": "udledningsbekendtgørelsen § 15",
+  "klynge": null
+ },
+ "antal_udsagn": 4,
+ "input_ids": [
+  "5ced35ca-3e34-47c5-be08-3df6550d9535#rs6",
+  "7de5f368-1ae9-430b-8e99-da8ec0f4b73f#rs5",
+  "7de5f368-1ae9-430b-8e99-da8ec0f4b73f#rs6",
+  "b7f30b00-39ef-4086-b851-eb6e09acd26b#rs2"
+ ],
+ "input_hash": "3307305f5366dedc",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 2686,
+  "output_tokens": 2421,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Overholdelse af miljøkvalitetskrav – samlede udledninger og baggrundskoncentration skal indgå\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at det ved vurderingen af, om miljøkvalitetskrav kan overholdes, ikke er nok at se isoleret på den enkelte udledning. Den koncentration af stoffet, der allerede findes i vandområdet, skal indgå i beregningerne. Vilkår kan tage udgangspunkt i eksisterende forhøjede koncentrationer, som giver mindre råderum for yderligere udledning [b7f30b00-39ef-4086-b851-eb6e09acd26b#rs2]. Udlederkrav, der kun regulerer differensen mellem indtagsvand og udledt vand, er i strid med udledningsbekendtgørelsen. De sikrer ikke mod signifikante effekter i recipienten og fører til, at blandingszoner udlægges på et forkert grundlag. Udlederkrav kan dog fastsættes som naturlig baggrundskoncentration tillagt miljøkvalitetskravet [b7f30b00-39ef-4086-b851-eb6e09acd26b#rs2]. Afgørende var her, at den udledte brine reelt overskred miljøkvalitetskravene for flere metaller, fx sølv med 0,53 µg/L mod et krav på 0,2 µg/L, mens differensen kun var 0,01 µg/L. Desuden var en blandingszone for arsen ophævet, selv om recipienten allerede lå over kravet [b7f30b00-39ef-4086-b851-eb6e09acd26b#rs2]. Tilsvarende skal generelle miljøkvalitetskrav ved udledning fra flere dambrug overholdes i vandløbssystemet som helhed. Vurderingen skal derfor omfatte alle udledninger, der påvirker samme strækning frem til fjernrecipienten, også dambrug i et andet amt. Myndighederne skal samarbejde om vurderingen. Der skal også tages højde for baggrundskoncentrationer, risikoen for samtidig behandling og marine kvalitetskrav i fjernrecipienten. For hjælpestoffer, hvor anvendelsen er ukendt, regnes der ud fra et forsigtighedsprincip med samtidig udledning fra alle dambrug [7de5f368-1ae9-430b-8e99-da8ec0f4b73f#rs5]. I begge sager blev afgørelsen ophævet, fordi myndigheden havde vurderet på et for snævert grundlag. Praksis bygger på få afgørelser fra forskellige sagstyper (dambrug og udledning af brine).\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"b7f30b00-39ef-4086-b851-eb6e09acd26b#rs2\"],\"stoettende\":[\"7de5f368-1ae9-430b-8e99-da8ec0f4b73f#rs5\"],\"afvigende\":[]},{\"titel\":\"Fordeling af miljøkvalitetskrav mellem flere dambrug (fordelingsnøgle)\",\"gaeldende_praksis\":\"Nævnet har anset en fast, ligelig fordeling af et miljøkvalitetskrav mellem dambrug i samme fordelingsnøgle for en fornuftig og administrerbar måde at kontrollere udledningerne på. Det gælder også for stoffer, som det enkelte dambrug ikke aktuelt har tilladelse til at anvende, idet reservation til fremtidige ansøgninger er rimelig. Nævnet lagde vægt på, at bekendtgørelsen ikke fastlægger fordelingsregler. Hvis hele kravet beslaglægges, forudsætter det dog, at alle udledninger er begrænset ved BAT [7de5f368-1ae9-430b-8e99-da8ec0f4b73f#rs6]. Sagen angik en tildeling på 0,4 af kvalitetskravet til hvert af tre dambrug. Afgørelsen blev alligevel ophævet, fordi fordelingsnøglen kun omfattede tre af syv dambrug i vandløbssystemet [7de5f368-1ae9-430b-8e99-da8ec0f4b73f#rs5]. Praksis beror på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"7de5f368-1ae9-430b-8e99-da8ec0f4b73f#rs6\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Miljøkvalitetskrav i § 3-beskyttet sø på dambrugets område\",\"gaeldende_praksis\":\"Nævnet har fastslået, at en sø på dambrugets område, der er registreret som beskyttet naturtype efter naturbeskyttelsesloven § 3, er en sø i miljøkvalitetskravsbekendtgørelsens forstand. En tilladelse til udledning af medicin og hjælpestoffer skal derfor sikre, at miljøkvalitetskravene heller ikke overskrides i søen [5ced35ca-3e34-47c5-be08-3df6550d9535#rs6]. Nævnet pegede på, at der nu er fastsat endelige miljøkvalitetskrav for de medicinstoffer, som Miljøstyrelsen tidligere havde betragtet som foreløbige. Det gav anledning til at tilsidesætte amtets tilladelse til overskridelse med en faktor 10, der byggede på Miljøstyrelsens anbefaling fra 2005 [5ced35ca-3e34-47c5-be08-3df6550d9535#rs6]. Udsagnet har supplerende vægt og står alene.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"5ced35ca-3e34-47c5-be08-3df6550d9535#rs6\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Overholdelse af miljøkvalitetskrav – samlede udledninger og baggrundskoncentration skal indgå",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at det ved vurderingen af, om miljøkvalitetskrav kan overholdes, ikke er nok at se isoleret på den enkelte udledning. Den koncentration af stoffet, der allerede findes i vandområdet, skal indgå i beregningerne. Vilkår kan tage udgangspunkt i eksisterende forhøjede koncentrationer, som giver mindre råderum for yderligere udledning [b7f30b00-39ef-4086-b851-eb6e09acd26b#rs2]. Udlederkrav, der kun regulerer differensen mellem indtagsvand og udledt vand, er i strid med udledningsbekendtgørelsen. De sikrer ikke mod signifikante effekter i recipienten og fører til, at blandingszoner udlægges på et forkert grundlag. Udlederkrav kan dog fastsættes som naturlig baggrundskoncentration tillagt miljøkvalitetskravet [b7f30b00-39ef-4086-b851-eb6e09acd26b#rs2]. Afgørende var her, at den udledte brine reelt overskred miljøkvalitetskravene for flere metaller, fx sølv med 0,53 µg/L mod et krav på 0,2 µg/L, mens differensen kun var 0,01 µg/L. Desuden var en blandingszone for arsen ophævet, selv om recipienten allerede lå over kravet [b7f30b00-39ef-4086-b851-eb6e09acd26b#rs2]. Tilsvarende skal generelle miljøkvalitetskrav ved udledning fra flere dambrug overholdes i vandløbssystemet som helhed. Vurderingen skal derfor omfatte alle udledninger, der påvirker samme strækning frem til fjernrecipienten, også dambrug i et andet amt. Myndighederne skal samarbejde om vurderingen. Der skal også tages højde for baggrundskoncentrationer, risikoen for samtidig behandling og marine kvalitetskrav i fjernrecipienten. For hjælpestoffer, hvor anvendelsen er ukendt, regnes der ud fra et forsigtighedsprincip med samtidig udledning fra alle dambrug [7de5f368-1ae9-430b-8e99-da8ec0f4b73f#rs5]. I begge sager blev afgørelsen ophævet, fordi myndigheden havde vurderet på et for snævert grundlag. Praksis bygger på få afgørelser fra forskellige sagstyper (dambrug og udledning af brine).",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "b7f30b00-39ef-4086-b851-eb6e09acd26b#rs2"
+   ],
+   "stoettende": [
+    "7de5f368-1ae9-430b-8e99-da8ec0f4b73f#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-cbc9dee2c40e6e23a5d9-1"
+  },
+  {
+   "titel": "Fordeling af miljøkvalitetskrav mellem flere dambrug (fordelingsnøgle)",
+   "gaeldende_praksis": "Nævnet har anset en fast, ligelig fordeling af et miljøkvalitetskrav mellem dambrug i samme fordelingsnøgle for en fornuftig og administrerbar måde at kontrollere udledningerne på. Det gælder også for stoffer, som det enkelte dambrug ikke aktuelt har tilladelse til at anvende, idet reservation til fremtidige ansøgninger er rimelig. Nævnet lagde vægt på, at bekendtgørelsen ikke fastlægger fordelingsregler. Hvis hele kravet beslaglægges, forudsætter det dog, at alle udledninger er begrænset ved BAT [7de5f368-1ae9-430b-8e99-da8ec0f4b73f#rs6]. Sagen angik en tildeling på 0,4 af kvalitetskravet til hvert af tre dambrug. Afgørelsen blev alligevel ophævet, fordi fordelingsnøglen kun omfattede tre af syv dambrug i vandløbssystemet [7de5f368-1ae9-430b-8e99-da8ec0f4b73f#rs5]. Praksis beror på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "7de5f368-1ae9-430b-8e99-da8ec0f4b73f#rs6"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-cbc9dee2c40e6e23a5d9-2"
+  },
+  {
+   "titel": "Miljøkvalitetskrav i § 3-beskyttet sø på dambrugets område",
+   "gaeldende_praksis": "Nævnet har fastslået, at en sø på dambrugets område, der er registreret som beskyttet naturtype efter naturbeskyttelsesloven § 3, er en sø i miljøkvalitetskravsbekendtgørelsens forstand. En tilladelse til udledning af medicin og hjælpestoffer skal derfor sikre, at miljøkvalitetskravene heller ikke overskrides i søen [5ced35ca-3e34-47c5-be08-3df6550d9535#rs6]. Nævnet pegede på, at der nu er fastsat endelige miljøkvalitetskrav for de medicinstoffer, som Miljøstyrelsen tidligere havde betragtet som foreløbige. Det gav anledning til at tilsidesætte amtets tilladelse til overskridelse med en faktor 10, der byggede på Miljøstyrelsens anbefaling fra 2005 [5ced35ca-3e34-47c5-be08-3df6550d9535#rs6]. Udsagnet har supplerende vægt og står alene.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "5ced35ca-3e34-47c5-be08-3df6550d9535#rs6"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-cbc9dee2c40e6e23a5d9-3"
+  }
+ ]
+}

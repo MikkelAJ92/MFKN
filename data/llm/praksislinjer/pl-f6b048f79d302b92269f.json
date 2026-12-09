@@ -6,53 +6,49 @@
   "key": "spildevandsbekendtgørelsen § 39",
   "klynge": null
  },
- "antal_udsagn": 4,
+ "antal_udsagn": 6,
  "input_ids": [
   "8683851c-affe-4740-87b2-5e183b9eca9e#rs1",
   "8683851c-affe-4740-87b2-5e183b9eca9e#rs2",
   "8683851c-affe-4740-87b2-5e183b9eca9e#rs3",
-  "8683851c-affe-4740-87b2-5e183b9eca9e#rs4"
+  "8683851c-affe-4740-87b2-5e183b9eca9e#rs4",
+  "99b28d9b-4ed7-4932-ab74-37c96598f7af#rs1",
+  "99b28d9b-4ed7-4932-ab74-37c96598f7af#rs2"
  ],
- "input_hash": "a0f7f82f5a51e1cf",
+ "input_hash": "f7dd6b054a756acd",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 2096,
-  "output_tokens": 1789,
+  "input_tokens": 3465,
+  "output_tokens": 2327,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Drænvand fra baner med gummigranulat – regulering efter § 39 frem for § 38\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at drænvand fra en ridebane med gummigranulat som toplag sidestilles med drænvand fra kunstgræsbaner. Det kan ikke anses for tag- og overfladevand efter spildevandsbekendtgørelsens § 3, nr. 3, fordi det må antages at indeholde andre stoffer end dem, der sædvanligt tilføres regnvand, eller at have en væsentlig anden sammensætning. Nedsivning skal derfor reguleres efter § 39 og ikke efter § 38 [8683851c-affe-4740-87b2-5e183b9eca9e#rs1]. Afgørende var, at gummigranulat indeholder miljøfremmede stoffer, som delvist udvaskes – hvilket kommunen selv havde lagt til grund – og at kunstgræsbanevejledningen angiver, at drænvand typisk indeholder tungmetaller og miljøfremmede stoffer [8683851c-affe-4740-87b2-5e183b9eca9e#rs1]. Praksis bygger på en enkelt afgørelse. Det er ikke afprøvet, om andre toplag eller materialer uden tilsvarende udvaskning kan føre til et andet resultat.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"8683851c-affe-4740-87b2-5e183b9eca9e#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Krav til sagsoplysning ved tilladelse til nedsivning efter § 39\",\"gaeldende_praksis\":\"En tilladelse til nedsivning efter § 39 skal bygge på en vurdering af hver af betingelserne i bestemmelsen og på en konkret vurdering af jord- og grundvandsforholdene på stedet. Det er ikke tilstrækkeligt at støtte sig på kunstgræsbanevejledningens generelle antagelse om 1 meters afstand til grundvandsspejlet. Det skal sandsynliggøres, at de forudsatte vilkår, fx om afstand til grundvandsspejlet, kan efterleves og er tilstrækkelige til at undgå risiko for forurening af grundvand, jord og undergrund. Mangler en sådan vurdering, er der tale om en væsentlig retlig mangel, som fører til ophævelse og hjemvisning [8683851c-affe-4740-87b2-5e183b9eca9e#rs2]. Det vejede tungt, at tilladelsen slet ikke vurderede betingelserne i § 39, og at efterfølgende målinger i adskillige tilfælde viste, at afstandsvilkåret ikke kunne overholdes [8683851c-affe-4740-87b2-5e183b9eca9e#rs2]. Når grundvandsforholdene ikke er konkret vurderet, er en vurdering af påvirkningen af overfladevand heller ikke tilstrækkeligt underbygget, hvis den bygger på en antagelse om, at stofferne nedbrydes eller tilbageholdes i jorden. Nævnet lagde vægt på, at grundvandet kan være transportvej til nærliggende søer og vandløb, og at vandmættede eller iltfrie forhold kan mobilisere tungmetaller [8683851c-affe-4740-87b2-5e183b9eca9e#rs3]. Kommunen skal desuden sikre, at ansøgningsmaterialet er fyldestgørende. En udvaskningstest uden eluatanalyse af de stoffer, der må forventes i produktet – i sagen kobber, nikkel og total kulbrinter – er mangelfuld [8683851c-affe-4740-87b2-5e183b9eca9e#rs4]. Praksis stammer fra en enkelt afgørelse om gummigranulat og afhænger af de konkrete stedforhold og af, hvilke stoffer der kan forventes i det aktuelle produkt.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"8683851c-affe-4740-87b2-5e183b9eca9e#rs2\"],\"stoettende\":[\"8683851c-affe-4740-87b2-5e183b9eca9e#rs3\",\"8683851c-affe-4740-87b2-5e183b9eca9e#rs4\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Drænvand fra kunstgræsbaner og baner med gummigranulat er ikke tag- og overfladevand – nedsivning reguleres efter § 39\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at drænvand fra kunstgræsbaner må antages at indeholde andre stoffer end regnvand, der afstrømmer fra sådanne arealer, eller at have en væsentlig anden sammensætning. Det kan derfor ikke betragtes som almindeligt tag- og overfladevand, og tilladelse til nedsivning skal meddeles efter reglerne om nedsivning af andet spildevand i (dagældende) § 39 i spildevandsbekendtgørelsen, sammenholdt med miljøbeskyttelseslovens § 19, stk. 1, og ikke efter § 38 [99b28d9b-4ed7-4932-ab74-37c96598f7af#rs1]. Det samme gælder drænvand fra en ridebane med gummigranulat som toplag, som sidestilles med drænvand fra kunstgræsbaner [8683851c-affe-4740-87b2-5e183b9eca9e#rs1]. Afgørende har været, at gummigranulat og infill-materiale indeholder miljøfremmede stoffer, som delvist udvaskes, og at kunstgræsbanevejledningen angiver, at drænvandet typisk indeholder tungmetaller og miljøfremmede stoffer [8683851c-affe-4740-87b2-5e183b9eca9e#rs1]. Praksis bygger på to afgørelser, og der foreligger ikke afgørelser om andre typer belægninger.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"8683851c-affe-4740-87b2-5e183b9eca9e#rs1\"],\"stoettende\":[\"99b28d9b-4ed7-4932-ab74-37c96598f7af#rs1\"],\"afvigende\":[]},{\"titel\":\"Krav til sagens oplysning ved tilladelse til nedsivning efter § 39\",\"gaeldende_praksis\":\"En tilladelse til nedsivning efter § 39 skal bygge på en vurdering af hver af bestemmelsens betingelser og på konkrete vurderinger af jord- og grundvandsforholdene på stedet. Kommunen skal sandsynliggøre, at forudsatte vilkår – fx om mindst 1 meters afstand mellem nedsivningsanlæggets bund og grundvandsspejlet – kan overholdes og er tilstrækkelige til at undgå risiko for forurening af grundvand, jord og undergrund. Det er ikke nok at henvise til kunstgræsbanevejledningens generelle antagelse om afstand til grundvandsspejlet. Manglende vurdering heraf er en væsentlig retlig mangel, som fører til ophævelse og hjemvisning [8683851c-affe-4740-87b2-5e183b9eca9e#rs2]. Uden konkret grundvandsvurdering kan en vurdering af påvirkningen af overfladevand heller ikke bygge på en antagelse om, at stofferne nedbrydes eller tilbageholdes i jorden, fordi grundvandet kan være transportvej til nærliggende søer og vandløb, og vandmættede eller iltfrie forhold kan mobilisere tungmetaller [8683851c-affe-4740-87b2-5e183b9eca9e#rs3]. Ansøgningsmaterialet skal desuden være fyldestgørende. En udvaskningstest uden eluatanalyse af stoffer, der må forventes i produktet (her kobber, nikkel og total kulbrinter), er mangelfuld [8683851c-affe-4740-87b2-5e183b9eca9e#rs4]. I den konkrete sag vejede det tungt, at tilladelsen slet ikke indeholdt en vurdering af § 39-betingelserne, og at efterfølgende målinger i flere tilfælde viste, at afstandsvilkåret ikke kunne overholdes. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"8683851c-affe-4740-87b2-5e183b9eca9e#rs2\"],\"stoettende\":[\"8683851c-affe-4740-87b2-5e183b9eca9e#rs3\",\"8683851c-affe-4740-87b2-5e183b9eca9e#rs4\"],\"afvigende\":[]},{\"titel\":\"Kommunens skøn ved tilladelse til nedsivning af drænvand fra kunstgræsbane med SBR-gummigranulat\",\"gaeldende_praksis\":\"Nævnet har ikke fundet grundlag for at tilsidesætte kommunens vurdering af, at der kunne gives tilladelse til nedsivning af drænvand fra en kunstgræsbane med SBR-gummigranulat som infill-materiale. Nævnet lagde vægt på, at anvendelsen af gummigranulat ikke var forbudt på tidspunktet for kommunens afgørelse, og bemærkede, at tilladelsen indeholdt vilkår om at begrænse spredningen af infill-materialet [99b28d9b-4ed7-4932-ab74-37c96598f7af#rs2]. Klagen angik alene SBR-gummigranulat og risikoen for spredning af mikroplast. Afgørelsen siger derfor ikke noget om de oplysningskrav om grundvandsforhold, som førte til hjemvisning i en anden sag. Det afgørende er, om der på afgørelsestidspunktet gjaldt et forbud, og om der er fastsat vilkår mod spredning. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"99b28d9b-4ed7-4932-ab74-37c96598f7af#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Drænvand fra baner med gummigranulat – regulering efter § 39 frem for § 38",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at drænvand fra en ridebane med gummigranulat som toplag sidestilles med drænvand fra kunstgræsbaner. Det kan ikke anses for tag- og overfladevand efter spildevandsbekendtgørelsens § 3, nr. 3, fordi det må antages at indeholde andre stoffer end dem, der sædvanligt tilføres regnvand, eller at have en væsentlig anden sammensætning. Nedsivning skal derfor reguleres efter § 39 og ikke efter § 38 [8683851c-affe-4740-87b2-5e183b9eca9e#rs1]. Afgørende var, at gummigranulat indeholder miljøfremmede stoffer, som delvist udvaskes – hvilket kommunen selv havde lagt til grund – og at kunstgræsbanevejledningen angiver, at drænvand typisk indeholder tungmetaller og miljøfremmede stoffer [8683851c-affe-4740-87b2-5e183b9eca9e#rs1]. Praksis bygger på en enkelt afgørelse. Det er ikke afprøvet, om andre toplag eller materialer uden tilsvarende udvaskning kan føre til et andet resultat.",
+   "titel": "Drænvand fra kunstgræsbaner og baner med gummigranulat er ikke tag- og overfladevand – nedsivning reguleres efter § 39",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at drænvand fra kunstgræsbaner må antages at indeholde andre stoffer end regnvand, der afstrømmer fra sådanne arealer, eller at have en væsentlig anden sammensætning. Det kan derfor ikke betragtes som almindeligt tag- og overfladevand, og tilladelse til nedsivning skal meddeles efter reglerne om nedsivning af andet spildevand i (dagældende) § 39 i spildevandsbekendtgørelsen, sammenholdt med miljøbeskyttelseslovens § 19, stk. 1, og ikke efter § 38 [99b28d9b-4ed7-4932-ab74-37c96598f7af#rs1]. Det samme gælder drænvand fra en ridebane med gummigranulat som toplag, som sidestilles med drænvand fra kunstgræsbaner [8683851c-affe-4740-87b2-5e183b9eca9e#rs1]. Afgørende har været, at gummigranulat og infill-materiale indeholder miljøfremmede stoffer, som delvist udvaskes, og at kunstgræsbanevejledningen angiver, at drænvandet typisk indeholder tungmetaller og miljøfremmede stoffer [8683851c-affe-4740-87b2-5e183b9eca9e#rs1]. Praksis bygger på to afgørelser, og der foreligger ikke afgørelser om andre typer belægninger.",
    "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
+   "styrke": "begyndende",
    "ledende": [
     "8683851c-affe-4740-87b2-5e183b9eca9e#rs1"
    ],
-   "stoettende": [],
+   "stoettende": [
+    "99b28d9b-4ed7-4932-ab74-37c96598f7af#rs1"
+   ],
    "afvigende": [],
-   "id": "pl-f6b048f79d302b92269f-1",
-   "periode_fra": "2024-11-15",
-   "periode_til": "2024-11-15",
-   "senest_bekraeftet": "2024-11-15",
-   "lovskift_efter": []
+   "id": "pl-f6b048f79d302b92269f-1"
   },
   {
-   "titel": "Krav til sagsoplysning ved tilladelse til nedsivning efter § 39",
-   "gaeldende_praksis": "En tilladelse til nedsivning efter § 39 skal bygge på en vurdering af hver af betingelserne i bestemmelsen og på en konkret vurdering af jord- og grundvandsforholdene på stedet. Det er ikke tilstrækkeligt at støtte sig på kunstgræsbanevejledningens generelle antagelse om 1 meters afstand til grundvandsspejlet. Det skal sandsynliggøres, at de forudsatte vilkår, fx om afstand til grundvandsspejlet, kan efterleves og er tilstrækkelige til at undgå risiko for forurening af grundvand, jord og undergrund. Mangler en sådan vurdering, er der tale om en væsentlig retlig mangel, som fører til ophævelse og hjemvisning [8683851c-affe-4740-87b2-5e183b9eca9e#rs2]. Det vejede tungt, at tilladelsen slet ikke vurderede betingelserne i § 39, og at efterfølgende målinger i adskillige tilfælde viste, at afstandsvilkåret ikke kunne overholdes [8683851c-affe-4740-87b2-5e183b9eca9e#rs2]. Når grundvandsforholdene ikke er konkret vurderet, er en vurdering af påvirkningen af overfladevand heller ikke tilstrækkeligt underbygget, hvis den bygger på en antagelse om, at stofferne nedbrydes eller tilbageholdes i jorden. Nævnet lagde vægt på, at grundvandet kan være transportvej til nærliggende søer og vandløb, og at vandmættede eller iltfrie forhold kan mobilisere tungmetaller [8683851c-affe-4740-87b2-5e183b9eca9e#rs3]. Kommunen skal desuden sikre, at ansøgningsmaterialet er fyldestgørende. En udvaskningstest uden eluatanalyse af de stoffer, der må forventes i produktet – i sagen kobber, nikkel og total kulbrinter – er mangelfuld [8683851c-affe-4740-87b2-5e183b9eca9e#rs4]. Praksis stammer fra en enkelt afgørelse om gummigranulat og afhænger af de konkrete stedforhold og af, hvilke stoffer der kan forventes i det aktuelle produkt.",
+   "titel": "Krav til sagens oplysning ved tilladelse til nedsivning efter § 39",
+   "gaeldende_praksis": "En tilladelse til nedsivning efter § 39 skal bygge på en vurdering af hver af bestemmelsens betingelser og på konkrete vurderinger af jord- og grundvandsforholdene på stedet. Kommunen skal sandsynliggøre, at forudsatte vilkår – fx om mindst 1 meters afstand mellem nedsivningsanlæggets bund og grundvandsspejlet – kan overholdes og er tilstrækkelige til at undgå risiko for forurening af grundvand, jord og undergrund. Det er ikke nok at henvise til kunstgræsbanevejledningens generelle antagelse om afstand til grundvandsspejlet. Manglende vurdering heraf er en væsentlig retlig mangel, som fører til ophævelse og hjemvisning [8683851c-affe-4740-87b2-5e183b9eca9e#rs2]. Uden konkret grundvandsvurdering kan en vurdering af påvirkningen af overfladevand heller ikke bygge på en antagelse om, at stofferne nedbrydes eller tilbageholdes i jorden, fordi grundvandet kan være transportvej til nærliggende søer og vandløb, og vandmættede eller iltfrie forhold kan mobilisere tungmetaller [8683851c-affe-4740-87b2-5e183b9eca9e#rs3]. Ansøgningsmaterialet skal desuden være fyldestgørende. En udvaskningstest uden eluatanalyse af stoffer, der må forventes i produktet (her kobber, nikkel og total kulbrinter), er mangelfuld [8683851c-affe-4740-87b2-5e183b9eca9e#rs4]. I den konkrete sag vejede det tungt, at tilladelsen slet ikke indeholdt en vurdering af § 39-betingelserne, og at efterfølgende målinger i flere tilfælde viste, at afstandsvilkåret ikke kunne overholdes. Linjen bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "8683851c-affe-4740-87b2-5e183b9eca9e#rs2"
    ],
@@ -61,11 +57,19 @@
     "8683851c-affe-4740-87b2-5e183b9eca9e#rs4"
    ],
    "afvigende": [],
-   "id": "pl-f6b048f79d302b92269f-2",
-   "periode_fra": "2024-11-15",
-   "periode_til": "2024-11-15",
-   "senest_bekraeftet": "2024-11-15",
-   "lovskift_efter": []
+   "id": "pl-f6b048f79d302b92269f-2"
+  },
+  {
+   "titel": "Kommunens skøn ved tilladelse til nedsivning af drænvand fra kunstgræsbane med SBR-gummigranulat",
+   "gaeldende_praksis": "Nævnet har ikke fundet grundlag for at tilsidesætte kommunens vurdering af, at der kunne gives tilladelse til nedsivning af drænvand fra en kunstgræsbane med SBR-gummigranulat som infill-materiale. Nævnet lagde vægt på, at anvendelsen af gummigranulat ikke var forbudt på tidspunktet for kommunens afgørelse, og bemærkede, at tilladelsen indeholdt vilkår om at begrænse spredningen af infill-materialet [99b28d9b-4ed7-4932-ab74-37c96598f7af#rs2]. Klagen angik alene SBR-gummigranulat og risikoen for spredning af mikroplast. Afgørelsen siger derfor ikke noget om de oplysningskrav om grundvandsforhold, som førte til hjemvisning i en anden sag. Det afgørende er, om der på afgørelsestidspunktet gjaldt et forbud, og om der er fastsat vilkår mod spredning. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "99b28d9b-4ed7-4932-ab74-37c96598f7af#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-f6b048f79d302b92269f-3"
   }
  ]
 }

@@ -41,7 +41,8 @@
   "udfald": "Ikke medhold (afgørelsen står ved magt)",
   "projekttype": "vindmøller (lokalplan og kommuneplantillæg med VVM-redegørelse/miljørapport)",
   "klagertyper": [
-   "ukendt"
+   "nabo",
+   "forening"
   ],
   "retsspoergsmaal": [
    {
@@ -363,9 +364,8 @@
     {
      "raw": "dagældende VVM-bekendtgørelse (bekendtgørelse nr. 1510 af 15/12 2010) bilag 4",
      "retsakt_key": "direktiv-15/12",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 4",
+     "key": "direktiv-15/12 bilag 4"
     }
    ],
    "henvisninger": {
@@ -525,5 +525,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "regex"
 }

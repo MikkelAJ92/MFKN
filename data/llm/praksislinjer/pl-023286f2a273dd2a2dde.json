@@ -8,39 +8,37 @@
  },
  "antal_udsagn": 7,
  "input_ids": [
+  "0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs2",
   "158d95e9-f20c-4624-abc8-e4c2532d96a1#rs2",
   "158d95e9-f20c-4624-abc8-e4c2532d96a1#rs3",
   "40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs4",
   "78d0072a-7354-420e-8b37-fb3687e9039b#rs2",
-  "0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs2",
   "94dd21c2-0835-4802-be54-058496142ef6#rs2",
   "99d4dea3-9dd7-46cc-b191-be62b0740cbf#rs2"
  ],
- "input_hash": "5c4dbec6de8aa2f5",
+ "input_hash": "8dd59a777c1ee35d",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 3073,
-  "output_tokens": 2550,
+  "input_tokens": 3311,
+  "output_tokens": 2412,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Kvælstofudledning som sagligt hensyn ved placeringstilladelse til havbrug\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at kvælstofudledning er et sagligt hensyn, som Miljøstyrelsen kan inddrage i vurderingen af en ansøgning om placeringstilladelse til et nyt havbrug efter fiskeriloven § 66, stk. 1, og havbrugsbekendtgørelsens § 3, stk. 3 [158d95e9-f20c-4624-abc8-e4c2532d96a1#rs2] [78d0072a-7354-420e-8b37-fb3687e9039b#rs2] [0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs2] [94dd21c2-0835-4802-be54-058496142ef6#rs2] [99d4dea3-9dd7-46cc-b191-be62b0740cbf#rs2]. Begrundelsen er, at havbrugsbekendtgørelsens § 1, stk. 3, kræver, at ansøgningen oplyser den forventede kvælstofudledning, og at afgørelsen træffes på grundlag af en samlet vurdering af disse oplysninger [158d95e9-f20c-4624-abc8-e4c2532d96a1#rs2] [99d4dea3-9dd7-46cc-b191-be62b0740cbf#rs2]. I flere af sagerne skulle havbruget udlede kvælstof til vandområder med reduktionsbehov eller uden målopfyldelse, og nævnet henviste i én sag også til indsatsbekendtgørelsens § 8, stk. 3 [78d0072a-7354-420e-8b37-fb3687e9039b#rs2] [0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs2]. Alle sager endte med stadfæstelse af Miljøstyrelsens afgørelse. Afgørelserne er truffet inden for få måneder i 2025 og har stort set enslydende begrundelse, så de er formentlig parallelsager om flere havbrugsansøgninger. Udsagnene fastslår kun, at hensynet er sagligt. De siger ikke, hvor meget kvælstofudledningen vejer i den samlede vurdering, eller hvor grænsen går.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"158d95e9-f20c-4624-abc8-e4c2532d96a1#rs2\",\"78d0072a-7354-420e-8b37-fb3687e9039b#rs2\"],\"stoettende\":[\"0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs2\",\"94dd21c2-0835-4802-be54-058496142ef6#rs2\",\"99d4dea3-9dd7-46cc-b191-be62b0740cbf#rs2\"],\"afvigende\":[]},{\"titel\":\"Høringskredsen og inddragelse af andre myndigheders oplysninger, herunder forsvarshensyn\",\"gaeldende_praksis\":\"Havbrugsbekendtgørelsens § 3, stk. 1, nævner en række myndigheder og organisationer, som skal høres. Ifølge nævnet afskærer bestemmelsen ikke Miljøstyrelsen fra at lægge vægt på oplysninger fra andre myndigheder. Efter officialprincippet kan styrelsen efter omstændighederne endda være forpligtet til at indhente og inddrage andre oplysninger af betydning for placeringen [40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs4]. Hensyn til forsvarsformål og national sikkerhed er saglige hensyn ved afgørelsen om placeringstilladelse [40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs4]. Udfaldet var afgjort af et høringssvar fra Forsvarsministeriets Ejendomsstyrelse: området blev anvendt som fare- og restriktionsområde, og havbruget ville hindre Forsvarets træningsaktivitet af betydning for den nationale sikkerhed [40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs4]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs4\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Forholdet mellem placeringstilladelse og miljøgodkendelse — rækkefølge for sagsbehandlingen\",\"gaeldende_praksis\":\"Ifølge nævnet kræver regelgrundlaget ikke, at sagen om placeringstilladelse er afsluttet, før der træffes afgørelse om miljøgodkendelse [158d95e9-f20c-4624-abc8-e4c2532d96a1#rs3]. Fiskeriloven § 66, stk. 2, bestemmer blot, at en ansøgning efter loven samtidig gælder som ansøgning efter anden lovgivning. Havbrugsbekendtgørelsens § 3, stk. 3, bestemmer blot, at en placeringstilladelse først må udnyttes, når der foreligger en miljøgodkendelse [158d95e9-f20c-4624-abc8-e4c2532d96a1#rs3]. Miljøstyrelsen kunne derfor behandle og afslå ansøgningerne om miljøgodkendelse og placeringstilladelse samlet [158d95e9-f20c-4624-abc8-e4c2532d96a1#rs3]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"158d95e9-f20c-4624-abc8-e4c2532d96a1#rs3\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Kvælstofudledning som sagligt hensyn ved placeringstilladelse til havbrug (havbrugsbekendtgørelsens § 3, stk. 3)\",\"gaeldende_praksis\":\"Nævnet har konsekvent lagt til grund, at kvælstofudledning er et sagligt hensyn, som Miljøstyrelsen kan inddrage i den samlede vurdering af en ansøgning om placeringstilladelse til et nyt havbrug [158d95e9-f20c-4624-abc8-e4c2532d96a1#rs2] [78d0072a-7354-420e-8b37-fb3687e9039b#rs2] [0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs2] [94dd21c2-0835-4802-be54-058496142ef6#rs2] [99d4dea3-9dd7-46cc-b191-be62b0740cbf#rs2]. Begrundelsen er den samme i alle sager: Havbrugsbekendtgørelsen kræver, at ansøgningen oplyser den forventede kvælstofudledning, og afgørelsen træffes på grundlag af en samlet vurdering af disse oplysninger efter § 3, stk. 3. Nævnet har derfor stadfæstet afslag, hvor havbruget ville udlede kvælstof til vandområder uden målopfyldelse eller med reduktionsbehov [0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs2] [78d0072a-7354-420e-8b37-fb3687e9039b#rs2]. I én sag har nævnet udtrykkeligt anført, at udledning i strid med indsatsbekendtgørelsens § 8, stk. 3, kunne begrunde afslag på placeringstilladelse [78d0072a-7354-420e-8b37-fb3687e9039b#rs2]. Afgørende fakta er, at der er tale om et nyt havbrug med kvælstofudledning, og – hvor det er oplyst – at recipienten ikke har målopfyldelse eller har et reduktionsbehov. Alle afgørelserne er truffet inden for få måneder i 2025 og ligner hinanden i ordlyd, hvilket tyder på en række parallelle sager; der er tale om forskellige sager, men linjen hviler i realiteten på én ensartet begrundelse.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"78d0072a-7354-420e-8b37-fb3687e9039b#rs2\",\"158d95e9-f20c-4624-abc8-e4c2532d96a1#rs2\"],\"stoettende\":[\"0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs2\",\"94dd21c2-0835-4802-be54-058496142ef6#rs2\",\"99d4dea3-9dd7-46cc-b191-be62b0740cbf#rs2\"],\"afvigende\":[]},{\"titel\":\"Inddragelse af oplysninger fra ikke-nævnte høringsmyndigheder – forsvarshensyn og national sikkerhed\",\"gaeldende_praksis\":\"Nævnet har fastslået, at høringsbestemmelsen i havbrugsbekendtgørelsens § 3, stk. 1, hvor bestemte myndigheder og organisationer er nævnt, ikke afskærer Miljøstyrelsen fra at lægge vægt på oplysninger fra andre myndigheder. Efter officialprincippet kan styrelsen efter omstændighederne endda være forpligtet til at indhente og inddrage andre oplysninger af betydning for placeringen [40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs4]. Hensynet til forsvarsformål og den nationale sikkerhed er en saglig begrundelse for afslag på placeringstilladelse. Afgørende var, at Forsvarsministeriets Ejendomsstyrelse i et høringssvar oplyste, at området blev anvendt som fare- og restriktionsområde, og at havbruget ville hindre Forsvarets nødvendige træningsaktivitet [40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs4]. Praksis består af én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs4\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Forholdet mellem placeringstilladelse og miljøgodkendelse – samtidig behandling\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at regelgrundlaget ikke kræver, at sagen om placeringstilladelse er afsluttet, før Miljøstyrelsen behandler og afgør en ansøgning om miljøgodkendelse til et havbrug [158d95e9-f20c-4624-abc8-e4c2532d96a1#rs3]. Fiskeriloven bestemmer blot, at en ansøgning efter loven samtidig gælder som ansøgning efter anden lovgivning, og havbrugsbekendtgørelsen bestemmer blot, at en placeringstilladelse først må udnyttes, når der foreligger en miljøgodkendelse. Det var derfor lovligt, at styrelsen behandlede og afslog ansøgningerne om miljøgodkendelse og placeringstilladelse samlet [158d95e9-f20c-4624-abc8-e4c2532d96a1#rs3]. Praksis består af én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"158d95e9-f20c-4624-abc8-e4c2532d96a1#rs3\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Kvælstofudledning som sagligt hensyn ved placeringstilladelse til havbrug",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at kvælstofudledning er et sagligt hensyn, som Miljøstyrelsen kan inddrage i vurderingen af en ansøgning om placeringstilladelse til et nyt havbrug efter fiskeriloven § 66, stk. 1, og havbrugsbekendtgørelsens § 3, stk. 3 [158d95e9-f20c-4624-abc8-e4c2532d96a1#rs2] [78d0072a-7354-420e-8b37-fb3687e9039b#rs2] [0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs2] [94dd21c2-0835-4802-be54-058496142ef6#rs2] [99d4dea3-9dd7-46cc-b191-be62b0740cbf#rs2]. Begrundelsen er, at havbrugsbekendtgørelsens § 1, stk. 3, kræver, at ansøgningen oplyser den forventede kvælstofudledning, og at afgørelsen træffes på grundlag af en samlet vurdering af disse oplysninger [158d95e9-f20c-4624-abc8-e4c2532d96a1#rs2] [99d4dea3-9dd7-46cc-b191-be62b0740cbf#rs2]. I flere af sagerne skulle havbruget udlede kvælstof til vandområder med reduktionsbehov eller uden målopfyldelse, og nævnet henviste i én sag også til indsatsbekendtgørelsens § 8, stk. 3 [78d0072a-7354-420e-8b37-fb3687e9039b#rs2] [0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs2]. Alle sager endte med stadfæstelse af Miljøstyrelsens afgørelse. Afgørelserne er truffet inden for få måneder i 2025 og har stort set enslydende begrundelse, så de er formentlig parallelsager om flere havbrugsansøgninger. Udsagnene fastslår kun, at hensynet er sagligt. De siger ikke, hvor meget kvælstofudledningen vejer i den samlede vurdering, eller hvor grænsen går.",
+   "titel": "Kvælstofudledning som sagligt hensyn ved placeringstilladelse til havbrug (havbrugsbekendtgørelsens § 3, stk. 3)",
+   "gaeldende_praksis": "Nævnet har konsekvent lagt til grund, at kvælstofudledning er et sagligt hensyn, som Miljøstyrelsen kan inddrage i den samlede vurdering af en ansøgning om placeringstilladelse til et nyt havbrug [158d95e9-f20c-4624-abc8-e4c2532d96a1#rs2] [78d0072a-7354-420e-8b37-fb3687e9039b#rs2] [0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs2] [94dd21c2-0835-4802-be54-058496142ef6#rs2] [99d4dea3-9dd7-46cc-b191-be62b0740cbf#rs2]. Begrundelsen er den samme i alle sager: Havbrugsbekendtgørelsen kræver, at ansøgningen oplyser den forventede kvælstofudledning, og afgørelsen træffes på grundlag af en samlet vurdering af disse oplysninger efter § 3, stk. 3. Nævnet har derfor stadfæstet afslag, hvor havbruget ville udlede kvælstof til vandområder uden målopfyldelse eller med reduktionsbehov [0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs2] [78d0072a-7354-420e-8b37-fb3687e9039b#rs2]. I én sag har nævnet udtrykkeligt anført, at udledning i strid med indsatsbekendtgørelsens § 8, stk. 3, kunne begrunde afslag på placeringstilladelse [78d0072a-7354-420e-8b37-fb3687e9039b#rs2]. Afgørende fakta er, at der er tale om et nyt havbrug med kvælstofudledning, og – hvor det er oplyst – at recipienten ikke har målopfyldelse eller har et reduktionsbehov. Alle afgørelserne er truffet inden for få måneder i 2025 og ligner hinanden i ordlyd, hvilket tyder på en række parallelle sager; der er tale om forskellige sager, men linjen hviler i realiteten på én ensartet begrundelse.",
    "udvikling": null,
    "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "158d95e9-f20c-4624-abc8-e4c2532d96a1#rs2",
-    "78d0072a-7354-420e-8b37-fb3687e9039b#rs2"
+    "78d0072a-7354-420e-8b37-fb3687e9039b#rs2",
+    "158d95e9-f20c-4624-abc8-e4c2532d96a1#rs2"
    ],
    "stoettende": [
     "0128bcf7-a04c-49a5-8da9-9ee48d2c24d1#rs2",
@@ -48,47 +46,31 @@
     "99d4dea3-9dd7-46cc-b191-be62b0740cbf#rs2"
    ],
    "afvigende": [],
-   "id": "pl-023286f2a273dd2a2dde-1",
-   "periode_fra": "2025-06-23",
-   "periode_til": "2025-08-14",
-   "senest_bekraeftet": "2025-08-14",
-   "lovskift_efter": []
+   "id": "pl-023286f2a273dd2a2dde-1"
   },
   {
-   "titel": "Høringskredsen og inddragelse af andre myndigheders oplysninger, herunder forsvarshensyn",
-   "gaeldende_praksis": "Havbrugsbekendtgørelsens § 3, stk. 1, nævner en række myndigheder og organisationer, som skal høres. Ifølge nævnet afskærer bestemmelsen ikke Miljøstyrelsen fra at lægge vægt på oplysninger fra andre myndigheder. Efter officialprincippet kan styrelsen efter omstændighederne endda være forpligtet til at indhente og inddrage andre oplysninger af betydning for placeringen [40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs4]. Hensyn til forsvarsformål og national sikkerhed er saglige hensyn ved afgørelsen om placeringstilladelse [40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs4]. Udfaldet var afgjort af et høringssvar fra Forsvarsministeriets Ejendomsstyrelse: området blev anvendt som fare- og restriktionsområde, og havbruget ville hindre Forsvarets træningsaktivitet af betydning for den nationale sikkerhed [40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs4]. Praksis bygger på én afgørelse.",
+   "titel": "Inddragelse af oplysninger fra ikke-nævnte høringsmyndigheder – forsvarshensyn og national sikkerhed",
+   "gaeldende_praksis": "Nævnet har fastslået, at høringsbestemmelsen i havbrugsbekendtgørelsens § 3, stk. 1, hvor bestemte myndigheder og organisationer er nævnt, ikke afskærer Miljøstyrelsen fra at lægge vægt på oplysninger fra andre myndigheder. Efter officialprincippet kan styrelsen efter omstændighederne endda være forpligtet til at indhente og inddrage andre oplysninger af betydning for placeringen [40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs4]. Hensynet til forsvarsformål og den nationale sikkerhed er en saglig begrundelse for afslag på placeringstilladelse. Afgørende var, at Forsvarsministeriets Ejendomsstyrelse i et høringssvar oplyste, at området blev anvendt som fare- og restriktionsområde, og at havbruget ville hindre Forsvarets nødvendige træningsaktivitet [40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs4]. Praksis består af én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs4"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-023286f2a273dd2a2dde-2",
-   "periode_fra": "2025-07-10",
-   "periode_til": "2025-07-10",
-   "senest_bekraeftet": "2025-07-10",
-   "lovskift_efter": []
+   "id": "pl-023286f2a273dd2a2dde-2"
   },
   {
-   "titel": "Forholdet mellem placeringstilladelse og miljøgodkendelse — rækkefølge for sagsbehandlingen",
-   "gaeldende_praksis": "Ifølge nævnet kræver regelgrundlaget ikke, at sagen om placeringstilladelse er afsluttet, før der træffes afgørelse om miljøgodkendelse [158d95e9-f20c-4624-abc8-e4c2532d96a1#rs3]. Fiskeriloven § 66, stk. 2, bestemmer blot, at en ansøgning efter loven samtidig gælder som ansøgning efter anden lovgivning. Havbrugsbekendtgørelsens § 3, stk. 3, bestemmer blot, at en placeringstilladelse først må udnyttes, når der foreligger en miljøgodkendelse [158d95e9-f20c-4624-abc8-e4c2532d96a1#rs3]. Miljøstyrelsen kunne derfor behandle og afslå ansøgningerne om miljøgodkendelse og placeringstilladelse samlet [158d95e9-f20c-4624-abc8-e4c2532d96a1#rs3]. Praksis bygger på én afgørelse.",
+   "titel": "Forholdet mellem placeringstilladelse og miljøgodkendelse – samtidig behandling",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at regelgrundlaget ikke kræver, at sagen om placeringstilladelse er afsluttet, før Miljøstyrelsen behandler og afgør en ansøgning om miljøgodkendelse til et havbrug [158d95e9-f20c-4624-abc8-e4c2532d96a1#rs3]. Fiskeriloven bestemmer blot, at en ansøgning efter loven samtidig gælder som ansøgning efter anden lovgivning, og havbrugsbekendtgørelsen bestemmer blot, at en placeringstilladelse først må udnyttes, når der foreligger en miljøgodkendelse. Det var derfor lovligt, at styrelsen behandlede og afslog ansøgningerne om miljøgodkendelse og placeringstilladelse samlet [158d95e9-f20c-4624-abc8-e4c2532d96a1#rs3]. Praksis består af én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "158d95e9-f20c-4624-abc8-e4c2532d96a1#rs3"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-023286f2a273dd2a2dde-3",
-   "periode_fra": "2025-06-23",
-   "periode_til": "2025-06-23",
-   "senest_bekraeftet": "2025-06-23",
-   "lovskift_efter": []
+   "id": "pl-023286f2a273dd2a2dde-3"
   }
  ]
 }

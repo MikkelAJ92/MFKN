@@ -8,91 +8,72 @@
  },
  "antal_udsagn": 8,
  "input_ids": [
+  "0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1",
+  "47abe3be-9459-49e9-a845-3f6f6354c522#rs1",
+  "55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1",
   "73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs1",
   "73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs4",
-  "55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1",
-  "47abe3be-9459-49e9-a845-3f6f6354c522#rs1",
-  "0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1",
   "75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1",
-  "a414328b-8d72-49d0-a638-5d439a85b7d1#rs1",
-  "9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1"
+  "9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1",
+  "a414328b-8d72-49d0-a638-5d439a85b7d1#rs1"
  ],
- "input_hash": "1e60cec7d47ba655",
+ "input_hash": "22e91540d535f5c2",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 4540,
-  "output_tokens": 3245,
+  "input_tokens": 4877,
+  "output_tokens": 2994,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Prøvelsens omfang ved klager over Kystdirektoratets afgørelser efter §§ 16 a og 16 b — kun retlige spørgsmål\",\"gaeldende_praksis\":\"Ved klager efter kystbeskyttelseslovens § 18, stk. 1, over Kystdirektoratets afgørelser efter § 16 a og § 16 b prøver nævnet kun retlige spørgsmål. Det gælder hjemmel, fortolkning af lovbestemmelser og overholdelse af almindelige forvaltningsretlige regler og grundsætninger, herunder officialprincippet [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs4] [55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1] [9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1]. Direktoratets afvejning af de væsentlige hensyn for og imod projektet er skønsmæssig og kan ikke prøves. Det gælder fx den visuelle fremtræden i kystlandskabet [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs4] [55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1]. Det samme gælder direktoratets administration af sagsbehandlingen, fx et administrationsgrundlag [55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1]. En tilladelse efter § 16 a, der helt eller delvist erstatter en tilladelse efter miljøvurderingslovens § 25, påklages efter kystbeskyttelsesloven med samme begrænsede prøvelse. Klagepunkter om fx behovet for bådpladser og klagers egen brug af området falder derfor uden for prøvelsen [9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1]. Afgrænsningen viser sig i praksis ved, at tilsidesættelse af undersøgelsesprincippet prøves og kan føre til ophævelse [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs1]. Udsagnene om prøvelsens omfang har alle supplerende vægt i de konkrete afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1\",\"55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1\"],\"stoettende\":[\"73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs4\",\"73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs1\"],\"afvigende\":[]},{\"titel\":\"Klageberettigelse efter § 18 a, stk. 1, nr. 3 — væsentlig individuel interesse for naboer, beboere og lokale foreninger\",\"gaeldende_praksis\":\"Klageret som følge af en væsentlig individuel interesse kræver, at klager er berørt i en vis kvalificeret grad. Påvirkningen skal desuden være speciel sammenlignet med den påvirkning, der rammer alle og enhver i en større personkreds [47abe3be-9459-49e9-a845-3f6f6354c522#rs1] [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1] [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1] [a414328b-8d72-49d0-a638-5d439a85b7d1#rs1]. Ideelle, principielle eller holdningsbaserede interesser, fx i et områdes natur- og miljøforhold, begrunder ikke i sig selv klageret. Naboer og beboere i området er derfor ikke i almindelighed klageberettigede [47abe3be-9459-49e9-a845-3f6f6354c522#rs1] [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1]. Afgørende er, om det fremgår af klagen eller sagens oplysninger, at konsekvenserne er mere udprægede for klager end for andre beboere. En beliggenhed i første række ved stranden ud for projektområdet er ikke i sig selv tilstrækkelig [47abe3be-9459-49e9-a845-3f6f6354c522#rs1]. Det samme gælder klagepunkter om sandfodring, adgang til og langs kysten, økonomiske forhold og bilag IV-arter, når klager ikke er særligt berørt [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1]. For lokale foreninger lægges vægt på, om den interesse, foreningen vil varetage, ligger inden for dens vedtægtsbestemte formål og er relevant i forhold til lovens formål. Et formål om at \\\"forskønne\\\" et havneområde blev ikke anset for at omfatte vurderingen af kystlandskabet ved placering af husbåde [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. Kravet gælder også ved klage over afslag på genoptagelse. Kun en part kan anmode om genoptagelse, og en person uden væsentlig individuel interesse i den oprindelige sag, som heller ikke er adressat for afslaget, er ikke klageberettiget [a414328b-8d72-49d0-a638-5d439a85b7d1#rs1]. Foreningspraksis bygger på en enkelt afgørelse og beror på en konkret fortolkning af vedtægterne.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"47abe3be-9459-49e9-a845-3f6f6354c522#rs1\",\"75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1\",\"0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1\"],\"stoettende\":[\"a414328b-8d72-49d0-a638-5d439a85b7d1#rs1\"],\"afvigende\":[]},{\"titel\":\"Undersøgelsesprincippet ved tilladelser efter § 16 b — vurdering af ålegræs ved sedimentudlægning\",\"gaeldende_praksis\":\"En tilladelse efter § 16 b til udlægning af sediment er ikke tilstrækkeligt oplyst, når forekomsten af ålegræs i udlægningsområdet alene er vurderet ved hjælp af ortofotos. En selvstændig ortofotovurdering er ikke på et videnskabeligt grundlag tilstrækkelig til at afdække forekomster af og påvirkninger på ålegræs. Mangler en konkret undersøgelse i selve udlægningsområdet, er undersøgelsesprincippet tilsidesat. Det er en væsentlig retlig mangel, der fører til ophævelse og hjemvisning [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs1]. Nævnet lagde vægt på følgende forhold: ortofotoanalyse har kun 45,5–58,3 % overensstemmelse med de faktiske forhold ved 0–8 m dybde; Miljøstyrelsen havde i sit høringssvar påpeget mulige bundstrukturer med ålegræs; og undersøgelser i tilstødende områder viste sporadiske forekomster [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs1]. Praksis bygger på én afgørelse og er tæt knyttet til de konkrete oplysninger i sagen.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:39",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Klageberettigelse efter kystbeskyttelsesloven – væsentlig individuel interesse for borgere, naboer og lokale foreninger\",\"gaeldende_praksis\":\"Nævnet kræver for klageberettigelse efter kystbeskyttelseslovens § 18 a, stk. 1, nr. 3, at klager har en væsentlig individuel interesse. Det forudsætter, at klager er berørt i en vis kvalificeret grad, og at påvirkningen er speciel sammenlignet med den påvirkning, der rammer alle og enhver i en større personkreds [47abe3be-9459-49e9-a845-3f6f6354c522#rs1] [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1] [a414328b-8d72-49d0-a638-5d439a85b7d1#rs1]. Ideelle, principielle eller holdningsbaserede interesser, fx i et områdes natur- og miljøforhold, begrunder ikke i sig selv klageret, og naboer og beboere i området er ikke i almindelighed klageberettigede [47abe3be-9459-49e9-a845-3f6f6354c522#rs1] [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1]. Afgørende er, om det fremgår af klagen eller sagens oplysninger, at afgørelsens konsekvenser er mere udprægede for klager end for andre beboere og brugere af kysten. Beliggenhed i første række ud for projektområdet er ikke i sig selv nok [47abe3be-9459-49e9-a845-3f6f6354c522#rs1], og klagepunkter om sandfodring, adgang til og langs kysten, økonomiske forhold og bilag IV-arter er blevet anset for ideelt betonede, når klager ikke var mere berørt end andre [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1]. Samme målestok anvendes ved klage over afslag på genoptagelse: kun en part kan anmode om genoptagelse, og en person, der ikke kunne have været part i den oprindelige sag og ikke var adressat for afslaget, er ikke klageberettiget [a414328b-8d72-49d0-a638-5d439a85b7d1#rs1]. For lokale foreninger lægger nævnet vægt på, om den interesse, foreningen vil varetage, ligger inden for dens vedtægtsbestemte formål og er relevant i forhold til lovens formål. Et formål om at bevare grønne områder og 'forskønne' et havneområde omfattede i den konkrete sag ikke vurderingen af kystlandskabet ved placering af husbåde [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. Praksis om foreninger hviler på én afgørelse og afhænger af vedtægternes konkrete formulering.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1\",\"47abe3be-9459-49e9-a845-3f6f6354c522#rs1\",\"0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1\"],\"stoettende\":[\"a414328b-8d72-49d0-a638-5d439a85b7d1#rs1\"],\"afvigende\":[]},{\"titel\":\"Prøvelsens omfang ved klage over Kystdirektoratets afgørelser – kun retlige spørgsmål\",\"gaeldende_praksis\":\"Ved klage over Kystdirektoratets afgørelser efter kystbeskyttelseslovens § 16 a og § 16 b prøver nævnet kun retlige spørgsmål [55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1] [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs4] [9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1]. Prøvelsen omfatter hjemmel, fortolkning af lovbestemmelser, om de krævede vurderinger og lovpligtige høringer er foretaget, og om forvaltningsretlige regler og grundsætninger er overholdt, herunder officialprincippet og begrundelseskravet [55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1] [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs4] [9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1]. Direktoratets afvejning af hensyn for og imod projektet er skønsmæssig og prøves ikke. Det gælder fx projektets visuelle fremtræden i kystlandskabet [55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1] og spørgsmål om hensigtsmæssighed og rimelighed, som behovet for bådpladser eller klagers egen brug af området [9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1]. Direktoratets administration af sagsbehandlingen, fx et administrationsgrundlag, kan heller ikke påklages [55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1]. En tilladelse efter § 16 a, der erstatter en tilladelse efter miljøvurderingslovens § 25, påklages efter kystbeskyttelsesloven med samme begrænsede prøvelse [9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1\",\"55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1\"],\"stoettende\":[\"73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs4\"],\"afvigende\":[]},{\"titel\":\"Undersøgelsesprincippet – tilstrækkelig undersøgelse af ålegræs ved tilladelser efter § 16 b\",\"gaeldende_praksis\":\"Nævnet har ophævet og hjemvist en tilladelse efter kystbeskyttelseslovens § 16 b til udlægning af sediment, fordi Kystdirektoratet alene havde vurderet ålegræsforekomster i udlægningsområdet ved hjælp af ortofotos. Nævnet fandt, at denne metode ikke på videnskabeligt grundlag er tilstrækkelig til at afdække forekomster af og påvirkninger på ålegræs. Når der mangler en tilstrækkelig og konkret undersøgelse i det område, hvor sedimentet skal udlægges, er undersøgelsesprincippet tilsidesat, og det udgør en væsentlig retlig mangel [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs1]. Afgørende fakta var ortofotoanalysens lave overensstemmelse med de faktiske forhold (45,5–58,3 % ved 0–8 m dybde), Miljøstyrelsens høringssvar om mulig påvirkning af bundforhold og ålegræs samt fund af sporadisk ålegræs i tilstødende områder. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Prøvelsens omfang ved klager over Kystdirektoratets afgørelser efter §§ 16 a og 16 b — kun retlige spørgsmål",
-   "gaeldende_praksis": "Ved klager efter kystbeskyttelseslovens § 18, stk. 1, over Kystdirektoratets afgørelser efter § 16 a og § 16 b prøver nævnet kun retlige spørgsmål. Det gælder hjemmel, fortolkning af lovbestemmelser og overholdelse af almindelige forvaltningsretlige regler og grundsætninger, herunder officialprincippet [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs4] [55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1] [9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1]. Direktoratets afvejning af de væsentlige hensyn for og imod projektet er skønsmæssig og kan ikke prøves. Det gælder fx den visuelle fremtræden i kystlandskabet [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs4] [55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1]. Det samme gælder direktoratets administration af sagsbehandlingen, fx et administrationsgrundlag [55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1]. En tilladelse efter § 16 a, der helt eller delvist erstatter en tilladelse efter miljøvurderingslovens § 25, påklages efter kystbeskyttelsesloven med samme begrænsede prøvelse. Klagepunkter om fx behovet for bådpladser og klagers egen brug af området falder derfor uden for prøvelsen [9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1]. Afgrænsningen viser sig i praksis ved, at tilsidesættelse af undersøgelsesprincippet prøves og kan føre til ophævelse [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs1]. Udsagnene om prøvelsens omfang har alle supplerende vægt i de konkrete afgørelser.",
+   "titel": "Klageberettigelse efter kystbeskyttelsesloven – væsentlig individuel interesse for borgere, naboer og lokale foreninger",
+   "gaeldende_praksis": "Nævnet kræver for klageberettigelse efter kystbeskyttelseslovens § 18 a, stk. 1, nr. 3, at klager har en væsentlig individuel interesse. Det forudsætter, at klager er berørt i en vis kvalificeret grad, og at påvirkningen er speciel sammenlignet med den påvirkning, der rammer alle og enhver i en større personkreds [47abe3be-9459-49e9-a845-3f6f6354c522#rs1] [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1] [a414328b-8d72-49d0-a638-5d439a85b7d1#rs1]. Ideelle, principielle eller holdningsbaserede interesser, fx i et områdes natur- og miljøforhold, begrunder ikke i sig selv klageret, og naboer og beboere i området er ikke i almindelighed klageberettigede [47abe3be-9459-49e9-a845-3f6f6354c522#rs1] [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1]. Afgørende er, om det fremgår af klagen eller sagens oplysninger, at afgørelsens konsekvenser er mere udprægede for klager end for andre beboere og brugere af kysten. Beliggenhed i første række ud for projektområdet er ikke i sig selv nok [47abe3be-9459-49e9-a845-3f6f6354c522#rs1], og klagepunkter om sandfodring, adgang til og langs kysten, økonomiske forhold og bilag IV-arter er blevet anset for ideelt betonede, når klager ikke var mere berørt end andre [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1]. Samme målestok anvendes ved klage over afslag på genoptagelse: kun en part kan anmode om genoptagelse, og en person, der ikke kunne have været part i den oprindelige sag og ikke var adressat for afslaget, er ikke klageberettiget [a414328b-8d72-49d0-a638-5d439a85b7d1#rs1]. For lokale foreninger lægger nævnet vægt på, om den interesse, foreningen vil varetage, ligger inden for dens vedtægtsbestemte formål og er relevant i forhold til lovens formål. Et formål om at bevare grønne områder og 'forskønne' et havneområde omfattede i den konkrete sag ikke vurderingen af kystlandskabet ved placering af husbåde [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. Praksis om foreninger hviler på én afgørelse og afhænger af vedtægternes konkrete formulering.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1",
-    "55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1"
-   ],
-   "stoettende": [
-    "73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs4",
-    "73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-e44165a3b5557bfc3b6e-1",
-   "periode_fra": "2022-07-11",
-   "periode_til": "2026-03-24",
-   "senest_bekraeftet": "2026-03-24",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Klageberettigelse efter § 18 a, stk. 1, nr. 3 — væsentlig individuel interesse for naboer, beboere og lokale foreninger",
-   "gaeldende_praksis": "Klageret som følge af en væsentlig individuel interesse kræver, at klager er berørt i en vis kvalificeret grad. Påvirkningen skal desuden være speciel sammenlignet med den påvirkning, der rammer alle og enhver i en større personkreds [47abe3be-9459-49e9-a845-3f6f6354c522#rs1] [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1] [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1] [a414328b-8d72-49d0-a638-5d439a85b7d1#rs1]. Ideelle, principielle eller holdningsbaserede interesser, fx i et områdes natur- og miljøforhold, begrunder ikke i sig selv klageret. Naboer og beboere i området er derfor ikke i almindelighed klageberettigede [47abe3be-9459-49e9-a845-3f6f6354c522#rs1] [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1]. Afgørende er, om det fremgår af klagen eller sagens oplysninger, at konsekvenserne er mere udprægede for klager end for andre beboere. En beliggenhed i første række ved stranden ud for projektområdet er ikke i sig selv tilstrækkelig [47abe3be-9459-49e9-a845-3f6f6354c522#rs1]. Det samme gælder klagepunkter om sandfodring, adgang til og langs kysten, økonomiske forhold og bilag IV-arter, når klager ikke er særligt berørt [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1]. For lokale foreninger lægges vægt på, om den interesse, foreningen vil varetage, ligger inden for dens vedtægtsbestemte formål og er relevant i forhold til lovens formål. Et formål om at \"forskønne\" et havneområde blev ikke anset for at omfatte vurderingen af kystlandskabet ved placering af husbåde [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. Kravet gælder også ved klage over afslag på genoptagelse. Kun en part kan anmode om genoptagelse, og en person uden væsentlig individuel interesse i den oprindelige sag, som heller ikke er adressat for afslaget, er ikke klageberettiget [a414328b-8d72-49d0-a638-5d439a85b7d1#rs1]. Foreningspraksis bygger på en enkelt afgørelse og beror på en konkret fortolkning af vedtægterne.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "47abe3be-9459-49e9-a845-3f6f6354c522#rs1",
     "75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1",
+    "47abe3be-9459-49e9-a845-3f6f6354c522#rs1",
     "0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1"
    ],
    "stoettende": [
     "a414328b-8d72-49d0-a638-5d439a85b7d1#rs1"
    ],
    "afvigende": [],
-   "id": "pl-e44165a3b5557bfc3b6e-2",
-   "periode_fra": "2024-06-06",
-   "periode_til": "2025-11-18",
-   "senest_bekraeftet": "2025-11-18",
-   "lovskift_efter": []
+   "id": "pl-e44165a3b5557bfc3b6e-1"
   },
   {
-   "titel": "Undersøgelsesprincippet ved tilladelser efter § 16 b — vurdering af ålegræs ved sedimentudlægning",
-   "gaeldende_praksis": "En tilladelse efter § 16 b til udlægning af sediment er ikke tilstrækkeligt oplyst, når forekomsten af ålegræs i udlægningsområdet alene er vurderet ved hjælp af ortofotos. En selvstændig ortofotovurdering er ikke på et videnskabeligt grundlag tilstrækkelig til at afdække forekomster af og påvirkninger på ålegræs. Mangler en konkret undersøgelse i selve udlægningsområdet, er undersøgelsesprincippet tilsidesat. Det er en væsentlig retlig mangel, der fører til ophævelse og hjemvisning [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs1]. Nævnet lagde vægt på følgende forhold: ortofotoanalyse har kun 45,5–58,3 % overensstemmelse med de faktiske forhold ved 0–8 m dybde; Miljøstyrelsen havde i sit høringssvar påpeget mulige bundstrukturer med ålegræs; og undersøgelser i tilstødende områder viste sporadiske forekomster [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs1]. Praksis bygger på én afgørelse og er tæt knyttet til de konkrete oplysninger i sagen.",
+   "titel": "Prøvelsens omfang ved klage over Kystdirektoratets afgørelser – kun retlige spørgsmål",
+   "gaeldende_praksis": "Ved klage over Kystdirektoratets afgørelser efter kystbeskyttelseslovens § 16 a og § 16 b prøver nævnet kun retlige spørgsmål [55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1] [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs4] [9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1]. Prøvelsen omfatter hjemmel, fortolkning af lovbestemmelser, om de krævede vurderinger og lovpligtige høringer er foretaget, og om forvaltningsretlige regler og grundsætninger er overholdt, herunder officialprincippet og begrundelseskravet [55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1] [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs4] [9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1]. Direktoratets afvejning af hensyn for og imod projektet er skønsmæssig og prøves ikke. Det gælder fx projektets visuelle fremtræden i kystlandskabet [55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1] og spørgsmål om hensigtsmæssighed og rimelighed, som behovet for bådpladser eller klagers egen brug af området [9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1]. Direktoratets administration af sagsbehandlingen, fx et administrationsgrundlag, kan heller ikke påklages [55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1]. En tilladelse efter § 16 a, der erstatter en tilladelse efter miljøvurderingslovens § 25, påklages efter kystbeskyttelsesloven med samme begrænsede prøvelse [9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "9e313ef7-72d0-4ddb-9ca1-a3b5d4f091f2#rs1",
+    "55b3b6ce-50a2-4a15-9d42-1bbcaaced608#rs1"
+   ],
+   "stoettende": [
+    "73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-e44165a3b5557bfc3b6e-2"
+  },
+  {
+   "titel": "Undersøgelsesprincippet – tilstrækkelig undersøgelse af ålegræs ved tilladelser efter § 16 b",
+   "gaeldende_praksis": "Nævnet har ophævet og hjemvist en tilladelse efter kystbeskyttelseslovens § 16 b til udlægning af sediment, fordi Kystdirektoratet alene havde vurderet ålegræsforekomster i udlægningsområdet ved hjælp af ortofotos. Nævnet fandt, at denne metode ikke på videnskabeligt grundlag er tilstrækkelig til at afdække forekomster af og påvirkninger på ålegræs. Når der mangler en tilstrækkelig og konkret undersøgelse i det område, hvor sedimentet skal udlægges, er undersøgelsesprincippet tilsidesat, og det udgør en væsentlig retlig mangel [73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs1]. Afgørende fakta var ortofotoanalysens lave overensstemmelse med de faktiske forhold (45,5–58,3 % ved 0–8 m dybde), Miljøstyrelsens høringssvar om mulig påvirkning af bundforhold og ålegræs samt fund af sporadisk ålegræs i tilstødende områder. Praksis bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "73c90454-8bfb-4765-a3b9-dc53c7de21ee#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-e44165a3b5557bfc3b6e-3",
-   "periode_fra": "2022-07-11",
-   "periode_til": "2022-07-11",
-   "senest_bekraeftet": "2022-07-11",
-   "lovskift_efter": []
+   "id": "pl-e44165a3b5557bfc3b6e-3"
   }
  ]
 }

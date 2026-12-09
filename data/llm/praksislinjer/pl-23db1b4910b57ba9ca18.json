@@ -8,44 +8,42 @@
  },
  "antal_udsagn": 15,
  "input_ids": [
-  "5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs6",
   "17b30b71-b616-42a9-a85d-4ffe02e29488#rs3",
-  "8e041241-1fc8-43fb-9b0a-8cef1cc74af0#rs2",
-  "ac1976ec-6cc1-4df6-86db-dd7adc24efbf#rs3",
+  "1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2",
+  "28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2",
+  "4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3",
+  "546d92d7-279a-4838-a824-bbce70eb21ca#rs1",
+  "5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs6",
+  "6a91f24a-deb5-4f22-a900-80ba61e144f7#rs2",
   "8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs2",
   "8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs4",
-  "546d92d7-279a-4838-a824-bbce70eb21ca#rs1",
-  "f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3",
-  "28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2",
+  "8e041241-1fc8-43fb-9b0a-8cef1cc74af0#rs2",
   "90c9541e-9265-43bb-899f-86e89987204f#rs1",
   "90c9541e-9265-43bb-899f-86e89987204f#rs2",
   "90c9541e-9265-43bb-899f-86e89987204f#rs4",
-  "1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2",
-  "6a91f24a-deb5-4f22-a900-80ba61e144f7#rs2",
-  "4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3"
+  "ac1976ec-6cc1-4df6-86db-dd7adc24efbf#rs3",
+  "f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3"
  ],
- "input_hash": "050ac5663ce90c61",
+ "input_hash": "04e954ce42590d76",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 6615,
-  "output_tokens": 4916,
+  "input_tokens": 7353,
+  "output_tokens": 4531,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Retsvirkningen af manglende eller mangelfuld klagevejledning – ingen ugyldighed, men udskudt klagefrist\",\"gaeldende_praksis\":\"Nævnet lægger fast til grund, at en tilsidesættelse af pligten til at give klagevejledning efter forvaltningslovens § 25 ikke medfører, at afgørelsen er ugyldig. Den bevirker alene, at klagefristen først begynder at løbe, når klageren har modtaget en (fyldestgørende) klagevejledning [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs6] [f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3] [28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2] [1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2] [6a91f24a-deb5-4f22-a900-80ba61e144f7#rs2] [4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3]. Det gælder både, når klagevejledning helt mangler ved offentliggørelse af en screeningsafgørelse eller en vedtaget plan med miljørapport [f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3] [1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2] [6a91f24a-deb5-4f22-a900-80ba61e144f7#rs2], når klagevejledningen henviser til forkert lovhjemmel [28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2], og når den angiver en forkert klagefrist [4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3]. Mangelfuld klagevejledning medfører som udgangspunkt, at fristen suspenderes, til fyldestgørende vejledning er givet [ac1976ec-6cc1-4df6-86db-dd7adc24efbf#rs3]. Den praktiske konsekvens er dels, at en senere indgivet klage kan realitetsbehandles, når der ikke er givet klagevejledning – fx hvor en afgørelse om ikke at miljøvurdere et lokalplanforslag hverken var annonceret eller omtalt [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs6] – dels, at en ugyldighedsindsigelse afvises, når klageren trods manglen har klaget rettidigt til rette klageinstans, hvilket nævnet i de nyere sager udtrykkeligt lægger vægt på [f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3] [28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2] [1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2] [6a91f24a-deb5-4f22-a900-80ba61e144f7#rs2]. At myndigheden har udsendt en ny afgørelse med korrekt frist, er indgået som et yderligere moment [4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3].\",\"udvikling\":\"Princippet er formuleret allerede i 2007 under den dagældende lov om miljøvurdering af planer og programmer [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs6] og er uændret videreført i 2023-2026 i sager efter miljøvurderingsloven [f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3] [4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3]. Skiftet i den underliggende miljøvurderingslovgivning har ikke ændret nævnets anvendelse af forvaltningslovens § 25.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3\",\"28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2\",\"5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs6\"],\"stoettende\":[\"f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3\",\"1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2\",\"6a91f24a-deb5-4f22-a900-80ba61e144f7#rs2\",\"ac1976ec-6cc1-4df6-86db-dd7adc24efbf#rs3\"],\"afvigende\":[]},{\"titel\":\"Krav til klagevejledningens indhold efter forvaltningslovens § 25, stk. 1\",\"gaeldende_praksis\":\"En klagevejledning, der angiver klageinstans, fremgangsmåde og tidsfrist, opfylder forvaltningslovens § 25, stk. 1, 1. pkt., selv om den ikke oplyser, hvem der kan klage [17b30b71-b616-42a9-a85d-4ffe02e29488#rs3]. En annonce om en afgørelse om ikke at miljøvurdere en plan indeholder tilstrækkelig klagevejledning, når den har et selvstændigt afsnit om miljøvurderingen med begrundelse efterfulgt af en klagevejledning, uanset at klager fandt annoncen uklar [8e041241-1fc8-43fb-9b0a-8cef1cc74af0#rs2]. Angiver klagevejledningen derimod, hvem der kan klage, og fremstår opregningen som udtømmende uden at nævne personer med individuel, væsentlig interesse, er vejledningen utilstrækkelig, og klagefristen løber først fra fyldestgørende klagevejledning [ac1976ec-6cc1-4df6-86db-dd7adc24efbf#rs3]. Forskellen mellem sagerne kan forklares ved, at det ikke er en mangel at undlade at oplyse om klageberettigelse, mens en vildledende, tilsyneladende udtømmende opregning er det. Praksis er sparsom og konkret.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2019, og forvaltningslovens § 25 er ikke ændret i perioden, selv om 2013-sagen vedrørte den dagældende miljøvurderingslov for planer.\",\"ledende\":[\"ac1976ec-6cc1-4df6-86db-dd7adc24efbf#rs3\",\"17b30b71-b616-42a9-a85d-4ffe02e29488#rs3\"],\"stoettende\":[\"8e041241-1fc8-43fb-9b0a-8cef1cc74af0#rs2\"],\"afvigende\":[]},{\"titel\":\"Parter uden individuelt meddelt afgørelse – partsstatus, klagefristens start og passivitet\",\"gaeldende_praksis\":\"Efter et generelt forvaltningsretligt princip løber klagefristen for en part ikke, før parten har modtaget afgørelsen med individuelt meddelt klagevejledning, forudsat at parten ikke har udvist ubegrundet passivitet [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs4] [90c9541e-9265-43bb-899f-86e89987204f#rs2]. Om klageren er part, afgøres efter, om vedkommende har en væsentlig og individuel interesse, der berører den pågældende med en vis styrke og intensitet og ikke blot en større, ubestemt kreds; nævnet lægger vægt på direkte naboskab, afstand og mulig støj fra drift og trafik, mens afskærmende beplantning og afstand, der udelukker væsentlig påvirkning, taler imod partsstatus [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs2] [90c9541e-9265-43bb-899f-86e89987204f#rs1]. En af de nærmeste naboer i ca. 310 m afstand, der kunne påføres støj, var part [90c9541e-9265-43bb-899f-86e89987204f#rs1]. Ved vurderingen af passivitet indgår, hvornår klageren måtte være blevet bekendt med projektets gennemførelse, om klageren var partshørt over udkastet, hvor længe klageren ventede, og adressatens indretning i tillid til afgørelsen; en direkte nabo, der var partshørt i 2014 og kunne se anlægget etableret i 2015, men først klagede i 2021, havde udvist passivitet [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs4]. En nabo, der reagerede straks ved konstatering af gravearbejde og klagede efter at have modtaget afgørelsen, havde klaget rettidigt [90c9541e-9265-43bb-899f-86e89987204f#rs2]. Udfaldet beror på en konkret vurdering af tidsforløbet.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs4\",\"90c9541e-9265-43bb-899f-86e89987204f#rs2\"],\"stoettende\":[\"8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs2\",\"90c9541e-9265-43bb-899f-86e89987204f#rs1\"],\"afvigende\":[]},{\"titel\":\"Klage indgivet til forkert klageinstans trods korrekt klagevejledning\",\"gaeldende_praksis\":\"Princippet om, at en henvendelse til en forkert myndighed med videresendelsespligt efter forvaltningslovens § 7, stk. 2, normalt behandles som rettet til den kompetente myndighed, skal ses i sammenhæng med reglerne om klagevejledning. Der gælder ikke et generelt princip om, at en klage, der trods korrekt og fyldestgørende klagevejledning indgives rettidigt til forkert myndighed, altid er rettidig [546d92d7-279a-4838-a824-bbce70eb21ca#rs1]. Afgørende var, at afgørelsen indeholdt korrekt vejledning om klage til Miljø- og Fødevareklagenævnet via klageportalen, mens klager klagede til Planklagenævnet over en anden afgørelse (landzonetilladelse) og først klagede til nævnet efter fristens udløb. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"546d92d7-279a-4838-a824-bbce70eb21ca#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Retsvirkning af manglende eller mangelfuld klagevejledning – ikke ugyldighed, men udskudt klagefrist\",\"gaeldende_praksis\":\"Nævnet lægger fast til grund, at det ikke gør afgørelsen ugyldig, når myndigheden tilsidesætter pligten til at give klagevejledning efter forvaltningslovens § 25. Følgen er alene, at klagefristen først begynder at løbe, når klageren har modtaget (korrekt) klagevejledning [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs6] [28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2] [f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3] [1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2] [6a91f24a-deb5-4f22-a900-80ba61e144f7#rs2] [4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3]. Det gælder både, når klagevejledningen helt mangler ved offentliggørelsen [1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2] [6a91f24a-deb5-4f22-a900-80ba61e144f7#rs2] [f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3], når den henviser til forkert lovhjemmel [28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2], og når den angiver en forkert klagefrist [4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3]. Mangelfuld klagevejledning suspenderer som udgangspunkt klagefristen, til fyldestgørende vejledning er givet, så en klage indgivet kort derefter er rettidig [ac1976ec-6cc1-4df6-86db-dd7adc24efbf#rs3]. Den praktiske konsekvens er, at en ellers for sen klage kan realitetsbehandles [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs6]. I de fleste sager har nævnet desuden lagt vægt på, at klageren trods manglen havde klaget rettidigt til rette klageinstans. Manglen har derfor ikke haft betydning for klagerens retsstilling [28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2] [f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3] [1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2] [6a91f24a-deb5-4f22-a900-80ba61e144f7#rs2]. I én sag lagde nævnet også vægt på, at myndigheden havde udsendt en ny afgørelse med korrekt frist [4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3]. Sagerne angår overvejende screenings- og miljøvurderingsafgørelser om planer og projekter.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3\",\"28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2\",\"5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs6\"],\"stoettende\":[\"f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3\",\"1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2\",\"6a91f24a-deb5-4f22-a900-80ba61e144f7#rs2\",\"ac1976ec-6cc1-4df6-86db-dd7adc24efbf#rs3\"],\"afvigende\":[]},{\"titel\":\"Indholdskrav til klagevejledning efter forvaltningslovens § 25, stk. 1\",\"gaeldende_praksis\":\"En klagevejledning opfylder § 25, stk. 1, 1. pkt., når den angiver klageinstans, fremgangsmåde og tidsfrist. Det er ikke et krav, at den oplyser, hvem der kan klage [17b30b71-b616-42a9-a85d-4ffe02e29488#rs3]. En annonce om en afgørelse om ikke at miljøvurdere en plan er tilstrækkelig, når den har et selvstændigt afsnit om miljøvurderingen med begrundelse, efterfulgt af en klagevejledning. Klagerens opfattelse af uklarhed om fristen har ikke ført til realitetsbehandling af en for sen klage [8e041241-1fc8-43fb-9b0a-8cef1cc74af0#rs2]. Omvendt er en klagevejledning utilstrækkelig, hvis den fremstår som en udtømmende opregning af de klageberettigede uden at nævne personer med individuel, væsentlig interesse. Følgen er, at klagefristen suspenderes [ac1976ec-6cc1-4df6-86db-dd7adc24efbf#rs3]. Forskellen mellem sagerne kan forklares ud fra fakta: Det er ikke en mangel at tie om kredsen af klageberettigede, men en vejledning, der aktivt og vildledende afgrænser kredsen, er mangelfuld. Praksis er sparsom og konkret.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"ac1976ec-6cc1-4df6-86db-dd7adc24efbf#rs3\",\"17b30b71-b616-42a9-a85d-4ffe02e29488#rs3\"],\"stoettende\":[\"8e041241-1fc8-43fb-9b0a-8cef1cc74af0#rs2\"],\"afvigende\":[]},{\"titel\":\"Klagefrist for parter uden individuel meddelelse med klagevejledning – passivitet\",\"gaeldende_praksis\":\"Efter et generelt forvaltningsretligt princip løber klagefristen for en part ikke, før parten har modtaget afgørelsen med individuelt meddelt klagevejledning. Det gælder uanset en offentlig bekendtgørelse, men forudsætter, at parten ikke har udvist ubegrundet passivitet [90c9541e-9265-43bb-899f-86e89987204f#rs2] [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs4]. Udfaldet afhænger af en konkret vurdering af, hvornår parten måtte være blevet bekendt med projektet, om parten var partshørt over udkastet, hvor længe parten ventede med at reagere, og hensynet til adressatens indretning i tillid til afgørelsen [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs4]. En nabo, der reagerede straks ved konstatering af gravearbejde, havde klaget rettidigt [90c9541e-9265-43bb-899f-86e89987204f#rs2]. En nabo, der var partshørt og klagede ca. seks år efter afgørelserne og efter projektets synlige gennemførelse, havde derimod overskredet fristen på grund af passivitet [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs4].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs4\",\"90c9541e-9265-43bb-899f-86e89987204f#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Partsstatus for naboer som forudsætning for krav på individuel klagevejledning\",\"gaeldende_praksis\":\"Partsbegrebet omfatter ansøgere og andre med en væsentlig og individuel interesse i afgørelsen. Det forudsætter, at afgørelsen angår den pågældende med en vis styrke og intensitet og ikke blot berører en større, ubestemt kreds [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs2] [90c9541e-9265-43bb-899f-86e89987204f#rs1]. Afgørende har været direkte naboskab eller placering blandt de nærmeste naboer samt mulig støj fra drift og trafik. Det gav partsstatus for en direkte nabo til en genbrugsplads og for en nabo ca. 310 m fra en ressourceplads [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs2] [90c9541e-9265-43bb-899f-86e89987204f#rs1]. Afskærmende beplantning og større afstand, der udelukker væsentlig påvirkning, har ført til, at øvrige naboer ikke blev anset som parter [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs2]. Praksis er sparsom og beror på konkrete forhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"90c9541e-9265-43bb-899f-86e89987204f#rs1\",\"8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klage indgivet til forkert klageinstans trods korrekt klagevejledning\",\"gaeldende_praksis\":\"Når afgørelsen indeholder korrekt og fyldestgørende klagevejledning, gælder der ikke et generelt princip om, at en klage indgivet rettidigt til en forkert myndighed altid skal anses for rettidig. Klageinstansen er heller ikke forpligtet til at give oprejsning uden undskyldelige omstændigheder. Princippet om videresendelse efter forvaltningslovens § 7, stk. 2, skal ses i sammenhæng med reglerne om klagevejledning [546d92d7-279a-4838-a824-bbce70eb21ca#rs1]. En klage til Planklagenævnet over en landzonetilladelse kunne derfor ikke gøre en senere og for sen klage til Miljø- og Fødevareklagenævnet over en § 19-tilladelse rettidig. Linjen bygger på en enkelt afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"546d92d7-279a-4838-a824-bbce70eb21ca#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Retsvirkningen af manglende eller mangelfuld klagevejledning – ingen ugyldighed, men udskudt klagefrist",
-   "gaeldende_praksis": "Nævnet lægger fast til grund, at en tilsidesættelse af pligten til at give klagevejledning efter forvaltningslovens § 25 ikke medfører, at afgørelsen er ugyldig. Den bevirker alene, at klagefristen først begynder at løbe, når klageren har modtaget en (fyldestgørende) klagevejledning [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs6] [f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3] [28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2] [1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2] [6a91f24a-deb5-4f22-a900-80ba61e144f7#rs2] [4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3]. Det gælder både, når klagevejledning helt mangler ved offentliggørelse af en screeningsafgørelse eller en vedtaget plan med miljørapport [f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3] [1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2] [6a91f24a-deb5-4f22-a900-80ba61e144f7#rs2], når klagevejledningen henviser til forkert lovhjemmel [28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2], og når den angiver en forkert klagefrist [4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3]. Mangelfuld klagevejledning medfører som udgangspunkt, at fristen suspenderes, til fyldestgørende vejledning er givet [ac1976ec-6cc1-4df6-86db-dd7adc24efbf#rs3]. Den praktiske konsekvens er dels, at en senere indgivet klage kan realitetsbehandles, når der ikke er givet klagevejledning – fx hvor en afgørelse om ikke at miljøvurdere et lokalplanforslag hverken var annonceret eller omtalt [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs6] – dels, at en ugyldighedsindsigelse afvises, når klageren trods manglen har klaget rettidigt til rette klageinstans, hvilket nævnet i de nyere sager udtrykkeligt lægger vægt på [f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3] [28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2] [1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2] [6a91f24a-deb5-4f22-a900-80ba61e144f7#rs2]. At myndigheden har udsendt en ny afgørelse med korrekt frist, er indgået som et yderligere moment [4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3].",
-   "udvikling": "Princippet er formuleret allerede i 2007 under den dagældende lov om miljøvurdering af planer og programmer [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs6] og er uændret videreført i 2023-2026 i sager efter miljøvurderingsloven [f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3] [4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3]. Skiftet i den underliggende miljøvurderingslovgivning har ikke ændret nævnets anvendelse af forvaltningslovens § 25.",
+   "titel": "Retsvirkning af manglende eller mangelfuld klagevejledning – ikke ugyldighed, men udskudt klagefrist",
+   "gaeldende_praksis": "Nævnet lægger fast til grund, at det ikke gør afgørelsen ugyldig, når myndigheden tilsidesætter pligten til at give klagevejledning efter forvaltningslovens § 25. Følgen er alene, at klagefristen først begynder at løbe, når klageren har modtaget (korrekt) klagevejledning [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs6] [28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2] [f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3] [1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2] [6a91f24a-deb5-4f22-a900-80ba61e144f7#rs2] [4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3]. Det gælder både, når klagevejledningen helt mangler ved offentliggørelsen [1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2] [6a91f24a-deb5-4f22-a900-80ba61e144f7#rs2] [f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3], når den henviser til forkert lovhjemmel [28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2], og når den angiver en forkert klagefrist [4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3]. Mangelfuld klagevejledning suspenderer som udgangspunkt klagefristen, til fyldestgørende vejledning er givet, så en klage indgivet kort derefter er rettidig [ac1976ec-6cc1-4df6-86db-dd7adc24efbf#rs3]. Den praktiske konsekvens er, at en ellers for sen klage kan realitetsbehandles [5e9f279f-9c0a-4b0d-ba02-0a73626c46f5#rs6]. I de fleste sager har nævnet desuden lagt vægt på, at klageren trods manglen havde klaget rettidigt til rette klageinstans. Manglen har derfor ikke haft betydning for klagerens retsstilling [28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2] [f451110b-e404-4df9-8ada-cc9e1e0a8e62#rs3] [1fa9754d-b748-434c-8e0e-565ad4f155e2#rs2] [6a91f24a-deb5-4f22-a900-80ba61e144f7#rs2]. I én sag lagde nævnet også vægt på, at myndigheden havde udsendt en ny afgørelse med korrekt frist [4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3]. Sagerne angår overvejende screenings- og miljøvurderingsafgørelser om planer og projekter.",
+   "udvikling": null,
    "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "4c3c47f9-168f-4236-a077-f6f69376e0dd#rs3",
     "28df02ce-a6ff-43bc-8b95-eb4c8fb17898#rs2",
@@ -58,19 +56,13 @@
     "ac1976ec-6cc1-4df6-86db-dd7adc24efbf#rs3"
    ],
    "afvigende": [],
-   "id": "pl-23db1b4910b57ba9ca18-1",
-   "periode_fra": "2007-09-12",
-   "periode_til": "2026-06-10",
-   "senest_bekraeftet": "2026-06-10",
-   "lovskift_efter": []
+   "id": "pl-23db1b4910b57ba9ca18-1"
   },
   {
-   "titel": "Krav til klagevejledningens indhold efter forvaltningslovens § 25, stk. 1",
-   "gaeldende_praksis": "En klagevejledning, der angiver klageinstans, fremgangsmåde og tidsfrist, opfylder forvaltningslovens § 25, stk. 1, 1. pkt., selv om den ikke oplyser, hvem der kan klage [17b30b71-b616-42a9-a85d-4ffe02e29488#rs3]. En annonce om en afgørelse om ikke at miljøvurdere en plan indeholder tilstrækkelig klagevejledning, når den har et selvstændigt afsnit om miljøvurderingen med begrundelse efterfulgt af en klagevejledning, uanset at klager fandt annoncen uklar [8e041241-1fc8-43fb-9b0a-8cef1cc74af0#rs2]. Angiver klagevejledningen derimod, hvem der kan klage, og fremstår opregningen som udtømmende uden at nævne personer med individuel, væsentlig interesse, er vejledningen utilstrækkelig, og klagefristen løber først fra fyldestgørende klagevejledning [ac1976ec-6cc1-4df6-86db-dd7adc24efbf#rs3]. Forskellen mellem sagerne kan forklares ved, at det ikke er en mangel at undlade at oplyse om klageberettigelse, mens en vildledende, tilsyneladende udtømmende opregning er det. Praksis er sparsom og konkret.",
+   "titel": "Indholdskrav til klagevejledning efter forvaltningslovens § 25, stk. 1",
+   "gaeldende_praksis": "En klagevejledning opfylder § 25, stk. 1, 1. pkt., når den angiver klageinstans, fremgangsmåde og tidsfrist. Det er ikke et krav, at den oplyser, hvem der kan klage [17b30b71-b616-42a9-a85d-4ffe02e29488#rs3]. En annonce om en afgørelse om ikke at miljøvurdere en plan er tilstrækkelig, når den har et selvstændigt afsnit om miljøvurderingen med begrundelse, efterfulgt af en klagevejledning. Klagerens opfattelse af uklarhed om fristen har ikke ført til realitetsbehandling af en for sen klage [8e041241-1fc8-43fb-9b0a-8cef1cc74af0#rs2]. Omvendt er en klagevejledning utilstrækkelig, hvis den fremstår som en udtømmende opregning af de klageberettigede uden at nævne personer med individuel, væsentlig interesse. Følgen er, at klagefristen suspenderes [ac1976ec-6cc1-4df6-86db-dd7adc24efbf#rs3]. Forskellen mellem sagerne kan forklares ud fra fakta: Det er ikke en mangel at tie om kredsen af klageberettigede, men en vejledning, der aktivt og vildledende afgrænser kredsen, er mangelfuld. Praksis er sparsom og konkret.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2019, og forvaltningslovens § 25 er ikke ændret i perioden, selv om 2013-sagen vedrørte den dagældende miljøvurderingslov for planer.",
    "ledende": [
     "ac1976ec-6cc1-4df6-86db-dd7adc24efbf#rs3",
     "17b30b71-b616-42a9-a85d-4ffe02e29488#rs3"
@@ -79,51 +71,45 @@
     "8e041241-1fc8-43fb-9b0a-8cef1cc74af0#rs2"
    ],
    "afvigende": [],
-   "id": "pl-23db1b4910b57ba9ca18-2",
-   "periode_fra": "2013-01-25",
-   "periode_til": "2019-06-19",
-   "senest_bekraeftet": "2019-06-19",
-   "lovskift_efter": []
+   "id": "pl-23db1b4910b57ba9ca18-2"
   },
   {
-   "titel": "Parter uden individuelt meddelt afgørelse – partsstatus, klagefristens start og passivitet",
-   "gaeldende_praksis": "Efter et generelt forvaltningsretligt princip løber klagefristen for en part ikke, før parten har modtaget afgørelsen med individuelt meddelt klagevejledning, forudsat at parten ikke har udvist ubegrundet passivitet [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs4] [90c9541e-9265-43bb-899f-86e89987204f#rs2]. Om klageren er part, afgøres efter, om vedkommende har en væsentlig og individuel interesse, der berører den pågældende med en vis styrke og intensitet og ikke blot en større, ubestemt kreds; nævnet lægger vægt på direkte naboskab, afstand og mulig støj fra drift og trafik, mens afskærmende beplantning og afstand, der udelukker væsentlig påvirkning, taler imod partsstatus [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs2] [90c9541e-9265-43bb-899f-86e89987204f#rs1]. En af de nærmeste naboer i ca. 310 m afstand, der kunne påføres støj, var part [90c9541e-9265-43bb-899f-86e89987204f#rs1]. Ved vurderingen af passivitet indgår, hvornår klageren måtte være blevet bekendt med projektets gennemførelse, om klageren var partshørt over udkastet, hvor længe klageren ventede, og adressatens indretning i tillid til afgørelsen; en direkte nabo, der var partshørt i 2014 og kunne se anlægget etableret i 2015, men først klagede i 2021, havde udvist passivitet [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs4]. En nabo, der reagerede straks ved konstatering af gravearbejde og klagede efter at have modtaget afgørelsen, havde klaget rettidigt [90c9541e-9265-43bb-899f-86e89987204f#rs2]. Udfaldet beror på en konkret vurdering af tidsforløbet.",
+   "titel": "Klagefrist for parter uden individuel meddelelse med klagevejledning – passivitet",
+   "gaeldende_praksis": "Efter et generelt forvaltningsretligt princip løber klagefristen for en part ikke, før parten har modtaget afgørelsen med individuelt meddelt klagevejledning. Det gælder uanset en offentlig bekendtgørelse, men forudsætter, at parten ikke har udvist ubegrundet passivitet [90c9541e-9265-43bb-899f-86e89987204f#rs2] [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs4]. Udfaldet afhænger af en konkret vurdering af, hvornår parten måtte være blevet bekendt med projektet, om parten var partshørt over udkastet, hvor længe parten ventede med at reagere, og hensynet til adressatens indretning i tillid til afgørelsen [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs4]. En nabo, der reagerede straks ved konstatering af gravearbejde, havde klaget rettidigt [90c9541e-9265-43bb-899f-86e89987204f#rs2]. En nabo, der var partshørt og klagede ca. seks år efter afgørelserne og efter projektets synlige gennemførelse, havde derimod overskredet fristen på grund af passivitet [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs4].",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs4",
     "90c9541e-9265-43bb-899f-86e89987204f#rs2"
    ],
-   "stoettende": [
-    "8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs2",
-    "90c9541e-9265-43bb-899f-86e89987204f#rs1"
-   ],
+   "stoettende": [],
    "afvigende": [],
-   "id": "pl-23db1b4910b57ba9ca18-3",
-   "periode_fra": "2022-03-02",
-   "periode_til": "2023-10-31",
-   "senest_bekraeftet": "2023-10-31",
-   "lovskift_efter": []
+   "id": "pl-23db1b4910b57ba9ca18-3"
+  },
+  {
+   "titel": "Partsstatus for naboer som forudsætning for krav på individuel klagevejledning",
+   "gaeldende_praksis": "Partsbegrebet omfatter ansøgere og andre med en væsentlig og individuel interesse i afgørelsen. Det forudsætter, at afgørelsen angår den pågældende med en vis styrke og intensitet og ikke blot berører en større, ubestemt kreds [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs2] [90c9541e-9265-43bb-899f-86e89987204f#rs1]. Afgørende har været direkte naboskab eller placering blandt de nærmeste naboer samt mulig støj fra drift og trafik. Det gav partsstatus for en direkte nabo til en genbrugsplads og for en nabo ca. 310 m fra en ressourceplads [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs2] [90c9541e-9265-43bb-899f-86e89987204f#rs1]. Afskærmende beplantning og større afstand, der udelukker væsentlig påvirkning, har ført til, at øvrige naboer ikke blev anset som parter [8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs2]. Praksis er sparsom og beror på konkrete forhold.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "90c9541e-9265-43bb-899f-86e89987204f#rs1",
+    "8ad6c1c5-8b11-4d96-b076-bd2ab011d16b#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-23db1b4910b57ba9ca18-4"
   },
   {
    "titel": "Klage indgivet til forkert klageinstans trods korrekt klagevejledning",
-   "gaeldende_praksis": "Princippet om, at en henvendelse til en forkert myndighed med videresendelsespligt efter forvaltningslovens § 7, stk. 2, normalt behandles som rettet til den kompetente myndighed, skal ses i sammenhæng med reglerne om klagevejledning. Der gælder ikke et generelt princip om, at en klage, der trods korrekt og fyldestgørende klagevejledning indgives rettidigt til forkert myndighed, altid er rettidig [546d92d7-279a-4838-a824-bbce70eb21ca#rs1]. Afgørende var, at afgørelsen indeholdt korrekt vejledning om klage til Miljø- og Fødevareklagenævnet via klageportalen, mens klager klagede til Planklagenævnet over en anden afgørelse (landzonetilladelse) og først klagede til nævnet efter fristens udløb. Praksis bygger på én afgørelse.",
+   "gaeldende_praksis": "Når afgørelsen indeholder korrekt og fyldestgørende klagevejledning, gælder der ikke et generelt princip om, at en klage indgivet rettidigt til en forkert myndighed altid skal anses for rettidig. Klageinstansen er heller ikke forpligtet til at give oprejsning uden undskyldelige omstændigheder. Princippet om videresendelse efter forvaltningslovens § 7, stk. 2, skal ses i sammenhæng med reglerne om klagevejledning [546d92d7-279a-4838-a824-bbce70eb21ca#rs1]. En klage til Planklagenævnet over en landzonetilladelse kunne derfor ikke gøre en senere og for sen klage til Miljø- og Fødevareklagenævnet over en § 19-tilladelse rettidig. Linjen bygger på en enkelt afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "546d92d7-279a-4838-a824-bbce70eb21ca#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-23db1b4910b57ba9ca18-4",
-   "periode_fra": "2022-08-22",
-   "periode_til": "2022-08-22",
-   "senest_bekraeftet": "2022-08-22",
-   "lovskift_efter": []
+   "id": "pl-23db1b4910b57ba9ca18-5"
   }
  ]
 }

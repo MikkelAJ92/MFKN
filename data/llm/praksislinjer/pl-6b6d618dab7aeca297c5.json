@@ -6,70 +6,67 @@
   "key": "planloven § 1",
   "klynge": null
  },
- "antal_udsagn": 5,
+ "antal_udsagn": 10,
  "input_ids": [
-  "c893fb56-e09d-4dbc-a45e-cce057ddaf99#rs2",
-  "5896b73b-7081-456a-9c05-36e625267fa9#rs1",
-  "fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5",
+  "24cd234a-45e7-47c8-ad31-04aa4781216a#rs2",
   "54a43d75-5862-4648-a7a9-2a3e2a474e02#rs3",
-  "731e0d9d-35b2-4c2d-9702-d5d411039395#rs5"
+  "5896b73b-7081-456a-9c05-36e625267fa9#rs1",
+  "70fbe584-5137-4961-8b30-77921ce7b463#rs2",
+  "731e0d9d-35b2-4c2d-9702-d5d411039395#rs5",
+  "90bc9208-3a05-45b1-acc5-e39bc485707a#rs3",
+  "95a58737-0b70-4ed4-8dfe-0e989991a725#rs2",
+  "c893fb56-e09d-4dbc-a45e-cce057ddaf99#rs2",
+  "cd71ced6-9bd4-4459-a633-405b0987e291#rs2",
+  "fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5"
  ],
- "input_hash": "d9f940d6f1b0f8d0",
+ "input_hash": "97b27499f85f0302",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 2403,
-  "output_tokens": 2256,
+  "input_tokens": 5033,
+  "output_tokens": 2757,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Planlovens § 1 som selvstændigt prøvelsesgrundlag for planer\",\"gaeldende_praksis\":\"Nævnet anser planlovens § 1 for en overordnet formålsbestemmelse, der afgrænser de hensyn, som kan og skal varetages i planlægningen og enkeltsagsadministrationen. Hensynene er nærmere udmøntet i lovens øvrige bestemmelser [c893fb56-e09d-4dbc-a45e-cce057ddaf99#rs2] [731e0d9d-35b2-4c2d-9702-d5d411039395#rs5]. En klage, der alene påberåber sig strid med formålsbestemmelsen, fører derfor ikke til medhold. Det gælder fx en klage over, at planlægning for en virksomheds forbliven i et område med særlige drikkevandsinteresser tilsidesætter formålene i § 1. Nævnet kan heller ikke prøve planlægningens hensigtsmæssighed [c893fb56-e09d-4dbc-a45e-cce057ddaf99#rs2]. At virkeliggørelsen af en lokalplan forudsætter tilladelser efter anden lovgivning, fx en senere miljøgodkendelse, der regulerer støj, påvirker ikke lokalplanens lovlighed efter planloven [731e0d9d-35b2-4c2d-9702-d5d411039395#rs5]. Praksis er sparsom (to afgørelser), men entydig: § 1 anvendes ikke som selvstændigt grundlag for at tilsidesætte en plan.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse i udvalget er fra 2016, så praksis er ikke bekræftet i nyere tid.\",\"ledende\":[\"c893fb56-e09d-4dbc-a45e-cce057ddaf99#rs2\"],\"stoettende\":[\"731e0d9d-35b2-4c2d-9702-d5d411039395#rs5\"],\"afvigende\":[]},{\"titel\":\"Saglige planlægningsmæssige hensyn bag lokalplaner – prøvelsens omfang\",\"gaeldende_praksis\":\"Det er et retligt spørgsmål, om en lokalplan er baseret på en saglig planlægningsmæssig begrundelse. Planens rimelighed og hensigtsmæssighed kan nævnet derimod ikke prøve [fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5]. Det er op til kommunen, om den vil ændre sin lokalplanlægning, og nævnet kan ikke pålægge et bestemt planindhold. Nævnet prøver alene, om der er lagt ulovlige eller usaglige hensyn til grund [54a43d75-5862-4648-a7a9-2a3e2a474e02#rs3]. Formålsbestemmelsen varetager et meget bredt formål. En kommune kan derfor udarbejde en lokalplan for at muliggøre et konkret projekt, når planen er båret af planlægningsmæssige hensyn [5896b73b-7081-456a-9c05-36e625267fa9#rs1]. Nævnet har anset følgende for saglige formål: sikring af udviklingsmuligheder for en eksisterende virksomhed kombineret med miljømæssige og trafikale hensyn, herunder hensyn til fødevaresikkerhed ved et slagteri [5896b73b-7081-456a-9c05-36e625267fa9#rs1]; udvidelse og afgrænsning af en turistattraktions aktiviteter sammen med beskyttelse af natur og landskab [fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5]; samt omdannelse og fornyelse af bebyggelse for at undgå forfald under hensyn til kulturhistoriske, arkitektoniske og miljømæssige værdier [54a43d75-5862-4648-a7a9-2a3e2a474e02#rs3]. Afgørende er, at planens angivne formål er planlægningsmæssigt relevant, og at intet i sagen peger på usaglige hensyn [fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5] [731e0d9d-35b2-4c2d-9702-d5d411039395#rs5]. Alle afgørelser i udvalget endte uden medhold til klager, så der foreligger ingen eksempler på, hvad nævnet har anset for usagligt.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2014-2016 og er ikke bekræftet i nyere afgørelser i udvalget.\",\"ledende\":[\"fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5\",\"54a43d75-5862-4648-a7a9-2a3e2a474e02#rs3\",\"5896b73b-7081-456a-9c05-36e625267fa9#rs1\"],\"stoettende\":[\"731e0d9d-35b2-4c2d-9702-d5d411039395#rs5\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Klageberettigelse efter planloven – konkurrencemæssige interesser (produktions- og udbyttetab fra konkurrerende vindmøller)\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at klageberettigelse efter den dagældende planlov (§ 59 a, stk. 1) forudsætter, at klagers interesse angår hensyn, som planloven varetager, jf. formålsbestemmelsen i § 1 [24cd234a-45e7-47c8-ad31-04aa4781216a#rs2] [90bc9208-3a05-45b1-acc5-e39bc485707a#rs3] [95a58737-0b70-4ed4-8dfe-0e989991a725#rs2]. Konkurrencemæssige forhold, herunder produktions- og udbyttetab på en eksisterende vindmølle som følge af opstilling af nye, nærliggende konkurrerende vindmøller, er ikke en interesse værnet af planloven og giver derfor ikke retlig interesse. Klagen afvises [24cd234a-45e7-47c8-ad31-04aa4781216a#rs2] [70fbe584-5137-4961-8b30-77921ce7b463#rs2] [cd71ced6-9bd4-4459-a633-405b0987e291#rs2]. Synspunktet er anvendt både ved afgørelser om ikke-VVM-pligt (screening) [24cd234a-45e7-47c8-ad31-04aa4781216a#rs2], ved VVM-tilladelser [95a58737-0b70-4ed4-8dfe-0e989991a725#rs2] og ved VVM-redegørelse og -tilladelse [90bc9208-3a05-45b1-acc5-e39bc485707a#rs3]. Afgørende fakta er, at klager ejer en eksisterende vindmølle i området, og at klagen alene angår økonomisk tab som følge af konkurrence. Praksis består af tre parallelle sager (NMK-34-00630, NMK-34-00605 og NMK-34-00610) afgjort i november 2017 under den dagældende planlov; flere udsagn stammer fra samme sag. Det fremgår ikke af udsagnene, hvordan nævnet vurderer klagere, der ud over konkurrencehensyn påberåber sig fx gener eller landskabelige forhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"90bc9208-3a05-45b1-acc5-e39bc485707a#rs3\",\"24cd234a-45e7-47c8-ad31-04aa4781216a#rs2\",\"95a58737-0b70-4ed4-8dfe-0e989991a725#rs2\"],\"stoettende\":[\"70fbe584-5137-4961-8b30-77921ce7b463#rs2\",\"cd71ced6-9bd4-4459-a633-405b0987e291#rs2\"],\"afvigende\":[]},{\"titel\":\"Planlovens § 1 som prøvelsesgrundlag – saglige planlægningsmæssige hensyn og grænsen for nævnets prøvelse\",\"gaeldende_praksis\":\"Nævnet anser planlovens § 1 for overordnet at afgrænse de hensyn, der kan og skal varetages i planlægningen og enkeltsagsadministrationen, og som nærmere er udmøntet i lovens øvrige bestemmelser. En klage, der alene påberåber sig strid med formålsbestemmelsen, giver derfor ikke i sig selv grundlag for medhold [c893fb56-e09d-4dbc-a45e-cce057ddaf99#rs2] [731e0d9d-35b2-4c2d-9702-d5d411039395#rs5]. Formålsbestemmelsen varetager et meget bredt formål [5896b73b-7081-456a-9c05-36e625267fa9#rs1]. Nævnet prøver som et retligt spørgsmål, om planen er båret af en saglig planlægningsmæssig begrundelse, og om der er lagt ulovlige eller usaglige hensyn til grund. Planens rimelighed og hensigtsmæssighed kan nævnet ikke prøve, og det kan heller ikke pålægge et bestemt planindhold [fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5] [54a43d75-5862-4648-a7a9-2a3e2a474e02#rs3] [c893fb56-e09d-4dbc-a45e-cce057ddaf99#rs2]. Som lovlige planlægningsmæssige formål er anerkendt: at sikre udviklingsmuligheder for en eksisterende virksomhed kombineret med miljømæssige og trafikale hensyn, herunder at muliggøre et konkret projekt, idet også hensynet til fødevaresikkerhed ved et slagteri ikke er usagligt [5896b73b-7081-456a-9c05-36e625267fa9#rs1]; at give en turistattraktion udvidelsesmuligheder og samtidig afgrænse aktiviteterne og beskytte natur og landskab [fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5]; samt at muliggøre omdannelse og fornyelse af bebyggelse og undgå forfald under hensyn til kulturhistoriske, arkitektoniske og miljømæssige værdier [54a43d75-5862-4648-a7a9-2a3e2a474e02#rs3]. At en lokalplans virkeliggørelse forudsætter tilladelser efter anden lovgivning, fx miljøgodkendelse, påvirker ikke planens lovlighed [731e0d9d-35b2-4c2d-9702-d5d411039395#rs5]. Udfaldet afhænger af, om sagens oplysninger peger på usaglige hensyn; i de foreliggende sager var der ingen sådanne oplysninger, og klagerne fik ikke medhold [fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5] [731e0d9d-35b2-4c2d-9702-d5d411039395#rs5]. Udsagnene indeholder ingen eksempler på, at en plan er tilsidesat som usagligt begrundet.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"5896b73b-7081-456a-9c05-36e625267fa9#rs1\",\"fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5\",\"c893fb56-e09d-4dbc-a45e-cce057ddaf99#rs2\"],\"stoettende\":[\"54a43d75-5862-4648-a7a9-2a3e2a474e02#rs3\",\"731e0d9d-35b2-4c2d-9702-d5d411039395#rs5\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Planlovens § 1 som selvstændigt prøvelsesgrundlag for planer",
-   "gaeldende_praksis": "Nævnet anser planlovens § 1 for en overordnet formålsbestemmelse, der afgrænser de hensyn, som kan og skal varetages i planlægningen og enkeltsagsadministrationen. Hensynene er nærmere udmøntet i lovens øvrige bestemmelser [c893fb56-e09d-4dbc-a45e-cce057ddaf99#rs2] [731e0d9d-35b2-4c2d-9702-d5d411039395#rs5]. En klage, der alene påberåber sig strid med formålsbestemmelsen, fører derfor ikke til medhold. Det gælder fx en klage over, at planlægning for en virksomheds forbliven i et område med særlige drikkevandsinteresser tilsidesætter formålene i § 1. Nævnet kan heller ikke prøve planlægningens hensigtsmæssighed [c893fb56-e09d-4dbc-a45e-cce057ddaf99#rs2]. At virkeliggørelsen af en lokalplan forudsætter tilladelser efter anden lovgivning, fx en senere miljøgodkendelse, der regulerer støj, påvirker ikke lokalplanens lovlighed efter planloven [731e0d9d-35b2-4c2d-9702-d5d411039395#rs5]. Praksis er sparsom (to afgørelser), men entydig: § 1 anvendes ikke som selvstændigt grundlag for at tilsidesætte en plan.",
+   "titel": "Klageberettigelse efter planloven – konkurrencemæssige interesser (produktions- og udbyttetab fra konkurrerende vindmøller)",
+   "gaeldende_praksis": "Nævnet lægger til grund, at klageberettigelse efter den dagældende planlov (§ 59 a, stk. 1) forudsætter, at klagers interesse angår hensyn, som planloven varetager, jf. formålsbestemmelsen i § 1 [24cd234a-45e7-47c8-ad31-04aa4781216a#rs2] [90bc9208-3a05-45b1-acc5-e39bc485707a#rs3] [95a58737-0b70-4ed4-8dfe-0e989991a725#rs2]. Konkurrencemæssige forhold, herunder produktions- og udbyttetab på en eksisterende vindmølle som følge af opstilling af nye, nærliggende konkurrerende vindmøller, er ikke en interesse værnet af planloven og giver derfor ikke retlig interesse. Klagen afvises [24cd234a-45e7-47c8-ad31-04aa4781216a#rs2] [70fbe584-5137-4961-8b30-77921ce7b463#rs2] [cd71ced6-9bd4-4459-a633-405b0987e291#rs2]. Synspunktet er anvendt både ved afgørelser om ikke-VVM-pligt (screening) [24cd234a-45e7-47c8-ad31-04aa4781216a#rs2], ved VVM-tilladelser [95a58737-0b70-4ed4-8dfe-0e989991a725#rs2] og ved VVM-redegørelse og -tilladelse [90bc9208-3a05-45b1-acc5-e39bc485707a#rs3]. Afgørende fakta er, at klager ejer en eksisterende vindmølle i området, og at klagen alene angår økonomisk tab som følge af konkurrence. Praksis består af tre parallelle sager (NMK-34-00630, NMK-34-00605 og NMK-34-00610) afgjort i november 2017 under den dagældende planlov; flere udsagn stammer fra samme sag. Det fremgår ikke af udsagnene, hvordan nævnet vurderer klagere, der ud over konkurrencehensyn påberåber sig fx gener eller landskabelige forhold.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse i udvalget er fra 2016, så praksis er ikke bekræftet i nyere tid.",
    "ledende": [
+    "90bc9208-3a05-45b1-acc5-e39bc485707a#rs3",
+    "24cd234a-45e7-47c8-ad31-04aa4781216a#rs2",
+    "95a58737-0b70-4ed4-8dfe-0e989991a725#rs2"
+   ],
+   "stoettende": [
+    "70fbe584-5137-4961-8b30-77921ce7b463#rs2",
+    "cd71ced6-9bd4-4459-a633-405b0987e291#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-6b6d618dab7aeca297c5-1"
+  },
+  {
+   "titel": "Planlovens § 1 som prøvelsesgrundlag – saglige planlægningsmæssige hensyn og grænsen for nævnets prøvelse",
+   "gaeldende_praksis": "Nævnet anser planlovens § 1 for overordnet at afgrænse de hensyn, der kan og skal varetages i planlægningen og enkeltsagsadministrationen, og som nærmere er udmøntet i lovens øvrige bestemmelser. En klage, der alene påberåber sig strid med formålsbestemmelsen, giver derfor ikke i sig selv grundlag for medhold [c893fb56-e09d-4dbc-a45e-cce057ddaf99#rs2] [731e0d9d-35b2-4c2d-9702-d5d411039395#rs5]. Formålsbestemmelsen varetager et meget bredt formål [5896b73b-7081-456a-9c05-36e625267fa9#rs1]. Nævnet prøver som et retligt spørgsmål, om planen er båret af en saglig planlægningsmæssig begrundelse, og om der er lagt ulovlige eller usaglige hensyn til grund. Planens rimelighed og hensigtsmæssighed kan nævnet ikke prøve, og det kan heller ikke pålægge et bestemt planindhold [fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5] [54a43d75-5862-4648-a7a9-2a3e2a474e02#rs3] [c893fb56-e09d-4dbc-a45e-cce057ddaf99#rs2]. Som lovlige planlægningsmæssige formål er anerkendt: at sikre udviklingsmuligheder for en eksisterende virksomhed kombineret med miljømæssige og trafikale hensyn, herunder at muliggøre et konkret projekt, idet også hensynet til fødevaresikkerhed ved et slagteri ikke er usagligt [5896b73b-7081-456a-9c05-36e625267fa9#rs1]; at give en turistattraktion udvidelsesmuligheder og samtidig afgrænse aktiviteterne og beskytte natur og landskab [fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5]; samt at muliggøre omdannelse og fornyelse af bebyggelse og undgå forfald under hensyn til kulturhistoriske, arkitektoniske og miljømæssige værdier [54a43d75-5862-4648-a7a9-2a3e2a474e02#rs3]. At en lokalplans virkeliggørelse forudsætter tilladelser efter anden lovgivning, fx miljøgodkendelse, påvirker ikke planens lovlighed [731e0d9d-35b2-4c2d-9702-d5d411039395#rs5]. Udfaldet afhænger af, om sagens oplysninger peger på usaglige hensyn; i de foreliggende sager var der ingen sådanne oplysninger, og klagerne fik ikke medhold [fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5] [731e0d9d-35b2-4c2d-9702-d5d411039395#rs5]. Udsagnene indeholder ingen eksempler på, at en plan er tilsidesat som usagligt begrundet.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "5896b73b-7081-456a-9c05-36e625267fa9#rs1",
+    "fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5",
     "c893fb56-e09d-4dbc-a45e-cce057ddaf99#rs2"
    ],
    "stoettende": [
-    "731e0d9d-35b2-4c2d-9702-d5d411039395#rs5"
-   ],
-   "afvigende": [],
-   "id": "pl-6b6d618dab7aeca297c5-1",
-   "periode_fra": "2012-09-07",
-   "periode_til": "2016-03-18",
-   "senest_bekraeftet": "2016-03-18",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Saglige planlægningsmæssige hensyn bag lokalplaner – prøvelsens omfang",
-   "gaeldende_praksis": "Det er et retligt spørgsmål, om en lokalplan er baseret på en saglig planlægningsmæssig begrundelse. Planens rimelighed og hensigtsmæssighed kan nævnet derimod ikke prøve [fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5]. Det er op til kommunen, om den vil ændre sin lokalplanlægning, og nævnet kan ikke pålægge et bestemt planindhold. Nævnet prøver alene, om der er lagt ulovlige eller usaglige hensyn til grund [54a43d75-5862-4648-a7a9-2a3e2a474e02#rs3]. Formålsbestemmelsen varetager et meget bredt formål. En kommune kan derfor udarbejde en lokalplan for at muliggøre et konkret projekt, når planen er båret af planlægningsmæssige hensyn [5896b73b-7081-456a-9c05-36e625267fa9#rs1]. Nævnet har anset følgende for saglige formål: sikring af udviklingsmuligheder for en eksisterende virksomhed kombineret med miljømæssige og trafikale hensyn, herunder hensyn til fødevaresikkerhed ved et slagteri [5896b73b-7081-456a-9c05-36e625267fa9#rs1]; udvidelse og afgrænsning af en turistattraktions aktiviteter sammen med beskyttelse af natur og landskab [fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5]; samt omdannelse og fornyelse af bebyggelse for at undgå forfald under hensyn til kulturhistoriske, arkitektoniske og miljømæssige værdier [54a43d75-5862-4648-a7a9-2a3e2a474e02#rs3]. Afgørende er, at planens angivne formål er planlægningsmæssigt relevant, og at intet i sagen peger på usaglige hensyn [fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5] [731e0d9d-35b2-4c2d-9702-d5d411039395#rs5]. Alle afgørelser i udvalget endte uden medhold til klager, så der foreligger ingen eksempler på, hvad nævnet har anset for usagligt.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2014-2016 og er ikke bekræftet i nyere afgørelser i udvalget.",
-   "ledende": [
-    "fd2e5d64-bea2-4ad2-9979-5465a131a841#rs5",
     "54a43d75-5862-4648-a7a9-2a3e2a474e02#rs3",
-    "5896b73b-7081-456a-9c05-36e625267fa9#rs1"
-   ],
-   "stoettende": [
     "731e0d9d-35b2-4c2d-9702-d5d411039395#rs5"
    ],
    "afvigende": [],
-   "id": "pl-6b6d618dab7aeca297c5-2",
-   "periode_fra": "2014-09-30",
-   "periode_til": "2016-03-18",
-   "senest_bekraeftet": "2016-03-18",
-   "lovskift_efter": []
+   "id": "pl-6b6d618dab7aeca297c5-2"
   }
  ]
 }

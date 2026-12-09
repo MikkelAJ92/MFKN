@@ -6,35 +6,49 @@
   "key": "planloven § 4",
   "klynge": null
  },
- "antal_udsagn": 4,
+ "antal_udsagn": 5,
  "input_ids": [
-  "f4c15766-04d9-477c-bdd6-f4fa439c4106#rs1",
-  "f4c15766-04d9-477c-bdd6-f4fa439c4106#rs2",
   "5253a6e0-af2a-46a2-b02c-8b4d1121b8e1#rs1",
-  "94864768-99b8-4f8a-b145-1d1843825a6a#rs1"
+  "930f40a8-5574-4094-bda8-b17e3743c0b0#rs6",
+  "94864768-99b8-4f8a-b145-1d1843825a6a#rs1",
+  "f4c15766-04d9-477c-bdd6-f4fa439c4106#rs1",
+  "f4c15766-04d9-477c-bdd6-f4fa439c4106#rs2"
  ],
- "input_hash": "eebd48b640bba798",
+ "input_hash": "43d0610e7fc29c08",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 2261,
-  "output_tokens": 1999,
+  "input_tokens": 2561,
+  "output_tokens": 1703,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Husdyrbrugsprojekter ansøgt før 1. januar 2007 – VVM-anmeldelsespligt og overgangsreglen i husdyrbruglovens § 104, stk. 1\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at overgangsreglen i husdyrbruglovens § 104, stk. 1, kun gælder, hvis der den 1. januar 2007 forelå de fornødne myndighedsafgørelser efter de hidtil gældende regler, så projektet kunne iværksættes uden yderligere afgørelser. Var projektet anmeldelsespligtigt efter de dagældende VVM-regler for anlæg for intensiv husdyravl, og forelå der ingen afgørelse om VVM-pligt, kan projektet kun gennemføres efter husdyrbruglovens regler. Det gælder, selv om ansøgning om byggetilladelse var indgivet i 2006 [f4c15766-04d9-477c-bdd6-f4fa439c4106#rs1]. Anmeldelsespligten efter de dagældende regler (bilag 2, punkt 1e, i bekendtgørelse nr. 1006 af 20. oktober 2005) omfattede også opførelse af nye staldbygninger, hvor de eksisterende stalde overgik til halmlager, selv om dyreholdet var uændret [f4c15766-04d9-477c-bdd6-f4fa439c4106#rs2]. Afgørende i sagen var disse forhold: Der var ikke indsendt VVM-anmeldelse til amtet. Der forelå ingen VVM-afgørelse pr. 1. januar 2007. Projektet omfattede nye stalde på i alt 1.697 m2, selv om dyreholdet på 111 DE var uændret. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på én afgørelse fra 2008 om en overgangsregel og VVM-regler, der gjaldt ved husdyrbruglovens ikrafttræden i 2007, og som siden er afløst.\",\"ledende\":[\"f4c15766-04d9-477c-bdd6-f4fa439c4106#rs1\"],\"stoettende\":[\"f4c15766-04d9-477c-bdd6-f4fa439c4106#rs2\"],\"afvigende\":[]},{\"titel\":\"Overgangsregler ved VVM-regelændringen pr. 1. januar 2014 – klager over afgørelser truffet før ikrafttrædelsen\",\"gaeldende_praksis\":\"Nævnet har anvendt overgangsbestemmelserne i lov om ændring af planloven (§ 4, stk. 3) og VVM-bekendtgørelsen (§ 16, stk. 1), der trådte i kraft 1. januar 2014. Klager over afgørelser, som er truffet efter den tidligere VVM-bekendtgørelse før ikrafttrædelsen, behandles efter de dagældende regelsæt [5253a6e0-af2a-46a2-b02c-8b4d1121b8e1#rs1] [94864768-99b8-4f8a-b145-1d1843825a6a#rs1]. Det samme gælder anmeldelser, der er indgivet før lovændringens ikrafttræden [94864768-99b8-4f8a-b145-1d1843825a6a#rs1]. Afgørende er tidspunktet for den påklagede afgørelse. I sagerne var afgørelserne truffet i 2012 og 2013, altså før 1. januar 2014. Praksis består af to konsistente afgørelser, hvor spørgsmålet kun har supplerende vægt.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2014 og angår en bestemt overgangssituation, hvis betydning er begrænset til ældre sager.\",\"ledende\":[\"94864768-99b8-4f8a-b145-1d1843825a6a#rs1\"],\"stoettende\":[\"5253a6e0-af2a-46a2-b02c-8b4d1121b8e1#rs1\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:41",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Overgangsregler ved planlovsændringen og den nye VVM-bekendtgørelse pr. 1. januar 2014\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at klager over VVM-afgørelser truffet før 1. januar 2014 efter den tidligere VVM-bekendtgørelse skal behandles efter de hidtil gældende regler, også i klageinstansen [5253a6e0-af2a-46a2-b02c-8b4d1121b8e1#rs1] [94864768-99b8-4f8a-b145-1d1843825a6a#rs1]. Tilsvarende skal projekter, hvor den skriftlige anmeldelse er indgivet før 1. januar 2014, behandles efter den dagældende planlov og VVM-bekendtgørelse nr. 1510 af 15. december 2010 [930f40a8-5574-4094-bda8-b17e3743c0b0#rs6] [94864768-99b8-4f8a-b145-1d1843825a6a#rs1]. Afgørende for, hvilket regelsæt der anvendes, er tidspunktet for den påklagede afgørelse eller for indgivelsen af anmeldelsen i forhold til ikrafttrædelsesdatoen. I sagerne var afgørelserne truffet i 2012 og 2013, eller anmeldelsen var indgivet før 1. januar 2014. Spørgsmålet er i alle tre sager behandlet som et indledende processpørgsmål og har supplerende vægt. Praksis omfatter kun afgørelser fra 2014.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"94864768-99b8-4f8a-b145-1d1843825a6a#rs1\",\"930f40a8-5574-4094-bda8-b17e3743c0b0#rs6\"],\"stoettende\":[\"5253a6e0-af2a-46a2-b02c-8b4d1121b8e1#rs1\"],\"afvigende\":[]},{\"titel\":\"Overgangen til husdyrbrugloven (§ 104, stk. 1) og forudsætningen om VVM-afgørelse efter de dagældende regler\",\"gaeldende_praksis\":\"Nævnet har fastslået, at overgangsreglen i husdyrbruglovens § 104, stk. 1, kun giver adgang til at gennemføre et projekt ansøgt før 1. januar 2007 uden godkendelse efter husdyrbrugloven, hvis alle fornødne myndighedsafgørelser efter de hidtil gældende regler forelå den 1. januar 2007. Projektet skulle således kunne iværksættes uden yderligere afgørelser. Var projektet anmeldelsespligtigt efter de dagældende VVM-regler, og var der hverken indsendt VVM-anmeldelse til regionplanmyndigheden eller truffet afgørelse om VVM-pligt, kan projektet kun gennemføres efter husdyrbruglovens regler. Det gælder, selv om ansøgning om byggetilladelse var indgivet i 2006 [f4c15766-04d9-477c-bdd6-f4fa439c4106#rs1]. I samme sag fandt nævnet, at opførelse af tre nye staldbygninger, hvor de eksisterende stalde skulle overgå til halmlager, var omfattet af anmeldelsespligten for etablering, udvidelse eller ændring af anlæg for intensiv husdyravl. Det gjaldt, selv om dyreholdet forblev uændret. Nævnet begrundede dog ikke denne vurdering nærmere [f4c15766-04d9-477c-bdd6-f4fa439c4106#rs2]. Afgørende fakta var den manglende VVM-anmeldelse og den manglende VVM-afgørelse pr. 1. januar 2007 samt projektets karakter af ændring af anlægget. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"f4c15766-04d9-477c-bdd6-f4fa439c4106#rs1\"],\"stoettende\":[\"f4c15766-04d9-477c-bdd6-f4fa439c4106#rs2\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Husdyrbrugsprojekter ansøgt før 1. januar 2007 – VVM-anmeldelsespligt og overgangsreglen i husdyrbruglovens § 104, stk. 1",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at overgangsreglen i husdyrbruglovens § 104, stk. 1, kun gælder, hvis der den 1. januar 2007 forelå de fornødne myndighedsafgørelser efter de hidtil gældende regler, så projektet kunne iværksættes uden yderligere afgørelser. Var projektet anmeldelsespligtigt efter de dagældende VVM-regler for anlæg for intensiv husdyravl, og forelå der ingen afgørelse om VVM-pligt, kan projektet kun gennemføres efter husdyrbruglovens regler. Det gælder, selv om ansøgning om byggetilladelse var indgivet i 2006 [f4c15766-04d9-477c-bdd6-f4fa439c4106#rs1]. Anmeldelsespligten efter de dagældende regler (bilag 2, punkt 1e, i bekendtgørelse nr. 1006 af 20. oktober 2005) omfattede også opførelse af nye staldbygninger, hvor de eksisterende stalde overgik til halmlager, selv om dyreholdet var uændret [f4c15766-04d9-477c-bdd6-f4fa439c4106#rs2]. Afgørende i sagen var disse forhold: Der var ikke indsendt VVM-anmeldelse til amtet. Der forelå ingen VVM-afgørelse pr. 1. januar 2007. Projektet omfattede nye stalde på i alt 1.697 m2, selv om dyreholdet på 111 DE var uændret. Praksis bygger på én afgørelse.",
+   "titel": "Overgangsregler ved planlovsændringen og den nye VVM-bekendtgørelse pr. 1. januar 2014",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at klager over VVM-afgørelser truffet før 1. januar 2014 efter den tidligere VVM-bekendtgørelse skal behandles efter de hidtil gældende regler, også i klageinstansen [5253a6e0-af2a-46a2-b02c-8b4d1121b8e1#rs1] [94864768-99b8-4f8a-b145-1d1843825a6a#rs1]. Tilsvarende skal projekter, hvor den skriftlige anmeldelse er indgivet før 1. januar 2014, behandles efter den dagældende planlov og VVM-bekendtgørelse nr. 1510 af 15. december 2010 [930f40a8-5574-4094-bda8-b17e3743c0b0#rs6] [94864768-99b8-4f8a-b145-1d1843825a6a#rs1]. Afgørende for, hvilket regelsæt der anvendes, er tidspunktet for den påklagede afgørelse eller for indgivelsen af anmeldelsen i forhold til ikrafttrædelsesdatoen. I sagerne var afgørelserne truffet i 2012 og 2013, eller anmeldelsen var indgivet før 1. januar 2014. Spørgsmålet er i alle tre sager behandlet som et indledende processpørgsmål og har supplerende vægt. Praksis omfatter kun afgørelser fra 2014.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "94864768-99b8-4f8a-b145-1d1843825a6a#rs1",
+    "930f40a8-5574-4094-bda8-b17e3743c0b0#rs6"
+   ],
+   "stoettende": [
+    "5253a6e0-af2a-46a2-b02c-8b4d1121b8e1#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-94eee1de0913b0f3d598-1"
+  },
+  {
+   "titel": "Overgangen til husdyrbrugloven (§ 104, stk. 1) og forudsætningen om VVM-afgørelse efter de dagældende regler",
+   "gaeldende_praksis": "Nævnet har fastslået, at overgangsreglen i husdyrbruglovens § 104, stk. 1, kun giver adgang til at gennemføre et projekt ansøgt før 1. januar 2007 uden godkendelse efter husdyrbrugloven, hvis alle fornødne myndighedsafgørelser efter de hidtil gældende regler forelå den 1. januar 2007. Projektet skulle således kunne iværksættes uden yderligere afgørelser. Var projektet anmeldelsespligtigt efter de dagældende VVM-regler, og var der hverken indsendt VVM-anmeldelse til regionplanmyndigheden eller truffet afgørelse om VVM-pligt, kan projektet kun gennemføres efter husdyrbruglovens regler. Det gælder, selv om ansøgning om byggetilladelse var indgivet i 2006 [f4c15766-04d9-477c-bdd6-f4fa439c4106#rs1]. I samme sag fandt nævnet, at opførelse af tre nye staldbygninger, hvor de eksisterende stalde skulle overgå til halmlager, var omfattet af anmeldelsespligten for etablering, udvidelse eller ændring af anlæg for intensiv husdyravl. Det gjaldt, selv om dyreholdet forblev uændret. Nævnet begrundede dog ikke denne vurdering nærmere [f4c15766-04d9-477c-bdd6-f4fa439c4106#rs2]. Afgørende fakta var den manglende VVM-anmeldelse og den manglende VVM-afgørelse pr. 1. januar 2007 samt projektets karakter af ændring af anlægget. Praksis bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger alene på én afgørelse fra 2008 om en overgangsregel og VVM-regler, der gjaldt ved husdyrbruglovens ikrafttræden i 2007, og som siden er afløst.",
    "ledende": [
     "f4c15766-04d9-477c-bdd6-f4fa439c4106#rs1"
    ],
@@ -42,31 +56,7 @@
     "f4c15766-04d9-477c-bdd6-f4fa439c4106#rs2"
    ],
    "afvigende": [],
-   "id": "pl-94eee1de0913b0f3d598-1",
-   "periode_fra": "2008-09-26",
-   "periode_til": "2008-09-26",
-   "senest_bekraeftet": "2008-09-26",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Overgangsregler ved VVM-regelændringen pr. 1. januar 2014 – klager over afgørelser truffet før ikrafttrædelsen",
-   "gaeldende_praksis": "Nævnet har anvendt overgangsbestemmelserne i lov om ændring af planloven (§ 4, stk. 3) og VVM-bekendtgørelsen (§ 16, stk. 1), der trådte i kraft 1. januar 2014. Klager over afgørelser, som er truffet efter den tidligere VVM-bekendtgørelse før ikrafttrædelsen, behandles efter de dagældende regelsæt [5253a6e0-af2a-46a2-b02c-8b4d1121b8e1#rs1] [94864768-99b8-4f8a-b145-1d1843825a6a#rs1]. Det samme gælder anmeldelser, der er indgivet før lovændringens ikrafttræden [94864768-99b8-4f8a-b145-1d1843825a6a#rs1]. Afgørende er tidspunktet for den påklagede afgørelse. I sagerne var afgørelserne truffet i 2012 og 2013, altså før 1. januar 2014. Praksis består af to konsistente afgørelser, hvor spørgsmålet kun har supplerende vægt.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2014 og angår en bestemt overgangssituation, hvis betydning er begrænset til ældre sager.",
-   "ledende": [
-    "94864768-99b8-4f8a-b145-1d1843825a6a#rs1"
-   ],
-   "stoettende": [
-    "5253a6e0-af2a-46a2-b02c-8b4d1121b8e1#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-94eee1de0913b0f3d598-2",
-   "periode_fra": "2014-01-14",
-   "periode_til": "2014-03-07",
-   "senest_bekraeftet": "2014-03-07",
-   "lovskift_efter": []
+   "id": "pl-94eee1de0913b0f3d598-2"
   }
  ]
 }

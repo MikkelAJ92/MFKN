@@ -1,0 +1,143 @@
+{
+ "id": "pl-91e1d2c16e5db7a6eaa4",
+ "gruppe": {
+  "navn": "emne:miljøgodkendelse (klynge 15/18)",
+  "type": "emne",
+  "key": "miljøgodkendelse",
+  "klynge": 15
+ },
+ "antal_udsagn": 23,
+ "input_ids": [
+  "0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs5",
+  "15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4",
+  "16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs2",
+  "1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6",
+  "2d29ed04-643a-4415-b6b9-5438edccf4fa#rs1",
+  "2db9b843-d420-4332-908b-857fee925a5c#rs3",
+  "2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs2",
+  "51126ba8-4093-4698-b596-7339047a61dc#rs2",
+  "5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs4",
+  "90a91426-50d3-449c-b602-bfd1d996b5ce#rs6",
+  "92da75ff-ee16-427e-84f3-bdc38087f7c3#rs2",
+  "9d994337-bb0e-4a96-9069-29a0a07b6e56#rs4",
+  "a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs2",
+  "b7871458-8bab-4231-b1ae-cf0687f07115#rs4",
+  "c082f2e9-69c5-4231-9389-a4787d28d2d8#rs7",
+  "c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs3",
+  "c9a3b9ef-d258-47ca-a6d2-ef5bd7efbf90#rs10",
+  "ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs6",
+  "d2cd973a-c0a3-4284-990d-6f8f38d25616#rs2",
+  "d2cd973a-c0a3-4284-990d-6f8f38d25616#rs5",
+  "e42b4690-fa89-4501-9614-64bdee2f0138#rs8",
+  "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs6",
+  "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs7"
+ ],
+ "input_hash": "fc0106fbc38e1b77",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 11223,
+  "output_tokens": 6596,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Diffuse lugtkilder: regulering, OML-beregning og kontrol\",\"gaeldende_praksis\":\"Nævnet regulerer diffuse lugtkilder, fx planlagre og deponeringsarealer, ikke gennem kvantificerede lugtgrænser eller OML-beregninger. Reguleringen sker i stedet gennem krav til drift og indretning, fx undertryk, indkapsling, vedligehold og begrænsning af udendørs oplag [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs6]. Hertil kommer det sædvanlige vilkår om, at virksomheden ikke må give væsentlige lugtgener uden for sit område [d2cd973a-c0a3-4284-990d-6f8f38d25616#rs2]. Begrundelsen er gennemgående, at der ikke findes standardiserede eller anerkendte målemetoder til diffuse kilder. Derfor kan vilkår om lugtgrænser i LE/m³ og måledokumentation ikke opretholdes for sådanne kilder [d2cd973a-c0a3-4284-990d-6f8f38d25616#rs2]. Af samme grund kan kontrol ikke ske ved repræsentative luftprøver [c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs3]. Diffuse kilder skal ikke indgå i OML-beregningen, og kontrollen foretages af tilsynsmyndigheden ved tilsyn [ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs6][15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4]. OML-beregningen tager udgangspunkt i lugtcentrum ved afkastet, fx biofilterafkastet, og ikke i afstanden til anlæggets nærmeste del. Det gælder, selv om klager angiver at bo tættere på anlægget [15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4]. Afgørende er, om kilden er diffus og ikke kan kvantificeres. Fremkommer brugbare målemetoder, kan tilsynsmyndigheden meddele påbud [d2cd973a-c0a3-4284-990d-6f8f38d25616#rs2].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"d2cd973a-c0a3-4284-990d-6f8f38d25616#rs2\",\"f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs6\",\"15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4\"],\"stoettende\":[\"c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs3\",\"ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs6\"],\"afvigende\":[]},{\"titel\":\"Lugtgener fra husdyrbrug: FMK-metodens geneafstande og udokumenterede lugtreducerende tiltag\",\"gaeldende_praksis\":\"Nævnet har anset beregninger efter FMK-metoden for egnede til at indgå i vurderingen af væsentlige lugtgener fra husdyrbrug, trods metodens usikkerheder [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs2]. Nævnet har anvendt de beregnede geneafstande som målestok. Ligger nærmeste nabobolig eller nærmeste landsby og byzone uden for geneafstandene, har nævnet fundet, at der ikke vil være væsentlige lugtgener [2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs2][2db9b843-d420-4332-908b-857fee925a5c#rs3][1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6]. Bygger lugtvurderingen på et bestemt maksimalt antal dyr, bør der stilles vilkår om dette antal [2db9b843-d420-4332-908b-857fee925a5c#rs3]. Myndigheden sætter ikke skøn under regel ved at lægge afgørende vægt på FMK-geneafstandene. Det forudsætter, at den konkret har vurderet ansøgers lugtreducerende forslag og fundet dem udokumenterede ud fra afprøvede og anerkendte metoder [5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs4]. I tråd hermed er naturligt ventilerede stalde ikke tillagt lavere lugtemission, fordi effekten ikke var tilstrækkeligt dokumenteret og ikke anerkendt i lugtvejledningen [16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs2]. Sammenlignes emissionen før og efter en udvidelse, bør det som udgangspunkt ske ud fra ensartede forudsætninger og uden ansøgers konsulents korrektioner [b7871458-8bab-4231-b1ae-cf0687f07115#rs4]. Dette udsagn bygger på et ikke-verificeret citat og bør tillægges mindre vægt. Afgørende fakta er afstanden fra lugtcentrum til nabo eller byzone sammenholdt med den beregnede geneafstand samt dokumentationen for påberåbte tiltag. Udsagnene stammer alle fra 2009-2010, og det er uvist, om praksis er videreført.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs4\",\"2db9b843-d420-4332-908b-857fee925a5c#rs3\",\"2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs2\"],\"stoettende\":[\"a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs2\",\"1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6\",\"16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs2\",\"b7871458-8bab-4231-b1ae-cf0687f07115#rs4\"],\"afvigende\":[]},{\"titel\":\"Lugtvilkår for virksomheder: lugtgrænser i LE/m³, OML-beregninger og lugtmålinger\",\"gaeldende_praksis\":\"Ved punktkilder har nævnet i vidt omfang overladt det til godkendelsesmyndighedens skøn at vurdere, om fastsatte lugtgrænser kan overholdes. Et vilkår på 5 LE/m³ ved boliger er opretholdt uden forudgående lugtmålinger, fordi myndigheden selvstændigt havde vurderet, at grænsen kunne overholdes [e42b4690-fa89-4501-9614-64bdee2f0138#rs8]. Usikkerheden ved lugtmålinger fører ikke automatisk til skærpelse af grænseværdien. Myndigheden må vurdere skærpelse eller lempelse ud fra lugtens og områdets karakter [9d994337-bb0e-4a96-9069-29a0a07b6e56#rs4]. Om måleprogrammer har nævnet fundet, at 3 prøver pr. målested normalt er tilstrækkeligt, og at gennemsnittet bruges i OML-beregningen. Detailspørgsmål kan overlades til tilsynsmyndigheden [c082f2e9-69c5-4231-9389-a4787d28d2d8#rs7]. Nævnet har dog efterprøvet myndighedens fortolkning af OML-resultater. Viser beregningerne overskridelser i relevante retninger ind i områder med den pågældende lugtgrænse, er afkasthøjden utilstrækkelig. Nævnet kan da selv ændre vilkåret på grundlag af egne beregninger [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs7]. Kombinationer af lugtgrænser, filterkrav og driftsvilkår er konkret anset for tilstrækkelige [90a91426-50d3-449c-b602-bfd1d996b5ce#rs6]. Det samme gælder overdækning og tidsbegrænsning af fyldning og tømning af et slamlager kombineret med et forbud mod væsentlige lugtgener [51126ba8-4093-4698-b596-7339047a61dc#rs2]. Praksis består af konkrete afgørelser om forskellige delspørgsmål og afhænger af kildernes placering og højde samt afstanden til områder med lugtkrav.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs7\",\"e42b4690-fa89-4501-9614-64bdee2f0138#rs8\",\"9d994337-bb0e-4a96-9069-29a0a07b6e56#rs4\"],\"stoettende\":[\"c082f2e9-69c5-4231-9389-a4787d28d2d8#rs7\",\"90a91426-50d3-449c-b602-bfd1d996b5ce#rs6\",\"51126ba8-4093-4698-b596-7339047a61dc#rs2\"],\"afvigende\":[]},{\"titel\":\"Beslutningsgrundlagets repræsentativitet: stofspecifikke modeller og realistiske forsøgsbetingelser\",\"gaeldende_praksis\":\"Nævnet har krævet, at modeller og forsøg, der indgår som grundlag for en miljøvurdering, afspejler de faktiske forhold for netop det stof og den anvendelse, der skal vurderes. Et lysimeterforsøg opfyldte ikke et godkendelsesvilkår, da det var udført med et andet aktivstof, en anden formulering og en lavere dosering end ved midlets brug. Forsøg bør udføres under så realistiske forhold som muligt [2d29ed04-643a-4415-b6b9-5438edccf4fa#rs1]. Tilsvarende kan modellerede spredningsresultater for ét stof (kobber) ikke overføres til vurderingen af et andet stof (kvælstof) ud fra en antaget forholdsmæssighed. Forudsætningerne er stofspecifikke, og afgørelsen blev ophævet og hjemvist [0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs5]. Praksis er sparsom og omfatter to sager på forskellige områder.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs5\",\"2d29ed04-643a-4415-b6b9-5438edccf4fa#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Støvvilkår fastsat efter Luftvejledningens vejledende grænseværdier\",\"gaeldende_praksis\":\"Nævnet har anset vilkår om emissionsgrænseværdi og B-værdi for støv fra faste afkast for tilstrækkelige, når de er fastsat i overensstemmelse med Luftvejledningens vejledende værdier. Begrundelsen var, at grænseværdierne tager hensyn til støvs toksikologiske egenskaber, så overholdelse ikke burde give sundhedsskadelige virkninger [92da75ff-ee16-427e-84f3-bdc38087f7c3#rs2]. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"92da75ff-ee16-427e-84f3-bdc38087f7c3#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Kontrol- og overvågningsvilkår: egnede og proportionale metoder\",\"gaeldende_praksis\":\"Nævnet har accepteret kontrolmetoder, der er tilpasset den reelle risiko. Statistisk fastsatte alarmværdier for drænvandsprøver er godtaget, selv om de kan give falske alarmer på grund af naturlige udsving. Det er væsentligt hurtigt at konstatere udsivning, og falske alarmer afklares ved yderligere prøver. Ved hyppige falske alarmer kan alarmværdierne revideres [d2cd973a-c0a3-4284-990d-6f8f38d25616#rs5]. Visuel inspektion er anset for tilstrækkelig ved den periodiske kontrol af epoxybelægning i AdBlue-tanke, da korrekt påført belægning har lang levetid og nedbrydning viser sig som synlige blærer [c9a3b9ef-d258-47ca-a6d2-ef5bd7efbf90#rs10]. Udfaldet beror på den konkrete tekniske vurdering af, om metoden kan opfange de relevante svigt. Praksis er sparsom og omfatter forskellige anlægstyper.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"d2cd973a-c0a3-4284-990d-6f8f38d25616#rs5\",\"c9a3b9ef-d258-47ca-a6d2-ef5bd7efbf90#rs10\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Diffuse lugtkilder: regulering, OML-beregning og kontrol",
+   "gaeldende_praksis": "Nævnet regulerer diffuse lugtkilder, fx planlagre og deponeringsarealer, ikke gennem kvantificerede lugtgrænser eller OML-beregninger. Reguleringen sker i stedet gennem krav til drift og indretning, fx undertryk, indkapsling, vedligehold og begrænsning af udendørs oplag [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs6]. Hertil kommer det sædvanlige vilkår om, at virksomheden ikke må give væsentlige lugtgener uden for sit område [d2cd973a-c0a3-4284-990d-6f8f38d25616#rs2]. Begrundelsen er gennemgående, at der ikke findes standardiserede eller anerkendte målemetoder til diffuse kilder. Derfor kan vilkår om lugtgrænser i LE/m³ og måledokumentation ikke opretholdes for sådanne kilder [d2cd973a-c0a3-4284-990d-6f8f38d25616#rs2]. Af samme grund kan kontrol ikke ske ved repræsentative luftprøver [c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs3]. Diffuse kilder skal ikke indgå i OML-beregningen, og kontrollen foretages af tilsynsmyndigheden ved tilsyn [ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs6][15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4]. OML-beregningen tager udgangspunkt i lugtcentrum ved afkastet, fx biofilterafkastet, og ikke i afstanden til anlæggets nærmeste del. Det gælder, selv om klager angiver at bo tættere på anlægget [15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4]. Afgørende er, om kilden er diffus og ikke kan kvantificeres. Fremkommer brugbare målemetoder, kan tilsynsmyndigheden meddele påbud [d2cd973a-c0a3-4284-990d-6f8f38d25616#rs2].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "d2cd973a-c0a3-4284-990d-6f8f38d25616#rs2",
+    "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs6",
+    "15ad82a0-87d2-4c0d-8d6e-625e63df9e7f#rs4"
+   ],
+   "stoettende": [
+    "c3e421b9-9f09-4ee9-a070-ca77e8de452a#rs3",
+    "ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs6"
+   ],
+   "afvigende": [],
+   "id": "pl-91e1d2c16e5db7a6eaa4-1"
+  },
+  {
+   "titel": "Lugtgener fra husdyrbrug: FMK-metodens geneafstande og udokumenterede lugtreducerende tiltag",
+   "gaeldende_praksis": "Nævnet har anset beregninger efter FMK-metoden for egnede til at indgå i vurderingen af væsentlige lugtgener fra husdyrbrug, trods metodens usikkerheder [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs2]. Nævnet har anvendt de beregnede geneafstande som målestok. Ligger nærmeste nabobolig eller nærmeste landsby og byzone uden for geneafstandene, har nævnet fundet, at der ikke vil være væsentlige lugtgener [2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs2][2db9b843-d420-4332-908b-857fee925a5c#rs3][1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6]. Bygger lugtvurderingen på et bestemt maksimalt antal dyr, bør der stilles vilkår om dette antal [2db9b843-d420-4332-908b-857fee925a5c#rs3]. Myndigheden sætter ikke skøn under regel ved at lægge afgørende vægt på FMK-geneafstandene. Det forudsætter, at den konkret har vurderet ansøgers lugtreducerende forslag og fundet dem udokumenterede ud fra afprøvede og anerkendte metoder [5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs4]. I tråd hermed er naturligt ventilerede stalde ikke tillagt lavere lugtemission, fordi effekten ikke var tilstrækkeligt dokumenteret og ikke anerkendt i lugtvejledningen [16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs2]. Sammenlignes emissionen før og efter en udvidelse, bør det som udgangspunkt ske ud fra ensartede forudsætninger og uden ansøgers konsulents korrektioner [b7871458-8bab-4231-b1ae-cf0687f07115#rs4]. Dette udsagn bygger på et ikke-verificeret citat og bør tillægges mindre vægt. Afgørende fakta er afstanden fra lugtcentrum til nabo eller byzone sammenholdt med den beregnede geneafstand samt dokumentationen for påberåbte tiltag. Udsagnene stammer alle fra 2009-2010, og det er uvist, om praksis er videreført.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs4",
+    "2db9b843-d420-4332-908b-857fee925a5c#rs3",
+    "2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs2"
+   ],
+   "stoettende": [
+    "a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs2",
+    "1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6",
+    "16fa60b2-25fe-41b6-ac9f-6f5f08fc4795#rs2",
+    "b7871458-8bab-4231-b1ae-cf0687f07115#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-91e1d2c16e5db7a6eaa4-2"
+  },
+  {
+   "titel": "Lugtvilkår for virksomheder: lugtgrænser i LE/m³, OML-beregninger og lugtmålinger",
+   "gaeldende_praksis": "Ved punktkilder har nævnet i vidt omfang overladt det til godkendelsesmyndighedens skøn at vurdere, om fastsatte lugtgrænser kan overholdes. Et vilkår på 5 LE/m³ ved boliger er opretholdt uden forudgående lugtmålinger, fordi myndigheden selvstændigt havde vurderet, at grænsen kunne overholdes [e42b4690-fa89-4501-9614-64bdee2f0138#rs8]. Usikkerheden ved lugtmålinger fører ikke automatisk til skærpelse af grænseværdien. Myndigheden må vurdere skærpelse eller lempelse ud fra lugtens og områdets karakter [9d994337-bb0e-4a96-9069-29a0a07b6e56#rs4]. Om måleprogrammer har nævnet fundet, at 3 prøver pr. målested normalt er tilstrækkeligt, og at gennemsnittet bruges i OML-beregningen. Detailspørgsmål kan overlades til tilsynsmyndigheden [c082f2e9-69c5-4231-9389-a4787d28d2d8#rs7]. Nævnet har dog efterprøvet myndighedens fortolkning af OML-resultater. Viser beregningerne overskridelser i relevante retninger ind i områder med den pågældende lugtgrænse, er afkasthøjden utilstrækkelig. Nævnet kan da selv ændre vilkåret på grundlag af egne beregninger [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs7]. Kombinationer af lugtgrænser, filterkrav og driftsvilkår er konkret anset for tilstrækkelige [90a91426-50d3-449c-b602-bfd1d996b5ce#rs6]. Det samme gælder overdækning og tidsbegrænsning af fyldning og tømning af et slamlager kombineret med et forbud mod væsentlige lugtgener [51126ba8-4093-4698-b596-7339047a61dc#rs2]. Praksis består af konkrete afgørelser om forskellige delspørgsmål og afhænger af kildernes placering og højde samt afstanden til områder med lugtkrav.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs7",
+    "e42b4690-fa89-4501-9614-64bdee2f0138#rs8",
+    "9d994337-bb0e-4a96-9069-29a0a07b6e56#rs4"
+   ],
+   "stoettende": [
+    "c082f2e9-69c5-4231-9389-a4787d28d2d8#rs7",
+    "90a91426-50d3-449c-b602-bfd1d996b5ce#rs6",
+    "51126ba8-4093-4698-b596-7339047a61dc#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-91e1d2c16e5db7a6eaa4-3"
+  },
+  {
+   "titel": "Beslutningsgrundlagets repræsentativitet: stofspecifikke modeller og realistiske forsøgsbetingelser",
+   "gaeldende_praksis": "Nævnet har krævet, at modeller og forsøg, der indgår som grundlag for en miljøvurdering, afspejler de faktiske forhold for netop det stof og den anvendelse, der skal vurderes. Et lysimeterforsøg opfyldte ikke et godkendelsesvilkår, da det var udført med et andet aktivstof, en anden formulering og en lavere dosering end ved midlets brug. Forsøg bør udføres under så realistiske forhold som muligt [2d29ed04-643a-4415-b6b9-5438edccf4fa#rs1]. Tilsvarende kan modellerede spredningsresultater for ét stof (kobber) ikke overføres til vurderingen af et andet stof (kvælstof) ud fra en antaget forholdsmæssighed. Forudsætningerne er stofspecifikke, og afgørelsen blev ophævet og hjemvist [0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs5]. Praksis er sparsom og omfatter to sager på forskellige områder.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "0d28dfd8-7abf-4d73-afd6-7391c2bd099f#rs5",
+    "2d29ed04-643a-4415-b6b9-5438edccf4fa#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-91e1d2c16e5db7a6eaa4-4"
+  },
+  {
+   "titel": "Støvvilkår fastsat efter Luftvejledningens vejledende grænseværdier",
+   "gaeldende_praksis": "Nævnet har anset vilkår om emissionsgrænseværdi og B-værdi for støv fra faste afkast for tilstrækkelige, når de er fastsat i overensstemmelse med Luftvejledningens vejledende værdier. Begrundelsen var, at grænseværdierne tager hensyn til støvs toksikologiske egenskaber, så overholdelse ikke burde give sundhedsskadelige virkninger [92da75ff-ee16-427e-84f3-bdc38087f7c3#rs2]. Linjen bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "92da75ff-ee16-427e-84f3-bdc38087f7c3#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-91e1d2c16e5db7a6eaa4-5"
+  },
+  {
+   "titel": "Kontrol- og overvågningsvilkår: egnede og proportionale metoder",
+   "gaeldende_praksis": "Nævnet har accepteret kontrolmetoder, der er tilpasset den reelle risiko. Statistisk fastsatte alarmværdier for drænvandsprøver er godtaget, selv om de kan give falske alarmer på grund af naturlige udsving. Det er væsentligt hurtigt at konstatere udsivning, og falske alarmer afklares ved yderligere prøver. Ved hyppige falske alarmer kan alarmværdierne revideres [d2cd973a-c0a3-4284-990d-6f8f38d25616#rs5]. Visuel inspektion er anset for tilstrækkelig ved den periodiske kontrol af epoxybelægning i AdBlue-tanke, da korrekt påført belægning har lang levetid og nedbrydning viser sig som synlige blærer [c9a3b9ef-d258-47ca-a6d2-ef5bd7efbf90#rs10]. Udfaldet beror på den konkrete tekniske vurdering af, om metoden kan opfange de relevante svigt. Praksis er sparsom og omfatter forskellige anlægstyper.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "d2cd973a-c0a3-4284-990d-6f8f38d25616#rs5",
+    "c9a3b9ef-d258-47ca-a6d2-ef5bd7efbf90#rs10"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-91e1d2c16e5db7a6eaa4-6"
+  }
+ ]
+}

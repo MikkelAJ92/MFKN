@@ -8,193 +8,164 @@
  },
  "antal_udsagn": 24,
  "input_ids": [
-  "c9d78ce3-7839-476e-9267-b40b46bc8031#rs1",
-  "c9d78ce3-7839-476e-9267-b40b46bc8031#rs2",
+  "0a963a12-a773-4dcd-8c82-2d0e42945d39#rs2",
+  "117c7fa6-68f0-461b-907f-03dbfffb7ea9#rs2",
   "3042ec41-77d9-4983-a88f-fa99ab64e3d5#rs1",
-  "9078a1de-94fe-4de8-a591-bc773a62fcb8#rs1",
-  "9078a1de-94fe-4de8-a591-bc773a62fcb8#rs2",
-  "9078a1de-94fe-4de8-a591-bc773a62fcb8#rs3",
-  "9078a1de-94fe-4de8-a591-bc773a62fcb8#rs4",
   "311ae3ff-ce01-47eb-bce6-745ef5364516#rs1",
   "311ae3ff-ce01-47eb-bce6-745ef5364516#rs2",
   "311ae3ff-ce01-47eb-bce6-745ef5364516#rs3",
   "311ae3ff-ce01-47eb-bce6-745ef5364516#rs4",
   "311ae3ff-ce01-47eb-bce6-745ef5364516#rs5",
   "311ae3ff-ce01-47eb-bce6-745ef5364516#rs6",
+  "3897521f-c322-4d99-8122-f6664aff1989#rs2",
   "3ed62db0-dc99-4206-829b-9da6938a9f65#rs1",
   "3ed62db0-dc99-4206-829b-9da6938a9f65#rs2",
+  "4c0fc6fe-eec7-47d1-9efc-084051e8bae7#rs1",
+  "9078a1de-94fe-4de8-a591-bc773a62fcb8#rs1",
+  "9078a1de-94fe-4de8-a591-bc773a62fcb8#rs2",
+  "9078a1de-94fe-4de8-a591-bc773a62fcb8#rs3",
+  "9078a1de-94fe-4de8-a591-bc773a62fcb8#rs4",
+  "c9d78ce3-7839-476e-9267-b40b46bc8031#rs1",
+  "c9d78ce3-7839-476e-9267-b40b46bc8031#rs2",
+  "cf38693a-52e1-4461-81e2-a02e40d63ac8#rs1",
   "d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs1",
   "d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs2",
   "d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs3",
-  "cf38693a-52e1-4461-81e2-a02e40d63ac8#rs1",
-  "3897521f-c322-4d99-8122-f6664aff1989#rs2",
-  "117c7fa6-68f0-461b-907f-03dbfffb7ea9#rs2",
-  "4c0fc6fe-eec7-47d1-9efc-084051e8bae7#rs1",
-  "e39c0670-e423-4b64-886c-bf959803e676#rs2",
-  "0a963a12-a773-4dcd-8c82-2d0e42945d39#rs2"
+  "e39c0670-e423-4b64-886c-bf959803e676#rs2"
  ],
- "input_hash": "cadb5539970b9a4a",
+ "input_hash": "3131f9f5d5728ee1",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 10706,
-  "output_tokens": 6377,
+  "input_tokens": 12598,
+  "output_tokens": 6788,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Træbeskyttelsesmidler – optagelseskrav og justeringsfaktor ved effektivitetsvurderingen\",\"gaeldende_praksis\":\"Ved godkendelse af træbeskyttelsesmidler efter lov om kemiske stoffer og produkter kan Miljøstyrelsen anvende en justeringsfaktor ved fastsættelsen af optagelseskravet efter EN 351-1. Det gælder også, når der ikke findes en relevant produktstandard. Faktoren fastsættes efter en konkret vurdering af forhold, der er væsentlige for midlets effektivitet [311ae3ff-ce01-47eb-bce6-745ef5364516#rs3]. Nævnet har to gange undladt at tilsidesætte en forhøjet justeringsfaktor for rent organiske midler. I begge sager var det afgørende, at forsøgsresultaterne viste store udsving eller var påvirket af varme og udvaskning, og at dokumentationen for langtidsvirkning var mangelfuld. Herunder bør resultater efter EN 113, EN 73 og EN 84 vurderes med forsigtighed for organiske midler, fordi standarderne er udviklet til metalholdige midler [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs1] [311ae3ff-ce01-47eb-bce6-745ef5364516#rs4]. Effektiviteten vurderes på grundlag af den samlede forsøgsdokumentation. Der skal foreligge ganske væsentlige tekniske grunde til at fravælge dele af den til fordel for nyere, mere gunstig dokumentation. Adgangen efter DS/EN 599-1 til kun at gentage forsøg for den svagest bekæmpede svamp angår alene receptændringer af tidligere vurderede midler [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs2]. Ansøgeren skal godtgøre særlige indtrængningsvanskeligheder i grantræ, før der kan fastsættes en lavere indtrængningsklasse end den ansøgte P8 [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs4]. Praksis bygger på to afgørelser fra 2004 og beror i høj grad på konkrete tekniske forhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger alene på to afgørelser fra 2004 og er ikke bekræftet siden.\",\"ledende\":[\"311ae3ff-ce01-47eb-bce6-745ef5364516#rs3\",\"311ae3ff-ce01-47eb-bce6-745ef5364516#rs4\",\"9078a1de-94fe-4de8-a591-bc773a62fcb8#rs1\"],\"stoettende\":[\"9078a1de-94fe-4de8-a591-bc773a62fcb8#rs2\",\"9078a1de-94fe-4de8-a591-bc773a62fcb8#rs4\"],\"afvigende\":[]},{\"titel\":\"Dokumentation for bekæmpelsesmidlers effektivitet – standarder, minimumskrav og udenlandske godkendelser\",\"gaeldende_praksis\":\"Kun bekæmpelsesmidler, der er tilstrækkeligt effektive til det ansøgte formål, kan godkendes [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs2]. En effektivitetsvurdering kan principielt føre til afslag, til særlige vilkår eller til særlige forudsætninger og anvendelsesforskrifter [311ae3ff-ce01-47eb-bce6-745ef5364516#rs1]. Vurderingen kan tage udgangspunkt i relevante standarder, men de er ikke bindende for administrationen. Undersøgelser efter en standard kan kun lægges til grund, hvis standarden er veletableret og egnet til den konkrete vurdering [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs1]. EN 599-1 er heller ikke udtømmende for vurderingen [311ae3ff-ce01-47eb-bce6-745ef5364516#rs6]. Over for trænedbrydende svampe har nævnet i en konkret sag tilsluttet sig, at mykologiske laboratorietest efter DS/EN 113 kombineret med DS/EN 73 og DS/EN 84 var et minimumskrav. Manglede de, og forelå der ingen anden tilstrækkelig dokumentation, var afslag berettiget [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs2]. Godkendelse og markedsføring af lignende produkter i andre lande kan ikke i sig selv dokumentere effektiviteten, når godkendelsen skal ske efter den danske ordning. Det kan danske godkendelser af midler med samme aktivstof, men anden sammensætning, heller ikke [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs3]. Styrelsen må støtte sig betydeligt til en ekstern konsulents vurdering, så længe den forholder sig selvstændigt til rådgivningen [311ae3ff-ce01-47eb-bce6-745ef5364516#rs2]. Praksis er sparsom og knyttet til træbeskyttelsesmidler.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2006, og praksis er ikke bekræftet siden.\",\"ledende\":[\"d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs2\",\"d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs1\",\"d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs3\"],\"stoettende\":[\"311ae3ff-ce01-47eb-bce6-745ef5364516#rs1\",\"311ae3ff-ce01-47eb-bce6-745ef5364516#rs2\",\"311ae3ff-ce01-47eb-bce6-745ef5364516#rs6\"],\"afvigende\":[]},{\"titel\":\"Vilkår om overfladebehandling, tørring og fiksering af imprægneret træ\",\"gaeldende_praksis\":\"Vilkår i en godkendelse af et træbeskyttelsesmiddel skal hvile på saglige argumenter. Nævnet har i to sager underkendt krav om overfladebehandling af træ behandlet med rent organiske midler [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs3] [311ae3ff-ce01-47eb-bce6-745ef5364516#rs6]. Kravet kunne ikke begrundes med manglende dokumentation for sollysets påvirkning, da sollys ikke trænger langt ind i træ. Det kunne heller ikke begrundes med en vis varmebetinget nedsættelse af holdbarheden, når det ikke er dokumenteret, hvilken betydning overfladebehandling har for langtidsholdbarheden. Manglende dokumentation for langtidsholdbarhed skal i stedet imødegås med vilkår om supplerende forsøg. På samme måde har nævnet ikke villet stille specifikke krav til tørringsmåden, når sammenhængen mellem tørring og fiksering ikke var belyst. Nævnet gjorde i stedet godkendelsen betinget af dokumentation for sammenhængen, og fiksering før udlevering kan sikres ved krav om tørt træ [311ae3ff-ce01-47eb-bce6-745ef5364516#rs5]. Afgørende er, om der er dokumenteret en sammenhæng mellem vilkåret og midlets effektivitet.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på to afgørelser fra 2004 uden senere bekræftelse.\",\"ledende\":[\"311ae3ff-ce01-47eb-bce6-745ef5364516#rs6\",\"9078a1de-94fe-4de8-a591-bc773a62fcb8#rs3\"],\"stoettende\":[\"311ae3ff-ce01-47eb-bce6-745ef5364516#rs5\"],\"afvigende\":[]},{\"titel\":\"Klassificering af bekæmpelsesmidler som kræftfremkaldende og klagesagens ramme\",\"gaeldende_praksis\":\"Farebetegnelse for et bekæmpelsesmiddel tildeles efter kriterierne i den senest gældende klassificeringsbekendtgørelse [c9d78ce3-7839-476e-9267-b40b46bc8031#rs1]. Undtagelsen fra klassificering som kræftfremkaldende kræver både, at tumormekanismen er klart identificeret, og at der er god dokumentation for, at mekanismen ikke kan ekstrapoleres til mennesker. Forskelle i receptorantal mellem rotte og menneske er ikke tilstrækkelige, når mennesker har samme enzym- og hormonsystem, og når de tidlige effekter er dårligt belyst. Nævnet tilsidesatte ikke Miljøstyrelsens faglige vurdering [c9d78ce3-7839-476e-9267-b40b46bc8031#rs2]. Angår en senere afgørelse alene omklassificering af midlet efter præparatdirektivet, kan nævnet ikke i klagesagen revurdere aktivstoffets klassificering, når styrelsen ikke har fundet grundlag for en sådan revurdering. Har klager tiltrådt selve omklassificeringen, er der intet at behandle [3042ec41-77d9-4983-a88f-fa99ab64e3d5#rs1]. Praksis vedrører samme aktivstof i to afgørelser.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 1998 og 2003 og bygger på dagældende klassificeringsregler og præparatdirektivet.\",\"ledende\":[\"c9d78ce3-7839-476e-9267-b40b46bc8031#rs2\",\"3042ec41-77d9-4983-a88f-fa99ab64e3d5#rs1\"],\"stoettende\":[\"c9d78ce3-7839-476e-9267-b40b46bc8031#rs1\"],\"afvigende\":[]},{\"titel\":\"Kemisk stof og godkendelsespligtigt biocidmiddel – naturlige stoffer og afskrækningsmidler\",\"gaeldende_praksis\":\"Lovens definition af kemiske stoffer omfatter også naturligt forekommende stoffer som planteolier. At et produkt markedsføres som naturligt, udelukker derfor ikke, at det indeholder kemiske stoffer [3ed62db0-dc99-4206-829b-9da6938a9f65#rs1]. Afskræknings- og tiltrækningsmidler er omfattet af listen over biocidmidler i lovens bilag 1. Et afskrækningsmiddel mod skadedyr med kemiske stoffer er derfor godkendelsespligtigt efter § 33, også selv om det ikke skader skadedyrene [3ed62db0-dc99-4206-829b-9da6938a9f65#rs2]. Praksis bygger på én afgørelse om et mølafskrækkende produkt med cedertræsolier.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på én afgørelse fra 2004 under den dagældende godkendelsesordning.\",\"ledende\":[\"3ed62db0-dc99-4206-829b-9da6938a9f65#rs2\",\"3ed62db0-dc99-4206-829b-9da6938a9f65#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klageadgang og bortfald – forvarsler, ophørte virksomheder og EF-listede aktivstoffer\",\"gaeldende_praksis\":\"Nævnet har afvist klager, hvor der ikke forelå en påklagelig afgørelse eller et aktuelt sagsgrundlag. Et forvarsel om påbud er ikke en påklagelig afgørelse [117c7fa6-68f0-461b-907f-03dbfffb7ea9#rs2]. Sager om regulering af en virksomheds miljømæssige forhold er knyttet til virksomheden. Ophører virksomheden under klagesagen, bortfalder sagen, også selv om klager ønsker den afgjort af principielle grunde [4c0fc6fe-eec7-47d1-9efc-084051e8bae7#rs1]. Efter kemikalielovens § 55, stk. 1, 2. pkt., er klageadgangen afskåret for afgørelser efter lovens kapitel 7 om midler, hvis aktivstoffer er optaget eller søgt optaget på EF-listerne. Det er da uden betydning, om afgørelsen rettelig burde have hjemmel i § 33 eller § 38 [cf38693a-52e1-4461-81e2-a02e40d63ac8#rs1]. Det sidste udsagn bygger dog på et citat, der ikke kunne genfindes i afgørelsen. Hvert delspørgsmål hviler på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2006-2008, og klageadgangsreglen i § 55 knytter sig til den dagældende lov.\",\"ledende\":[\"117c7fa6-68f0-461b-907f-03dbfffb7ea9#rs2\",\"4c0fc6fe-eec7-47d1-9efc-084051e8bae7#rs1\"],\"stoettende\":[\"cf38693a-52e1-4461-81e2-a02e40d63ac8#rs1\"],\"afvigende\":[]},{\"titel\":\"Risikobekendtgørelsens anvendelsesområde og tilsyn med uheldsrisici uden for bekendtgørelsen\",\"gaeldende_praksis\":\"En virksomhed er ikke omfattet af risikobekendtgørelsen, når den oplagrede mængde farligt stof ligger under den relevante tærskelværdi. I sagen var mængden ca. 11 ton mod en tærskelværdi på 100 ton for kolonne 2-virksomheder [0a963a12-a773-4dcd-8c82-2d0e42945d39#rs2]. Tilsynsmyndigheden skal dog efter miljøbeskyttelseslovgivningens generelle retningslinjer tage stilling til miljøproblemer ved driftsforstyrrelser eller uheld, også på virksomheder uden for bekendtgørelsen [e39c0670-e423-4b64-886c-bf959803e676#rs2]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på to afgørelser fra 2009 og 2010 uden senere bekræftelse.\",\"ledende\":[\"0a963a12-a773-4dcd-8c82-2d0e42945d39#rs2\",\"e39c0670-e423-4b64-886c-bf959803e676#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Effektivitetsvurdering af træbeskyttelsesmidler – dokumentationskrav og standarders betydning\",\"gaeldende_praksis\":\"Kun bekæmpelsesmidler, der er tilstrækkeligt effektive til det ansøgte formål, kan godkendes [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs2]. Effektivitetsvurderingen kan føre til afslag, til særlige vilkår om anvendelsen eller til særlige forudsætninger og anvendelsesforskrifter, der sikrer effektivitetskravene [311ae3ff-ce01-47eb-bce6-745ef5364516#rs1]. Tekniske standarder (DS/EN) er ikke bindende for administrationen, men vurderingen kan tage udgangspunkt i dem. Undersøgelser efter en standard kan lægges til grund, når standarden er veletableret i forhold til den konkrete vurdering og egnet til at give dokumentation, der opfylder ansøgers oplysningspligt og kravene til et forsvarligt beslutningsgrundlag [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs1]. EN 599-1 er ikke en udtømmende standard for vurderingen efter lovgivningen [311ae3ff-ce01-47eb-bce6-745ef5364516#rs6]. I en konkret sag tilsluttede nævnet sig, at mykologiske laboratorietest efter DS/EN 113 kombineret med DS/EN 73 og DS/EN 84 var et minimumskrav for at dokumentere effektivitet mod trænedbrydende svampe. Når testene manglede og anden tilstrækkelig dokumentation ikke forelå, kunne midlet ikke godkendes [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs2]. Godkendelse i andre lande eller danske godkendelser af midler med samme aktivstof, men en anden sammensætning, kan ikke i sig selv træde i stedet for dokumentation, når sagen skal behandles efter den danske godkendelsesordning [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs3]. Vurderingen beror på en samlet vurdering af de foreliggende forsøgsresultater. Der skal foreligge ganske væsentlige tekniske grunde for at fravælge dele af dokumentationen til fordel for nyere, mere gunstig dokumentation. Adgangen efter DS/EN 599-1 til kun at gentage forsøg for den svagest bekæmpede svamp angår alene receptændringer af tidligere vurderede midler [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs2]. Ønsker ansøger en lempelse af den ansøgte indtrængningsklasse (fx fra P8 for grantræ), skal ansøger godtgøre særlige indtrængningsvanskeligheder [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs4]. Det er ikke i strid med lovgivningen, at Miljøstyrelsen i betydelig grad støtter sig til en ekstern konsulents effektivitetsvurdering, når styrelsen har forholdt sig selvstændigt til rådgivningen [311ae3ff-ce01-47eb-bce6-745ef5364516#rs2]. Praksis stammer fra tre sager fra 2004–2006 om træbeskyttelsesmidler og er konsistent. Udfaldet afhænger især af, om der foreligger forsøg efter de etablerede standarder, og af hvem der bærer dokumentationsbyrden.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs1\",\"d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs2\",\"9078a1de-94fe-4de8-a591-bc773a62fcb8#rs2\"],\"stoettende\":[\"d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs3\",\"9078a1de-94fe-4de8-a591-bc773a62fcb8#rs4\",\"311ae3ff-ce01-47eb-bce6-745ef5364516#rs1\",\"311ae3ff-ce01-47eb-bce6-745ef5364516#rs2\"],\"afvigende\":[]},{\"titel\":\"Optagelseskrav og justeringsfaktor for organiske træbeskyttelsesmidler\",\"gaeldende_praksis\":\"Miljøstyrelsen kan fastsætte et forhøjet optagelseskrav ved hjælp af en justeringsfaktor over 1. Justeringsfaktoren kan anvendes, selv om der ikke findes en relevant produktstandard, og kan fastsættes efter en konkret vurdering. Ved fastsættelsen kan der tages hensyn til forhold, der er væsentlige for at sikre midlets effektivitet; EN 351-1 er ikke til hinder herfor [311ae3ff-ce01-47eb-bce6-745ef5364516#rs3]. Nævnet har i to sager ikke fundet grundlag for at tilsidesætte styrelsens skøn: en justeringsfaktor på 1,3 [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs1] og en forholdsvis høj faktor på 2,0 [311ae3ff-ce01-47eb-bce6-745ef5364516#rs4]. Afgørende har været usikkerhed om midlets optagelse (store udsving i forsøgsresultaterne), mangelfuld dokumentation for langtidsvirkningen og stigende biologiske grænseværdier efter udvaskning og varmepåvirkning. Hertil kommer, at EN 113, EN 73 og EN 84 er udviklet til metalholdige midler, så resultaterne skal vurderes med forsigtighed for rent organiske midler [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs1][311ae3ff-ce01-47eb-bce6-745ef5364516#rs4]. Nævnet prøver skønnet med tilbageholdenhed, og faktorens størrelse afhænger af den konkrete dokumentationssituation.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"311ae3ff-ce01-47eb-bce6-745ef5364516#rs3\",\"9078a1de-94fe-4de8-a591-bc773a62fcb8#rs1\"],\"stoettende\":[\"311ae3ff-ce01-47eb-bce6-745ef5364516#rs4\"],\"afvigende\":[]},{\"titel\":\"Saglighedskrav til vilkår om overfladebehandling og tørring af imprægneret træ\",\"gaeldende_praksis\":\"Vilkår i en godkendelse af et træbeskyttelsesmiddel skal hvile på saglige argumenter [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs3]. Det er ikke generelt dokumenteret, hvilken betydning overfladebehandling har for langtidsholdbarheden. Hverken manglende dokumentation for sollysets påvirkning (sollys trænger ikke langt ind i træ) eller en vis varmebetinget nedsættelse af effektiviteten kan derfor begrunde et krav om overfladebehandling af rent organiske midler. Vilkåret er i begge sager udgået. Manglende dokumentation for langtidsholdbarheden imødegås i stedet ved vilkår om supplerende forsøg under vejrets påvirkning [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs3][311ae3ff-ce01-47eb-bce6-745ef5364516#rs6]. Tilsvarende kan der stilles krav om, at træet er tørt inden udlevering, så fikseringen er sket. Der kan derimod ikke stilles specifikke krav til tørringsmåden, når sammenhængen mellem tørringsmåde og fiksering ikke er belyst. I stedet stilles vilkår om dokumentation for denne sammenhæng [311ae3ff-ce01-47eb-bce6-745ef5364516#rs5]. Gennemgående foretrækker nævnet dokumentationsvilkår frem for udokumenterede anvendelseskrav. Praksis bygger på to sager fra 2004.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"9078a1de-94fe-4de8-a591-bc773a62fcb8#rs3\",\"311ae3ff-ce01-47eb-bce6-745ef5364516#rs6\"],\"stoettende\":[\"311ae3ff-ce01-47eb-bce6-745ef5364516#rs5\"],\"afvigende\":[]},{\"titel\":\"Biocidbegrebet – naturlige stoffer og afskrækningsmidler\",\"gaeldende_praksis\":\"Lovens definition af kemiske stoffer omfatter grundstoffer og deres forbindelser, uanset om de forekommer naturligt eller er industrielt fremstillet. At et produkt markedsføres som naturligt, udelukker derfor ikke, at indholdsstofferne er kemiske stoffer, fx cedertræsolie [3ed62db0-dc99-4206-829b-9da6938a9f65#rs1]. Afskræknings- og tiltrækningsmidler er omfattet af listen over biocidmidler i lovens bilag 1. Et produkt med kemiske stoffer, der markedsføres som afskrækningsmiddel mod skadedyr, er derfor godkendelsespligtigt efter § 33, selv om det ikke skader skadedyrene [3ed62db0-dc99-4206-829b-9da6938a9f65#rs2]. Afgørende er produktets markedsførte formål og indholdet af aktive stoffer. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"3ed62db0-dc99-4206-829b-9da6938a9f65#rs2\"],\"stoettende\":[\"3ed62db0-dc99-4206-829b-9da6938a9f65#rs1\"],\"afvigende\":[]},{\"titel\":\"Klassificering af bekæmpelsesmidler som kræftfremkaldende – undtagelse ved artsspecifik mekanisme\",\"gaeldende_praksis\":\"Tildeling af farebetegnelse til et bekæmpelsesmiddel skal ske efter kriterierne i den senest gældende klassificeringsbekendtgørelse [c9d78ce3-7839-476e-9267-b40b46bc8031#rs1]. Undtagelsen fra klassificering som kræftfremkaldende kræver, at tumormekanismen er klart identificeret, og at der er god dokumentation for, at den ikke kan ekstrapoleres til mennesker. Forskelle i receptorantal mellem rotte og menneske var ikke tilstrækkelige, når mennesker har samme aromatasesystem og samme LH-regulering, og når dokumentationen kun i ringe grad belyste de tidlige effekter. Nævnet tilsidesatte ikke Miljøstyrelsens vurdering, og stoffet blev klassificeret som Carc3 [c9d78ce3-7839-476e-9267-b40b46bc8031#rs2]. Praksis bygger på én afgørelse fra 1998, hvor nævnet udviste tilbageholdenhed over for styrelsens faglige skøn.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"c9d78ce3-7839-476e-9267-b40b46bc8031#rs2\"],\"stoettende\":[\"c9d78ce3-7839-476e-9267-b40b46bc8031#rs1\"],\"afvigende\":[]},{\"titel\":\"Påklagelighed og nævnets kompetence i kemikaliesager\",\"gaeldende_praksis\":\"Nævnet kan kun behandle egentlige afgørelser inden for klagesagens genstand. Et forvarsel om påbud er ikke en påklagelig afgørelse [117c7fa6-68f0-461b-907f-03dbfffb7ea9#rs2]. Angår den påklagede afgørelse alene omklassificering af et middel efter præparatdirektivet, kan nævnet ikke i klagesagen revurdere aktivstoffets klassificering, når myndigheden ikke har fundet grundlag for en revurdering. Har klager tiltrådt selve omklassificeringen, er der ikke grundlag for klagesagsbehandling [3042ec41-77d9-4983-a88f-fa99ab64e3d5#rs1]. Efter et udsagn, hvis citat ikke kunne verificeres, omfatter klageadgangsbegrænsningen i § 55, stk. 1, 2. pkt., enhver afgørelse efter lovens kapitel 7 om midler, hvis aktivstoffer er optaget eller søgt optaget på EF-listerne. Det er i den forbindelse uden betydning, om afgørelsen er truffet efter § 33 eller § 38, stk. 1 [cf38693a-52e1-4461-81e2-a02e40d63ac8#rs1]. I en genoptagelsessag om nævnets kompetence indhentede nævnet ikke yderligere oplysninger, der var uden betydning for kompetencespørgsmålet [3897521f-c322-4d99-8122-f6664aff1989#rs2]. Hvert delspørgsmål er kun belyst ved én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"117c7fa6-68f0-461b-907f-03dbfffb7ea9#rs2\",\"3042ec41-77d9-4983-a88f-fa99ab64e3d5#rs1\"],\"stoettende\":[\"cf38693a-52e1-4461-81e2-a02e40d63ac8#rs1\",\"3897521f-c322-4d99-8122-f6664aff1989#rs2\"],\"afvigende\":[]},{\"titel\":\"Bortfald af klagesag ved virksomhedens ophør\",\"gaeldende_praksis\":\"Sager om regulering af virksomheders miljømæssige forhold er knyttet til den pågældende virksomhed. Ophører virksomheden under klagesagen, bortfalder sagen, og nævnet tager ikke stilling til klagen. Det gælder også, når klageren ønsker sagen færdigbehandlet af principielle grunde, og selv om en del af det påbudsomfattede udstyr er overgået til en anden virksomhed [4c0fc6fe-eec7-47d1-9efc-084051e8bae7#rs1]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"4c0fc6fe-eec7-47d1-9efc-084051e8bae7#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Risikobekendtgørelsens anvendelsesområde og tilsyn med uheldsrisici uden for bekendtgørelsen\",\"gaeldende_praksis\":\"En virksomhed er ikke omfattet af risikobekendtgørelsen, når mængden af det farlige stof ligger under den relevante tærskelværdi. I sagen lå ca. 11,34 ton imprægneringsmiddel under tærskelværdien på 100 tons for kolonne 2-virksomheder [0a963a12-a773-4dcd-8c82-2d0e42945d39#rs2]. Selv om en virksomhed ikke er omfattet af risikobekendtgørelsen, skal tilsynsmyndigheden efter miljøbeskyttelseslovgivningens generelle retningslinjer tage stilling til eventuelle miljøproblemer ved driftsforstyrrelser eller uheld. Det kan fx angå krav til opbevaring og brug af ammoniak [e39c0670-e423-4b64-886c-bf959803e676#rs2]. Begge udsagn er supplerende, og hvert spørgsmål er kun belyst ved én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"e39c0670-e423-4b64-886c-bf959803e676#rs2\"],\"stoettende\":[\"0a963a12-a773-4dcd-8c82-2d0e42945d39#rs2\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Træbeskyttelsesmidler – optagelseskrav og justeringsfaktor ved effektivitetsvurderingen",
-   "gaeldende_praksis": "Ved godkendelse af træbeskyttelsesmidler efter lov om kemiske stoffer og produkter kan Miljøstyrelsen anvende en justeringsfaktor ved fastsættelsen af optagelseskravet efter EN 351-1. Det gælder også, når der ikke findes en relevant produktstandard. Faktoren fastsættes efter en konkret vurdering af forhold, der er væsentlige for midlets effektivitet [311ae3ff-ce01-47eb-bce6-745ef5364516#rs3]. Nævnet har to gange undladt at tilsidesætte en forhøjet justeringsfaktor for rent organiske midler. I begge sager var det afgørende, at forsøgsresultaterne viste store udsving eller var påvirket af varme og udvaskning, og at dokumentationen for langtidsvirkning var mangelfuld. Herunder bør resultater efter EN 113, EN 73 og EN 84 vurderes med forsigtighed for organiske midler, fordi standarderne er udviklet til metalholdige midler [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs1] [311ae3ff-ce01-47eb-bce6-745ef5364516#rs4]. Effektiviteten vurderes på grundlag af den samlede forsøgsdokumentation. Der skal foreligge ganske væsentlige tekniske grunde til at fravælge dele af den til fordel for nyere, mere gunstig dokumentation. Adgangen efter DS/EN 599-1 til kun at gentage forsøg for den svagest bekæmpede svamp angår alene receptændringer af tidligere vurderede midler [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs2]. Ansøgeren skal godtgøre særlige indtrængningsvanskeligheder i grantræ, før der kan fastsættes en lavere indtrængningsklasse end den ansøgte P8 [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs4]. Praksis bygger på to afgørelser fra 2004 og beror i høj grad på konkrete tekniske forhold.",
+   "titel": "Effektivitetsvurdering af træbeskyttelsesmidler – dokumentationskrav og standarders betydning",
+   "gaeldende_praksis": "Kun bekæmpelsesmidler, der er tilstrækkeligt effektive til det ansøgte formål, kan godkendes [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs2]. Effektivitetsvurderingen kan føre til afslag, til særlige vilkår om anvendelsen eller til særlige forudsætninger og anvendelsesforskrifter, der sikrer effektivitetskravene [311ae3ff-ce01-47eb-bce6-745ef5364516#rs1]. Tekniske standarder (DS/EN) er ikke bindende for administrationen, men vurderingen kan tage udgangspunkt i dem. Undersøgelser efter en standard kan lægges til grund, når standarden er veletableret i forhold til den konkrete vurdering og egnet til at give dokumentation, der opfylder ansøgers oplysningspligt og kravene til et forsvarligt beslutningsgrundlag [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs1]. EN 599-1 er ikke en udtømmende standard for vurderingen efter lovgivningen [311ae3ff-ce01-47eb-bce6-745ef5364516#rs6]. I en konkret sag tilsluttede nævnet sig, at mykologiske laboratorietest efter DS/EN 113 kombineret med DS/EN 73 og DS/EN 84 var et minimumskrav for at dokumentere effektivitet mod trænedbrydende svampe. Når testene manglede og anden tilstrækkelig dokumentation ikke forelå, kunne midlet ikke godkendes [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs2]. Godkendelse i andre lande eller danske godkendelser af midler med samme aktivstof, men en anden sammensætning, kan ikke i sig selv træde i stedet for dokumentation, når sagen skal behandles efter den danske godkendelsesordning [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs3]. Vurderingen beror på en samlet vurdering af de foreliggende forsøgsresultater. Der skal foreligge ganske væsentlige tekniske grunde for at fravælge dele af dokumentationen til fordel for nyere, mere gunstig dokumentation. Adgangen efter DS/EN 599-1 til kun at gentage forsøg for den svagest bekæmpede svamp angår alene receptændringer af tidligere vurderede midler [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs2]. Ønsker ansøger en lempelse af den ansøgte indtrængningsklasse (fx fra P8 for grantræ), skal ansøger godtgøre særlige indtrængningsvanskeligheder [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs4]. Det er ikke i strid med lovgivningen, at Miljøstyrelsen i betydelig grad støtter sig til en ekstern konsulents effektivitetsvurdering, når styrelsen har forholdt sig selvstændigt til rådgivningen [311ae3ff-ce01-47eb-bce6-745ef5364516#rs2]. Praksis stammer fra tre sager fra 2004–2006 om træbeskyttelsesmidler og er konsistent. Udfaldet afhænger især af, om der foreligger forsøg efter de etablerede standarder, og af hvem der bærer dokumentationsbyrden.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger alene på to afgørelser fra 2004 og er ikke bekræftet siden.",
+   "ledende": [
+    "d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs1",
+    "d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs2",
+    "9078a1de-94fe-4de8-a591-bc773a62fcb8#rs2"
+   ],
+   "stoettende": [
+    "d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs3",
+    "9078a1de-94fe-4de8-a591-bc773a62fcb8#rs4",
+    "311ae3ff-ce01-47eb-bce6-745ef5364516#rs1",
+    "311ae3ff-ce01-47eb-bce6-745ef5364516#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-bc0555f33bf7e08fd6d7-1"
+  },
+  {
+   "titel": "Optagelseskrav og justeringsfaktor for organiske træbeskyttelsesmidler",
+   "gaeldende_praksis": "Miljøstyrelsen kan fastsætte et forhøjet optagelseskrav ved hjælp af en justeringsfaktor over 1. Justeringsfaktoren kan anvendes, selv om der ikke findes en relevant produktstandard, og kan fastsættes efter en konkret vurdering. Ved fastsættelsen kan der tages hensyn til forhold, der er væsentlige for at sikre midlets effektivitet; EN 351-1 er ikke til hinder herfor [311ae3ff-ce01-47eb-bce6-745ef5364516#rs3]. Nævnet har i to sager ikke fundet grundlag for at tilsidesætte styrelsens skøn: en justeringsfaktor på 1,3 [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs1] og en forholdsvis høj faktor på 2,0 [311ae3ff-ce01-47eb-bce6-745ef5364516#rs4]. Afgørende har været usikkerhed om midlets optagelse (store udsving i forsøgsresultaterne), mangelfuld dokumentation for langtidsvirkningen og stigende biologiske grænseværdier efter udvaskning og varmepåvirkning. Hertil kommer, at EN 113, EN 73 og EN 84 er udviklet til metalholdige midler, så resultaterne skal vurderes med forsigtighed for rent organiske midler [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs1][311ae3ff-ce01-47eb-bce6-745ef5364516#rs4]. Nævnet prøver skønnet med tilbageholdenhed, og faktorens størrelse afhænger af den konkrete dokumentationssituation.",
+   "udvikling": null,
+   "styrke": "begyndende",
    "ledende": [
     "311ae3ff-ce01-47eb-bce6-745ef5364516#rs3",
-    "311ae3ff-ce01-47eb-bce6-745ef5364516#rs4",
     "9078a1de-94fe-4de8-a591-bc773a62fcb8#rs1"
    ],
    "stoettende": [
-    "9078a1de-94fe-4de8-a591-bc773a62fcb8#rs2",
-    "9078a1de-94fe-4de8-a591-bc773a62fcb8#rs4"
+    "311ae3ff-ce01-47eb-bce6-745ef5364516#rs4"
    ],
    "afvigende": [],
-   "id": "pl-bc0555f33bf7e08fd6d7-1",
-   "periode_fra": "2004-03-30",
-   "periode_til": "2004-08-23",
-   "senest_bekraeftet": "2004-08-23",
-   "lovskift_efter": []
+   "id": "pl-bc0555f33bf7e08fd6d7-2"
   },
   {
-   "titel": "Dokumentation for bekæmpelsesmidlers effektivitet – standarder, minimumskrav og udenlandske godkendelser",
-   "gaeldende_praksis": "Kun bekæmpelsesmidler, der er tilstrækkeligt effektive til det ansøgte formål, kan godkendes [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs2]. En effektivitetsvurdering kan principielt føre til afslag, til særlige vilkår eller til særlige forudsætninger og anvendelsesforskrifter [311ae3ff-ce01-47eb-bce6-745ef5364516#rs1]. Vurderingen kan tage udgangspunkt i relevante standarder, men de er ikke bindende for administrationen. Undersøgelser efter en standard kan kun lægges til grund, hvis standarden er veletableret og egnet til den konkrete vurdering [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs1]. EN 599-1 er heller ikke udtømmende for vurderingen [311ae3ff-ce01-47eb-bce6-745ef5364516#rs6]. Over for trænedbrydende svampe har nævnet i en konkret sag tilsluttet sig, at mykologiske laboratorietest efter DS/EN 113 kombineret med DS/EN 73 og DS/EN 84 var et minimumskrav. Manglede de, og forelå der ingen anden tilstrækkelig dokumentation, var afslag berettiget [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs2]. Godkendelse og markedsføring af lignende produkter i andre lande kan ikke i sig selv dokumentere effektiviteten, når godkendelsen skal ske efter den danske ordning. Det kan danske godkendelser af midler med samme aktivstof, men anden sammensætning, heller ikke [d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs3]. Styrelsen må støtte sig betydeligt til en ekstern konsulents vurdering, så længe den forholder sig selvstændigt til rådgivningen [311ae3ff-ce01-47eb-bce6-745ef5364516#rs2]. Praksis er sparsom og knyttet til træbeskyttelsesmidler.",
+   "titel": "Saglighedskrav til vilkår om overfladebehandling og tørring af imprægneret træ",
+   "gaeldende_praksis": "Vilkår i en godkendelse af et træbeskyttelsesmiddel skal hvile på saglige argumenter [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs3]. Det er ikke generelt dokumenteret, hvilken betydning overfladebehandling har for langtidsholdbarheden. Hverken manglende dokumentation for sollysets påvirkning (sollys trænger ikke langt ind i træ) eller en vis varmebetinget nedsættelse af effektiviteten kan derfor begrunde et krav om overfladebehandling af rent organiske midler. Vilkåret er i begge sager udgået. Manglende dokumentation for langtidsholdbarheden imødegås i stedet ved vilkår om supplerende forsøg under vejrets påvirkning [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs3][311ae3ff-ce01-47eb-bce6-745ef5364516#rs6]. Tilsvarende kan der stilles krav om, at træet er tørt inden udlevering, så fikseringen er sket. Der kan derimod ikke stilles specifikke krav til tørringsmåden, når sammenhængen mellem tørringsmåde og fiksering ikke er belyst. I stedet stilles vilkår om dokumentation for denne sammenhæng [311ae3ff-ce01-47eb-bce6-745ef5364516#rs5]. Gennemgående foretrækker nævnet dokumentationsvilkår frem for udokumenterede anvendelseskrav. Praksis bygger på to sager fra 2004.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2006, og praksis er ikke bekræftet siden.",
    "ledende": [
-    "d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs2",
-    "d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs1",
-    "d8b98cf3-ed59-4025-8feb-76bb8f7a643c#rs3"
-   ],
-   "stoettende": [
-    "311ae3ff-ce01-47eb-bce6-745ef5364516#rs1",
-    "311ae3ff-ce01-47eb-bce6-745ef5364516#rs2",
+    "9078a1de-94fe-4de8-a591-bc773a62fcb8#rs3",
     "311ae3ff-ce01-47eb-bce6-745ef5364516#rs6"
-   ],
-   "afvigende": [],
-   "id": "pl-bc0555f33bf7e08fd6d7-2",
-   "periode_fra": "2004-08-23",
-   "periode_til": "2006-07-03",
-   "senest_bekraeftet": "2006-07-03",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Vilkår om overfladebehandling, tørring og fiksering af imprægneret træ",
-   "gaeldende_praksis": "Vilkår i en godkendelse af et træbeskyttelsesmiddel skal hvile på saglige argumenter. Nævnet har i to sager underkendt krav om overfladebehandling af træ behandlet med rent organiske midler [9078a1de-94fe-4de8-a591-bc773a62fcb8#rs3] [311ae3ff-ce01-47eb-bce6-745ef5364516#rs6]. Kravet kunne ikke begrundes med manglende dokumentation for sollysets påvirkning, da sollys ikke trænger langt ind i træ. Det kunne heller ikke begrundes med en vis varmebetinget nedsættelse af holdbarheden, når det ikke er dokumenteret, hvilken betydning overfladebehandling har for langtidsholdbarheden. Manglende dokumentation for langtidsholdbarhed skal i stedet imødegås med vilkår om supplerende forsøg. På samme måde har nævnet ikke villet stille specifikke krav til tørringsmåden, når sammenhængen mellem tørring og fiksering ikke var belyst. Nævnet gjorde i stedet godkendelsen betinget af dokumentation for sammenhængen, og fiksering før udlevering kan sikres ved krav om tørt træ [311ae3ff-ce01-47eb-bce6-745ef5364516#rs5]. Afgørende er, om der er dokumenteret en sammenhæng mellem vilkåret og midlets effektivitet.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på to afgørelser fra 2004 uden senere bekræftelse.",
-   "ledende": [
-    "311ae3ff-ce01-47eb-bce6-745ef5364516#rs6",
-    "9078a1de-94fe-4de8-a591-bc773a62fcb8#rs3"
    ],
    "stoettende": [
     "311ae3ff-ce01-47eb-bce6-745ef5364516#rs5"
    ],
    "afvigende": [],
-   "id": "pl-bc0555f33bf7e08fd6d7-3",
-   "periode_fra": "2004-03-30",
-   "periode_til": "2004-08-23",
-   "senest_bekraeftet": "2004-08-23",
-   "lovskift_efter": []
+   "id": "pl-bc0555f33bf7e08fd6d7-3"
   },
   {
-   "titel": "Klassificering af bekæmpelsesmidler som kræftfremkaldende og klagesagens ramme",
-   "gaeldende_praksis": "Farebetegnelse for et bekæmpelsesmiddel tildeles efter kriterierne i den senest gældende klassificeringsbekendtgørelse [c9d78ce3-7839-476e-9267-b40b46bc8031#rs1]. Undtagelsen fra klassificering som kræftfremkaldende kræver både, at tumormekanismen er klart identificeret, og at der er god dokumentation for, at mekanismen ikke kan ekstrapoleres til mennesker. Forskelle i receptorantal mellem rotte og menneske er ikke tilstrækkelige, når mennesker har samme enzym- og hormonsystem, og når de tidlige effekter er dårligt belyst. Nævnet tilsidesatte ikke Miljøstyrelsens faglige vurdering [c9d78ce3-7839-476e-9267-b40b46bc8031#rs2]. Angår en senere afgørelse alene omklassificering af midlet efter præparatdirektivet, kan nævnet ikke i klagesagen revurdere aktivstoffets klassificering, når styrelsen ikke har fundet grundlag for en sådan revurdering. Har klager tiltrådt selve omklassificeringen, er der intet at behandle [3042ec41-77d9-4983-a88f-fa99ab64e3d5#rs1]. Praksis vedrører samme aktivstof i to afgørelser.",
+   "titel": "Biocidbegrebet – naturlige stoffer og afskrækningsmidler",
+   "gaeldende_praksis": "Lovens definition af kemiske stoffer omfatter grundstoffer og deres forbindelser, uanset om de forekommer naturligt eller er industrielt fremstillet. At et produkt markedsføres som naturligt, udelukker derfor ikke, at indholdsstofferne er kemiske stoffer, fx cedertræsolie [3ed62db0-dc99-4206-829b-9da6938a9f65#rs1]. Afskræknings- og tiltrækningsmidler er omfattet af listen over biocidmidler i lovens bilag 1. Et produkt med kemiske stoffer, der markedsføres som afskrækningsmiddel mod skadedyr, er derfor godkendelsespligtigt efter § 33, selv om det ikke skader skadedyrene [3ed62db0-dc99-4206-829b-9da6938a9f65#rs2]. Afgørende er produktets markedsførte formål og indholdet af aktive stoffer. Praksis bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 1998 og 2003 og bygger på dagældende klassificeringsregler og præparatdirektivet.",
    "ledende": [
-    "c9d78ce3-7839-476e-9267-b40b46bc8031#rs2",
-    "3042ec41-77d9-4983-a88f-fa99ab64e3d5#rs1"
+    "3ed62db0-dc99-4206-829b-9da6938a9f65#rs2"
+   ],
+   "stoettende": [
+    "3ed62db0-dc99-4206-829b-9da6938a9f65#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-bc0555f33bf7e08fd6d7-4"
+  },
+  {
+   "titel": "Klassificering af bekæmpelsesmidler som kræftfremkaldende – undtagelse ved artsspecifik mekanisme",
+   "gaeldende_praksis": "Tildeling af farebetegnelse til et bekæmpelsesmiddel skal ske efter kriterierne i den senest gældende klassificeringsbekendtgørelse [c9d78ce3-7839-476e-9267-b40b46bc8031#rs1]. Undtagelsen fra klassificering som kræftfremkaldende kræver, at tumormekanismen er klart identificeret, og at der er god dokumentation for, at den ikke kan ekstrapoleres til mennesker. Forskelle i receptorantal mellem rotte og menneske var ikke tilstrækkelige, når mennesker har samme aromatasesystem og samme LH-regulering, og når dokumentationen kun i ringe grad belyste de tidlige effekter. Nævnet tilsidesatte ikke Miljøstyrelsens vurdering, og stoffet blev klassificeret som Carc3 [c9d78ce3-7839-476e-9267-b40b46bc8031#rs2]. Praksis bygger på én afgørelse fra 1998, hvor nævnet udviste tilbageholdenhed over for styrelsens faglige skøn.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "c9d78ce3-7839-476e-9267-b40b46bc8031#rs2"
    ],
    "stoettende": [
     "c9d78ce3-7839-476e-9267-b40b46bc8031#rs1"
    ],
    "afvigende": [],
-   "id": "pl-bc0555f33bf7e08fd6d7-4",
-   "periode_fra": "1998-03-20",
-   "periode_til": "2003-01-13",
-   "senest_bekraeftet": "2003-01-13",
-   "lovskift_efter": []
+   "id": "pl-bc0555f33bf7e08fd6d7-5"
   },
   {
-   "titel": "Kemisk stof og godkendelsespligtigt biocidmiddel – naturlige stoffer og afskrækningsmidler",
-   "gaeldende_praksis": "Lovens definition af kemiske stoffer omfatter også naturligt forekommende stoffer som planteolier. At et produkt markedsføres som naturligt, udelukker derfor ikke, at det indeholder kemiske stoffer [3ed62db0-dc99-4206-829b-9da6938a9f65#rs1]. Afskræknings- og tiltrækningsmidler er omfattet af listen over biocidmidler i lovens bilag 1. Et afskrækningsmiddel mod skadedyr med kemiske stoffer er derfor godkendelsespligtigt efter § 33, også selv om det ikke skader skadedyrene [3ed62db0-dc99-4206-829b-9da6938a9f65#rs2]. Praksis bygger på én afgørelse om et mølafskrækkende produkt med cedertræsolier.",
+   "titel": "Påklagelighed og nævnets kompetence i kemikaliesager",
+   "gaeldende_praksis": "Nævnet kan kun behandle egentlige afgørelser inden for klagesagens genstand. Et forvarsel om påbud er ikke en påklagelig afgørelse [117c7fa6-68f0-461b-907f-03dbfffb7ea9#rs2]. Angår den påklagede afgørelse alene omklassificering af et middel efter præparatdirektivet, kan nævnet ikke i klagesagen revurdere aktivstoffets klassificering, når myndigheden ikke har fundet grundlag for en revurdering. Har klager tiltrådt selve omklassificeringen, er der ikke grundlag for klagesagsbehandling [3042ec41-77d9-4983-a88f-fa99ab64e3d5#rs1]. Efter et udsagn, hvis citat ikke kunne verificeres, omfatter klageadgangsbegrænsningen i § 55, stk. 1, 2. pkt., enhver afgørelse efter lovens kapitel 7 om midler, hvis aktivstoffer er optaget eller søgt optaget på EF-listerne. Det er i den forbindelse uden betydning, om afgørelsen er truffet efter § 33 eller § 38, stk. 1 [cf38693a-52e1-4461-81e2-a02e40d63ac8#rs1]. I en genoptagelsessag om nævnets kompetence indhentede nævnet ikke yderligere oplysninger, der var uden betydning for kompetencespørgsmålet [3897521f-c322-4d99-8122-f6664aff1989#rs2]. Hvert delspørgsmål er kun belyst ved én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på én afgørelse fra 2004 under den dagældende godkendelsesordning.",
    "ledende": [
-    "3ed62db0-dc99-4206-829b-9da6938a9f65#rs2",
-    "3ed62db0-dc99-4206-829b-9da6938a9f65#rs1"
+    "117c7fa6-68f0-461b-907f-03dbfffb7ea9#rs2",
+    "3042ec41-77d9-4983-a88f-fa99ab64e3d5#rs1"
+   ],
+   "stoettende": [
+    "cf38693a-52e1-4461-81e2-a02e40d63ac8#rs1",
+    "3897521f-c322-4d99-8122-f6664aff1989#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-bc0555f33bf7e08fd6d7-6"
+  },
+  {
+   "titel": "Bortfald af klagesag ved virksomhedens ophør",
+   "gaeldende_praksis": "Sager om regulering af virksomheders miljømæssige forhold er knyttet til den pågældende virksomhed. Ophører virksomheden under klagesagen, bortfalder sagen, og nævnet tager ikke stilling til klagen. Det gælder også, når klageren ønsker sagen færdigbehandlet af principielle grunde, og selv om en del af det påbudsomfattede udstyr er overgået til en anden virksomhed [4c0fc6fe-eec7-47d1-9efc-084051e8bae7#rs1]. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "4c0fc6fe-eec7-47d1-9efc-084051e8bae7#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-bc0555f33bf7e08fd6d7-5",
-   "periode_fra": "2004-11-29",
-   "periode_til": "2004-11-29",
-   "senest_bekraeftet": "2004-11-29",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Klageadgang og bortfald – forvarsler, ophørte virksomheder og EF-listede aktivstoffer",
-   "gaeldende_praksis": "Nævnet har afvist klager, hvor der ikke forelå en påklagelig afgørelse eller et aktuelt sagsgrundlag. Et forvarsel om påbud er ikke en påklagelig afgørelse [117c7fa6-68f0-461b-907f-03dbfffb7ea9#rs2]. Sager om regulering af en virksomheds miljømæssige forhold er knyttet til virksomheden. Ophører virksomheden under klagesagen, bortfalder sagen, også selv om klager ønsker den afgjort af principielle grunde [4c0fc6fe-eec7-47d1-9efc-084051e8bae7#rs1]. Efter kemikalielovens § 55, stk. 1, 2. pkt., er klageadgangen afskåret for afgørelser efter lovens kapitel 7 om midler, hvis aktivstoffer er optaget eller søgt optaget på EF-listerne. Det er da uden betydning, om afgørelsen rettelig burde have hjemmel i § 33 eller § 38 [cf38693a-52e1-4461-81e2-a02e40d63ac8#rs1]. Det sidste udsagn bygger dog på et citat, der ikke kunne genfindes i afgørelsen. Hvert delspørgsmål hviler på én afgørelse.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2006-2008, og klageadgangsreglen i § 55 knytter sig til den dagældende lov.",
-   "ledende": [
-    "117c7fa6-68f0-461b-907f-03dbfffb7ea9#rs2",
-    "4c0fc6fe-eec7-47d1-9efc-084051e8bae7#rs1"
-   ],
-   "stoettende": [
-    "cf38693a-52e1-4461-81e2-a02e40d63ac8#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-bc0555f33bf7e08fd6d7-6",
-   "periode_fra": "2006-07-26",
-   "periode_til": "2008-10-10",
-   "senest_bekraeftet": "2008-10-10",
-   "lovskift_efter": []
+   "id": "pl-bc0555f33bf7e08fd6d7-7"
   },
   {
    "titel": "Risikobekendtgørelsens anvendelsesområde og tilsyn med uheldsrisici uden for bekendtgørelsen",
-   "gaeldende_praksis": "En virksomhed er ikke omfattet af risikobekendtgørelsen, når den oplagrede mængde farligt stof ligger under den relevante tærskelværdi. I sagen var mængden ca. 11 ton mod en tærskelværdi på 100 ton for kolonne 2-virksomheder [0a963a12-a773-4dcd-8c82-2d0e42945d39#rs2]. Tilsynsmyndigheden skal dog efter miljøbeskyttelseslovgivningens generelle retningslinjer tage stilling til miljøproblemer ved driftsforstyrrelser eller uheld, også på virksomheder uden for bekendtgørelsen [e39c0670-e423-4b64-886c-bf959803e676#rs2]. Praksis er sparsom.",
+   "gaeldende_praksis": "En virksomhed er ikke omfattet af risikobekendtgørelsen, når mængden af det farlige stof ligger under den relevante tærskelværdi. I sagen lå ca. 11,34 ton imprægneringsmiddel under tærskelværdien på 100 tons for kolonne 2-virksomheder [0a963a12-a773-4dcd-8c82-2d0e42945d39#rs2]. Selv om en virksomhed ikke er omfattet af risikobekendtgørelsen, skal tilsynsmyndigheden efter miljøbeskyttelseslovgivningens generelle retningslinjer tage stilling til eventuelle miljøproblemer ved driftsforstyrrelser eller uheld. Det kan fx angå krav til opbevaring og brug af ammoniak [e39c0670-e423-4b64-886c-bf959803e676#rs2]. Begge udsagn er supplerende, og hvert spørgsmål er kun belyst ved én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på to afgørelser fra 2009 og 2010 uden senere bekræftelse.",
    "ledende": [
-    "0a963a12-a773-4dcd-8c82-2d0e42945d39#rs2",
     "e39c0670-e423-4b64-886c-bf959803e676#rs2"
    ],
-   "stoettende": [],
+   "stoettende": [
+    "0a963a12-a773-4dcd-8c82-2d0e42945d39#rs2"
+   ],
    "afvigende": [],
-   "id": "pl-bc0555f33bf7e08fd6d7-7",
-   "periode_fra": "2009-01-15",
-   "periode_til": "2010-04-29",
-   "senest_bekraeftet": "2010-04-29",
-   "lovskift_efter": []
+   "id": "pl-bc0555f33bf7e08fd6d7-8"
   }
  ]
 }

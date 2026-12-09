@@ -6,192 +6,173 @@
   "key": "miljøgodkendelsesbekendtgørelsen § 14",
   "klynge": null
  },
- "antal_udsagn": 23,
+ "antal_udsagn": 28,
  "input_ids": [
-  "33fc0898-9829-48a0-a8eb-6b4ea5723753#rs4",
-  "923cf577-52f3-417a-87fd-06c4a243fa5a#rs2",
-  "6a8f882c-b606-4d97-97a0-2415ab41da96#rs2",
-  "066f0de6-69d8-45d7-a950-3421e357589f#rs2",
-  "21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs3",
-  "599a05e0-c0c0-4f4e-b5b6-2318d97d7567#rs3",
-  "3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs4",
-  "15e5bcd7-1b4e-4e37-ad68-e7c1170e212f#rs2",
-  "77175261-5ee1-4550-a107-71bb4e8835c4#rs4",
-  "be61a277-415b-49e5-9580-a327b05e88b9#rs6",
-  "c082f2e9-69c5-4231-9389-a4787d28d2d8#rs11",
-  "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs1",
-  "e87640c7-f942-4d67-b4a0-18b608a989e0#rs2",
   "0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1",
-  "70054678-2d3b-4407-b697-784e00698726#rs2",
-  "96153bd2-004e-483b-91f9-622267166b5d#rs3",
+  "066f0de6-69d8-45d7-a950-3421e357589f#rs2",
+  "0c6cb829-5a4b-476a-b16f-8254b9557911#rs2",
+  "15e5bcd7-1b4e-4e37-ad68-e7c1170e212f#rs2",
   "18830512-4309-4050-b7eb-d73be757d955#rs1",
   "18830512-4309-4050-b7eb-d73be757d955#rs2",
   "18830512-4309-4050-b7eb-d73be757d955#rs3",
   "18830512-4309-4050-b7eb-d73be757d955#rs4",
+  "21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs3",
+  "33fc0898-9829-48a0-a8eb-6b4ea5723753#rs4",
+  "3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs4",
+  "521cccc4-c83c-4e6c-9584-04eb39f6c365#rs1",
+  "599a05e0-c0c0-4f4e-b5b6-2318d97d7567#rs3",
+  "62d62c1d-f603-4885-8b34-05eaac4393a1#rs1",
+  "6a8f882c-b606-4d97-97a0-2415ab41da96#rs2",
+  "70054678-2d3b-4407-b697-784e00698726#rs2",
+  "77175261-5ee1-4550-a107-71bb4e8835c4#rs4",
+  "87483227-d5f6-443e-b955-a46ce75444d8#rs7",
+  "87483227-d5f6-443e-b955-a46ce75444d8#rs8",
+  "923cf577-52f3-417a-87fd-06c4a243fa5a#rs2",
+  "96153bd2-004e-483b-91f9-622267166b5d#rs3",
   "9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs2",
   "9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs3",
-  "9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs4"
+  "9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs4",
+  "be61a277-415b-49e5-9580-a327b05e88b9#rs6",
+  "c082f2e9-69c5-4231-9389-a4787d28d2d8#rs11",
+  "e87640c7-f942-4d67-b4a0-18b608a989e0#rs2",
+  "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs1"
  ],
- "input_hash": "5953991b09ba2b2e",
+ "input_hash": "6e450ded204a7d0e",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 12651,
-  "output_tokens": 6576,
+  "input_tokens": 16481,
+  "output_tokens": 9117,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-08T14:40:32",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Støjvilkår i miljøgodkendelser – pligt til vilkår, dokumentation og brug af Miljøstyrelsens vejledninger\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at der ved meddelelse af en miljøgodkendelse skal fastsættes vilkår om overholdelse af støjgrænser for at sikre omboende mod væsentlige støjgener. Det gælder også, når myndigheden vurderer, at støjgenerne ikke vil ændre sig væsentligt i forhold til hidtil, når anlægstypen kan give støjproblemer [U8]. Ved udvidelse af aktiviteter, fx køretiden på en motorsportsbane, skal der foreligge materiale, der dokumenterer ændringerne og deres miljømæssige følger, især støjforholdene, som grundlag for konkrete støjgrænser [U3]. Manglende dokumentation førte dog ikke til ophævelse, fordi tillægget var midlertidigt og kortvarigt [U3]. Afgørelsens varighed og karakter kan altså have betydning for følgen af en mangel. Et tillæg kan henvise til støjvilkårene i den eksisterende godkendelse. En støjberegning, der i mangel af data om den nye kilde bygger på den eksisterende støjbelastning og målinger fra en lignende kilde, kan sandsynliggøre, at vilkårene overholdes [U6]. Som målestok for vilkårenes niveau anvender nævnet Miljøstyrelsens vejledninger. Vilkår, der svarer til vejledningernes retningslinjer, er opretholdt: for skydebaner skydetider efter vejledningens tider for nye baner ved den beregnede maksimale støjbelastning [U5], og for forlystelsesparker støjgrænser efter vejledningen om forlystelsesparker [U4]. Udsagnet om forlystelsesparker bygger på et citat, der ikke kunne genfindes. Udfaldet afhænger af, om der er fastsat støjvilkår, om støjforholdene er dokumenteret, og om vilkårene svarer til den relevante vejledning.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2010-2012 efter den daværende godkendelsesbekendtgørelses § 14 om vilkår, og bestemmelsens nummer har siden fået andet indhold (basistilstandsrapport), så nyere bekræftelse foreligger ikke.\",\"ledende\":[\"U8\",\"U3\",\"U5\"],\"stoettende\":[\"U6\",\"U4\"],\"afvigende\":[]},{\"titel\":\"Dambrugsgodkendelser – vilkår om maksimal spildevandsmængde og koncentrationer\",\"gaeldende_praksis\":\"En godkendelse af et dambrug skal indeholde vilkår om den maksimale spildevandsmængde for hvert afløb med forurenende stoffer til vandmiljøet og om den størst tilladte afledte vandmængde [U1][U9]. Ud over maksimale udledte mængder bør der efter dambrugsbekendtgørelsen fastsættes maksimale koncentrationer [U1]. Ved modeldambrug skal der fastsættes vilkår om indretning og drift efter en af specifikationerne i modeldambrugsbekendtgørelsens bilag 2, fordi det er en forudsætning for den øgede fodertildeling [U1]. Mangler vilkår om spildevandsmængde, er beregninger af koncentrationer og vurderinger af påvirkningen af habitatområder og overholdelse af udlederkrav behæftet med væsentlig usikkerhed [U9]. I begge sager førte manglerne til ophævelse og hjemvisning. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2012 og efter den dagældende vilkårsbestemmelse i godkendelsesbekendtgørelsens § 14, der siden har fået andet indhold.\",\"ledende\":[\"U9\",\"U1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Hjemmel til og proportionalitet af driftsvilkår (aktivitetsniveau, beredskab, flytning af anlæg)\",\"gaeldende_praksis\":\"Nævnet har opretholdt vilkår, som virksomheder har anfægtet som uden hjemmel eller for byrdefulde. Kravet om sikring mod væsentlig forurening giver hjemmel til vilkår om omfanget af aktiviteterne, fx antal og typer køretøjer på en motorsportsbane. Sådanne vilkår præciserer, hvilket aktivitetsniveau godkendelsen tillader, og dermed hvornår en ændring er godkendelsespligtig. De er altså ikke blot kontrolvilkår [U10]. Krav til forholdene i unormale driftssituationer og ved uheld omfatter også medarbejderinddragelse som en naturlig del af beredskabsplanen. Det er ikke urimeligt eller særligt byrdefuldt at kræve, at virksomheden beskriver procedurerne for planens tilvejebringelse [U11]. Vilkår om flytning af anlæg ved en bestående virksomhed hviler på en afvejning mellem hensynet til driften og beskyttelsen af naboer mod væsentlige ulemper. Udgangspunktet er, at bestående virksomheder skal underlægges samme krav som nye. Dokumenterede flytningsomkostninger på ca. 650.000 kr. ændrede ikke afvejningen [U2]. Nævnet har desuden anset kravet om BAT for opfyldt, når godkendelsen indeholder en vurdering af de forebyggende foranstaltninger og en redegørelse for BAT-standarden for projektet [U7]. Afgørelserne vedrører forskellige vilkårstyper, og praksis afhænger af en konkret afvejning af vilkårets nødvendighed over for byrden for virksomheden.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelserne er fra 2009-2012 efter den dagældende vilkårsbestemmelse i § 14, og der foreligger ikke nyere bekræftelser.\",\"ledende\":[\"U10\",\"U2\",\"U11\"],\"stoettende\":[\"U7\"],\"afvigende\":[]},{\"titel\":\"Basistilstandsrapport som betingelse for godkendelse af bilag 1-virksomheder og konsekvens af forkert indplacering\",\"gaeldende_praksis\":\"Godkendelse af en bilag 1-virksomhed, herunder af en udvidelse eller ændring, må ikke meddeles, før myndigheden har modtaget en basistilstandsrapport, der opfylder kravene i bilag 7. Det er en væsentlig retlig mangel at godkende først, og det fører til ophævelse og hjemvisning [U14][U15]. Kravet kan ikke fraviges med henvisning til, at rapporten udarbejdes ved en kommende revurdering, eller at udvidelsen ikke vil påvirke jord og grundvand [U14]. Det kan heller ikke fraviges med henvisning til, at de godkendte aktiviteter ikke indeholder anlægselementer, der besværliggør udarbejdelsen af rapporten [U15]. Har myndigheden indplaceret aktiviteterne under et forkert listepunkt på bilag 2 i stedet for bilag 1, er afgørelsen ligeledes behæftet med en væsentlig retlig mangel. Det skyldes, at de særlige bilag 1-krav ikke er varetaget, herunder afgørelsen om basistilstandsrapport, BAT-konklusioner, vilkår og offentlighedsprocedure [U16]. Linjen bygger på afgørelser om affaldsforbrændingsanlæg og en fejlindplaceret virksomhed fra samme år.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U14\",\"U15\",\"U16\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Basistilstandsrapport – afgrænsning af anlægget og hvilke aktiviteter der omfattes\",\"gaeldende_praksis\":\"Ved afgrænsningen af, hvilke aktiviteter der skal med i en basistilstandsrapport, lægger nævnet IE-direktivets anlægsdefinition til grund. Direkte forbundne aktiviteter på samme anlægsområde, der er teknisk knyttet til bilag 1-aktiviteten og kan påvirke emissioner og forurening, indgår [U18][U21]. Nævnet har ikke tilsidesat kommunens vurdering af, at hjælpeanlæg, uden hvilke bilag 1-aktiviteten ikke kan drives, skal medtages, fx tankningsplads, olieudskiller, opsamlingstank og sandfang [U18][U21]. Afgørende har været, at aktiviteten ikke kan drives uden hjælpeanlægget, og at det ligger på samme anlægsområde. Omvendt er et biogasanlæg ved et husdyrbrug, der er godkendt som bilag 1-virksomhed, en selvstændigt godkendelsespligtig biaktivitet efter bilag 2 og ikke en udvidelse af husdyrbruget. Kravet om basistilstandsrapport gælder derfor ikke for biogasanlægget [U13].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U18\",\"U21\",\"U13\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Påbud om basistilstandsrapport – relevante farlige stoffer og krav om konkret risikovurdering\",\"gaeldende_praksis\":\"Reglerne om basistilstandsrapport fortolkes i overensstemmelse med IE-direktivet og Kommissionens vejledning om basistilstandsrapporter [U19][U22]. Stoffer er farlige, når de er omfattet af artikel 3 i CLP-forordningen. De er relevante, når de på grund af deres egenskaber (farlighed, mobilitet, persistens, bionedbrydelighed m.v.) kan forurene jord eller grundvand [U19][U22]. Nævnet har lagt vægt på, at stofferne fandtes på Miljøstyrelsens liste over miljøbelastende stoffer [U19]. Det har også lagt vægt på virksomhedens egne oplysninger om forventet indhold af stoffer i affaldet [U22]. Svinebrug og biogas indebærer ikke brug af relevante farlige stoffer i bestemmelsens forstand [U13]. Når der er identificeret relevante farlige stoffer, er det en forudsætning for et påbud, at myndigheden konkret vurderer, om stofferne kan frigives i tilstrækkelige mængder til at udgøre en forureningsrisiko på anlægsområdet [U20][U23]. Vurderingen skal særligt bygge på mængde og lokalisering af stofferne og jordbundens og grundvandets karakter. Ved eksisterende anlæg skal myndigheden også vurdere inddæmningsmekanismer, overflader og afløb [U20][U23]. En begrundelse, der kun udtrykker en generel antagelse om forureningsrisiko, er en væsentlig retlig mangel [U20]. Det er heller ikke nok at sandsynliggøre en potentiel spredningsvej, når myndigheden ikke har forholdt sig til de øvrige forhold [U23]. Afgørende for ophævelsen har været, at myndigheden ikke har vurderet oplagsvolumener og stofmængder samt jordbund og grundvand.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U23\",\"U20\",\"U19\"],\"stoettende\":[\"U22\",\"U13\"],\"afvigende\":[]},{\"titel\":\"Overgangsregler – anvendelse af gældende godkendelsesbekendtgørelse i verserende sager\",\"gaeldende_praksis\":\"Mangler der en overgangsregel for en verserende sag om en virksomhed, der under sagens behandling er skiftet fra bilag 2 til bilag 1, behandles sagen efter de gældende regler. Det indebærer pligt til at anvende gældende standardvilkår [U12]. Kravet om basistilstandsrapport gælder dog ikke for sager, som overgangsbestemmelserne specifikt undtager. Reglerne om basistilstandsrapport kræver en selvstændig afgørelse fra kommunen i hvert enkelt tilfælde [U12]. Klagesager om godkendelse, påbud eller forbud, der er indbragt for nævnet den 1. januar 2016 eller senere, færdigbehandles efter den nugældende godkendelsesbekendtgørelse [U17]. Det gælder også et påbud om basistilstandsrapport meddelt efter dagældende §§ 48 og 15, som er videreført uændret i §§ 47 og 14 [U17]. Praksis er sparsom og afhænger af de konkrete overgangsbestemmelser.\",\"udvikling\":\"Bestemmelsen om basistilstandsrapport fremgik tidligere af godkendelsesbekendtgørelsens § 15 og er videreført uændret i den nugældende § 14 [U17]. Det er et lovteknisk nummerskift og ikke en ændring af nævnets praksis. Tilsvarende anvendte afgørelserne fra 2008-2012 § 14 om vilkår i godkendelser, mens afgørelserne fra 2021 og frem knytter § 14 til basistilstandsrapporten.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U17\",\"U12\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Basistilstandsrapport skal foreligge, før en bilag 1-virksomhed godkendes\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at godkendelse af en bilag 1-virksomhed, herunder af en udvidelse eller ændring, ikke må meddeles, før godkendelsesmyndigheden har modtaget en basistilstandsrapport, der opfylder kravene i bilag 7 [0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1] [70054678-2d3b-4407-b697-784e00698726#rs2]. Det er en væsentlig retlig mangel at godkende først, og afgørelsen ophæves og hjemvises. Kravet kan ikke fraviges med den begrundelse, at rapporten først skal udarbejdes ved en kommende revurdering, eller at udvidelsen ikke vil påvirke jord og grundvand [0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1]. Det kan heller ikke fraviges, fordi de godkendte aktiviteter ikke besværliggør udarbejdelsen af rapporten, eller fordi virksomheden allerede er i gang med at udarbejde den [70054678-2d3b-4407-b697-784e00698726#rs2]. Begge sager angik affaldsforbrændingsanlæg på bilag 1, listepunkt 5.2, og blev afgjort samme dag af Miljøstyrelsen som godkendelsesmyndighed. Praksis bygger derfor på et begrænset og ensartet sagsgrundlag.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1\",\"70054678-2d3b-4407-b697-784e00698726#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Påbud om basistilstandsrapport – relevante farlige stoffer, anlægsafgrænsning og krav om konkret risikovurdering\",\"gaeldende_praksis\":\"Nævnet fortolker reglerne om basistilstandsrapport i overensstemmelse med IE-direktivet og Kommissionens vejledning om basistilstandsrapporter [18830512-4309-4050-b7eb-d73be757d955#rs3] [9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs3]. Stoffer omfattet af CLP-forordningens artikel 3 er farlige. De er relevante, når de på grund af farlighed, mobilitet, persistens, bionedbrydelighed mv. har potentiale til at forurene jord eller grundvand. Nævnet har bl.a. lagt vægt på, at stofferne fandtes på Miljøstyrelsens liste over miljøbelastende stoffer [18830512-4309-4050-b7eb-d73be757d955#rs3], eller at virksomheden selv havde oplyst, at affaldet forventedes at indeholde sådanne stoffer [9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs3].\\n\\nAnlægget afgrænses efter IE-direktivets definition. Direkte forbundne aktiviteter på samme anlægsområde, som er teknisk knyttet til bilag 1-aktiviteten, indgår i rapporten. Det gælder fx tankningsplads, olieudskiller, opsamlingstank og sandfang, uden hvilke bilag 1-aktiviteten ikke kan drives. Nævnet har ikke tilsidesat kommunens vurdering heraf [18830512-4309-4050-b7eb-d73be757d955#rs2] [9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs2].\\n\\nAfgørende for udfaldet er kravet om en konkret risikovurdering. Når relevante farlige stoffer er identificeret, er det en forudsætning for påbud, at myndigheden konkret vurderer, om stofferne kan frigives i tilstrækkelige mængder til at udgøre en forureningsrisiko på det specifikke anlægsområde. Vurderingen skal særligt omfatte stoffernes mængde og lokalisering samt jordbundens og grundvandets karakter. Ved eksisterende anlæg skal den tillige omfatte inddæmningsmekanismer, overflader og afløb. En begrundelse, der blot udtrykker en generel antagelse om forureningsrisiko uden oplysninger om oplagsvolumener eller samlede stofmængder, er en væsentlig retlig mangel [18830512-4309-4050-b7eb-d73be757d955#rs4]. Det samme gælder, når myndigheden alene har sandsynliggjort en potentiel spredningsvej uden at vurdere udvaskelige mængder og jord- og grundvandsforhold [9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs4]. I begge sager blev påbuddet ophævet og hjemvist. Det skete, selv om nævnet tiltrådte kommunens vurdering af både stoffernes relevans og anlæggets afgrænsning.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs4\",\"18830512-4309-4050-b7eb-d73be757d955#rs4\"],\"stoettende\":[\"18830512-4309-4050-b7eb-d73be757d955#rs2\",\"18830512-4309-4050-b7eb-d73be757d955#rs3\",\"9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs2\",\"9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs3\"],\"afvigende\":[]},{\"titel\":\"Hvornår kravene til bilag 1-virksomheder og basistilstandsrapport gælder – indplacering og overgangsregler\",\"gaeldende_praksis\":\"Om kravet om basistilstandsrapport gælder, afhænger af, om aktiviteten er en bilag 1-aktivitet eller en udvidelse af en sådan. Et biogasanlæg ved et husdyrbrug godkendt som bilag 1-virksomhed er en selvstændigt godkendelsespligtig biaktivitet efter bilag 2, punkt J 205. Det er ikke en udvidelse af husdyrbruget og er derfor ikke omfattet af kravet. Nævnet bemærkede desuden, at svinebrug og biogas ikke indebærer brug af relevante farlige stoffer [e87640c7-f942-4d67-b4a0-18b608a989e0#rs2].\\n\\nHar myndigheden fejlagtigt indplaceret en bilag 1-virksomhed under et listepunkt på bilag 2, er afgørelsen behæftet med en væsentlig retlig mangel. Grunden er, at de særlige krav om ansøgningsoplysninger, basistilstandsrapport, offentlighedsprocedure, vilkår, BAT-konklusioner og offentliggørelse ikke er varetaget. At kommunen senere har truffet en fornyet afgørelse, ændrer ikke herved [96153bd2-004e-483b-91f9-622267166b5d#rs3].\\n\\nOm overgangssituationer gælder følgende. Er en virksomhed flyttet fra bilag 2 til bilag 1 under en verserende sag uden overgangsregel, behandles sagen efter de gældende regler, herunder de gældende standardvilkår. Kravet om basistilstandsrapport gælder dog ikke, hvor overgangsbestemmelserne undtager verserende sager. Reglerne kræver en selvstændig afgørelse i hvert enkelt tilfælde [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs1]. Klager over påbud om basistilstandsrapport, der er indbragt 1. januar 2016 eller senere, færdigbehandles efter den nugældende bekendtgørelse, hvor bestemmelserne er videreført uændret [18830512-4309-4050-b7eb-d73be757d955#rs1].\\n\\nHvert delspørgsmål hviler på en enkelt afgørelse, og praksis er derfor sparsom og knyttet til de konkrete forhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"96153bd2-004e-483b-91f9-622267166b5d#rs3\",\"e87640c7-f942-4d67-b4a0-18b608a989e0#rs2\"],\"stoettende\":[\"f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs1\",\"18830512-4309-4050-b7eb-d73be757d955#rs1\"],\"afvigende\":[]},{\"titel\":\"Støjvilkår i miljøgodkendelser – pligt til fastsættelse, dokumentation og vejledninger som målestok\",\"gaeldende_praksis\":\"Ved meddelelse af miljøgodkendelse skal der fastsættes vilkår om overholdelse af støjgrænser for at beskytte omboende. Det gælder også, når myndigheden har vurderet, at støjgenerne ikke vil ændre sig væsentligt. Nævnet har selv tilføjet støjvilkår, hvor de manglede [15e5bcd7-1b4e-4e37-ad68-e7c1170e212f#rs2].\\n\\nNævnet anvender Miljøstyrelsens vejledninger som målestok og opretholder vilkår, der er i overensstemmelse med dem. Det gælder skydevejledningens vejledende skydetider ved den beregnede maksimale støjbelastning [21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs3] og vejledningen om støj fra forlystelsesparker [066f0de6-69d8-45d7-a950-3421e357589f#rs2]. Udsagnet om forlystelsesparker bygger dog på et ikke-verificeret citat.\\n\\nEt tillæg kan henvise til støjvilkårene i den eksisterende godkendelse. Overholdelse kan sandsynliggøres ved en beregning, der bygger på den eksisterende støjbelastning og målinger fra en lignende støjkilde [599a05e0-c0c0-4f4e-b5b6-2318d97d7567#rs3]. Ved udvidelse af aktiviteten skal der foreligge dokumentation for de miljømæssige følgevirkninger, især støj, som grundlag for konkrete støjgrænser. I en konkret sag førte manglende dokumentation dog ikke til ophævelse, fordi tillægget var midlertidigt og af begrænset varighed [6a8f882c-b606-4d97-97a0-2415ab41da96#rs2]. Afgørelsens midlertidige karakter var således afgørende for udfaldet.\\n\\nAfgørelserne er fra 2010-2012 og vedrører forskellige støjkilder (forlystelsesparker, skydebane, motorsportsbane). Hvert delspørgsmål er kun belyst af en eller to afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"15e5bcd7-1b4e-4e37-ad68-e7c1170e212f#rs2\",\"599a05e0-c0c0-4f4e-b5b6-2318d97d7567#rs3\"],\"stoettende\":[\"21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs3\",\"6a8f882c-b606-4d97-97a0-2415ab41da96#rs2\",\"066f0de6-69d8-45d7-a950-3421e357589f#rs2\"],\"afvigende\":[]},{\"titel\":\"Hjemmel og rækkevidde for vilkår efter § 14, stk. 1 – aktivitetsniveau, beredskab og afværgeforanstaltninger\",\"gaeldende_praksis\":\"Kravet om sikring mod væsentlig forurening, jf. § 13, stk. 1, nr. 2, og § 14, stk. 1, nr. 9, giver hjemmel til vilkår, der regulerer omfanget af aktiviteterne. Et eksempel er antal og typer af køretøjer samtidig på en motorsportsbane. Sådanne vilkår er ikke kontrolvilkår, men præciserer det godkendte aktivitetsniveau og dermed, hvornår en ændring er godkendelsespligtig [be61a277-415b-49e5-9580-a327b05e88b9#rs6].\\n\\nEfter § 14, stk. 1, nr. 8 og 9, kan der også stilles krav om dokumentation for medarbejderinddragelse i beredskabsplanen. Nævnet anser medarbejderinddragelse som en naturlig del af planen og har ikke fundet kravet urimeligt byrdefuldt, selv ved høj detaljeringsgrad [c082f2e9-69c5-4231-9389-a4787d28d2d8#rs11].\\n\\nVilkår om flytning af anlæg ved bestående virksomheder hviler på en afvejning mellem virksomhedens drift og naboernes beskyttelse mod væsentlige ulemper. Udgangspunktet er, at bestående virksomheder underlægges samme krav som nye. Dokumenterede omkostninger på ca. 650.000 kr. ændrede ikke denne afvejning [923cf577-52f3-417a-87fd-06c4a243fa5a#rs2].\\n\\nPraksis er sparsom, og hvert spørgsmål er belyst af en enkelt afgørelse. Fællestrækket er, at nævnet anlægger en bred forståelse af hjemlen og ikke let anser vilkår for uproportionale.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"be61a277-415b-49e5-9580-a327b05e88b9#rs6\",\"c082f2e9-69c5-4231-9389-a4787d28d2d8#rs11\"],\"stoettende\":[\"923cf577-52f3-417a-87fd-06c4a243fa5a#rs2\"],\"afvigende\":[]},{\"titel\":\"Godtgørelse af BAT og forenelighed med omgivelsernes sårbarhed\",\"gaeldende_praksis\":\"Godkendelsesmyndigheden skal sikre og redegøre for, at virksomheden har truffet de nødvendige foranstaltninger til at forebygge og begrænse forurening ved anvendelse af BAT. Kravet anses for opfyldt, når godkendelsen indeholder en vurdering af de forebyggende foranstaltninger og en redegørelse for BAT-standarden for projektet [3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs4]. Det er derimod ikke godtgjort, når hverken redegørelsen eller godkendelsen forholder sig til BAT, og der alene foreligger spredte oplysninger om enkelte teknikker [87483227-d5f6-443e-b955-a46ce75444d8#rs8].\\n\\nLigger et husdyrbrug i oplandet til internationale naturbeskyttelsesområder, i nitratfølsomme områder eller nær målsatte naturområder, skal godkendelsen godtgøre, at driften ikke forringer naturtyper og levesteder. Et vilkår om næringsstofbalance er utilstrækkeligt uden redegørelse for konkrete foranstaltninger og uden sikrende vilkår [87483227-d5f6-443e-b955-a46ce75444d8#rs7].\\n\\nFor en bilag 1-virksomhed har nævnet ikke tilsidesat vilkår, når virksomheden har vist, at de gældende vilkår kan overholdes efter udvidelsen [0c6cb829-5a4b-476a-b16f-8254b9557911#rs2]. Den afgørelse er dog sparsomt begrundet.\\n\\nUdfaldet afhænger af, om godkendelsesgrundlaget indeholder en konkret redegørelse for BAT og for påvirkningen af sårbare omgivelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"87483227-d5f6-443e-b955-a46ce75444d8#rs8\",\"3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs4\"],\"stoettende\":[\"87483227-d5f6-443e-b955-a46ce75444d8#rs7\",\"0c6cb829-5a4b-476a-b16f-8254b9557911#rs2\"],\"afvigende\":[]},{\"titel\":\"Dambrugsgodkendelser – vilkår om maksimal vand- og spildevandsmængde og koncentrationer\",\"gaeldende_praksis\":\"En godkendelse af et dambrug skal indeholde vilkår om den størst tilladte afledte vandmængde og maksimal spildevandsmængde for hvert afløb [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs4] [77175261-5ee1-4550-a107-71bb4e8835c4#rs4]. Ud over maksimale udledte mængder bør der fastsættes maksimale koncentrationer. Ved modeldambrug skal indretning og drift fastsættes efter bekendtgørelsens bilag 2 som forudsætning for den øgede fodertildeling [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs4]. Mangler vilkår om spildevandsmængde, og eventuelt også om indvindingsmængde, er beregninger af koncentrationer og vurderinger af påvirkning af habitatområder og udlederkrav behæftet med væsentlig usikkerhed [77175261-5ee1-4550-a107-71bb4e8835c4#rs4]. I begge sager førte manglerne til ophævelse og hjemvisning.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"77175261-5ee1-4550-a107-71bb4e8835c4#rs4\",\"33fc0898-9829-48a0-a8eb-6b4ea5723753#rs4\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klageadgang over afgørelser om anmeldte ændringer inden for rammegodkendelser efter dagældende regler\",\"gaeldende_praksis\":\"En virksomhed, der er rammegodkendt efter de dagældende regler, og hvis godkendelse endnu ikke er revurderet, er fortsat omfattet af disse regler. Godkendelsesmyndighedens afgørelse om, at en anmeldt ændring inden for rammen ikke kræver godkendelse, kan efter § 14, stk. 4, i bekendtgørelse nr. 794 af 1991 ikke påklages. Klagen afvises derfor [62d62c1d-f603-4885-8b34-05eaac4393a1#rs1] [521cccc4-c83c-4e6c-9584-04eb39f6c365#rs1]. De to udsagn stammer fra parallelle afgørelser samme dag om samme lufthavn og samme ændring. Linjen hviler derfor reelt på én sag.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"62d62c1d-f603-4885-8b34-05eaac4393a1#rs1\"],\"stoettende\":[\"521cccc4-c83c-4e6c-9584-04eb39f6c365#rs1\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Støjvilkår i miljøgodkendelser – pligt til vilkår, dokumentation og brug af Miljøstyrelsens vejledninger",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at der ved meddelelse af en miljøgodkendelse skal fastsættes vilkår om overholdelse af støjgrænser for at sikre omboende mod væsentlige støjgener. Det gælder også, når myndigheden vurderer, at støjgenerne ikke vil ændre sig væsentligt i forhold til hidtil, når anlægstypen kan give støjproblemer [15e5bcd7-1b4e-4e37-ad68-e7c1170e212f#rs2]. Ved udvidelse af aktiviteter, fx køretiden på en motorsportsbane, skal der foreligge materiale, der dokumenterer ændringerne og deres miljømæssige følger, især støjforholdene, som grundlag for konkrete støjgrænser [6a8f882c-b606-4d97-97a0-2415ab41da96#rs2]. Manglende dokumentation førte dog ikke til ophævelse, fordi tillægget var midlertidigt og kortvarigt [6a8f882c-b606-4d97-97a0-2415ab41da96#rs2]. Afgørelsens varighed og karakter kan altså have betydning for følgen af en mangel. Et tillæg kan henvise til støjvilkårene i den eksisterende godkendelse. En støjberegning, der i mangel af data om den nye kilde bygger på den eksisterende støjbelastning og målinger fra en lignende kilde, kan sandsynliggøre, at vilkårene overholdes [599a05e0-c0c0-4f4e-b5b6-2318d97d7567#rs3]. Som målestok for vilkårenes niveau anvender nævnet Miljøstyrelsens vejledninger. Vilkår, der svarer til vejledningernes retningslinjer, er opretholdt: for skydebaner skydetider efter vejledningens tider for nye baner ved den beregnede maksimale støjbelastning [21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs3], og for forlystelsesparker støjgrænser efter vejledningen om forlystelsesparker [066f0de6-69d8-45d7-a950-3421e357589f#rs2]. Udsagnet om forlystelsesparker bygger på et citat, der ikke kunne genfindes. Udfaldet afhænger af, om der er fastsat støjvilkår, om støjforholdene er dokumenteret, og om vilkårene svarer til den relevante vejledning.",
+   "titel": "Basistilstandsrapport skal foreligge, før en bilag 1-virksomhed godkendes",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at godkendelse af en bilag 1-virksomhed, herunder af en udvidelse eller ændring, ikke må meddeles, før godkendelsesmyndigheden har modtaget en basistilstandsrapport, der opfylder kravene i bilag 7 [0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1] [70054678-2d3b-4407-b697-784e00698726#rs2]. Det er en væsentlig retlig mangel at godkende først, og afgørelsen ophæves og hjemvises. Kravet kan ikke fraviges med den begrundelse, at rapporten først skal udarbejdes ved en kommende revurdering, eller at udvidelsen ikke vil påvirke jord og grundvand [0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1]. Det kan heller ikke fraviges, fordi de godkendte aktiviteter ikke besværliggør udarbejdelsen af rapporten, eller fordi virksomheden allerede er i gang med at udarbejde den [70054678-2d3b-4407-b697-784e00698726#rs2]. Begge sager angik affaldsforbrændingsanlæg på bilag 1, listepunkt 5.2, og blev afgjort samme dag af Miljøstyrelsen som godkendelsesmyndighed. Praksis bygger derfor på et begrænset og ensartet sagsgrundlag.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2010-2012 efter den daværende godkendelsesbekendtgørelses § 14 om vilkår, og bestemmelsens nummer har siden fået andet indhold (basistilstandsrapport), så nyere bekræftelse foreligger ikke.",
    "ledende": [
-    "15e5bcd7-1b4e-4e37-ad68-e7c1170e212f#rs2",
-    "6a8f882c-b606-4d97-97a0-2415ab41da96#rs2",
-    "21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs3"
+    "0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1",
+    "70054678-2d3b-4407-b697-784e00698726#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-4e7127e32315f61d6593-1"
+  },
+  {
+   "titel": "Påbud om basistilstandsrapport – relevante farlige stoffer, anlægsafgrænsning og krav om konkret risikovurdering",
+   "gaeldende_praksis": "Nævnet fortolker reglerne om basistilstandsrapport i overensstemmelse med IE-direktivet og Kommissionens vejledning om basistilstandsrapporter [18830512-4309-4050-b7eb-d73be757d955#rs3] [9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs3]. Stoffer omfattet af CLP-forordningens artikel 3 er farlige. De er relevante, når de på grund af farlighed, mobilitet, persistens, bionedbrydelighed mv. har potentiale til at forurene jord eller grundvand. Nævnet har bl.a. lagt vægt på, at stofferne fandtes på Miljøstyrelsens liste over miljøbelastende stoffer [18830512-4309-4050-b7eb-d73be757d955#rs3], eller at virksomheden selv havde oplyst, at affaldet forventedes at indeholde sådanne stoffer [9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs3].\n\nAnlægget afgrænses efter IE-direktivets definition. Direkte forbundne aktiviteter på samme anlægsområde, som er teknisk knyttet til bilag 1-aktiviteten, indgår i rapporten. Det gælder fx tankningsplads, olieudskiller, opsamlingstank og sandfang, uden hvilke bilag 1-aktiviteten ikke kan drives. Nævnet har ikke tilsidesat kommunens vurdering heraf [18830512-4309-4050-b7eb-d73be757d955#rs2] [9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs2].\n\nAfgørende for udfaldet er kravet om en konkret risikovurdering. Når relevante farlige stoffer er identificeret, er det en forudsætning for påbud, at myndigheden konkret vurderer, om stofferne kan frigives i tilstrækkelige mængder til at udgøre en forureningsrisiko på det specifikke anlægsområde. Vurderingen skal særligt omfatte stoffernes mængde og lokalisering samt jordbundens og grundvandets karakter. Ved eksisterende anlæg skal den tillige omfatte inddæmningsmekanismer, overflader og afløb. En begrundelse, der blot udtrykker en generel antagelse om forureningsrisiko uden oplysninger om oplagsvolumener eller samlede stofmængder, er en væsentlig retlig mangel [18830512-4309-4050-b7eb-d73be757d955#rs4]. Det samme gælder, når myndigheden alene har sandsynliggjort en potentiel spredningsvej uden at vurdere udvaskelige mængder og jord- og grundvandsforhold [9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs4]. I begge sager blev påbuddet ophævet og hjemvist. Det skete, selv om nævnet tiltrådte kommunens vurdering af både stoffernes relevans og anlæggets afgrænsning.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs4",
+    "18830512-4309-4050-b7eb-d73be757d955#rs4"
    ],
    "stoettende": [
-    "599a05e0-c0c0-4f4e-b5b6-2318d97d7567#rs3",
+    "18830512-4309-4050-b7eb-d73be757d955#rs2",
+    "18830512-4309-4050-b7eb-d73be757d955#rs3",
+    "9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs2",
+    "9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-4e7127e32315f61d6593-2"
+  },
+  {
+   "titel": "Hvornår kravene til bilag 1-virksomheder og basistilstandsrapport gælder – indplacering og overgangsregler",
+   "gaeldende_praksis": "Om kravet om basistilstandsrapport gælder, afhænger af, om aktiviteten er en bilag 1-aktivitet eller en udvidelse af en sådan. Et biogasanlæg ved et husdyrbrug godkendt som bilag 1-virksomhed er en selvstændigt godkendelsespligtig biaktivitet efter bilag 2, punkt J 205. Det er ikke en udvidelse af husdyrbruget og er derfor ikke omfattet af kravet. Nævnet bemærkede desuden, at svinebrug og biogas ikke indebærer brug af relevante farlige stoffer [e87640c7-f942-4d67-b4a0-18b608a989e0#rs2].\n\nHar myndigheden fejlagtigt indplaceret en bilag 1-virksomhed under et listepunkt på bilag 2, er afgørelsen behæftet med en væsentlig retlig mangel. Grunden er, at de særlige krav om ansøgningsoplysninger, basistilstandsrapport, offentlighedsprocedure, vilkår, BAT-konklusioner og offentliggørelse ikke er varetaget. At kommunen senere har truffet en fornyet afgørelse, ændrer ikke herved [96153bd2-004e-483b-91f9-622267166b5d#rs3].\n\nOm overgangssituationer gælder følgende. Er en virksomhed flyttet fra bilag 2 til bilag 1 under en verserende sag uden overgangsregel, behandles sagen efter de gældende regler, herunder de gældende standardvilkår. Kravet om basistilstandsrapport gælder dog ikke, hvor overgangsbestemmelserne undtager verserende sager. Reglerne kræver en selvstændig afgørelse i hvert enkelt tilfælde [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs1]. Klager over påbud om basistilstandsrapport, der er indbragt 1. januar 2016 eller senere, færdigbehandles efter den nugældende bekendtgørelse, hvor bestemmelserne er videreført uændret [18830512-4309-4050-b7eb-d73be757d955#rs1].\n\nHvert delspørgsmål hviler på en enkelt afgørelse, og praksis er derfor sparsom og knyttet til de konkrete forhold.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "96153bd2-004e-483b-91f9-622267166b5d#rs3",
+    "e87640c7-f942-4d67-b4a0-18b608a989e0#rs2"
+   ],
+   "stoettende": [
+    "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs1",
+    "18830512-4309-4050-b7eb-d73be757d955#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-4e7127e32315f61d6593-3"
+  },
+  {
+   "titel": "Støjvilkår i miljøgodkendelser – pligt til fastsættelse, dokumentation og vejledninger som målestok",
+   "gaeldende_praksis": "Ved meddelelse af miljøgodkendelse skal der fastsættes vilkår om overholdelse af støjgrænser for at beskytte omboende. Det gælder også, når myndigheden har vurderet, at støjgenerne ikke vil ændre sig væsentligt. Nævnet har selv tilføjet støjvilkår, hvor de manglede [15e5bcd7-1b4e-4e37-ad68-e7c1170e212f#rs2].\n\nNævnet anvender Miljøstyrelsens vejledninger som målestok og opretholder vilkår, der er i overensstemmelse med dem. Det gælder skydevejledningens vejledende skydetider ved den beregnede maksimale støjbelastning [21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs3] og vejledningen om støj fra forlystelsesparker [066f0de6-69d8-45d7-a950-3421e357589f#rs2]. Udsagnet om forlystelsesparker bygger dog på et ikke-verificeret citat.\n\nEt tillæg kan henvise til støjvilkårene i den eksisterende godkendelse. Overholdelse kan sandsynliggøres ved en beregning, der bygger på den eksisterende støjbelastning og målinger fra en lignende støjkilde [599a05e0-c0c0-4f4e-b5b6-2318d97d7567#rs3]. Ved udvidelse af aktiviteten skal der foreligge dokumentation for de miljømæssige følgevirkninger, især støj, som grundlag for konkrete støjgrænser. I en konkret sag førte manglende dokumentation dog ikke til ophævelse, fordi tillægget var midlertidigt og af begrænset varighed [6a8f882c-b606-4d97-97a0-2415ab41da96#rs2]. Afgørelsens midlertidige karakter var således afgørende for udfaldet.\n\nAfgørelserne er fra 2010-2012 og vedrører forskellige støjkilder (forlystelsesparker, skydebane, motorsportsbane). Hvert delspørgsmål er kun belyst af en eller to afgørelser.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "15e5bcd7-1b4e-4e37-ad68-e7c1170e212f#rs2",
+    "599a05e0-c0c0-4f4e-b5b6-2318d97d7567#rs3"
+   ],
+   "stoettende": [
+    "21b8e67d-d4d6-4822-9dd6-b03e454e7a94#rs3",
+    "6a8f882c-b606-4d97-97a0-2415ab41da96#rs2",
     "066f0de6-69d8-45d7-a950-3421e357589f#rs2"
    ],
    "afvigende": [],
-   "id": "pl-4e7127e32315f61d6593-1",
-   "periode_fra": "2010-06-19",
-   "periode_til": "2012-01-10",
-   "senest_bekraeftet": "2012-01-10",
-   "lovskift_efter": []
+   "id": "pl-4e7127e32315f61d6593-4"
   },
   {
-   "titel": "Dambrugsgodkendelser – vilkår om maksimal spildevandsmængde og koncentrationer",
-   "gaeldende_praksis": "En godkendelse af et dambrug skal indeholde vilkår om den maksimale spildevandsmængde for hvert afløb med forurenende stoffer til vandmiljøet og om den størst tilladte afledte vandmængde [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs4][77175261-5ee1-4550-a107-71bb4e8835c4#rs4]. Ud over maksimale udledte mængder bør der efter dambrugsbekendtgørelsen fastsættes maksimale koncentrationer [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs4]. Ved modeldambrug skal der fastsættes vilkår om indretning og drift efter en af specifikationerne i modeldambrugsbekendtgørelsens bilag 2, fordi det er en forudsætning for den øgede fodertildeling [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs4]. Mangler vilkår om spildevandsmængde, er beregninger af koncentrationer og vurderinger af påvirkningen af habitatområder og overholdelse af udlederkrav behæftet med væsentlig usikkerhed [77175261-5ee1-4550-a107-71bb4e8835c4#rs4]. I begge sager førte manglerne til ophævelse og hjemvisning. Praksis er sparsom.",
+   "titel": "Hjemmel og rækkevidde for vilkår efter § 14, stk. 1 – aktivitetsniveau, beredskab og afværgeforanstaltninger",
+   "gaeldende_praksis": "Kravet om sikring mod væsentlig forurening, jf. § 13, stk. 1, nr. 2, og § 14, stk. 1, nr. 9, giver hjemmel til vilkår, der regulerer omfanget af aktiviteterne. Et eksempel er antal og typer af køretøjer samtidig på en motorsportsbane. Sådanne vilkår er ikke kontrolvilkår, men præciserer det godkendte aktivitetsniveau og dermed, hvornår en ændring er godkendelsespligtig [be61a277-415b-49e5-9580-a327b05e88b9#rs6].\n\nEfter § 14, stk. 1, nr. 8 og 9, kan der også stilles krav om dokumentation for medarbejderinddragelse i beredskabsplanen. Nævnet anser medarbejderinddragelse som en naturlig del af planen og har ikke fundet kravet urimeligt byrdefuldt, selv ved høj detaljeringsgrad [c082f2e9-69c5-4231-9389-a4787d28d2d8#rs11].\n\nVilkår om flytning af anlæg ved bestående virksomheder hviler på en afvejning mellem virksomhedens drift og naboernes beskyttelse mod væsentlige ulemper. Udgangspunktet er, at bestående virksomheder underlægges samme krav som nye. Dokumenterede omkostninger på ca. 650.000 kr. ændrede ikke denne afvejning [923cf577-52f3-417a-87fd-06c4a243fa5a#rs2].\n\nPraksis er sparsom, og hvert spørgsmål er belyst af en enkelt afgørelse. Fællestrækket er, at nævnet anlægger en bred forståelse af hjemlen og ikke let anser vilkår for uproportionale.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2012 og efter den dagældende vilkårsbestemmelse i godkendelsesbekendtgørelsens § 14, der siden har fået andet indhold.",
+   "ledende": [
+    "be61a277-415b-49e5-9580-a327b05e88b9#rs6",
+    "c082f2e9-69c5-4231-9389-a4787d28d2d8#rs11"
+   ],
+   "stoettende": [
+    "923cf577-52f3-417a-87fd-06c4a243fa5a#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-4e7127e32315f61d6593-5"
+  },
+  {
+   "titel": "Godtgørelse af BAT og forenelighed med omgivelsernes sårbarhed",
+   "gaeldende_praksis": "Godkendelsesmyndigheden skal sikre og redegøre for, at virksomheden har truffet de nødvendige foranstaltninger til at forebygge og begrænse forurening ved anvendelse af BAT. Kravet anses for opfyldt, når godkendelsen indeholder en vurdering af de forebyggende foranstaltninger og en redegørelse for BAT-standarden for projektet [3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs4]. Det er derimod ikke godtgjort, når hverken redegørelsen eller godkendelsen forholder sig til BAT, og der alene foreligger spredte oplysninger om enkelte teknikker [87483227-d5f6-443e-b955-a46ce75444d8#rs8].\n\nLigger et husdyrbrug i oplandet til internationale naturbeskyttelsesområder, i nitratfølsomme områder eller nær målsatte naturområder, skal godkendelsen godtgøre, at driften ikke forringer naturtyper og levesteder. Et vilkår om næringsstofbalance er utilstrækkeligt uden redegørelse for konkrete foranstaltninger og uden sikrende vilkår [87483227-d5f6-443e-b955-a46ce75444d8#rs7].\n\nFor en bilag 1-virksomhed har nævnet ikke tilsidesat vilkår, når virksomheden har vist, at de gældende vilkår kan overholdes efter udvidelsen [0c6cb829-5a4b-476a-b16f-8254b9557911#rs2]. Den afgørelse er dog sparsomt begrundet.\n\nUdfaldet afhænger af, om godkendelsesgrundlaget indeholder en konkret redegørelse for BAT og for påvirkningen af sårbare omgivelser.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "87483227-d5f6-443e-b955-a46ce75444d8#rs8",
+    "3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs4"
+   ],
+   "stoettende": [
+    "87483227-d5f6-443e-b955-a46ce75444d8#rs7",
+    "0c6cb829-5a4b-476a-b16f-8254b9557911#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-4e7127e32315f61d6593-6"
+  },
+  {
+   "titel": "Dambrugsgodkendelser – vilkår om maksimal vand- og spildevandsmængde og koncentrationer",
+   "gaeldende_praksis": "En godkendelse af et dambrug skal indeholde vilkår om den størst tilladte afledte vandmængde og maksimal spildevandsmængde for hvert afløb [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs4] [77175261-5ee1-4550-a107-71bb4e8835c4#rs4]. Ud over maksimale udledte mængder bør der fastsættes maksimale koncentrationer. Ved modeldambrug skal indretning og drift fastsættes efter bekendtgørelsens bilag 2 som forudsætning for den øgede fodertildeling [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs4]. Mangler vilkår om spildevandsmængde, og eventuelt også om indvindingsmængde, er beregninger af koncentrationer og vurderinger af påvirkning af habitatområder og udlederkrav behæftet med væsentlig usikkerhed [77175261-5ee1-4550-a107-71bb4e8835c4#rs4]. I begge sager førte manglerne til ophævelse og hjemvisning.",
+   "udvikling": null,
+   "styrke": "begyndende",
    "ledende": [
     "77175261-5ee1-4550-a107-71bb4e8835c4#rs4",
     "33fc0898-9829-48a0-a8eb-6b4ea5723753#rs4"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-4e7127e32315f61d6593-2",
-   "periode_fra": "2008-08-25",
-   "periode_til": "2012-02-21",
-   "senest_bekraeftet": "2012-02-21",
-   "lovskift_efter": []
+   "id": "pl-4e7127e32315f61d6593-7"
   },
   {
-   "titel": "Hjemmel til og proportionalitet af driftsvilkår (aktivitetsniveau, beredskab, flytning af anlæg)",
-   "gaeldende_praksis": "Nævnet har opretholdt vilkår, som virksomheder har anfægtet som uden hjemmel eller for byrdefulde. Kravet om sikring mod væsentlig forurening giver hjemmel til vilkår om omfanget af aktiviteterne, fx antal og typer køretøjer på en motorsportsbane. Sådanne vilkår præciserer, hvilket aktivitetsniveau godkendelsen tillader, og dermed hvornår en ændring er godkendelsespligtig. De er altså ikke blot kontrolvilkår [be61a277-415b-49e5-9580-a327b05e88b9#rs6]. Krav til forholdene i unormale driftssituationer og ved uheld omfatter også medarbejderinddragelse som en naturlig del af beredskabsplanen. Det er ikke urimeligt eller særligt byrdefuldt at kræve, at virksomheden beskriver procedurerne for planens tilvejebringelse [c082f2e9-69c5-4231-9389-a4787d28d2d8#rs11]. Vilkår om flytning af anlæg ved en bestående virksomhed hviler på en afvejning mellem hensynet til driften og beskyttelsen af naboer mod væsentlige ulemper. Udgangspunktet er, at bestående virksomheder skal underlægges samme krav som nye. Dokumenterede flytningsomkostninger på ca. 650.000 kr. ændrede ikke afvejningen [923cf577-52f3-417a-87fd-06c4a243fa5a#rs2]. Nævnet har desuden anset kravet om BAT for opfyldt, når godkendelsen indeholder en vurdering af de forebyggende foranstaltninger og en redegørelse for BAT-standarden for projektet [3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs4]. Afgørelserne vedrører forskellige vilkårstyper, og praksis afhænger af en konkret afvejning af vilkårets nødvendighed over for byrden for virksomheden.",
+   "titel": "Klageadgang over afgørelser om anmeldte ændringer inden for rammegodkendelser efter dagældende regler",
+   "gaeldende_praksis": "En virksomhed, der er rammegodkendt efter de dagældende regler, og hvis godkendelse endnu ikke er revurderet, er fortsat omfattet af disse regler. Godkendelsesmyndighedens afgørelse om, at en anmeldt ændring inden for rammen ikke kræver godkendelse, kan efter § 14, stk. 4, i bekendtgørelse nr. 794 af 1991 ikke påklages. Klagen afvises derfor [62d62c1d-f603-4885-8b34-05eaac4393a1#rs1] [521cccc4-c83c-4e6c-9584-04eb39f6c365#rs1]. De to udsagn stammer fra parallelle afgørelser samme dag om samme lufthavn og samme ændring. Linjen hviler derfor reelt på én sag.",
    "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelserne er fra 2009-2012 efter den dagældende vilkårsbestemmelse i § 14, og der foreligger ikke nyere bekræftelser.",
+   "styrke": "enkeltstaaende",
    "ledende": [
-    "be61a277-415b-49e5-9580-a327b05e88b9#rs6",
-    "923cf577-52f3-417a-87fd-06c4a243fa5a#rs2",
-    "c082f2e9-69c5-4231-9389-a4787d28d2d8#rs11"
+    "62d62c1d-f603-4885-8b34-05eaac4393a1#rs1"
    ],
    "stoettende": [
-    "3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs4"
+    "521cccc4-c83c-4e6c-9584-04eb39f6c365#rs1"
    ],
    "afvigende": [],
-   "id": "pl-4e7127e32315f61d6593-3",
-   "periode_fra": "2009-10-01",
-   "periode_til": "2012-04-16",
-   "senest_bekraeftet": "2012-04-16",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Basistilstandsrapport som betingelse for godkendelse af bilag 1-virksomheder og konsekvens af forkert indplacering",
-   "gaeldende_praksis": "Godkendelse af en bilag 1-virksomhed, herunder af en udvidelse eller ændring, må ikke meddeles, før myndigheden har modtaget en basistilstandsrapport, der opfylder kravene i bilag 7. Det er en væsentlig retlig mangel at godkende først, og det fører til ophævelse og hjemvisning [0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1][70054678-2d3b-4407-b697-784e00698726#rs2]. Kravet kan ikke fraviges med henvisning til, at rapporten udarbejdes ved en kommende revurdering, eller at udvidelsen ikke vil påvirke jord og grundvand [0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1]. Det kan heller ikke fraviges med henvisning til, at de godkendte aktiviteter ikke indeholder anlægselementer, der besværliggør udarbejdelsen af rapporten [70054678-2d3b-4407-b697-784e00698726#rs2]. Har myndigheden indplaceret aktiviteterne under et forkert listepunkt på bilag 2 i stedet for bilag 1, er afgørelsen ligeledes behæftet med en væsentlig retlig mangel. Det skyldes, at de særlige bilag 1-krav ikke er varetaget, herunder afgørelsen om basistilstandsrapport, BAT-konklusioner, vilkår og offentlighedsprocedure [96153bd2-004e-483b-91f9-622267166b5d#rs3]. Linjen bygger på afgørelser om affaldsforbrændingsanlæg og en fejlindplaceret virksomhed fra samme år.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1",
-    "70054678-2d3b-4407-b697-784e00698726#rs2",
-    "96153bd2-004e-483b-91f9-622267166b5d#rs3"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-4e7127e32315f61d6593-4",
-   "periode_fra": "2021-03-05",
-   "periode_til": "2021-10-26",
-   "senest_bekraeftet": "2021-10-26",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Basistilstandsrapport – afgrænsning af anlægget og hvilke aktiviteter der omfattes",
-   "gaeldende_praksis": "Ved afgrænsningen af, hvilke aktiviteter der skal med i en basistilstandsrapport, lægger nævnet IE-direktivets anlægsdefinition til grund. Direkte forbundne aktiviteter på samme anlægsområde, der er teknisk knyttet til bilag 1-aktiviteten og kan påvirke emissioner og forurening, indgår [18830512-4309-4050-b7eb-d73be757d955#rs2][9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs2]. Nævnet har ikke tilsidesat kommunens vurdering af, at hjælpeanlæg, uden hvilke bilag 1-aktiviteten ikke kan drives, skal medtages, fx tankningsplads, olieudskiller, opsamlingstank og sandfang [18830512-4309-4050-b7eb-d73be757d955#rs2][9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs2]. Afgørende har været, at aktiviteten ikke kan drives uden hjælpeanlægget, og at det ligger på samme anlægsområde. Omvendt er et biogasanlæg ved et husdyrbrug, der er godkendt som bilag 1-virksomhed, en selvstændigt godkendelsespligtig biaktivitet efter bilag 2 og ikke en udvidelse af husdyrbruget. Kravet om basistilstandsrapport gælder derfor ikke for biogasanlægget [e87640c7-f942-4d67-b4a0-18b608a989e0#rs2].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "18830512-4309-4050-b7eb-d73be757d955#rs2",
-    "9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs2",
-    "e87640c7-f942-4d67-b4a0-18b608a989e0#rs2"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-4e7127e32315f61d6593-5",
-   "periode_fra": "2016-09-08",
-   "periode_til": "2026-07-20",
-   "senest_bekraeftet": "2026-07-20",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Påbud om basistilstandsrapport – relevante farlige stoffer og krav om konkret risikovurdering",
-   "gaeldende_praksis": "Reglerne om basistilstandsrapport fortolkes i overensstemmelse med IE-direktivet og Kommissionens vejledning om basistilstandsrapporter [18830512-4309-4050-b7eb-d73be757d955#rs3][9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs3]. Stoffer er farlige, når de er omfattet af artikel 3 i CLP-forordningen. De er relevante, når de på grund af deres egenskaber (farlighed, mobilitet, persistens, bionedbrydelighed m.v.) kan forurene jord eller grundvand [18830512-4309-4050-b7eb-d73be757d955#rs3][9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs3]. Nævnet har lagt vægt på, at stofferne fandtes på Miljøstyrelsens liste over miljøbelastende stoffer [18830512-4309-4050-b7eb-d73be757d955#rs3]. Det har også lagt vægt på virksomhedens egne oplysninger om forventet indhold af stoffer i affaldet [9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs3]. Svinebrug og biogas indebærer ikke brug af relevante farlige stoffer i bestemmelsens forstand [e87640c7-f942-4d67-b4a0-18b608a989e0#rs2]. Når der er identificeret relevante farlige stoffer, er det en forudsætning for et påbud, at myndigheden konkret vurderer, om stofferne kan frigives i tilstrækkelige mængder til at udgøre en forureningsrisiko på anlægsområdet [18830512-4309-4050-b7eb-d73be757d955#rs4][9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs4]. Vurderingen skal særligt bygge på mængde og lokalisering af stofferne og jordbundens og grundvandets karakter. Ved eksisterende anlæg skal myndigheden også vurdere inddæmningsmekanismer, overflader og afløb [18830512-4309-4050-b7eb-d73be757d955#rs4][9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs4]. En begrundelse, der kun udtrykker en generel antagelse om forureningsrisiko, er en væsentlig retlig mangel [18830512-4309-4050-b7eb-d73be757d955#rs4]. Det er heller ikke nok at sandsynliggøre en potentiel spredningsvej, når myndigheden ikke har forholdt sig til de øvrige forhold [9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs4]. Afgørende for ophævelsen har været, at myndigheden ikke har vurderet oplagsvolumener og stofmængder samt jordbund og grundvand.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs4",
-    "18830512-4309-4050-b7eb-d73be757d955#rs4",
-    "18830512-4309-4050-b7eb-d73be757d955#rs3"
-   ],
-   "stoettende": [
-    "9a7c79d4-824e-444a-8ad0-98c1ac9e46b8#rs3",
-    "e87640c7-f942-4d67-b4a0-18b608a989e0#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-4e7127e32315f61d6593-6",
-   "periode_fra": "2016-09-08",
-   "periode_til": "2026-07-20",
-   "senest_bekraeftet": "2026-07-20",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Overgangsregler – anvendelse af gældende godkendelsesbekendtgørelse i verserende sager",
-   "gaeldende_praksis": "Mangler der en overgangsregel for en verserende sag om en virksomhed, der under sagens behandling er skiftet fra bilag 2 til bilag 1, behandles sagen efter de gældende regler. Det indebærer pligt til at anvende gældende standardvilkår [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs1]. Kravet om basistilstandsrapport gælder dog ikke for sager, som overgangsbestemmelserne specifikt undtager. Reglerne om basistilstandsrapport kræver en selvstændig afgørelse fra kommunen i hvert enkelt tilfælde [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs1]. Klagesager om godkendelse, påbud eller forbud, der er indbragt for nævnet den 1. januar 2016 eller senere, færdigbehandles efter den nugældende godkendelsesbekendtgørelse [18830512-4309-4050-b7eb-d73be757d955#rs1]. Det gælder også et påbud om basistilstandsrapport meddelt efter dagældende §§ 48 og 15, som er videreført uændret i §§ 47 og 14 [18830512-4309-4050-b7eb-d73be757d955#rs1]. Praksis er sparsom og afhænger af de konkrete overgangsbestemmelser.",
-   "udvikling": "Bestemmelsen om basistilstandsrapport fremgik tidligere af godkendelsesbekendtgørelsens § 15 og er videreført uændret i den nugældende § 14 [18830512-4309-4050-b7eb-d73be757d955#rs1]. Det er et lovteknisk nummerskift og ikke en ændring af nævnets praksis. Tilsvarende anvendte afgørelserne fra 2008-2012 § 14 om vilkår i godkendelser, mens afgørelserne fra 2021 og frem knytter § 14 til basistilstandsrapporten.",
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "18830512-4309-4050-b7eb-d73be757d955#rs1",
-    "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs1"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-4e7127e32315f61d6593-7",
-   "periode_fra": "2015-12-16",
-   "periode_til": "2025-09-19",
-   "senest_bekraeftet": "2025-09-19",
-   "lovskift_efter": []
+   "id": "pl-4e7127e32315f61d6593-8"
   }
  ]
 }

@@ -1,0 +1,152 @@
+{
+ "id": "pl-66fcfb51d09f1a71f0b0",
+ "gruppe": {
+  "navn": "emne:husdyrbrug/biogas (klynge 5/5)",
+  "type": "emne",
+  "key": "husdyrbrug/biogas",
+  "klynge": 5
+ },
+ "antal_udsagn": 28,
+ "input_ids": [
+  "11a9570d-113a-4c67-a0b5-67af160aef3e#rs3",
+  "1214118d-17a8-4754-8d86-4c91b226f576#rs4",
+  "1214118d-17a8-4754-8d86-4c91b226f576#rs5",
+  "1ca7bf15-30c0-468f-89cc-3b5ec88a7255#rs6",
+  "1f47877c-ab51-4739-95c1-9404f23a7ebf#rs4",
+  "2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs3",
+  "309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs3",
+  "38b1bc00-0fa5-4f45-bfe7-5505c12d39c6#rs7",
+  "4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs3",
+  "5629fb6b-9df3-460e-9116-37e9134d8578#rs5",
+  "60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs3",
+  "6bdef7c6-ffed-49f0-ab33-2793ba9c14cf#rs8",
+  "71478f01-b1f7-4240-bf81-57bd2400513e#rs6",
+  "799740dc-0fa2-4dae-8418-28c096096c1e#rs3",
+  "834a2d27-bc00-4390-b9df-749319e22c37#rs2",
+  "87483227-d5f6-443e-b955-a46ce75444d8#rs3",
+  "9755781a-e8b4-44c5-abba-d03618c62d6f#rs4",
+  "988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs4",
+  "a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs5",
+  "a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs6",
+  "add053ef-ad42-4bc2-b30c-08e4ae111dad#rs5",
+  "b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs3",
+  "bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs8",
+  "bc9ff9ae-843c-4106-824c-dfa77dfd320a#rs2",
+  "c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs5",
+  "cc78db63-bfb0-4aca-b1ff-3c77a8776c22#rs3",
+  "e86c6ebb-7fce-4ff9-8e83-671357227e24#rs3",
+  "f14379f3-648f-4c70-8d03-dcdca0641522#rs7"
+ ],
+ "input_hash": "884fbd473171d2da",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 12281,
+  "output_tokens": 7238,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:39",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Støjvilkår for husdyrbrug – grænseværdiernes niveau og vilkårenes indhold\",\"gaeldende_praksis\":\"Nævnet fastsætter støjvilkår for husdyrbrug efter Miljøstyrelsens vejledning om ekstern støj fra virksomheder. Udgangspunktet er de vejledende grænser for områder med blandet bolig og erhverv (områdetype 3, 55/45/40 dB(A)) ved nærmeste enkeltbolig, også for aktiviteter i det åbne land med spredt bebyggelse [988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs4] [834a2d27-bc00-4390-b9df-749319e22c37#rs2] [bc9ff9ae-843c-4106-824c-dfa77dfd320a#rs2] [11a9570d-113a-4c67-a0b5-67af160aef3e#rs3]. Grænserne skal fremgå udtrykkeligt i dB(A) som vilkår. Har kommunen ikke fastsat støjvilkår eller ikke angivet grænserne udtrykkeligt, fastsætter eller præciserer nævnet dem selv. Et forslag om vilkår uden grænseværdier er afvist med henvisning til fast og langvarig praksis [9755781a-e8b4-44c5-abba-d03618c62d6f#rs4] [c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs5] [add053ef-ad42-4bc2-b30c-08e4ae111dad#rs5] [2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs3]. Vilkåret skal omfatte al støj fra landbrugsdriften på bygningsparcellen, også fra andet end faste tekniske installationer. Derfor kan støj fra almindelig brug af landbrugsredskaber ikke undtages [988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs4] [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs6] [c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs5]. Grænserne skal realistisk kunne overholdes ved almindelig drift. De anses normalt for at give plads til traktorkørsel og almindelig maskinbrug [c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs5] [9755781a-e8b4-44c5-abba-d03618c62d6f#rs4]. Fravigelse kræver særlige omstændigheder [add053ef-ad42-4bc2-b30c-08e4ae111dad#rs5] [11a9570d-113a-4c67-a0b5-67af160aef3e#rs3]. Ved 'nærmeste nabobeboelse' forstås den nærmestliggende og formentlig mest støjbelastede enkeltbolig, som ikke beboes af ansøger selv eller af medarbejdere med tilknytning til bedriften [bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs8]. Nævnet retter også tekniske fejl i vilkårene efter vejledningen. Det gælder fx natperioden, som skal være kl. 22-07 [1ca7bf15-30c0-468f-89cc-3b5ec88a7255#rs6], og referencetidsrummet på lørdage, som skal være 7 timer for kl. 7-14 og 4 timer for kl. 14-18 [38b1bc00-0fa5-4f45-bfe7-5505c12d39c6#rs7]. Afgørende fakta er især, om kommunen har fastsat udtrykkelige grænser, afstanden til nabobeboelse (fx 20-25 m) og om grænserne kan overholdes.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"9755781a-e8b4-44c5-abba-d03618c62d6f#rs4\",\"988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs4\",\"add053ef-ad42-4bc2-b30c-08e4ae111dad#rs5\",\"834a2d27-bc00-4390-b9df-749319e22c37#rs2\"],\"stoettende\":[\"2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs3\",\"c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs5\",\"a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs6\",\"bc9ff9ae-843c-4106-824c-dfa77dfd320a#rs2\",\"bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs8\",\"1ca7bf15-30c0-468f-89cc-3b5ec88a7255#rs6\",\"38b1bc00-0fa5-4f45-bfe7-5505c12d39c6#rs7\",\"11a9570d-113a-4c67-a0b5-67af160aef3e#rs3\"],\"afvigende\":[]},{\"titel\":\"Støjvilkår efter vejledningen er tilstrækkelige – ingen yderligere støjdæmpning\",\"gaeldende_praksis\":\"Er der fastsat støjvilkår i overensstemmelse med Miljøstyrelsens vejledning, lægger nævnet til grund, at virksomheden ikke giver væsentlige støjgener, når vilkårene overholdes. Nævnet finder i så fald ikke behov for yderligere støjdæmpende foranstaltninger eller støjvilkår [1214118d-17a8-4754-8d86-4c91b226f576#rs4] [799740dc-0fa2-4dae-8418-28c096096c1e#rs3] [309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs3] [6bdef7c6-ffed-49f0-ab33-2793ba9c14cf#rs8] [cc78db63-bfb0-4aca-b1ff-3c77a8776c22#rs3]. Der lægges vægt på, at grænserne er realistiske og kan overholdes [6bdef7c6-ffed-49f0-ab33-2793ba9c14cf#rs8] [cc78db63-bfb0-4aca-b1ff-3c77a8776c22#rs3] [87483227-d5f6-443e-b955-a46ce75444d8#rs3]. Øgede transporter til ejendommen ændrer ikke vurderingen, når de sker i dagtimerne ad asfalteret vej [11a9570d-113a-4c67-a0b5-67af160aef3e#rs3]. Spørgsmål om overholdelse af vilkårene og udokumenterede oplysninger om nye eller øgede gener henvises til kommunen som tilsynsmyndighed [799740dc-0fa2-4dae-8418-28c096096c1e#rs3] [f14379f3-648f-4c70-8d03-dcdca0641522#rs7] [1214118d-17a8-4754-8d86-4c91b226f576#rs4]. Begrundelserne er ofte kortfattede [309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs3].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"1214118d-17a8-4754-8d86-4c91b226f576#rs4\",\"799740dc-0fa2-4dae-8418-28c096096c1e#rs3\",\"11a9570d-113a-4c67-a0b5-67af160aef3e#rs3\"],\"stoettende\":[\"309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs3\",\"6bdef7c6-ffed-49f0-ab33-2793ba9c14cf#rs8\",\"cc78db63-bfb0-4aca-b1ff-3c77a8776c22#rs3\",\"f14379f3-648f-4c70-8d03-dcdca0641522#rs7\",\"87483227-d5f6-443e-b955-a46ce75444d8#rs3\"],\"afvigende\":[]},{\"titel\":\"Vilkår om støjmåling/egenkontrol højst én gang årligt\",\"gaeldende_praksis\":\"Efter praksis i godkendelsessager tilføjer nævnet et vilkår om, at virksomheden på tilsynsmyndighedens anmodning skal lade foretage støjmåling eller -beregning. Målingen kan højst kræves én gang årligt, medmindre særlige forhold gør sig gældende. Den skal være akkrediteret eller certificeret og betales af virksomheden [add053ef-ad42-4bc2-b30c-08e4ae111dad#rs5] [87483227-d5f6-443e-b955-a46ce75444d8#rs3] [e86c6ebb-7fce-4ff9-8e83-671357227e24#rs3]. Vilkåret tilføjes også, hvor støjgrænserne i øvrigt ikke ændres [87483227-d5f6-443e-b955-a46ce75444d8#rs3]. Det er særligt begrundet ved bolignær placering [9755781a-e8b4-44c5-abba-d03618c62d6f#rs4]. Det samme ses i en sag om kyllingeproduktion, men udsagnet herfra bygger på et ikke-verificeret citat [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs3]. Alle afgørelserne er fra 2009, og input indeholder ingen nyere bekræftelse.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"add053ef-ad42-4bc2-b30c-08e4ae111dad#rs5\",\"9755781a-e8b4-44c5-abba-d03618c62d6f#rs4\",\"e86c6ebb-7fce-4ff9-8e83-671357227e24#rs3\"],\"stoettende\":[\"87483227-d5f6-443e-b955-a46ce75444d8#rs3\",\"60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs3\"],\"afvigende\":[]},{\"titel\":\"Lempelse eller overskridelse af støjgrænser ved kortvarige, nødvendige aktiviteter\",\"gaeldende_praksis\":\"Støjvejledningen åbner for at lempe grænseværdierne for sæsonbetonede aktiviteter under forsvarlige forhold. Nævnet har accepteret lempede støjkrav på et biogasanlæg i en kampagneperiode på 14 dage om efteråret. Nævnet lagde vægt på, at perioden var kort, at udendørs ophold på den årstid er begrænset, og at de berørte ejendomme var landbrugsejendomme i høstperioden med generelt høj aktivitet. Under normal drift overholdtes kravene [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs3]. En tilladt overskridelse af støjgrænserne ved indfangning og afhentning af kyllinger er godtaget. Af hensyn til naboerne skal den dog suppleres med skriftlig advisering af de nærmeste naboer 2-3 uger i forvejen med kopi til kommunen [e86c6ebb-7fce-4ff9-8e83-671357227e24#rs3] [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs3]. Det sidstnævnte udsagn er ikke citatverificeret. Omvendt har nævnet begrænset gyllehåndtering i tid. Omrøring, pumpning og transport af gylle måtte ikke ske på lørdage, søn- og helligdage, fordi håndteringen giver kortvarige, men store gener og kan planlægges [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs5]. Nævnet har desuden bemærket, at kommunen efter omstændighederne kan godkende afvigelser fra de vejledende grænser, fx med henvisning til retningslinjer for grovvarebranchen [834a2d27-bc00-4390-b9df-749319e22c37#rs2]. Praksis er sparsom og meget afhængig af konkrete forhold: periodens længde, årstid, karakteren af de berørte ejendomme og om aktiviteten kan planlægges.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs3\",\"e86c6ebb-7fce-4ff9-8e83-671357227e24#rs3\"],\"stoettende\":[\"60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs3\",\"a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs5\",\"834a2d27-bc00-4390-b9df-749319e22c37#rs2\"],\"afvigende\":[]},{\"titel\":\"Transport på offentlig vej kan ikke reguleres i miljøgodkendelsen\",\"gaeldende_praksis\":\"Miljøbeskyttelsesloven giver ikke hjemmel til i en miljøgodkendelse at regulere færdsel og transport på offentlig vej. Det omfatter køreruter, trafiksikkerhed og støj- og støvgener fra transporter. Færdslen reguleres af politiet efter færdselsloven [1214118d-17a8-4754-8d86-4c91b226f576#rs5] [1f47877c-ab51-4739-95c1-9404f23a7ebf#rs4] [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs3] [5629fb6b-9df3-460e-9116-37e9134d8578#rs5]. Godkendelsen kan alene regulere til- og frakørselsforhold fra ejendommen, herunder bestemte adgangsveje og tidspunkter for til- og frakørsel [71478f01-b1f7-4240-bf81-57bd2400513e#rs6] [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs3] [5629fb6b-9df3-460e-9116-37e9134d8578#rs5]. Et vilkår om transport i tætlukkede containere af hensyn til lugt langs ruten blev derfor ophævet [71478f01-b1f7-4240-bf81-57bd2400513e#rs6]. Gylletransport på offentlig vej kan heller ikke begrunde afslag på en lokaliseringsgodkendelse [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs6]. Antallet og tidspunktet af transporter kan dog indgå i vurderingen af støjen fra anlægget [1f47877c-ab51-4739-95c1-9404f23a7ebf#rs4].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"71478f01-b1f7-4240-bf81-57bd2400513e#rs6\",\"4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs3\",\"5629fb6b-9df3-460e-9116-37e9134d8578#rs5\"],\"stoettende\":[\"1214118d-17a8-4754-8d86-4c91b226f576#rs5\",\"1f47877c-ab51-4739-95c1-9404f23a7ebf#rs4\",\"a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs6\"],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Støjvilkår for husdyrbrug – grænseværdiernes niveau og vilkårenes indhold",
+   "gaeldende_praksis": "Nævnet fastsætter støjvilkår for husdyrbrug efter Miljøstyrelsens vejledning om ekstern støj fra virksomheder. Udgangspunktet er de vejledende grænser for områder med blandet bolig og erhverv (områdetype 3, 55/45/40 dB(A)) ved nærmeste enkeltbolig, også for aktiviteter i det åbne land med spredt bebyggelse [988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs4] [834a2d27-bc00-4390-b9df-749319e22c37#rs2] [bc9ff9ae-843c-4106-824c-dfa77dfd320a#rs2] [11a9570d-113a-4c67-a0b5-67af160aef3e#rs3]. Grænserne skal fremgå udtrykkeligt i dB(A) som vilkår. Har kommunen ikke fastsat støjvilkår eller ikke angivet grænserne udtrykkeligt, fastsætter eller præciserer nævnet dem selv. Et forslag om vilkår uden grænseværdier er afvist med henvisning til fast og langvarig praksis [9755781a-e8b4-44c5-abba-d03618c62d6f#rs4] [c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs5] [add053ef-ad42-4bc2-b30c-08e4ae111dad#rs5] [2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs3]. Vilkåret skal omfatte al støj fra landbrugsdriften på bygningsparcellen, også fra andet end faste tekniske installationer. Derfor kan støj fra almindelig brug af landbrugsredskaber ikke undtages [988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs4] [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs6] [c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs5]. Grænserne skal realistisk kunne overholdes ved almindelig drift. De anses normalt for at give plads til traktorkørsel og almindelig maskinbrug [c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs5] [9755781a-e8b4-44c5-abba-d03618c62d6f#rs4]. Fravigelse kræver særlige omstændigheder [add053ef-ad42-4bc2-b30c-08e4ae111dad#rs5] [11a9570d-113a-4c67-a0b5-67af160aef3e#rs3]. Ved 'nærmeste nabobeboelse' forstås den nærmestliggende og formentlig mest støjbelastede enkeltbolig, som ikke beboes af ansøger selv eller af medarbejdere med tilknytning til bedriften [bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs8]. Nævnet retter også tekniske fejl i vilkårene efter vejledningen. Det gælder fx natperioden, som skal være kl. 22-07 [1ca7bf15-30c0-468f-89cc-3b5ec88a7255#rs6], og referencetidsrummet på lørdage, som skal være 7 timer for kl. 7-14 og 4 timer for kl. 14-18 [38b1bc00-0fa5-4f45-bfe7-5505c12d39c6#rs7]. Afgørende fakta er især, om kommunen har fastsat udtrykkelige grænser, afstanden til nabobeboelse (fx 20-25 m) og om grænserne kan overholdes.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "9755781a-e8b4-44c5-abba-d03618c62d6f#rs4",
+    "988ddcd7-0681-4490-8b82-e2d87c4b66c3#rs4",
+    "add053ef-ad42-4bc2-b30c-08e4ae111dad#rs5",
+    "834a2d27-bc00-4390-b9df-749319e22c37#rs2"
+   ],
+   "stoettende": [
+    "2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs3",
+    "c7c4fa54-943a-4e08-99ec-98efa5bf2670#rs5",
+    "a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs6",
+    "bc9ff9ae-843c-4106-824c-dfa77dfd320a#rs2",
+    "bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs8",
+    "1ca7bf15-30c0-468f-89cc-3b5ec88a7255#rs6",
+    "38b1bc00-0fa5-4f45-bfe7-5505c12d39c6#rs7",
+    "11a9570d-113a-4c67-a0b5-67af160aef3e#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-66fcfb51d09f1a71f0b0-1"
+  },
+  {
+   "titel": "Støjvilkår efter vejledningen er tilstrækkelige – ingen yderligere støjdæmpning",
+   "gaeldende_praksis": "Er der fastsat støjvilkår i overensstemmelse med Miljøstyrelsens vejledning, lægger nævnet til grund, at virksomheden ikke giver væsentlige støjgener, når vilkårene overholdes. Nævnet finder i så fald ikke behov for yderligere støjdæmpende foranstaltninger eller støjvilkår [1214118d-17a8-4754-8d86-4c91b226f576#rs4] [799740dc-0fa2-4dae-8418-28c096096c1e#rs3] [309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs3] [6bdef7c6-ffed-49f0-ab33-2793ba9c14cf#rs8] [cc78db63-bfb0-4aca-b1ff-3c77a8776c22#rs3]. Der lægges vægt på, at grænserne er realistiske og kan overholdes [6bdef7c6-ffed-49f0-ab33-2793ba9c14cf#rs8] [cc78db63-bfb0-4aca-b1ff-3c77a8776c22#rs3] [87483227-d5f6-443e-b955-a46ce75444d8#rs3]. Øgede transporter til ejendommen ændrer ikke vurderingen, når de sker i dagtimerne ad asfalteret vej [11a9570d-113a-4c67-a0b5-67af160aef3e#rs3]. Spørgsmål om overholdelse af vilkårene og udokumenterede oplysninger om nye eller øgede gener henvises til kommunen som tilsynsmyndighed [799740dc-0fa2-4dae-8418-28c096096c1e#rs3] [f14379f3-648f-4c70-8d03-dcdca0641522#rs7] [1214118d-17a8-4754-8d86-4c91b226f576#rs4]. Begrundelserne er ofte kortfattede [309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs3].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "1214118d-17a8-4754-8d86-4c91b226f576#rs4",
+    "799740dc-0fa2-4dae-8418-28c096096c1e#rs3",
+    "11a9570d-113a-4c67-a0b5-67af160aef3e#rs3"
+   ],
+   "stoettende": [
+    "309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs3",
+    "6bdef7c6-ffed-49f0-ab33-2793ba9c14cf#rs8",
+    "cc78db63-bfb0-4aca-b1ff-3c77a8776c22#rs3",
+    "f14379f3-648f-4c70-8d03-dcdca0641522#rs7",
+    "87483227-d5f6-443e-b955-a46ce75444d8#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-66fcfb51d09f1a71f0b0-2"
+  },
+  {
+   "titel": "Vilkår om støjmåling/egenkontrol højst én gang årligt",
+   "gaeldende_praksis": "Efter praksis i godkendelsessager tilføjer nævnet et vilkår om, at virksomheden på tilsynsmyndighedens anmodning skal lade foretage støjmåling eller -beregning. Målingen kan højst kræves én gang årligt, medmindre særlige forhold gør sig gældende. Den skal være akkrediteret eller certificeret og betales af virksomheden [add053ef-ad42-4bc2-b30c-08e4ae111dad#rs5] [87483227-d5f6-443e-b955-a46ce75444d8#rs3] [e86c6ebb-7fce-4ff9-8e83-671357227e24#rs3]. Vilkåret tilføjes også, hvor støjgrænserne i øvrigt ikke ændres [87483227-d5f6-443e-b955-a46ce75444d8#rs3]. Det er særligt begrundet ved bolignær placering [9755781a-e8b4-44c5-abba-d03618c62d6f#rs4]. Det samme ses i en sag om kyllingeproduktion, men udsagnet herfra bygger på et ikke-verificeret citat [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs3]. Alle afgørelserne er fra 2009, og input indeholder ingen nyere bekræftelse.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "add053ef-ad42-4bc2-b30c-08e4ae111dad#rs5",
+    "9755781a-e8b4-44c5-abba-d03618c62d6f#rs4",
+    "e86c6ebb-7fce-4ff9-8e83-671357227e24#rs3"
+   ],
+   "stoettende": [
+    "87483227-d5f6-443e-b955-a46ce75444d8#rs3",
+    "60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-66fcfb51d09f1a71f0b0-3"
+  },
+  {
+   "titel": "Lempelse eller overskridelse af støjgrænser ved kortvarige, nødvendige aktiviteter",
+   "gaeldende_praksis": "Støjvejledningen åbner for at lempe grænseværdierne for sæsonbetonede aktiviteter under forsvarlige forhold. Nævnet har accepteret lempede støjkrav på et biogasanlæg i en kampagneperiode på 14 dage om efteråret. Nævnet lagde vægt på, at perioden var kort, at udendørs ophold på den årstid er begrænset, og at de berørte ejendomme var landbrugsejendomme i høstperioden med generelt høj aktivitet. Under normal drift overholdtes kravene [b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs3]. En tilladt overskridelse af støjgrænserne ved indfangning og afhentning af kyllinger er godtaget. Af hensyn til naboerne skal den dog suppleres med skriftlig advisering af de nærmeste naboer 2-3 uger i forvejen med kopi til kommunen [e86c6ebb-7fce-4ff9-8e83-671357227e24#rs3] [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs3]. Det sidstnævnte udsagn er ikke citatverificeret. Omvendt har nævnet begrænset gyllehåndtering i tid. Omrøring, pumpning og transport af gylle måtte ikke ske på lørdage, søn- og helligdage, fordi håndteringen giver kortvarige, men store gener og kan planlægges [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs5]. Nævnet har desuden bemærket, at kommunen efter omstændighederne kan godkende afvigelser fra de vejledende grænser, fx med henvisning til retningslinjer for grovvarebranchen [834a2d27-bc00-4390-b9df-749319e22c37#rs2]. Praksis er sparsom og meget afhængig af konkrete forhold: periodens længde, årstid, karakteren af de berørte ejendomme og om aktiviteten kan planlægges.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "b024e383-5df5-4abd-a0c6-8ef4ba085a3b#rs3",
+    "e86c6ebb-7fce-4ff9-8e83-671357227e24#rs3"
+   ],
+   "stoettende": [
+    "60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs3",
+    "a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs5",
+    "834a2d27-bc00-4390-b9df-749319e22c37#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-66fcfb51d09f1a71f0b0-4"
+  },
+  {
+   "titel": "Transport på offentlig vej kan ikke reguleres i miljøgodkendelsen",
+   "gaeldende_praksis": "Miljøbeskyttelsesloven giver ikke hjemmel til i en miljøgodkendelse at regulere færdsel og transport på offentlig vej. Det omfatter køreruter, trafiksikkerhed og støj- og støvgener fra transporter. Færdslen reguleres af politiet efter færdselsloven [1214118d-17a8-4754-8d86-4c91b226f576#rs5] [1f47877c-ab51-4739-95c1-9404f23a7ebf#rs4] [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs3] [5629fb6b-9df3-460e-9116-37e9134d8578#rs5]. Godkendelsen kan alene regulere til- og frakørselsforhold fra ejendommen, herunder bestemte adgangsveje og tidspunkter for til- og frakørsel [71478f01-b1f7-4240-bf81-57bd2400513e#rs6] [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs3] [5629fb6b-9df3-460e-9116-37e9134d8578#rs5]. Et vilkår om transport i tætlukkede containere af hensyn til lugt langs ruten blev derfor ophævet [71478f01-b1f7-4240-bf81-57bd2400513e#rs6]. Gylletransport på offentlig vej kan heller ikke begrunde afslag på en lokaliseringsgodkendelse [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs6]. Antallet og tidspunktet af transporter kan dog indgå i vurderingen af støjen fra anlægget [1f47877c-ab51-4739-95c1-9404f23a7ebf#rs4].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "71478f01-b1f7-4240-bf81-57bd2400513e#rs6",
+    "4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs3",
+    "5629fb6b-9df3-460e-9116-37e9134d8578#rs5"
+   ],
+   "stoettende": [
+    "1214118d-17a8-4754-8d86-4c91b226f576#rs5",
+    "1f47877c-ab51-4739-95c1-9404f23a7ebf#rs4",
+    "a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs6"
+   ],
+   "afvigende": [],
+   "id": "pl-66fcfb51d09f1a71f0b0-5"
+  }
+ ]
+}

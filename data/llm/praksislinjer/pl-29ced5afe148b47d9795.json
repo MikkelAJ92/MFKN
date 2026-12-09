@@ -8,95 +8,77 @@
  },
  "antal_udsagn": 10,
  "input_ids": [
-  "b1df632f-582f-4897-a115-80112c9b8d92#rs2",
-  "f676d1d1-b89f-46a1-9b0c-fbccd7ba3504#rs1",
-  "e7b70b6e-bab8-45d2-be5f-d190dd2f0f9f#rs1",
   "015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs1",
   "015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs2",
   "23cfda6b-54be-4433-bf26-aff46cdb1398#rs1",
-  "d23e0119-fe15-40ac-9c66-a9742c0cddf9#rs1",
-  "b68011e3-0b81-4fa1-9b5c-0c2b213e6a25#rs1",
   "72d162cc-5ada-4c6c-8c74-19ac1f4a28f2#rs1",
-  "ae32c41a-481a-459c-bc64-e003a61049ab#rs3"
+  "ae32c41a-481a-459c-bc64-e003a61049ab#rs3",
+  "b1df632f-582f-4897-a115-80112c9b8d92#rs2",
+  "b68011e3-0b81-4fa1-9b5c-0c2b213e6a25#rs1",
+  "d23e0119-fe15-40ac-9c66-a9742c0cddf9#rs1",
+  "e7b70b6e-bab8-45d2-be5f-d190dd2f0f9f#rs1",
+  "f676d1d1-b89f-46a1-9b0c-fbccd7ba3504#rs1"
  ],
- "input_hash": "237bfcb48ed9d8ca",
+ "input_hash": "f58262e7c4076b31",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_016EDRac9R7x28FsdzjTr4jH",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 5321,
-  "output_tokens": 2410,
+  "input_tokens": 5757,
+  "output_tokens": 3511,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T18:13:50",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Ingen klageadgang over kommunens afgørelser om hel eller delvis udtræden af spildevandsforsyningsselskab (spildevandsbekendtgørelsens § 16)\",\"gaeldende_praksis\":\"Nævnet afviser konsekvent klager over kommunalbestyrelsens afgørelser om hel eller delvis udtræden af et spildevandsforsyningsselskab, dvs. fritagelse for tilslutningspligt [U1][U2][U3][U6][U9]. Begrundelsen er, at disse afgørelser træffes som led i administrationen af spildevandsplanen. Da spildevandsbekendtgørelsen ikke indeholder særlige klageregler for § 16, gælder miljøbeskyttelseslovens klageregler for spildevandsplanlægningen. Efter dem kan hverken spildevandsplanen eller afgørelser om tilslutningspligt påklages til anden administrativ myndighed [U1][U3][U6][U9][U10]. Det gælder både afslag på fuld udtræden og afslag på delvis udtræden for en virksomhedsejendom [U6][U9]. Det gælder også kommunens beslutning om, hvor store dele af en virksomheds spildevand der skal tilledes spildevandssystemet [U4]. Nævnet afviser ligeledes at behandle klagepunkter om udtræden, når de rejses i forbindelse med et tillæg til spildevandsplanen. Her henviser nævnet til, at udtrådte ejendomme indføres i spildevandsplanen efter § 16, stk. 3 [U10]. Det afgørende er, at klagen reelt angår spørgsmålet om udtræden eller fritagelse for tilslutningspligt. De konkrete omstændigheder i sagen har ikke haft betydning for udfaldet.\",\"udvikling\":\"I afgørelserne fra januar 2017 henvises til miljøbeskyttelseslovens § 32, stk. 4 [U1][U2][U3]. Fra december 2017 henvises til § 32, stk. 3 [U4][U6][U9][U10]. Spildevandsbekendtgørelsen er samtidig skiftet fra bkg. nr. 726/2016 til bkg. nr. 1469/2017 [U4][U6]. Skiftet afspejler en ændret paragrafnummerering og ikke en ændring af nævnets praksis. Resultatet og begrundelsen er uændrede fra 2017 til 2023.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U6\",\"U9\",\"U4\"],\"stoettende\":[\"U1\",\"U2\",\"U3\",\"U10\"],\"afvigende\":[]},{\"titel\":\"Ingen klageadgang over påbud om kloaktilslutning af ejendom omfattet af tilslutningspligten\",\"gaeldende_praksis\":\"Nævnet afviser klager over kommunale påbud om kloaktilslutning af ejendomme, der efter spildevandsplanen er omfattet af tilslutningspligten [U7][U8]. Begrundelsen er, at det fastlægges gennem spildevandsplanlægningen, hvilke ejendomme der er omfattet af tilslutningspligten. Afgørelser om tilslutningspligt efter miljøbeskyttelseslovens § 28, stk. 4, kan på samme måde som vedtagelsen af spildevandsplanen ikke påklages til anden administrativ myndighed, jf. § 32, stk. 3. Det gælder også påbud om den fysiske tilslutning [U7][U8]. Nævnet behandler heller ikke et klagepunkt om, at kommunen i et tillæg til spildevandsplanen burde have meddelt påbud om kloaktilslutning [U10]. Det afgørende faktum er, at ejendommen er omfattet af kloakering eller tilslutningspligt efter spildevandsplanen.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U7\",\"U8\"],\"stoettende\":[\"U10\"],\"afvigende\":[]},{\"titel\":\"Vilkår i spildevandstilladelse om afgrænsning af spildevand og affald ved de facto delvis udtræden\",\"gaeldende_praksis\":\"Nævnet har i én afgørelse godkendt et vilkår i en spildevandstilladelse om, at virksomheden skulle udarbejde en handlingsplan for opdeling af spildevandet i delstrømme, så det blev klarlagt, hvad der er spildevand, og hvad der er affald [U5]. Nævnet lagde vægt på, at virksomheden ved at aflevere spildevand og ikke kun affald til et biogasanlæg reelt var delvist udtrådt af spildevandsforsyningsselskabet uden kommunens tilladelse. Da udtræden kun kan tillades af kommunalbestyrelsen, når de nærmere forudsætninger er opfyldt, er det væsentligt for kommunen at undersøge og kvalificere virksomhedens spildevandsstrømme [U5]. Praksis er sparsom og bygger på de konkrete forhold i sagen.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på en afgørelse fra 2017 og er ikke bekræftet siden.\",\"ledende\":[\"U5\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Ingen klageadgang over afgørelser om hel eller delvis udtræden af spildevandsforsyningsselskab (spildevandsbekendtgørelsens § 16)\",\"gaeldende_praksis\":\"Nævnet har konsekvent afvist at behandle klager over kommunalbestyrelsens afgørelser om hel eller delvis udtræden af et spildevandsforsyningsselskab, dvs. fritagelse for tilslutningspligten. Begrundelsen er den samme i alle sager. Afgørelsen træffes som led i administrationen af spildevandsplanen [b1df632f-582f-4897-a115-80112c9b8d92#rs2] [e7b70b6e-bab8-45d2-be5f-d190dd2f0f9f#rs1] [f676d1d1-b89f-46a1-9b0c-fbccd7ba3504#rs1]. Spildevandsbekendtgørelsen indeholder ingen særlige klageregler for § 16, og derfor gælder miljøbeskyttelseslovens klageregler for spildevandsplanlægningen [23cfda6b-54be-4433-bf26-aff46cdb1398#rs1] [ae32c41a-481a-459c-bc64-e003a61049ab#rs3]. Efter disse regler kan hverken spildevandsplanen eller afgørelser om tilslutningspligten påklages til anden administrativ myndighed [23cfda6b-54be-4433-bf26-aff46cdb1398#rs1] [72d162cc-5ada-4c6c-8c74-19ac1f4a28f2#rs1]. Nævnet henviser i flere sager til miljøbeskyttelseslovens § 32, stk. 4 [b1df632f-582f-4897-a115-80112c9b8d92#rs2] [e7b70b6e-bab8-45d2-be5f-d190dd2f0f9f#rs1] [f676d1d1-b89f-46a1-9b0c-fbccd7ba3504#rs1] og i én sag til § 32, stk. 3 [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs1]. Henvisningen ændrer ikke resultatet. Klageafskæringen gælder uanset ansøgerens forhold. Den omfatter afslag på ansøgninger om hel eller delvis udtræden, også for virksomhedsejendomme [72d162cc-5ada-4c6c-8c74-19ac1f4a28f2#rs1] [23cfda6b-54be-4433-bf26-aff46cdb1398#rs1]. Den omfatter også kommunens beslutning om, hvor store dele af en virksomheds spildevand der skal tilledes spildevandssystemet [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs1]. Afgørende er alene, om klagen reelt angår udtræden eller tilslutningspligt. Nævnet har i den forbindelse peget på Ankestyrelsen som tilsynsmyndighed, som sagen i stedet kan indbringes for [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs1]. Klagepunkter om udtræden, der rejses i en klage over spildevandsplanlægning, afvises ligeledes [ae32c41a-481a-459c-bc64-e003a61049ab#rs3].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"72d162cc-5ada-4c6c-8c74-19ac1f4a28f2#rs1\",\"23cfda6b-54be-4433-bf26-aff46cdb1398#rs1\",\"b1df632f-582f-4897-a115-80112c9b8d92#rs2\"],\"stoettende\":[\"e7b70b6e-bab8-45d2-be5f-d190dd2f0f9f#rs1\",\"f676d1d1-b89f-46a1-9b0c-fbccd7ba3504#rs1\",\"015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs1\",\"ae32c41a-481a-459c-bc64-e003a61049ab#rs3\"],\"afvigende\":[]},{\"titel\":\"Ingen klageadgang over påbud om kloaktilslutning (tilslutningspligt efter miljøbeskyttelseslovens § 28, stk. 4)\",\"gaeldende_praksis\":\"Nævnet har afvist klager over kommunale påbud om tilslutning af spildevand til offentlig spildevandsledning. Det gælder, når ejendommen er omfattet af kloakering eller tilslutningspligt efter kommunens spildevandsplan [d23e0119-fe15-40ac-9c66-a9742c0cddf9#rs1] [b68011e3-0b81-4fa1-9b5c-0c2b213e6a25#rs1]. Hvilke ejendomme der er omfattet af tilslutningspligten, afgøres gennem spildevandsplanlægningen [d23e0119-fe15-40ac-9c66-a9742c0cddf9#rs1]. Afgørelser om tilslutningspligt efter § 28, stk. 4, herunder påbud om fysisk kloaktilslutning, kan derfor ikke påklages til anden administrativ myndighed. Det svarer til, at vedtagelsen af spildevandsplanen ikke kan påklages [b68011e3-0b81-4fa1-9b5c-0c2b213e6a25#rs1]. Nævnet støtter sig også her på, at spildevandsbekendtgørelsen ikke indeholder særlige klageregler for § 16, så miljøbeskyttelseslovens klageregler for spildevandsplanlægning gælder [b68011e3-0b81-4fa1-9b5c-0c2b213e6a25#rs1] [ae32c41a-481a-459c-bc64-e003a61049ab#rs3]. Det samme gælder, hvis en klager gør gældende, at kommunen i forbindelse med spildevandsplanlægningen burde have meddelt påbud om tilslutning [ae32c41a-481a-459c-bc64-e003a61049ab#rs3]. Praksis er konsistent, men bygger på relativt få afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"b68011e3-0b81-4fa1-9b5c-0c2b213e6a25#rs1\",\"d23e0119-fe15-40ac-9c66-a9742c0cddf9#rs1\"],\"stoettende\":[\"ae32c41a-481a-459c-bc64-e003a61049ab#rs3\"],\"afvigende\":[]},{\"titel\":\"Vilkår i spildevandstilladelse om afgrænsning af spildevand og affald ved de facto delvis udtræden\",\"gaeldende_praksis\":\"Nævnet har i én sag stadfæstet et vilkår i en spildevandstilladelse. Vilkåret pålagde virksomheden at udarbejde en handlingsplan for opdeling af spildevandet i delstrømme med henblik på at afgrænse spildevand og affald [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs2]. Nævnet lagde vægt på, at tilladelse til udtræden af spildevandsforsyningsselskabet alene kan meddeles af kommunalbestyrelsen, når nærmere forudsætninger er opfyldt. Derfor er det væsentligt for kommunen at undersøge og kvalificere virksomhedens spildevandsstrømme, og vilkåret blev anset for egnet hertil [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs2]. De afgørende fakta var, at virksomheden afleverede ikke kun affald, men også spildevand til et biogasanlæg. Virksomheden var dermed delvist udtrådt uden kommunens tilladelse [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs2]. Praksis er sparsom og knyttet til de konkrete forhold.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Ingen klageadgang over kommunens afgørelser om hel eller delvis udtræden af spildevandsforsyningsselskab (spildevandsbekendtgørelsens § 16)",
-   "gaeldende_praksis": "Nævnet afviser konsekvent klager over kommunalbestyrelsens afgørelser om hel eller delvis udtræden af et spildevandsforsyningsselskab, dvs. fritagelse for tilslutningspligt [b1df632f-582f-4897-a115-80112c9b8d92#rs2][f676d1d1-b89f-46a1-9b0c-fbccd7ba3504#rs1][e7b70b6e-bab8-45d2-be5f-d190dd2f0f9f#rs1][23cfda6b-54be-4433-bf26-aff46cdb1398#rs1][72d162cc-5ada-4c6c-8c74-19ac1f4a28f2#rs1]. Begrundelsen er, at disse afgørelser træffes som led i administrationen af spildevandsplanen. Da spildevandsbekendtgørelsen ikke indeholder særlige klageregler for § 16, gælder miljøbeskyttelseslovens klageregler for spildevandsplanlægningen. Efter dem kan hverken spildevandsplanen eller afgørelser om tilslutningspligt påklages til anden administrativ myndighed [b1df632f-582f-4897-a115-80112c9b8d92#rs2][e7b70b6e-bab8-45d2-be5f-d190dd2f0f9f#rs1][23cfda6b-54be-4433-bf26-aff46cdb1398#rs1][72d162cc-5ada-4c6c-8c74-19ac1f4a28f2#rs1][ae32c41a-481a-459c-bc64-e003a61049ab#rs3]. Det gælder både afslag på fuld udtræden og afslag på delvis udtræden for en virksomhedsejendom [23cfda6b-54be-4433-bf26-aff46cdb1398#rs1][72d162cc-5ada-4c6c-8c74-19ac1f4a28f2#rs1]. Det gælder også kommunens beslutning om, hvor store dele af en virksomheds spildevand der skal tilledes spildevandssystemet [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs1]. Nævnet afviser ligeledes at behandle klagepunkter om udtræden, når de rejses i forbindelse med et tillæg til spildevandsplanen. Her henviser nævnet til, at udtrådte ejendomme indføres i spildevandsplanen efter § 16, stk. 3 [ae32c41a-481a-459c-bc64-e003a61049ab#rs3]. Det afgørende er, at klagen reelt angår spørgsmålet om udtræden eller fritagelse for tilslutningspligt. De konkrete omstændigheder i sagen har ikke haft betydning for udfaldet.",
-   "udvikling": "I afgørelserne fra januar 2017 henvises til miljøbeskyttelseslovens § 32, stk. 4 [b1df632f-582f-4897-a115-80112c9b8d92#rs2][f676d1d1-b89f-46a1-9b0c-fbccd7ba3504#rs1][e7b70b6e-bab8-45d2-be5f-d190dd2f0f9f#rs1]. Fra december 2017 henvises til § 32, stk. 3 [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs1][23cfda6b-54be-4433-bf26-aff46cdb1398#rs1][72d162cc-5ada-4c6c-8c74-19ac1f4a28f2#rs1][ae32c41a-481a-459c-bc64-e003a61049ab#rs3]. Spildevandsbekendtgørelsen er samtidig skiftet fra bkg. nr. 726/2016 til bkg. nr. 1469/2017 [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs1][23cfda6b-54be-4433-bf26-aff46cdb1398#rs1]. Skiftet afspejler en ændret paragrafnummerering og ikke en ændring af nævnets praksis. Resultatet og begrundelsen er uændrede fra 2017 til 2023.",
+   "titel": "Ingen klageadgang over afgørelser om hel eller delvis udtræden af spildevandsforsyningsselskab (spildevandsbekendtgørelsens § 16)",
+   "gaeldende_praksis": "Nævnet har konsekvent afvist at behandle klager over kommunalbestyrelsens afgørelser om hel eller delvis udtræden af et spildevandsforsyningsselskab, dvs. fritagelse for tilslutningspligten. Begrundelsen er den samme i alle sager. Afgørelsen træffes som led i administrationen af spildevandsplanen [b1df632f-582f-4897-a115-80112c9b8d92#rs2] [e7b70b6e-bab8-45d2-be5f-d190dd2f0f9f#rs1] [f676d1d1-b89f-46a1-9b0c-fbccd7ba3504#rs1]. Spildevandsbekendtgørelsen indeholder ingen særlige klageregler for § 16, og derfor gælder miljøbeskyttelseslovens klageregler for spildevandsplanlægningen [23cfda6b-54be-4433-bf26-aff46cdb1398#rs1] [ae32c41a-481a-459c-bc64-e003a61049ab#rs3]. Efter disse regler kan hverken spildevandsplanen eller afgørelser om tilslutningspligten påklages til anden administrativ myndighed [23cfda6b-54be-4433-bf26-aff46cdb1398#rs1] [72d162cc-5ada-4c6c-8c74-19ac1f4a28f2#rs1]. Nævnet henviser i flere sager til miljøbeskyttelseslovens § 32, stk. 4 [b1df632f-582f-4897-a115-80112c9b8d92#rs2] [e7b70b6e-bab8-45d2-be5f-d190dd2f0f9f#rs1] [f676d1d1-b89f-46a1-9b0c-fbccd7ba3504#rs1] og i én sag til § 32, stk. 3 [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs1]. Henvisningen ændrer ikke resultatet. Klageafskæringen gælder uanset ansøgerens forhold. Den omfatter afslag på ansøgninger om hel eller delvis udtræden, også for virksomhedsejendomme [72d162cc-5ada-4c6c-8c74-19ac1f4a28f2#rs1] [23cfda6b-54be-4433-bf26-aff46cdb1398#rs1]. Den omfatter også kommunens beslutning om, hvor store dele af en virksomheds spildevand der skal tilledes spildevandssystemet [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs1]. Afgørende er alene, om klagen reelt angår udtræden eller tilslutningspligt. Nævnet har i den forbindelse peget på Ankestyrelsen som tilsynsmyndighed, som sagen i stedet kan indbringes for [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs1]. Klagepunkter om udtræden, der rejses i en klage over spildevandsplanlægning, afvises ligeledes [ae32c41a-481a-459c-bc64-e003a61049ab#rs3].",
+   "udvikling": null,
    "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "23cfda6b-54be-4433-bf26-aff46cdb1398#rs1",
     "72d162cc-5ada-4c6c-8c74-19ac1f4a28f2#rs1",
-    "015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs1"
+    "23cfda6b-54be-4433-bf26-aff46cdb1398#rs1",
+    "b1df632f-582f-4897-a115-80112c9b8d92#rs2"
    ],
    "stoettende": [
-    "b1df632f-582f-4897-a115-80112c9b8d92#rs2",
-    "f676d1d1-b89f-46a1-9b0c-fbccd7ba3504#rs1",
     "e7b70b6e-bab8-45d2-be5f-d190dd2f0f9f#rs1",
+    "f676d1d1-b89f-46a1-9b0c-fbccd7ba3504#rs1",
+    "015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs1",
     "ae32c41a-481a-459c-bc64-e003a61049ab#rs3"
    ],
    "afvigende": [],
-   "id": "pl-29ced5afe148b47d9795-1",
-   "periode_fra": "2017-01-12",
-   "periode_til": "2023-10-25",
-   "senest_bekraeftet": "2023-10-25",
-   "lovskift_efter": []
+   "id": "pl-29ced5afe148b47d9795-1"
   },
   {
-   "titel": "Ingen klageadgang over påbud om kloaktilslutning af ejendom omfattet af tilslutningspligten",
-   "gaeldende_praksis": "Nævnet afviser klager over kommunale påbud om kloaktilslutning af ejendomme, der efter spildevandsplanen er omfattet af tilslutningspligten [d23e0119-fe15-40ac-9c66-a9742c0cddf9#rs1][b68011e3-0b81-4fa1-9b5c-0c2b213e6a25#rs1]. Begrundelsen er, at det fastlægges gennem spildevandsplanlægningen, hvilke ejendomme der er omfattet af tilslutningspligten. Afgørelser om tilslutningspligt efter miljøbeskyttelseslovens § 28, stk. 4, kan på samme måde som vedtagelsen af spildevandsplanen ikke påklages til anden administrativ myndighed, jf. § 32, stk. 3. Det gælder også påbud om den fysiske tilslutning [d23e0119-fe15-40ac-9c66-a9742c0cddf9#rs1][b68011e3-0b81-4fa1-9b5c-0c2b213e6a25#rs1]. Nævnet behandler heller ikke et klagepunkt om, at kommunen i et tillæg til spildevandsplanen burde have meddelt påbud om kloaktilslutning [ae32c41a-481a-459c-bc64-e003a61049ab#rs3]. Det afgørende faktum er, at ejendommen er omfattet af kloakering eller tilslutningspligt efter spildevandsplanen.",
+   "titel": "Ingen klageadgang over påbud om kloaktilslutning (tilslutningspligt efter miljøbeskyttelseslovens § 28, stk. 4)",
+   "gaeldende_praksis": "Nævnet har afvist klager over kommunale påbud om tilslutning af spildevand til offentlig spildevandsledning. Det gælder, når ejendommen er omfattet af kloakering eller tilslutningspligt efter kommunens spildevandsplan [d23e0119-fe15-40ac-9c66-a9742c0cddf9#rs1] [b68011e3-0b81-4fa1-9b5c-0c2b213e6a25#rs1]. Hvilke ejendomme der er omfattet af tilslutningspligten, afgøres gennem spildevandsplanlægningen [d23e0119-fe15-40ac-9c66-a9742c0cddf9#rs1]. Afgørelser om tilslutningspligt efter § 28, stk. 4, herunder påbud om fysisk kloaktilslutning, kan derfor ikke påklages til anden administrativ myndighed. Det svarer til, at vedtagelsen af spildevandsplanen ikke kan påklages [b68011e3-0b81-4fa1-9b5c-0c2b213e6a25#rs1]. Nævnet støtter sig også her på, at spildevandsbekendtgørelsen ikke indeholder særlige klageregler for § 16, så miljøbeskyttelseslovens klageregler for spildevandsplanlægning gælder [b68011e3-0b81-4fa1-9b5c-0c2b213e6a25#rs1] [ae32c41a-481a-459c-bc64-e003a61049ab#rs3]. Det samme gælder, hvis en klager gør gældende, at kommunen i forbindelse med spildevandsplanlægningen burde have meddelt påbud om tilslutning [ae32c41a-481a-459c-bc64-e003a61049ab#rs3]. Praksis er konsistent, men bygger på relativt få afgørelser.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "d23e0119-fe15-40ac-9c66-a9742c0cddf9#rs1",
-    "b68011e3-0b81-4fa1-9b5c-0c2b213e6a25#rs1"
+    "b68011e3-0b81-4fa1-9b5c-0c2b213e6a25#rs1",
+    "d23e0119-fe15-40ac-9c66-a9742c0cddf9#rs1"
    ],
    "stoettende": [
     "ae32c41a-481a-459c-bc64-e003a61049ab#rs3"
    ],
    "afvigende": [],
-   "id": "pl-29ced5afe148b47d9795-2",
-   "periode_fra": "2019-11-27",
-   "periode_til": "2023-10-25",
-   "senest_bekraeftet": "2023-10-25",
-   "lovskift_efter": []
+   "id": "pl-29ced5afe148b47d9795-2"
   },
   {
    "titel": "Vilkår i spildevandstilladelse om afgrænsning af spildevand og affald ved de facto delvis udtræden",
-   "gaeldende_praksis": "Nævnet har i én afgørelse godkendt et vilkår i en spildevandstilladelse om, at virksomheden skulle udarbejde en handlingsplan for opdeling af spildevandet i delstrømme, så det blev klarlagt, hvad der er spildevand, og hvad der er affald [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs2]. Nævnet lagde vægt på, at virksomheden ved at aflevere spildevand og ikke kun affald til et biogasanlæg reelt var delvist udtrådt af spildevandsforsyningsselskabet uden kommunens tilladelse. Da udtræden kun kan tillades af kommunalbestyrelsen, når de nærmere forudsætninger er opfyldt, er det væsentligt for kommunen at undersøge og kvalificere virksomhedens spildevandsstrømme [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs2]. Praksis er sparsom og bygger på de konkrete forhold i sagen.",
+   "gaeldende_praksis": "Nævnet har i én sag stadfæstet et vilkår i en spildevandstilladelse. Vilkåret pålagde virksomheden at udarbejde en handlingsplan for opdeling af spildevandet i delstrømme med henblik på at afgrænse spildevand og affald [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs2]. Nævnet lagde vægt på, at tilladelse til udtræden af spildevandsforsyningsselskabet alene kan meddeles af kommunalbestyrelsen, når nærmere forudsætninger er opfyldt. Derfor er det væsentligt for kommunen at undersøge og kvalificere virksomhedens spildevandsstrømme, og vilkåret blev anset for egnet hertil [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs2]. De afgørende fakta var, at virksomheden afleverede ikke kun affald, men også spildevand til et biogasanlæg. Virksomheden var dermed delvist udtrådt uden kommunens tilladelse [015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs2]. Praksis er sparsom og knyttet til de konkrete forhold.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger alene på en afgørelse fra 2017 og er ikke bekræftet siden.",
    "ledende": [
     "015ba9be-f3af-415e-aa3f-f6cf7b4e501d#rs2"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-29ced5afe148b47d9795-3",
-   "periode_fra": "2017-12-14",
-   "periode_til": "2017-12-14",
-   "senest_bekraeftet": "2017-12-14",
-   "lovskift_efter": []
+   "id": "pl-29ced5afe148b47d9795-3"
   }
  ]
 }

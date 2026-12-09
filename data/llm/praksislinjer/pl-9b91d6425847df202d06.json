@@ -6,82 +6,65 @@
   "key": "planloven § 11 e",
   "klynge": null
  },
- "antal_udsagn": 3,
+ "antal_udsagn": 4,
  "input_ids": [
+  "1261e3de-903e-436c-82e4-9bf8e3cecc7f#rs6",
   "635ba7ac-aa50-4136-9b1c-b2bdf0b8b8df#rs3",
-  "930f40a8-5574-4094-bda8-b17e3743c0b0#rs1",
-  "1261e3de-903e-436c-82e4-9bf8e3cecc7f#rs6"
+  "7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs3",
+  "930f40a8-5574-4094-bda8-b17e3743c0b0#rs1"
  ],
- "input_hash": "0260467f990fa57d",
+ "input_hash": "3349537d33d27ed0",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1185,
-  "output_tokens": 1947,
+  "input_tokens": 2191,
+  "output_tokens": 2470,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Redegørelsen efter § 11 e — omfang ved kommuneplantillæg og manglende bindende virkning for lokalplanlægningen\",\"gaeldende_praksis\":\"Nævnet har fastslået, at redegørelsen til et kommuneplantillæg kun skal indeholde oplysningerne i § 11 e, stk. 1, i det omfang de er relevante for tillæggets emne og for forståelsen af tillægget i forhold til den samlede kommuneplan [1261e3de-903e-436c-82e4-9bf8e3cecc7f#rs6]. Det afgørende er, at der er tale om et tillæg og ikke en samlet kommuneplan. Nævnet har desuden lagt til grund, at kommuneplanens redegørelse som udgangspunkt ikke er bindende for lokalplanlægningen [635ba7ac-aa50-4136-9b1c-b2bdf0b8b8df#rs3]. Udsagnet om tillæg er supplerende og kortfattet, og praksis er sparsom. Den fremgår af to afgørelser, der belyser hver sin side af redegørelsens rolle.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger kun på afgørelser fra 2014 og 2015 og er ikke bekræftet senere.\",\"ledende\":[\"1261e3de-903e-436c-82e4-9bf8e3cecc7f#rs6\"],\"stoettende\":[\"635ba7ac-aa50-4136-9b1c-b2bdf0b8b8df#rs3\"],\"afvigende\":[]},{\"titel\":\"Kommuneplanrammer med betinget adgang til højere byggeri — kommunens vurdering ved lokalplanlægningen\",\"gaeldende_praksis\":\"Hvis en kommuneplanramme fastsætter en etageantal (1½ etage), men tillader op til 2 etager, hvis terrænforholdene taler for det, overlader rammen det til kommunens egen vurdering ved lokalplanlægningen, om der skal fastsættes bestemmelser om byggeri i op til 2 etager. En lokalplan, der tillader 2 etager, er derfor ikke i strid med rammen [635ba7ac-aa50-4136-9b1c-b2bdf0b8b8df#rs3]. Det afgørende var, at rammen selv indeholdt en betinget adgang til højere byggeri, og at kommunen havde besluttet at udnytte den. Praksis hviler på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på en afgørelse fra 2014.\",\"ledende\":[\"635ba7ac-aa50-4136-9b1c-b2bdf0b8b8df#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Vandplaner som forudsætning for § 11, stk. 4, nr. 4, og § 11 e, stk. 1, nr. 4 — betydningen af ophævede vandplaner\",\"gaeldende_praksis\":\"Planlovens § 11, stk. 4, nr. 4, og § 11 e, stk. 1, nr. 4, forudsætter, at vandplanerne er gældende på tidspunktet for planvedtagelsen. Er vandplanerne ophævet forinden, kan en kommuneplan eller lokalplan ikke anses for vedtaget i strid med dem eller uden iagttagelse af redegørelseskravet [930f40a8-5574-4094-bda8-b17e3743c0b0#rs1]. Afgørende fakta var, at de statslige vandplaner var ophævet ved nævnets afgørelser af 6. december 2012, og at plangrundlaget først blev vedtaget den 24. april 2014. Praksis hviler på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger på en enkelt afgørelse fra 2014 knyttet til en konkret situation med ophævede vandplaner.\",\"ledende\":[\"930f40a8-5574-4094-bda8-b17e3743c0b0#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Krav til indholdet af kommuneplanens redegørelse efter § 11 e, stk. 1 (kommuneplantillæg og vandplaner)\",\"gaeldende_praksis\":\"Nævnet har ikke stillet strenge krav til redegørelsen efter planlovens § 11 e, stk. 1, og har i begge foreliggende sager givet klager ikke medhold. Ved et kommuneplantillæg skal redegørelsen kun indeholde oplysningerne i § 11 e, stk. 1, i det omfang de er relevante for tillæggets emne og for forståelsen af tillægget i forhold til den samlede kommuneplan [1261e3de-903e-436c-82e4-9bf8e3cecc7f#rs6]. I den konkrete sag fandt nævnet uden nærmere begrundelse, at redegørelsen i tilstrækkeligt omfang redegjorde for planens forudsætninger [1261e3de-903e-436c-82e4-9bf8e3cecc7f#rs6]. Om redegørelseskravet vedrørende vandplaner (§ 11 e, stk. 1, nr. 4) har nævnet lagt til grund, at kravet, ligesom § 11, stk. 4, nr. 4, forudsætter, at vandplanerne er gældende på tidspunktet for planvedtagelsen. Er vandplanerne ophævet inden vedtagelsen, kan planen ikke anses for vedtaget i strid med dem eller uden iagttagelse af redegørelseskravet [930f40a8-5574-4094-bda8-b17e3743c0b0#rs1]. Det afgørende var her, at de statslige vandplaner var ophævet ved nævnets afgørelser af 6. december 2012, mens plangrundlaget først blev vedtaget den 24. april 2014. Praksis er sparsom: hvert delspørgsmål er kun belyst ved én afgørelse, og vurderingen af redegørelsens tilstrækkelighed ved tillæg er ikke nærmere begrundet.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"930f40a8-5574-4094-bda8-b17e3743c0b0#rs1\"],\"stoettende\":[\"1261e3de-903e-436c-82e4-9bf8e3cecc7f#rs6\"],\"afvigende\":[]},{\"titel\":\"Redegørelsens manglende bindende virkning og fortolkning af kommuneplanrammer ved lokalplanlægning\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at kommuneplanens redegørelse som udgangspunkt ikke er bindende for lokalplanlægningen [635ba7ac-aa50-4136-9b1c-b2bdf0b8b8df#rs3]. En kommuneplanramme, der fastsætter 1½ etage, men tillader op til 2 etager, hvis terrænforholdene taler for det, overlader det til kommunens egen vurdering ved lokalplanlægningen, om der skal fastsættes bestemmelser om byggeri i op til 2 etager. En lokalplan, der tillader 2 etager, var derfor i overensstemmelse med rammerne [635ba7ac-aa50-4136-9b1c-b2bdf0b8b8df#rs3]. Afgørende var rammebestemmelsens formulering, som gav kommunen et skøn, og at kommunen havde besluttet at udnytte dette skøn. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"635ba7ac-aa50-4136-9b1c-b2bdf0b8b8df#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Utilstrækkelige kommuneplanretningslinjer for VVM-pligtige anlæg – hjemvisning efter ophævelse af kravet\",\"gaeldende_praksis\":\"Efter de dagældende regler skulle der foreligge forholdsvis præcise og detaljerede kommuneplanretningslinjer for et VVM-pligtigt anlæg. Generelle retningslinjer for placering af biogasanlæg og en blot konstatering af, at der kunne etableres et biogasanlæg, opfyldte ikke kravet i den dagældende § 11 g, stk. 1 [7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs3]. Nævnet undlod alligevel at hjemvise VVM-afgørelsen af formelle grunde [7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs3]. Det skyldtes tre forhold: pligten til kommuneplantillæg var ophævet med virkning fra 1. januar 2014, anlægget lå inden for gældende kommune- og lokalplan, og offentligheden var inddraget i fornødent omfang gennem en for-høring på 4 uger og en høring på 8 uger. Udfaldet beror således på en konkret vurdering af, om manglen har reel betydning, når lovkravet er bortfaldet. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs3\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Redegørelsen efter § 11 e — omfang ved kommuneplantillæg og manglende bindende virkning for lokalplanlægningen",
-   "gaeldende_praksis": "Nævnet har fastslået, at redegørelsen til et kommuneplantillæg kun skal indeholde oplysningerne i § 11 e, stk. 1, i det omfang de er relevante for tillæggets emne og for forståelsen af tillægget i forhold til den samlede kommuneplan [1261e3de-903e-436c-82e4-9bf8e3cecc7f#rs6]. Det afgørende er, at der er tale om et tillæg og ikke en samlet kommuneplan. Nævnet har desuden lagt til grund, at kommuneplanens redegørelse som udgangspunkt ikke er bindende for lokalplanlægningen [635ba7ac-aa50-4136-9b1c-b2bdf0b8b8df#rs3]. Udsagnet om tillæg er supplerende og kortfattet, og praksis er sparsom. Den fremgår af to afgørelser, der belyser hver sin side af redegørelsens rolle.",
+   "titel": "Krav til indholdet af kommuneplanens redegørelse efter § 11 e, stk. 1 (kommuneplantillæg og vandplaner)",
+   "gaeldende_praksis": "Nævnet har ikke stillet strenge krav til redegørelsen efter planlovens § 11 e, stk. 1, og har i begge foreliggende sager givet klager ikke medhold. Ved et kommuneplantillæg skal redegørelsen kun indeholde oplysningerne i § 11 e, stk. 1, i det omfang de er relevante for tillæggets emne og for forståelsen af tillægget i forhold til den samlede kommuneplan [1261e3de-903e-436c-82e4-9bf8e3cecc7f#rs6]. I den konkrete sag fandt nævnet uden nærmere begrundelse, at redegørelsen i tilstrækkeligt omfang redegjorde for planens forudsætninger [1261e3de-903e-436c-82e4-9bf8e3cecc7f#rs6]. Om redegørelseskravet vedrørende vandplaner (§ 11 e, stk. 1, nr. 4) har nævnet lagt til grund, at kravet, ligesom § 11, stk. 4, nr. 4, forudsætter, at vandplanerne er gældende på tidspunktet for planvedtagelsen. Er vandplanerne ophævet inden vedtagelsen, kan planen ikke anses for vedtaget i strid med dem eller uden iagttagelse af redegørelseskravet [930f40a8-5574-4094-bda8-b17e3743c0b0#rs1]. Det afgørende var her, at de statslige vandplaner var ophævet ved nævnets afgørelser af 6. december 2012, mens plangrundlaget først blev vedtaget den 24. april 2014. Praksis er sparsom: hvert delspørgsmål er kun belyst ved én afgørelse, og vurderingen af redegørelsens tilstrækkelighed ved tillæg er ikke nærmere begrundet.",
    "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger kun på afgørelser fra 2014 og 2015 og er ikke bekræftet senere.",
-   "ledende": [
-    "1261e3de-903e-436c-82e4-9bf8e3cecc7f#rs6"
-   ],
-   "stoettende": [
-    "635ba7ac-aa50-4136-9b1c-b2bdf0b8b8df#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-9b91d6425847df202d06-1",
-   "periode_fra": "2014-12-09",
-   "periode_til": "2015-04-10",
-   "senest_bekraeftet": "2015-04-10",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Kommuneplanrammer med betinget adgang til højere byggeri — kommunens vurdering ved lokalplanlægningen",
-   "gaeldende_praksis": "Hvis en kommuneplanramme fastsætter en etageantal (1½ etage), men tillader op til 2 etager, hvis terrænforholdene taler for det, overlader rammen det til kommunens egen vurdering ved lokalplanlægningen, om der skal fastsættes bestemmelser om byggeri i op til 2 etager. En lokalplan, der tillader 2 etager, er derfor ikke i strid med rammen [635ba7ac-aa50-4136-9b1c-b2bdf0b8b8df#rs3]. Det afgørende var, at rammen selv indeholdt en betinget adgang til højere byggeri, og at kommunen havde besluttet at udnytte den. Praksis hviler på én afgørelse.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger alene på en afgørelse fra 2014.",
-   "ledende": [
-    "635ba7ac-aa50-4136-9b1c-b2bdf0b8b8df#rs3"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-9b91d6425847df202d06-2",
-   "periode_fra": "2014-12-09",
-   "periode_til": "2014-12-09",
-   "senest_bekraeftet": "2014-12-09",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Vandplaner som forudsætning for § 11, stk. 4, nr. 4, og § 11 e, stk. 1, nr. 4 — betydningen af ophævede vandplaner",
-   "gaeldende_praksis": "Planlovens § 11, stk. 4, nr. 4, og § 11 e, stk. 1, nr. 4, forudsætter, at vandplanerne er gældende på tidspunktet for planvedtagelsen. Er vandplanerne ophævet forinden, kan en kommuneplan eller lokalplan ikke anses for vedtaget i strid med dem eller uden iagttagelse af redegørelseskravet [930f40a8-5574-4094-bda8-b17e3743c0b0#rs1]. Afgørende fakta var, at de statslige vandplaner var ophævet ved nævnets afgørelser af 6. december 2012, og at plangrundlaget først blev vedtaget den 24. april 2014. Praksis hviler på én afgørelse.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger på en enkelt afgørelse fra 2014 knyttet til en konkret situation med ophævede vandplaner.",
+   "styrke": "begyndende",
    "ledende": [
     "930f40a8-5574-4094-bda8-b17e3743c0b0#rs1"
    ],
+   "stoettende": [
+    "1261e3de-903e-436c-82e4-9bf8e3cecc7f#rs6"
+   ],
+   "afvigende": [],
+   "id": "pl-9b91d6425847df202d06-1"
+  },
+  {
+   "titel": "Redegørelsens manglende bindende virkning og fortolkning af kommuneplanrammer ved lokalplanlægning",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at kommuneplanens redegørelse som udgangspunkt ikke er bindende for lokalplanlægningen [635ba7ac-aa50-4136-9b1c-b2bdf0b8b8df#rs3]. En kommuneplanramme, der fastsætter 1½ etage, men tillader op til 2 etager, hvis terrænforholdene taler for det, overlader det til kommunens egen vurdering ved lokalplanlægningen, om der skal fastsættes bestemmelser om byggeri i op til 2 etager. En lokalplan, der tillader 2 etager, var derfor i overensstemmelse med rammerne [635ba7ac-aa50-4136-9b1c-b2bdf0b8b8df#rs3]. Afgørende var rammebestemmelsens formulering, som gav kommunen et skøn, og at kommunen havde besluttet at udnytte dette skøn. Linjen bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "635ba7ac-aa50-4136-9b1c-b2bdf0b8b8df#rs3"
+   ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-9b91d6425847df202d06-3",
-   "periode_fra": "2014-12-09",
-   "periode_til": "2014-12-09",
-   "senest_bekraeftet": "2014-12-09",
-   "lovskift_efter": []
+   "id": "pl-9b91d6425847df202d06-2"
+  },
+  {
+   "titel": "Utilstrækkelige kommuneplanretningslinjer for VVM-pligtige anlæg – hjemvisning efter ophævelse af kravet",
+   "gaeldende_praksis": "Efter de dagældende regler skulle der foreligge forholdsvis præcise og detaljerede kommuneplanretningslinjer for et VVM-pligtigt anlæg. Generelle retningslinjer for placering af biogasanlæg og en blot konstatering af, at der kunne etableres et biogasanlæg, opfyldte ikke kravet i den dagældende § 11 g, stk. 1 [7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs3]. Nævnet undlod alligevel at hjemvise VVM-afgørelsen af formelle grunde [7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs3]. Det skyldtes tre forhold: pligten til kommuneplantillæg var ophævet med virkning fra 1. januar 2014, anlægget lå inden for gældende kommune- og lokalplan, og offentligheden var inddraget i fornødent omfang gennem en for-høring på 4 uger og en høring på 8 uger. Udfaldet beror således på en konkret vurdering af, om manglen har reel betydning, når lovkravet er bortfaldet. Linjen bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "7842bc55-0983-4a5d-b7dd-82fa02b1da07#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-9b91d6425847df202d06-3"
   }
  ]
 }

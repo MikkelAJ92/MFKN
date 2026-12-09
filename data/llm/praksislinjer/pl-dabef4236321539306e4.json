@@ -6,80 +6,65 @@
   "key": "planloven § 25",
   "klynge": null
  },
- "antal_udsagn": 3,
+ "antal_udsagn": 4,
  "input_ids": [
-  "eb9ed210-f353-4b9c-b462-5cb2ebba542b#rs2",
   "4a2250ab-f709-4728-8b6a-8adab5414313#rs3",
-  "daf86e34-683f-4438-a875-4cf445c6ec64#rs4"
+  "5b0d74aa-c039-4271-9e95-fdda3f6ea55e#rs1",
+  "daf86e34-683f-4438-a875-4cf445c6ec64#rs4",
+  "eb9ed210-f353-4b9c-b462-5cb2ebba542b#rs2"
  ],
- "input_hash": "15deb5f780c16ce6",
+ "input_hash": "a5bab081694e119d",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1234,
-  "output_tokens": 1986,
+  "input_tokens": 2152,
+  "output_tokens": 2394,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Lokalplanforslag ændret efter høring – krav om fornyet offentliggørelse\",\"gaeldende_praksis\":\"Ændringer i et lokalplanforslag ved den endelige vedtagelse kræver kun ny offentliggørelse efter planlovens §§ 24-26, hvis ændringerne er så omfattende, at der reelt foreligger et helt nyt planforslag [daf86e34-683f-4438-a875-4cf445c6ec64#rs4]. Afgørende er, om planens hovedindhold er det samme som i det offentliggjorte forslag. En udvidelse af byggefeltet fra 33 x 33,5 m til 35 x 38 m kombineret med en reduktion af etageantallet fra 7 til 6 ændrede ikke hovedindholdet og udløste derfor ikke krav om fornyet høring [daf86e34-683f-4438-a875-4cf445c6ec64#rs4]. Praksis bygger på én afgørelse, og vurderingen afhænger af de konkrete ændringers omfang og karakter.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Linjen bygger kun på én afgørelse fra 2016, og der foreligger ingen nyere bekræftelse i materialet.\",\"ledende\":[\"daf86e34-683f-4438-a875-4cf445c6ec64#rs4\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Kredsen af personer og myndigheder med krav på underretning om lokalplanforslag\",\"gaeldende_praksis\":\"Planlovens krav om skriftlig underretning om lokalplanforslag omfatter ejere, lejere og brugere af ejendomme i planområdet. En myndighed, der ikke ejer ejendom i området, som fx stiftsøvrigheden, er ikke omfattet. Miljøvurderingsloven indeholder heller ikke krav om, at en afgørelse om ikke-miljøvurdering sendes til en sådan myndighed [4a2250ab-f709-4728-8b6a-8adab5414313#rs3]. I sagen var det afgørende, at stiftsøvrigheden ikke ejede ejendom i lokalplanområdet. Det indgik også, at stiftet faktisk var blevet orienteret om lokalplanforslaget [4a2250ab-f709-4728-8b6a-8adab5414313#rs3]. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på én afgørelse fra 2012 uden nyere bekræftelse.\",\"ledende\":[\"4a2250ab-f709-4728-8b6a-8adab5414313#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Kommunens adgang til at ændre kommuneplanen ved tillæg – vindmølleområder\",\"gaeldende_praksis\":\"En kommune kan til enhver tid beslutte at tilvejebringe ændringsforslag til eksisterende kommunale planer efter planlovens kapitel 6, når det findes planlægningsmæssigt relevant. Ønsket om at reservere arealer til vindmøller er et lovligt planlægningsmæssigt formål [eb9ed210-f353-4b9c-b462-5cb2ebba542b#rs2]. I sagen havde kommunen indkaldt ideer og forslag og gennemført en offentlighedsfase. Afgørelsen endte dog med ophævelse, og udsagnet har kun supplerende vægt. Praksis er derfor sparsom og bør anvendes med forsigtighed.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på én afgørelse fra 2012 med supplerende vægt uden nyere bekræftelse.\",\"ledende\":[\"eb9ed210-f353-4b9c-b462-5cb2ebba542b#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Plantillæg, der fraviger gældende planretningslinjer – adgang og krav til forslagets klarhed\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at et plantillæg kan ændre gældende planlægning, herunder fravige generelle retningslinjer, når det tilvejebringes efter planlovens regler om offentliggørelse. Det gælder også et VVM-regionplantillæg, der ikke adskiller sig fra andre regionplantillæg [5b0d74aa-c039-4271-9e95-fdda3f6ea55e#rs1]. Tilsvarende kan en kommune til enhver tid tilvejebringe ændringsforslag til sine planer efter planlovens kapitel 6, når det findes planlægningsmæssigt relevant. Reservation af arealer til vindmøller er et lovligt planlægningsformål, også selv om tillægget strider mod eksisterende retningslinjer [eb9ed210-f353-4b9c-b462-5cb2ebba542b#rs2]. Af hensyn til offentlighedens inddragelse og ministerens indsigelsesmulighed kræves det, at forslaget klart angiver sit indhold og sine konsekvenser, herunder på hvilke områder det fraviger gældende planlægning [5b0d74aa-c039-4271-9e95-fdda3f6ea55e#rs1]. Det afgørende er, om det offentliggjorte materiale gør fravigelsen tydelig. Kravet var opfyldt, hvor amtet i både forslaget og VVM-redegørelsen tydeligt havde oplyst, at nitratkoncentrationen i grundvandet ville overstige 50 mg/l, så det klart fremgik, at grundvandsretningslinjen blev fraveget [5b0d74aa-c039-4271-9e95-fdda3f6ea55e#rs1]. Tilvejebringelsesreglerne var også overholdt, hvor kommunen havde indkaldt ideer og forslag og gennemført en offentlighedsfase [eb9ed210-f353-4b9c-b462-5cb2ebba542b#rs2]. Udfaldet i sidstnævnte sag var ophævelse, men af udsagnet fremgår det ikke, at ophævelsen beroede på dette spørgsmål. Praksis er sparsom og bygger på to afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"5b0d74aa-c039-4271-9e95-fdda3f6ea55e#rs1\"],\"stoettende\":[\"eb9ed210-f353-4b9c-b462-5cb2ebba542b#rs2\"],\"afvigende\":[]},{\"titel\":\"Ændringer af planforslag efter høring – krav om fornyet offentliggørelse\",\"gaeldende_praksis\":\"Ændringer ved den endelige vedtagelse kræver kun ny offentliggørelse efter planlovens §§ 24-26, hvis de er så omfattende, at der reelt foreligger et helt nyt planforslag. Nævnet har lagt afgørende vægt på, om lokalplanens hovedindhold er det samme som i det oprindeligt offentliggjorte forslag [daf86e34-683f-4438-a875-4cf445c6ec64#rs4]. En udvidelse af byggefeltet fra 33 x 33,5 m til 35 x 38 m kombineret med en reduktion af etageantallet fra 7 til 6 krævede ikke fornyet offentliggørelse, da hovedindholdet var uændret [daf86e34-683f-4438-a875-4cf445c6ec64#rs4]. Vurderingen er konkret, og praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"daf86e34-683f-4438-a875-4cf445c6ec64#rs4\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Kredsen af underretningsberettigede ved lokalplanforslag\",\"gaeldende_praksis\":\"Planlovens krav om skriftlig underretning om lokalplanforslag omfatter ejere, lejere og brugere af ejendomme i planområdet. En myndighed som stiftsøvrigheden, der ikke ejer ejendom i området, er ikke omfattet. Miljøvurderingsloven indeholder heller ikke krav om, at en afgørelse om ikke-miljøvurdering fremsendes til en sådan myndighed [4a2250ab-f709-4728-8b6a-8adab5414313#rs3]. Afgørende var, at stiftsøvrigheden ikke ejede ejendom inden for lokalplanområdet. Det indgik desuden i sagen, at stiftet var blevet orienteret om lokalplanforslaget [4a2250ab-f709-4728-8b6a-8adab5414313#rs3]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"4a2250ab-f709-4728-8b6a-8adab5414313#rs3\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Lokalplanforslag ændret efter høring – krav om fornyet offentliggørelse",
-   "gaeldende_praksis": "Ændringer i et lokalplanforslag ved den endelige vedtagelse kræver kun ny offentliggørelse efter planlovens §§ 24-26, hvis ændringerne er så omfattende, at der reelt foreligger et helt nyt planforslag [daf86e34-683f-4438-a875-4cf445c6ec64#rs4]. Afgørende er, om planens hovedindhold er det samme som i det offentliggjorte forslag. En udvidelse af byggefeltet fra 33 x 33,5 m til 35 x 38 m kombineret med en reduktion af etageantallet fra 7 til 6 ændrede ikke hovedindholdet og udløste derfor ikke krav om fornyet høring [daf86e34-683f-4438-a875-4cf445c6ec64#rs4]. Praksis bygger på én afgørelse, og vurderingen afhænger af de konkrete ændringers omfang og karakter.",
+   "titel": "Plantillæg, der fraviger gældende planretningslinjer – adgang og krav til forslagets klarhed",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at et plantillæg kan ændre gældende planlægning, herunder fravige generelle retningslinjer, når det tilvejebringes efter planlovens regler om offentliggørelse. Det gælder også et VVM-regionplantillæg, der ikke adskiller sig fra andre regionplantillæg [5b0d74aa-c039-4271-9e95-fdda3f6ea55e#rs1]. Tilsvarende kan en kommune til enhver tid tilvejebringe ændringsforslag til sine planer efter planlovens kapitel 6, når det findes planlægningsmæssigt relevant. Reservation af arealer til vindmøller er et lovligt planlægningsformål, også selv om tillægget strider mod eksisterende retningslinjer [eb9ed210-f353-4b9c-b462-5cb2ebba542b#rs2]. Af hensyn til offentlighedens inddragelse og ministerens indsigelsesmulighed kræves det, at forslaget klart angiver sit indhold og sine konsekvenser, herunder på hvilke områder det fraviger gældende planlægning [5b0d74aa-c039-4271-9e95-fdda3f6ea55e#rs1]. Det afgørende er, om det offentliggjorte materiale gør fravigelsen tydelig. Kravet var opfyldt, hvor amtet i både forslaget og VVM-redegørelsen tydeligt havde oplyst, at nitratkoncentrationen i grundvandet ville overstige 50 mg/l, så det klart fremgik, at grundvandsretningslinjen blev fraveget [5b0d74aa-c039-4271-9e95-fdda3f6ea55e#rs1]. Tilvejebringelsesreglerne var også overholdt, hvor kommunen havde indkaldt ideer og forslag og gennemført en offentlighedsfase [eb9ed210-f353-4b9c-b462-5cb2ebba542b#rs2]. Udfaldet i sidstnævnte sag var ophævelse, men af udsagnet fremgår det ikke, at ophævelsen beroede på dette spørgsmål. Praksis er sparsom og bygger på to afgørelser.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "5b0d74aa-c039-4271-9e95-fdda3f6ea55e#rs1"
+   ],
+   "stoettende": [
+    "eb9ed210-f353-4b9c-b462-5cb2ebba542b#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-dabef4236321539306e4-1"
+  },
+  {
+   "titel": "Ændringer af planforslag efter høring – krav om fornyet offentliggørelse",
+   "gaeldende_praksis": "Ændringer ved den endelige vedtagelse kræver kun ny offentliggørelse efter planlovens §§ 24-26, hvis de er så omfattende, at der reelt foreligger et helt nyt planforslag. Nævnet har lagt afgørende vægt på, om lokalplanens hovedindhold er det samme som i det oprindeligt offentliggjorte forslag [daf86e34-683f-4438-a875-4cf445c6ec64#rs4]. En udvidelse af byggefeltet fra 33 x 33,5 m til 35 x 38 m kombineret med en reduktion af etageantallet fra 7 til 6 krævede ikke fornyet offentliggørelse, da hovedindholdet var uændret [daf86e34-683f-4438-a875-4cf445c6ec64#rs4]. Vurderingen er konkret, og praksis bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Linjen bygger kun på én afgørelse fra 2016, og der foreligger ingen nyere bekræftelse i materialet.",
    "ledende": [
     "daf86e34-683f-4438-a875-4cf445c6ec64#rs4"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-dabef4236321539306e4-1",
-   "periode_fra": "2016-04-29",
-   "periode_til": "2016-04-29",
-   "senest_bekraeftet": "2016-04-29",
-   "lovskift_efter": []
+   "id": "pl-dabef4236321539306e4-2"
   },
   {
-   "titel": "Kredsen af personer og myndigheder med krav på underretning om lokalplanforslag",
-   "gaeldende_praksis": "Planlovens krav om skriftlig underretning om lokalplanforslag omfatter ejere, lejere og brugere af ejendomme i planområdet. En myndighed, der ikke ejer ejendom i området, som fx stiftsøvrigheden, er ikke omfattet. Miljøvurderingsloven indeholder heller ikke krav om, at en afgørelse om ikke-miljøvurdering sendes til en sådan myndighed [4a2250ab-f709-4728-8b6a-8adab5414313#rs3]. I sagen var det afgørende, at stiftsøvrigheden ikke ejede ejendom i lokalplanområdet. Det indgik også, at stiftet faktisk var blevet orienteret om lokalplanforslaget [4a2250ab-f709-4728-8b6a-8adab5414313#rs3]. Praksis er sparsom.",
+   "titel": "Kredsen af underretningsberettigede ved lokalplanforslag",
+   "gaeldende_praksis": "Planlovens krav om skriftlig underretning om lokalplanforslag omfatter ejere, lejere og brugere af ejendomme i planområdet. En myndighed som stiftsøvrigheden, der ikke ejer ejendom i området, er ikke omfattet. Miljøvurderingsloven indeholder heller ikke krav om, at en afgørelse om ikke-miljøvurdering fremsendes til en sådan myndighed [4a2250ab-f709-4728-8b6a-8adab5414313#rs3]. Afgørende var, at stiftsøvrigheden ikke ejede ejendom inden for lokalplanområdet. Det indgik desuden i sagen, at stiftet var blevet orienteret om lokalplanforslaget [4a2250ab-f709-4728-8b6a-8adab5414313#rs3]. Praksis bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger alene på én afgørelse fra 2012 uden nyere bekræftelse.",
    "ledende": [
     "4a2250ab-f709-4728-8b6a-8adab5414313#rs3"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-dabef4236321539306e4-2",
-   "periode_fra": "2012-11-19",
-   "periode_til": "2012-11-19",
-   "senest_bekraeftet": "2012-11-19",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Kommunens adgang til at ændre kommuneplanen ved tillæg – vindmølleområder",
-   "gaeldende_praksis": "En kommune kan til enhver tid beslutte at tilvejebringe ændringsforslag til eksisterende kommunale planer efter planlovens kapitel 6, når det findes planlægningsmæssigt relevant. Ønsket om at reservere arealer til vindmøller er et lovligt planlægningsmæssigt formål [eb9ed210-f353-4b9c-b462-5cb2ebba542b#rs2]. I sagen havde kommunen indkaldt ideer og forslag og gennemført en offentlighedsfase. Afgørelsen endte dog med ophævelse, og udsagnet har kun supplerende vægt. Praksis er derfor sparsom og bør anvendes med forsigtighed.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger alene på én afgørelse fra 2012 med supplerende vægt uden nyere bekræftelse.",
-   "ledende": [
-    "eb9ed210-f353-4b9c-b462-5cb2ebba542b#rs2"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-dabef4236321539306e4-3",
-   "periode_fra": "2012-11-16",
-   "periode_til": "2012-11-16",
-   "senest_bekraeftet": "2012-11-16",
-   "lovskift_efter": []
+   "id": "pl-dabef4236321539306e4-3"
   }
  ]
 }

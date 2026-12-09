@@ -8,61 +8,49 @@
  },
  "antal_udsagn": 3,
  "input_ids": [
-  "de6027c2-64c2-411b-8099-8119c7c0cb36#rs2",
+  "20ab54ba-0499-47c5-a98c-576e62674718#rs2",
   "8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2",
-  "20ab54ba-0499-47c5-a98c-576e62674718#rs2"
+  "de6027c2-64c2-411b-8099-8119c7c0cb36#rs2"
  ],
- "input_hash": "009cb510f05700ec",
+ "input_hash": "409d92490f2e786e",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1563,
-  "output_tokens": 1565,
+  "input_tokens": 1763,
+  "output_tokens": 1534,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Krav om en konkret og aktuel afgørelse som betingelse for klagebehandling af spørgsmål efter vandløbsloven § 6\",\"gaeldende_praksis\":\"Nævnet realitetsbehandler kun en klage efter vandløbsloven, når vandløbsmyndigheden har truffet en konkret afgørelse [de6027c2-64c2-411b-8099-8119c7c0cb36#rs2]. En kommunes redegørelse for, hvordan den forstår vandløbslovens § 6 i forhold til en vedtaget lokalplan, er ikke en konkret afgørelse. Klagen afvises derfor. Opstår spørgsmålet om tilladelse senere i forbindelse med et konkret byggeprojekt, kan kommunens afgørelse om det påklages af de klageberettigede [de6027c2-64c2-411b-8099-8119c7c0cb36#rs2]. Nævnet afviser også at realitetsbehandle en klage over en afgørelse om, at et projekt kræver tilladelse efter vandløbsloven § 6 og dispensation fra naturbeskyttelseslovens § 3, når projektet er uaktuelt [8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2]. Afgørende var i den sag, at der ikke var udarbejdet en ansøgning, og at vejmyndigheden ikke ønskede at gennemføre ændringen af vejafvandingen [8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2]. Udfaldet afhænger altså af, om der foreligger en konkret stillingtagen til et aktuelt projekt. Generelle tilkendegivelser og afgørelser om hypotetiske projekter kan ikke prøves. Praksis bygger kun på to afgørelser med forskellige faktiske situationer, og grænsen for, hvornår et projekt er tilstrækkeligt aktuelt, er ikke nærmere fastlagt.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2\",\"de6027c2-64c2-411b-8099-8119c7c0cb36#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Vandløbstilladelse meddelt uden gyldig stillingtagen efter miljøvurderingsreglerne\",\"gaeldende_praksis\":\"En tilladelse efter vandløbsloven, der er meddelt uden den nødvendige stillingtagen efter miljøvurderingsreglerne, lider i sig selv af en væsentlig retlig mangel og ophæves og hjemvises [20ab54ba-0499-47c5-a98c-576e62674718#rs2]. Nævnet begrundede det med formålet med miljøvurdering: Projektets sandsynlige væsentlige indvirkning på miljøet skal tages i betragtning, inden myndigheden træffer afgørelse. Miljøhensynene skal desuden integreres så tidligt, at de kan indgå i udformningen af tilladelsen [20ab54ba-0499-47c5-a98c-576e62674718#rs2]. Afgørende i sagen var, at kommunens afgørelse om, at projektet ikke var omfattet af miljøvurderingsloven, blev ophævet. Vandløbstilladelsen var meddelt samme dag som denne afgørelse og manglede derfor et gyldigt miljøvurderingsgrundlag [20ab54ba-0499-47c5-a98c-576e62674718#rs2]. Praksis hviler på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"20ab54ba-0499-47c5-a98c-576e62674718#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:39",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Klagebehandling efter vandløbsloven forudsætter en konkret afgørelse om et aktuelt projekt\",\"gaeldende_praksis\":\"Nævnet behandler kun klager over vandløbsmyndighedens konkrete afgørelser om et aktuelt projekt. En kommunes redegørelse for, hvordan den forstår vandløbslovens § 6 i forhold til en vedtaget lokalplan, er ikke en påklagelig afgørelse, når kommunen ikke har taget stilling til, om et konkret byggeprojekt er omfattet af loven. Nævnet har her anført, at kommunens afgørelse kan påklages af de klageberettigede, når spørgsmålet om tilladelse opstår i forbindelse med et konkret byggeprojekt [de6027c2-64c2-411b-8099-8119c7c0cb36#rs2]. Nævnet har også afvist at realitetsbehandle en klage over en kommunes afgørelse om, at en ændring af vejafvandingen ville kræve tilladelse efter vandløbsloven og dispensation fra naturbeskyttelseslovens § 3, fordi afgørelsen angik et uaktuelt projekt [8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2]. Afgørende var dels, at der ikke var udarbejdet en ansøgning, dels at vejmyndigheden ikke ønskede at gennemføre ændringen [8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2]. Linjen bygger på to afgørelser, som peger i samme retning. Der er tale om formalitetsafvisninger, og vurderingen afhænger af de konkrete forhold, især om der foreligger en ansøgning, et konkret projekt og en reel hensigt om at gennemføre det.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2\",\"de6027c2-64c2-411b-8099-8119c7c0cb36#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Vandløbstilladelse meddelt uden gyldig stillingtagen efter miljøvurderingsreglerne\",\"gaeldende_praksis\":\"En tilladelse efter vandløbsloven, der er meddelt uden den nødvendige stillingtagen efter miljøvurderingsreglerne, lider i sig selv af en væsentlig retlig mangel. Den ophæves og hjemvises [20ab54ba-0499-47c5-a98c-576e62674718#rs2]. Nævnet har begrundet dette med miljøvurderingens formål. Projektets sandsynlige væsentlige indvirkning på miljøet skal tages i betragtning, inden myndigheden træffer afgørelse, og miljøhensyn skal indgå så tidligt, at de kan påvirke tilladelsens udformning [20ab54ba-0499-47c5-a98c-576e62674718#rs2]. Afgørende i sagen var, at kommunens afgørelse om, at projektet ikke var omfattet af miljøvurderingsloven, var blevet ophævet. Vandløbstilladelsen var desuden meddelt samme dag som denne afgørelse. En ny vandløbsafgørelse skal derfor afvente en eventuel screeningsafgørelse og om nødvendigt en § 25-tilladelse [20ab54ba-0499-47c5-a98c-576e62674718#rs2]. Praksis består af én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"20ab54ba-0499-47c5-a98c-576e62674718#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Krav om en konkret og aktuel afgørelse som betingelse for klagebehandling af spørgsmål efter vandløbsloven § 6",
-   "gaeldende_praksis": "Nævnet realitetsbehandler kun en klage efter vandløbsloven, når vandløbsmyndigheden har truffet en konkret afgørelse [de6027c2-64c2-411b-8099-8119c7c0cb36#rs2]. En kommunes redegørelse for, hvordan den forstår vandløbslovens § 6 i forhold til en vedtaget lokalplan, er ikke en konkret afgørelse. Klagen afvises derfor. Opstår spørgsmålet om tilladelse senere i forbindelse med et konkret byggeprojekt, kan kommunens afgørelse om det påklages af de klageberettigede [de6027c2-64c2-411b-8099-8119c7c0cb36#rs2]. Nævnet afviser også at realitetsbehandle en klage over en afgørelse om, at et projekt kræver tilladelse efter vandløbsloven § 6 og dispensation fra naturbeskyttelseslovens § 3, når projektet er uaktuelt [8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2]. Afgørende var i den sag, at der ikke var udarbejdet en ansøgning, og at vejmyndigheden ikke ønskede at gennemføre ændringen af vejafvandingen [8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2]. Udfaldet afhænger altså af, om der foreligger en konkret stillingtagen til et aktuelt projekt. Generelle tilkendegivelser og afgørelser om hypotetiske projekter kan ikke prøves. Praksis bygger kun på to afgørelser med forskellige faktiske situationer, og grænsen for, hvornår et projekt er tilstrækkeligt aktuelt, er ikke nærmere fastlagt.",
+   "titel": "Klagebehandling efter vandløbsloven forudsætter en konkret afgørelse om et aktuelt projekt",
+   "gaeldende_praksis": "Nævnet behandler kun klager over vandløbsmyndighedens konkrete afgørelser om et aktuelt projekt. En kommunes redegørelse for, hvordan den forstår vandløbslovens § 6 i forhold til en vedtaget lokalplan, er ikke en påklagelig afgørelse, når kommunen ikke har taget stilling til, om et konkret byggeprojekt er omfattet af loven. Nævnet har her anført, at kommunens afgørelse kan påklages af de klageberettigede, når spørgsmålet om tilladelse opstår i forbindelse med et konkret byggeprojekt [de6027c2-64c2-411b-8099-8119c7c0cb36#rs2]. Nævnet har også afvist at realitetsbehandle en klage over en kommunes afgørelse om, at en ændring af vejafvandingen ville kræve tilladelse efter vandløbsloven og dispensation fra naturbeskyttelseslovens § 3, fordi afgørelsen angik et uaktuelt projekt [8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2]. Afgørende var dels, at der ikke var udarbejdet en ansøgning, dels at vejmyndigheden ikke ønskede at gennemføre ændringen [8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2]. Linjen bygger på to afgørelser, som peger i samme retning. Der er tale om formalitetsafvisninger, og vurderingen afhænger af de konkrete forhold, især om der foreligger en ansøgning, et konkret projekt og en reel hensigt om at gennemføre det.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2",
     "de6027c2-64c2-411b-8099-8119c7c0cb36#rs2"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-e552467af87a3a50791f-1",
-   "periode_fra": "2014-02-24",
-   "periode_til": "2024-04-09",
-   "senest_bekraeftet": "2024-04-09",
-   "lovskift_efter": []
+   "id": "pl-e552467af87a3a50791f-1"
   },
   {
    "titel": "Vandløbstilladelse meddelt uden gyldig stillingtagen efter miljøvurderingsreglerne",
-   "gaeldende_praksis": "En tilladelse efter vandløbsloven, der er meddelt uden den nødvendige stillingtagen efter miljøvurderingsreglerne, lider i sig selv af en væsentlig retlig mangel og ophæves og hjemvises [20ab54ba-0499-47c5-a98c-576e62674718#rs2]. Nævnet begrundede det med formålet med miljøvurdering: Projektets sandsynlige væsentlige indvirkning på miljøet skal tages i betragtning, inden myndigheden træffer afgørelse. Miljøhensynene skal desuden integreres så tidligt, at de kan indgå i udformningen af tilladelsen [20ab54ba-0499-47c5-a98c-576e62674718#rs2]. Afgørende i sagen var, at kommunens afgørelse om, at projektet ikke var omfattet af miljøvurderingsloven, blev ophævet. Vandløbstilladelsen var meddelt samme dag som denne afgørelse og manglede derfor et gyldigt miljøvurderingsgrundlag [20ab54ba-0499-47c5-a98c-576e62674718#rs2]. Praksis hviler på én afgørelse.",
+   "gaeldende_praksis": "En tilladelse efter vandløbsloven, der er meddelt uden den nødvendige stillingtagen efter miljøvurderingsreglerne, lider i sig selv af en væsentlig retlig mangel. Den ophæves og hjemvises [20ab54ba-0499-47c5-a98c-576e62674718#rs2]. Nævnet har begrundet dette med miljøvurderingens formål. Projektets sandsynlige væsentlige indvirkning på miljøet skal tages i betragtning, inden myndigheden træffer afgørelse, og miljøhensyn skal indgå så tidligt, at de kan påvirke tilladelsens udformning [20ab54ba-0499-47c5-a98c-576e62674718#rs2]. Afgørende i sagen var, at kommunens afgørelse om, at projektet ikke var omfattet af miljøvurderingsloven, var blevet ophævet. Vandløbstilladelsen var desuden meddelt samme dag som denne afgørelse. En ny vandløbsafgørelse skal derfor afvente en eventuel screeningsafgørelse og om nødvendigt en § 25-tilladelse [20ab54ba-0499-47c5-a98c-576e62674718#rs2]. Praksis består af én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "20ab54ba-0499-47c5-a98c-576e62674718#rs2"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-e552467af87a3a50791f-2",
-   "periode_fra": "2026-05-18",
-   "periode_til": "2026-05-18",
-   "senest_bekraeftet": "2026-05-18",
-   "lovskift_efter": []
+   "id": "pl-e552467af87a3a50791f-2"
   }
  ]
 }

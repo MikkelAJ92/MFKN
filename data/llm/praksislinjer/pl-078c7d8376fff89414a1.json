@@ -6,49 +6,56 @@
   "key": "planloven § 51",
   "klynge": null
  },
- "antal_udsagn": 4,
+ "antal_udsagn": 5,
  "input_ids": [
-  "bafe51df-f9d7-4a88-b60c-57e6fd6e5419#rs4",
   "54a43d75-5862-4648-a7a9-2a3e2a474e02#rs4",
+  "8e799d2f-d1a0-42e1-959d-9e3c888dcb1b#rs3",
   "943a0cc5-8ae9-48f6-971c-25c4c498357b#rs4",
-  "8e799d2f-d1a0-42e1-959d-9e3c888dcb1b#rs3"
+  "bafe51df-f9d7-4a88-b60c-57e6fd6e5419#rs4",
+  "e2a6ad8a-54bf-4eda-a84b-77bae8b61055#rs1"
  ],
- "input_hash": "e83700c274ba2433",
+ "input_hash": "683b659db9f216f2",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1492,
-  "output_tokens": 1688,
+  "input_tokens": 2192,
+  "output_tokens": 1776,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Nævnets manglende kompetence til at prøve kommunens tilsyn og håndhævelse efter planloven § 51\",\"gaeldende_praksis\":\"Nævnet har konsekvent lagt til grund, at kommunen som tilsynsmyndighed skal påse, at planloven og vilkår i tilladelser overholdes. Det falder uden for nævnets kompetence at efterprøve kommunens tilsyn, når nævnet behandler en klage over en anden afgørelse. Det gælder både i en sag om miljøvurdering af en lokalplan, hvor klagepunkterne angik manglende overholdelse af en landzonetilladelse og en miljøgodkendelse [bafe51df-f9d7-4a88-b60c-57e6fd6e5419#rs4], og i en sag efter miljøbeskyttelsesloven. I den sidste sag afviste nævnet at behandle klagepunkter om kommunens tilsyn med lokalplanfastsatte støjgrænser og med virksomhedens overholdelse af driftsforudsætninger. Nævnet begrundede det med, at det ved afgørelser efter en given lov kun kan inddrage forhold, der er omfattet af den lov [943a0cc5-8ae9-48f6-971c-25c4c498357b#rs4]. Også spørgsmålet om, hvorvidt et anlæg (en gyllebeholder) er etableret som forudsat i en landzonetilladelse, er et tilsynsspørgsmål for kommunen. Det hører derfor ikke under nævnets behandling af en klage over en afgørelse efter miljøvurderingsloven [8e799d2f-d1a0-42e1-959d-9e3c888dcb1b#rs3]. I samme retning har nævnet fastslået, at kommunens valg mellem fysisk og retlig lovliggørelse af et ulovligt forhold, fx ved ny planlægning, hviler på kommunens skøn, som nævnet ikke kan prøve [54a43d75-5862-4648-a7a9-2a3e2a474e02#rs4]. Nævnet har henvist klager over kommunens tilsynsvirksomhed til den almindelige kommunale tilsynsmyndighed [bafe51df-f9d7-4a88-b60c-57e6fd6e5419#rs4] [943a0cc5-8ae9-48f6-971c-25c4c498357b#rs4]. Afgørende er, om klagepunktet angår overholdelse eller håndhævelse af allerede meddelte tilladelser, planer eller forudsætninger, og ikke selve den påklagede afgørelse. Udsagnene er alle af supplerende vægt i sagerne, og praksis er derfor relativt sparsomt begrundet.\",\"udvikling\":\"Den henvisningsinstans, som nævnet peger på for klager over kommunens tilsyn, har ændret sig. I 2012 var det statsforvaltningen [bafe51df-f9d7-4a88-b60c-57e6fd6e5419#rs4], og i 2020 var det Ankestyrelsen [943a0cc5-8ae9-48f6-971c-25c4c498357b#rs4]. Ændringen afspejler en ændring i den kommunale tilsynsordning og ikke en ændring i nævnets praksis. De forskellige stykker af § 51, som afgørelserne henviser til, er heller ikke udtryk for en praksisændring.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"943a0cc5-8ae9-48f6-971c-25c4c498357b#rs4\",\"8e799d2f-d1a0-42e1-959d-9e3c888dcb1b#rs3\"],\"stoettende\":[\"bafe51df-f9d7-4a88-b60c-57e6fd6e5419#rs4\",\"54a43d75-5862-4648-a7a9-2a3e2a474e02#rs4\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Nævnets manglende kompetence til at prøve kommunens tilsyn (planlovens § 51 m.fl.)\",\"gaeldende_praksis\":\"Nævnet har konsekvent afvist at behandle klagepunkter, der angår kommunens tilsyn, når de rejses i en klage over en afgørelse efter en anden lov. Det gælder, hvad enten det drejer sig om lokalplaner, landzonetilladelser, miljøgodkendelser eller VVM-/miljøvurderingstilladelser. Kommunen er tilsynsmyndighed og skal påse, at vilkår i tilladelser og godkendelser overholdes. Det falder uden for nævnets kompetence at efterprøve kommunens tilsynsafgørelser [bafe51df-f9d7-4a88-b60c-57e6fd6e5419#rs4]. Kommunalbestyrelsen påser efter planlovens § 51, stk. 1, at lokalplaner overholdes. Ved afgørelser efter miljøbeskyttelsesloven kan nævnet kun inddrage forhold, der er omfattet af den lov. Klager over kommunens tilsyn med lokalplanfastsatte støjgrænser og med en virksomheds overholdelse af driftsforudsætninger hører derfor ikke under nævnet [943a0cc5-8ae9-48f6-971c-25c4c498357b#rs4]. På samme måde er det et tilsynsspørgsmål for kommunen som tilsynsmyndighed for landzonetilladelser, om et anlæg er etableret som forudsat i tilladelsen. Det gælder fx en gyllebeholder [8e799d2f-d1a0-42e1-959d-9e3c888dcb1b#rs3]. Gener fra et anlæg efter dets etablering er også tilsynsspørgsmål, som ikke kan behandles i en klage over VVM-tilladelsen. Det samme gælder ejendomsværditab, som ikke reguleres af VVM-bekendtgørelsen [e2a6ad8a-54bf-4eda-a84b-77bae8b61055#rs1]. Det afgørende er, om klagepunktet angår den påklagede afgørelses retlige grundlag efter den pågældende lov, eller om det angår efterfølgende overholdelse, etablering eller drift. Det sidste er tilsyn og ligger uden for nævnets prøvelse. Alle udsagn har kun supplerende vægt i de enkelte sager.\",\"udvikling\":\"Selve kompetenceafgrænsningen er uændret fra 2012 til 2026. Henvisningen til den klageinstans, som klager over kommunens tilsyn kan indbringes for, er dog skiftet. I 2012 henviste nævnet til statsforvaltningen [bafe51df-f9d7-4a88-b60c-57e6fd6e5419#rs4]. I 2020 henviste nævnet til Ankestyrelsen [943a0cc5-8ae9-48f6-971c-25c4c498357b#rs4].\",\"styrke\":\"begyndende\",\"ledende\":[\"943a0cc5-8ae9-48f6-971c-25c4c498357b#rs4\",\"8e799d2f-d1a0-42e1-959d-9e3c888dcb1b#rs3\"],\"stoettende\":[\"bafe51df-f9d7-4a88-b60c-57e6fd6e5419#rs4\",\"e2a6ad8a-54bf-4eda-a84b-77bae8b61055#rs1\"],\"afvigende\":[]},{\"titel\":\"Kommunens valg mellem retlig og fysisk lovliggørelse efter planloven\",\"gaeldende_praksis\":\"Et ulovligt forhold efter planloven kan lovliggøres fysisk eller retligt, fx ved ny planlægning. Valget mellem de to former hviler på kommunens skøn, som nævnet ikke kan prøve [54a43d75-5862-4648-a7a9-2a3e2a474e02#rs4]. I sagen havde kommunen lovliggjort forholdene gennem ny planlægning. Praksis bygger på én afgørelse med supplerende vægt og er derfor sparsom.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"54a43d75-5862-4648-a7a9-2a3e2a474e02#rs4\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Nævnets manglende kompetence til at prøve kommunens tilsyn og håndhævelse efter planloven § 51",
-   "gaeldende_praksis": "Nævnet har konsekvent lagt til grund, at kommunen som tilsynsmyndighed skal påse, at planloven og vilkår i tilladelser overholdes. Det falder uden for nævnets kompetence at efterprøve kommunens tilsyn, når nævnet behandler en klage over en anden afgørelse. Det gælder både i en sag om miljøvurdering af en lokalplan, hvor klagepunkterne angik manglende overholdelse af en landzonetilladelse og en miljøgodkendelse [bafe51df-f9d7-4a88-b60c-57e6fd6e5419#rs4], og i en sag efter miljøbeskyttelsesloven. I den sidste sag afviste nævnet at behandle klagepunkter om kommunens tilsyn med lokalplanfastsatte støjgrænser og med virksomhedens overholdelse af driftsforudsætninger. Nævnet begrundede det med, at det ved afgørelser efter en given lov kun kan inddrage forhold, der er omfattet af den lov [943a0cc5-8ae9-48f6-971c-25c4c498357b#rs4]. Også spørgsmålet om, hvorvidt et anlæg (en gyllebeholder) er etableret som forudsat i en landzonetilladelse, er et tilsynsspørgsmål for kommunen. Det hører derfor ikke under nævnets behandling af en klage over en afgørelse efter miljøvurderingsloven [8e799d2f-d1a0-42e1-959d-9e3c888dcb1b#rs3]. I samme retning har nævnet fastslået, at kommunens valg mellem fysisk og retlig lovliggørelse af et ulovligt forhold, fx ved ny planlægning, hviler på kommunens skøn, som nævnet ikke kan prøve [54a43d75-5862-4648-a7a9-2a3e2a474e02#rs4]. Nævnet har henvist klager over kommunens tilsynsvirksomhed til den almindelige kommunale tilsynsmyndighed [bafe51df-f9d7-4a88-b60c-57e6fd6e5419#rs4] [943a0cc5-8ae9-48f6-971c-25c4c498357b#rs4]. Afgørende er, om klagepunktet angår overholdelse eller håndhævelse af allerede meddelte tilladelser, planer eller forudsætninger, og ikke selve den påklagede afgørelse. Udsagnene er alle af supplerende vægt i sagerne, og praksis er derfor relativt sparsomt begrundet.",
-   "udvikling": "Den henvisningsinstans, som nævnet peger på for klager over kommunens tilsyn, har ændret sig. I 2012 var det statsforvaltningen [bafe51df-f9d7-4a88-b60c-57e6fd6e5419#rs4], og i 2020 var det Ankestyrelsen [943a0cc5-8ae9-48f6-971c-25c4c498357b#rs4]. Ændringen afspejler en ændring i den kommunale tilsynsordning og ikke en ændring i nævnets praksis. De forskellige stykker af § 51, som afgørelserne henviser til, er heller ikke udtryk for en praksisændring.",
+   "titel": "Nævnets manglende kompetence til at prøve kommunens tilsyn (planlovens § 51 m.fl.)",
+   "gaeldende_praksis": "Nævnet har konsekvent afvist at behandle klagepunkter, der angår kommunens tilsyn, når de rejses i en klage over en afgørelse efter en anden lov. Det gælder, hvad enten det drejer sig om lokalplaner, landzonetilladelser, miljøgodkendelser eller VVM-/miljøvurderingstilladelser. Kommunen er tilsynsmyndighed og skal påse, at vilkår i tilladelser og godkendelser overholdes. Det falder uden for nævnets kompetence at efterprøve kommunens tilsynsafgørelser [bafe51df-f9d7-4a88-b60c-57e6fd6e5419#rs4]. Kommunalbestyrelsen påser efter planlovens § 51, stk. 1, at lokalplaner overholdes. Ved afgørelser efter miljøbeskyttelsesloven kan nævnet kun inddrage forhold, der er omfattet af den lov. Klager over kommunens tilsyn med lokalplanfastsatte støjgrænser og med en virksomheds overholdelse af driftsforudsætninger hører derfor ikke under nævnet [943a0cc5-8ae9-48f6-971c-25c4c498357b#rs4]. På samme måde er det et tilsynsspørgsmål for kommunen som tilsynsmyndighed for landzonetilladelser, om et anlæg er etableret som forudsat i tilladelsen. Det gælder fx en gyllebeholder [8e799d2f-d1a0-42e1-959d-9e3c888dcb1b#rs3]. Gener fra et anlæg efter dets etablering er også tilsynsspørgsmål, som ikke kan behandles i en klage over VVM-tilladelsen. Det samme gælder ejendomsværditab, som ikke reguleres af VVM-bekendtgørelsen [e2a6ad8a-54bf-4eda-a84b-77bae8b61055#rs1]. Det afgørende er, om klagepunktet angår den påklagede afgørelses retlige grundlag efter den pågældende lov, eller om det angår efterfølgende overholdelse, etablering eller drift. Det sidste er tilsyn og ligger uden for nævnets prøvelse. Alle udsagn har kun supplerende vægt i de enkelte sager.",
+   "udvikling": "Selve kompetenceafgrænsningen er uændret fra 2012 til 2026. Henvisningen til den klageinstans, som klager over kommunens tilsyn kan indbringes for, er dog skiftet. I 2012 henviste nævnet til statsforvaltningen [bafe51df-f9d7-4a88-b60c-57e6fd6e5419#rs4]. I 2020 henviste nævnet til Ankestyrelsen [943a0cc5-8ae9-48f6-971c-25c4c498357b#rs4].",
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "943a0cc5-8ae9-48f6-971c-25c4c498357b#rs4",
     "8e799d2f-d1a0-42e1-959d-9e3c888dcb1b#rs3"
    ],
    "stoettende": [
     "bafe51df-f9d7-4a88-b60c-57e6fd6e5419#rs4",
-    "54a43d75-5862-4648-a7a9-2a3e2a474e02#rs4"
+    "e2a6ad8a-54bf-4eda-a84b-77bae8b61055#rs1"
    ],
    "afvigende": [],
-   "id": "pl-078c7d8376fff89414a1-1",
-   "periode_fra": "2012-02-20",
-   "periode_til": "2026-02-24",
-   "senest_bekraeftet": "2026-02-24",
-   "lovskift_efter": []
+   "id": "pl-078c7d8376fff89414a1-1"
+  },
+  {
+   "titel": "Kommunens valg mellem retlig og fysisk lovliggørelse efter planloven",
+   "gaeldende_praksis": "Et ulovligt forhold efter planloven kan lovliggøres fysisk eller retligt, fx ved ny planlægning. Valget mellem de to former hviler på kommunens skøn, som nævnet ikke kan prøve [54a43d75-5862-4648-a7a9-2a3e2a474e02#rs4]. I sagen havde kommunen lovliggjort forholdene gennem ny planlægning. Praksis bygger på én afgørelse med supplerende vægt og er derfor sparsom.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "54a43d75-5862-4648-a7a9-2a3e2a474e02#rs4"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-078c7d8376fff89414a1-2"
   }
  ]
 }

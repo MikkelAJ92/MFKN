@@ -8,65 +8,53 @@
  },
  "antal_udsagn": 4,
  "input_ids": [
-  "47abe3be-9459-49e9-a845-3f6f6354c522#rs1",
   "0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1",
+  "47abe3be-9459-49e9-a845-3f6f6354c522#rs1",
   "75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1",
   "a414328b-8d72-49d0-a638-5d439a85b7d1#rs1"
  ],
- "input_hash": "d29998adf485a05d",
+ "input_hash": "425da47e4ccef323",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 2547,
-  "output_tokens": 1999,
+  "input_tokens": 2565,
+  "output_tokens": 1911,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Naboers og beboeres klageberettigelse efter kystbeskyttelsesloven § 18 a, stk. 1, nr. 3 – krav om væsentlig individuel interesse\",\"gaeldende_praksis\":\"Nævnet kræver, at klager er berørt i en vis kvalificeret grad, og at påvirkningen er speciel i forhold til den påvirkning, der rammer alle og enhver i en større personkreds [47abe3be-9459-49e9-a845-3f6f6354c522#rs1] [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1] [a414328b-8d72-49d0-a638-5d439a85b7d1#rs1] [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. Rene ideelle, principielle eller holdningsbaserede interesser, fx i et områdes natur- og miljøforhold, giver ikke i sig selv klageret, og naboer og beboere i området er ikke i almindelighed klageberettigede [47abe3be-9459-49e9-a845-3f6f6354c522#rs1] [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1]. Afgørende er, om det fremgår af klagen eller sagens oplysninger, at afgørelsens retlige eller faktiske konsekvenser er mere udprægede for klager end for andre beboere. Beliggenhed i første række ved stranden ud for et projektområde (udplantning af ålegræs) var ikke i sig selv tilstrækkeligt, når klagepunkterne var ideelt betonede [47abe3be-9459-49e9-a845-3f6f6354c522#rs1]. Tilsvarende blev en borger, der klagede over sandfodring, adgangsforhold langs kysten, økonomiske forhold og bilag IV-arter, afvist, fordi klager ikke var mere berørt end andre beboere; det samme gjaldt klage over afgørelse om, at der ikke skulle udarbejdes konsekvensvurdering, jf. kysthabitatbekendtgørelsen § 11 [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1]. Kriteriet anvendes også ved afslag på genoptagelse: kun en part kan anmode om genoptagelse, og en person, der ikke kunne have været part i den oprindelige sag og ikke var modtager af afslaget, er ikke klageberettiget [a414328b-8d72-49d0-a638-5d439a85b7d1#rs1]. Samtlige udsagn har ført til afvisning; der foreligger ikke afgørelser, der viser, hvilken grad eller art af påvirkning der er tilstrækkelig til at give en nabo klageret.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1\",\"47abe3be-9459-49e9-a845-3f6f6354c522#rs1\"],\"stoettende\":[\"a414328b-8d72-49d0-a638-5d439a85b7d1#rs1\",\"0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1\"],\"afvigende\":[]},{\"titel\":\"Lokale foreningers klageberettigelse efter kystbeskyttelsesloven § 18 a – vedtægtsformål og værnet interesse\",\"gaeldende_praksis\":\"Ved lokale foreninger lægger nævnet vægt på, om den interesse, foreningen vil varetage, ligger inden for foreningens vedtægtsbestemte formål og er relevant i forhold til lovens formål (værnet interesse). En ideel eller holdningsbaseret interesse er ikke i sig selv tilstrækkelig [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. En lokal forening med vedtægtsformål om at bevare grønne områder ved en bestemt vej, at forskønne havneområdet og om forhold vedrørende lokalplanen blev ikke anset for klageberettiget over placering af tre husbåde i havnen, da formålet om at »forskønne« havneområdet ikke blev anset for at omfatte vurderingen af kystlandskabet [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. Praksis bygger på en enkelt afgørelse, og vurderingen beror på en konkret fortolkning af vedtægterne.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:39",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Væsentlig individuel interesse for naboer og beboere ved kystbeskyttelsessager (§ 18 a, stk. 1, nr. 3)\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at en væsentlig individuel interesse efter kystbeskyttelseslovens § 18 a, stk. 1, nr. 3, forudsætter, at klager er berørt i en vis kvalificeret grad, og at påvirkningen er speciel sammenlignet med den, der rammer alle og enhver i en større personkreds [47abe3be-9459-49e9-a845-3f6f6354c522#rs1] [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1] [a414328b-8d72-49d0-a638-5d439a85b7d1#rs1] [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. Rene ideelle, principielle eller holdningsbaserede interesser, fx i områdets natur- og miljøforhold, begrunder ikke i sig selv klageret, og naboer og beboere i området er ikke i almindelighed klageberettigede [47abe3be-9459-49e9-a845-3f6f6354c522#rs1] [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1]. Det afgørende er, om det af klagen eller sagens oplysninger fremgår, at afgørelsens retlige eller faktiske konsekvenser er mere udprægede for klager end for andre beboere og brugere af kysten. En beliggenhed i første række ud for projektområdet giver ikke i sig selv klageret, når en sådan særlig påvirkning ikke er godtgjort [47abe3be-9459-49e9-a845-3f6f6354c522#rs1]. Klagepunkter om sandfodring, adgang til og langs kysten, økonomiske forhold for de beskyttede ejendomme og bilag IV-arter er anset for ideelt betonede og ikke særlige for klager [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1]. Samme vurdering anvendes ved klage over afslag på genoptagelse: Kun en part kan anmode om genoptagelse, og en person, der ikke kunne have været part i den oprindelige sag, fordi vedkommende ikke var berørt anderledes end andre beboere, og som ikke er adressat for afslaget, er ikke klageberettiget [a414328b-8d72-49d0-a638-5d439a85b7d1#rs1]. Alle afgørelserne er afvisninger; der foreligger i udsagnene ingen eksempler på, hvilken påvirkning der vil være tilstrækkelig til at give klageret.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"47abe3be-9459-49e9-a845-3f6f6354c522#rs1\",\"75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1\"],\"stoettende\":[\"a414328b-8d72-49d0-a638-5d439a85b7d1#rs1\",\"0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1\"],\"afvigende\":[]},{\"titel\":\"Lokale foreningers klageberettigelse efter kystbeskyttelsesloven — vedtægtsbestemt formål\",\"gaeldende_praksis\":\"Ved lokale foreninger lægger nævnet vægt på, om den interesse, foreningen vil varetage, ligger inden for foreningens vedtægtsbestemte formål og er relevant i forhold til lovens formål (værnet interesse) [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. En forening, hvis vedtægter har til formål at bevare grønne områder ved en bestemt vej, forskønne havneområdet og varetage forhold vedrørende områdets lokalplan, blev ikke anset for klageberettiget over placering af tre husbåde i havnen, da et formål om at \\\"forskønne\\\" havneområdet ikke blev anset for at omfatte vurderingen af kystlandskabet [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. Foreningen havde heller ikke en væsentlig individuel interesse, idet en ideel eller holdningsbaseret interesse ikke i sig selv er nok [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. Praksis er sparsom og beror på en konkret fortolkning af vedtægternes formål i forhold til projektets karakter.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Naboers og beboeres klageberettigelse efter kystbeskyttelsesloven § 18 a, stk. 1, nr. 3 – krav om væsentlig individuel interesse",
-   "gaeldende_praksis": "Nævnet kræver, at klager er berørt i en vis kvalificeret grad, og at påvirkningen er speciel i forhold til den påvirkning, der rammer alle og enhver i en større personkreds [47abe3be-9459-49e9-a845-3f6f6354c522#rs1] [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1] [a414328b-8d72-49d0-a638-5d439a85b7d1#rs1] [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. Rene ideelle, principielle eller holdningsbaserede interesser, fx i et områdes natur- og miljøforhold, giver ikke i sig selv klageret, og naboer og beboere i området er ikke i almindelighed klageberettigede [47abe3be-9459-49e9-a845-3f6f6354c522#rs1] [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1]. Afgørende er, om det fremgår af klagen eller sagens oplysninger, at afgørelsens retlige eller faktiske konsekvenser er mere udprægede for klager end for andre beboere. Beliggenhed i første række ved stranden ud for et projektområde (udplantning af ålegræs) var ikke i sig selv tilstrækkeligt, når klagepunkterne var ideelt betonede [47abe3be-9459-49e9-a845-3f6f6354c522#rs1]. Tilsvarende blev en borger, der klagede over sandfodring, adgangsforhold langs kysten, økonomiske forhold og bilag IV-arter, afvist, fordi klager ikke var mere berørt end andre beboere; det samme gjaldt klage over afgørelse om, at der ikke skulle udarbejdes konsekvensvurdering, jf. kysthabitatbekendtgørelsen § 11 [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1]. Kriteriet anvendes også ved afslag på genoptagelse: kun en part kan anmode om genoptagelse, og en person, der ikke kunne have været part i den oprindelige sag og ikke var modtager af afslaget, er ikke klageberettiget [a414328b-8d72-49d0-a638-5d439a85b7d1#rs1]. Samtlige udsagn har ført til afvisning; der foreligger ikke afgørelser, der viser, hvilken grad eller art af påvirkning der er tilstrækkelig til at give en nabo klageret.",
+   "titel": "Væsentlig individuel interesse for naboer og beboere ved kystbeskyttelsessager (§ 18 a, stk. 1, nr. 3)",
+   "gaeldende_praksis": "Nævnet lægger til grund, at en væsentlig individuel interesse efter kystbeskyttelseslovens § 18 a, stk. 1, nr. 3, forudsætter, at klager er berørt i en vis kvalificeret grad, og at påvirkningen er speciel sammenlignet med den, der rammer alle og enhver i en større personkreds [47abe3be-9459-49e9-a845-3f6f6354c522#rs1] [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1] [a414328b-8d72-49d0-a638-5d439a85b7d1#rs1] [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. Rene ideelle, principielle eller holdningsbaserede interesser, fx i områdets natur- og miljøforhold, begrunder ikke i sig selv klageret, og naboer og beboere i området er ikke i almindelighed klageberettigede [47abe3be-9459-49e9-a845-3f6f6354c522#rs1] [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1]. Det afgørende er, om det af klagen eller sagens oplysninger fremgår, at afgørelsens retlige eller faktiske konsekvenser er mere udprægede for klager end for andre beboere og brugere af kysten. En beliggenhed i første række ud for projektområdet giver ikke i sig selv klageret, når en sådan særlig påvirkning ikke er godtgjort [47abe3be-9459-49e9-a845-3f6f6354c522#rs1]. Klagepunkter om sandfodring, adgang til og langs kysten, økonomiske forhold for de beskyttede ejendomme og bilag IV-arter er anset for ideelt betonede og ikke særlige for klager [75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1]. Samme vurdering anvendes ved klage over afslag på genoptagelse: Kun en part kan anmode om genoptagelse, og en person, der ikke kunne have været part i den oprindelige sag, fordi vedkommende ikke var berørt anderledes end andre beboere, og som ikke er adressat for afslaget, er ikke klageberettiget [a414328b-8d72-49d0-a638-5d439a85b7d1#rs1]. Alle afgørelserne er afvisninger; der foreligger i udsagnene ingen eksempler på, hvilken påvirkning der vil være tilstrækkelig til at give klageret.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1",
-    "47abe3be-9459-49e9-a845-3f6f6354c522#rs1"
+    "47abe3be-9459-49e9-a845-3f6f6354c522#rs1",
+    "75ae0ff8-6c7e-431c-be4d-948c38e51eef#rs1"
    ],
    "stoettende": [
     "a414328b-8d72-49d0-a638-5d439a85b7d1#rs1",
     "0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1"
    ],
    "afvigende": [],
-   "id": "pl-ad87514e1f6731f5ee29-1",
-   "periode_fra": "2024-06-06",
-   "periode_til": "2025-11-18",
-   "senest_bekraeftet": "2025-11-18",
-   "lovskift_efter": []
+   "id": "pl-ad87514e1f6731f5ee29-1"
   },
   {
-   "titel": "Lokale foreningers klageberettigelse efter kystbeskyttelsesloven § 18 a – vedtægtsformål og værnet interesse",
-   "gaeldende_praksis": "Ved lokale foreninger lægger nævnet vægt på, om den interesse, foreningen vil varetage, ligger inden for foreningens vedtægtsbestemte formål og er relevant i forhold til lovens formål (værnet interesse). En ideel eller holdningsbaseret interesse er ikke i sig selv tilstrækkelig [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. En lokal forening med vedtægtsformål om at bevare grønne områder ved en bestemt vej, at forskønne havneområdet og om forhold vedrørende lokalplanen blev ikke anset for klageberettiget over placering af tre husbåde i havnen, da formålet om at »forskønne« havneområdet ikke blev anset for at omfatte vurderingen af kystlandskabet [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. Praksis bygger på en enkelt afgørelse, og vurderingen beror på en konkret fortolkning af vedtægterne.",
+   "titel": "Lokale foreningers klageberettigelse efter kystbeskyttelsesloven — vedtægtsbestemt formål",
+   "gaeldende_praksis": "Ved lokale foreninger lægger nævnet vægt på, om den interesse, foreningen vil varetage, ligger inden for foreningens vedtægtsbestemte formål og er relevant i forhold til lovens formål (værnet interesse) [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. En forening, hvis vedtægter har til formål at bevare grønne områder ved en bestemt vej, forskønne havneområdet og varetage forhold vedrørende områdets lokalplan, blev ikke anset for klageberettiget over placering af tre husbåde i havnen, da et formål om at \"forskønne\" havneområdet ikke blev anset for at omfatte vurderingen af kystlandskabet [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. Foreningen havde heller ikke en væsentlig individuel interesse, idet en ideel eller holdningsbaseret interesse ikke i sig selv er nok [0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1]. Praksis er sparsom og beror på en konkret fortolkning af vedtægternes formål i forhold til projektets karakter.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "0a1565d4-2b7c-4a63-bf7e-a607b3c1adc0#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-ad87514e1f6731f5ee29-2",
-   "periode_fra": "2025-03-12",
-   "periode_til": "2025-03-12",
-   "senest_bekraeftet": "2025-03-12",
-   "lovskift_efter": []
+   "id": "pl-ad87514e1f6731f5ee29-2"
   }
  ]
 }

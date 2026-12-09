@@ -43,7 +43,9 @@
   "udfald": "Ikke medhold (stadfæstelse)",
   "projekttype": "biogasanlæg",
   "klagertyper": [
-   "ukendt"
+   "nabo",
+   "forening",
+   "virksomhed"
   ],
   "retsspoergsmaal": [
    {
@@ -390,10 +392,9 @@
    "bestemmelser": [
     {
      "raw": "lov om ændring af lov om planlægning (ikrafttræden 1. januar 2014) § 4, stk. 3",
-     "retsakt_key": null,
+     "retsakt_key": "planloven",
      "paragraf": "4",
-     "key": null,
-     "i_graf": false
+     "key": "planloven § 4"
     },
     {
      "raw": "VVM-bekendtgørelsen af 2014 (ikrafttræden 1. januar 2014) § 16, stk. 2",
@@ -488,9 +489,8 @@
     {
      "raw": "miljøvurderingsloven bilag 1, litra f",
      "retsakt_key": "miljøvurderingsloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 1",
+     "key": "miljøvurderingsloven bilag 1"
     }
    ],
    "henvisninger": {
@@ -541,5 +541,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "regex"
 }

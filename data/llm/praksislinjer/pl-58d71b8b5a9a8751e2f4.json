@@ -9,31 +9,29 @@
  "antal_udsagn": 3,
  "input_ids": [
   "0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2",
-  "e4b8553e-3356-485e-87d6-f54176e488d4#rs2",
-  "c8e7b7ec-cef4-4190-9ab0-f2a279a0dc14#rs1"
+  "c8e7b7ec-cef4-4190-9ab0-f2a279a0dc14#rs1",
+  "e4b8553e-3356-485e-87d6-f54176e488d4#rs2"
  ],
- "input_hash": "22c958973417cb67",
+ "input_hash": "9fbd45b9cee0c48d",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 2381,
-  "output_tokens": 2228,
+  "input_tokens": 2360,
+  "output_tokens": 2305,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Fravigelse af kravet om støttebrænder efter § 19, stk. 1 – betingelsen om overholdelse af CO-grænseværdien\",\"gaeldende_praksis\":\"Nævnet fortolker betingelserne for at fravige kravet om støttebrænder strengt efter bestemmelsernes ordlyd. Emissionsgrænseværdien for CO som halvtimesmiddelværdi skal efter bilag 2 overholdes for alle halvtimesmiddelværdier, altså 100 % af tiden. Der kan ikke ses bort fra overskridelser, heller ikke når de skyldes driftsforstyrrelser. Har anlægget haft sådanne overskridelser, er betingelsen i § 19, stk. 1, nr. 2, ikke opfyldt. Det gælder også, selv om anlægget overholder kravene ved almindelig drift, og selv om betingelsen i nr. 1 er opfyldt [c8e7b7ec-cef4-4190-9ab0-f2a279a0dc14#rs1]. Det er uden betydning, om en støttebrænder faktisk ville afhjælpe de konkrete driftsforstyrrelser. Afgørende er alene, om betingelserne for fravigelse er opfyldt [c8e7b7ec-cef4-4190-9ab0-f2a279a0dc14#rs1]. Afgørende fakta var, at anlægget ved flere lejligheder ikke havde overholdt temperaturkravet og CO-stopkravet. Nævnet har desuden lagt til grund, at myndigheden skal forholde sig til spørgsmålet om fravigelse efter § 19, når ovnlinjerne mangler støttebrændere med tilstrækkelig effekt [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2]. Den materielle fortolkning af betingelserne bygger dog på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"c8e7b7ec-cef4-4190-9ab0-f2a279a0dc14#rs1\"],\"stoettende\":[\"0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2\"],\"afvigende\":[]},{\"titel\":\"Støttebrændere og temperatur- og opholdstidskrav ved godkendelse af ny affaldsfraktion eller kapacitetsudvidelse – myndighedens oplysning af sagen\",\"gaeldende_praksis\":\"Ved godkendelse af forbrænding af en ny affaldsfraktion skal myndigheden belyse, hvordan anlægget kan sikre effektiv destruktion og håndtering af skadelige stoffer fra fraktionen. Nævnet har lagt vægt på, at støttebrændere med for lav effekt kan have væsentlig betydning for, om den krævede temperatur og opholdstid kan opretholdes. En godkendelse blev derfor ophævet og hjemvist, fordi myndigheden hverken havde forholdt sig til de utilstrækkelige støttebrændere eller til fravigelse efter § 19 [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2]. Afgørende fakta var, at fraktionen (efterbehandlet shredderaffald) indeholdt tungmetaller og muligvis PCB med risiko for dioxindannelse. Desuden havde myndigheden ikke forholdt sig til afbrænding i perioden, før de påbudte støttebrændere var etableret [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2]. Omvendt fandt nævnet ikke grundlag for at tilsidesætte Miljøstyrelsens faglige vurdering ved en mindre kapacitetsudvidelse (ca. 4 %) [e4b8553e-3356-485e-87d6-f54176e488d4#rs2]. Her lagde nævnet blandt andet vægt på, at udvidelsen var henført til en ovnlinje, der opfyldte kravene til temperatur, opholdstid og støttebrændere. Nævnet lagde også vægt på målte dioxinemissioner under halvdelen af grænseværdien, forbud mod farligt affald, modtagekontrol og røggasrensning med aktivt kul [e4b8553e-3356-485e-87d6-f54176e488d4#rs2]. Udfaldet afhænger således af, om myndigheden konkret har sikret og dokumenteret, at den ovnlinje, der skal modtage affaldet, opfylder kravene, eller at fravigelse er vurderet. Praksis er sparsom og afhænger af de konkrete forhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2\",\"e4b8553e-3356-485e-87d6-f54176e488d4#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Fravigelse af kravet om støttebrændere efter § 19 – betingelser og myndighedens pligt til at tage stilling\",\"gaeldende_praksis\":\"Kravet om støttebrændere (§ 17) kan kun fraviges ved vilkår efter § 19, hvis betingelserne i bestemmelsen er opfyldt. Efter § 19, stk. 1, nr. 2, skal bekendtgørelsens krav i øvrigt kunne overholdes. Nævnets flertal har lagt til grund, at emissionsgrænseværdien for CO som halvtimesmiddelværdi efter bilag 2's ordlyd skal overholdes for alle halvtimesmiddelværdier, altså 100 % af tiden. Der kan ikke ses bort fra overskridelser under driftsforstyrrelser [c8e7b7ec-cef4-4190-9ab0-f2a279a0dc14#rs1]. Har anlægget ved flere lejligheder overskredet CO-grænsen og temperaturkravet i forbindelse med driftsforstyrrelser, er betingelsen ikke opfyldt. Det gælder, selv om anlægget overholder kravene ved almindelig drift, og selv om betingelsen i stk. 1, nr. 1, er opfyldt. Det er uden betydning, om en støttebrænder faktisk ville afhjælpe de konkrete driftsforstyrrelser; afgørende er alene, om betingelserne er opfyldt [c8e7b7ec-cef4-4190-9ab0-f2a279a0dc14#rs1]. Afgørelsen blev truffet af et flertal. Har ovnlinjer ikke støttebrændere med tilstrækkelig effekt, skal myndigheden desuden udtrykkeligt forholde sig til, om der kan ske fravigelse efter § 19. Det gælder også for driften i perioden, før påbudte støttebrændere er etableret. Gør myndigheden ikke det, er der tale om en væsentlig mangel, som har ført til ophævelse og hjemvisning [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2]. Praksis er sparsom og bygger på to afgørelser, der belyser forskellige sider af bestemmelsen: de materielle betingelser og myndighedens oplysningspligt.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"c8e7b7ec-cef4-4190-9ab0-f2a279a0dc14#rs1\"],\"stoettende\":[\"0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2\"],\"afvigende\":[]},{\"titel\":\"Oplysning og vurdering af dioxin- og PCB-emissioner ved ny affaldsfraktion eller kapacitetsudvidelse\",\"gaeldende_praksis\":\"Ved godkendelse af ændringer i affaldsforbrændingen skal myndigheden belyse, hvordan anlægget kan sikre effektiv destruktion og håndtering af skadelige stoffer. Udfaldet afhænger af, om den anlægsdel, der skal håndtere ændringen, opfylder kravene til temperatur, opholdstid og støttebrændere. Ved godkendelse af forbrænding af efterbehandlet shredderaffald, der indeholder tungmetaller og kan indeholde PCB med risiko for dioxindannelse, var godkendelsen utilstrækkeligt oplyst. Ovnlinjerne manglede støttebrændere med tilstrækkelig effekt, og styrelsen havde hverken forholdt sig til betydningen heraf for temperatur og opholdstid eller til fravigelse efter § 19. Afgørelsen blev ophævet og hjemvist [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2]. Omvendt tilsidesatte nævnet ikke Miljøstyrelsens faglige vurdering ved en mindre kapacitetsudvidelse (ca. 4 %). Nævnet lagde vægt på følgende forhold: målte dioxinemissioner under halvdelen af grænseværdien, udvidelsens beskedne omfang, forbud mod forbrænding af farligt affald, vilkår om modtagekontrol, at udvidelsen blev henført til en ovnlinje, der opfylder bekendtgørelsens krav, og røggasrensning med aktivt kul [e4b8553e-3356-485e-87d6-f54176e488d4#rs2]. De to afgørelser er indbyrdes forenelige, og forskellen kan forklares ud fra de konkrete fakta. Praksis er dog sparsom og meget konkret begrundet.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2\",\"e4b8553e-3356-485e-87d6-f54176e488d4#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Fravigelse af kravet om støttebrænder efter § 19, stk. 1 – betingelsen om overholdelse af CO-grænseværdien",
-   "gaeldende_praksis": "Nævnet fortolker betingelserne for at fravige kravet om støttebrænder strengt efter bestemmelsernes ordlyd. Emissionsgrænseværdien for CO som halvtimesmiddelværdi skal efter bilag 2 overholdes for alle halvtimesmiddelværdier, altså 100 % af tiden. Der kan ikke ses bort fra overskridelser, heller ikke når de skyldes driftsforstyrrelser. Har anlægget haft sådanne overskridelser, er betingelsen i § 19, stk. 1, nr. 2, ikke opfyldt. Det gælder også, selv om anlægget overholder kravene ved almindelig drift, og selv om betingelsen i nr. 1 er opfyldt [c8e7b7ec-cef4-4190-9ab0-f2a279a0dc14#rs1]. Det er uden betydning, om en støttebrænder faktisk ville afhjælpe de konkrete driftsforstyrrelser. Afgørende er alene, om betingelserne for fravigelse er opfyldt [c8e7b7ec-cef4-4190-9ab0-f2a279a0dc14#rs1]. Afgørende fakta var, at anlægget ved flere lejligheder ikke havde overholdt temperaturkravet og CO-stopkravet. Nævnet har desuden lagt til grund, at myndigheden skal forholde sig til spørgsmålet om fravigelse efter § 19, når ovnlinjerne mangler støttebrændere med tilstrækkelig effekt [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2]. Den materielle fortolkning af betingelserne bygger dog på én afgørelse.",
+   "titel": "Fravigelse af kravet om støttebrændere efter § 19 – betingelser og myndighedens pligt til at tage stilling",
+   "gaeldende_praksis": "Kravet om støttebrændere (§ 17) kan kun fraviges ved vilkår efter § 19, hvis betingelserne i bestemmelsen er opfyldt. Efter § 19, stk. 1, nr. 2, skal bekendtgørelsens krav i øvrigt kunne overholdes. Nævnets flertal har lagt til grund, at emissionsgrænseværdien for CO som halvtimesmiddelværdi efter bilag 2's ordlyd skal overholdes for alle halvtimesmiddelværdier, altså 100 % af tiden. Der kan ikke ses bort fra overskridelser under driftsforstyrrelser [c8e7b7ec-cef4-4190-9ab0-f2a279a0dc14#rs1]. Har anlægget ved flere lejligheder overskredet CO-grænsen og temperaturkravet i forbindelse med driftsforstyrrelser, er betingelsen ikke opfyldt. Det gælder, selv om anlægget overholder kravene ved almindelig drift, og selv om betingelsen i stk. 1, nr. 1, er opfyldt. Det er uden betydning, om en støttebrænder faktisk ville afhjælpe de konkrete driftsforstyrrelser; afgørende er alene, om betingelserne er opfyldt [c8e7b7ec-cef4-4190-9ab0-f2a279a0dc14#rs1]. Afgørelsen blev truffet af et flertal. Har ovnlinjer ikke støttebrændere med tilstrækkelig effekt, skal myndigheden desuden udtrykkeligt forholde sig til, om der kan ske fravigelse efter § 19. Det gælder også for driften i perioden, før påbudte støttebrændere er etableret. Gør myndigheden ikke det, er der tale om en væsentlig mangel, som har ført til ophævelse og hjemvisning [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2]. Praksis er sparsom og bygger på to afgørelser, der belyser forskellige sider af bestemmelsen: de materielle betingelser og myndighedens oplysningspligt.",
    "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
+   "styrke": "begyndende",
    "ledende": [
     "c8e7b7ec-cef4-4190-9ab0-f2a279a0dc14#rs1"
    ],
@@ -41,30 +39,20 @@
     "0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2"
    ],
    "afvigende": [],
-   "id": "pl-58d71b8b5a9a8751e2f4-1",
-   "periode_fra": "2021-03-26",
-   "periode_til": "2024-12-11",
-   "senest_bekraeftet": "2024-12-11",
-   "lovskift_efter": []
+   "id": "pl-58d71b8b5a9a8751e2f4-1"
   },
   {
-   "titel": "Støttebrændere og temperatur- og opholdstidskrav ved godkendelse af ny affaldsfraktion eller kapacitetsudvidelse – myndighedens oplysning af sagen",
-   "gaeldende_praksis": "Ved godkendelse af forbrænding af en ny affaldsfraktion skal myndigheden belyse, hvordan anlægget kan sikre effektiv destruktion og håndtering af skadelige stoffer fra fraktionen. Nævnet har lagt vægt på, at støttebrændere med for lav effekt kan have væsentlig betydning for, om den krævede temperatur og opholdstid kan opretholdes. En godkendelse blev derfor ophævet og hjemvist, fordi myndigheden hverken havde forholdt sig til de utilstrækkelige støttebrændere eller til fravigelse efter § 19 [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2]. Afgørende fakta var, at fraktionen (efterbehandlet shredderaffald) indeholdt tungmetaller og muligvis PCB med risiko for dioxindannelse. Desuden havde myndigheden ikke forholdt sig til afbrænding i perioden, før de påbudte støttebrændere var etableret [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2]. Omvendt fandt nævnet ikke grundlag for at tilsidesætte Miljøstyrelsens faglige vurdering ved en mindre kapacitetsudvidelse (ca. 4 %) [e4b8553e-3356-485e-87d6-f54176e488d4#rs2]. Her lagde nævnet blandt andet vægt på, at udvidelsen var henført til en ovnlinje, der opfyldte kravene til temperatur, opholdstid og støttebrændere. Nævnet lagde også vægt på målte dioxinemissioner under halvdelen af grænseværdien, forbud mod farligt affald, modtagekontrol og røggasrensning med aktivt kul [e4b8553e-3356-485e-87d6-f54176e488d4#rs2]. Udfaldet afhænger således af, om myndigheden konkret har sikret og dokumenteret, at den ovnlinje, der skal modtage affaldet, opfylder kravene, eller at fravigelse er vurderet. Praksis er sparsom og afhænger af de konkrete forhold.",
+   "titel": "Oplysning og vurdering af dioxin- og PCB-emissioner ved ny affaldsfraktion eller kapacitetsudvidelse",
+   "gaeldende_praksis": "Ved godkendelse af ændringer i affaldsforbrændingen skal myndigheden belyse, hvordan anlægget kan sikre effektiv destruktion og håndtering af skadelige stoffer. Udfaldet afhænger af, om den anlægsdel, der skal håndtere ændringen, opfylder kravene til temperatur, opholdstid og støttebrændere. Ved godkendelse af forbrænding af efterbehandlet shredderaffald, der indeholder tungmetaller og kan indeholde PCB med risiko for dioxindannelse, var godkendelsen utilstrækkeligt oplyst. Ovnlinjerne manglede støttebrændere med tilstrækkelig effekt, og styrelsen havde hverken forholdt sig til betydningen heraf for temperatur og opholdstid eller til fravigelse efter § 19. Afgørelsen blev ophævet og hjemvist [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2]. Omvendt tilsidesatte nævnet ikke Miljøstyrelsens faglige vurdering ved en mindre kapacitetsudvidelse (ca. 4 %). Nævnet lagde vægt på følgende forhold: målte dioxinemissioner under halvdelen af grænseværdien, udvidelsens beskedne omfang, forbud mod forbrænding af farligt affald, vilkår om modtagekontrol, at udvidelsen blev henført til en ovnlinje, der opfylder bekendtgørelsens krav, og røggasrensning med aktivt kul [e4b8553e-3356-485e-87d6-f54176e488d4#rs2]. De to afgørelser er indbyrdes forenelige, og forskellen kan forklares ud fra de konkrete fakta. Praksis er dog sparsom og meget konkret begrundet.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs2",
     "e4b8553e-3356-485e-87d6-f54176e488d4#rs2"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-58d71b8b5a9a8751e2f4-2",
-   "periode_fra": "2021-03-26",
-   "periode_til": "2021-03-26",
-   "senest_bekraeftet": "2021-03-26",
-   "lovskift_efter": []
+   "id": "pl-58d71b8b5a9a8751e2f4-2"
   }
  ]
 }

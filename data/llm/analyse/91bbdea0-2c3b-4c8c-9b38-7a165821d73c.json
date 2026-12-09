@@ -39,7 +39,7 @@
   "udfald": "Ikke medhold",
   "projekttype": "lokalplan for butikker til pladskrævende varer",
   "klagertyper": [
-   "ukendt"
+   "nabo"
   ],
   "retsspoergsmaal": [
    {
@@ -136,9 +136,8 @@
     {
      "raw": "dagældende lov om miljøvurdering af planer og programmer bilag 4, punkt 10, litra a og b",
      "retsakt_key": "miljøvurderingsloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 4",
+     "key": "miljøvurderingsloven bilag 4"
     }
    ],
    "henvisninger": {
@@ -169,9 +168,8 @@
     {
      "raw": "dagældende lov om miljøvurdering af planer og programmer bilag 2",
      "retsakt_key": "miljøvurderingsloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 2",
+     "key": "miljøvurderingsloven bilag 2"
     }
    ],
    "henvisninger": {
@@ -216,5 +214,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "regex"
 }

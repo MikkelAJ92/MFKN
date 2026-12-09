@@ -8,61 +8,49 @@
  },
  "antal_udsagn": 3,
  "input_ids": [
-  "895232a2-e961-4ef8-9543-62cdb10fbd5c#rs1",
   "74765b03-f12d-4ace-80b3-92625238c1ca#rs1",
+  "895232a2-e961-4ef8-9543-62cdb10fbd5c#rs1",
   "b5116a02-1b36-4b84-b0c1-ef20d34b90e3#rs3"
  ],
- "input_hash": "3c7bee93761319d6",
+ "input_hash": "759c468cfbbc2288",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1755,
-  "output_tokens": 1409,
+  "input_tokens": 1825,
+  "output_tokens": 1451,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Sammenhæng mellem revurdering af dambrugets miljøgodkendelse og tilladelse til vandindvinding (dambrugsbekendtgørelsen § 7)\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at dambrugsbekendtgørelsen § 7 kræver, at tilladelse til indvinding af overfladevand til et ferskvandsdambrug meddeles senest samtidig med revurderingen af miljøgodkendelsen, så de to afgørelser behandles samlet [74765b03-f12d-4ace-80b3-92625238c1ca#rs1] [b5116a02-1b36-4b84-b0c1-ef20d34b90e3#rs3]. Heraf følger to ting. For det første skal vilkår om vandmængder fastsættes i indvindingstilladelsen og ikke i revurderingspåbuddet. Nævnet tilsidesatte derfor ikke kommunens ophævelse af et vilkår om maksimal indvindingsmængde i påbuddet, når en samtidig meddelt indvindingstilladelse regulerede vandindtaget, og kommunen selv anså vilkåret for forkert formuleret og overflødigt [74765b03-f12d-4ace-80b3-92625238c1ca#rs1]. For det andet deler indvindingstilladelsen revurderingsafgørelsens skæbne: ophæves og hjemvises revurderingen, ophæves og hjemvises også den indvindingstilladelse, der blev meddelt samme dag [b5116a02-1b36-4b84-b0c1-ef20d34b90e3#rs3]. Afgørende har været, at de to afgørelser faktisk blev meddelt samtidig. Praksis bygger på to nyere afgørelser. Det er ikke afklaret, hvordan nævnet stiller sig, hvis indvindingstilladelsen er meddelt før revurderingen.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"b5116a02-1b36-4b84-b0c1-ef20d34b90e3#rs3\",\"74765b03-f12d-4ace-80b3-92625238c1ca#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Beregningsgrundlag for maksimale udledninger efter bilag 2, når der foreligger en miljøgodkendelse med lavere foderforbrug\",\"gaeldende_praksis\":\"Har dambruget en miljøgodkendelse med vilkår om et ændret (lavere) foderforbrug og andre renseforanstaltninger, skal omregningen til maksimale udlederkrav efter dambrugsbekendtgørelsens bilag 2 ske ud fra det maksimalt tilladte foderforbrug og rensegraderne i godkendelsen. Den udmeldte fodertilladelse kan ikke bruges som grundlag [895232a2-e961-4ef8-9543-62cdb10fbd5c#rs1]. Nævnet begrundede det med, at en beregning ud fra fodertilladelsen gav væsentligt højere udledninger end de faktiske ved det tilladte foderforbrug. Det ville i praksis svare til en tilladelse til en væsentlig udvidelse af dambruget [895232a2-e961-4ef8-9543-62cdb10fbd5c#rs1]. Sagen angik et modeldambrug (type 3) med et maksimalt foderforbrug på 186 tons årligt efter en amtslig godkendelse fra 2004. Udsagnet har kun supplerende vægt og står alene.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på en afgørelse fra 2015 og er ikke bekræftet senere.\",\"ledende\":[\"895232a2-e961-4ef8-9543-62cdb10fbd5c#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:39",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Samspil mellem revurdering af dambrugets miljøgodkendelse og vandindvindingstilladelsen (samtidighedskravet)\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at dambrugsbekendtgørelsen kræver, at tilladelse til indvinding af overfladevand til et ferskvandsdambrug meddeles senest samtidig med revurderingen af miljøgodkendelsen, og at de to afgørelser derfor skal behandles samtidigt [74765b03-f12d-4ace-80b3-92625238c1ca#rs1] [b5116a02-1b36-4b84-b0c1-ef20d34b90e3#rs3]. Det har to konsekvenser. For det første hører vilkår om vandmængder hjemme i vandindvindingstilladelsen og ikke i revurderingspåbuddet. Nævnet tilsidesatte derfor ikke kommunens vurdering af, at et vilkår om maksimal indvindingsmængde i påbuddet skulle ophæves. I sagen regulerede den samtidigt meddelte indvindingstilladelse vandindtaget som et gennemsnitligt indtag, og kommunen var enig i, at vilkåret var forkert formuleret og overflødigt [74765b03-f12d-4ace-80b3-92625238c1ca#rs1]. For det andet deler indvindingstilladelsen revurderingsafgørelsens skæbne: Når revurderingen ophæves og hjemvises, ophæves og hjemvises indvindingstilladelsen også, så den fornyede behandling sker samtidigt. Det gjaldt i en sag, hvor de to afgørelser var meddelt samme dag [b5116a02-1b36-4b84-b0c1-ef20d34b90e3#rs3]. Praksis bygger på to afgørelser, der begge er centrale og peger i samme retning. Udsagnene oplyser ikke, hvordan nævnet vil se på situationer, hvor indvindingstilladelsen ikke er meddelt samtidig med revurderingen.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"b5116a02-1b36-4b84-b0c1-ef20d34b90e3#rs3\",\"74765b03-f12d-4ace-80b3-92625238c1ca#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Beregning af maksimale udledninger efter bilag 2 ved gældende miljøgodkendelse\",\"gaeldende_praksis\":\"Når et dambrug har en miljøgodkendelse med vilkår om et ændret foderforbrug og andre renseforanstaltninger, skal de maksimale udlederkrav efter dambrugsbekendtgørelsens bilag 2 beregnes ud fra to forhold i godkendelsen: det maksimalt tilladte foderforbrug og de rensegrader, der følger af en lovlig indretning efter godkendelsen. Beregningen må ikke tage udgangspunkt i den udmeldte fodertilladelse og bilagets generelle rensegrader [895232a2-e961-4ef8-9543-62cdb10fbd5c#rs1]. Nævnet begrundede det med, at en beregning ud fra fodertilladelsen giver væsentligt højere udledninger end de faktiske ved det maksimalt tilladte foderforbrug. Det ville i praksis svare til en tilladelse til en væsentlig udvidelse af dambruget [895232a2-e961-4ef8-9543-62cdb10fbd5c#rs1]. Afgørende var, at der var tale om et modeldambrug (type 3), hvis maksimale foderforbrug efter godkendelsen var lavere end fodertilladelsen [895232a2-e961-4ef8-9543-62cdb10fbd5c#rs1]. Praksis bygger på én afgørelse fra 2015, som i udsagnet er markeret som supplerende.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"895232a2-e961-4ef8-9543-62cdb10fbd5c#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Sammenhæng mellem revurdering af dambrugets miljøgodkendelse og tilladelse til vandindvinding (dambrugsbekendtgørelsen § 7)",
-   "gaeldende_praksis": "Nævnet lægger til grund, at dambrugsbekendtgørelsen § 7 kræver, at tilladelse til indvinding af overfladevand til et ferskvandsdambrug meddeles senest samtidig med revurderingen af miljøgodkendelsen, så de to afgørelser behandles samlet [74765b03-f12d-4ace-80b3-92625238c1ca#rs1] [b5116a02-1b36-4b84-b0c1-ef20d34b90e3#rs3]. Heraf følger to ting. For det første skal vilkår om vandmængder fastsættes i indvindingstilladelsen og ikke i revurderingspåbuddet. Nævnet tilsidesatte derfor ikke kommunens ophævelse af et vilkår om maksimal indvindingsmængde i påbuddet, når en samtidig meddelt indvindingstilladelse regulerede vandindtaget, og kommunen selv anså vilkåret for forkert formuleret og overflødigt [74765b03-f12d-4ace-80b3-92625238c1ca#rs1]. For det andet deler indvindingstilladelsen revurderingsafgørelsens skæbne: ophæves og hjemvises revurderingen, ophæves og hjemvises også den indvindingstilladelse, der blev meddelt samme dag [b5116a02-1b36-4b84-b0c1-ef20d34b90e3#rs3]. Afgørende har været, at de to afgørelser faktisk blev meddelt samtidig. Praksis bygger på to nyere afgørelser. Det er ikke afklaret, hvordan nævnet stiller sig, hvis indvindingstilladelsen er meddelt før revurderingen.",
+   "titel": "Samspil mellem revurdering af dambrugets miljøgodkendelse og vandindvindingstilladelsen (samtidighedskravet)",
+   "gaeldende_praksis": "Nævnet lægger til grund, at dambrugsbekendtgørelsen kræver, at tilladelse til indvinding af overfladevand til et ferskvandsdambrug meddeles senest samtidig med revurderingen af miljøgodkendelsen, og at de to afgørelser derfor skal behandles samtidigt [74765b03-f12d-4ace-80b3-92625238c1ca#rs1] [b5116a02-1b36-4b84-b0c1-ef20d34b90e3#rs3]. Det har to konsekvenser. For det første hører vilkår om vandmængder hjemme i vandindvindingstilladelsen og ikke i revurderingspåbuddet. Nævnet tilsidesatte derfor ikke kommunens vurdering af, at et vilkår om maksimal indvindingsmængde i påbuddet skulle ophæves. I sagen regulerede den samtidigt meddelte indvindingstilladelse vandindtaget som et gennemsnitligt indtag, og kommunen var enig i, at vilkåret var forkert formuleret og overflødigt [74765b03-f12d-4ace-80b3-92625238c1ca#rs1]. For det andet deler indvindingstilladelsen revurderingsafgørelsens skæbne: Når revurderingen ophæves og hjemvises, ophæves og hjemvises indvindingstilladelsen også, så den fornyede behandling sker samtidigt. Det gjaldt i en sag, hvor de to afgørelser var meddelt samme dag [b5116a02-1b36-4b84-b0c1-ef20d34b90e3#rs3]. Praksis bygger på to afgørelser, der begge er centrale og peger i samme retning. Udsagnene oplyser ikke, hvordan nævnet vil se på situationer, hvor indvindingstilladelsen ikke er meddelt samtidig med revurderingen.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "b5116a02-1b36-4b84-b0c1-ef20d34b90e3#rs3",
     "74765b03-f12d-4ace-80b3-92625238c1ca#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-bda48ac689ce60374ce0-1",
-   "periode_fra": "2025-01-29",
-   "periode_til": "2026-03-10",
-   "senest_bekraeftet": "2026-03-10",
-   "lovskift_efter": []
+   "id": "pl-bda48ac689ce60374ce0-1"
   },
   {
-   "titel": "Beregningsgrundlag for maksimale udledninger efter bilag 2, når der foreligger en miljøgodkendelse med lavere foderforbrug",
-   "gaeldende_praksis": "Har dambruget en miljøgodkendelse med vilkår om et ændret (lavere) foderforbrug og andre renseforanstaltninger, skal omregningen til maksimale udlederkrav efter dambrugsbekendtgørelsens bilag 2 ske ud fra det maksimalt tilladte foderforbrug og rensegraderne i godkendelsen. Den udmeldte fodertilladelse kan ikke bruges som grundlag [895232a2-e961-4ef8-9543-62cdb10fbd5c#rs1]. Nævnet begrundede det med, at en beregning ud fra fodertilladelsen gav væsentligt højere udledninger end de faktiske ved det tilladte foderforbrug. Det ville i praksis svare til en tilladelse til en væsentlig udvidelse af dambruget [895232a2-e961-4ef8-9543-62cdb10fbd5c#rs1]. Sagen angik et modeldambrug (type 3) med et maksimalt foderforbrug på 186 tons årligt efter en amtslig godkendelse fra 2004. Udsagnet har kun supplerende vægt og står alene.",
+   "titel": "Beregning af maksimale udledninger efter bilag 2 ved gældende miljøgodkendelse",
+   "gaeldende_praksis": "Når et dambrug har en miljøgodkendelse med vilkår om et ændret foderforbrug og andre renseforanstaltninger, skal de maksimale udlederkrav efter dambrugsbekendtgørelsens bilag 2 beregnes ud fra to forhold i godkendelsen: det maksimalt tilladte foderforbrug og de rensegrader, der følger af en lovlig indretning efter godkendelsen. Beregningen må ikke tage udgangspunkt i den udmeldte fodertilladelse og bilagets generelle rensegrader [895232a2-e961-4ef8-9543-62cdb10fbd5c#rs1]. Nævnet begrundede det med, at en beregning ud fra fodertilladelsen giver væsentligt højere udledninger end de faktiske ved det maksimalt tilladte foderforbrug. Det ville i praksis svare til en tilladelse til en væsentlig udvidelse af dambruget [895232a2-e961-4ef8-9543-62cdb10fbd5c#rs1]. Afgørende var, at der var tale om et modeldambrug (type 3), hvis maksimale foderforbrug efter godkendelsen var lavere end fodertilladelsen [895232a2-e961-4ef8-9543-62cdb10fbd5c#rs1]. Praksis bygger på én afgørelse fra 2015, som i udsagnet er markeret som supplerende.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger alene på en afgørelse fra 2015 og er ikke bekræftet senere.",
    "ledende": [
     "895232a2-e961-4ef8-9543-62cdb10fbd5c#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-bda48ac689ce60374ce0-2",
-   "periode_fra": "2015-08-25",
-   "periode_til": "2015-08-25",
-   "senest_bekraeftet": "2015-08-25",
-   "lovskift_efter": []
+   "id": "pl-bda48ac689ce60374ce0-2"
   }
  ]
 }

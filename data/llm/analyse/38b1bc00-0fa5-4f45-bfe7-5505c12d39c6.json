@@ -42,7 +42,8 @@
   "udfald": "Stadfæstelse med ændring (påbud); Ophævelse og hjemvisning (miljøgodkendelse)",
   "projekttype": "svinebrug (husdyrbrug)",
   "klagertyper": [
-   "ukendt"
+   "nabo",
+   "virksomhed"
   ],
   "retsspoergsmaal": [
    {
@@ -270,10 +271,9 @@
    "bestemmelser": [
     {
      "raw": "bekendtgørelse nr. 211 af 28. februar 2017 om tilladelse og godkendelse m.v. af husdyrbrug § 55, stk. 1",
-     "retsakt_key": null,
+     "retsakt_key": "husdyrbrugsbekendtgørelsen",
      "paragraf": "55",
-     "key": null,
-     "i_graf": false
+     "key": "husdyrbrugsbekendtgørelsen § 55"
     }
    ],
    "henvisninger": {
@@ -296,17 +296,15 @@
     },
     {
      "raw": "dagældende bekendtgørelse nr. 648 af 18. juni 2007 om tilladelse og godkendelse m.v. af husdyrbrug § 9, stk. 1, jf. stk. 3",
-     "retsakt_key": null,
+     "retsakt_key": "husdyrbrugsbekendtgørelsen",
      "paragraf": "9",
-     "key": null,
-     "i_graf": false
+     "key": "husdyrbrugsbekendtgørelsen § 9"
     },
     {
      "raw": "dagældende bekendtgørelse nr. 648 af 18. juni 2007 om tilladelse og godkendelse m.v. af husdyrbrug bilag 3, afsnit B",
-     "retsakt_key": null,
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "retsakt_key": "husdyrbrugsbekendtgørelsen",
+     "paragraf": "bilag 3",
+     "key": "husdyrbrugsbekendtgørelsen bilag 3"
     }
    ],
    "henvisninger": {
@@ -327,5 +325,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "regex"
 }

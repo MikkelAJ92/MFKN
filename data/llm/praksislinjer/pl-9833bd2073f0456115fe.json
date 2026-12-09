@@ -8,65 +8,69 @@
  },
  "antal_udsagn": 10,
  "input_ids": [
-  "d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs1",
-  "d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs2",
+  "08c4a206-00ac-46b6-89d6-3103d84e4cf5#rs2",
+  "170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1",
   "6467e054-561c-441f-a3b5-6244246bb2a8#rs1",
   "8b5afb87-f6db-4ff7-a6aa-183bc66e8f4e#rs1",
-  "d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs1",
-  "d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs2",
-  "170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1",
   "98c47e29-c6ca-448b-a196-d3069ecd730d#rs1",
   "98c47e29-c6ca-448b-a196-d3069ecd730d#rs2",
-  "08c4a206-00ac-46b6-89d6-3103d84e4cf5#rs2"
+  "d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs1",
+  "d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs2",
+  "d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs1",
+  "d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs2"
  ],
- "input_hash": "0694c3a55adff5a8",
+ "input_hash": "66400b1b78659dbf",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 4631,
-  "output_tokens": 3218,
+  "input_tokens": 5213,
+  "output_tokens": 3165,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Klagefristen på 4 uger efter miljøbeskyttelsesloven – beregning, rettidighed og afvisning af for sent indkomne klager\",\"gaeldende_praksis\":\"Klagefristen for afgørelser efter miljøbeskyttelsesloven er 4 uger, jf. § 108 med henvisning til § 93. En klage skal være klagemyndigheden i hænde senest ved fristens udløb, og klager, der modtages efter udløbet, afvises uden realitetsbehandling [8b5afb87-f6db-4ff7-a6aa-183bc66e8f4e#rs1] [170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1] [08c4a206-00ac-46b6-89d6-3103d84e4cf5#rs2]. Det gælder også ved en kort overskridelse på én eller to dage [8b5afb87-f6db-4ff7-a6aa-183bc66e8f4e#rs1] [170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1] og ved overskridelser på omkring et år [08c4a206-00ac-46b6-89d6-3103d84e4cf5#rs2]. Fristen er i en afgørelse begrundet med, at afgørelser efter loven typisk berører flere parter med modsat rettede interesser, og klagers ferie er ikke fundet at give grundlag for at behandle en for sent indgivet klage. Det udsagn bygger dog på et citat, der ikke kunne genfindes i afgørelsen [6467e054-561c-441f-a3b5-6244246bb2a8#rs1].\\n\\nBeregning af fristen:\\n- Fristen regnes fra det tidspunkt, hvor afgørelsen er kommet frem til klager. Det er normalt dagen efter dateringen og overgivelsen til postbesørgelse [98c47e29-c6ca-448b-a196-d3069ecd730d#rs1].\\n- Fristen udløber på 4-ugers dagen [170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1].\\n- Ved offentlig bekendtgørelse regnes fristen fra bekendtgørelsen [d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs1].\\n- Mangler der andre oplysninger, kan nævnet gå ud fra, at afgørelsen er kommet frem til klager samme dag, som nævnet modtog sin kopi [170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1].\\n- Udløber fristen på en lørdag eller helligdag, forlænges den til den følgende hverdag [98c47e29-c6ca-448b-a196-d3069ecd730d#rs1].\\n\\nFejl i klagevejledningen regnes til klagers fordel. En vejledning, der angiver en senere frist end den lovbestemte, lægges til grund [98c47e29-c6ca-448b-a196-d3069ecd730d#rs1]. En klage, der rettidigt er indgivet til den myndighed, som klagevejledningen angiver, anses for rettidig, selv om den efter reglerne skulle være indgivet til nævnet [d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs1].\\n\\nAfgørende for rettidigheden er modtagelsestidspunktet hos klagemyndigheden, ikke klagens datering. Risikoen for forsinkelse i postbesørgelsen påhviler klager. Er klager først blevet henvist fra en forkert myndighed, lægger nævnet vægt på, om klager herefter har haft tilstrækkelig tid til at klage, og det gik nævnet ud fra, når klagen var dateret før fristens udløb [98c47e29-c6ca-448b-a196-d3069ecd730d#rs2].\\n\\nVed klager lagt i myndighedens døgnpostkasse kan nævnet lægge vægt på myndighedens oplysninger om tømning og indstempling. En uunderbygget telefonisk oplysning fra klager om et tidligere afleveringstidspunkt kan ikke tilsidesætte indstemplingen, særligt når klager ikke svarer på nævnets anmodning om skriftlig bekræftelse [d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs2].\\n\\nAlle afgørelserne endte med afvisning. Udfaldet afhænger konkret af, hvornår afgørelsen kom frem, hvad klagevejledningen angav, og hvornår klagen dokumenteret blev modtaget.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Der er ikke angivet noget lovskift, men den nyeste afgørelse i materialet er fra 2006, så det er ikke vist, at praksis er bekræftet i nyere tid.\",\"ledende\":[\"98c47e29-c6ca-448b-a196-d3069ecd730d#rs2\",\"170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1\",\"8b5afb87-f6db-4ff7-a6aa-183bc66e8f4e#rs1\",\"d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs2\"],\"stoettende\":[\"d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs1\",\"6467e054-561c-441f-a3b5-6244246bb2a8#rs1\",\"98c47e29-c6ca-448b-a196-d3069ecd730d#rs1\",\"08c4a206-00ac-46b6-89d6-3103d84e4cf5#rs2\"],\"afvigende\":[]},{\"titel\":\"Opsættende virkning af klage – påbud over for godkendelser og udnyttelse af påklagede godkendelser (§ 108, stk. 2)\",\"gaeldende_praksis\":\"Klager over påbud har opsættende virkning for efterkommelsen af påbuddet. Godkendelser og tilladelser kan derimod udnyttes uanset klage, men udnyttes en godkendelse, skal dens vilkår samtidig opfyldes. Det udsagn bygger på et citat, der ikke kunne genfindes i afgørelsen [d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs1].\\n\\nSagen angik en samlet afgørelse, der både godkendte en forøget udledning (§ 33) og skærpede kravene til den eksisterende udledning (§ 41). Her lagde nævnet vægt på afgørelsens udformning. Er vilkårene gjort til betingelse for at udnytte godkendelsen, kan godkendelsen ikke udnyttes uden at opfylde vilkårene. Omvendt skal vilkårene ikke opfyldes, hvis godkendelsen ikke udnyttes. Vil virksomheden udnytte godkendelsen uden vilkårene, forudsætter det en særskilt delafgørelse med særlig tilladelse [d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs2].\\n\\nPraksis bygger på én afgørelse og afhænger af den konkrete sammenkædning af godkendelse og vilkår.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger på én afgørelse fra 2004 uden senere bekræftelse i materialet.\",\"ledende\":[\"d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs2\"],\"stoettende\":[\"d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs1\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Klagefristen på 4 uger – beregning, modtagelsestidspunkt og streng håndhævelse\",\"gaeldende_praksis\":\"Klagefristen for afgørelser efter miljøbeskyttelsesloven er 4 uger, jf. § 108 med henvisning til § 93. En klage, der modtages efter fristens udløb, afvises uden realitetsbehandling [8b5afb87-f6db-4ff7-a6aa-183bc66e8f4e#rs1] [170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1] [08c4a206-00ac-46b6-89d6-3103d84e4cf5#rs2]. Fristen regnes fra det tidspunkt, hvor afgørelsen er kommet frem til klageren, og udløber på 4-ugers dagen. Mangler der andre oplysninger, kan nævnet gå ud fra, at afgørelsen er kommet frem til klager samme dag, som nævnet modtog sin kopi [170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1]. Det afgørende er, hvornår klagen er modtaget hos klagemyndigheden, ikke hvornår den er dateret. Risikoen for forsinkelse i postbesørgelsen påhviler klager [98c47e29-c6ca-448b-a196-d3069ecd730d#rs2] [8b5afb87-f6db-4ff7-a6aa-183bc66e8f4e#rs1]. Er klager først blevet henvist fra en forkert myndighed, ser nævnet på, om klager herefter har haft tilstrækkelig tid til at klage. Det har nævnet lagt til grund, når klagen var dateret før fristens udløb [98c47e29-c6ca-448b-a196-d3069ecd730d#rs2]. Nævnet håndhæver fristen strengt, også ved en overskridelse på blot én eller to dage [170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1] [8b5afb87-f6db-4ff7-a6aa-183bc66e8f4e#rs1]. Begrundelsen er, at afgørelser efter loven typisk berører flere parter med modsat rettede interesser. Ferie hos klager giver derfor ikke grundlag for at behandle en for sen klage [6467e054-561c-441f-a3b5-6244246bb2a8#rs1]; dette udsagn bygger dog på et citat, der ikke kunne verificeres. Ved uenighed om indgivelsestidspunktet kan nævnet lægge vægt på myndighedens oplysninger om tømning af postkasse og indstempling. En uunderbygget telefonisk oplysning fra klager om tidligere aflevering, som ikke er bekræftet skriftligt, tilsidesætter ikke indstemplingen [d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs2]. Udfaldet afgøres i praksis af det dokumenterede modtagelsestidspunkt holdt op mod fristens udløb. Udsagnene viser ingen eksempler på, at en overskridelse er blevet undskyldt.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1\",\"8b5afb87-f6db-4ff7-a6aa-183bc66e8f4e#rs1\",\"98c47e29-c6ca-448b-a196-d3069ecd730d#rs2\"],\"stoettende\":[\"08c4a206-00ac-46b6-89d6-3103d84e4cf5#rs2\",\"6467e054-561c-441f-a3b5-6244246bb2a8#rs1\",\"d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs2\"],\"afvigende\":[]},{\"titel\":\"Fejlagtig klagevejledning og fristforlængelse til fordel for klager\",\"gaeldende_praksis\":\"En fejlagtig klagevejledning regnes til fordel for klager. Angiver vejledningen en senere fristudløbsdag end den lovbestemte, lægges den angivne dag til grund. Udløber denne frist på en lørdag eller helligdag, forlænges den til den følgende hverdag [98c47e29-c6ca-448b-a196-d3069ecd730d#rs1]. Klager skal efter forretningsordenen indgives til nævnet. Nævnet anser alligevel en klage for rettidig, hvis den inden fristens udløb er indgivet til den myndighed, som klagevejledningen fejlagtigt angiver [d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs1]. Ved offentlig bekendtgørelse regnes fristen fra bekendtgørelsen [d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs1]. Begge udsagn har supplerende vægt. I begge sager blev klagen afvist, fordi den heller ikke var rettidig efter den udvidede frist. Praksis er derfor sparsom, og principperne er kun anvendt som grundlag for fristberegningen.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"98c47e29-c6ca-448b-a196-d3069ecd730d#rs1\"],\"stoettende\":[\"d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs1\"],\"afvigende\":[]},{\"titel\":\"Opsættende virkning af klage – godkendelser, påbud og vilkår\",\"gaeldende_praksis\":\"Klager over påbud har opsættende virkning for efterkommelsen af påbuddet. Godkendelser og tilladelser kan derimod udnyttes uanset klage, jf. § 108, stk. 2, men udnyttes en godkendelse, skal dens vilkår samtidig opfyldes [d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs1]; dette udsagn bygger dog på et ikke-verificeret citat. Træffer myndigheden i én afgørelse både godkendelse af en forøget udledning (§ 33) og skærpede krav til den eksisterende udledning (§ 41), afhænger svaret af afgørelsens udformning. Er vilkårene gjort til betingelse for udvidelsen, kan godkendelsen ikke udnyttes uden at opfylde vilkårene. Omvendt skal vilkårene ikke opfyldes, hvis godkendelsen ikke udnyttes. At udnytte godkendelsen uden vilkårene kræver en særskilt delafgørelse med særlig tilladelse, som nævnet ikke fandt grundlag for at meddele [d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs2]. Linjen bygger på én enkelt sag.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs2\"],\"stoettende\":[\"d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs1\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Klagefristen på 4 uger efter miljøbeskyttelsesloven – beregning, rettidighed og afvisning af for sent indkomne klager",
-   "gaeldende_praksis": "Klagefristen for afgørelser efter miljøbeskyttelsesloven er 4 uger, jf. § 108 med henvisning til § 93. En klage skal være klagemyndigheden i hænde senest ved fristens udløb, og klager, der modtages efter udløbet, afvises uden realitetsbehandling [8b5afb87-f6db-4ff7-a6aa-183bc66e8f4e#rs1] [170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1] [08c4a206-00ac-46b6-89d6-3103d84e4cf5#rs2]. Det gælder også ved en kort overskridelse på én eller to dage [8b5afb87-f6db-4ff7-a6aa-183bc66e8f4e#rs1] [170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1] og ved overskridelser på omkring et år [08c4a206-00ac-46b6-89d6-3103d84e4cf5#rs2]. Fristen er i en afgørelse begrundet med, at afgørelser efter loven typisk berører flere parter med modsat rettede interesser, og klagers ferie er ikke fundet at give grundlag for at behandle en for sent indgivet klage. Det udsagn bygger dog på et citat, der ikke kunne genfindes i afgørelsen [6467e054-561c-441f-a3b5-6244246bb2a8#rs1].\n\nBeregning af fristen:\n- Fristen regnes fra det tidspunkt, hvor afgørelsen er kommet frem til klager. Det er normalt dagen efter dateringen og overgivelsen til postbesørgelse [98c47e29-c6ca-448b-a196-d3069ecd730d#rs1].\n- Fristen udløber på 4-ugers dagen [170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1].\n- Ved offentlig bekendtgørelse regnes fristen fra bekendtgørelsen [d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs1].\n- Mangler der andre oplysninger, kan nævnet gå ud fra, at afgørelsen er kommet frem til klager samme dag, som nævnet modtog sin kopi [170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1].\n- Udløber fristen på en lørdag eller helligdag, forlænges den til den følgende hverdag [98c47e29-c6ca-448b-a196-d3069ecd730d#rs1].\n\nFejl i klagevejledningen regnes til klagers fordel. En vejledning, der angiver en senere frist end den lovbestemte, lægges til grund [98c47e29-c6ca-448b-a196-d3069ecd730d#rs1]. En klage, der rettidigt er indgivet til den myndighed, som klagevejledningen angiver, anses for rettidig, selv om den efter reglerne skulle være indgivet til nævnet [d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs1].\n\nAfgørende for rettidigheden er modtagelsestidspunktet hos klagemyndigheden, ikke klagens datering. Risikoen for forsinkelse i postbesørgelsen påhviler klager. Er klager først blevet henvist fra en forkert myndighed, lægger nævnet vægt på, om klager herefter har haft tilstrækkelig tid til at klage, og det gik nævnet ud fra, når klagen var dateret før fristens udløb [98c47e29-c6ca-448b-a196-d3069ecd730d#rs2].\n\nVed klager lagt i myndighedens døgnpostkasse kan nævnet lægge vægt på myndighedens oplysninger om tømning og indstempling. En uunderbygget telefonisk oplysning fra klager om et tidligere afleveringstidspunkt kan ikke tilsidesætte indstemplingen, særligt når klager ikke svarer på nævnets anmodning om skriftlig bekræftelse [d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs2].\n\nAlle afgørelserne endte med afvisning. Udfaldet afhænger konkret af, hvornår afgørelsen kom frem, hvad klagevejledningen angav, og hvornår klagen dokumenteret blev modtaget.",
+   "titel": "Klagefristen på 4 uger – beregning, modtagelsestidspunkt og streng håndhævelse",
+   "gaeldende_praksis": "Klagefristen for afgørelser efter miljøbeskyttelsesloven er 4 uger, jf. § 108 med henvisning til § 93. En klage, der modtages efter fristens udløb, afvises uden realitetsbehandling [8b5afb87-f6db-4ff7-a6aa-183bc66e8f4e#rs1] [170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1] [08c4a206-00ac-46b6-89d6-3103d84e4cf5#rs2]. Fristen regnes fra det tidspunkt, hvor afgørelsen er kommet frem til klageren, og udløber på 4-ugers dagen. Mangler der andre oplysninger, kan nævnet gå ud fra, at afgørelsen er kommet frem til klager samme dag, som nævnet modtog sin kopi [170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1]. Det afgørende er, hvornår klagen er modtaget hos klagemyndigheden, ikke hvornår den er dateret. Risikoen for forsinkelse i postbesørgelsen påhviler klager [98c47e29-c6ca-448b-a196-d3069ecd730d#rs2] [8b5afb87-f6db-4ff7-a6aa-183bc66e8f4e#rs1]. Er klager først blevet henvist fra en forkert myndighed, ser nævnet på, om klager herefter har haft tilstrækkelig tid til at klage. Det har nævnet lagt til grund, når klagen var dateret før fristens udløb [98c47e29-c6ca-448b-a196-d3069ecd730d#rs2]. Nævnet håndhæver fristen strengt, også ved en overskridelse på blot én eller to dage [170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1] [8b5afb87-f6db-4ff7-a6aa-183bc66e8f4e#rs1]. Begrundelsen er, at afgørelser efter loven typisk berører flere parter med modsat rettede interesser. Ferie hos klager giver derfor ikke grundlag for at behandle en for sen klage [6467e054-561c-441f-a3b5-6244246bb2a8#rs1]; dette udsagn bygger dog på et citat, der ikke kunne verificeres. Ved uenighed om indgivelsestidspunktet kan nævnet lægge vægt på myndighedens oplysninger om tømning af postkasse og indstempling. En uunderbygget telefonisk oplysning fra klager om tidligere aflevering, som ikke er bekræftet skriftligt, tilsidesætter ikke indstemplingen [d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs2]. Udfaldet afgøres i praksis af det dokumenterede modtagelsestidspunkt holdt op mod fristens udløb. Udsagnene viser ingen eksempler på, at en overskridelse er blevet undskyldt.",
    "udvikling": null,
    "styrke": "fast_praksis",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Der er ikke angivet noget lovskift, men den nyeste afgørelse i materialet er fra 2006, så det er ikke vist, at praksis er bekræftet i nyere tid.",
    "ledende": [
-    "98c47e29-c6ca-448b-a196-d3069ecd730d#rs2",
     "170fb942-f8c5-4ac7-a6fd-89d1c81a3b25#rs1",
     "8b5afb87-f6db-4ff7-a6aa-183bc66e8f4e#rs1",
-    "d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs2"
+    "98c47e29-c6ca-448b-a196-d3069ecd730d#rs2"
    ],
    "stoettende": [
-    "d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs1",
+    "08c4a206-00ac-46b6-89d6-3103d84e4cf5#rs2",
     "6467e054-561c-441f-a3b5-6244246bb2a8#rs1",
-    "98c47e29-c6ca-448b-a196-d3069ecd730d#rs1",
-    "08c4a206-00ac-46b6-89d6-3103d84e4cf5#rs2"
+    "d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs2"
    ],
    "afvigende": [],
-   "id": "pl-9833bd2073f0456115fe-1",
-   "periode_fra": "2003-07-11",
-   "periode_til": "2006-08-29",
-   "senest_bekraeftet": "2006-08-29",
-   "lovskift_efter": []
+   "id": "pl-9833bd2073f0456115fe-1"
   },
   {
-   "titel": "Opsættende virkning af klage – påbud over for godkendelser og udnyttelse af påklagede godkendelser (§ 108, stk. 2)",
-   "gaeldende_praksis": "Klager over påbud har opsættende virkning for efterkommelsen af påbuddet. Godkendelser og tilladelser kan derimod udnyttes uanset klage, men udnyttes en godkendelse, skal dens vilkår samtidig opfyldes. Det udsagn bygger på et citat, der ikke kunne genfindes i afgørelsen [d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs1].\n\nSagen angik en samlet afgørelse, der både godkendte en forøget udledning (§ 33) og skærpede kravene til den eksisterende udledning (§ 41). Her lagde nævnet vægt på afgørelsens udformning. Er vilkårene gjort til betingelse for at udnytte godkendelsen, kan godkendelsen ikke udnyttes uden at opfylde vilkårene. Omvendt skal vilkårene ikke opfyldes, hvis godkendelsen ikke udnyttes. Vil virksomheden udnytte godkendelsen uden vilkårene, forudsætter det en særskilt delafgørelse med særlig tilladelse [d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs2].\n\nPraksis bygger på én afgørelse og afhænger af den konkrete sammenkædning af godkendelse og vilkår.",
+   "titel": "Fejlagtig klagevejledning og fristforlængelse til fordel for klager",
+   "gaeldende_praksis": "En fejlagtig klagevejledning regnes til fordel for klager. Angiver vejledningen en senere fristudløbsdag end den lovbestemte, lægges den angivne dag til grund. Udløber denne frist på en lørdag eller helligdag, forlænges den til den følgende hverdag [98c47e29-c6ca-448b-a196-d3069ecd730d#rs1]. Klager skal efter forretningsordenen indgives til nævnet. Nævnet anser alligevel en klage for rettidig, hvis den inden fristens udløb er indgivet til den myndighed, som klagevejledningen fejlagtigt angiver [d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs1]. Ved offentlig bekendtgørelse regnes fristen fra bekendtgørelsen [d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs1]. Begge udsagn har supplerende vægt. I begge sager blev klagen afvist, fordi den heller ikke var rettidig efter den udvidede frist. Praksis er derfor sparsom, og principperne er kun anvendt som grundlag for fristberegningen.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "98c47e29-c6ca-448b-a196-d3069ecd730d#rs1"
+   ],
+   "stoettende": [
+    "d9ea4c4c-0fe7-48fe-8bf7-3796717f5e20#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-9833bd2073f0456115fe-2"
+  },
+  {
+   "titel": "Opsættende virkning af klage – godkendelser, påbud og vilkår",
+   "gaeldende_praksis": "Klager over påbud har opsættende virkning for efterkommelsen af påbuddet. Godkendelser og tilladelser kan derimod udnyttes uanset klage, jf. § 108, stk. 2, men udnyttes en godkendelse, skal dens vilkår samtidig opfyldes [d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs1]; dette udsagn bygger dog på et ikke-verificeret citat. Træffer myndigheden i én afgørelse både godkendelse af en forøget udledning (§ 33) og skærpede krav til den eksisterende udledning (§ 41), afhænger svaret af afgørelsens udformning. Er vilkårene gjort til betingelse for udvidelsen, kan godkendelsen ikke udnyttes uden at opfylde vilkårene. Omvendt skal vilkårene ikke opfyldes, hvis godkendelsen ikke udnyttes. At udnytte godkendelsen uden vilkårene kræver en særskilt delafgørelse med særlig tilladelse, som nævnet ikke fandt grundlag for at meddele [d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs2]. Linjen bygger på én enkelt sag.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger på én afgørelse fra 2004 uden senere bekræftelse i materialet.",
    "ledende": [
     "d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs2"
    ],
@@ -74,11 +78,7 @@
     "d1ac627a-32dd-4fcf-9da7-a78dcad5ccaa#rs1"
    ],
    "afvigende": [],
-   "id": "pl-9833bd2073f0456115fe-2",
-   "periode_fra": "2004-12-15",
-   "periode_til": "2004-12-15",
-   "senest_bekraeftet": "2004-12-15",
-   "lovskift_efter": []
+   "id": "pl-9833bd2073f0456115fe-3"
   }
  ]
 }

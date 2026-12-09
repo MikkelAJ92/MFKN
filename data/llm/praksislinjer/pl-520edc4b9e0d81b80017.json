@@ -1,0 +1,96 @@
+{
+ "id": "pl-520edc4b9e0d81b80017",
+ "gruppe": {
+  "navn": "bestemmelse:risikobekendtgørelsen bilag 1",
+  "type": "bestemmelse",
+  "key": "risikobekendtgørelsen bilag 1",
+  "klynge": null
+ },
+ "antal_udsagn": 11,
+ "input_ids": [
+  "024d52e5-3013-4fde-a188-1d82b2b4ce77#rs9",
+  "0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2",
+  "32619ba9-24a7-4e31-9b85-5cccb6a6fdab#rs2",
+  "5ee1c673-b32f-4d03-aa1d-f7788c4ace35#rs2",
+  "5ee1c673-b32f-4d03-aa1d-f7788c4ace35#rs3",
+  "7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1",
+  "96cdf310-035a-4509-9806-6b93489138ac#rs2",
+  "ce4e3c76-d451-4d4d-a3fd-ea8792b0f6f8#rs1",
+  "e39c0670-e423-4b64-886c-bf959803e676#rs1",
+  "e97d9a60-bece-4e46-bb98-69b0da359868#rs2",
+  "eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2"
+ ],
+ "input_hash": "2528eb725cb7cb62",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 7262,
+  "output_tokens": 4392,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Opgørelse af mængden af farlige stoffer i forhold til tærskelværdierne – tankens mulige fyldevolumen og fysiske barrierer\",\"gaeldende_praksis\":\"Ved vurderingen af, om tærskelværdierne i bilag 1 er overskredet, lægger nævnet de maksimale mængder til grund, der er eller kan være til stede. Det er ikke nok at se på de mængder, der normalt fyldes op til, eller som udløser alarm eller påfyldningsstop [eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2] [7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1]. Nævnet har lagt AT-vejledningens princip til grund: tankens mulige fyldevolumen medregnes, medmindre en fysisk barriere forhindrer yderligere fyldning [32619ba9-24a7-4e31-9b85-5cccb6a6fdab#rs2] [eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2]. Tekniske barrierer begrænser ikke den medregnede mængde, når de ikke udelukker overfyldning. Det gælder fx alarmer, nødstop, temperatur- og påfyldningsgradsmålere, driftsinstrukser om maksimal fyldning og en magnetventil med påfyldningsstop. Derfor er en ammoniaktank og en LPG-tank på ca. 60 tons anset for omfattet som kolonne 2-virksomheder [32619ba9-24a7-4e31-9b85-5cccb6a6fdab#rs2] [eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2]. Nævnet har forstået princippet som gældende for alle stoffer omfattet af bekendtgørelsen, uanset om de er giftige, brandfarlige eller eksplosionsfarlige [eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2]. Omvendt kan en fysisk indretning, der begrænser den mængde, der kan oplagres, føre til, at virksomheden ikke er omfattet, selv om tankenes samlede volumen overstiger tærskelmængden. Det gælder fx gastætte membraner i biogastanke, hvor det var sandsynliggjort, at der ikke kunne være mere end 10 tons biogas til stede [7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1]. Afgørende er altså, om begrænsningen er fysisk og reelt udelukker overfyldning. I sagerne om tekniske barrierer har det desuden indgået, at de hørte risikomyndigheder var enige i vurderingen.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2\",\"7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1\"],\"stoettende\":[\"32619ba9-24a7-4e31-9b85-5cccb6a6fdab#rs2\"],\"afvigende\":[]},{\"titel\":\"Anvendelsesområdet afgrænses udtømmende af bilag 1's stoffer, tærskelmængder og undtagelser\",\"gaeldende_praksis\":\"Nævnet anvender bekendtgørelsens anvendelsesområde strengt efter ordlyden. Om en virksomhed er omfattet, afhænger af, om de anvendte stoffer fremgår af bilag 1. Gør de ikke det, er virksomheden ikke omfattet og har ikke pligt til at udarbejde risikodokument; det gælder fx asbest og tøris [ce4e3c76-d451-4d4d-a3fd-ea8792b0f6f8#rs1]. Det er desuden afgørende, hvor stor en mængde der kan være til stede målt mod tærskelmængderne. Bekendtgørelsen angiver udtømmende sit anvendelsesområde og kan ikke udvides til virksomheder under tærskelmængderne, fx et ammoniakoplag under 5 tons [e39c0670-e423-4b64-886c-bf959803e676#rs1]. Indplaceringen som kolonne 2- eller kolonne 3-virksomhed følger af den mængde, der kan forekomme, sammenholdt med tærsklerne i bilag 1, del 1. Et oplag på højst 4.900 tons ammoniumnitrat omfattet af bemærkning 3 er således en kolonne 2-virksomhed [5ee1c673-b32f-4d03-aa1d-f7788c4ace35#rs3]. Undtagelserne fortolkes også stringent. Undtagelsen i bilag 1, del 1, bemærkning 3, for ammoniumnitratbaserede gødningsprodukter blandet med dolomit, kalksten eller calciumcarbonat gælder kun de navngivne stoffer og mængder. Den finder ikke anvendelse, når produktet indeholder fx calciumsulfat ud over den tilladte andel urenheder, selv om calciumsulfat ikke er brændbart. Nævnet lagde vægt på, at undtagelsen er videreført uændret i Seveso III [5ee1c673-b32f-4d03-aa1d-f7788c4ace35#rs2]. Omvendt kan der ikke indfortolkes undtagelser, der ikke står i bekendtgørelsen. Anlæg omfattet af reglerne om trykbærende udstyr er ikke undtaget, da undtagelserne er angivet specifikt. Miljømyndigheden skal derfor foretage risikovurdering og om nødvendigt stille vilkår for fx et ammoniakkøleanlæg [e97d9a60-bece-4e46-bb98-69b0da359868#rs2]. Praksis bygger på få afgørelser, men de peger konsekvent i retning af en ordlydsnær fortolkning i begge retninger.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"e39c0670-e423-4b64-886c-bf959803e676#rs1\",\"5ee1c673-b32f-4d03-aa1d-f7788c4ace35#rs2\"],\"stoettende\":[\"ce4e3c76-d451-4d4d-a3fd-ea8792b0f6f8#rs1\",\"5ee1c673-b32f-4d03-aa1d-f7788c4ace35#rs3\",\"e97d9a60-bece-4e46-bb98-69b0da359868#rs2\"],\"afvigende\":[]},{\"titel\":\"Sammenlægning af flere anlæg til én risikovirksomhed ved opgørelse af tærskelmængder\",\"gaeldende_praksis\":\"Oplag på flere anlægsområder betragtes som udgangspunkt som ét samlet oplag, hvis anlæggene er så integrerede, at det ud fra en risikomæssig vurdering ikke vil være rigtigt at anse dem som selvstændige enheder. Nævnet har fundet, at dette ikke strider mod bekendtgørelsens EU-retlige grundlag. I den konkrete sag skulle oplag på et hal- og et dokområde lægges sammen [96cdf310-035a-4509-9806-6b93489138ac#rs2]. Nævnet har senere lagt vægt på to forhold: om der er tale om selvstændige virksomheder med hver sin miljøgodkendelse, og om der er en sådan driftsmæssig sammenhæng, at anlæggene må anses for ét integreret anlæg [024d52e5-3013-4fde-a188-1d82b2b4ce77#rs9]. Gasleverancer fra et biogasanlæg til et tilgrænsende anlæg var ikke tilstrækkeligt, når leverandøren har flere aftagere. Det gjaldt, selv om samme koncern ejede det ene anlæg og drev det andet. Det nye anlæg, hvis eget oplag lå under tærskelværdien, var derfor ikke omfattet [024d52e5-3013-4fde-a188-1d82b2b4ce77#rs9]. Vurderingen er konkret. Praksis er sparsom, og den første afgørelse gengiver ikke nærmere, hvilke fakta der begrundede integrationen.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"024d52e5-3013-4fde-a188-1d82b2b4ce77#rs9\",\"96cdf310-035a-4509-9806-6b93489138ac#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Jævnlig midlertidig henstilling af farlige stoffer i forbindelse med transport (havneterminaler)\",\"gaeldende_praksis\":\"Myndigheden skal konkret vurdere, om en transportvirksomhed er omfattet af bestemmelsen om arealer, der jævnligt anvendes til midlertidig henstilling af farlige stoffer. I vurderingen skal indgå:\\n- tidsrummet og regelmæssigheden for henstillingen\\n- risikoen for omgivelserne, herunder dominoeffekt\\n- alle relevante farlige stoffer\\n- omgivelsernes beskaffenhed\\nMyndigheden skal i nødvendigt omfang rådføre sig med andre risikomyndigheder [0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2]. Gods, der ikke straksind- eller udskibes, anses for henstillet. Henstilling med en vis regelmæssighed, fx som fast tilbagevendende hændelser, er jævnlig. Kommunen havde lagt vægt på et kriterium om, at henstillingen både skulle vare over 4 timer og udgøre over 5 % af tiden i en måned; det blev ikke fulgt. På grund af den ekstra håndtering ved henstilling burde selv meget korte henstillinger omfattes af sikkerhedshensyn. En havneterminal med 26 årlige overskridelser af tærskelværdierne og uden straksafhentning var derfor omfattet [0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2]. Praksis bygger på en enkelt afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Opgørelse af mængden af farlige stoffer i forhold til tærskelværdierne – tankens mulige fyldevolumen og fysiske barrierer",
+   "gaeldende_praksis": "Ved vurderingen af, om tærskelværdierne i bilag 1 er overskredet, lægger nævnet de maksimale mængder til grund, der er eller kan være til stede. Det er ikke nok at se på de mængder, der normalt fyldes op til, eller som udløser alarm eller påfyldningsstop [eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2] [7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1]. Nævnet har lagt AT-vejledningens princip til grund: tankens mulige fyldevolumen medregnes, medmindre en fysisk barriere forhindrer yderligere fyldning [32619ba9-24a7-4e31-9b85-5cccb6a6fdab#rs2] [eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2]. Tekniske barrierer begrænser ikke den medregnede mængde, når de ikke udelukker overfyldning. Det gælder fx alarmer, nødstop, temperatur- og påfyldningsgradsmålere, driftsinstrukser om maksimal fyldning og en magnetventil med påfyldningsstop. Derfor er en ammoniaktank og en LPG-tank på ca. 60 tons anset for omfattet som kolonne 2-virksomheder [32619ba9-24a7-4e31-9b85-5cccb6a6fdab#rs2] [eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2]. Nævnet har forstået princippet som gældende for alle stoffer omfattet af bekendtgørelsen, uanset om de er giftige, brandfarlige eller eksplosionsfarlige [eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2]. Omvendt kan en fysisk indretning, der begrænser den mængde, der kan oplagres, føre til, at virksomheden ikke er omfattet, selv om tankenes samlede volumen overstiger tærskelmængden. Det gælder fx gastætte membraner i biogastanke, hvor det var sandsynliggjort, at der ikke kunne være mere end 10 tons biogas til stede [7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1]. Afgørende er altså, om begrænsningen er fysisk og reelt udelukker overfyldning. I sagerne om tekniske barrierer har det desuden indgået, at de hørte risikomyndigheder var enige i vurderingen.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "eda9ecaa-da7d-4cb4-a9b0-3c1e06a75305#rs2",
+    "7f572228-82ce-4fd8-b26d-d25a19bed5ea#rs1"
+   ],
+   "stoettende": [
+    "32619ba9-24a7-4e31-9b85-5cccb6a6fdab#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-520edc4b9e0d81b80017-1"
+  },
+  {
+   "titel": "Anvendelsesområdet afgrænses udtømmende af bilag 1's stoffer, tærskelmængder og undtagelser",
+   "gaeldende_praksis": "Nævnet anvender bekendtgørelsens anvendelsesområde strengt efter ordlyden. Om en virksomhed er omfattet, afhænger af, om de anvendte stoffer fremgår af bilag 1. Gør de ikke det, er virksomheden ikke omfattet og har ikke pligt til at udarbejde risikodokument; det gælder fx asbest og tøris [ce4e3c76-d451-4d4d-a3fd-ea8792b0f6f8#rs1]. Det er desuden afgørende, hvor stor en mængde der kan være til stede målt mod tærskelmængderne. Bekendtgørelsen angiver udtømmende sit anvendelsesområde og kan ikke udvides til virksomheder under tærskelmængderne, fx et ammoniakoplag under 5 tons [e39c0670-e423-4b64-886c-bf959803e676#rs1]. Indplaceringen som kolonne 2- eller kolonne 3-virksomhed følger af den mængde, der kan forekomme, sammenholdt med tærsklerne i bilag 1, del 1. Et oplag på højst 4.900 tons ammoniumnitrat omfattet af bemærkning 3 er således en kolonne 2-virksomhed [5ee1c673-b32f-4d03-aa1d-f7788c4ace35#rs3]. Undtagelserne fortolkes også stringent. Undtagelsen i bilag 1, del 1, bemærkning 3, for ammoniumnitratbaserede gødningsprodukter blandet med dolomit, kalksten eller calciumcarbonat gælder kun de navngivne stoffer og mængder. Den finder ikke anvendelse, når produktet indeholder fx calciumsulfat ud over den tilladte andel urenheder, selv om calciumsulfat ikke er brændbart. Nævnet lagde vægt på, at undtagelsen er videreført uændret i Seveso III [5ee1c673-b32f-4d03-aa1d-f7788c4ace35#rs2]. Omvendt kan der ikke indfortolkes undtagelser, der ikke står i bekendtgørelsen. Anlæg omfattet af reglerne om trykbærende udstyr er ikke undtaget, da undtagelserne er angivet specifikt. Miljømyndigheden skal derfor foretage risikovurdering og om nødvendigt stille vilkår for fx et ammoniakkøleanlæg [e97d9a60-bece-4e46-bb98-69b0da359868#rs2]. Praksis bygger på få afgørelser, men de peger konsekvent i retning af en ordlydsnær fortolkning i begge retninger.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "e39c0670-e423-4b64-886c-bf959803e676#rs1",
+    "5ee1c673-b32f-4d03-aa1d-f7788c4ace35#rs2"
+   ],
+   "stoettende": [
+    "ce4e3c76-d451-4d4d-a3fd-ea8792b0f6f8#rs1",
+    "5ee1c673-b32f-4d03-aa1d-f7788c4ace35#rs3",
+    "e97d9a60-bece-4e46-bb98-69b0da359868#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-520edc4b9e0d81b80017-2"
+  },
+  {
+   "titel": "Sammenlægning af flere anlæg til én risikovirksomhed ved opgørelse af tærskelmængder",
+   "gaeldende_praksis": "Oplag på flere anlægsområder betragtes som udgangspunkt som ét samlet oplag, hvis anlæggene er så integrerede, at det ud fra en risikomæssig vurdering ikke vil være rigtigt at anse dem som selvstændige enheder. Nævnet har fundet, at dette ikke strider mod bekendtgørelsens EU-retlige grundlag. I den konkrete sag skulle oplag på et hal- og et dokområde lægges sammen [96cdf310-035a-4509-9806-6b93489138ac#rs2]. Nævnet har senere lagt vægt på to forhold: om der er tale om selvstændige virksomheder med hver sin miljøgodkendelse, og om der er en sådan driftsmæssig sammenhæng, at anlæggene må anses for ét integreret anlæg [024d52e5-3013-4fde-a188-1d82b2b4ce77#rs9]. Gasleverancer fra et biogasanlæg til et tilgrænsende anlæg var ikke tilstrækkeligt, når leverandøren har flere aftagere. Det gjaldt, selv om samme koncern ejede det ene anlæg og drev det andet. Det nye anlæg, hvis eget oplag lå under tærskelværdien, var derfor ikke omfattet [024d52e5-3013-4fde-a188-1d82b2b4ce77#rs9]. Vurderingen er konkret. Praksis er sparsom, og den første afgørelse gengiver ikke nærmere, hvilke fakta der begrundede integrationen.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "024d52e5-3013-4fde-a188-1d82b2b4ce77#rs9",
+    "96cdf310-035a-4509-9806-6b93489138ac#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-520edc4b9e0d81b80017-3"
+  },
+  {
+   "titel": "Jævnlig midlertidig henstilling af farlige stoffer i forbindelse med transport (havneterminaler)",
+   "gaeldende_praksis": "Myndigheden skal konkret vurdere, om en transportvirksomhed er omfattet af bestemmelsen om arealer, der jævnligt anvendes til midlertidig henstilling af farlige stoffer. I vurderingen skal indgå:\n- tidsrummet og regelmæssigheden for henstillingen\n- risikoen for omgivelserne, herunder dominoeffekt\n- alle relevante farlige stoffer\n- omgivelsernes beskaffenhed\nMyndigheden skal i nødvendigt omfang rådføre sig med andre risikomyndigheder [0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2]. Gods, der ikke straksind- eller udskibes, anses for henstillet. Henstilling med en vis regelmæssighed, fx som fast tilbagevendende hændelser, er jævnlig. Kommunen havde lagt vægt på et kriterium om, at henstillingen både skulle vare over 4 timer og udgøre over 5 % af tiden i en måned; det blev ikke fulgt. På grund af den ekstra håndtering ved henstilling burde selv meget korte henstillinger omfattes af sikkerhedshensyn. En havneterminal med 26 årlige overskridelser af tærskelværdierne og uden straksafhentning var derfor omfattet [0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2]. Praksis bygger på en enkelt afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-520edc4b9e0d81b80017-4"
+  }
+ ]
+}

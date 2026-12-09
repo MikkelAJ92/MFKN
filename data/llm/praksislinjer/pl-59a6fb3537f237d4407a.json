@@ -8,82 +8,64 @@
  },
  "antal_udsagn": 5,
  "input_ids": [
+  "6e0f7a56-445f-4526-8f18-a50abefb91bc#rs1",
+  "dc5caa2d-8848-4786-835b-7602fd14e960#rs1",
   "ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs1",
   "ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs3",
-  "ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs4",
-  "6e0f7a56-445f-4526-8f18-a50abefb91bc#rs1",
-  "dc5caa2d-8848-4786-835b-7602fd14e960#rs1"
+  "ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs4"
  ],
- "input_hash": "8de597b65fb6d4d8",
+ "input_hash": "5100440e68afe6d7",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 2854,
-  "output_tokens": 2861,
+  "input_tokens": 2790,
+  "output_tokens": 2339,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Krav om tilladelse efter miljøbeskyttelseslovens § 19 ved udbringning af affald uden for slambekendtgørelsens generelle regler\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at affald, som efter slambekendtgørelsens bilag 1 i udgangspunktet kan anvendes til jordbrugsformål uden tilladelse, kræver tilladelse efter miljøbeskyttelseslovens § 19, når anvendelsen falder uden for de generelle rammer. Spildevand fra forarbejdning af vegetabilske råvarer kan således udbringes uden tilladelse. Blandes det med spildevand, der indeholder rengøringsmidler, kræver det samlede spildevand tilladelse efter § 19. I så fald gælder vilkårene i bekendtgørelsens kapitel 3-9, og de kan skærpes [ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs1]. Tilsvarende kan dambrugsslam som udgangspunkt udbringes efter slambekendtgørelsen, mens anvendelse i skov kræver tilladelse efter § 19 [6e0f7a56-445f-4526-8f18-a50abefb91bc#rs1]. Tilladelsen forudsætter en konkret vurdering af, om materialet kan udbringes uden risiko for jord eller grundvand på det specifikke sted. Miljøstyrelsens vejledning nr. 1 fra 2010 kan danne udgangspunkt for vurderingen [6e0f7a56-445f-4526-8f18-a50abefb91bc#rs1]. Afgørende er altså, om affaldets sammensætning (fx tilsætning af rengøringsmidler) eller anvendelsesstedet (fx skov) ligger uden for det, bekendtgørelsen generelt tillader. Praksis er sparsom og bygger på to afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2013 og anvender ældre udgaver af slambekendtgørelsen, mens bekendtgørelsen siden er udstedt i ny udgave (nr. 1001 af 27. juni 2018).\",\"ledende\":[\"6e0f7a56-445f-4526-8f18-a50abefb91bc#rs1\",\"ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Vilkår i tilladelse til udbringning af spildevand med miljøfarlige rengøringsmidler – dokumentation, analyse og afstandskrav\",\"gaeldende_praksis\":\"Ved tilladelse til udbringning af processpildevand med rengøringsmidler har nævnet fundet, at der kan stilles skærpede vilkår ud over dem, der gælder for spildevandsslam. Indeholder spildevandet et stof, der er meget giftigt for vandmiljøet, og er stoffets omsætning i anaerobt miljø ukendt, skal indholdet dokumenteres. Der bør desuden fastsættes et afstandskrav på mindst 25 m til nærmeste overfladerecipient, svarende til spildevandsbekendtgørelsens afstandskrav for nedsivning uden udledningstilladelse [ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs3]. I sagen var det afgørende, at stoffet (pereddikesyre) havde risikosætning R50, at koncentrationen kunne nå op til 1 mg/l, og at affaldet delvist ville ligge i anaerobt miljø. Nævnet har også accepteret vilkår om analyse for fosfonater, selv om sådanne analysekrav ikke stilles ved anvendelse af spildevandsslam [ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs4]. Her blev der lagt vægt på fosfonaternes begrænsede nedbrydelighed og på, at koncentrationen sandsynligvis var højere end i spildevandsslam. Vurderingen beror på stoffernes konkrete egenskaber og koncentrationer. Praksis stammer fra én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger alene på en afgørelse fra 2007 efter bekendtgørelse nr. 1650 af 13. december 2006, og bekendtgørelsen er siden udstedt i ny udgave.\",\"ledende\":[\"ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs3\",\"ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs4\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klageadgang over dispensationsafgørelser efter slambekendtgørelsens § 29\",\"gaeldende_praksis\":\"Nævnet har afvist at behandle en klage over et afslag på dispensation fra krav om prøvetagnings- og analysehyppighed for spildevandsslam. Det skyldes, at en dispensationsafgørelse efter slambekendtgørelsens § 29 efter § 30, stk. 1, nr. 3, ikke kan påklages til anden administrativ myndighed [dc5caa2d-8848-4786-835b-7602fd14e960#rs1]. Angiver afgørelsen ikke sin hjemmel, fastlægger nævnet hjemlen ud fra afgørelsens indhold. Et afslag på dispensation fra slamreglerne forstås derfor som en afgørelse efter § 29 [dc5caa2d-8848-4786-835b-7602fd14e960#rs1]. Afgørende var, at afgørelsen indholdsmæssigt angik dispensation fra prøvetagnings- og analysekrav. Praksis bygger på én afgørelse efter bekendtgørelse nr. 1001 af 27. juni 2018. Den angår en anden regel end den, som § 29 i bekendtgørelsen fra 2006 blev anvendt om i 2007.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"dc5caa2d-8848-4786-835b-7602fd14e960#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Klageadgang over dispensationsafgørelser efter slambekendtgørelsens § 29\",\"gaeldende_praksis\":\"Nævnet har fastslået, at afgørelser om dispensation efter slambekendtgørelsens § 29 efter § 30, stk. 1, nr. 3, ikke kan påklages til anden administrativ myndighed. Nævnet har derfor ikke kompetence, og klager afvises [dc5caa2d-8848-4786-835b-7602fd14e960#rs1]. Angiver myndighedens afgørelse ikke sin hjemmel, fastlægger nævnet hjemlen ud fra afgørelsens indhold. Et afslag på dispensation fra krav om prøvetagnings- og analysehyppighed af spildevandsslam blev således forstået som en dispensationsafgørelse efter § 29, selv om Landbrugsstyrelsen ikke havde henvist til nogen hjemmel [dc5caa2d-8848-4786-835b-7602fd14e960#rs1]. Afgørende er altså, om afgørelsen efter sit indhold er en dispensation fra slamreglerne, ikke hvilken hjemmel myndigheden har angivet. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"dc5caa2d-8848-4786-835b-7602fd14e960#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Krav om tilladelse efter miljøbeskyttelseslovens § 19 ved anvendelse af slam og spildevand uden for slambekendtgørelsens generelle rammer\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at affald, der som udgangspunkt kan anvendes efter slambekendtgørelsen uden tilladelse, alligevel kræver tilladelse efter miljøbeskyttelseslovens § 19, når anvendelsen eller materialet falder uden for bekendtgørelsens generelle rammer. Det gælder ved anvendelse i skov: dambrugsslam kan som udgangspunkt udbringes efter slambekendtgørelsen, men gødskning af skov kræver tilladelse [6e0f7a56-445f-4526-8f18-a50abefb91bc#rs1]. Det gælder også, når spildevand fra forarbejdning af vegetabilske råvarer, der efter bilag 1 kan anvendes uden tilladelse, blandes med spildevand, der indeholder rengøringsmidler. Det samlede spildevand kræver da tilladelse, og vilkårene i bekendtgørelsens kapitel 3-9 gælder og kan skærpes [ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs1]. Tilladelsen forudsætter en konkret vurdering af, om materialet kan udbringes uden risiko for jord eller grundvand på det specifikke sted. Miljøstyrelsens vejledning nr. 1 fra 2010 kan bruges som udgangspunkt for vurderingen [6e0f7a56-445f-4526-8f18-a50abefb91bc#rs1]. Afgørende fakta er anvendelsesområdet (skov frem for jordbrug) og materialets sammensætning (indhold af rengøringsmidler). Praksis er sparsom og bygger på to afgørelser med forskellige faktiske forhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs1\",\"6e0f7a56-445f-4526-8f18-a50abefb91bc#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Skærpede vilkår om analyse og afstandskrav i § 19-tilladelser til udbringning af spildevand med miljøfarlige stoffer\",\"gaeldende_praksis\":\"I en tilladelse til udbringning af processpildevand med rengøringsmidler har nævnet fastsat vilkår ud over bekendtgørelsens generelle krav, når stoffernes egenskaber begrunder det. Spildevandet indeholdt pereddikesyre, som er meget giftig for vandmiljøet (R50), og hvis omsætning i anaerobt miljø ikke er kendt. Nævnet krævede derfor, at indholdet blev dokumenteret ved analyse, og fastsatte et afstandskrav på mindst 25 m til vandløb, vandhuller og vådområder. Afstanden svarer til spildevandsbekendtgørelsens afstandskrav for nedsivning uden udledningstilladelse [ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs3]. Nævnet stillede også vilkår om analyse for fosfonater, selv om der ikke stilles sådanne krav ved anvendelse af spildevandsslam. Der blev lagt vægt på, at fosfonater er begrænset nedbrydelige, og at koncentrationen sandsynligvis var højere end i spildevandsslam [ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs4]. Afgørende er stoffets giftighed, nedbrydelighed og forventede koncentration sammenholdt med det materiale, som de generelle regler er fastsat for. Praksis stammer fra én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs3\",\"ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs4\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Krav om tilladelse efter miljøbeskyttelseslovens § 19 ved udbringning af affald uden for slambekendtgørelsens generelle regler",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at affald, som efter slambekendtgørelsens bilag 1 i udgangspunktet kan anvendes til jordbrugsformål uden tilladelse, kræver tilladelse efter miljøbeskyttelseslovens § 19, når anvendelsen falder uden for de generelle rammer. Spildevand fra forarbejdning af vegetabilske råvarer kan således udbringes uden tilladelse. Blandes det med spildevand, der indeholder rengøringsmidler, kræver det samlede spildevand tilladelse efter § 19. I så fald gælder vilkårene i bekendtgørelsens kapitel 3-9, og de kan skærpes [ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs1]. Tilsvarende kan dambrugsslam som udgangspunkt udbringes efter slambekendtgørelsen, mens anvendelse i skov kræver tilladelse efter § 19 [6e0f7a56-445f-4526-8f18-a50abefb91bc#rs1]. Tilladelsen forudsætter en konkret vurdering af, om materialet kan udbringes uden risiko for jord eller grundvand på det specifikke sted. Miljøstyrelsens vejledning nr. 1 fra 2010 kan danne udgangspunkt for vurderingen [6e0f7a56-445f-4526-8f18-a50abefb91bc#rs1]. Afgørende er altså, om affaldets sammensætning (fx tilsætning af rengøringsmidler) eller anvendelsesstedet (fx skov) ligger uden for det, bekendtgørelsen generelt tillader. Praksis er sparsom og bygger på to afgørelser.",
+   "titel": "Klageadgang over dispensationsafgørelser efter slambekendtgørelsens § 29",
+   "gaeldende_praksis": "Nævnet har fastslået, at afgørelser om dispensation efter slambekendtgørelsens § 29 efter § 30, stk. 1, nr. 3, ikke kan påklages til anden administrativ myndighed. Nævnet har derfor ikke kompetence, og klager afvises [dc5caa2d-8848-4786-835b-7602fd14e960#rs1]. Angiver myndighedens afgørelse ikke sin hjemmel, fastlægger nævnet hjemlen ud fra afgørelsens indhold. Et afslag på dispensation fra krav om prøvetagnings- og analysehyppighed af spildevandsslam blev således forstået som en dispensationsafgørelse efter § 29, selv om Landbrugsstyrelsen ikke havde henvist til nogen hjemmel [dc5caa2d-8848-4786-835b-7602fd14e960#rs1]. Afgørende er altså, om afgørelsen efter sit indhold er en dispensation fra slamreglerne, ikke hvilken hjemmel myndigheden har angivet. Praksis bygger på én afgørelse.",
    "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2013 og anvender ældre udgaver af slambekendtgørelsen, mens bekendtgørelsen siden er udstedt i ny udgave (nr. 1001 af 27. juni 2018).",
+   "styrke": "enkeltstaaende",
    "ledende": [
-    "6e0f7a56-445f-4526-8f18-a50abefb91bc#rs1",
-    "ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs1"
+    "dc5caa2d-8848-4786-835b-7602fd14e960#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-59a6fb3537f237d4407a-1",
-   "periode_fra": "2007-05-23",
-   "periode_til": "2013-04-24",
-   "senest_bekraeftet": "2013-04-24",
-   "lovskift_efter": []
+   "id": "pl-59a6fb3537f237d4407a-1"
   },
   {
-   "titel": "Vilkår i tilladelse til udbringning af spildevand med miljøfarlige rengøringsmidler – dokumentation, analyse og afstandskrav",
-   "gaeldende_praksis": "Ved tilladelse til udbringning af processpildevand med rengøringsmidler har nævnet fundet, at der kan stilles skærpede vilkår ud over dem, der gælder for spildevandsslam. Indeholder spildevandet et stof, der er meget giftigt for vandmiljøet, og er stoffets omsætning i anaerobt miljø ukendt, skal indholdet dokumenteres. Der bør desuden fastsættes et afstandskrav på mindst 25 m til nærmeste overfladerecipient, svarende til spildevandsbekendtgørelsens afstandskrav for nedsivning uden udledningstilladelse [ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs3]. I sagen var det afgørende, at stoffet (pereddikesyre) havde risikosætning R50, at koncentrationen kunne nå op til 1 mg/l, og at affaldet delvist ville ligge i anaerobt miljø. Nævnet har også accepteret vilkår om analyse for fosfonater, selv om sådanne analysekrav ikke stilles ved anvendelse af spildevandsslam [ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs4]. Her blev der lagt vægt på fosfonaternes begrænsede nedbrydelighed og på, at koncentrationen sandsynligvis var højere end i spildevandsslam. Vurderingen beror på stoffernes konkrete egenskaber og koncentrationer. Praksis stammer fra én afgørelse.",
+   "titel": "Krav om tilladelse efter miljøbeskyttelseslovens § 19 ved anvendelse af slam og spildevand uden for slambekendtgørelsens generelle rammer",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at affald, der som udgangspunkt kan anvendes efter slambekendtgørelsen uden tilladelse, alligevel kræver tilladelse efter miljøbeskyttelseslovens § 19, når anvendelsen eller materialet falder uden for bekendtgørelsens generelle rammer. Det gælder ved anvendelse i skov: dambrugsslam kan som udgangspunkt udbringes efter slambekendtgørelsen, men gødskning af skov kræver tilladelse [6e0f7a56-445f-4526-8f18-a50abefb91bc#rs1]. Det gælder også, når spildevand fra forarbejdning af vegetabilske råvarer, der efter bilag 1 kan anvendes uden tilladelse, blandes med spildevand, der indeholder rengøringsmidler. Det samlede spildevand kræver da tilladelse, og vilkårene i bekendtgørelsens kapitel 3-9 gælder og kan skærpes [ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs1]. Tilladelsen forudsætter en konkret vurdering af, om materialet kan udbringes uden risiko for jord eller grundvand på det specifikke sted. Miljøstyrelsens vejledning nr. 1 fra 2010 kan bruges som udgangspunkt for vurderingen [6e0f7a56-445f-4526-8f18-a50abefb91bc#rs1]. Afgørende fakta er anvendelsesområdet (skov frem for jordbrug) og materialets sammensætning (indhold af rengøringsmidler). Praksis er sparsom og bygger på to afgørelser med forskellige faktiske forhold.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs1",
+    "6e0f7a56-445f-4526-8f18-a50abefb91bc#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-59a6fb3537f237d4407a-2"
+  },
+  {
+   "titel": "Skærpede vilkår om analyse og afstandskrav i § 19-tilladelser til udbringning af spildevand med miljøfarlige stoffer",
+   "gaeldende_praksis": "I en tilladelse til udbringning af processpildevand med rengøringsmidler har nævnet fastsat vilkår ud over bekendtgørelsens generelle krav, når stoffernes egenskaber begrunder det. Spildevandet indeholdt pereddikesyre, som er meget giftig for vandmiljøet (R50), og hvis omsætning i anaerobt miljø ikke er kendt. Nævnet krævede derfor, at indholdet blev dokumenteret ved analyse, og fastsatte et afstandskrav på mindst 25 m til vandløb, vandhuller og vådområder. Afstanden svarer til spildevandsbekendtgørelsens afstandskrav for nedsivning uden udledningstilladelse [ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs3]. Nævnet stillede også vilkår om analyse for fosfonater, selv om der ikke stilles sådanne krav ved anvendelse af spildevandsslam. Der blev lagt vægt på, at fosfonater er begrænset nedbrydelige, og at koncentrationen sandsynligvis var højere end i spildevandsslam [ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs4]. Afgørende er stoffets giftighed, nedbrydelighed og forventede koncentration sammenholdt med det materiale, som de generelle regler er fastsat for. Praksis stammer fra én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger alene på en afgørelse fra 2007 efter bekendtgørelse nr. 1650 af 13. december 2006, og bekendtgørelsen er siden udstedt i ny udgave.",
    "ledende": [
     "ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs3",
     "ea2df967-1d59-4b1b-9ae0-e560ff01bcf8#rs4"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-59a6fb3537f237d4407a-2",
-   "periode_fra": "2007-05-23",
-   "periode_til": "2007-05-23",
-   "senest_bekraeftet": "2007-05-23",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Klageadgang over dispensationsafgørelser efter slambekendtgørelsens § 29",
-   "gaeldende_praksis": "Nævnet har afvist at behandle en klage over et afslag på dispensation fra krav om prøvetagnings- og analysehyppighed for spildevandsslam. Det skyldes, at en dispensationsafgørelse efter slambekendtgørelsens § 29 efter § 30, stk. 1, nr. 3, ikke kan påklages til anden administrativ myndighed [dc5caa2d-8848-4786-835b-7602fd14e960#rs1]. Angiver afgørelsen ikke sin hjemmel, fastlægger nævnet hjemlen ud fra afgørelsens indhold. Et afslag på dispensation fra slamreglerne forstås derfor som en afgørelse efter § 29 [dc5caa2d-8848-4786-835b-7602fd14e960#rs1]. Afgørende var, at afgørelsen indholdsmæssigt angik dispensation fra prøvetagnings- og analysekrav. Praksis bygger på én afgørelse efter bekendtgørelse nr. 1001 af 27. juni 2018. Den angår en anden regel end den, som § 29 i bekendtgørelsen fra 2006 blev anvendt om i 2007.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "dc5caa2d-8848-4786-835b-7602fd14e960#rs1"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-59a6fb3537f237d4407a-3",
-   "periode_fra": "2020-08-17",
-   "periode_til": "2020-08-17",
-   "senest_bekraeftet": "2020-08-17",
-   "lovskift_efter": []
+   "id": "pl-59a6fb3537f237d4407a-3"
   }
  ]
 }

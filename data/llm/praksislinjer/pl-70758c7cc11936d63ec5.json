@@ -8,59 +8,51 @@
  },
  "antal_udsagn": 6,
  "input_ids": [
-  "a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4",
-  "4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2",
   "1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1",
+  "2efd8b60-1dd1-437e-9618-462b27520efe#rs4",
+  "4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2",
   "7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3",
-  "a3524b64-d165-4836-83f2-973594befee2#rs2",
-  "2efd8b60-1dd1-437e-9618-462b27520efe#rs4"
+  "a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4",
+  "a3524b64-d165-4836-83f2-973594befee2#rs2"
  ],
- "input_hash": "537f2ddf9ce23025",
+ "input_hash": "67126017182ea818",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 2714,
-  "output_tokens": 2775,
+  "input_tokens": 3041,
+  "output_tokens": 3144,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Kommunens tilsynsudøvelse kan ikke påklages til nævnet – henvisning til Ankestyrelsen (kommunestyrelseslovens § 48 a)\",\"gaeldende_praksis\":\"Nævnet behandler ikke klager over kommunens tilsyn. Sådanne klager henviser nævnet til Ankestyrelsen. Ankestyrelsen afgør selv, om der skal rejses en tilsynssag [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1] [a3524b64-d165-4836-83f2-973594befee2#rs2].\\n\\nTilsynsafgørelser efter miljøbeskyttelsesloven:\\n- Et påbud om frakobling fra en spildevandsledning, som kommunen meddeler efter at have konstateret et ulovligt forhold efter miljøbeskyttelseslovens § 68, er en tilsynsafgørelse efter § 69, stk. 1.\\n- Påbuddet kan ikke påklages til nævnet, jf. § 69, stk. 3, og klagen afvises [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1].\\n- Når nævnet ikke er kompetent efter § 69, stk. 3, tager det heller ikke stilling til klagens materielle indhold. Det gælder også spørgsmålet om, hvilket regelsæt der finder anvendelse, fx bekendtgørelsen om affald til jordbrugsformål [a3524b64-d165-4836-83f2-973594befee2#rs2].\\n\\nTilsynsspørgsmål rejst i sager om godkendelser og tilladelser:\\n- Klagepunkter om overholdelse af en miljøgodkendelses vilkår, herunder driftstider, er tilsynsspørgsmål. De kan ikke påklages til nævnet, men kan rettes til Ankestyrelsen [2efd8b60-1dd1-437e-9618-462b27520efe#rs4].\\n- Det samme gælder kommunens tilsyn som vandløbsmyndighed og tilsyn med forpligtelser efter vandløbsloven [a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4] [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2] [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3].\\n\\nAfgørende for udfaldet er, om klagepunktet angår kommunens håndhævelse og tilsyn med et forhold, eller en påklagelig afgørelse efter miljølovgivningen. Henvisningen til Ankestyrelsen optræder ofte som et supplerende led i sager, hvor nævnet i øvrigt behandler en påklagelig afgørelse. Kun én afgørelse har her central vægt [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1\",\"2efd8b60-1dd1-437e-9618-462b27520efe#rs4\",\"a3524b64-d165-4836-83f2-973594befee2#rs2\"],\"stoettende\":[\"a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4\",\"4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2\",\"7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3\"],\"afvigende\":[]},{\"titel\":\"Afgrænsning af nævnets prøvelse ved klager over afgørelser efter miljøbeskyttelsesloven – forhold reguleret efter vandløbsloven\",\"gaeldende_praksis\":\"Ved klage over en tilladelse eller godkendelse efter miljøbeskyttelsesloven kan nævnet kun behandle forhold, som reguleres i den påklagede afgørelse og er omfattet af miljøbeskyttelseslovgivningen [a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4] [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3].\\n\\nForhold efter vandløbsloven:\\n- Spørgsmål om nedstrøms vandløb, regulering og vedligeholdelse af vandløb samt erstatning for oversvømmelser hører under vandløbsloven. De må reguleres og påklages særskilt [a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4] [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3].\\n- Det er ikke en gyldighedsbetingelse for en udledningstilladelse, at der forinden er meddelt medbenyttertilladelse efter vandløbsloven [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3].\\n\\nDobbeltregulering:\\n- Vilkår i en miljøgodkendelse om ansøgers forpligtelser ved ændret afvanding, som allerede følger af vandløbsloven, er dobbeltregulering. Nævnet har ophævet sådanne vilkår, fordi risikoen for oversvømmelse af tilstødende arealer reguleres af vandløbsloven [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2].\\n\\nAfgørende er, om forholdet er reguleret i den påklagede afgørelse, eller om det henhører under vandløbsloven. Det gælder også, hvor tilladelsen selv forudsætter, at tilladelser efter anden lovgivning meddeles [a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4].\\n\\nPraksis bygger på få afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2\",\"7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3\"],\"stoettende\":[\"a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Tilsynsafgørelser og tilsynsspørgsmål kan ikke påklages til nævnet – henvisning til Ankestyrelsen\",\"gaeldende_praksis\":\"Nævnet anser kommunens tilsynsudøvelse for at ligge uden for sin klagekompetence. Det afgørende er, om klagen angår kommunens håndhævelse af reglerne. Dette er ikke tilfældet, hvis klagen angår en afgørelse, som nævnet efter miljøbeskyttelsesloven kan efterprøve.\\n\\nEt påbud, som kommunen meddeler efter at have konstateret et ulovligt forhold efter miljøbeskyttelseslovens § 68, er en tilsynsafgørelse efter § 69, stk. 1. Den kan ikke påklages, jf. § 69, stk. 3. Det gælder fx et påbud om frakobling af vand fra en spildevandsledning. Klagen afvises [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1].\\n\\nNår nævnet ikke er kompetent, kan det heller ikke tage stilling til klagens materielle indhold. Det omfatter spørgsmålet om, hvilket regelsæt der finder anvendelse, fx bekendtgørelse om affald til jordbrugsformål [a3524b64-d165-4836-83f2-973594befee2#rs2].\\n\\nTilsvarende gælder for spørgsmål om, hvorvidt vilkår i en miljøgodkendelse overholdes, fx driftstider. Det er tilsynsspørgsmål, som ikke kan prøves af nævnet [2efd8b60-1dd1-437e-9618-462b27520efe#rs4]. Det samme gælder kommunens pligt til at påse, at nødvendige tilladelser efter anden lovgivning foreligger [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3]. Også kommunens tilsyn som vandløbsmyndighed falder uden for [a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4], og ligeledes tilsynet med, at vandløbsloven overholdes [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2].\\n\\nI alle sagerne henviser nævnet til, at klager over kommunens tilsyn kan rettes til Ankestyrelsen. Ankestyrelsen beslutter selv, om der skal rejses en tilsynssag [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1] [a3524b64-d165-4836-83f2-973594befee2#rs2].\\n\\nHenvisningen er konsekvent, men i de fleste sager er den en supplerende bemærkning og ikke det centrale grundlag for afgørelsen. Kun én afgørelse har spørgsmålet som central præmis.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1\",\"a3524b64-d165-4836-83f2-973594befee2#rs2\"],\"stoettende\":[\"2efd8b60-1dd1-437e-9618-462b27520efe#rs4\",\"7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3\",\"a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4\",\"4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2\"],\"afvigende\":[]},{\"titel\":\"Afgrænsning mellem miljøbeskyttelsesloven og vandløbsloven ved klager over miljøgodkendelser og udledningstilladelser\",\"gaeldende_praksis\":\"Ved klage over afgørelser efter miljøbeskyttelsesloven kan nævnet kun tage stilling til forhold, der er omfattet af miljøbeskyttelseslovgivningen. Nævnet kan kun behandle forhold, der reguleres i den påklagede tilladelse [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3] [a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4].\\n\\nSpørgsmål om følgende henvises derfor til regulering efter vandløbsloven og kan i givet fald påklages særskilt:\\n- regulering og vedligeholdelse af vandløb, herunder forhold om nedstrøms vandløb og udløbets dimensionering og kote\\n- erstatning for oversvømmelser\\n\\n[7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3] [a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4]\\n\\nDet er ikke en gyldighedsbetingelse for en udledningstilladelse, at der forinden er meddelt medbenyttertilladelse efter vandløbsloven, da der ikke gælder nogen rækkefølgebestemmelse [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3]. Et vilkår om, at nødvendige tilladelser efter anden lovgivning skal meddeles, er tilstrækkeligt [a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4].\\n\\nOmvendt må en miljøgodkendelse ikke indeholde vilkår om forpligtelser, der allerede følger af vandløbsloven, fx ansøgers forpligtelser ved ændret afvanding og risiko for oversvømmelse af tilstødende arealer. Sådanne vilkår er dobbeltregulering og blev ophævet. Det påhviler i stedet kommunen som tilsynsmyndighed at påse, at vandløbsloven overholdes [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2].\\n\\nAfgørende er, om forholdet reguleres af vandløbsloven og ikke af den påklagede afgørelse efter miljøbeskyttelsesloven. Praksis bygger på få afgørelser, hvoraf kun én er central.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2\",\"7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3\"],\"stoettende\":[\"a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Kommunens tilsynsudøvelse kan ikke påklages til nævnet – henvisning til Ankestyrelsen (kommunestyrelseslovens § 48 a)",
-   "gaeldende_praksis": "Nævnet behandler ikke klager over kommunens tilsyn. Sådanne klager henviser nævnet til Ankestyrelsen. Ankestyrelsen afgør selv, om der skal rejses en tilsynssag [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1] [a3524b64-d165-4836-83f2-973594befee2#rs2].\n\nTilsynsafgørelser efter miljøbeskyttelsesloven:\n- Et påbud om frakobling fra en spildevandsledning, som kommunen meddeler efter at have konstateret et ulovligt forhold efter miljøbeskyttelseslovens § 68, er en tilsynsafgørelse efter § 69, stk. 1.\n- Påbuddet kan ikke påklages til nævnet, jf. § 69, stk. 3, og klagen afvises [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1].\n- Når nævnet ikke er kompetent efter § 69, stk. 3, tager det heller ikke stilling til klagens materielle indhold. Det gælder også spørgsmålet om, hvilket regelsæt der finder anvendelse, fx bekendtgørelsen om affald til jordbrugsformål [a3524b64-d165-4836-83f2-973594befee2#rs2].\n\nTilsynsspørgsmål rejst i sager om godkendelser og tilladelser:\n- Klagepunkter om overholdelse af en miljøgodkendelses vilkår, herunder driftstider, er tilsynsspørgsmål. De kan ikke påklages til nævnet, men kan rettes til Ankestyrelsen [2efd8b60-1dd1-437e-9618-462b27520efe#rs4].\n- Det samme gælder kommunens tilsyn som vandløbsmyndighed og tilsyn med forpligtelser efter vandløbsloven [a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4] [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2] [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3].\n\nAfgørende for udfaldet er, om klagepunktet angår kommunens håndhævelse og tilsyn med et forhold, eller en påklagelig afgørelse efter miljølovgivningen. Henvisningen til Ankestyrelsen optræder ofte som et supplerende led i sager, hvor nævnet i øvrigt behandler en påklagelig afgørelse. Kun én afgørelse har her central vægt [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1].",
+   "titel": "Tilsynsafgørelser og tilsynsspørgsmål kan ikke påklages til nævnet – henvisning til Ankestyrelsen",
+   "gaeldende_praksis": "Nævnet anser kommunens tilsynsudøvelse for at ligge uden for sin klagekompetence. Det afgørende er, om klagen angår kommunens håndhævelse af reglerne. Dette er ikke tilfældet, hvis klagen angår en afgørelse, som nævnet efter miljøbeskyttelsesloven kan efterprøve.\n\nEt påbud, som kommunen meddeler efter at have konstateret et ulovligt forhold efter miljøbeskyttelseslovens § 68, er en tilsynsafgørelse efter § 69, stk. 1. Den kan ikke påklages, jf. § 69, stk. 3. Det gælder fx et påbud om frakobling af vand fra en spildevandsledning. Klagen afvises [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1].\n\nNår nævnet ikke er kompetent, kan det heller ikke tage stilling til klagens materielle indhold. Det omfatter spørgsmålet om, hvilket regelsæt der finder anvendelse, fx bekendtgørelse om affald til jordbrugsformål [a3524b64-d165-4836-83f2-973594befee2#rs2].\n\nTilsvarende gælder for spørgsmål om, hvorvidt vilkår i en miljøgodkendelse overholdes, fx driftstider. Det er tilsynsspørgsmål, som ikke kan prøves af nævnet [2efd8b60-1dd1-437e-9618-462b27520efe#rs4]. Det samme gælder kommunens pligt til at påse, at nødvendige tilladelser efter anden lovgivning foreligger [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3]. Også kommunens tilsyn som vandløbsmyndighed falder uden for [a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4], og ligeledes tilsynet med, at vandløbsloven overholdes [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2].\n\nI alle sagerne henviser nævnet til, at klager over kommunens tilsyn kan rettes til Ankestyrelsen. Ankestyrelsen beslutter selv, om der skal rejses en tilsynssag [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1] [a3524b64-d165-4836-83f2-973594befee2#rs2].\n\nHenvisningen er konsekvent, men i de fleste sager er den en supplerende bemærkning og ikke det centrale grundlag for afgørelsen. Kun én afgørelse har spørgsmålet som central præmis.",
    "udvikling": null,
    "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1",
-    "2efd8b60-1dd1-437e-9618-462b27520efe#rs4",
     "a3524b64-d165-4836-83f2-973594befee2#rs2"
    ],
    "stoettende": [
+    "2efd8b60-1dd1-437e-9618-462b27520efe#rs4",
+    "7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3",
     "a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4",
-    "4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2",
-    "7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3"
+    "4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2"
    ],
    "afvigende": [],
-   "id": "pl-70758c7cc11936d63ec5-1",
-   "periode_fra": "2023-06-19",
-   "periode_til": "2026-09-02",
-   "senest_bekraeftet": "2026-09-02",
-   "lovskift_efter": []
+   "id": "pl-70758c7cc11936d63ec5-1"
   },
   {
-   "titel": "Afgrænsning af nævnets prøvelse ved klager over afgørelser efter miljøbeskyttelsesloven – forhold reguleret efter vandløbsloven",
-   "gaeldende_praksis": "Ved klage over en tilladelse eller godkendelse efter miljøbeskyttelsesloven kan nævnet kun behandle forhold, som reguleres i den påklagede afgørelse og er omfattet af miljøbeskyttelseslovgivningen [a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4] [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3].\n\nForhold efter vandløbsloven:\n- Spørgsmål om nedstrøms vandløb, regulering og vedligeholdelse af vandløb samt erstatning for oversvømmelser hører under vandløbsloven. De må reguleres og påklages særskilt [a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4] [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3].\n- Det er ikke en gyldighedsbetingelse for en udledningstilladelse, at der forinden er meddelt medbenyttertilladelse efter vandløbsloven [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3].\n\nDobbeltregulering:\n- Vilkår i en miljøgodkendelse om ansøgers forpligtelser ved ændret afvanding, som allerede følger af vandløbsloven, er dobbeltregulering. Nævnet har ophævet sådanne vilkår, fordi risikoen for oversvømmelse af tilstødende arealer reguleres af vandløbsloven [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2].\n\nAfgørende er, om forholdet er reguleret i den påklagede afgørelse, eller om det henhører under vandløbsloven. Det gælder også, hvor tilladelsen selv forudsætter, at tilladelser efter anden lovgivning meddeles [a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4].\n\nPraksis bygger på få afgørelser.",
+   "titel": "Afgrænsning mellem miljøbeskyttelsesloven og vandløbsloven ved klager over miljøgodkendelser og udledningstilladelser",
+   "gaeldende_praksis": "Ved klage over afgørelser efter miljøbeskyttelsesloven kan nævnet kun tage stilling til forhold, der er omfattet af miljøbeskyttelseslovgivningen. Nævnet kan kun behandle forhold, der reguleres i den påklagede tilladelse [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3] [a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4].\n\nSpørgsmål om følgende henvises derfor til regulering efter vandløbsloven og kan i givet fald påklages særskilt:\n- regulering og vedligeholdelse af vandløb, herunder forhold om nedstrøms vandløb og udløbets dimensionering og kote\n- erstatning for oversvømmelser\n\n[7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3] [a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4]\n\nDet er ikke en gyldighedsbetingelse for en udledningstilladelse, at der forinden er meddelt medbenyttertilladelse efter vandløbsloven, da der ikke gælder nogen rækkefølgebestemmelse [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3]. Et vilkår om, at nødvendige tilladelser efter anden lovgivning skal meddeles, er tilstrækkeligt [a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4].\n\nOmvendt må en miljøgodkendelse ikke indeholde vilkår om forpligtelser, der allerede følger af vandløbsloven, fx ansøgers forpligtelser ved ændret afvanding og risiko for oversvømmelse af tilstødende arealer. Sådanne vilkår er dobbeltregulering og blev ophævet. Det påhviler i stedet kommunen som tilsynsmyndighed at påse, at vandløbsloven overholdes [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2].\n\nAfgørende er, om forholdet reguleres af vandløbsloven og ikke af den påklagede afgørelse efter miljøbeskyttelsesloven. Praksis bygger på få afgørelser, hvoraf kun én er central.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2",
     "7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3"
@@ -69,11 +61,7 @@
     "a000577d-8cd7-402d-908c-d059a4d1ba8e#rs4"
    ],
    "afvigende": [],
-   "id": "pl-70758c7cc11936d63ec5-2",
-   "periode_fra": "2023-06-19",
-   "periode_til": "2024-10-04",
-   "senest_bekraeftet": "2024-10-04",
-   "lovskift_efter": []
+   "id": "pl-70758c7cc11936d63ec5-2"
   }
  ]
 }

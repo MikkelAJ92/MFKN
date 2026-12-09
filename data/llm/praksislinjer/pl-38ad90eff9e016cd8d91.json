@@ -8,21 +8,19 @@
  },
  "antal_udsagn": 24,
  "input_ids": [
-  "0232a526-b0d0-471d-842d-d966e85f8eee#rs1",
-  "8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs6",
-  "8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs8",
-  "41fc95a2-10a9-44dd-bcff-daad14f5900a#rs1",
-  "4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs1",
-  "4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs3",
-  "ff0065b9-4467-479a-b1cc-815e6df7601e#rs1",
-  "ff0065b9-4467-479a-b1cc-815e6df7601e#rs6",
-  "5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs1",
   "016e6490-8f61-4059-945f-a6b8774c2abd#rs1",
   "016e6490-8f61-4059-945f-a6b8774c2abd#rs2",
   "016e6490-8f61-4059-945f-a6b8774c2abd#rs3",
+  "0232a526-b0d0-471d-842d-d966e85f8eee#rs1",
+  "41fc95a2-10a9-44dd-bcff-daad14f5900a#rs1",
+  "4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs8",
+  "4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9",
+  "4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs1",
+  "4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs3",
+  "5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs1",
+  "8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs6",
+  "8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs8",
   "ad3c2b80-80f5-4a20-9857-e964f994a196#rs1",
-  "ad3c2b80-80f5-4a20-9857-e964f994a196#rs10",
-  "ad3c2b80-80f5-4a20-9857-e964f994a196#rs11",
   "ad3c2b80-80f5-4a20-9857-e964f994a196#rs3",
   "ad3c2b80-80f5-4a20-9857-e964f994a196#rs4",
   "ad3c2b80-80f5-4a20-9857-e964f994a196#rs5",
@@ -30,56 +28,49 @@
   "ad3c2b80-80f5-4a20-9857-e964f994a196#rs7",
   "ad3c2b80-80f5-4a20-9857-e964f994a196#rs8",
   "ad3c2b80-80f5-4a20-9857-e964f994a196#rs9",
-  "4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs8",
-  "4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9"
+  "ad3c2b80-80f5-4a20-9857-e964f994a196#rs10",
+  "ad3c2b80-80f5-4a20-9857-e964f994a196#rs11",
+  "ff0065b9-4467-479a-b1cc-815e6df7601e#rs1",
+  "ff0065b9-4467-479a-b1cc-815e6df7601e#rs6"
  ],
- "input_hash": "7be4307a4ca41b36",
+ "input_hash": "f4d0b34677f2076d",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 11723,
-  "output_tokens": 6854,
+  "input_tokens": 13930,
+  "output_tokens": 7872,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Prøvelsesrammen ved klage over regionale råstofplaner – kun retlige spørgsmål\",\"gaeldende_praksis\":\"Regionsrådets vedtagelse af en råstofplan efter § 5 a kan kun påklages for så vidt angår retlige spørgsmål. Nævnet prøver, om planen er lovligt vedtaget og tilvejebragt efter råstoflovens kapitel 3 [0232a526-b0d0-471d-842d-d966e85f8eee#rs1] [016e6490-8f61-4059-945f-a6b8774c2abd#rs3]. Nævnet prøver også, om den tilhørende miljøvurdering overholder miljøvurderingsloven. Det skyldes, at afgørelser efter miljøvurderingsloven påklages efter reglerne i den lov, planen er udarbejdet efter, og spørgsmålet derfor er retligt [41fc95a2-10a9-44dd-bcff-daad14f5900a#rs1] [4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs3] [ff0065b9-4467-479a-b1cc-815e6df7601e#rs1] [5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs1] [ad3c2b80-80f5-4a20-9857-e964f994a196#rs1]. Klagepunkter om, at planen burde have haft et andet indhold, om dens hensigtsmæssighed eller om den konkrete interesseafvejning, er skønsmæssige og kan ikke efterprøves. Det gælder fx en klage over, at et graveområde er placeret uhensigtsmæssigt nær en hovedfærdselsåre [ff0065b9-4467-479a-b1cc-815e6df7601e#rs1] [ad3c2b80-80f5-4a20-9857-e964f994a196#rs1]. Afgrænsningen er formuleret ensartet i alle sager. Udfaldet afhænger af, om klagepunktet kan henføres til lovligheden af planens tilvejebringelse, til miljøvurderingen eller til planens indhold.\",\"udvikling\":\"Fra 2019 fremhæves udtrykkeligt, at miljøvurderingens lovlighed indgår i den retlige prøvelse [41fc95a2-10a9-44dd-bcff-daad14f5900a#rs1] [4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs3]. Det ses at følge af, at sagerne angik miljøvurderingskrav, og er ikke en ændring af prøvelsesrammen. Overgangen fra den dagældende lov om miljøvurdering af planer og programmer til miljøvurderingsloven (henvisning til § 48 fra 2023) er et lovskift uden betydning for praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs1\",\"ff0065b9-4467-479a-b1cc-815e6df7601e#rs1\",\"4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs3\"],\"stoettende\":[\"0232a526-b0d0-471d-842d-d966e85f8eee#rs1\",\"41fc95a2-10a9-44dd-bcff-daad14f5900a#rs1\",\"5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs1\",\"016e6490-8f61-4059-945f-a6b8774c2abd#rs3\"],\"afvigende\":[]},{\"titel\":\"Prøvelse af regionens inddragelse af hensynene i råstoflovens § 3 ved udlæg af graveområder\",\"gaeldende_praksis\":\"Nævnet efterprøver, om regionsrådet faktisk har inddraget og vægtet hensynene i råstoflovens § 3 lovligt og i fornødent omfang. Nævnet efterprøver ikke, hvordan afvejningen er foretaget, eller om den er rimelig eller hensigtsmæssig i forhold til klagers interesser [0232a526-b0d0-471d-842d-d966e85f8eee#rs1] [8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs6] [ff0065b9-4467-479a-b1cc-815e6df7601e#rs6] [ad3c2b80-80f5-4a20-9857-e964f994a196#rs3] [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9]. Vurderingen bygger på en gennemgang af råstofplanen, hvidbog, miljøscreening/miljøvurdering og regionens bemærkninger [8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs6] [ff0065b9-4467-479a-b1cc-815e6df7601e#rs6]. Nævnet har lagt vægt på, at regionen har inddraget en række forhold [ad3c2b80-80f5-4a20-9857-e964f994a196#rs3] [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9]: ressourcernes mængde og kvalitet, forsyningssituation og prognose, erhvervs- og beskæftigelsesforhold, støj, støv og trafik, grundvand, geologiske og landskabelige interesser, natur samt kommuneplanudpegninger. At et område i kommuneplanen er friholdt for råstofindvinding eller udpeget som værdifuldt landskab, hindrer ikke udlæg, fordi råstofplanen rangerer over kommuneplanen. Nævnet har her også lagt vægt på, at påvirkningerne var vurderet, at der var forudsat efterbehandling, og at vilkår kan fastsættes ved den senere tilladelse [ff0065b9-4467-479a-b1cc-815e6df7601e#rs6] [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9]. I alle sagerne var hensynene inddraget, og klagerne fik ikke medhold på dette punkt. Der foreligger ikke eksempler på, at manglende inddragelse har ført til ophævelse.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9\",\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs3\",\"ff0065b9-4467-479a-b1cc-815e6df7601e#rs6\"],\"stoettende\":[\"0232a526-b0d0-471d-842d-d966e85f8eee#rs1\",\"8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs6\"],\"afvigende\":[]},{\"titel\":\"Hjemmel i § 5 a, stk. 2, til retningslinjer og forudsætninger for udlæg af graveområder\",\"gaeldende_praksis\":\"Efter § 5 a, stk. 2, kan der kun fastsættes overordnede retningslinjer for råstofindvinding. Forudsætninger for udlæg af grave- og interesseområder er en del af retningslinjerne. De skal varetage saglige hensyn efter råstofloven og opfylde de forvaltningsretlige krav om proportionalitet, klarhed og bestemthed [016e6490-8f61-4059-945f-a6b8774c2abd#rs1] [ad3c2b80-80f5-4a20-9857-e964f994a196#rs4].\\n\\nFølgende har ikke haft hjemmel:\\n- Forudsætninger, der varetager trafikmæssige forhold, fordi trafik ikke er et sagligt hensyn ved en råstoftilladelse [016e6490-8f61-4059-945f-a6b8774c2abd#rs1].\\n- Forudsætninger med karakter af konkrete driftsvilkår (graveretning, forbud mod knuseanlæg og udlevering, gravestop i ferier), som efter ordlyden udelukker en senere konkret § 3-afvejning [ad3c2b80-80f5-4a20-9857-e964f994a196#rs4].\\n- Retningslinjer, der rammesætter regionens tilsyn og vurderingen af kontinuitetsbrud, selv om de varetager saglige hensyn [ad3c2b80-80f5-4a20-9857-e964f994a196#rs6].\\n- Retningslinjer, der udstikker en retning for en anden myndigheds skøn efter anden lovgivning, når de ikke udelukkende er oplysende [ad3c2b80-80f5-4a20-9857-e964f994a196#rs9].\\n\\nFølgende har haft hjemmel:\\n- Forudsætninger, der angiver et hensyn med eksempler på vilkår [ad3c2b80-80f5-4a20-9857-e964f994a196#rs4].\\n- Afstandsretningslinjer til beboelse formuleret som udgangspunkt [ad3c2b80-80f5-4a20-9857-e964f994a196#rs5].\\n- Retningslinjer om efterbehandling [ad3c2b80-80f5-4a20-9857-e964f994a196#rs10].\\n- Retningslinjer om tilførsel af primære råstoffer og om anvendelse af råstofkvaliteter, som overordnet angiver administrationen af § 10, stk. 2 [ad3c2b80-80f5-4a20-9857-e964f994a196#rs7] [ad3c2b80-80f5-4a20-9857-e964f994a196#rs8].\\n- Retningslinjer, der præciserer regionens egen administration af § 10, stk. 1, nr. 3, med en blot oplysende henvisning til anden lovgivning [ad3c2b80-80f5-4a20-9857-e964f994a196#rs11].\\n\\nDet afgørende er, om retningslinjen efter ordlyd og redegørelse samlet efterlader regionen et reelt skøn og en konkret afvejning ved den enkelte ansøgning, så den ikke sætter skøn under regel. Det er ikke et krav, at fastsættelsen af en retningslinje ledsages af en afvejning af dens fordele og ulemper [ad3c2b80-80f5-4a20-9857-e964f994a196#rs8].\\n\\nPraksis bygger på to afgørelser, og hovedparten af udsagnene stammer fra én afgørelse fra 2025.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs4\",\"016e6490-8f61-4059-945f-a6b8774c2abd#rs1\",\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs6\",\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs5\"],\"stoettende\":[\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs7\",\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs8\",\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs9\",\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs10\",\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs11\"],\"afvigende\":[]},{\"titel\":\"Retsvirkning af en væsentlig retlig mangel ved udlæg af ét graveområde\",\"gaeldende_praksis\":\"En retlig mangel ved en råstofplan fører til ophævelse, når manglen er konkret væsentlig. Nævnet har ophævet en plan i sin helhed på grund af en ulovlig forudsætning for ét graveområde [016e6490-8f61-4059-945f-a6b8774c2abd#rs2]. Nævnet begrundede det med tre forhold: Råstofplanen er én samlet plan, der udtrykker regionsrådets samlede afvejning efter § 3. Nævnet har ikke udtrykkelig hjemmel til at udtage enkelte graveområder. Nævnet kan alene foretage retlig prøvelse. Det indgik i væsentlighedsvurderingen, at regionen havde oplyst, at graveområdet ikke kunne udlægges uden forudsætningerne. Praksis beror på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"016e6490-8f61-4059-945f-a6b8774c2abd#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Screening/miljøvurdering af råstofinteresseområder ved udpegningen\",\"gaeldende_praksis\":\"Udlæg af et areal som råstofinteresseområde anses for fastlæggelse af rammen for den fremtidige arealanvendelse. Årsagen er, at udpegningen indebærer, at der ikke kan gennemføres projekter eller planer, der hindrer udnyttelse af ressourcen. Udpegningen skal derfor screenes/miljøvurderes allerede på udpegningstidspunktet i det omfang, det er muligt, selv om overgang til graveområde først besluttes senere [4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs1]. Nævnet lagde vægt på, at udpegningen gør interesseafvejningen efter § 3 uundgåelig, og at fx landskab og kulturarv praktisk kan vurderes ved udpegningen. Planen blev ophævet og hjemvist. Praksis beror på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelsen fra 2019 blev truffet efter den dagældende lov om miljøvurdering af planer og programmer, og spørgsmålet er ikke bekræftet efter overgangen til miljøvurderingsloven.\",\"ledende\":[\"4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Krav om alternativer i miljørapporten for en råstofplan\",\"gaeldende_praksis\":\"Der er ikke altid pligt til at vurdere andre alternativer end 0-alternativet i miljørapporten for en råstofplan. Alternativer er navnlig relevante ved større ikke-reversible beslutninger, omfattende indgreb, politisk usikkerhed eller indkomne realistiske forslag [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs8]. Der er ikke nødvendigvis pligt til at vurdere en helt anden geografisk placering. Alternativer skal være teknisk, praktisk og økonomisk mulige og ligge inden for myndighedens kompetence; fx kan genanvendelse og alternative materialer ikke reguleres gennem råstofplanlægningen. Om placeringen er den mest hensigtsmæssige, kan nævnet ikke prøve. Praksis beror på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs8\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:39",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Omfanget af nævnets prøvelse af regionale råstofplaner – retlige over for skønsmæssige spørgsmål\",\"gaeldende_praksis\":\"Regionsrådets vedtagelse af en råstofplan efter § 5 a kan kun påklages for retlige spørgsmål. Hertil hører, om planen er lovligt vedtaget og tilvejebragt efter råstoflovens kapitel 3 [016e6490-8f61-4059-945f-a6b8774c2abd#rs3][5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs1][ad3c2b80-80f5-4a20-9857-e964f994a196#rs1][ff0065b9-4467-479a-b1cc-815e6df7601e#rs1]. Det er også et retligt spørgsmål, om den tilhørende miljøvurdering overholder miljøvurderingslovens krav. Afgørelser efter miljøvurderingsloven påklages efter reglerne i den lov, planen er udarbejdet efter [4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs3][41fc95a2-10a9-44dd-bcff-daad14f5900a#rs1][5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs1]. Klager over, at planen burde have haft et andet indhold, over dens hensigtsmæssighed eller over den konkrete interesseafvejning anses for skønsmæssige og kan ikke efterprøves [016e6490-8f61-4059-945f-a6b8774c2abd#rs3][ad3c2b80-80f5-4a20-9857-e964f994a196#rs1][ff0065b9-4467-479a-b1cc-815e6df7601e#rs1]. Det gælder fx en klage over hensigtsmæssigheden af at placere et graveområde nær en hovedfærdselsåre [ff0065b9-4467-479a-b1cc-815e6df7601e#rs1]. Afgrænsningen anvendes som en fast standardformulering, og udfaldet afhænger af, om klagepunktet kan kvalificeres som retligt.\",\"udvikling\":\"Afgørelsen fra 2019 slog udtrykkeligt fast, at miljøvurderingens lovlighed er et retligt spørgsmål [4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs3][41fc95a2-10a9-44dd-bcff-daad14f5900a#rs1]. I de efterfølgende afgørelser fra 2023 og 2025 indgår dette som en fast del af standardafgrænsningen [5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs1][ff0065b9-4467-479a-b1cc-815e6df7601e#rs1][ad3c2b80-80f5-4a20-9857-e964f994a196#rs1]. Der er tale om en præcisering og ikke om en ændring.\",\"styrke\":\"fast_praksis\",\"ledende\":[\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs1\",\"4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs3\",\"ff0065b9-4467-479a-b1cc-815e6df7601e#rs1\"],\"stoettende\":[\"016e6490-8f61-4059-945f-a6b8774c2abd#rs3\",\"5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs1\",\"41fc95a2-10a9-44dd-bcff-daad14f5900a#rs1\"],\"afvigende\":[]},{\"titel\":\"Prøvelse af regionens inddragelse og afvejning af § 3-hensyn ved udlæg af graveområder\",\"gaeldende_praksis\":\"Nævnet prøver, om regionen faktisk og i fornødent omfang har inddraget og vægtet hensynene i råstoflovens § 3. Hvordan afvejningen er foretaget, og om den er rimelig eller hensigtsmæssig, er et skøn, som nævnet ikke kan efterprøve [0232a526-b0d0-471d-842d-d966e85f8eee#rs1][8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs6][4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9][ad3c2b80-80f5-4a20-9857-e964f994a196#rs3][ff0065b9-4467-479a-b1cc-815e6df7601e#rs6]. Nævnet bygger sin vurdering på en gennemgang af råstofplanen, miljørapport/screening, hvidbog og regionens bemærkninger [0232a526-b0d0-471d-842d-d966e85f8eee#rs1][8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs6][ff0065b9-4467-479a-b1cc-815e6df7601e#rs6]. Det er afgørende, at planmaterialet dokumenterer, at relevante hensyn er inddraget. Det gælder bl.a. forekomstens mængde og kvalitet, forsyningssituation og prognose, erhvervs- og beskæftigelsesforhold, støj, støv, trafik, grundvand, geologiske og landskabelige interesser, Natura 2000, bilag IV-arter og § 3-natur [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9][ad3c2b80-80f5-4a20-9857-e964f994a196#rs3][ff0065b9-4467-479a-b1cc-815e6df7601e#rs6]. En udpegning i kommuneplanen, der friholder et område for råstofindvinding, hindrer ikke udlæg af graveområde, fordi råstofplanen rangerer over kommuneplanen [ff0065b9-4467-479a-b1cc-815e6df7601e#rs6][4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9]. I alle afgørelserne fandt nævnet, at hensynene var lovligt inddraget. Praksis indeholder derfor ikke eksempler på, hvad der skal til for at underkende en utilstrækkelig inddragelse.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9\",\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs3\",\"ff0065b9-4467-479a-b1cc-815e6df7601e#rs6\"],\"stoettende\":[\"0232a526-b0d0-471d-842d-d966e85f8eee#rs1\",\"8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs6\"],\"afvigende\":[]},{\"titel\":\"Forudsætninger for udlæg af graveområder – saglighed og overordnet karakter\",\"gaeldende_praksis\":\"Forudsætninger for udlæg af grave- og interesseområder er en del af retningslinjen. De skal derfor være overordnede, varetage saglige hensyn efter råstofloven og opfylde kravene om proportionalitet, klarhed og bestemthed [016e6490-8f61-4059-945f-a6b8774c2abd#rs1][ad3c2b80-80f5-4a20-9857-e964f994a196#rs4]. Trafikmæssige forhold er ikke et sagligt hensyn efter råstofloven. En forudsætning, der gør indvinding betinget af en motorvej eller direkte udkørsel til en hovedvej, er derfor en retlig mangel [016e6490-8f61-4059-945f-a6b8774c2abd#rs1]. Forudsætninger med karakter af konkrete driftsvilkår har ikke hjemmel i § 5 a, stk. 2, når de efter ordlyden udelukker en senere konkret § 3-afvejning. Det gælder fx graveretning, forbud mod knuseanlæg og udlevering samt gravestop i ferieperioder [ad3c2b80-80f5-4a20-9857-e964f994a196#rs4]. Forudsætninger, der angiver et hensyn og kun nævner eksempler på vilkår, har derimod hjemmel, fordi regionen fortsat skal afveje konkret. Det gælder fx hensyn til landskabelige og geologiske interesser i grave- og efterbehandlingsplanen [ad3c2b80-80f5-4a20-9857-e964f994a196#rs4]. Det afgørende er hensynets saglighed, og om forudsætningen binder det senere skøn.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"016e6490-8f61-4059-945f-a6b8774c2abd#rs1\",\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs4\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Hjemmel til indholdet af overordnede retningslinjer i råstofplanen (§ 5 a, stk. 2)\",\"gaeldende_praksis\":\"Efter § 5 a, stk. 2, kan der kun fastsættes overordnede retningslinjer for selve råstofindvindingen. Retningslinjerne skal varetage saglige hensyn, må ikke hindre udnyttelsen af ressourcerne og må ikke sætte skøn under regel. Retningslinjer formuleret som udgangspunkter, der kan fraviges efter en konkret vurdering, er lovlige. Det gælder fx afstand til beboelse med skærpede krav inden for 100 m og som udgangspunkt ingen indvinding nærmere end 25 m [ad3c2b80-80f5-4a20-9857-e964f994a196#rs5], forbud mod tilførsel af primære råstoffer [ad3c2b80-80f5-4a20-9857-e964f994a196#rs7] og efterbehandling med skrå brinker [ad3c2b80-80f5-4a20-9857-e964f994a196#rs10]. Ordlyd og redegørelse læses samlet ved vurderingen af klarhed og fravigelighed [ad3c2b80-80f5-4a20-9857-e964f994a196#rs5][ad3c2b80-80f5-4a20-9857-e964f994a196#rs10]. Retningslinjer kan angive, hvordan regionen vil administrere egne bestemmelser i råstofloven, herunder § 10, stk. 1, nr. 3, og § 10, stk. 2. § 10 er ikke til hinder for retningslinjer om anvendelse af bestemte råstofkvaliteter, og der kræves ikke en afvejning af fordele og ulemper ved selve retningslinjen [ad3c2b80-80f5-4a20-9857-e964f994a196#rs8][ad3c2b80-80f5-4a20-9857-e964f994a196#rs11]. Oplysende henvisninger til anden lovgivning er uskadelige [ad3c2b80-80f5-4a20-9857-e964f994a196#rs11]. Følgende retningslinjer har derimod ikke hjemmel og blev ophævet: en retningslinje, der rammesætter regionens tilsynsopgave eller vurderingen af, om en tilladelse er udnyttet (kontinuitetsbrud) [ad3c2b80-80f5-4a20-9857-e964f994a196#rs6], og en retningslinje, der ikke kun er oplysende, men udstikker rammer for en anden myndigheds skøn efter anden lovgivning [ad3c2b80-80f5-4a20-9857-e964f994a196#rs9]. Linjen bygger på en enkelt grundigt begrundet afgørelse fra 2025.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs5\",\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs6\",\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs9\"],\"stoettende\":[\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs7\",\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs8\",\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs10\",\"ad3c2b80-80f5-4a20-9857-e964f994a196#rs11\"],\"afvigende\":[]},{\"titel\":\"Retsfølgen af en væsentlig mangel ved udlæg af et graveområde – ophævelse af hele planen\",\"gaeldende_praksis\":\"En retlig mangel fører til ophævelse, når den er konkret væsentlig. Det var tilfældet, hvor graveområdet efter regionens egne oplysninger ikke kunne udlægges uden den ulovlige forudsætning [016e6490-8f61-4059-945f-a6b8774c2abd#rs2]. Råstofplanen er én samlet plan og udtryk for regionsrådets samlede afvejning efter § 3. Nævnet har ikke udtrykkelig hjemmel til at udtage enkelte graveområder og foretager alene retlig prøvelse. Derfor blev planen ophævet i sin helhed [016e6490-8f61-4059-945f-a6b8774c2abd#rs2]. Til sammenligning ophævede nævnet i 2025 enkelte retningslinjer, der manglede hjemmel, uden at ophæve hele planen [ad3c2b80-80f5-4a20-9857-e964f994a196#rs6][ad3c2b80-80f5-4a20-9857-e964f994a196#rs9]. Udsagnene belyser ikke, hvordan dette forholder sig til helhedsbetragtningen ved graveområder. Praksis er derfor sparsom.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"016e6490-8f61-4059-945f-a6b8774c2abd#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Krav til miljøvurdering af råstofplaner – interesseområder og alternativer\",\"gaeldende_praksis\":\"Udlæg af råstofinteresseområder fastlægger rammen for den fremtidige arealanvendelse. Udpegningen afskærer planer og projekter, der kan hindre udnyttelsen af ressourcen, og gør § 3-afvejningen uundgåelig. Der skal derfor foretages screening eller miljøvurdering allerede ved udpegningen i det omfang, det er muligt, selv om overgangen til graveområde først besluttes senere. Den manglende screening var en væsentlig mangel, der førte til ophævelse og hjemvisning [4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs1]. Der er ikke altid pligt til at vurdere andre alternativer end 0-alternativet, og der gælder ingen pligt til at vurdere en helt anden geografisk placering. Alternativer skal være rimelige og realistiske, teknisk, praktisk og økonomisk mulige og ligge inden for myndighedens kompetence. Alternativer er navnlig relevante ved større ikke-reversible beslutninger eller ved indkomne realistiske forslag [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs8]. Hvert delspørgsmål er kun belyst i én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs1\",\"4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs8\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Procedurekrav ved vedtagelse af råstofplan – hvidbog\",\"gaeldende_praksis\":\"Råstoflovens § 6a stiller ikke krav om, at der foreligger en hvidbog ved vedtagelsen af en råstofplan. Det afgørende er, at procedurerne i § 6a m.fl. er overholdt, herunder at klager er partshørt i tilstrækkeligt omfang [8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs8]. Spørgsmålet er kun belyst i én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs8\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Prøvelsesrammen ved klage over regionale råstofplaner – kun retlige spørgsmål",
-   "gaeldende_praksis": "Regionsrådets vedtagelse af en råstofplan efter § 5 a kan kun påklages for så vidt angår retlige spørgsmål. Nævnet prøver, om planen er lovligt vedtaget og tilvejebragt efter råstoflovens kapitel 3 [0232a526-b0d0-471d-842d-d966e85f8eee#rs1] [016e6490-8f61-4059-945f-a6b8774c2abd#rs3]. Nævnet prøver også, om den tilhørende miljøvurdering overholder miljøvurderingsloven. Det skyldes, at afgørelser efter miljøvurderingsloven påklages efter reglerne i den lov, planen er udarbejdet efter, og spørgsmålet derfor er retligt [41fc95a2-10a9-44dd-bcff-daad14f5900a#rs1] [4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs3] [ff0065b9-4467-479a-b1cc-815e6df7601e#rs1] [5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs1] [ad3c2b80-80f5-4a20-9857-e964f994a196#rs1]. Klagepunkter om, at planen burde have haft et andet indhold, om dens hensigtsmæssighed eller om den konkrete interesseafvejning, er skønsmæssige og kan ikke efterprøves. Det gælder fx en klage over, at et graveområde er placeret uhensigtsmæssigt nær en hovedfærdselsåre [ff0065b9-4467-479a-b1cc-815e6df7601e#rs1] [ad3c2b80-80f5-4a20-9857-e964f994a196#rs1]. Afgrænsningen er formuleret ensartet i alle sager. Udfaldet afhænger af, om klagepunktet kan henføres til lovligheden af planens tilvejebringelse, til miljøvurderingen eller til planens indhold.",
-   "udvikling": "Fra 2019 fremhæves udtrykkeligt, at miljøvurderingens lovlighed indgår i den retlige prøvelse [41fc95a2-10a9-44dd-bcff-daad14f5900a#rs1] [4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs3]. Det ses at følge af, at sagerne angik miljøvurderingskrav, og er ikke en ændring af prøvelsesrammen. Overgangen fra den dagældende lov om miljøvurdering af planer og programmer til miljøvurderingsloven (henvisning til § 48 fra 2023) er et lovskift uden betydning for praksis.",
+   "titel": "Omfanget af nævnets prøvelse af regionale råstofplaner – retlige over for skønsmæssige spørgsmål",
+   "gaeldende_praksis": "Regionsrådets vedtagelse af en råstofplan efter § 5 a kan kun påklages for retlige spørgsmål. Hertil hører, om planen er lovligt vedtaget og tilvejebragt efter råstoflovens kapitel 3 [016e6490-8f61-4059-945f-a6b8774c2abd#rs3][5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs1][ad3c2b80-80f5-4a20-9857-e964f994a196#rs1][ff0065b9-4467-479a-b1cc-815e6df7601e#rs1]. Det er også et retligt spørgsmål, om den tilhørende miljøvurdering overholder miljøvurderingslovens krav. Afgørelser efter miljøvurderingsloven påklages efter reglerne i den lov, planen er udarbejdet efter [4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs3][41fc95a2-10a9-44dd-bcff-daad14f5900a#rs1][5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs1]. Klager over, at planen burde have haft et andet indhold, over dens hensigtsmæssighed eller over den konkrete interesseafvejning anses for skønsmæssige og kan ikke efterprøves [016e6490-8f61-4059-945f-a6b8774c2abd#rs3][ad3c2b80-80f5-4a20-9857-e964f994a196#rs1][ff0065b9-4467-479a-b1cc-815e6df7601e#rs1]. Det gælder fx en klage over hensigtsmæssigheden af at placere et graveområde nær en hovedfærdselsåre [ff0065b9-4467-479a-b1cc-815e6df7601e#rs1]. Afgrænsningen anvendes som en fast standardformulering, og udfaldet afhænger af, om klagepunktet kan kvalificeres som retligt.",
+   "udvikling": "Afgørelsen fra 2019 slog udtrykkeligt fast, at miljøvurderingens lovlighed er et retligt spørgsmål [4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs3][41fc95a2-10a9-44dd-bcff-daad14f5900a#rs1]. I de efterfølgende afgørelser fra 2023 og 2025 indgår dette som en fast del af standardafgrænsningen [5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs1][ff0065b9-4467-479a-b1cc-815e6df7601e#rs1][ad3c2b80-80f5-4a20-9857-e964f994a196#rs1]. Der er tale om en præcisering og ikke om en ændring.",
    "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "ad3c2b80-80f5-4a20-9857-e964f994a196#rs1",
-    "ff0065b9-4467-479a-b1cc-815e6df7601e#rs1",
-    "4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs3"
+    "4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs3",
+    "ff0065b9-4467-479a-b1cc-815e6df7601e#rs1"
    ],
    "stoettende": [
-    "0232a526-b0d0-471d-842d-d966e85f8eee#rs1",
-    "41fc95a2-10a9-44dd-bcff-daad14f5900a#rs1",
+    "016e6490-8f61-4059-945f-a6b8774c2abd#rs3",
     "5c74ff6b-c1ea-4bfa-a729-c047e69e13ba#rs1",
-    "016e6490-8f61-4059-945f-a6b8774c2abd#rs3"
+    "41fc95a2-10a9-44dd-bcff-daad14f5900a#rs1"
    ],
    "afvigende": [],
-   "id": "pl-38ad90eff9e016cd8d91-1",
-   "periode_fra": "2013-10-30",
-   "periode_til": "2025-06-27",
-   "senest_bekraeftet": "2025-06-27",
-   "lovskift_efter": []
+   "id": "pl-38ad90eff9e016cd8d91-1"
   },
   {
-   "titel": "Prøvelse af regionens inddragelse af hensynene i råstoflovens § 3 ved udlæg af graveområder",
-   "gaeldende_praksis": "Nævnet efterprøver, om regionsrådet faktisk har inddraget og vægtet hensynene i råstoflovens § 3 lovligt og i fornødent omfang. Nævnet efterprøver ikke, hvordan afvejningen er foretaget, eller om den er rimelig eller hensigtsmæssig i forhold til klagers interesser [0232a526-b0d0-471d-842d-d966e85f8eee#rs1] [8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs6] [ff0065b9-4467-479a-b1cc-815e6df7601e#rs6] [ad3c2b80-80f5-4a20-9857-e964f994a196#rs3] [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9]. Vurderingen bygger på en gennemgang af råstofplanen, hvidbog, miljøscreening/miljøvurdering og regionens bemærkninger [8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs6] [ff0065b9-4467-479a-b1cc-815e6df7601e#rs6]. Nævnet har lagt vægt på, at regionen har inddraget en række forhold [ad3c2b80-80f5-4a20-9857-e964f994a196#rs3] [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9]: ressourcernes mængde og kvalitet, forsyningssituation og prognose, erhvervs- og beskæftigelsesforhold, støj, støv og trafik, grundvand, geologiske og landskabelige interesser, natur samt kommuneplanudpegninger. At et område i kommuneplanen er friholdt for råstofindvinding eller udpeget som værdifuldt landskab, hindrer ikke udlæg, fordi råstofplanen rangerer over kommuneplanen. Nævnet har her også lagt vægt på, at påvirkningerne var vurderet, at der var forudsat efterbehandling, og at vilkår kan fastsættes ved den senere tilladelse [ff0065b9-4467-479a-b1cc-815e6df7601e#rs6] [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9]. I alle sagerne var hensynene inddraget, og klagerne fik ikke medhold på dette punkt. Der foreligger ikke eksempler på, at manglende inddragelse har ført til ophævelse.",
+   "titel": "Prøvelse af regionens inddragelse og afvejning af § 3-hensyn ved udlæg af graveområder",
+   "gaeldende_praksis": "Nævnet prøver, om regionen faktisk og i fornødent omfang har inddraget og vægtet hensynene i råstoflovens § 3. Hvordan afvejningen er foretaget, og om den er rimelig eller hensigtsmæssig, er et skøn, som nævnet ikke kan efterprøve [0232a526-b0d0-471d-842d-d966e85f8eee#rs1][8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs6][4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9][ad3c2b80-80f5-4a20-9857-e964f994a196#rs3][ff0065b9-4467-479a-b1cc-815e6df7601e#rs6]. Nævnet bygger sin vurdering på en gennemgang af råstofplanen, miljørapport/screening, hvidbog og regionens bemærkninger [0232a526-b0d0-471d-842d-d966e85f8eee#rs1][8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs6][ff0065b9-4467-479a-b1cc-815e6df7601e#rs6]. Det er afgørende, at planmaterialet dokumenterer, at relevante hensyn er inddraget. Det gælder bl.a. forekomstens mængde og kvalitet, forsyningssituation og prognose, erhvervs- og beskæftigelsesforhold, støj, støv, trafik, grundvand, geologiske og landskabelige interesser, Natura 2000, bilag IV-arter og § 3-natur [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9][ad3c2b80-80f5-4a20-9857-e964f994a196#rs3][ff0065b9-4467-479a-b1cc-815e6df7601e#rs6]. En udpegning i kommuneplanen, der friholder et område for råstofindvinding, hindrer ikke udlæg af graveområde, fordi råstofplanen rangerer over kommuneplanen [ff0065b9-4467-479a-b1cc-815e6df7601e#rs6][4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9]. I alle afgørelserne fandt nævnet, at hensynene var lovligt inddraget. Praksis indeholder derfor ikke eksempler på, hvad der skal til for at underkende en utilstrækkelig inddragelse.",
    "udvikling": null,
    "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs9",
     "ad3c2b80-80f5-4a20-9857-e964f994a196#rs3",
@@ -90,92 +81,76 @@
     "8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs6"
    ],
    "afvigende": [],
-   "id": "pl-38ad90eff9e016cd8d91-2",
-   "periode_fra": "2013-10-30",
-   "periode_til": "2026-02-27",
-   "senest_bekraeftet": "2026-02-27",
-   "lovskift_efter": []
+   "id": "pl-38ad90eff9e016cd8d91-2"
   },
   {
-   "titel": "Hjemmel i § 5 a, stk. 2, til retningslinjer og forudsætninger for udlæg af graveområder",
-   "gaeldende_praksis": "Efter § 5 a, stk. 2, kan der kun fastsættes overordnede retningslinjer for råstofindvinding. Forudsætninger for udlæg af grave- og interesseområder er en del af retningslinjerne. De skal varetage saglige hensyn efter råstofloven og opfylde de forvaltningsretlige krav om proportionalitet, klarhed og bestemthed [016e6490-8f61-4059-945f-a6b8774c2abd#rs1] [ad3c2b80-80f5-4a20-9857-e964f994a196#rs4].\n\nFølgende har ikke haft hjemmel:\n- Forudsætninger, der varetager trafikmæssige forhold, fordi trafik ikke er et sagligt hensyn ved en råstoftilladelse [016e6490-8f61-4059-945f-a6b8774c2abd#rs1].\n- Forudsætninger med karakter af konkrete driftsvilkår (graveretning, forbud mod knuseanlæg og udlevering, gravestop i ferier), som efter ordlyden udelukker en senere konkret § 3-afvejning [ad3c2b80-80f5-4a20-9857-e964f994a196#rs4].\n- Retningslinjer, der rammesætter regionens tilsyn og vurderingen af kontinuitetsbrud, selv om de varetager saglige hensyn [ad3c2b80-80f5-4a20-9857-e964f994a196#rs6].\n- Retningslinjer, der udstikker en retning for en anden myndigheds skøn efter anden lovgivning, når de ikke udelukkende er oplysende [ad3c2b80-80f5-4a20-9857-e964f994a196#rs9].\n\nFølgende har haft hjemmel:\n- Forudsætninger, der angiver et hensyn med eksempler på vilkår [ad3c2b80-80f5-4a20-9857-e964f994a196#rs4].\n- Afstandsretningslinjer til beboelse formuleret som udgangspunkt [ad3c2b80-80f5-4a20-9857-e964f994a196#rs5].\n- Retningslinjer om efterbehandling [ad3c2b80-80f5-4a20-9857-e964f994a196#rs10].\n- Retningslinjer om tilførsel af primære råstoffer og om anvendelse af råstofkvaliteter, som overordnet angiver administrationen af § 10, stk. 2 [ad3c2b80-80f5-4a20-9857-e964f994a196#rs7] [ad3c2b80-80f5-4a20-9857-e964f994a196#rs8].\n- Retningslinjer, der præciserer regionens egen administration af § 10, stk. 1, nr. 3, med en blot oplysende henvisning til anden lovgivning [ad3c2b80-80f5-4a20-9857-e964f994a196#rs11].\n\nDet afgørende er, om retningslinjen efter ordlyd og redegørelse samlet efterlader regionen et reelt skøn og en konkret afvejning ved den enkelte ansøgning, så den ikke sætter skøn under regel. Det er ikke et krav, at fastsættelsen af en retningslinje ledsages af en afvejning af dens fordele og ulemper [ad3c2b80-80f5-4a20-9857-e964f994a196#rs8].\n\nPraksis bygger på to afgørelser, og hovedparten af udsagnene stammer fra én afgørelse fra 2025.",
+   "titel": "Forudsætninger for udlæg af graveområder – saglighed og overordnet karakter",
+   "gaeldende_praksis": "Forudsætninger for udlæg af grave- og interesseområder er en del af retningslinjen. De skal derfor være overordnede, varetage saglige hensyn efter råstofloven og opfylde kravene om proportionalitet, klarhed og bestemthed [016e6490-8f61-4059-945f-a6b8774c2abd#rs1][ad3c2b80-80f5-4a20-9857-e964f994a196#rs4]. Trafikmæssige forhold er ikke et sagligt hensyn efter råstofloven. En forudsætning, der gør indvinding betinget af en motorvej eller direkte udkørsel til en hovedvej, er derfor en retlig mangel [016e6490-8f61-4059-945f-a6b8774c2abd#rs1]. Forudsætninger med karakter af konkrete driftsvilkår har ikke hjemmel i § 5 a, stk. 2, når de efter ordlyden udelukker en senere konkret § 3-afvejning. Det gælder fx graveretning, forbud mod knuseanlæg og udlevering samt gravestop i ferieperioder [ad3c2b80-80f5-4a20-9857-e964f994a196#rs4]. Forudsætninger, der angiver et hensyn og kun nævner eksempler på vilkår, har derimod hjemmel, fordi regionen fortsat skal afveje konkret. Det gælder fx hensyn til landskabelige og geologiske interesser i grave- og efterbehandlingsplanen [ad3c2b80-80f5-4a20-9857-e964f994a196#rs4]. Det afgørende er hensynets saglighed, og om forudsætningen binder det senere skøn.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "ad3c2b80-80f5-4a20-9857-e964f994a196#rs4",
     "016e6490-8f61-4059-945f-a6b8774c2abd#rs1",
+    "ad3c2b80-80f5-4a20-9857-e964f994a196#rs4"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-38ad90eff9e016cd8d91-3"
+  },
+  {
+   "titel": "Hjemmel til indholdet af overordnede retningslinjer i råstofplanen (§ 5 a, stk. 2)",
+   "gaeldende_praksis": "Efter § 5 a, stk. 2, kan der kun fastsættes overordnede retningslinjer for selve råstofindvindingen. Retningslinjerne skal varetage saglige hensyn, må ikke hindre udnyttelsen af ressourcerne og må ikke sætte skøn under regel. Retningslinjer formuleret som udgangspunkter, der kan fraviges efter en konkret vurdering, er lovlige. Det gælder fx afstand til beboelse med skærpede krav inden for 100 m og som udgangspunkt ingen indvinding nærmere end 25 m [ad3c2b80-80f5-4a20-9857-e964f994a196#rs5], forbud mod tilførsel af primære råstoffer [ad3c2b80-80f5-4a20-9857-e964f994a196#rs7] og efterbehandling med skrå brinker [ad3c2b80-80f5-4a20-9857-e964f994a196#rs10]. Ordlyd og redegørelse læses samlet ved vurderingen af klarhed og fravigelighed [ad3c2b80-80f5-4a20-9857-e964f994a196#rs5][ad3c2b80-80f5-4a20-9857-e964f994a196#rs10]. Retningslinjer kan angive, hvordan regionen vil administrere egne bestemmelser i råstofloven, herunder § 10, stk. 1, nr. 3, og § 10, stk. 2. § 10 er ikke til hinder for retningslinjer om anvendelse af bestemte råstofkvaliteter, og der kræves ikke en afvejning af fordele og ulemper ved selve retningslinjen [ad3c2b80-80f5-4a20-9857-e964f994a196#rs8][ad3c2b80-80f5-4a20-9857-e964f994a196#rs11]. Oplysende henvisninger til anden lovgivning er uskadelige [ad3c2b80-80f5-4a20-9857-e964f994a196#rs11]. Følgende retningslinjer har derimod ikke hjemmel og blev ophævet: en retningslinje, der rammesætter regionens tilsynsopgave eller vurderingen af, om en tilladelse er udnyttet (kontinuitetsbrud) [ad3c2b80-80f5-4a20-9857-e964f994a196#rs6], og en retningslinje, der ikke kun er oplysende, men udstikker rammer for en anden myndigheds skøn efter anden lovgivning [ad3c2b80-80f5-4a20-9857-e964f994a196#rs9]. Linjen bygger på en enkelt grundigt begrundet afgørelse fra 2025.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "ad3c2b80-80f5-4a20-9857-e964f994a196#rs5",
     "ad3c2b80-80f5-4a20-9857-e964f994a196#rs6",
-    "ad3c2b80-80f5-4a20-9857-e964f994a196#rs5"
+    "ad3c2b80-80f5-4a20-9857-e964f994a196#rs9"
    ],
    "stoettende": [
     "ad3c2b80-80f5-4a20-9857-e964f994a196#rs7",
     "ad3c2b80-80f5-4a20-9857-e964f994a196#rs8",
-    "ad3c2b80-80f5-4a20-9857-e964f994a196#rs9",
     "ad3c2b80-80f5-4a20-9857-e964f994a196#rs10",
     "ad3c2b80-80f5-4a20-9857-e964f994a196#rs11"
    ],
    "afvigende": [],
-   "id": "pl-38ad90eff9e016cd8d91-3",
-   "periode_fra": "2023-12-20",
-   "periode_til": "2025-06-27",
-   "senest_bekraeftet": "2025-06-27",
-   "lovskift_efter": []
+   "id": "pl-38ad90eff9e016cd8d91-4"
   },
   {
-   "titel": "Retsvirkning af en væsentlig retlig mangel ved udlæg af ét graveområde",
-   "gaeldende_praksis": "En retlig mangel ved en råstofplan fører til ophævelse, når manglen er konkret væsentlig. Nævnet har ophævet en plan i sin helhed på grund af en ulovlig forudsætning for ét graveområde [016e6490-8f61-4059-945f-a6b8774c2abd#rs2]. Nævnet begrundede det med tre forhold: Råstofplanen er én samlet plan, der udtrykker regionsrådets samlede afvejning efter § 3. Nævnet har ikke udtrykkelig hjemmel til at udtage enkelte graveområder. Nævnet kan alene foretage retlig prøvelse. Det indgik i væsentlighedsvurderingen, at regionen havde oplyst, at graveområdet ikke kunne udlægges uden forudsætningerne. Praksis beror på én afgørelse.",
+   "titel": "Retsfølgen af en væsentlig mangel ved udlæg af et graveområde – ophævelse af hele planen",
+   "gaeldende_praksis": "En retlig mangel fører til ophævelse, når den er konkret væsentlig. Det var tilfældet, hvor graveområdet efter regionens egne oplysninger ikke kunne udlægges uden den ulovlige forudsætning [016e6490-8f61-4059-945f-a6b8774c2abd#rs2]. Råstofplanen er én samlet plan og udtryk for regionsrådets samlede afvejning efter § 3. Nævnet har ikke udtrykkelig hjemmel til at udtage enkelte graveområder og foretager alene retlig prøvelse. Derfor blev planen ophævet i sin helhed [016e6490-8f61-4059-945f-a6b8774c2abd#rs2]. Til sammenligning ophævede nævnet i 2025 enkelte retningslinjer, der manglede hjemmel, uden at ophæve hele planen [ad3c2b80-80f5-4a20-9857-e964f994a196#rs6][ad3c2b80-80f5-4a20-9857-e964f994a196#rs9]. Udsagnene belyser ikke, hvordan dette forholder sig til helhedsbetragtningen ved graveområder. Praksis er derfor sparsom.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "016e6490-8f61-4059-945f-a6b8774c2abd#rs2"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-38ad90eff9e016cd8d91-4",
-   "periode_fra": "2023-12-20",
-   "periode_til": "2023-12-20",
-   "senest_bekraeftet": "2023-12-20",
-   "lovskift_efter": []
+   "id": "pl-38ad90eff9e016cd8d91-5"
   },
   {
-   "titel": "Screening/miljøvurdering af råstofinteresseområder ved udpegningen",
-   "gaeldende_praksis": "Udlæg af et areal som råstofinteresseområde anses for fastlæggelse af rammen for den fremtidige arealanvendelse. Årsagen er, at udpegningen indebærer, at der ikke kan gennemføres projekter eller planer, der hindrer udnyttelse af ressourcen. Udpegningen skal derfor screenes/miljøvurderes allerede på udpegningstidspunktet i det omfang, det er muligt, selv om overgang til graveområde først besluttes senere [4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs1]. Nævnet lagde vægt på, at udpegningen gør interesseafvejningen efter § 3 uundgåelig, og at fx landskab og kulturarv praktisk kan vurderes ved udpegningen. Planen blev ophævet og hjemvist. Praksis beror på én afgørelse.",
+   "titel": "Krav til miljøvurdering af råstofplaner – interesseområder og alternativer",
+   "gaeldende_praksis": "Udlæg af råstofinteresseområder fastlægger rammen for den fremtidige arealanvendelse. Udpegningen afskærer planer og projekter, der kan hindre udnyttelsen af ressourcen, og gør § 3-afvejningen uundgåelig. Der skal derfor foretages screening eller miljøvurdering allerede ved udpegningen i det omfang, det er muligt, selv om overgangen til graveområde først besluttes senere. Den manglende screening var en væsentlig mangel, der førte til ophævelse og hjemvisning [4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs1]. Der er ikke altid pligt til at vurdere andre alternativer end 0-alternativet, og der gælder ingen pligt til at vurdere en helt anden geografisk placering. Alternativer skal være rimelige og realistiske, teknisk, praktisk og økonomisk mulige og ligge inden for myndighedens kompetence. Alternativer er navnlig relevante ved større ikke-reversible beslutninger eller ved indkomne realistiske forslag [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs8]. Hvert delspørgsmål er kun belyst i én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelsen fra 2019 blev truffet efter den dagældende lov om miljøvurdering af planer og programmer, og spørgsmålet er ikke bekræftet efter overgangen til miljøvurderingsloven.",
    "ledende": [
-    "4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs1"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-38ad90eff9e016cd8d91-5",
-   "periode_fra": "2019-12-20",
-   "periode_til": "2019-12-20",
-   "senest_bekraeftet": "2019-12-20",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Krav om alternativer i miljørapporten for en råstofplan",
-   "gaeldende_praksis": "Der er ikke altid pligt til at vurdere andre alternativer end 0-alternativet i miljørapporten for en råstofplan. Alternativer er navnlig relevante ved større ikke-reversible beslutninger, omfattende indgreb, politisk usikkerhed eller indkomne realistiske forslag [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs8]. Der er ikke nødvendigvis pligt til at vurdere en helt anden geografisk placering. Alternativer skal være teknisk, praktisk og økonomisk mulige og ligge inden for myndighedens kompetence; fx kan genanvendelse og alternative materialer ikke reguleres gennem råstofplanlægningen. Om placeringen er den mest hensigtsmæssige, kan nævnet ikke prøve. Praksis beror på én afgørelse.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
+    "4d17b196-e0c5-46ab-9b3f-c51c2eccef65#rs1",
     "4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs8"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-38ad90eff9e016cd8d91-6",
-   "periode_fra": "2026-02-27",
-   "periode_til": "2026-02-27",
-   "senest_bekraeftet": "2026-02-27",
-   "lovskift_efter": []
+   "id": "pl-38ad90eff9e016cd8d91-6"
+  },
+  {
+   "titel": "Procedurekrav ved vedtagelse af råstofplan – hvidbog",
+   "gaeldende_praksis": "Råstoflovens § 6a stiller ikke krav om, at der foreligger en hvidbog ved vedtagelsen af en råstofplan. Det afgørende er, at procedurerne i § 6a m.fl. er overholdt, herunder at klager er partshørt i tilstrækkeligt omfang [8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs8]. Spørgsmålet er kun belyst i én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "8360edc3-25b0-404a-bab8-6f2a1b5a445b#rs8"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-38ad90eff9e016cd8d91-7"
   }
  ]
 }

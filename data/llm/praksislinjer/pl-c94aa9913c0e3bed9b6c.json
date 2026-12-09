@@ -9,66 +9,66 @@
  "antal_udsagn": 6,
  "input_ids": [
   "380faa3a-ada9-4181-ba9b-ac370d526930#rs4",
-  "de6027c2-64c2-411b-8099-8119c7c0cb36#rs2",
-  "a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1",
   "4d0cd53a-5fb0-4884-8186-93ff1d8092df#rs1",
+  "8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2",
   "a679da31-6819-43aa-bd51-de745ef83566#rs1",
-  "8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2"
+  "a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1",
+  "de6027c2-64c2-411b-8099-8119c7c0cb36#rs2"
  ],
- "input_hash": "066d4ee997a92bfc",
+ "input_hash": "8808a660bca8a57d",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 2981,
-  "output_tokens": 1616,
+  "input_tokens": 3428,
+  "output_tokens": 2245,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-08T14:40:33",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Klagegenstanden efter vandløbsloven § 80 – krav om en konkret og aktuel afgørelse og grænser for nævnets kompetence\",\"gaeldende_praksis\":\"Nævnet kan kun behandle en klage efter vandløbsloven, når vandløbsmyndigheden har truffet en konkret afgørelse [U2]. Nævnet er alene klagemyndighed for administrative afgørelser i forvaltningsretlig forstand, dvs. retsakter, der fastsætter, hvad der er eller skal være ret i et foreliggende tilfælde [U3]. Ved vurderingen af, om der foreligger en afgørelse, ser nævnet på klagens indhold, sagens materiale og myndighedens oplysninger. I U3 afviste nævnet klagen, fordi den angik arbejder fra omkring 1989, ikke henviste til en konkret afgørelse, og Miljøstyrelsen oplyste, at der ikke var truffet afgørelse over for klager [U3]. En kommunes redegørelse for sin forståelse af vandløbsloven i relation til en lokalplan er ikke en afgørelse. Opstår spørgsmålet om tilladelse i forbindelse med et konkret byggeprojekt, kan kommunens afgørelse om det påklages [U2]. Nævnet afviser også at realitetsbehandle en afgørelse om tilladelses- eller dispensationskrav, når den angår et uaktuelt projekt. Det var tilfældet, hvor der ikke var udarbejdet en ansøgning, og vejmyndigheden ikke ønskede at gennemføre ændringen af vejafvandingen [U6]. Nævnets kompetence efter § 80, stk. 1, er desuden begrænset til den påklagede afgørelse. Forhold uden for afgørelsen skal først vurderes af kommunen som første instans. Det gælder fx vedligeholdelse af et dræn, herunder om der skal udstedes undersøgelsespåbud efter § 58, og ønsker om reetablering af terræn og opmåling [U1]. Udfaldet afhænger af, om der konkret foreligger en retsakt over for klager, og om det projekt, afgørelsen angår, er aktuelt. Praksis om kriteriet for et uaktuelt projekt bygger på én afgørelse [U6].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U2\",\"U3\",\"U6\"],\"stoettende\":[\"U1\"],\"afvigende\":[]},{\"titel\":\"Klageberettigelse efter vandløbsloven – kvalificeret og speciel interesse\",\"gaeldende_praksis\":\"Klageberettigelse efter vandløbsloven forudsætter, at klager er berørt i en vis kvalificeret grad, og at påvirkningen er speciel i forhold til alle og enhver i en større personkreds [U5]. En mere almindelig interesse i et områdes natur- og miljøforhold kan ikke i sig selv begrunde klageberettigelse. Derfor blev en klage over en godkendelse efter § 38 af ændret drift af et privat udpumpningsanlæg afvist, for så vidt angik klagepunktet om skalapælen som kontrol af vandstanden [U5]. Praksis bygger på en enkelt afgørelse i materialet. Hvor tæt klager skal være berørt, er ikke nærmere belyst.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U5\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Krav om en konkret, påklagelig afgørelse og rammerne for nævnets prøvelse efter vandløbslovens § 80\",\"gaeldende_praksis\":\"Nævnet behandler kun klager over afgørelser i forvaltningsretlig forstand, dvs. retsakter, der fastsætter, hvad der er eller skal være ret i et foreliggende tilfælde. Foreligger en sådan afgørelse ikke, afviser nævnet klagen [a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1]. Nævnet vurderer dette ud fra klagens indhold, sagens materiale og myndighedens oplysninger. I sagen om arbejder udført omkring 1989 fandtes ingen afgørelse rettet mod klager, og myndigheden oplyste, at der ikke var truffet nogen [a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1]. En kommunes generelle redegørelse for sin forståelse af vandløbsloven (her § 6) i relation til en lokalplan er ikke en konkret afgørelse. Opstår spørgsmålet i forbindelse med et konkret byggeprojekt, kan kommunens afgørelse herom påklages af de klageberettigede [de6027c2-64c2-411b-8099-8119c7c0cb36#rs2]. Nævnet afviser også at realitetsbehandle en klage over en afgørelse om tilladelses- eller dispensationskrav, når afgørelsen angår et uaktuelt projekt. Nævnet lagde vægt på, at der ikke forelå en ansøgning, og at vejmyndigheden ikke ønskede at gennemføre ændringen [8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2]. Endelig er nævnets kompetence efter § 80, stk. 1, begrænset til den påklagede afgørelse. Forhold, der ikke er omfattet af afgørelsen – fx vedligeholdelse af et dræn, reetablering af terræn eller opmåling – skal først vurderes af vandløbsmyndigheden som første instans, herunder om der skal udstedes undersøgelsespåbud efter § 58 [380faa3a-ada9-4181-ba9b-ac370d526930#rs4]. Udfaldet afgøres af, om der foreligger en konkret, aktuel afgørelse rettet mod en bestemt situation, og af hvad den påklagede afgørelse faktisk omfatter. Praksis er konsistent, men bygger på få afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1\",\"de6027c2-64c2-411b-8099-8119c7c0cb36#rs2\",\"8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2\"],\"stoettende\":[\"380faa3a-ada9-4181-ba9b-ac370d526930#rs4\"],\"afvigende\":[]},{\"titel\":\"Klageberettigelse efter vandløbsloven – individuel, væsentlig interesse\",\"gaeldende_praksis\":\"Klageberettigelse efter vandløbsloven forudsætter, at klager er berørt i en vis kvalificeret grad, og at påvirkningen er speciel i forhold til alle og enhver i en større personkreds. En mere almindelig interesse i et områdes natur- og miljøforhold kan ikke i sig selv begrunde klageberettigelse. Klagen over en godkendelse efter § 38 af ændret drift af et privat udpumpningsanlæg blev derfor afvist, herunder for så vidt angik vilkåret om skalapæl [a679da31-6819-43aa-bd51-de745ef83566#rs1]. Afgørende er, om klager kan påvise en individuel påvirkning ud over en generel interesse i området. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"a679da31-6819-43aa-bd51-de745ef83566#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Vandløbsbegrebet – kanaler uden afstrømning og funktion\",\"gaeldende_praksis\":\"En kanal kan være et vandløb efter vandløbslovens § 2, stk. 1, hvis den opfylder kriterierne: en afgrænset terrænfordybning, bestandig eller regelmæssig og lovlig afstrømning og vandføring i den største del af året. Grøfter og kanaler kan vurderes ud fra anlæggets karakteristika og funktion. Det kræves, at anlægget med en vis regelmæssighed anvendes til at bortlede eller opsamle vand. En 260 m lang indløbskanal til et dambrug var ikke længere et vandløb. Afstrømningen fra åen var ophørt efter en ændring i 2016, og dambruget benyttede siden 2019/2020 en rørledning i stedet for kanalen, som derfor ikke længere blev brugt til at bortlede eller opsamle vand [4d0cd53a-5fb0-4884-8186-93ff1d8092df#rs1]. Udfaldet afhænger af de faktiske afstrømningsforhold og af anlæggets aktuelle funktion. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"4d0cd53a-5fb0-4884-8186-93ff1d8092df#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Klagegenstanden efter vandløbsloven § 80 – krav om en konkret og aktuel afgørelse og grænser for nævnets kompetence",
-   "gaeldende_praksis": "Nævnet kan kun behandle en klage efter vandløbsloven, når vandløbsmyndigheden har truffet en konkret afgørelse [de6027c2-64c2-411b-8099-8119c7c0cb36#rs2]. Nævnet er alene klagemyndighed for administrative afgørelser i forvaltningsretlig forstand, dvs. retsakter, der fastsætter, hvad der er eller skal være ret i et foreliggende tilfælde [a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1]. Ved vurderingen af, om der foreligger en afgørelse, ser nævnet på klagens indhold, sagens materiale og myndighedens oplysninger. I a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1 afviste nævnet klagen, fordi den angik arbejder fra omkring 1989, ikke henviste til en konkret afgørelse, og Miljøstyrelsen oplyste, at der ikke var truffet afgørelse over for klager [a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1]. En kommunes redegørelse for sin forståelse af vandløbsloven i relation til en lokalplan er ikke en afgørelse. Opstår spørgsmålet om tilladelse i forbindelse med et konkret byggeprojekt, kan kommunens afgørelse om det påklages [de6027c2-64c2-411b-8099-8119c7c0cb36#rs2]. Nævnet afviser også at realitetsbehandle en afgørelse om tilladelses- eller dispensationskrav, når den angår et uaktuelt projekt. Det var tilfældet, hvor der ikke var udarbejdet en ansøgning, og vejmyndigheden ikke ønskede at gennemføre ændringen af vejafvandingen [8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2]. Nævnets kompetence efter § 80, stk. 1, er desuden begrænset til den påklagede afgørelse. Forhold uden for afgørelsen skal først vurderes af kommunen som første instans. Det gælder fx vedligeholdelse af et dræn, herunder om der skal udstedes undersøgelsespåbud efter § 58, og ønsker om reetablering af terræn og opmåling [380faa3a-ada9-4181-ba9b-ac370d526930#rs4]. Udfaldet afhænger af, om der konkret foreligger en retsakt over for klager, og om det projekt, afgørelsen angår, er aktuelt. Praksis om kriteriet for et uaktuelt projekt bygger på én afgørelse [8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2].",
+   "titel": "Krav om en konkret, påklagelig afgørelse og rammerne for nævnets prøvelse efter vandløbslovens § 80",
+   "gaeldende_praksis": "Nævnet behandler kun klager over afgørelser i forvaltningsretlig forstand, dvs. retsakter, der fastsætter, hvad der er eller skal være ret i et foreliggende tilfælde. Foreligger en sådan afgørelse ikke, afviser nævnet klagen [a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1]. Nævnet vurderer dette ud fra klagens indhold, sagens materiale og myndighedens oplysninger. I sagen om arbejder udført omkring 1989 fandtes ingen afgørelse rettet mod klager, og myndigheden oplyste, at der ikke var truffet nogen [a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1]. En kommunes generelle redegørelse for sin forståelse af vandløbsloven (her § 6) i relation til en lokalplan er ikke en konkret afgørelse. Opstår spørgsmålet i forbindelse med et konkret byggeprojekt, kan kommunens afgørelse herom påklages af de klageberettigede [de6027c2-64c2-411b-8099-8119c7c0cb36#rs2]. Nævnet afviser også at realitetsbehandle en klage over en afgørelse om tilladelses- eller dispensationskrav, når afgørelsen angår et uaktuelt projekt. Nævnet lagde vægt på, at der ikke forelå en ansøgning, og at vejmyndigheden ikke ønskede at gennemføre ændringen [8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2]. Endelig er nævnets kompetence efter § 80, stk. 1, begrænset til den påklagede afgørelse. Forhold, der ikke er omfattet af afgørelsen – fx vedligeholdelse af et dræn, reetablering af terræn eller opmåling – skal først vurderes af vandløbsmyndigheden som første instans, herunder om der skal udstedes undersøgelsespåbud efter § 58 [380faa3a-ada9-4181-ba9b-ac370d526930#rs4]. Udfaldet afgøres af, om der foreligger en konkret, aktuel afgørelse rettet mod en bestemt situation, og af hvad den påklagede afgørelse faktisk omfatter. Praksis er konsistent, men bygger på få afgørelser.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "de6027c2-64c2-411b-8099-8119c7c0cb36#rs2",
     "a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1",
+    "de6027c2-64c2-411b-8099-8119c7c0cb36#rs2",
     "8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2"
    ],
    "stoettende": [
     "380faa3a-ada9-4181-ba9b-ac370d526930#rs4"
    ],
    "afvigende": [],
-   "id": "pl-c94aa9913c0e3bed9b6c-1",
-   "periode_fra": "2014-02-07",
-   "periode_til": "2024-04-09",
-   "senest_bekraeftet": "2024-04-09",
-   "lovskift_efter": []
+   "id": "pl-c94aa9913c0e3bed9b6c-1"
   },
   {
-   "titel": "Klageberettigelse efter vandløbsloven – kvalificeret og speciel interesse",
-   "gaeldende_praksis": "Klageberettigelse efter vandløbsloven forudsætter, at klager er berørt i en vis kvalificeret grad, og at påvirkningen er speciel i forhold til alle og enhver i en større personkreds [a679da31-6819-43aa-bd51-de745ef83566#rs1]. En mere almindelig interesse i et områdes natur- og miljøforhold kan ikke i sig selv begrunde klageberettigelse. Derfor blev en klage over en godkendelse efter § 38 af ændret drift af et privat udpumpningsanlæg afvist, for så vidt angik klagepunktet om skalapælen som kontrol af vandstanden [a679da31-6819-43aa-bd51-de745ef83566#rs1]. Praksis bygger på en enkelt afgørelse i materialet. Hvor tæt klager skal være berørt, er ikke nærmere belyst.",
+   "titel": "Klageberettigelse efter vandløbsloven – individuel, væsentlig interesse",
+   "gaeldende_praksis": "Klageberettigelse efter vandløbsloven forudsætter, at klager er berørt i en vis kvalificeret grad, og at påvirkningen er speciel i forhold til alle og enhver i en større personkreds. En mere almindelig interesse i et områdes natur- og miljøforhold kan ikke i sig selv begrunde klageberettigelse. Klagen over en godkendelse efter § 38 af ændret drift af et privat udpumpningsanlæg blev derfor afvist, herunder for så vidt angik vilkåret om skalapæl [a679da31-6819-43aa-bd51-de745ef83566#rs1]. Afgørende er, om klager kan påvise en individuel påvirkning ud over en generel interesse i området. Praksis bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "a679da31-6819-43aa-bd51-de745ef83566#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-c94aa9913c0e3bed9b6c-2",
-   "periode_fra": "2024-04-02",
-   "periode_til": "2024-04-02",
-   "senest_bekraeftet": "2024-04-02",
-   "lovskift_efter": []
+   "id": "pl-c94aa9913c0e3bed9b6c-2"
+  },
+  {
+   "titel": "Vandløbsbegrebet – kanaler uden afstrømning og funktion",
+   "gaeldende_praksis": "En kanal kan være et vandløb efter vandløbslovens § 2, stk. 1, hvis den opfylder kriterierne: en afgrænset terrænfordybning, bestandig eller regelmæssig og lovlig afstrømning og vandføring i den største del af året. Grøfter og kanaler kan vurderes ud fra anlæggets karakteristika og funktion. Det kræves, at anlægget med en vis regelmæssighed anvendes til at bortlede eller opsamle vand. En 260 m lang indløbskanal til et dambrug var ikke længere et vandløb. Afstrømningen fra åen var ophørt efter en ændring i 2016, og dambruget benyttede siden 2019/2020 en rørledning i stedet for kanalen, som derfor ikke længere blev brugt til at bortlede eller opsamle vand [4d0cd53a-5fb0-4884-8186-93ff1d8092df#rs1]. Udfaldet afhænger af de faktiske afstrømningsforhold og af anlæggets aktuelle funktion. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "4d0cd53a-5fb0-4884-8186-93ff1d8092df#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-c94aa9913c0e3bed9b6c-3"
   }
  ]
 }

@@ -1,0 +1,95 @@
+{
+ "id": "pl-e333777979104bf3c140",
+ "gruppe": {
+  "navn": "bestemmelse:spildevandsbekendtgørelsen kap. 3",
+  "type": "bestemmelse",
+  "key": "spildevandsbekendtgørelsen kap. 3",
+  "klynge": null
+ },
+ "antal_udsagn": 10,
+ "input_ids": [
+  "055278f3-1e3e-4519-9b6a-5715e74f9b0a#rs3",
+  "323dc590-e56a-4818-b2cf-24f9dc2bfe8d#rs1",
+  "3eb0f2ef-00a1-4f41-be83-8425aee09bec#rs4",
+  "8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs1",
+  "b3322d02-c206-441c-8903-214ebbd261bc#rs2",
+  "ba167e81-4cf8-42fa-8760-efa3b22e5bf8#rs3",
+  "f0674d04-a8eb-46cc-9500-ec55ac70b4f6#rs1",
+  "f7c43a31-4daf-4edd-8a98-11a37b871804#rs1",
+  "ff647500-53aa-4403-8ebb-a11d70d8c46a#rs1",
+  "ff647500-53aa-4403-8ebb-a11d70d8c46a#rs2"
+ ],
+ "input_hash": "477e9ddea52979fa",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 7138,
+  "output_tokens": 4306,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Regnbetingede udledninger til vandløb med hydrauliske problemer: hjemmel, oversvømmelseskriterium og overløbshyppighed\",\"gaeldende_praksis\":\"Nævnet har fastslået, at myndighederne i en udledningstilladelse efter miljøbeskyttelseslovens § 28 har hjemmel til at stille krav til regnbetingede udledninger. Formålet er at beskytte vandløbets hydrauliske bæreevne og sikre bredejere mod oversvømmelser og nedbrudte brinker. Hensynet indgår naturligt, fordi udledningen ikke længere godkendes efter vandløbsloven, og afstrømningsmæssige hensyn hænger ofte sammen med forureningsforebyggelse, navnlig ved opspædet spildevand. Nævnet har også lagt vægt på, at regionplanretningslinjer kan udvide kredsen af hensyn. Afgørelsen blev udtrykkeligt adskilt fra en tidligere sag om påbud efter den dagældende § 25, fordi reguleringen her skete i en tilladelse på grundlag af en ansøgning [ff647500-53aa-4403-8ebb-a11d70d8c46a#rs1].\\n\\nAngiver vandløbsregulativet ikke maksimale tilledte vandmængder, er udgangspunktet, at udledningen ikke må medføre hyppigere eller større oversvømmelser end afstrømning fra det naturlige opland [055278f3-1e3e-4519-9b6a-5715e74f9b0a#rs3] [b3322d02-c206-441c-8903-214ebbd261bc#rs2]. Nævnet har gentagne gange ikke fundet grundlag for at kritisere Miljøstyrelsens udgangspunkt: overløbshyppigheden fra bassiner ved vandløb med hydrauliske problemer må som minimum ikke overstige n=1/5 [ff647500-53aa-4403-8ebb-a11d70d8c46a#rs2] [055278f3-1e3e-4519-9b6a-5715e74f9b0a#rs3] [b3322d02-c206-441c-8903-214ebbd261bc#rs2].\\n\\nHyppigere overløb kan accepteres, hvis beregninger dokumenterer, at oversvømmelse ikke sker hyppigere end hvert 5. år. Kravet angår oversvømmelser ud over dem, der følger af regulativet [ff647500-53aa-4403-8ebb-a11d70d8c46a#rs2]. De samme retningslinjer gælder for opspædet spildevand fra sparebassiner som for separat overfladevand [b3322d02-c206-441c-8903-214ebbd261bc#rs2].\\n\\nEn udledning, der opfylder minimumskravene, giver ikke i sig selv anledning til yderligere skærpelse. Det gælder især, når kravene er uændrede i forhold til en tidligere tilladelse, og udledningen forventes at forbedre de bestående forhold. I den konkrete sag var udledningen 1,36 l/sek./ha med n=1/10 [055278f3-1e3e-4519-9b6a-5715e74f9b0a#rs3].\\n\\nPraksis bygger på tre sager, og nævnet har alene efterprøvet Miljøstyrelsens vejledende udgangspunkt. Nævnet har ikke selv fastsat et bindende niveau.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"ff647500-53aa-4403-8ebb-a11d70d8c46a#rs1\",\"ff647500-53aa-4403-8ebb-a11d70d8c46a#rs2\",\"b3322d02-c206-441c-8903-214ebbd261bc#rs2\"],\"stoettende\":[\"055278f3-1e3e-4519-9b6a-5715e74f9b0a#rs3\"],\"afvigende\":[]},{\"titel\":\"Kommunens vurdering af vandløbets hydrauliske kapacitet og fastlæggelse af naturlig afstrømning ved udledning af overfladevand\",\"gaeldende_praksis\":\"Når kommunen tillader en udledning af overfladevand, der overstiger den naturlige afstrømning til recipienten, skal tilladelsen indeholde en vurdering af udledningens indflydelse på vandløbets hydrauliske kapacitet [8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs1] [f0674d04-a8eb-46cc-9500-ec55ac70b4f6#rs1].\\n\\nDen naturlige afstrømning fastlægges efter nævnets praksis som udgangspunkt ud fra medianmaksimumafstrømningen. Nævnet ophævede og hjemviste derfor tilladelser, hvor kommunen havde anvendt 1-2 l/s/ha som naturlig afstrømning, mens medianmaksimum var 0,25-0,40 l/s/ha [8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs1].\\n\\nVurderingen skal ske ud fra vandløbets aktuelle kapacitet. En sammenligning med forholdene ved en historisk regulering af vandløbet (1943) er ikke tilstrækkelig. Angiver regulativet ikke maksimale tilledninger, skal kommunen konkret vurdere kapaciteten, herunder behovet for forsinkelse/udjævning eller en afgørelse efter vandløbsloven om ændret vedligeholdelse [f0674d04-a8eb-46cc-9500-ec55ac70b4f6#rs1].\\n\\nHar kommunen foretaget en sådan konkret vurdering og fastsat neddrosling, så udledningerne ikke giver hyppigere eller større oversvømmelser end naturlig afstrømning, tilsidesætter nævnet ikke valget af løsning. Hverken § 28 eller spildevandsbekendtgørelsen afskærer tilladelse til mange små udledninger med meget lave afløbstal (fx 0,2 l/s via vandbremse) eller fastsætter grænser for afløbstal. Løsninger uden pumpning bør tilstræbes, hvor det miljømæssigt er muligt [3eb0f2ef-00a1-4f41-be83-8425aee09bec#rs4].\\n\\nAfgørende for udfaldet er således, om kommunen faktisk har foretaget en aktuel og konkret kapacitetsvurdering på et retvisende afstrømningsgrundlag. Praksis stammer fra tre sager fra 2018.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs1\",\"f0674d04-a8eb-46cc-9500-ec55ac70b4f6#rs1\"],\"stoettende\":[\"3eb0f2ef-00a1-4f41-be83-8425aee09bec#rs4\"],\"afvigende\":[]},{\"titel\":\"Anvendelse af DS 2399 ved afløbskontrol for andre parametre end vandmiljøplanparametrene\",\"gaeldende_praksis\":\"Spildevandsbekendtgørelsens bindende krav om kontrol efter den gældende danske standard omfatter efter ordlyden kun vandmiljøplanparametrene COD, BI5, total-N og total-P, og altså ikke fx suspenderet stof. Nævnet har dog på baggrund af Miljøstyrelsens vejledning lagt til grund, at DS 2399 så vidt muligt bør anvendes ved kontrol af udledning fra spildevandsanlæg, hvor der stilles krav om mindst 6 prøver. Standarden træder i så fald i stedet for DIF-anvisningen [323dc590-e56a-4818-b2cf-24f9dc2bfe8d#rs1] [f7c43a31-4daf-4edd-8a98-11a37b871804#rs1].\\n\\nPraksis består af to afgørelser truffet samme dag med enslydende begrundelse. Udsagnene har supplerende vægt, og udfaldet var forskelligt i de to sager (stadfæstelse henholdsvis ophævelse og hjemvisning), uden at udsagnene oplyser, hvad der konkret begrundede forskellen.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"f7c43a31-4daf-4edd-8a98-11a37b871804#rs1\"],\"stoettende\":[\"323dc590-e56a-4818-b2cf-24f9dc2bfe8d#rs1\"],\"afvigende\":[]},{\"titel\":\"Bedste tilgængelige teknologi ved midlertidig udledningstilladelse fra renseanlæg\",\"gaeldende_praksis\":\"Nævnet har efter en konkret vurdering stadfæstet en 5-årig tidsbegrænset tilladelse til udledning af monomerer fra et fosforrensningsanlæg (Actiflo) som miljømæssigt acceptabel. Nævnet lagde vægt på fire forhold [ba167e81-4cf8-42fa-8760-efa3b22e5bf8#rs3]:\\n\\n- udledningen skal overholde de nationale vandkvalitetskriterier,\\n- rensning sker kun ved overskridelse af en fosforkoncentration på 0,1 mg/l,\\n- der for tiden ikke findes en driftssikker og praktisk realiserbar simplere teknologi,\\n- tidsbegrænsningen sikrer løbende anvendelse af bedste tilgængelige teknologi.\\n\\nTilladelsen blev afgrænset til Bydelskanalens vandforsyning, og bedste tilgængelige teknologi skal vurderes på ny ved ansøgninger om forsyning af andre kanaler [ba167e81-4cf8-42fa-8760-efa3b22e5bf8#rs3]. Der er tale om en enkeltstående, konkret begrundet afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"ba167e81-4cf8-42fa-8760-efa3b22e5bf8#rs3\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Regnbetingede udledninger til vandløb med hydrauliske problemer: hjemmel, oversvømmelseskriterium og overløbshyppighed",
+   "gaeldende_praksis": "Nævnet har fastslået, at myndighederne i en udledningstilladelse efter miljøbeskyttelseslovens § 28 har hjemmel til at stille krav til regnbetingede udledninger. Formålet er at beskytte vandløbets hydrauliske bæreevne og sikre bredejere mod oversvømmelser og nedbrudte brinker. Hensynet indgår naturligt, fordi udledningen ikke længere godkendes efter vandløbsloven, og afstrømningsmæssige hensyn hænger ofte sammen med forureningsforebyggelse, navnlig ved opspædet spildevand. Nævnet har også lagt vægt på, at regionplanretningslinjer kan udvide kredsen af hensyn. Afgørelsen blev udtrykkeligt adskilt fra en tidligere sag om påbud efter den dagældende § 25, fordi reguleringen her skete i en tilladelse på grundlag af en ansøgning [ff647500-53aa-4403-8ebb-a11d70d8c46a#rs1].\n\nAngiver vandløbsregulativet ikke maksimale tilledte vandmængder, er udgangspunktet, at udledningen ikke må medføre hyppigere eller større oversvømmelser end afstrømning fra det naturlige opland [055278f3-1e3e-4519-9b6a-5715e74f9b0a#rs3] [b3322d02-c206-441c-8903-214ebbd261bc#rs2]. Nævnet har gentagne gange ikke fundet grundlag for at kritisere Miljøstyrelsens udgangspunkt: overløbshyppigheden fra bassiner ved vandløb med hydrauliske problemer må som minimum ikke overstige n=1/5 [ff647500-53aa-4403-8ebb-a11d70d8c46a#rs2] [055278f3-1e3e-4519-9b6a-5715e74f9b0a#rs3] [b3322d02-c206-441c-8903-214ebbd261bc#rs2].\n\nHyppigere overløb kan accepteres, hvis beregninger dokumenterer, at oversvømmelse ikke sker hyppigere end hvert 5. år. Kravet angår oversvømmelser ud over dem, der følger af regulativet [ff647500-53aa-4403-8ebb-a11d70d8c46a#rs2]. De samme retningslinjer gælder for opspædet spildevand fra sparebassiner som for separat overfladevand [b3322d02-c206-441c-8903-214ebbd261bc#rs2].\n\nEn udledning, der opfylder minimumskravene, giver ikke i sig selv anledning til yderligere skærpelse. Det gælder især, når kravene er uændrede i forhold til en tidligere tilladelse, og udledningen forventes at forbedre de bestående forhold. I den konkrete sag var udledningen 1,36 l/sek./ha med n=1/10 [055278f3-1e3e-4519-9b6a-5715e74f9b0a#rs3].\n\nPraksis bygger på tre sager, og nævnet har alene efterprøvet Miljøstyrelsens vejledende udgangspunkt. Nævnet har ikke selv fastsat et bindende niveau.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "ff647500-53aa-4403-8ebb-a11d70d8c46a#rs1",
+    "ff647500-53aa-4403-8ebb-a11d70d8c46a#rs2",
+    "b3322d02-c206-441c-8903-214ebbd261bc#rs2"
+   ],
+   "stoettende": [
+    "055278f3-1e3e-4519-9b6a-5715e74f9b0a#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-e333777979104bf3c140-1"
+  },
+  {
+   "titel": "Kommunens vurdering af vandløbets hydrauliske kapacitet og fastlæggelse af naturlig afstrømning ved udledning af overfladevand",
+   "gaeldende_praksis": "Når kommunen tillader en udledning af overfladevand, der overstiger den naturlige afstrømning til recipienten, skal tilladelsen indeholde en vurdering af udledningens indflydelse på vandløbets hydrauliske kapacitet [8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs1] [f0674d04-a8eb-46cc-9500-ec55ac70b4f6#rs1].\n\nDen naturlige afstrømning fastlægges efter nævnets praksis som udgangspunkt ud fra medianmaksimumafstrømningen. Nævnet ophævede og hjemviste derfor tilladelser, hvor kommunen havde anvendt 1-2 l/s/ha som naturlig afstrømning, mens medianmaksimum var 0,25-0,40 l/s/ha [8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs1].\n\nVurderingen skal ske ud fra vandløbets aktuelle kapacitet. En sammenligning med forholdene ved en historisk regulering af vandløbet (1943) er ikke tilstrækkelig. Angiver regulativet ikke maksimale tilledninger, skal kommunen konkret vurdere kapaciteten, herunder behovet for forsinkelse/udjævning eller en afgørelse efter vandløbsloven om ændret vedligeholdelse [f0674d04-a8eb-46cc-9500-ec55ac70b4f6#rs1].\n\nHar kommunen foretaget en sådan konkret vurdering og fastsat neddrosling, så udledningerne ikke giver hyppigere eller større oversvømmelser end naturlig afstrømning, tilsidesætter nævnet ikke valget af løsning. Hverken § 28 eller spildevandsbekendtgørelsen afskærer tilladelse til mange små udledninger med meget lave afløbstal (fx 0,2 l/s via vandbremse) eller fastsætter grænser for afløbstal. Løsninger uden pumpning bør tilstræbes, hvor det miljømæssigt er muligt [3eb0f2ef-00a1-4f41-be83-8425aee09bec#rs4].\n\nAfgørende for udfaldet er således, om kommunen faktisk har foretaget en aktuel og konkret kapacitetsvurdering på et retvisende afstrømningsgrundlag. Praksis stammer fra tre sager fra 2018.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs1",
+    "f0674d04-a8eb-46cc-9500-ec55ac70b4f6#rs1"
+   ],
+   "stoettende": [
+    "3eb0f2ef-00a1-4f41-be83-8425aee09bec#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-e333777979104bf3c140-2"
+  },
+  {
+   "titel": "Anvendelse af DS 2399 ved afløbskontrol for andre parametre end vandmiljøplanparametrene",
+   "gaeldende_praksis": "Spildevandsbekendtgørelsens bindende krav om kontrol efter den gældende danske standard omfatter efter ordlyden kun vandmiljøplanparametrene COD, BI5, total-N og total-P, og altså ikke fx suspenderet stof. Nævnet har dog på baggrund af Miljøstyrelsens vejledning lagt til grund, at DS 2399 så vidt muligt bør anvendes ved kontrol af udledning fra spildevandsanlæg, hvor der stilles krav om mindst 6 prøver. Standarden træder i så fald i stedet for DIF-anvisningen [323dc590-e56a-4818-b2cf-24f9dc2bfe8d#rs1] [f7c43a31-4daf-4edd-8a98-11a37b871804#rs1].\n\nPraksis består af to afgørelser truffet samme dag med enslydende begrundelse. Udsagnene har supplerende vægt, og udfaldet var forskelligt i de to sager (stadfæstelse henholdsvis ophævelse og hjemvisning), uden at udsagnene oplyser, hvad der konkret begrundede forskellen.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "f7c43a31-4daf-4edd-8a98-11a37b871804#rs1"
+   ],
+   "stoettende": [
+    "323dc590-e56a-4818-b2cf-24f9dc2bfe8d#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-e333777979104bf3c140-3"
+  },
+  {
+   "titel": "Bedste tilgængelige teknologi ved midlertidig udledningstilladelse fra renseanlæg",
+   "gaeldende_praksis": "Nævnet har efter en konkret vurdering stadfæstet en 5-årig tidsbegrænset tilladelse til udledning af monomerer fra et fosforrensningsanlæg (Actiflo) som miljømæssigt acceptabel. Nævnet lagde vægt på fire forhold [ba167e81-4cf8-42fa-8760-efa3b22e5bf8#rs3]:\n\n- udledningen skal overholde de nationale vandkvalitetskriterier,\n- rensning sker kun ved overskridelse af en fosforkoncentration på 0,1 mg/l,\n- der for tiden ikke findes en driftssikker og praktisk realiserbar simplere teknologi,\n- tidsbegrænsningen sikrer løbende anvendelse af bedste tilgængelige teknologi.\n\nTilladelsen blev afgrænset til Bydelskanalens vandforsyning, og bedste tilgængelige teknologi skal vurderes på ny ved ansøgninger om forsyning af andre kanaler [ba167e81-4cf8-42fa-8760-efa3b22e5bf8#rs3]. Der er tale om en enkeltstående, konkret begrundet afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "ba167e81-4cf8-42fa-8760-efa3b22e5bf8#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-e333777979104bf3c140-4"
+  }
+ ]
+}

@@ -8,66 +8,54 @@
  },
  "antal_udsagn": 5,
  "input_ids": [
+  "1c86166e-261a-4cac-b05d-049efce34a10#rs6",
+  "3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs8",
   "604e2465-c1df-46d6-9649-ee20250b1392#rs1",
   "dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs9",
-  "f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs5",
-  "3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs8",
-  "1c86166e-261a-4cac-b05d-049efce34a10#rs6"
+  "f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs5"
  ],
- "input_hash": "afd104b2fbd1b639",
+ "input_hash": "d23fe75a5939cfad",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1952,
-  "output_tokens": 1547,
+  "input_tokens": 2123,
+  "output_tokens": 1961,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Forlængelse af gyldighedsperioden for tidsbegrænsede klaptilladelser ved klage med opsættende virkning\",\"gaeldende_praksis\":\"Når en tidsbegrænset klaptilladelse er påklaget, og klagen har opsættende virkning efter havmiljøloven § 53, stk. 2, ændrer nævnet tilladelsens gyldighedsperiode, så den forlænges med nævnets sagsbehandlingstid [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs9] [f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs5] [3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs8] [1c86166e-261a-4cac-b05d-049efce34a10#rs6]. Det afgørende er, at tilladelsen er tidsbegrænset, og at klagen har haft opsættende virkning, så tilladelsen ikke har kunnet udnyttes i klageperioden. Tilladelsens længde er uden betydning: praksis er anvendt både på tilladelser begrænset til 2 år [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs9] [3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs8] og 5 år [f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs5] [1c86166e-261a-4cac-b05d-049efce34a10#rs6]. Forlængelsen sker typisk som en ændring af afgørelsen i forbindelse med en ellers stadfæstende afgørelse eller en afgørelse, hvor klager ikke får medhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs9\",\"3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs8\"],\"stoettende\":[\"f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs5\",\"1c86166e-261a-4cac-b05d-049efce34a10#rs6\"],\"afvigende\":[]},{\"titel\":\"Klaptilladelsens omfang — optagning og dumpning skal reguleres samlet\",\"gaeldende_praksis\":\"Nævnet har fortolket havmiljølovens §§ 26-28, klapbekendtgørelsen og forarbejderne således, at en afgørelse efter § 26 som udgangspunkt skal omfatte både optagning og dumpning (klapning), når optagningen sker med henblik på klapning, uanset om der er tale om uddybning eller oprensning [604e2465-c1df-46d6-9649-ee20250b1392#rs1]. Nævnet tilsluttede sig ikke Miljøstyrelsens synspunkt om, at kystbeskyttelsesloven og havneloven er lex specialis for optagning ved uddybning, når optagningen sker med henblik på klapning [604e2465-c1df-46d6-9649-ee20250b1392#rs1]. Afgørende var, at Miljøstyrelsen alene havde truffet afgørelse om klapningen og ikke om optagningen, og at forarbejderne og spildevandsvejledningen angiver, at optagning i forbindelse med klapning reguleres i klaptilladelsen. Praksis bygger på én afgørelse, der desuden endte med afvisning, og udsagnet har kun supplerende vægt.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"604e2465-c1df-46d6-9649-ee20250b1392#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:39",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Forlængelse af gyldighedsperioden for tidsbegrænsede klaptilladelser, når klagen har haft opsættende virkning\",\"gaeldende_praksis\":\"Når en tidsbegrænset klaptilladelse er påklaget, og klagen har haft opsættende virkning, ændrer nævnet tilladelsens gyldighedsperiode. Ændringen svarer til en forlængelse med nævnets sagsbehandlingstid [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs9] [3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs8] [f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs5] [1c86166e-261a-4cac-b05d-049efce34a10#rs6]. Ved en tilladelse, der oprindeligt var tidsbegrænset til 5 år, har nævnet fastsat, at tilladelsen gælder i 5 år fra nævnets afgørelse [f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs5] [1c86166e-261a-4cac-b05d-049efce34a10#rs6]. Praksis er fulgt både for tilladelser med 2 års gyldighed [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs9] [3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs8] og for tilladelser med 5 års gyldighed [f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs5] [1c86166e-261a-4cac-b05d-049efce34a10#rs6]. Afgørende fakta er to forhold: at tilladelsen er tidsbegrænset, og at klagen har haft opsættende virkning. Forlængelsen foretages, uanset om klageren i øvrigt får medhold. Den er således også sket i sager, hvor udfaldet var ikke medhold eller stadfæstelse med ændring [1c86166e-261a-4cac-b05d-049efce34a10#rs6] [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs9]. Udsagnene oplyser ikke, hvordan nævnet håndterer tilladelser, hvor klagen ikke har haft opsættende virkning.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs8\",\"f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs5\"],\"stoettende\":[\"dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs9\",\"1c86166e-261a-4cac-b05d-049efce34a10#rs6\"],\"afvigende\":[]},{\"titel\":\"Klaptilladelsens omfang – optagning og dumpning skal reguleres i samme afgørelse\",\"gaeldende_praksis\":\"Nævnet har fortolket havmiljølovens §§ 26-28, klapbekendtgørelsen og forarbejderne således, at en afgørelse efter § 26 som udgangspunkt skal omfatte både optagningen og dumpningen (klapningen) af havbundsmateriale. Det gælder, når optagningen sker med henblik på klapning, og uanset om optagningen er en uddybning eller en oprensning [604e2465-c1df-46d6-9649-ee20250b1392#rs1]. Optagning med henblik på klapning reguleres alene af havmiljølovens §§ 26-28 og klapbekendtgørelsen. Havmiljøloven er lex specialis i forhold til miljøbeskyttelseslovens § 27, stk. 2. Nævnet tilsluttede sig ikke Miljøstyrelsens synspunkt om, at kystbeskyttelsesloven og havneloven er lex specialis for optagning ved uddybning [604e2465-c1df-46d6-9649-ee20250b1392#rs1]. Afgørende var, at Miljøstyrelsen alene havde truffet afgørelse om klapningen og ikke om optagningen. Derudover lagde nævnet vægt på, at forarbejderne og spildevandsvejledningen angiver, at optagning i forbindelse med klapning reguleres i klaptilladelsen. Praksis hviler på en enkelt afgørelse, og formuleringen »som udgangspunkt« levner plads til undtagelser, som udsagnet ikke nærmere afgrænser.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"604e2465-c1df-46d6-9649-ee20250b1392#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Forlængelse af gyldighedsperioden for tidsbegrænsede klaptilladelser ved klage med opsættende virkning",
-   "gaeldende_praksis": "Når en tidsbegrænset klaptilladelse er påklaget, og klagen har opsættende virkning efter havmiljøloven § 53, stk. 2, ændrer nævnet tilladelsens gyldighedsperiode, så den forlænges med nævnets sagsbehandlingstid [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs9] [f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs5] [3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs8] [1c86166e-261a-4cac-b05d-049efce34a10#rs6]. Det afgørende er, at tilladelsen er tidsbegrænset, og at klagen har haft opsættende virkning, så tilladelsen ikke har kunnet udnyttes i klageperioden. Tilladelsens længde er uden betydning: praksis er anvendt både på tilladelser begrænset til 2 år [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs9] [3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs8] og 5 år [f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs5] [1c86166e-261a-4cac-b05d-049efce34a10#rs6]. Forlængelsen sker typisk som en ændring af afgørelsen i forbindelse med en ellers stadfæstende afgørelse eller en afgørelse, hvor klager ikke får medhold.",
+   "titel": "Forlængelse af gyldighedsperioden for tidsbegrænsede klaptilladelser, når klagen har haft opsættende virkning",
+   "gaeldende_praksis": "Når en tidsbegrænset klaptilladelse er påklaget, og klagen har haft opsættende virkning, ændrer nævnet tilladelsens gyldighedsperiode. Ændringen svarer til en forlængelse med nævnets sagsbehandlingstid [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs9] [3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs8] [f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs5] [1c86166e-261a-4cac-b05d-049efce34a10#rs6]. Ved en tilladelse, der oprindeligt var tidsbegrænset til 5 år, har nævnet fastsat, at tilladelsen gælder i 5 år fra nævnets afgørelse [f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs5] [1c86166e-261a-4cac-b05d-049efce34a10#rs6]. Praksis er fulgt både for tilladelser med 2 års gyldighed [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs9] [3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs8] og for tilladelser med 5 års gyldighed [f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs5] [1c86166e-261a-4cac-b05d-049efce34a10#rs6]. Afgørende fakta er to forhold: at tilladelsen er tidsbegrænset, og at klagen har haft opsættende virkning. Forlængelsen foretages, uanset om klageren i øvrigt får medhold. Den er således også sket i sager, hvor udfaldet var ikke medhold eller stadfæstelse med ændring [1c86166e-261a-4cac-b05d-049efce34a10#rs6] [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs9]. Udsagnene oplyser ikke, hvordan nævnet håndterer tilladelser, hvor klagen ikke har haft opsættende virkning.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs9",
-    "3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs8"
+    "3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs8",
+    "f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs5"
    ],
    "stoettende": [
-    "f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs5",
+    "dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs9",
     "1c86166e-261a-4cac-b05d-049efce34a10#rs6"
    ],
    "afvigende": [],
-   "id": "pl-73c2c99720fd20ebb73d-1",
-   "periode_fra": "2024-10-29",
-   "periode_til": "2025-09-10",
-   "senest_bekraeftet": "2025-09-10",
-   "lovskift_efter": []
+   "id": "pl-73c2c99720fd20ebb73d-1"
   },
   {
-   "titel": "Klaptilladelsens omfang — optagning og dumpning skal reguleres samlet",
-   "gaeldende_praksis": "Nævnet har fortolket havmiljølovens §§ 26-28, klapbekendtgørelsen og forarbejderne således, at en afgørelse efter § 26 som udgangspunkt skal omfatte både optagning og dumpning (klapning), når optagningen sker med henblik på klapning, uanset om der er tale om uddybning eller oprensning [604e2465-c1df-46d6-9649-ee20250b1392#rs1]. Nævnet tilsluttede sig ikke Miljøstyrelsens synspunkt om, at kystbeskyttelsesloven og havneloven er lex specialis for optagning ved uddybning, når optagningen sker med henblik på klapning [604e2465-c1df-46d6-9649-ee20250b1392#rs1]. Afgørende var, at Miljøstyrelsen alene havde truffet afgørelse om klapningen og ikke om optagningen, og at forarbejderne og spildevandsvejledningen angiver, at optagning i forbindelse med klapning reguleres i klaptilladelsen. Praksis bygger på én afgørelse, der desuden endte med afvisning, og udsagnet har kun supplerende vægt.",
+   "titel": "Klaptilladelsens omfang – optagning og dumpning skal reguleres i samme afgørelse",
+   "gaeldende_praksis": "Nævnet har fortolket havmiljølovens §§ 26-28, klapbekendtgørelsen og forarbejderne således, at en afgørelse efter § 26 som udgangspunkt skal omfatte både optagningen og dumpningen (klapningen) af havbundsmateriale. Det gælder, når optagningen sker med henblik på klapning, og uanset om optagningen er en uddybning eller en oprensning [604e2465-c1df-46d6-9649-ee20250b1392#rs1]. Optagning med henblik på klapning reguleres alene af havmiljølovens §§ 26-28 og klapbekendtgørelsen. Havmiljøloven er lex specialis i forhold til miljøbeskyttelseslovens § 27, stk. 2. Nævnet tilsluttede sig ikke Miljøstyrelsens synspunkt om, at kystbeskyttelsesloven og havneloven er lex specialis for optagning ved uddybning [604e2465-c1df-46d6-9649-ee20250b1392#rs1]. Afgørende var, at Miljøstyrelsen alene havde truffet afgørelse om klapningen og ikke om optagningen. Derudover lagde nævnet vægt på, at forarbejderne og spildevandsvejledningen angiver, at optagning i forbindelse med klapning reguleres i klaptilladelsen. Praksis hviler på en enkelt afgørelse, og formuleringen »som udgangspunkt« levner plads til undtagelser, som udsagnet ikke nærmere afgrænser.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "604e2465-c1df-46d6-9649-ee20250b1392#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-73c2c99720fd20ebb73d-2",
-   "periode_fra": "2024-10-21",
-   "periode_til": "2024-10-21",
-   "senest_bekraeftet": "2024-10-21",
-   "lovskift_efter": []
+   "id": "pl-73c2c99720fd20ebb73d-2"
   }
  ]
 }

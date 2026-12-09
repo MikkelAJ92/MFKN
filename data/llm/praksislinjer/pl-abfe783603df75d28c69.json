@@ -1,0 +1,157 @@
+{
+ "id": "pl-abfe783603df75d28c69",
+ "gruppe": {
+  "navn": "bestemmelse:husdyrbrugloven § 109",
+  "type": "bestemmelse",
+  "key": "husdyrbrugloven § 109",
+  "klynge": null
+ },
+ "antal_udsagn": 22,
+ "input_ids": [
+  "01924c86-3774-46ba-a2c0-77835d54a476#rs2",
+  "04411eff-ba05-4c04-a958-ff2bb1933b9e#rs4",
+  "173b1be1-63ec-4054-bb52-5856b404a4d3#rs1",
+  "1be35053-fbca-4010-a228-e66761187c1c#rs5",
+  "1f21fdfa-441c-4354-9a71-8b005fbb7fca#rs4",
+  "2ba9867a-59e5-4f17-b706-7bd180005f0c#rs5",
+  "2f364f20-67a2-46a3-adf2-026be34ee889#rs1",
+  "38d14b21-0765-4200-933e-ba766744a10f#rs4",
+  "3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs2",
+  "6066ff6b-47db-4c7b-a8c2-0b58330833e3#rs2",
+  "795521d5-76d7-423f-9c84-595a4f90338c#rs1",
+  "98ac126f-d1dc-4d0b-ad9e-15064a86763d#rs1",
+  "9967112a-d6e1-41f8-a0a1-3821af127fab#rs3",
+  "aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs3",
+  "af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs5",
+  "afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs6",
+  "b6fd28bd-67db-4db4-8eb6-0f16ffc05f78#rs1",
+  "ba62928b-8659-4330-a7fb-105d8e7ce15a#rs1",
+  "d48d29d8-2f55-4557-8e00-eaaa0767d01d#rs1",
+  "e2c404c9-0291-455a-9cbf-773330abb285#rs5",
+  "f0e030fa-ded3-4d9f-ad04-c572bee3aa51#rs3",
+  "f886b597-12eb-4135-a81c-69e9d31cd5d8#rs3"
+ ],
+ "input_hash": "7e12f2677869746c",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 13037,
+  "output_tokens": 6809,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Amtsklager over husdyrgodkendelser bortfalder ved kommunalreformen, når kun amtet har klaget\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at en lovformelig klagesagsbehandling kun kan gennemføres, hvis klageberettigelsen fortsat er aktuel, og den klageberettigede fortsat kan varetage sine interesser [98ac126f-d1dc-4d0b-ad9e-15064a86763d#rs1][ba62928b-8659-4330-a7fb-105d8e7ce15a#rs1][173b1be1-63ec-4054-bb52-5856b404a4d3#rs1][795521d5-76d7-423f-9c84-595a4f90338c#rs1]. Er en klage over en kommunal miljøgodkendelse af et husdyrbrug alene indgivet af et amt, der er nedlagt ved kommunalreformen, ville en færdigbehandling forudsætte, at amtets partsbeføjelser gik over til den kommune, der har overtaget ansvaret for den påklagede afgørelse. Det har nævnet anset for uantageligt, fordi kommunen så ville blive modpart i forhold til sin egen afgørelse [98ac126f-d1dc-4d0b-ad9e-15064a86763d#rs1][795521d5-76d7-423f-9c84-595a4f90338c#rs1]. Overgangsreglen om færdigbehandling af verserende sager fører ikke til, at kommunen indtræder som klager i amtets sted [ba62928b-8659-4330-a7fb-105d8e7ce15a#rs1]. Sagen betragtes derfor som bortfaldet, og kommunens afgørelse står ved magt. Afgørende fakta i alle sagerne var, at kun amtet (Fyns Amt) havde klaget, at der ikke var andre klagere, og at kommunen ikke havde haft bemærkninger til amtets klage under Skov- og Naturstyrelsens behandling. Nævnet har udtrykkeligt afgjort sagerne »under de foreliggende omstændigheder« [173b1be1-63ec-4054-bb52-5856b404a4d3#rs1][98ac126f-d1dc-4d0b-ad9e-15064a86763d#rs1]. Det er derfor uafklaret, hvordan sager med andre klagere end amtet skal behandles.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"98ac126f-d1dc-4d0b-ad9e-15064a86763d#rs1\",\"ba62928b-8659-4330-a7fb-105d8e7ce15a#rs1\"],\"stoettende\":[\"173b1be1-63ec-4054-bb52-5856b404a4d3#rs1\",\"795521d5-76d7-423f-9c84-595a4f90338c#rs1\"],\"afvigende\":[]},{\"titel\":\"Overgangsregler: verserende klagesager prøves efter de hidtidige regler, hjemviste sager behandles efter husdyrbrugloven\",\"gaeldende_praksis\":\"Efter overgangsbestemmelserne prøver nævnet verserende klagesager om husdyrbrug, der var påbegyndt før 1. januar 2007, efter de hidtil gældende regler i miljøbeskyttelsesloven og godkendelsesbekendtgørelsen [2f364f20-67a2-46a3-adf2-026be34ee889#rs1][9967112a-d6e1-41f8-a0a1-3821af127fab#rs3][b6fd28bd-67db-4db4-8eb6-0f16ffc05f78#rs1]. Er listepunktet (i)-mærket, optages sagen til behandling i nævnet [2f364f20-67a2-46a3-adf2-026be34ee889#rs1]. Hjemviser nævnet sagen, skal kommunen derimod behandle den efter husdyrbrugloven [9967112a-d6e1-41f8-a0a1-3821af127fab#rs3][afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs6][1be35053-fbca-4010-a228-e66761187c1c#rs5][2ba9867a-59e5-4f17-b706-7bd180005f0c#rs5]. Det gælder også, selv om ansøger ønsker behandling efter de hidtidige regler [afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs6]. Er der ikke inden 1. januar 2007 lovformeligt meddelt miljøgodkendelse efter miljøbeskyttelsesloven, kræver projektet godkendelse efter husdyrbrugloven, og sagen hjemvises til behandling efter denne lov, jf. § 109, stk. 3 [f886b597-12eb-4135-a81c-69e9d31cd5d8#rs3]. Husdyrbrugloven omfatter kun selve husdyrbruget, dvs. dyrehold, stalde og gødnings- og ensilageanlæg. En godkendelsespligtig biaktivitet som et biogasanlæg godkendes efter miljøbeskyttelsesloven, men i sammenhæng med husdyrbrugets øvrige forurenende aktiviteter [38d14b21-0765-4200-933e-ba766744a10f#rs4]. Afgørende er altså, om sagen prøves af nævnet som verserende klagesag, eller om den skal behandles på ny i første instans.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"f886b597-12eb-4135-a81c-69e9d31cd5d8#rs3\",\"9967112a-d6e1-41f8-a0a1-3821af127fab#rs3\",\"afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs6\"],\"stoettende\":[\"2f364f20-67a2-46a3-adf2-026be34ee889#rs1\",\"b6fd28bd-67db-4db4-8eb6-0f16ffc05f78#rs1\",\"38d14b21-0765-4200-933e-ba766744a10f#rs4\",\"1be35053-fbca-4010-a228-e66761187c1c#rs5\",\"2ba9867a-59e5-4f17-b706-7bd180005f0c#rs5\"],\"afvigende\":[]},{\"titel\":\"Natur-, vand- og grundvandsvurdering i sager efter de hidtidige regler — amtets VVM-screening lægges til grund\",\"gaeldende_praksis\":\"I sager, der færdigbehandles efter reglerne fra før 1. januar 2007, har nævnet ikke fundet grundlag for at tilsidesætte den hidtidige praksis. Efter den skal miljøgodkendelsen efter miljøbeskyttelseslovens kapitel 5 ikke indeholde selvstændige vurderinger af påvirkningen af habitat- og Natura 2000-områder, § 3-natur, vandområder og grundvand, når amtet allerede har vurderet forholdene efter de dagældende VVM-regler [af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs5][1f21fdfa-441c-4354-9a71-8b005fbb7fca#rs4][3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs2][e2c404c9-0291-455a-9cbf-773330abb285#rs5]. Nævnet har lagt afgørende vægt på, at forudsætningerne for amtets screening eller VVM-afgørelse er indarbejdet som vilkår i godkendelsen, fx grænser for udbringning, nitratudvaskning, fosforoverskud og ammoniakfordampning [af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs5][1f21fdfa-441c-4354-9a71-8b005fbb7fca#rs4][3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs2]. Er forudsætningerne kun delvist afspejlet i vilkårene, fastsætter nævnet selv supplerende vilkår om de projekttilpasninger, screeningen forudsatte [04411eff-ba05-4c04-a958-ff2bb1933b9e#rs4]. Linjen forudsætter, at der faktisk foreligger en amtslig VVM-vurdering. Udsagnet fra MKN-100-00166 bygger på et citat, der ikke kunne genfindes, og er derfor tillagt mindre vægt [e2c404c9-0291-455a-9cbf-773330abb285#rs5].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs5\",\"1f21fdfa-441c-4354-9a71-8b005fbb7fca#rs4\",\"04411eff-ba05-4c04-a958-ff2bb1933b9e#rs4\"],\"stoettende\":[\"3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs2\",\"e2c404c9-0291-455a-9cbf-773330abb285#rs5\"],\"afvigende\":[]},{\"titel\":\"Ophævelse og hjemvisning af mangelfulde godkendelser — hjemvisning, udskudt virkning og øvrige klagepunkter\",\"gaeldende_praksis\":\"Mangler vurderingen af BAT og naturpåvirkning helt i kommunens afgørelse, hjemviser nævnet sagen i stedet for selv at træffe afgørelse. Det gælder også ved langvarige sagsforløb, fordi disse vurderinger er så centrale, at de ikke bør foretages af rekursmyndigheden i første instans [1be35053-fbca-4010-a228-e66761187c1c#rs5][aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs3]. Nævnet har givet ophævelsen udskudt virkning, så den hidtidige godkendelse og dens vilkår gælder, indtil der er truffet ny afgørelse efter husdyrbrugloven eller en fast frist er udløbet. Fristen har været 2 år eller en bestemt dato [1be35053-fbca-4010-a228-e66761187c1c#rs5][2ba9867a-59e5-4f17-b706-7bd180005f0c#rs5][afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs6]. I mellemtiden kan nævnet fastsætte et vilkår om en BAT-redegørelse [aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs3]. Ophæves godkendelsen på grund af væsentlige mangler, fx manglende Natura 2000- eller BAT- og naturvurdering, tager nævnet ikke stilling til de øvrige klagepunkter, fx lugt, trafik og VVM-pligt. De forudsættes i stedet at indgå i kommunens fornyede behandling efter husdyrbrugloven [6066ff6b-47db-4c7b-a8c2-0b58330833e3#rs2][f0e030fa-ded3-4d9f-ad04-c572bee3aa51#rs3][2ba9867a-59e5-4f17-b706-7bd180005f0c#rs5].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs3\",\"1be35053-fbca-4010-a228-e66761187c1c#rs5\",\"f0e030fa-ded3-4d9f-ad04-c572bee3aa51#rs3\"],\"stoettende\":[\"2ba9867a-59e5-4f17-b706-7bd180005f0c#rs5\",\"6066ff6b-47db-4c7b-a8c2-0b58330833e3#rs2\",\"afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs6\"],\"afvigende\":[]},{\"titel\":\"BAT-vurdering af den eksisterende drift ved revurdering af (i)-mærkede husdyrbrug\",\"gaeldende_praksis\":\"Ved den obligatoriske revurdering skal myndigheden konkret forholde sig til BAT for den eksisterende drift. Det omfatter foder, eksisterende staldindretning, vand og energi samt opbevaring, behandling og udbringning af gylle, og det er ikke nok kun at vurdere nyt staldbyggeri. Myndigheden bør orientere sig i vejledninger, BAT-byggeblade og BREF-dokumentet [d48d29d8-2f55-4557-8e00-eaaa0767d01d#rs1]. Mangler vurderingen, har nævnet fremskyndet den næste revurdering og pålagt virksomheden at udarbejde en BAT-redegørelse i stedet for at ophæve godkendelsen [d48d29d8-2f55-4557-8e00-eaaa0767d01d#rs1]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"d48d29d8-2f55-4557-8e00-eaaa0767d01d#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Ophævelse af godkendelse som ufornøden ved reduktion under godkendelsestærsklen\",\"gaeldende_praksis\":\"Oplyser ansøger under klagesagen, at dyreholdet fra en bestemt dato reduceres til under grænsen for godkendelsespligt, har nævnet ophævet godkendelsen som ufornøden med virkning fra reduktionsdatoen. Det er overladt til kommunen at påse, at reduktionen gennemføres. Sagen blev bedømt efter de hidtidige regler i miljøbeskyttelsesloven i medfør af overgangsbestemmelsen [b6fd28bd-67db-4db4-8eb6-0f16ffc05f78#rs1]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"b6fd28bd-67db-4db4-8eb6-0f16ffc05f78#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Afslag på lokaliseringsgodkendelse forudsætter vurdering af afhjælpende vilkår\",\"gaeldende_praksis\":\"Før myndigheden giver afslag på en lokaliseringsgodkendelse, skal den vurdere, om der kan fastsættes vilkår, der i tilstrækkeligt omfang begrænser risikoen for forurening eller væsentlige gener, og den skal sikre, at sagen er tilstrækkeligt oplyst. I sagen var afslaget alene begrundet i fejl i forudsætningerne for OML-beregningerne uden en vurdering af mulighederne for at reducere lugtgenerne. Afslaget blev derfor ophævet og sagen hjemvist til behandling efter husdyrbrugloven [01924c86-3774-46ba-a2c0-77835d54a476#rs2]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"01924c86-3774-46ba-a2c0-77835d54a476#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Amtsklager over husdyrgodkendelser bortfalder ved kommunalreformen, når kun amtet har klaget",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at en lovformelig klagesagsbehandling kun kan gennemføres, hvis klageberettigelsen fortsat er aktuel, og den klageberettigede fortsat kan varetage sine interesser [98ac126f-d1dc-4d0b-ad9e-15064a86763d#rs1][ba62928b-8659-4330-a7fb-105d8e7ce15a#rs1][173b1be1-63ec-4054-bb52-5856b404a4d3#rs1][795521d5-76d7-423f-9c84-595a4f90338c#rs1]. Er en klage over en kommunal miljøgodkendelse af et husdyrbrug alene indgivet af et amt, der er nedlagt ved kommunalreformen, ville en færdigbehandling forudsætte, at amtets partsbeføjelser gik over til den kommune, der har overtaget ansvaret for den påklagede afgørelse. Det har nævnet anset for uantageligt, fordi kommunen så ville blive modpart i forhold til sin egen afgørelse [98ac126f-d1dc-4d0b-ad9e-15064a86763d#rs1][795521d5-76d7-423f-9c84-595a4f90338c#rs1]. Overgangsreglen om færdigbehandling af verserende sager fører ikke til, at kommunen indtræder som klager i amtets sted [ba62928b-8659-4330-a7fb-105d8e7ce15a#rs1]. Sagen betragtes derfor som bortfaldet, og kommunens afgørelse står ved magt. Afgørende fakta i alle sagerne var, at kun amtet (Fyns Amt) havde klaget, at der ikke var andre klagere, og at kommunen ikke havde haft bemærkninger til amtets klage under Skov- og Naturstyrelsens behandling. Nævnet har udtrykkeligt afgjort sagerne »under de foreliggende omstændigheder« [173b1be1-63ec-4054-bb52-5856b404a4d3#rs1][98ac126f-d1dc-4d0b-ad9e-15064a86763d#rs1]. Det er derfor uafklaret, hvordan sager med andre klagere end amtet skal behandles.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "98ac126f-d1dc-4d0b-ad9e-15064a86763d#rs1",
+    "ba62928b-8659-4330-a7fb-105d8e7ce15a#rs1"
+   ],
+   "stoettende": [
+    "173b1be1-63ec-4054-bb52-5856b404a4d3#rs1",
+    "795521d5-76d7-423f-9c84-595a4f90338c#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-abfe783603df75d28c69-1"
+  },
+  {
+   "titel": "Overgangsregler: verserende klagesager prøves efter de hidtidige regler, hjemviste sager behandles efter husdyrbrugloven",
+   "gaeldende_praksis": "Efter overgangsbestemmelserne prøver nævnet verserende klagesager om husdyrbrug, der var påbegyndt før 1. januar 2007, efter de hidtil gældende regler i miljøbeskyttelsesloven og godkendelsesbekendtgørelsen [2f364f20-67a2-46a3-adf2-026be34ee889#rs1][9967112a-d6e1-41f8-a0a1-3821af127fab#rs3][b6fd28bd-67db-4db4-8eb6-0f16ffc05f78#rs1]. Er listepunktet (i)-mærket, optages sagen til behandling i nævnet [2f364f20-67a2-46a3-adf2-026be34ee889#rs1]. Hjemviser nævnet sagen, skal kommunen derimod behandle den efter husdyrbrugloven [9967112a-d6e1-41f8-a0a1-3821af127fab#rs3][afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs6][1be35053-fbca-4010-a228-e66761187c1c#rs5][2ba9867a-59e5-4f17-b706-7bd180005f0c#rs5]. Det gælder også, selv om ansøger ønsker behandling efter de hidtidige regler [afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs6]. Er der ikke inden 1. januar 2007 lovformeligt meddelt miljøgodkendelse efter miljøbeskyttelsesloven, kræver projektet godkendelse efter husdyrbrugloven, og sagen hjemvises til behandling efter denne lov, jf. § 109, stk. 3 [f886b597-12eb-4135-a81c-69e9d31cd5d8#rs3]. Husdyrbrugloven omfatter kun selve husdyrbruget, dvs. dyrehold, stalde og gødnings- og ensilageanlæg. En godkendelsespligtig biaktivitet som et biogasanlæg godkendes efter miljøbeskyttelsesloven, men i sammenhæng med husdyrbrugets øvrige forurenende aktiviteter [38d14b21-0765-4200-933e-ba766744a10f#rs4]. Afgørende er altså, om sagen prøves af nævnet som verserende klagesag, eller om den skal behandles på ny i første instans.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "f886b597-12eb-4135-a81c-69e9d31cd5d8#rs3",
+    "9967112a-d6e1-41f8-a0a1-3821af127fab#rs3",
+    "afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs6"
+   ],
+   "stoettende": [
+    "2f364f20-67a2-46a3-adf2-026be34ee889#rs1",
+    "b6fd28bd-67db-4db4-8eb6-0f16ffc05f78#rs1",
+    "38d14b21-0765-4200-933e-ba766744a10f#rs4",
+    "1be35053-fbca-4010-a228-e66761187c1c#rs5",
+    "2ba9867a-59e5-4f17-b706-7bd180005f0c#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-abfe783603df75d28c69-2"
+  },
+  {
+   "titel": "Natur-, vand- og grundvandsvurdering i sager efter de hidtidige regler — amtets VVM-screening lægges til grund",
+   "gaeldende_praksis": "I sager, der færdigbehandles efter reglerne fra før 1. januar 2007, har nævnet ikke fundet grundlag for at tilsidesætte den hidtidige praksis. Efter den skal miljøgodkendelsen efter miljøbeskyttelseslovens kapitel 5 ikke indeholde selvstændige vurderinger af påvirkningen af habitat- og Natura 2000-områder, § 3-natur, vandområder og grundvand, når amtet allerede har vurderet forholdene efter de dagældende VVM-regler [af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs5][1f21fdfa-441c-4354-9a71-8b005fbb7fca#rs4][3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs2][e2c404c9-0291-455a-9cbf-773330abb285#rs5]. Nævnet har lagt afgørende vægt på, at forudsætningerne for amtets screening eller VVM-afgørelse er indarbejdet som vilkår i godkendelsen, fx grænser for udbringning, nitratudvaskning, fosforoverskud og ammoniakfordampning [af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs5][1f21fdfa-441c-4354-9a71-8b005fbb7fca#rs4][3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs2]. Er forudsætningerne kun delvist afspejlet i vilkårene, fastsætter nævnet selv supplerende vilkår om de projekttilpasninger, screeningen forudsatte [04411eff-ba05-4c04-a958-ff2bb1933b9e#rs4]. Linjen forudsætter, at der faktisk foreligger en amtslig VVM-vurdering. Udsagnet fra MKN-100-00166 bygger på et citat, der ikke kunne genfindes, og er derfor tillagt mindre vægt [e2c404c9-0291-455a-9cbf-773330abb285#rs5].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs5",
+    "1f21fdfa-441c-4354-9a71-8b005fbb7fca#rs4",
+    "04411eff-ba05-4c04-a958-ff2bb1933b9e#rs4"
+   ],
+   "stoettende": [
+    "3b90f5b5-1573-445d-a634-d7f8c309b9cc#rs2",
+    "e2c404c9-0291-455a-9cbf-773330abb285#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-abfe783603df75d28c69-3"
+  },
+  {
+   "titel": "Ophævelse og hjemvisning af mangelfulde godkendelser — hjemvisning, udskudt virkning og øvrige klagepunkter",
+   "gaeldende_praksis": "Mangler vurderingen af BAT og naturpåvirkning helt i kommunens afgørelse, hjemviser nævnet sagen i stedet for selv at træffe afgørelse. Det gælder også ved langvarige sagsforløb, fordi disse vurderinger er så centrale, at de ikke bør foretages af rekursmyndigheden i første instans [1be35053-fbca-4010-a228-e66761187c1c#rs5][aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs3]. Nævnet har givet ophævelsen udskudt virkning, så den hidtidige godkendelse og dens vilkår gælder, indtil der er truffet ny afgørelse efter husdyrbrugloven eller en fast frist er udløbet. Fristen har været 2 år eller en bestemt dato [1be35053-fbca-4010-a228-e66761187c1c#rs5][2ba9867a-59e5-4f17-b706-7bd180005f0c#rs5][afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs6]. I mellemtiden kan nævnet fastsætte et vilkår om en BAT-redegørelse [aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs3]. Ophæves godkendelsen på grund af væsentlige mangler, fx manglende Natura 2000- eller BAT- og naturvurdering, tager nævnet ikke stilling til de øvrige klagepunkter, fx lugt, trafik og VVM-pligt. De forudsættes i stedet at indgå i kommunens fornyede behandling efter husdyrbrugloven [6066ff6b-47db-4c7b-a8c2-0b58330833e3#rs2][f0e030fa-ded3-4d9f-ad04-c572bee3aa51#rs3][2ba9867a-59e5-4f17-b706-7bd180005f0c#rs5].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs3",
+    "1be35053-fbca-4010-a228-e66761187c1c#rs5",
+    "f0e030fa-ded3-4d9f-ad04-c572bee3aa51#rs3"
+   ],
+   "stoettende": [
+    "2ba9867a-59e5-4f17-b706-7bd180005f0c#rs5",
+    "6066ff6b-47db-4c7b-a8c2-0b58330833e3#rs2",
+    "afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs6"
+   ],
+   "afvigende": [],
+   "id": "pl-abfe783603df75d28c69-4"
+  },
+  {
+   "titel": "BAT-vurdering af den eksisterende drift ved revurdering af (i)-mærkede husdyrbrug",
+   "gaeldende_praksis": "Ved den obligatoriske revurdering skal myndigheden konkret forholde sig til BAT for den eksisterende drift. Det omfatter foder, eksisterende staldindretning, vand og energi samt opbevaring, behandling og udbringning af gylle, og det er ikke nok kun at vurdere nyt staldbyggeri. Myndigheden bør orientere sig i vejledninger, BAT-byggeblade og BREF-dokumentet [d48d29d8-2f55-4557-8e00-eaaa0767d01d#rs1]. Mangler vurderingen, har nævnet fremskyndet den næste revurdering og pålagt virksomheden at udarbejde en BAT-redegørelse i stedet for at ophæve godkendelsen [d48d29d8-2f55-4557-8e00-eaaa0767d01d#rs1]. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "d48d29d8-2f55-4557-8e00-eaaa0767d01d#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-abfe783603df75d28c69-5"
+  },
+  {
+   "titel": "Ophævelse af godkendelse som ufornøden ved reduktion under godkendelsestærsklen",
+   "gaeldende_praksis": "Oplyser ansøger under klagesagen, at dyreholdet fra en bestemt dato reduceres til under grænsen for godkendelsespligt, har nævnet ophævet godkendelsen som ufornøden med virkning fra reduktionsdatoen. Det er overladt til kommunen at påse, at reduktionen gennemføres. Sagen blev bedømt efter de hidtidige regler i miljøbeskyttelsesloven i medfør af overgangsbestemmelsen [b6fd28bd-67db-4db4-8eb6-0f16ffc05f78#rs1]. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "b6fd28bd-67db-4db4-8eb6-0f16ffc05f78#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-abfe783603df75d28c69-6"
+  },
+  {
+   "titel": "Afslag på lokaliseringsgodkendelse forudsætter vurdering af afhjælpende vilkår",
+   "gaeldende_praksis": "Før myndigheden giver afslag på en lokaliseringsgodkendelse, skal den vurdere, om der kan fastsættes vilkår, der i tilstrækkeligt omfang begrænser risikoen for forurening eller væsentlige gener, og den skal sikre, at sagen er tilstrækkeligt oplyst. I sagen var afslaget alene begrundet i fejl i forudsætningerne for OML-beregningerne uden en vurdering af mulighederne for at reducere lugtgenerne. Afslaget blev derfor ophævet og sagen hjemvist til behandling efter husdyrbrugloven [01924c86-3774-46ba-a2c0-77835d54a476#rs2]. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "01924c86-3774-46ba-a2c0-77835d54a476#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-abfe783603df75d28c69-7"
+  }
+ ]
+}

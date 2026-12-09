@@ -6,95 +6,134 @@
   "key": "jordvarmebekendtgørelsen § 4",
   "klynge": null
  },
- "antal_udsagn": 10,
+ "antal_udsagn": 21,
  "input_ids": [
-  "77375496-2b06-4d16-bab6-9e74c152877a#rs1",
   "08e73f19-d187-42a8-81b4-545a1950ed47#rs1",
-  "42597371-7e44-4e41-9a20-bf7693c79c02#rs1",
-  "d99cdcc0-3d6d-4555-9454-d116f0edd47a#rs1",
   "08f8c70f-4d80-49be-bcb7-9830593f5036#rs1",
+  "16b74e9f-135f-4c5a-9c86-6b3aa8df973d#rs1",
   "17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs1",
+  "26a93faf-a21f-46a8-98b9-97192b9f5827#rs1",
   "4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2",
+  "42597371-7e44-4e41-9a20-bf7693c79c02#rs1",
+  "4966ad7c-a54d-496e-aa83-319dad8f668d#rs1",
+  "552bc837-7bb7-403f-92d3-3653d3310689#rs1",
+  "73ae609f-77d9-4cf4-bc7a-5f70960a20ac#rs1",
+  "77375496-2b06-4d16-bab6-9e74c152877a#rs1",
   "8d7490b8-bcf1-497f-ac36-655827cd99d3#rs2",
   "8d7490b8-bcf1-497f-ac36-655827cd99d3#rs3",
-  "16b74e9f-135f-4c5a-9c86-6b3aa8df973d#rs1"
+  "948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1",
+  "95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1",
+  "9fcee2be-98da-437c-b7b1-84c44047697c#rs1",
+  "ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1",
+  "b408999c-3f39-4321-a35a-cadc35287e8b#rs2",
+  "cc88378c-a98d-4e01-b98d-3b206f9c42da#rs1",
+  "cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1",
+  "d99cdcc0-3d6d-4555-9454-d116f0edd47a#rs1"
  ],
- "input_hash": "2bc00ee1afd9700e",
+ "input_hash": "76d076dc8dc01b6e",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 6073,
-  "output_tokens": 3487,
+  "input_tokens": 13534,
+  "output_tokens": 6434,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Nedsættelse af afstandskravet mellem jordvarmeanlæg og vandindvindingsanlæg – kun hydrogeologiske forhold og krav om konkret vurdering\",\"gaeldende_praksis\":\"Nævnet har fast lagt til grund, at jordvarmebekendtgørelsen alene giver mulighed for at nedsætte afstandskravet til vandindvindingsanlæg (300 m til almene anlæg) på baggrund af hydrogeologiske forhold [08e73f19-d187-42a8-81b4-545a1950ed47#rs1] [42597371-7e44-4e41-9a20-bf7693c79c02#rs1] [d99cdcc0-3d6d-4555-9454-d116f0edd47a#rs1] [77375496-2b06-4d16-bab6-9e74c152877a#rs1]. Relevante oplysninger er bl.a. boringers placering og profiler, indvundne vandmængder, grundvandets strømningsretning og hastighed, indvindingsopland, grundvandsdannelse, magasinets egenskaber og beskyttende lerlag [77375496-2b06-4d16-bab6-9e74c152877a#rs1]. Frostsikringsmidlets art, egenskaber og nedbrydelighed (fx IPA-sprit), anlæggets indretning, indvindingens formål, sammenligning med andre opvarmningssystemer samt klima- og energimæssige overvejelser kan ikke føre til nedsættelse [08e73f19-d187-42a8-81b4-545a1950ed47#rs1] [42597371-7e44-4e41-9a20-bf7693c79c02#rs1] [d99cdcc0-3d6d-4555-9454-d116f0edd47a#rs1]. Er afstanden under 300 m, påhviler det kommunen at foretage en konkret hydrogeologisk vurdering, før der gives tilladelse eller afslag [08f8c70f-4d80-49be-bcb7-9830593f5036#rs1] [17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs1] [8d7490b8-bcf1-497f-ac36-655827cd99d3#rs2] [4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2]. Vurderingen kan foretages ud fra almindeligt tilgængelige oplysninger som Jupiter-databasen, indvindingsmængder og data om grundvandsdannelse, og er den ikke tilstrækkeligt udbygget, hjemviser nævnet sagen [4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2]; ligeledes er en afgørelse, der byggede på ikke-hydrogeologiske hensyn, blevet ophævet og hjemvist [77375496-2b06-4d16-bab6-9e74c152877a#rs1]. Afstandskravet kan nedsættes, hvis det sandsynliggøres, at der ikke er øget forureningsrisiko. Afgørende fakta har været, at grundvandet strømmer væk fra boringen, og at boringen eller magasinet er beskyttet af et tykt lerdække (ca. 12, 18 og 26 m moræneler/ler) [08f8c70f-4d80-49be-bcb7-9830593f5036#rs1] [17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs1] [8d7490b8-bcf1-497f-ac36-655827cd99d3#rs2]. Udfaldet afhænger således af de konkrete hydrogeologiske forhold i den enkelte sag.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2008-2009 efter bekendtgørelse nr. 1302 af 20. november 2006, og der foreligger ingen nyere bekræftelse i materialet.\",\"ledende\":[\"08e73f19-d187-42a8-81b4-545a1950ed47#rs1\",\"42597371-7e44-4e41-9a20-bf7693c79c02#rs1\",\"4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2\",\"17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs1\",\"8d7490b8-bcf1-497f-ac36-655827cd99d3#rs2\"],\"stoettende\":[\"77375496-2b06-4d16-bab6-9e74c152877a#rs1\",\"d99cdcc0-3d6d-4555-9454-d116f0edd47a#rs1\",\"08f8c70f-4d80-49be-bcb7-9830593f5036#rs1\"],\"afvigende\":[]},{\"titel\":\"Afslag på grund af manglende ansøgningsoplysninger – processuel skadevirkning\",\"gaeldende_praksis\":\"Nævnet har stadfæstet en kommunes afslag på en ansøgning om jordvarme- eller varmeindvindingsanlæg, hvor ansøger trods gentagne anmodninger ikke indsendte de oplysninger, bekendtgørelserne udtrykkeligt kræver (system for lækage- og trykovervågning, rørføring, bufferbeholder), så kommunen ikke kunne fastlægge, hvilket regelsæt anlægget var omfattet af [16b74e9f-135f-4c5a-9c86-6b3aa8df973d#rs1]. I ansøgningssager har ansøger et større ansvar for sagsoplysningen, og manglende indsendelse kan tillægges processuel skadevirkning, forudsat at myndigheden har præciseret de nødvendige oplysninger, i nødvendigt omfang vejledt om, hvordan de skaffes, og gjort opmærksom på, at manglende medvirken kan føre til afgørelse på det foreliggende grundlag og afslag. Processuel skadevirkning kan ikke uden særlig hjemmel knyttes til oplysninger, som er særligt indgribende, belastende, besværlige eller omkostningskrævende at skaffe [16b74e9f-135f-4c5a-9c86-6b3aa8df973d#rs1]. Praksis beror på en enkelt afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"16b74e9f-135f-4c5a-9c86-6b3aa8df973d#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Vilkår om slangesamlinger i jordvarmetilladelser\",\"gaeldende_praksis\":\"Nævnet har ændret et kommunalt vilkår om forbud mod underjordiske slangesamlinger, så vilkåret i stedet svarer til Miljøstyrelsens vejledende standardvilkår, hvorefter eventuelle samlinger skal placeres i samlebrønde og kunne inspiceres [8d7490b8-bcf1-497f-ac36-655827cd99d3#rs3]. Praksis beror på en enkelt afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelsen er fra 2009 efter bekendtgørelse nr. 1302 af 20. november 2006 og er ikke bekræftet senere i materialet.\",\"ledende\":[\"8d7490b8-bcf1-497f-ac36-655827cd99d3#rs3\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Nedsættelse af afstandskravet til vandindvindingsanlæg – kun hydrogeologiske forhold er relevante (tidligere jordvarmebekendtgørelse)\",\"gaeldende_praksis\":\"Under den tidligere jordvarmebekendtgørelse fastslog nævnet, at afstandskravet til vandindvindingsanlæg (300 m til almene anlæg) alene kunne nedsættes på grundlag af hydrogeologiske forhold [08e73f19-d187-42a8-81b4-545a1950ed47#rs1] [42597371-7e44-4e41-9a20-bf7693c79c02#rs1] [d99cdcc0-3d6d-4555-9454-d116f0edd47a#rs1] [77375496-2b06-4d16-bab6-9e74c152877a#rs1] [cc88378c-a98d-4e01-b98d-3b206f9c42da#rs1]. Relevante forhold er bl.a. boringernes placering og profiler, indvundne vandmængder, grundvandets strømningsretning og -hastighed, indvindingsopland, grundvandsdannelse, magasinets egenskaber og beskyttende lerlag [77375496-2b06-4d16-bab6-9e74c152877a#rs1] [cc88378c-a98d-4e01-b98d-3b206f9c42da#rs1] [08e73f19-d187-42a8-81b4-545a1950ed47#rs1]. Ikke-hydrogeologiske hensyn kan derimod ikke føre til nedsættelse: frostsikringsmidlets art, egenskaber og nedbrydnings- eller fordampningsmuligheder, anlæggets indretning, indvindingens formål (fx om der indvindes drikkevand), sammenligning med forureningsrisici fra andre opvarmningsformer samt klima- og energihensyn [42597371-7e44-4e41-9a20-bf7693c79c02#rs1] [d99cdcc0-3d6d-4555-9454-d116f0edd47a#rs1] [08e73f19-d187-42a8-81b4-545a1950ed47#rs1]. Det gælder også, når kommunen har lagt vægt på, at IPA-sprit er mindre miljøbelastende end ethylenglycol, eller på en angivelig udmelding fra Miljøstyrelsen om 150 m afstand ved brug af IPA-sprit [cc88378c-a98d-4e01-b98d-3b206f9c42da#rs1]. Praksis er ensartet og formuleret næsten ordret ens i alle afgørelserne. De konkrete afstande lå mellem ca. 127 og 193 m [77375496-2b06-4d16-bab6-9e74c152877a#rs1] [42597371-7e44-4e41-9a20-bf7693c79c02#rs1] [cc88378c-a98d-4e01-b98d-3b206f9c42da#rs1].\",\"udvikling\":\"Afgørelserne (2008–juli 2009) vedrører den tidligere jordvarmebekendtgørelse med et afstandskrav på 300 m. Ny bekendtgørelse trådte i kraft 1. november 2009 (se linjen om overgangsregler). Det fremgår ikke af udsagnene, om nævnet har videreført afgrænsningen af relevante hensyn under de nye regler.\",\"styrke\":\"fast_praksis\",\"ledende\":[\"cc88378c-a98d-4e01-b98d-3b206f9c42da#rs1\",\"08e73f19-d187-42a8-81b4-545a1950ed47#rs1\",\"42597371-7e44-4e41-9a20-bf7693c79c02#rs1\"],\"stoettende\":[\"d99cdcc0-3d6d-4555-9454-d116f0edd47a#rs1\",\"77375496-2b06-4d16-bab6-9e74c152877a#rs1\"],\"afvigende\":[]},{\"titel\":\"Konkret hydrogeologisk vurdering ved anlæg nærmere end 300 m fra almene vandindvindingsanlæg\",\"gaeldende_praksis\":\"Når et jordvarmeanlæg ligger nærmere end 300 m fra et alment vandindvindingsanlæg, skal kommunen foretage en konkret vurdering af de hydrogeologiske forhold, før den træffer afgørelse [08f8c70f-4d80-49be-bcb7-9830593f5036#rs1] [17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs1] [8d7490b8-bcf1-497f-ac36-655827cd99d3#rs2]. Pligten gælder også før et afslag, og vurderingen kan bygge på almindeligt tilgængelige oplysninger som Jupiter-databasen, indvindingsmængder og data om grundvandsdannelse. Er vurderingen ikke tilstrækkeligt udbygget, ophæver og hjemviser nævnet afslaget [4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2]. Afstandskravet kan nedsættes, hvis det sandsynliggøres, at der ikke er øget forureningsrisiko. Afgørende har været, at grundvandet strømmer væk fra boringen, og at magasinet eller boringen er beskyttet af et betydeligt lerdække: ca. 26 m ler [08f8c70f-4d80-49be-bcb7-9830593f5036#rs1], ca. 18 m moræneler [8d7490b8-bcf1-497f-ac36-655827cd99d3#rs2] og moræneler ned til ca. 12 m, der hindrer horisontal spredning af betydning [17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs1]. I disse sager lå anlæggene ca. 200 m fra boringen. Hvor tilgængelige data pegede i forskellige retninger (lille grundvandsdannelse, men lagfølge med moræneler vekslende med sandlag, ca. 134 m afstand og flere aktive boringer), krævede nævnet en mere udbygget vurdering [4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2]. Udfaldet afhænger således af de konkrete hydrogeologiske data.\",\"udvikling\":\"Afgørelserne (2009) vedrører det tidligere 300 m-krav. Efter den nye bekendtgørelse fra 1. november 2009 behandles verserende sager efter nye afstandskrav (se særskilt linje).\",\"styrke\":\"begyndende\",\"ledende\":[\"8d7490b8-bcf1-497f-ac36-655827cd99d3#rs2\",\"4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2\",\"17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs1\"],\"stoettende\":[\"08f8c70f-4d80-49be-bcb7-9830593f5036#rs1\"],\"afvigende\":[]},{\"titel\":\"Overgang til ny jordvarmebekendtgørelse (1. november 2009) – verserende klagesager og hjemvisning\",\"gaeldende_praksis\":\"Klagesager om jordvarmeanlæg, der verserede ved den nye bekendtgørelses ikrafttræden 1. november 2009, færdigbehandles efter overgangsbestemmelsen efter de nye regler. Det gælder også, når kommunens afgørelse er truffet efter den tidligere bekendtgørelse [73ae609f-77d9-4cf4-bc7a-5f70960a20ac#rs1] [4966ad7c-a54d-496e-aa83-319dad8f668d#rs1] [95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1]. Opfylder anlægget de nye afstandskrav, men giver den nye § 8 kommunen et skøn til at skærpe afstandskravene eller fastsætte vilkår om særlig indretning for at beskytte vandforsyningsanlæg, hjemviser nævnet sagen, så kommunen kan udøve skønnet [ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1] [95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1] [948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1] [552bc837-7bb7-403f-92d3-3653d3310689#rs1] [26a93faf-a21f-46a8-98b9-97192b9f5827#rs1] [cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1]. Nævnet har hjemvist uanset om kommunen havde givet afslag på dispensation [ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1] [cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1] eller meddelt dispensation [95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1]. Placeringen har heller ikke været afgørende: hjemvisning skete ved afstande fra ca. 80 m til et alment vandværk [cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1], ved 170 m til et vandværks eneste boring [26a93faf-a21f-46a8-98b9-97192b9f5827#rs1], ved ca. 260-270 m inden for kildepladszonen til en stor kildeplads [552bc837-7bb7-403f-92d3-3653d3310689#rs1] og ved 15 m til ejendommens egen drikkevandsboring [948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1]. I én sag tog nævnet selv stilling til, om der efter de nugældende regler kunne meddeles tilladelse efter miljøbeskyttelseslovens § 19 [4966ad7c-a54d-496e-aa83-319dad8f668d#rs1]. Udsagnet oplyser ikke udfaldet, så forholdet til hjemvisningslinjen kan ikke vurderes nærmere.\",\"udvikling\":\"Linjen opstod ved ikrafttrædelsen af bekendtgørelse nr. 1019 af 25. oktober 2009 den 1. november 2009 og er fulgt konsekvent i afgørelser fra november 2009 [ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1] [95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1].\",\"styrke\":\"fast_praksis\",\"ledende\":[\"ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1\",\"95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1\",\"948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1\"],\"stoettende\":[\"26a93faf-a21f-46a8-98b9-97192b9f5827#rs1\",\"552bc837-7bb7-403f-92d3-3653d3310689#rs1\",\"cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1\",\"73ae609f-77d9-4cf4-bc7a-5f70960a20ac#rs1\",\"4966ad7c-a54d-496e-aa83-319dad8f668d#rs1\"],\"afvigende\":[]},{\"titel\":\"Afstandskrav på 50 m til ikke-almene vandforsyningsanlæg kan ikke lempes\",\"gaeldende_praksis\":\"Under den nye bekendtgørelse har nævnet lagt til grund, at afstandskravet på mindst 50 m til et ikke-alment vandforsyningsanlæg i § 7, stk. 2, ikke kan lempes efter § 8, stk. 1. En ansøgning, der ikke overholder kravet, skal derfor afslås. I sagen var afstanden til naboens anlæg 38 m [b408999c-3f39-4321-a35a-cadc35287e8b#rs2]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"b408999c-3f39-4321-a35a-cadc35287e8b#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Afslag ved manglende oplysninger i ansøgningssager (processuel skadevirkning)\",\"gaeldende_praksis\":\"Kommunen kan give afslag på en ansøgning om jordvarme- eller varmeindvindingsanlæg, når ansøger trods gentagne anmodninger ikke har indsendt de oplysninger, som bekendtgørelserne udtrykkeligt kræver [16b74e9f-135f-4c5a-9c86-6b3aa8df973d#rs1]. Det gælder fx oplysninger om lækage- og trykovervågning, rørføring og bufferbeholder, uden hvilke det ikke kunne fastlægges, hvilket regelsæt anlægget var omfattet af. Processuel skadevirkning forudsætter, at myndigheden har præciseret de nødvendige oplysninger, i nødvendigt omfang har vejledt om, hvordan de kan skaffes, og har gjort ansøger opmærksom på, at manglende medvirken kan føre til afslag. Skadevirkning kan ikke uden særlig hjemmel knyttes til oplysninger, som det er særligt indgribende, belastende eller omkostningskrævende at skaffe [16b74e9f-135f-4c5a-9c86-6b3aa8df973d#rs1].\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"16b74e9f-135f-4c5a-9c86-6b3aa8df973d#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Vilkår i jordvarmetilladelser – slangesamlinger og afstand til søer\",\"gaeldende_praksis\":\"Nævnet har ændret et vilkår om forbud mod underjordiske slangesamlinger til et vilkår om, at eventuelle samlinger skal placeres i samlebrønde og kunne inspiceres. Det svarer til Miljøstyrelsens vejledende standardvilkår [8d7490b8-bcf1-497f-ac36-655827cd99d3#rs3]. Et vilkår om afstand mellem jordslanger og en sø har nævnet forstået som kommunens konkrete vurdering af, hvad der er nødvendigt for at undgå en placering i strid med miljøbeskyttelseslovens § 27. Nævnet efterprøvede ikke kommunens forståelse af § 27, fordi der efter denne bestemmelse ikke træffes afgørelser, der kan påklages til nævnet, og dispensation kun kan gives af miljøministeren. Tilladelsen blev stadfæstet [9fcee2be-98da-437c-b7b1-84c44047697c#rs1]. Praksis er sparsom og bygger på enkeltafgørelser om hver sin vilkårstype.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"8d7490b8-bcf1-497f-ac36-655827cd99d3#rs3\",\"9fcee2be-98da-437c-b7b1-84c44047697c#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Nedsættelse af afstandskravet mellem jordvarmeanlæg og vandindvindingsanlæg – kun hydrogeologiske forhold og krav om konkret vurdering",
-   "gaeldende_praksis": "Nævnet har fast lagt til grund, at jordvarmebekendtgørelsen alene giver mulighed for at nedsætte afstandskravet til vandindvindingsanlæg (300 m til almene anlæg) på baggrund af hydrogeologiske forhold [08e73f19-d187-42a8-81b4-545a1950ed47#rs1] [42597371-7e44-4e41-9a20-bf7693c79c02#rs1] [d99cdcc0-3d6d-4555-9454-d116f0edd47a#rs1] [77375496-2b06-4d16-bab6-9e74c152877a#rs1]. Relevante oplysninger er bl.a. boringers placering og profiler, indvundne vandmængder, grundvandets strømningsretning og hastighed, indvindingsopland, grundvandsdannelse, magasinets egenskaber og beskyttende lerlag [77375496-2b06-4d16-bab6-9e74c152877a#rs1]. Frostsikringsmidlets art, egenskaber og nedbrydelighed (fx IPA-sprit), anlæggets indretning, indvindingens formål, sammenligning med andre opvarmningssystemer samt klima- og energimæssige overvejelser kan ikke føre til nedsættelse [08e73f19-d187-42a8-81b4-545a1950ed47#rs1] [42597371-7e44-4e41-9a20-bf7693c79c02#rs1] [d99cdcc0-3d6d-4555-9454-d116f0edd47a#rs1]. Er afstanden under 300 m, påhviler det kommunen at foretage en konkret hydrogeologisk vurdering, før der gives tilladelse eller afslag [08f8c70f-4d80-49be-bcb7-9830593f5036#rs1] [17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs1] [8d7490b8-bcf1-497f-ac36-655827cd99d3#rs2] [4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2]. Vurderingen kan foretages ud fra almindeligt tilgængelige oplysninger som Jupiter-databasen, indvindingsmængder og data om grundvandsdannelse, og er den ikke tilstrækkeligt udbygget, hjemviser nævnet sagen [4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2]; ligeledes er en afgørelse, der byggede på ikke-hydrogeologiske hensyn, blevet ophævet og hjemvist [77375496-2b06-4d16-bab6-9e74c152877a#rs1]. Afstandskravet kan nedsættes, hvis det sandsynliggøres, at der ikke er øget forureningsrisiko. Afgørende fakta har været, at grundvandet strømmer væk fra boringen, og at boringen eller magasinet er beskyttet af et tykt lerdække (ca. 12, 18 og 26 m moræneler/ler) [08f8c70f-4d80-49be-bcb7-9830593f5036#rs1] [17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs1] [8d7490b8-bcf1-497f-ac36-655827cd99d3#rs2]. Udfaldet afhænger således af de konkrete hydrogeologiske forhold i den enkelte sag.",
-   "udvikling": null,
+   "titel": "Nedsættelse af afstandskravet til vandindvindingsanlæg – kun hydrogeologiske forhold er relevante (tidligere jordvarmebekendtgørelse)",
+   "gaeldende_praksis": "Under den tidligere jordvarmebekendtgørelse fastslog nævnet, at afstandskravet til vandindvindingsanlæg (300 m til almene anlæg) alene kunne nedsættes på grundlag af hydrogeologiske forhold [08e73f19-d187-42a8-81b4-545a1950ed47#rs1] [42597371-7e44-4e41-9a20-bf7693c79c02#rs1] [d99cdcc0-3d6d-4555-9454-d116f0edd47a#rs1] [77375496-2b06-4d16-bab6-9e74c152877a#rs1] [cc88378c-a98d-4e01-b98d-3b206f9c42da#rs1]. Relevante forhold er bl.a. boringernes placering og profiler, indvundne vandmængder, grundvandets strømningsretning og -hastighed, indvindingsopland, grundvandsdannelse, magasinets egenskaber og beskyttende lerlag [77375496-2b06-4d16-bab6-9e74c152877a#rs1] [cc88378c-a98d-4e01-b98d-3b206f9c42da#rs1] [08e73f19-d187-42a8-81b4-545a1950ed47#rs1]. Ikke-hydrogeologiske hensyn kan derimod ikke føre til nedsættelse: frostsikringsmidlets art, egenskaber og nedbrydnings- eller fordampningsmuligheder, anlæggets indretning, indvindingens formål (fx om der indvindes drikkevand), sammenligning med forureningsrisici fra andre opvarmningsformer samt klima- og energihensyn [42597371-7e44-4e41-9a20-bf7693c79c02#rs1] [d99cdcc0-3d6d-4555-9454-d116f0edd47a#rs1] [08e73f19-d187-42a8-81b4-545a1950ed47#rs1]. Det gælder også, når kommunen har lagt vægt på, at IPA-sprit er mindre miljøbelastende end ethylenglycol, eller på en angivelig udmelding fra Miljøstyrelsen om 150 m afstand ved brug af IPA-sprit [cc88378c-a98d-4e01-b98d-3b206f9c42da#rs1]. Praksis er ensartet og formuleret næsten ordret ens i alle afgørelserne. De konkrete afstande lå mellem ca. 127 og 193 m [77375496-2b06-4d16-bab6-9e74c152877a#rs1] [42597371-7e44-4e41-9a20-bf7693c79c02#rs1] [cc88378c-a98d-4e01-b98d-3b206f9c42da#rs1].",
+   "udvikling": "Afgørelserne (2008–juli 2009) vedrører den tidligere jordvarmebekendtgørelse med et afstandskrav på 300 m. Ny bekendtgørelse trådte i kraft 1. november 2009 (se linjen om overgangsregler). Det fremgår ikke af udsagnene, om nævnet har videreført afgrænsningen af relevante hensyn under de nye regler.",
    "styrke": "fast_praksis",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2008-2009 efter bekendtgørelse nr. 1302 af 20. november 2006, og der foreligger ingen nyere bekræftelse i materialet.",
    "ledende": [
+    "cc88378c-a98d-4e01-b98d-3b206f9c42da#rs1",
     "08e73f19-d187-42a8-81b4-545a1950ed47#rs1",
-    "42597371-7e44-4e41-9a20-bf7693c79c02#rs1",
-    "4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2",
-    "17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs1",
-    "8d7490b8-bcf1-497f-ac36-655827cd99d3#rs2"
+    "42597371-7e44-4e41-9a20-bf7693c79c02#rs1"
    ],
    "stoettende": [
-    "77375496-2b06-4d16-bab6-9e74c152877a#rs1",
     "d99cdcc0-3d6d-4555-9454-d116f0edd47a#rs1",
+    "77375496-2b06-4d16-bab6-9e74c152877a#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-09c8fbb751bb91f3c6c0-1"
+  },
+  {
+   "titel": "Konkret hydrogeologisk vurdering ved anlæg nærmere end 300 m fra almene vandindvindingsanlæg",
+   "gaeldende_praksis": "Når et jordvarmeanlæg ligger nærmere end 300 m fra et alment vandindvindingsanlæg, skal kommunen foretage en konkret vurdering af de hydrogeologiske forhold, før den træffer afgørelse [08f8c70f-4d80-49be-bcb7-9830593f5036#rs1] [17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs1] [8d7490b8-bcf1-497f-ac36-655827cd99d3#rs2]. Pligten gælder også før et afslag, og vurderingen kan bygge på almindeligt tilgængelige oplysninger som Jupiter-databasen, indvindingsmængder og data om grundvandsdannelse. Er vurderingen ikke tilstrækkeligt udbygget, ophæver og hjemviser nævnet afslaget [4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2]. Afstandskravet kan nedsættes, hvis det sandsynliggøres, at der ikke er øget forureningsrisiko. Afgørende har været, at grundvandet strømmer væk fra boringen, og at magasinet eller boringen er beskyttet af et betydeligt lerdække: ca. 26 m ler [08f8c70f-4d80-49be-bcb7-9830593f5036#rs1], ca. 18 m moræneler [8d7490b8-bcf1-497f-ac36-655827cd99d3#rs2] og moræneler ned til ca. 12 m, der hindrer horisontal spredning af betydning [17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs1]. I disse sager lå anlæggene ca. 200 m fra boringen. Hvor tilgængelige data pegede i forskellige retninger (lille grundvandsdannelse, men lagfølge med moræneler vekslende med sandlag, ca. 134 m afstand og flere aktive boringer), krævede nævnet en mere udbygget vurdering [4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2]. Udfaldet afhænger således af de konkrete hydrogeologiske data.",
+   "udvikling": "Afgørelserne (2009) vedrører det tidligere 300 m-krav. Efter den nye bekendtgørelse fra 1. november 2009 behandles verserende sager efter nye afstandskrav (se særskilt linje).",
+   "styrke": "begyndende",
+   "ledende": [
+    "8d7490b8-bcf1-497f-ac36-655827cd99d3#rs2",
+    "4212d2be-59dd-4dd8-ab0b-55c0a4810fbe#rs2",
+    "17cf87ad-1bce-4d83-af6e-a352f20ac77b#rs1"
+   ],
+   "stoettende": [
     "08f8c70f-4d80-49be-bcb7-9830593f5036#rs1"
    ],
    "afvigende": [],
-   "id": "pl-09c8fbb751bb91f3c6c0-1",
-   "periode_fra": "2008-08-12",
-   "periode_til": "2009-09-22",
-   "senest_bekraeftet": "2009-09-22",
-   "lovskift_efter": []
+   "id": "pl-09c8fbb751bb91f3c6c0-2"
   },
   {
-   "titel": "Afslag på grund af manglende ansøgningsoplysninger – processuel skadevirkning",
-   "gaeldende_praksis": "Nævnet har stadfæstet en kommunes afslag på en ansøgning om jordvarme- eller varmeindvindingsanlæg, hvor ansøger trods gentagne anmodninger ikke indsendte de oplysninger, bekendtgørelserne udtrykkeligt kræver (system for lækage- og trykovervågning, rørføring, bufferbeholder), så kommunen ikke kunne fastlægge, hvilket regelsæt anlægget var omfattet af [16b74e9f-135f-4c5a-9c86-6b3aa8df973d#rs1]. I ansøgningssager har ansøger et større ansvar for sagsoplysningen, og manglende indsendelse kan tillægges processuel skadevirkning, forudsat at myndigheden har præciseret de nødvendige oplysninger, i nødvendigt omfang vejledt om, hvordan de skaffes, og gjort opmærksom på, at manglende medvirken kan føre til afgørelse på det foreliggende grundlag og afslag. Processuel skadevirkning kan ikke uden særlig hjemmel knyttes til oplysninger, som er særligt indgribende, belastende, besværlige eller omkostningskrævende at skaffe [16b74e9f-135f-4c5a-9c86-6b3aa8df973d#rs1]. Praksis beror på en enkelt afgørelse.",
+   "titel": "Overgang til ny jordvarmebekendtgørelse (1. november 2009) – verserende klagesager og hjemvisning",
+   "gaeldende_praksis": "Klagesager om jordvarmeanlæg, der verserede ved den nye bekendtgørelses ikrafttræden 1. november 2009, færdigbehandles efter overgangsbestemmelsen efter de nye regler. Det gælder også, når kommunens afgørelse er truffet efter den tidligere bekendtgørelse [73ae609f-77d9-4cf4-bc7a-5f70960a20ac#rs1] [4966ad7c-a54d-496e-aa83-319dad8f668d#rs1] [95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1]. Opfylder anlægget de nye afstandskrav, men giver den nye § 8 kommunen et skøn til at skærpe afstandskravene eller fastsætte vilkår om særlig indretning for at beskytte vandforsyningsanlæg, hjemviser nævnet sagen, så kommunen kan udøve skønnet [ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1] [95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1] [948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1] [552bc837-7bb7-403f-92d3-3653d3310689#rs1] [26a93faf-a21f-46a8-98b9-97192b9f5827#rs1] [cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1]. Nævnet har hjemvist uanset om kommunen havde givet afslag på dispensation [ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1] [cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1] eller meddelt dispensation [95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1]. Placeringen har heller ikke været afgørende: hjemvisning skete ved afstande fra ca. 80 m til et alment vandværk [cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1], ved 170 m til et vandværks eneste boring [26a93faf-a21f-46a8-98b9-97192b9f5827#rs1], ved ca. 260-270 m inden for kildepladszonen til en stor kildeplads [552bc837-7bb7-403f-92d3-3653d3310689#rs1] og ved 15 m til ejendommens egen drikkevandsboring [948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1]. I én sag tog nævnet selv stilling til, om der efter de nugældende regler kunne meddeles tilladelse efter miljøbeskyttelseslovens § 19 [4966ad7c-a54d-496e-aa83-319dad8f668d#rs1]. Udsagnet oplyser ikke udfaldet, så forholdet til hjemvisningslinjen kan ikke vurderes nærmere.",
+   "udvikling": "Linjen opstod ved ikrafttrædelsen af bekendtgørelse nr. 1019 af 25. oktober 2009 den 1. november 2009 og er fulgt konsekvent i afgørelser fra november 2009 [ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1] [95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1].",
+   "styrke": "fast_praksis",
+   "ledende": [
+    "ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1",
+    "95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1",
+    "948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1"
+   ],
+   "stoettende": [
+    "26a93faf-a21f-46a8-98b9-97192b9f5827#rs1",
+    "552bc837-7bb7-403f-92d3-3653d3310689#rs1",
+    "cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1",
+    "73ae609f-77d9-4cf4-bc7a-5f70960a20ac#rs1",
+    "4966ad7c-a54d-496e-aa83-319dad8f668d#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-09c8fbb751bb91f3c6c0-3"
+  },
+  {
+   "titel": "Afstandskrav på 50 m til ikke-almene vandforsyningsanlæg kan ikke lempes",
+   "gaeldende_praksis": "Under den nye bekendtgørelse har nævnet lagt til grund, at afstandskravet på mindst 50 m til et ikke-alment vandforsyningsanlæg i § 7, stk. 2, ikke kan lempes efter § 8, stk. 1. En ansøgning, der ikke overholder kravet, skal derfor afslås. I sagen var afstanden til naboens anlæg 38 m [b408999c-3f39-4321-a35a-cadc35287e8b#rs2]. Praksis bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
+   "ledende": [
+    "b408999c-3f39-4321-a35a-cadc35287e8b#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-09c8fbb751bb91f3c6c0-4"
+  },
+  {
+   "titel": "Afslag ved manglende oplysninger i ansøgningssager (processuel skadevirkning)",
+   "gaeldende_praksis": "Kommunen kan give afslag på en ansøgning om jordvarme- eller varmeindvindingsanlæg, når ansøger trods gentagne anmodninger ikke har indsendt de oplysninger, som bekendtgørelserne udtrykkeligt kræver [16b74e9f-135f-4c5a-9c86-6b3aa8df973d#rs1]. Det gælder fx oplysninger om lækage- og trykovervågning, rørføring og bufferbeholder, uden hvilke det ikke kunne fastlægges, hvilket regelsæt anlægget var omfattet af. Processuel skadevirkning forudsætter, at myndigheden har præciseret de nødvendige oplysninger, i nødvendigt omfang har vejledt om, hvordan de kan skaffes, og har gjort ansøger opmærksom på, at manglende medvirken kan føre til afslag. Skadevirkning kan ikke uden særlig hjemmel knyttes til oplysninger, som det er særligt indgribende, belastende eller omkostningskrævende at skaffe [16b74e9f-135f-4c5a-9c86-6b3aa8df973d#rs1].",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
    "ledende": [
     "16b74e9f-135f-4c5a-9c86-6b3aa8df973d#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-09c8fbb751bb91f3c6c0-2",
-   "periode_fra": "2024-01-31",
-   "periode_til": "2024-01-31",
-   "senest_bekraeftet": "2024-01-31",
-   "lovskift_efter": []
+   "id": "pl-09c8fbb751bb91f3c6c0-5"
   },
   {
-   "titel": "Vilkår om slangesamlinger i jordvarmetilladelser",
-   "gaeldende_praksis": "Nævnet har ændret et kommunalt vilkår om forbud mod underjordiske slangesamlinger, så vilkåret i stedet svarer til Miljøstyrelsens vejledende standardvilkår, hvorefter eventuelle samlinger skal placeres i samlebrønde og kunne inspiceres [8d7490b8-bcf1-497f-ac36-655827cd99d3#rs3]. Praksis beror på en enkelt afgørelse.",
+   "titel": "Vilkår i jordvarmetilladelser – slangesamlinger og afstand til søer",
+   "gaeldende_praksis": "Nævnet har ændret et vilkår om forbud mod underjordiske slangesamlinger til et vilkår om, at eventuelle samlinger skal placeres i samlebrønde og kunne inspiceres. Det svarer til Miljøstyrelsens vejledende standardvilkår [8d7490b8-bcf1-497f-ac36-655827cd99d3#rs3]. Et vilkår om afstand mellem jordslanger og en sø har nævnet forstået som kommunens konkrete vurdering af, hvad der er nødvendigt for at undgå en placering i strid med miljøbeskyttelseslovens § 27. Nævnet efterprøvede ikke kommunens forståelse af § 27, fordi der efter denne bestemmelse ikke træffes afgørelser, der kan påklages til nævnet, og dispensation kun kan gives af miljøministeren. Tilladelsen blev stadfæstet [9fcee2be-98da-437c-b7b1-84c44047697c#rs1]. Praksis er sparsom og bygger på enkeltafgørelser om hver sin vilkårstype.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelsen er fra 2009 efter bekendtgørelse nr. 1302 af 20. november 2006 og er ikke bekræftet senere i materialet.",
    "ledende": [
-    "8d7490b8-bcf1-497f-ac36-655827cd99d3#rs3"
+    "8d7490b8-bcf1-497f-ac36-655827cd99d3#rs3",
+    "9fcee2be-98da-437c-b7b1-84c44047697c#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-09c8fbb751bb91f3c6c0-3",
-   "periode_fra": "2009-09-22",
-   "periode_til": "2009-09-22",
-   "senest_bekraeftet": "2009-09-22",
-   "lovskift_efter": []
+   "id": "pl-09c8fbb751bb91f3c6c0-6"
   }
  ]
 }

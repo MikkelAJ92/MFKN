@@ -37,7 +37,7 @@
   "udfald": "Stadfæstelse",
   "projekttype": "deponeringsanlæg (specialdepot)",
   "klagertyper": [
-   "ukendt"
+   "virksomhed"
   ],
   "retsspoergsmaal": [
    {
@@ -161,9 +161,8 @@
     {
      "raw": "dagældende deponeringsbekendtgørelse af 2001 bilag 3, punkt 10-11",
      "retsakt_key": "deponeringsbekendtgørelsen",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 3",
+     "key": "deponeringsbekendtgørelsen bilag 3"
     },
     {
      "raw": "miljøbeskyttelsesloven § 41, stk. 1",
@@ -218,5 +217,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "llm:claude-haiku-5-5"
 }

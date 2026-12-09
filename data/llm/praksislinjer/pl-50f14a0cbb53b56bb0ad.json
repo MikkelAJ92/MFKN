@@ -1,0 +1,63 @@
+{
+ "id": "pl-50f14a0cbb53b56bb0ad",
+ "gruppe": {
+  "navn": "bestemmelse:risikobekendtgørelsen bilag 3",
+  "type": "bestemmelse",
+  "key": "risikobekendtgørelsen bilag 3",
+  "klynge": null
+ },
+ "antal_udsagn": 6,
+ "input_ids": [
+  "031f1a03-8900-4b68-b922-72b0103927c3#rs1",
+  "39f30685-e4d1-4d60-a2e3-5d9ef981ab69#rs2",
+  "597e9f30-ec89-4ebd-b1a8-4521342aa179#rs2",
+  "597e9f30-ec89-4ebd-b1a8-4521342aa179#rs3",
+  "597e9f30-ec89-4ebd-b1a8-4521342aa179#rs4",
+  "e97d9a60-bece-4e46-bb98-69b0da359868#rs4"
+ ],
+ "input_hash": "527c44e3a7bcb7f3",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 4472,
+  "output_tokens": 2709,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:39",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Sikkerhedsdokumentets indhold efter bilag 3 og prøvelsen af sikkerhedsniveauet for kolonne 2-virksomheder\",\"gaeldende_praksis\":\"Nævnet vurderer sikkerhedsdokumentet for kolonne 2-virksomheder ud fra anvisningerne i risikobekendtgørelsens bilag 3 og risikovejledningen. Dokumentet skal indeholde fyldestgørende oplysninger om organisation og kontrolprocedurer, relevante uheldsscenarier, beskyttelsesforanstaltninger og konsekvensernes omfang og alvor [597e9f30-ec89-4ebd-b1a8-4521342aa179#rs2]. Kolonne 2-virksomheder skal ikke udarbejde en særskilt intern beredskabsplan [597e9f30-ec89-4ebd-b1a8-4521342aa179#rs2]. Miljømyndigheden skal selv vurdere, om dokumentationen er fyldestgørende, om den afspejler de faktiske forhold på virksomheden, og om sikkerhedsniveauet er acceptabelt. Har dokumentet væsentlige mangler, er godkendelsen truffet på et utilstrækkeligt oplyst grundlag og ophæves og hjemvises [39f30685-e4d1-4d60-a2e3-5d9ef981ab69#rs2]. Som væsentlige mangler har nævnet set: forudsætninger, der ikke svarer til virkeligheden (fx 'beskyttet placering' af anlæg, der står udendørs), manglende vurdering af en nabo-risikovirksomhed og af eksterne farer som brand, storm, strømsvigt og hærværk, risikoindeks over acceptkriteriet uden at det udløser foranstaltninger, og barrierer, der er anvendt uden konkret vurdering [39f30685-e4d1-4d60-a2e3-5d9ef981ab69#rs2]. Dokumentet skal også beskrive anlæggets tekniske specifikationer og det installerede sikkerhedsudstyr tilstrækkeligt præcist. Det omfatter etableringstidspunkter, anvendte standarder, normer for drift, vedligehold og eftersyn, trykrelateret godkendelse og komponenternes placering. Nævnet anser standarder for et væsentligt værktøj i risikovurderingen, og designgrundlaget bør udredes uanset anlægstype. Opfylder kun dele af dokumentet kravene, kan nævnet nøjes med at pålægge virksomheden at supplere det mangelfulde afsnit [e97d9a60-bece-4e46-bb98-69b0da359868#rs4]. Bilag 3 indebærer, at undersøgelsens omfang tilpasses farernes kompleksitet og alvor. Ved et uheldsscenarie af ringe kompleksitet, fx oversvømmelse og spild til vandmiljøet, kan en kvalitativ vurdering af barrierer og forebyggende foranstaltninger være tilstrækkelig uden egentlig konsekvens- eller sandsynlighedsanalyse [597e9f30-ec89-4ebd-b1a8-4521342aa179#rs4]. Er der foretaget en systematisk fareidentifikation og en risikoanalyse efter anerkendte metoder (risikovejledningen og Miljøprojekt 112), tilsidesætter nævnet ikke kommunens vurdering af, at sikkerhedsniveauet er acceptabelt. Det gælder især, når beregningerne viser risiko langt under acceptkriterierne og er bekræftet af en uafhængig konsulent [597e9f30-ec89-4ebd-b1a8-4521342aa179#rs3]. Udfaldet afhænger af en konkret vurdering af dokumentets kvalitet: om forudsætningerne svarer til de faktiske forhold, om relevante interne og eksterne farer er dækket, og om der er sammenhæng mellem analyseresultater, acceptkriterier og foranstaltninger. Praksis bygger på tre afgørelser fra 2014-2015.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"39f30685-e4d1-4d60-a2e3-5d9ef981ab69#rs2\",\"e97d9a60-bece-4e46-bb98-69b0da359868#rs4\",\"597e9f30-ec89-4ebd-b1a8-4521342aa179#rs4\"],\"stoettende\":[\"597e9f30-ec89-4ebd-b1a8-4521342aa179#rs2\",\"597e9f30-ec89-4ebd-b1a8-4521342aa179#rs3\"],\"afvigende\":[]},{\"titel\":\"Vilkår om mængdebegrænsning af gødningsoplag under tærsklen i risikobekendtgørelsen\",\"gaeldende_praksis\":\"Gødningsblandinger, hvor summen af ammonium N, nitrat N og svovl (tilsat som sulfat) overstiger 15,75 vægtprocent, behandles efter risikobekendtgørelsen som blandinger af ammoniumnitrat og ammoniumsulfat [031f1a03-8900-4b68-b922-72b0103927c3#rs1]. Har en virksomhed kapacitet til at oplagre mængder over tærsklen for risikobekendtgørelsens § 4, og opbevarer den allerede sådanne gødningstyper, har nævnet i miljøgodkendelsen fastsat et vilkår om maksimalt oplag under tærsklen (1000 t ved en tærskel på 1250 t). Alternativet er, at virksomheden er omfattet af § 4 med krav om anmeldelse og sikkerhedsdokument [031f1a03-8900-4b68-b922-72b0103927c3#rs1]. Afgørende var, at virksomheden efter udvidelsen havde kapacitet til ca. 3800 t, at den forhandlede gødningstyper over grænsen (fx NS 25), og at det var uoplyst, hvilke produkter der lå i de øvrige tanke, selv om amtet havde vurderet, at bekendtgørelsen ikke fandt anvendelse. Praksis består af én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"031f1a03-8900-4b68-b922-72b0103927c3#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Sikkerhedsdokumentets indhold efter bilag 3 og prøvelsen af sikkerhedsniveauet for kolonne 2-virksomheder",
+   "gaeldende_praksis": "Nævnet vurderer sikkerhedsdokumentet for kolonne 2-virksomheder ud fra anvisningerne i risikobekendtgørelsens bilag 3 og risikovejledningen. Dokumentet skal indeholde fyldestgørende oplysninger om organisation og kontrolprocedurer, relevante uheldsscenarier, beskyttelsesforanstaltninger og konsekvensernes omfang og alvor [597e9f30-ec89-4ebd-b1a8-4521342aa179#rs2]. Kolonne 2-virksomheder skal ikke udarbejde en særskilt intern beredskabsplan [597e9f30-ec89-4ebd-b1a8-4521342aa179#rs2]. Miljømyndigheden skal selv vurdere, om dokumentationen er fyldestgørende, om den afspejler de faktiske forhold på virksomheden, og om sikkerhedsniveauet er acceptabelt. Har dokumentet væsentlige mangler, er godkendelsen truffet på et utilstrækkeligt oplyst grundlag og ophæves og hjemvises [39f30685-e4d1-4d60-a2e3-5d9ef981ab69#rs2]. Som væsentlige mangler har nævnet set: forudsætninger, der ikke svarer til virkeligheden (fx 'beskyttet placering' af anlæg, der står udendørs), manglende vurdering af en nabo-risikovirksomhed og af eksterne farer som brand, storm, strømsvigt og hærværk, risikoindeks over acceptkriteriet uden at det udløser foranstaltninger, og barrierer, der er anvendt uden konkret vurdering [39f30685-e4d1-4d60-a2e3-5d9ef981ab69#rs2]. Dokumentet skal også beskrive anlæggets tekniske specifikationer og det installerede sikkerhedsudstyr tilstrækkeligt præcist. Det omfatter etableringstidspunkter, anvendte standarder, normer for drift, vedligehold og eftersyn, trykrelateret godkendelse og komponenternes placering. Nævnet anser standarder for et væsentligt værktøj i risikovurderingen, og designgrundlaget bør udredes uanset anlægstype. Opfylder kun dele af dokumentet kravene, kan nævnet nøjes med at pålægge virksomheden at supplere det mangelfulde afsnit [e97d9a60-bece-4e46-bb98-69b0da359868#rs4]. Bilag 3 indebærer, at undersøgelsens omfang tilpasses farernes kompleksitet og alvor. Ved et uheldsscenarie af ringe kompleksitet, fx oversvømmelse og spild til vandmiljøet, kan en kvalitativ vurdering af barrierer og forebyggende foranstaltninger være tilstrækkelig uden egentlig konsekvens- eller sandsynlighedsanalyse [597e9f30-ec89-4ebd-b1a8-4521342aa179#rs4]. Er der foretaget en systematisk fareidentifikation og en risikoanalyse efter anerkendte metoder (risikovejledningen og Miljøprojekt 112), tilsidesætter nævnet ikke kommunens vurdering af, at sikkerhedsniveauet er acceptabelt. Det gælder især, når beregningerne viser risiko langt under acceptkriterierne og er bekræftet af en uafhængig konsulent [597e9f30-ec89-4ebd-b1a8-4521342aa179#rs3]. Udfaldet afhænger af en konkret vurdering af dokumentets kvalitet: om forudsætningerne svarer til de faktiske forhold, om relevante interne og eksterne farer er dækket, og om der er sammenhæng mellem analyseresultater, acceptkriterier og foranstaltninger. Praksis bygger på tre afgørelser fra 2014-2015.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "39f30685-e4d1-4d60-a2e3-5d9ef981ab69#rs2",
+    "e97d9a60-bece-4e46-bb98-69b0da359868#rs4",
+    "597e9f30-ec89-4ebd-b1a8-4521342aa179#rs4"
+   ],
+   "stoettende": [
+    "597e9f30-ec89-4ebd-b1a8-4521342aa179#rs2",
+    "597e9f30-ec89-4ebd-b1a8-4521342aa179#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-50f14a0cbb53b56bb0ad-1"
+  },
+  {
+   "titel": "Vilkår om mængdebegrænsning af gødningsoplag under tærsklen i risikobekendtgørelsen",
+   "gaeldende_praksis": "Gødningsblandinger, hvor summen af ammonium N, nitrat N og svovl (tilsat som sulfat) overstiger 15,75 vægtprocent, behandles efter risikobekendtgørelsen som blandinger af ammoniumnitrat og ammoniumsulfat [031f1a03-8900-4b68-b922-72b0103927c3#rs1]. Har en virksomhed kapacitet til at oplagre mængder over tærsklen for risikobekendtgørelsens § 4, og opbevarer den allerede sådanne gødningstyper, har nævnet i miljøgodkendelsen fastsat et vilkår om maksimalt oplag under tærsklen (1000 t ved en tærskel på 1250 t). Alternativet er, at virksomheden er omfattet af § 4 med krav om anmeldelse og sikkerhedsdokument [031f1a03-8900-4b68-b922-72b0103927c3#rs1]. Afgørende var, at virksomheden efter udvidelsen havde kapacitet til ca. 3800 t, at den forhandlede gødningstyper over grænsen (fx NS 25), og at det var uoplyst, hvilke produkter der lå i de øvrige tanke, selv om amtet havde vurderet, at bekendtgørelsen ikke fandt anvendelse. Praksis består af én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "031f1a03-8900-4b68-b922-72b0103927c3#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-50f14a0cbb53b56bb0ad-2"
+  }
+ ]
+}

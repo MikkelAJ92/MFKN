@@ -6,99 +6,181 @@
   "key": "planloven § 58 c",
   "klynge": null
  },
- "antal_udsagn": 4,
+ "antal_udsagn": 33,
  "input_ids": [
-  "5ea70107-3afb-467a-8753-61db713e45eb#rs2",
+  "00659185-8044-4bc2-9cac-cf24f290c9bb#rs2",
+  "06f09086-0737-486b-8fd4-f0994a689f70#rs2",
+  "08793b99-4bc8-45f9-958c-5f0ef55417d4#rs2",
+  "146c2452-141e-4023-b5d3-704c273a4d6f#rs2",
+  "146c2452-141e-4023-b5d3-704c273a4d6f#rs3",
+  "1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs1",
+  "2277552f-85ea-4874-abeb-2a19ed350a65#rs2",
+  "2d68699c-1dd5-4aff-af1f-2b81ec28ff44#rs2",
+  "31280f37-92c2-4721-89ca-0688731b9e9f#rs1",
+  "319721bd-a96c-423c-b7e0-0089bb789f99#rs1",
+  "3245098f-965f-48a2-bc40-0cdea8e6ecbf#rs3",
+  "36b3d633-05e2-4fb9-9dcf-4d934f3abbbc#rs2",
+  "3ff0b237-b9f4-4318-b523-ba83fcd6fcd3#rs2",
+  "3ff0b237-b9f4-4318-b523-ba83fcd6fcd3#rs3",
+  "558f1771-1ad8-49f1-b9b0-01f70831b545#rs2",
+  "584532cc-96f5-40f1-8799-d45df8e3cfa3#rs2",
   "5ad79969-fbc8-41a9-b34b-c96ba0f568d0#rs1",
+  "5ea70107-3afb-467a-8753-61db713e45eb#rs2",
+  "6bbfe037-2b2c-4767-9eb3-2d0a038d69ab#rs2",
+  "70457100-4d5c-44d3-8b6f-2beb7d0b1edf#rs2",
+  "81cff1b9-0f0c-4adb-b43f-8e7b523f1260#rs2",
+  "895db098-9fcc-4ba3-929d-692728a99b22#rs3",
+  "8e75be66-bddb-4c78-ae30-767321b14022#rs2",
+  "9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs1",
+  "9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs11",
+  "c6522978-ed2f-47b4-b275-558f4d022a45#rs3",
+  "cbdf07da-6b60-4d1f-a02a-9f7403b83775#rs1",
+  "cd34fa1f-c39c-49ec-a41b-4a25e2c63bf3#rs2",
   "d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11",
-  "319721bd-a96c-423c-b7e0-0089bb789f99#rs1"
+  "ddec8b65-9426-486b-94e2-6e90046618b2#rs5",
+  "ddec8b65-9426-486b-94e2-6e90046618b2#rs8",
+  "e30b3764-fc38-4c05-9574-0c770c94c14f#rs2",
+  "e6f2c972-f7ce-4c6d-abd0-2bbdb86a5fd9#rs1"
  ],
- "input_hash": "5fa0fe4a914a86bc",
+ "input_hash": "9e725652c4b687b2",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1845,
-  "output_tokens": 2431,
+  "input_tokens": 17378,
+  "output_tokens": 7427,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Klagefristens start ved indirekte afgørelser efter planloven, der ikke er meddelt klager\",\"gaeldende_praksis\":\"Er en indirekte afgørelse efter planloven hverken meddelt klager eller offentliggjort, regner nævnet klagefristen på 4 uger fra det tidspunkt, hvor klager har fået kendskab til afgørelsen [5ea70107-3afb-467a-8753-61db713e45eb#rs2]. I sagen blev tidspunktet fastsat til datoen for bygherrens annoncer i lokalaviser, hvoraf projektets omfang (møllernes effekt) fremgik. Det var ikke afgørende, at meddelelsen kun var sendt til ansøger. Nævnet betegner sin praksis om klagefrister som restriktiv, navnlig når der er andre parter med modstående interesser. For sent indgivne klager afvises normalt, også ved meget korte overskridelser. I sagen var fristen overskredet med godt en måned, og klagen blev afvist [5ea70107-3afb-467a-8753-61db713e45eb#rs2]. Praksis bygger på én afgørelse. Det er uafklaret, hvilke andre forhold end annoncer der kan udløse kendskab.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen hviler alene på en afgørelse fra 2017 uden nyere bekræftelse i materialet.\",\"ledende\":[\"5ea70107-3afb-467a-8753-61db713e45eb#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Opsættende virkning af klager over VVM-afgørelser efter planloven\",\"gaeldende_praksis\":\"En klage efter planloven har som udgangspunkt ikke opsættende virkning. Med henvisning til lovmotiverne beror vurderingen i første række på to forhold: om det er overvejende sandsynligt, at der foreligger en væsentlig overtrædelse af loven, og om der er risiko for, at udnyttelse vanskeliggør fysisk lovliggørelse. Der skal foreligge særlige forhold, fx at det på forhånd må vurderes som åbenbart, at udnyttelse i klageperioden kan medføre meget væsentlige miljøproblemer [5ad79969-fbc8-41a9-b34b-c96ba0f568d0#rs1]. Udsagnet angiver alene målestokken. Det viser ikke, hvilket udfald den konkrete vurdering fik, og praksis er derfor sparsom.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Målestokken er alene belyst ved en afgørelse fra 2017 uden nyere bekræftelse i materialet.\",\"ledende\":[\"5ad79969-fbc8-41a9-b34b-c96ba0f568d0#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Vilkår i VVM-tilladelser – vilkårspligt, proportionalitet og bestemthed\",\"gaeldende_praksis\":\"VVM-reglerne kræver ikke, at tilladelsen regulerer alle forhold, der er vurderet i miljøredegørelsen. Der er kun pligt til at fastsætte vilkår, som er en forudsætning for accept af projektet, og vilkårene skal være proportionale [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11]. Et vilkår om, at vindmøller \\\"i al væsentlighed\\\" skal opstilles inden for plangrundlagets rammer, er efter nævnets opfattelse for vagt og elastisk [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11]. Det gælder, selv om placeringen fremgik af lokalplanens kortbilag og af koordinater i miljørapporten. Klageren fik dog ikke medhold i sagen samlet set. Praksis bygger på én afgørelse om vindmøller.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen hviler alene på en afgørelse fra 2017 uden nyere bekræftelse i materialet.\",\"ledende\":[\"d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Ophævelse af påklagede afgørelser, når ansøger ikke ønsker at udnytte dem\",\"gaeldende_praksis\":\"Ansøger oplyste under klagesagen, at de påklagede afgørelser ikke ønskes udnyttet. Det drejede sig om et tillæg til en miljøgodkendelse og en afgørelse om ikke VVM-pligt. Nævnet ophævede afgørelserne alene på det grundlag og uden at behandle klagen i realiteten [319721bd-a96c-423c-b7e0-0089bb789f99#rs1]. Udsagnet er formuleret som en konkret afgørelse (\\\"i denne sag\\\"). Praksis er derfor sparsom, og det er uafklaret, om fremgangsmåden anvendes generelt.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen hviler alene på en afgørelse fra 2018 uden nyere bekræftelse i materialet.\",\"ledende\":[\"319721bd-a96c-423c-b7e0-0089bb789f99#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Opsættende virkning af klager over VVM-afgørelser efter den dagældende planlov\",\"gaeldende_praksis\":\"Nævnet har konsekvent lagt til grund, at en klage over en VVM-afgørelse efter de dagældende planlovsregler som udgangspunkt ikke har opsættende virkning. Der skal foreligge særlige forhold for på et foreløbigt grundlag at fravige hovedreglen [06f09086-0737-486b-8fd4-f0994a689f70#rs2] [36b3d633-05e2-4fb9-9dcf-4d934f3abbbc#rs2] [584532cc-96f5-40f1-8799-d45df8e3cfa3#rs2] [5ad79969-fbc8-41a9-b34b-c96ba0f568d0#rs1]. Efter lovmotiverne beror vurderingen i første række på, om det er overvejende sandsynligt, at der foreligger en væsentlig overtrædelse af loven, og dernæst på risikoen for, at udnyttelse af tilladelsen vanskeliggør en fysisk lovliggørelse [81cff1b9-0f0c-4adb-b43f-8e7b523f1260#rs2] [6bbfe037-2b2c-4767-9eb3-2d0a038d69ab#rs2] [70457100-4d5c-44d3-8b6f-2beb7d0b1edf#rs2]. Som eksempel på særlige forhold nævnes, at det på forhånd må vurderes som åbenbart, at udnyttelse i klageperioden vil kunne medføre meget væsentlige og vanskeligt genoprettelige miljøproblemer [00659185-8044-4bc2-9cac-cf24f290c9bb#rs2] [08793b99-4bc8-45f9-958c-5f0ef55417d4#rs2] [2d68699c-1dd5-4aff-af1f-2b81ec28ff44#rs2]. Vurderingen foretages på grundlag af de umiddelbart tilgængelige oplysninger. I alle de foreliggende sager blev opsættende virkning nægtet. Afgørende har været: at miljøpåvirkningen (støj) kan bringes til ophør igen, hvis klager får medhold [00659185-8044-4bc2-9cac-cf24f290c9bb#rs2]; at myndigheden har forholdt sig til den påberåbte risiko, og at den udsatte lokalitet ligger uden for påvirkningsområdet [08793b99-4bc8-45f9-958c-5f0ef55417d4#rs2]; at relevante risikomyndigheder var hørt og havde afvist risiko for dominoeffekt [2d68699c-1dd5-4aff-af1f-2b81ec28ff44#rs2]; at klager alene generelt anførte vidtrækkende konsekvenser og uoprettelige skader [6bbfe037-2b2c-4767-9eb3-2d0a038d69ab#rs2]; at påberåbte mangler ved VVM-redegørelsen ikke gjorde en væsentlig overtrædelse overvejende sandsynlig, og at ansøger selv bærer risikoen ved udnyttelse under klagesagen [81cff1b9-0f0c-4adb-b43f-8e7b523f1260#rs2]; samt at oplysninger om jordforurening og støj ikke viste åbenbare, meget væsentlige miljøproblemer [70457100-4d5c-44d3-8b6f-2beb7d0b1edf#rs2]. Udsagnene indeholder ingen eksempler på, at opsættende virkning er tillagt.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"00659185-8044-4bc2-9cac-cf24f290c9bb#rs2\",\"08793b99-4bc8-45f9-958c-5f0ef55417d4#rs2\",\"2d68699c-1dd5-4aff-af1f-2b81ec28ff44#rs2\",\"81cff1b9-0f0c-4adb-b43f-8e7b523f1260#rs2\"],\"stoettende\":[\"06f09086-0737-486b-8fd4-f0994a689f70#rs2\",\"36b3d633-05e2-4fb9-9dcf-4d934f3abbbc#rs2\",\"584532cc-96f5-40f1-8799-d45df8e3cfa3#rs2\",\"5ad79969-fbc8-41a9-b34b-c96ba0f568d0#rs1\",\"6bbfe037-2b2c-4767-9eb3-2d0a038d69ab#rs2\",\"70457100-4d5c-44d3-8b6f-2beb7d0b1edf#rs2\"],\"afvigende\":[]},{\"titel\":\"Prøvelsens omfang – retlig prøvelse af screeningsafgørelser og VVM-redegørelser\",\"gaeldende_praksis\":\"Ved klager over kommunale screeningsafgørelser og VVM-redegørelser efter den dagældende planlov kan nævnet alene prøve retlige spørgsmål, dvs. lovligheds- og gyldighedsspørgsmål, herunder fortolkning af lovbestemmelser og overholdelse af forvaltningsretlige grundsætninger om saglighed, lighed og proportionalitet, men ikke myndighedens konkrete skøn, afvejning af hensyn eller afgørelsens hensigtsmæssighed og rimelighed i forhold til fx omboendes interesser [146c2452-141e-4023-b5d3-704c273a4d6f#rs2] [558f1771-1ad8-49f1-b9b0-01f70831b545#rs2] [c6522978-ed2f-47b4-b275-558f4d022a45#rs3] [3ff0b237-b9f4-4318-b523-ba83fcd6fcd3#rs3]. Det er et retligt spørgsmål, om VVM-afgørelsen er korrekt efter planloven og VVM-bekendtgørelsen, og om redegørelsens mindstekrav er opfyldt; VVM-reglerne stiller alene krav til beslutningsgrundlaget og procedurerne [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs1] [3ff0b237-b9f4-4318-b523-ba83fcd6fcd3#rs3]. Det samme gælder for screeningsafgørelser truffet af ministeren efter overtagelse af kommunale beføjelser, og krav om erstatning falder uden for prøvelsen [8e75be66-bddb-4c78-ae30-767321b14022#rs2]. En klage, der alene angår værditab og tab af herlighedsværdi, angår ikke et retligt spørgsmål og afvises [e30b3764-fc38-4c05-9574-0c770c94c14f#rs2]. Nævnet kan ikke påse, hvilket alternativ der bør vælges, men alene om alternativerne er belyst tilstrækkeligt som beslutningsgrundlag [ddec8b65-9426-486b-94e2-6e90046618b2#rs5]. Nævnet kan heller ikke i en VVM-sag efterprøve fremtidige afgørelser efter anden lovgivning eller spørgsmål om lokalplanoverensstemmelse, planhjemmel og ekspropriation, som hører under Planklagenævnet [ddec8b65-9426-486b-94e2-6e90046618b2#rs8]. Begrænsningen gælder ikke selve VVM-tilladelsen, som nævnet kan efterprøve fuldt ud, mens den tilhørende VVM-redegørelse alene prøves retligt, herunder om habitat- og fuglebeskyttelsesdirektivet er overholdt [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs1].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"e30b3764-fc38-4c05-9574-0c770c94c14f#rs2\",\"9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs1\",\"ddec8b65-9426-486b-94e2-6e90046618b2#rs5\",\"558f1771-1ad8-49f1-b9b0-01f70831b545#rs2\"],\"stoettende\":[\"146c2452-141e-4023-b5d3-704c273a4d6f#rs2\",\"1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs1\",\"3ff0b237-b9f4-4318-b523-ba83fcd6fcd3#rs3\",\"8e75be66-bddb-4c78-ae30-767321b14022#rs2\",\"c6522978-ed2f-47b4-b275-558f4d022a45#rs3\",\"ddec8b65-9426-486b-94e2-6e90046618b2#rs8\"],\"afvigende\":[]},{\"titel\":\"Screeningens tilstrækkelighed og projekters omfattethed af VVM-reglerne\",\"gaeldende_praksis\":\"En screening er en foreløbig vurdering af, om en væsentlig miljøpåvirkning er påregnelig; der må accepteres et vist spillerum, og afgørelsen skal kunne træffes ret hurtigt på grundlag af foreliggende oplysninger og almene erfaringer, mens behov for mere indgående undersøgelser taler for VVM-pligt [3245098f-965f-48a2-bc40-0cdea8e6ecbf#rs3] [31280f37-92c2-4721-89ca-0688731b9e9f#rs1] [146c2452-141e-4023-b5d3-704c273a4d6f#rs3]. Nævnet har efter en samlet vurdering ikke tilsidesat kommunens vurdering, når screeningen var foretaget efter bilag 3-kriterierne, og projektet efter sine konkrete forhold ikke indikerede væsentlig påvirkning: et naturgenopretningsprojekt i overensstemmelse med den statslige planlægning [3245098f-965f-48a2-bc40-0cdea8e6ecbf#rs3]; en husstandsvindmølle på højst 25 meter ved eksisterende bebyggelse uden udpegede interesser, med overholdte støjkrav og begrænsede skyggetimer [31280f37-92c2-4721-89ca-0688731b9e9f#rs1]; og en vejforlængelse, hvor støj og trafik var vurderet (her uden nærmere begrundelse) [146c2452-141e-4023-b5d3-704c273a4d6f#rs3]. Omvendt er det et retligt spørgsmål, om et projekt er omfattet af VVM-reglerne; en udvidelse af et affaldsanlæg med øget støj og øget risiko for grundvandsforurening i OSD-område var omfattet af bilag 2, og da kommunen ikke havde truffet afgørelse efter VVM-reglerne, blev miljøgodkendelsen ophævet og hjemvist [895db098-9fcc-4ba3-929d-692728a99b22#rs3]. Praksis er sparsom og meget fakta-afhængig; begrundelserne er i flere tilfælde summariske. Bemærk, at udfaldet i [31280f37-92c2-4721-89ca-0688731b9e9f#rs1] er angivet som ophævelse, selv om screeningsvurderingen ikke blev tilsidesat, hvilket af udsagnet ikke kan forklares nærmere.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"3245098f-965f-48a2-bc40-0cdea8e6ecbf#rs3\",\"31280f37-92c2-4721-89ca-0688731b9e9f#rs1\",\"895db098-9fcc-4ba3-929d-692728a99b22#rs3\"],\"stoettende\":[\"146c2452-141e-4023-b5d3-704c273a4d6f#rs3\"],\"afvigende\":[]},{\"titel\":\"Klagefrist ved VVM-afgørelser – fristens begyndelse og restriktiv praksis\",\"gaeldende_praksis\":\"Klagefristen er 4 uger. Er afgørelsen offentligt bekendtgjort, regnes fristen fra bekendtgørelsen [2277552f-85ea-4874-abeb-2a19ed350a65#rs2]. Er en indirekte afgørelse hverken meddelt klager eller offentliggjort, regnes fristen fra klagers kendskab, som nævnet har fastsat til datoen for bygherrens annoncer i lokalaviser, hvoraf projektets omfang fremgik [5ea70107-3afb-467a-8753-61db713e45eb#rs2]. Nævnets praksis er restriktiv, navnlig hvor der er andre parter med modstående interesser, og for sent indgivne klager afvises normalt også ved meget korte overskridelser – i ét tilfælde ved en overskridelse på én dag, hvor der var givet korrekt klagevejledning og ingen undskyldelige omstændigheder forelå [2277552f-85ea-4874-abeb-2a19ed350a65#rs2] [5ea70107-3afb-467a-8753-61db713e45eb#rs2].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"2277552f-85ea-4874-abeb-2a19ed350a65#rs2\",\"5ea70107-3afb-467a-8753-61db713e45eb#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klage over VVM-redegørelse før endelig vedtagelse af planen\",\"gaeldende_praksis\":\"Efter nævnets praksis kan der ikke klages over en VVM-redegørelse, før den plan, som redegørelsen knytter sig til, er endeligt vedtaget; klager over redegørelser til lokalplanforslag afvises derfor. Når planen er endeligt vedtaget, kan der klages over retlige spørgsmål [e6f2c972-f7ce-4c6d-abd0-2bbdb86a5fd9#rs1] [3ff0b237-b9f4-4318-b523-ba83fcd6fcd3#rs2]. De to afgørelser er truffet samme dag med enslydende begrundelse og henviser selv til fast praksis, men input indeholder ikke yderligere sager.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"e6f2c972-f7ce-4c6d-abd0-2bbdb86a5fd9#rs1\"],\"stoettende\":[\"3ff0b237-b9f4-4318-b523-ba83fcd6fcd3#rs2\"],\"afvigende\":[]},{\"titel\":\"Vilkår i VVM-tilladelser – præcision og forbeholdet \\\"i al væsentlighed\\\"\",\"gaeldende_praksis\":\"VVM-reglerne kræver ikke, at tilladelsen regulerer alle forhold vurderet i redegørelsen; der er kun pligt til vilkår, der er en forudsætning for accept af projektet, og vilkår skal være proportionale og tilstrækkeligt præcise [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11] [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs11]. Et placeringsvilkår om, at vindmøller \\\"i al væsentlighed\\\" opstilles inden for lokalplanens og miljørapportens rammer, er for vagt og elastisk, og nævnet har slettet forbeholdet, mens placeringen i øvrigt ansås for tilstrækkeligt fastlagt via lokalplanens kortbilag og miljørapportens kort og koordinater [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11] [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs11].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11\",\"9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs11\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Ophævelse af afgørelser, når projektet ikke ønskes realiseret\",\"gaeldende_praksis\":\"Oplyser ansøger eller kommunen under klagesagen, at projektet ikke ønskes udnyttet eller realiseret, har nævnet ophævet de påklagede afgørelser – herunder en screeningsafgørelse og en indirekte afgørelse om, at projektet ikke var omfattet af VVM-reglerne – uden at realitetsbehandle klagen, idet det ikke fandtes aktuelt at tage stilling [319721bd-a96c-423c-b7e0-0089bb789f99#rs1] [cbdf07da-6b60-4d1f-a02a-9f7403b83775#rs1]. Ophævelsen er i begge sager ikke nærmere begrundet.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"cbdf07da-6b60-4d1f-a02a-9f7403b83775#rs1\",\"319721bd-a96c-423c-b7e0-0089bb789f99#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klageberettigelse ved VVM-tilladelser – afstand og påvirkning\",\"gaeldende_praksis\":\"Retlig interesse i en VVM-tilladelse kræver en vis tilknytning til nærområdet, hvor særligt afstanden mellem projekt og klagers ejendom sammenholdt med genevirkningerne tillægges betydning; der gælder intet fast afstandskrav, og der foretages en konkret vurdering. Kredsen af klageberettigede skal ikke givet afgrænses helt så snævert som i landzonesager, men en ideel interesse i natur og miljø er ikke tilstrækkelig. En ejer af et sommerhus ca. 12,5 km fra tre vindmøller på op til 149,9 meter var ikke klageberettiget, da generne ikke adskilte sig fra påvirkningen af en meget vid kreds [cd34fa1f-c39c-49ec-a41b-4a25e2c63bf3#rs2]. Praksis i input består af én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"cd34fa1f-c39c-49ec-a41b-4a25e2c63bf3#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Klagefristens start ved indirekte afgørelser efter planloven, der ikke er meddelt klager",
-   "gaeldende_praksis": "Er en indirekte afgørelse efter planloven hverken meddelt klager eller offentliggjort, regner nævnet klagefristen på 4 uger fra det tidspunkt, hvor klager har fået kendskab til afgørelsen [5ea70107-3afb-467a-8753-61db713e45eb#rs2]. I sagen blev tidspunktet fastsat til datoen for bygherrens annoncer i lokalaviser, hvoraf projektets omfang (møllernes effekt) fremgik. Det var ikke afgørende, at meddelelsen kun var sendt til ansøger. Nævnet betegner sin praksis om klagefrister som restriktiv, navnlig når der er andre parter med modstående interesser. For sent indgivne klager afvises normalt, også ved meget korte overskridelser. I sagen var fristen overskredet med godt en måned, og klagen blev afvist [5ea70107-3afb-467a-8753-61db713e45eb#rs2]. Praksis bygger på én afgørelse. Det er uafklaret, hvilke andre forhold end annoncer der kan udløse kendskab.",
+   "titel": "Opsættende virkning af klager over VVM-afgørelser efter den dagældende planlov",
+   "gaeldende_praksis": "Nævnet har konsekvent lagt til grund, at en klage over en VVM-afgørelse efter de dagældende planlovsregler som udgangspunkt ikke har opsættende virkning. Der skal foreligge særlige forhold for på et foreløbigt grundlag at fravige hovedreglen [06f09086-0737-486b-8fd4-f0994a689f70#rs2] [36b3d633-05e2-4fb9-9dcf-4d934f3abbbc#rs2] [584532cc-96f5-40f1-8799-d45df8e3cfa3#rs2] [5ad79969-fbc8-41a9-b34b-c96ba0f568d0#rs1]. Efter lovmotiverne beror vurderingen i første række på, om det er overvejende sandsynligt, at der foreligger en væsentlig overtrædelse af loven, og dernæst på risikoen for, at udnyttelse af tilladelsen vanskeliggør en fysisk lovliggørelse [81cff1b9-0f0c-4adb-b43f-8e7b523f1260#rs2] [6bbfe037-2b2c-4767-9eb3-2d0a038d69ab#rs2] [70457100-4d5c-44d3-8b6f-2beb7d0b1edf#rs2]. Som eksempel på særlige forhold nævnes, at det på forhånd må vurderes som åbenbart, at udnyttelse i klageperioden vil kunne medføre meget væsentlige og vanskeligt genoprettelige miljøproblemer [00659185-8044-4bc2-9cac-cf24f290c9bb#rs2] [08793b99-4bc8-45f9-958c-5f0ef55417d4#rs2] [2d68699c-1dd5-4aff-af1f-2b81ec28ff44#rs2]. Vurderingen foretages på grundlag af de umiddelbart tilgængelige oplysninger. I alle de foreliggende sager blev opsættende virkning nægtet. Afgørende har været: at miljøpåvirkningen (støj) kan bringes til ophør igen, hvis klager får medhold [00659185-8044-4bc2-9cac-cf24f290c9bb#rs2]; at myndigheden har forholdt sig til den påberåbte risiko, og at den udsatte lokalitet ligger uden for påvirkningsområdet [08793b99-4bc8-45f9-958c-5f0ef55417d4#rs2]; at relevante risikomyndigheder var hørt og havde afvist risiko for dominoeffekt [2d68699c-1dd5-4aff-af1f-2b81ec28ff44#rs2]; at klager alene generelt anførte vidtrækkende konsekvenser og uoprettelige skader [6bbfe037-2b2c-4767-9eb3-2d0a038d69ab#rs2]; at påberåbte mangler ved VVM-redegørelsen ikke gjorde en væsentlig overtrædelse overvejende sandsynlig, og at ansøger selv bærer risikoen ved udnyttelse under klagesagen [81cff1b9-0f0c-4adb-b43f-8e7b523f1260#rs2]; samt at oplysninger om jordforurening og støj ikke viste åbenbare, meget væsentlige miljøproblemer [70457100-4d5c-44d3-8b6f-2beb7d0b1edf#rs2]. Udsagnene indeholder ingen eksempler på, at opsættende virkning er tillagt.",
    "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen hviler alene på en afgørelse fra 2017 uden nyere bekræftelse i materialet.",
+   "styrke": "fast_praksis",
    "ledende": [
+    "00659185-8044-4bc2-9cac-cf24f290c9bb#rs2",
+    "08793b99-4bc8-45f9-958c-5f0ef55417d4#rs2",
+    "2d68699c-1dd5-4aff-af1f-2b81ec28ff44#rs2",
+    "81cff1b9-0f0c-4adb-b43f-8e7b523f1260#rs2"
+   ],
+   "stoettende": [
+    "06f09086-0737-486b-8fd4-f0994a689f70#rs2",
+    "36b3d633-05e2-4fb9-9dcf-4d934f3abbbc#rs2",
+    "584532cc-96f5-40f1-8799-d45df8e3cfa3#rs2",
+    "5ad79969-fbc8-41a9-b34b-c96ba0f568d0#rs1",
+    "6bbfe037-2b2c-4767-9eb3-2d0a038d69ab#rs2",
+    "70457100-4d5c-44d3-8b6f-2beb7d0b1edf#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-3e4d9a281a9f10aa5064-1"
+  },
+  {
+   "titel": "Prøvelsens omfang – retlig prøvelse af screeningsafgørelser og VVM-redegørelser",
+   "gaeldende_praksis": "Ved klager over kommunale screeningsafgørelser og VVM-redegørelser efter den dagældende planlov kan nævnet alene prøve retlige spørgsmål, dvs. lovligheds- og gyldighedsspørgsmål, herunder fortolkning af lovbestemmelser og overholdelse af forvaltningsretlige grundsætninger om saglighed, lighed og proportionalitet, men ikke myndighedens konkrete skøn, afvejning af hensyn eller afgørelsens hensigtsmæssighed og rimelighed i forhold til fx omboendes interesser [146c2452-141e-4023-b5d3-704c273a4d6f#rs2] [558f1771-1ad8-49f1-b9b0-01f70831b545#rs2] [c6522978-ed2f-47b4-b275-558f4d022a45#rs3] [3ff0b237-b9f4-4318-b523-ba83fcd6fcd3#rs3]. Det er et retligt spørgsmål, om VVM-afgørelsen er korrekt efter planloven og VVM-bekendtgørelsen, og om redegørelsens mindstekrav er opfyldt; VVM-reglerne stiller alene krav til beslutningsgrundlaget og procedurerne [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs1] [3ff0b237-b9f4-4318-b523-ba83fcd6fcd3#rs3]. Det samme gælder for screeningsafgørelser truffet af ministeren efter overtagelse af kommunale beføjelser, og krav om erstatning falder uden for prøvelsen [8e75be66-bddb-4c78-ae30-767321b14022#rs2]. En klage, der alene angår værditab og tab af herlighedsværdi, angår ikke et retligt spørgsmål og afvises [e30b3764-fc38-4c05-9574-0c770c94c14f#rs2]. Nævnet kan ikke påse, hvilket alternativ der bør vælges, men alene om alternativerne er belyst tilstrækkeligt som beslutningsgrundlag [ddec8b65-9426-486b-94e2-6e90046618b2#rs5]. Nævnet kan heller ikke i en VVM-sag efterprøve fremtidige afgørelser efter anden lovgivning eller spørgsmål om lokalplanoverensstemmelse, planhjemmel og ekspropriation, som hører under Planklagenævnet [ddec8b65-9426-486b-94e2-6e90046618b2#rs8]. Begrænsningen gælder ikke selve VVM-tilladelsen, som nævnet kan efterprøve fuldt ud, mens den tilhørende VVM-redegørelse alene prøves retligt, herunder om habitat- og fuglebeskyttelsesdirektivet er overholdt [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs1].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "e30b3764-fc38-4c05-9574-0c770c94c14f#rs2",
+    "9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs1",
+    "ddec8b65-9426-486b-94e2-6e90046618b2#rs5",
+    "558f1771-1ad8-49f1-b9b0-01f70831b545#rs2"
+   ],
+   "stoettende": [
+    "146c2452-141e-4023-b5d3-704c273a4d6f#rs2",
+    "1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs1",
+    "3ff0b237-b9f4-4318-b523-ba83fcd6fcd3#rs3",
+    "8e75be66-bddb-4c78-ae30-767321b14022#rs2",
+    "c6522978-ed2f-47b4-b275-558f4d022a45#rs3",
+    "ddec8b65-9426-486b-94e2-6e90046618b2#rs8"
+   ],
+   "afvigende": [],
+   "id": "pl-3e4d9a281a9f10aa5064-2"
+  },
+  {
+   "titel": "Screeningens tilstrækkelighed og projekters omfattethed af VVM-reglerne",
+   "gaeldende_praksis": "En screening er en foreløbig vurdering af, om en væsentlig miljøpåvirkning er påregnelig; der må accepteres et vist spillerum, og afgørelsen skal kunne træffes ret hurtigt på grundlag af foreliggende oplysninger og almene erfaringer, mens behov for mere indgående undersøgelser taler for VVM-pligt [3245098f-965f-48a2-bc40-0cdea8e6ecbf#rs3] [31280f37-92c2-4721-89ca-0688731b9e9f#rs1] [146c2452-141e-4023-b5d3-704c273a4d6f#rs3]. Nævnet har efter en samlet vurdering ikke tilsidesat kommunens vurdering, når screeningen var foretaget efter bilag 3-kriterierne, og projektet efter sine konkrete forhold ikke indikerede væsentlig påvirkning: et naturgenopretningsprojekt i overensstemmelse med den statslige planlægning [3245098f-965f-48a2-bc40-0cdea8e6ecbf#rs3]; en husstandsvindmølle på højst 25 meter ved eksisterende bebyggelse uden udpegede interesser, med overholdte støjkrav og begrænsede skyggetimer [31280f37-92c2-4721-89ca-0688731b9e9f#rs1]; og en vejforlængelse, hvor støj og trafik var vurderet (her uden nærmere begrundelse) [146c2452-141e-4023-b5d3-704c273a4d6f#rs3]. Omvendt er det et retligt spørgsmål, om et projekt er omfattet af VVM-reglerne; en udvidelse af et affaldsanlæg med øget støj og øget risiko for grundvandsforurening i OSD-område var omfattet af bilag 2, og da kommunen ikke havde truffet afgørelse efter VVM-reglerne, blev miljøgodkendelsen ophævet og hjemvist [895db098-9fcc-4ba3-929d-692728a99b22#rs3]. Praksis er sparsom og meget fakta-afhængig; begrundelserne er i flere tilfælde summariske. Bemærk, at udfaldet i [31280f37-92c2-4721-89ca-0688731b9e9f#rs1] er angivet som ophævelse, selv om screeningsvurderingen ikke blev tilsidesat, hvilket af udsagnet ikke kan forklares nærmere.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "3245098f-965f-48a2-bc40-0cdea8e6ecbf#rs3",
+    "31280f37-92c2-4721-89ca-0688731b9e9f#rs1",
+    "895db098-9fcc-4ba3-929d-692728a99b22#rs3"
+   ],
+   "stoettende": [
+    "146c2452-141e-4023-b5d3-704c273a4d6f#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-3e4d9a281a9f10aa5064-3"
+  },
+  {
+   "titel": "Klagefrist ved VVM-afgørelser – fristens begyndelse og restriktiv praksis",
+   "gaeldende_praksis": "Klagefristen er 4 uger. Er afgørelsen offentligt bekendtgjort, regnes fristen fra bekendtgørelsen [2277552f-85ea-4874-abeb-2a19ed350a65#rs2]. Er en indirekte afgørelse hverken meddelt klager eller offentliggjort, regnes fristen fra klagers kendskab, som nævnet har fastsat til datoen for bygherrens annoncer i lokalaviser, hvoraf projektets omfang fremgik [5ea70107-3afb-467a-8753-61db713e45eb#rs2]. Nævnets praksis er restriktiv, navnlig hvor der er andre parter med modstående interesser, og for sent indgivne klager afvises normalt også ved meget korte overskridelser – i ét tilfælde ved en overskridelse på én dag, hvor der var givet korrekt klagevejledning og ingen undskyldelige omstændigheder forelå [2277552f-85ea-4874-abeb-2a19ed350a65#rs2] [5ea70107-3afb-467a-8753-61db713e45eb#rs2].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "2277552f-85ea-4874-abeb-2a19ed350a65#rs2",
     "5ea70107-3afb-467a-8753-61db713e45eb#rs2"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-3e4d9a281a9f10aa5064-1",
-   "periode_fra": "2017-03-21",
-   "periode_til": "2017-03-21",
-   "senest_bekraeftet": "2017-03-21",
-   "lovskift_efter": []
+   "id": "pl-3e4d9a281a9f10aa5064-4"
   },
   {
-   "titel": "Opsættende virkning af klager over VVM-afgørelser efter planloven",
-   "gaeldende_praksis": "En klage efter planloven har som udgangspunkt ikke opsættende virkning. Med henvisning til lovmotiverne beror vurderingen i første række på to forhold: om det er overvejende sandsynligt, at der foreligger en væsentlig overtrædelse af loven, og om der er risiko for, at udnyttelse vanskeliggør fysisk lovliggørelse. Der skal foreligge særlige forhold, fx at det på forhånd må vurderes som åbenbart, at udnyttelse i klageperioden kan medføre meget væsentlige miljøproblemer [5ad79969-fbc8-41a9-b34b-c96ba0f568d0#rs1]. Udsagnet angiver alene målestokken. Det viser ikke, hvilket udfald den konkrete vurdering fik, og praksis er derfor sparsom.",
+   "titel": "Klage over VVM-redegørelse før endelig vedtagelse af planen",
+   "gaeldende_praksis": "Efter nævnets praksis kan der ikke klages over en VVM-redegørelse, før den plan, som redegørelsen knytter sig til, er endeligt vedtaget; klager over redegørelser til lokalplanforslag afvises derfor. Når planen er endeligt vedtaget, kan der klages over retlige spørgsmål [e6f2c972-f7ce-4c6d-abd0-2bbdb86a5fd9#rs1] [3ff0b237-b9f4-4318-b523-ba83fcd6fcd3#rs2]. De to afgørelser er truffet samme dag med enslydende begrundelse og henviser selv til fast praksis, men input indeholder ikke yderligere sager.",
    "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Målestokken er alene belyst ved en afgørelse fra 2017 uden nyere bekræftelse i materialet.",
+   "styrke": "begyndende",
    "ledende": [
-    "5ad79969-fbc8-41a9-b34b-c96ba0f568d0#rs1"
+    "e6f2c972-f7ce-4c6d-abd0-2bbdb86a5fd9#rs1"
+   ],
+   "stoettende": [
+    "3ff0b237-b9f4-4318-b523-ba83fcd6fcd3#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-3e4d9a281a9f10aa5064-5"
+  },
+  {
+   "titel": "Vilkår i VVM-tilladelser – præcision og forbeholdet \"i al væsentlighed\"",
+   "gaeldende_praksis": "VVM-reglerne kræver ikke, at tilladelsen regulerer alle forhold vurderet i redegørelsen; der er kun pligt til vilkår, der er en forudsætning for accept af projektet, og vilkår skal være proportionale og tilstrækkeligt præcise [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11] [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs11]. Et placeringsvilkår om, at vindmøller \"i al væsentlighed\" opstilles inden for lokalplanens og miljørapportens rammer, er for vagt og elastisk, og nævnet har slettet forbeholdet, mens placeringen i øvrigt ansås for tilstrækkeligt fastlagt via lokalplanens kortbilag og miljørapportens kort og koordinater [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11] [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs11].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11",
+    "9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs11"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-3e4d9a281a9f10aa5064-2",
-   "periode_fra": "2017-04-25",
-   "periode_til": "2017-04-25",
-   "senest_bekraeftet": "2017-04-25",
-   "lovskift_efter": []
+   "id": "pl-3e4d9a281a9f10aa5064-6"
   },
   {
-   "titel": "Vilkår i VVM-tilladelser – vilkårspligt, proportionalitet og bestemthed",
-   "gaeldende_praksis": "VVM-reglerne kræver ikke, at tilladelsen regulerer alle forhold, der er vurderet i miljøredegørelsen. Der er kun pligt til at fastsætte vilkår, som er en forudsætning for accept af projektet, og vilkårene skal være proportionale [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11]. Et vilkår om, at vindmøller \"i al væsentlighed\" skal opstilles inden for plangrundlagets rammer, er efter nævnets opfattelse for vagt og elastisk [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11]. Det gælder, selv om placeringen fremgik af lokalplanens kortbilag og af koordinater i miljørapporten. Klageren fik dog ikke medhold i sagen samlet set. Praksis bygger på én afgørelse om vindmøller.",
+   "titel": "Ophævelse af afgørelser, når projektet ikke ønskes realiseret",
+   "gaeldende_praksis": "Oplyser ansøger eller kommunen under klagesagen, at projektet ikke ønskes udnyttet eller realiseret, har nævnet ophævet de påklagede afgørelser – herunder en screeningsafgørelse og en indirekte afgørelse om, at projektet ikke var omfattet af VVM-reglerne – uden at realitetsbehandle klagen, idet det ikke fandtes aktuelt at tage stilling [319721bd-a96c-423c-b7e0-0089bb789f99#rs1] [cbdf07da-6b60-4d1f-a02a-9f7403b83775#rs1]. Ophævelsen er i begge sager ikke nærmere begrundet.",
    "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen hviler alene på en afgørelse fra 2017 uden nyere bekræftelse i materialet.",
+   "styrke": "begyndende",
    "ledende": [
-    "d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs11"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-3e4d9a281a9f10aa5064-3",
-   "periode_fra": "2017-11-14",
-   "periode_til": "2017-11-14",
-   "senest_bekraeftet": "2017-11-14",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Ophævelse af påklagede afgørelser, når ansøger ikke ønsker at udnytte dem",
-   "gaeldende_praksis": "Ansøger oplyste under klagesagen, at de påklagede afgørelser ikke ønskes udnyttet. Det drejede sig om et tillæg til en miljøgodkendelse og en afgørelse om ikke VVM-pligt. Nævnet ophævede afgørelserne alene på det grundlag og uden at behandle klagen i realiteten [319721bd-a96c-423c-b7e0-0089bb789f99#rs1]. Udsagnet er formuleret som en konkret afgørelse (\"i denne sag\"). Praksis er derfor sparsom, og det er uafklaret, om fremgangsmåden anvendes generelt.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen hviler alene på en afgørelse fra 2018 uden nyere bekræftelse i materialet.",
-   "ledende": [
+    "cbdf07da-6b60-4d1f-a02a-9f7403b83775#rs1",
     "319721bd-a96c-423c-b7e0-0089bb789f99#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-3e4d9a281a9f10aa5064-4",
-   "periode_fra": "2018-02-28",
-   "periode_til": "2018-02-28",
-   "senest_bekraeftet": "2018-02-28",
-   "lovskift_efter": []
+   "id": "pl-3e4d9a281a9f10aa5064-7"
+  },
+  {
+   "titel": "Klageberettigelse ved VVM-tilladelser – afstand og påvirkning",
+   "gaeldende_praksis": "Retlig interesse i en VVM-tilladelse kræver en vis tilknytning til nærområdet, hvor særligt afstanden mellem projekt og klagers ejendom sammenholdt med genevirkningerne tillægges betydning; der gælder intet fast afstandskrav, og der foretages en konkret vurdering. Kredsen af klageberettigede skal ikke givet afgrænses helt så snævert som i landzonesager, men en ideel interesse i natur og miljø er ikke tilstrækkelig. En ejer af et sommerhus ca. 12,5 km fra tre vindmøller på op til 149,9 meter var ikke klageberettiget, da generne ikke adskilte sig fra påvirkningen af en meget vid kreds [cd34fa1f-c39c-49ec-a41b-4a25e2c63bf3#rs2]. Praksis i input består af én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "cd34fa1f-c39c-49ec-a41b-4a25e2c63bf3#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-3e4d9a281a9f10aa5064-8"
   }
  ]
 }

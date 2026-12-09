@@ -6,135 +6,138 @@
   "key": "planloven § 15",
   "klynge": null
  },
- "antal_udsagn": 12,
+ "antal_udsagn": 13,
  "input_ids": [
-  "79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs2",
+  "19b61c46-26f0-431b-84ab-2d684f7da3d3#rs7",
+  "5896b73b-7081-456a-9c05-36e625267fa9#rs1",
+  "5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs6",
   "6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs1",
   "6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs2",
   "6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1",
-  "5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs6",
-  "5896b73b-7081-456a-9c05-36e625267fa9#rs1",
-  "948aa4e1-d47f-47a7-bf00-2b4f84491f3e#rs3",
   "731e0d9d-35b2-4c2d-9702-d5d411039395#rs4",
+  "79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs2",
   "8bdc4ac2-ba97-4743-a915-5790d802e1d4#rs9",
-  "a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs10",
+  "948aa4e1-d47f-47a7-bf00-2b4f84491f3e#rs3",
   "a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs9",
+  "a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs10",
   "fde6e6f8-b32a-411d-a0e4-2bf3b94b2b36#rs5"
  ],
- "input_hash": "ce44d1bd5bd9a814",
+ "input_hash": "306158f762daac75",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 5557,
-  "output_tokens": 5009,
+  "input_tokens": 7048,
+  "output_tokens": 5163,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Lokalplankatalogets udtømmende karakter og grænserne for nævnets prøvelse af lokalplanens indhold\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at planlovens § 15 udtømmende angiver, hvilke forhold der kan reguleres i en lokalplan [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs1][5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs6][fde6e6f8-b32a-411d-a0e4-2bf3b94b2b36#rs5]. Det har to konsekvenser. For det første er der ikke hjemmel til bestemmelser uden for kataloget, fx om stilleperioder; støjgrænser følger i stedet af miljøbeskyttelseslovgivningen og støjvejledningen [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs1]. For det andet stiller loven ikke krav om, at en lokalplan regulerer forhold som maksimal anvendelse eller åbningstider for et anlæg, som planen muliggør [5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs6]. Holder kommunen sig inden for kataloget, fx med bestemmelser om ejendommes størrelse, vej- og stiforhold, bygningers beliggenhed samt bebyggelsens omfang og udformning, er der hjemmel. Bygherren kan herefter udforme byggeriet frit inden for lokalplanens bindende bestemmelser [fde6e6f8-b32a-411d-a0e4-2bf3b94b2b36#rs5]. Nævnet prøver efter § 58, stk. 1, nr. 4, alene retlige spørgsmål. Det kan derfor efterprøve, om planen overskrider den retlige ramme, men ikke kommunens politiske skøn over, hvad der er udeladt [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs1]. Nævnet kan heller ikke selv fastsætte vilkår for en lokalplan, fordi det er kommunen, der vurderer hjemlen i § 15, stk. 2, og beslutter, om der skal fastsættes vilkår [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs2]. Klagere, der ønsker yderligere regulering i planen, får derfor ikke medhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Linjen er konsistent i afgørelser fra 2012-2017, men den nyeste afgørelse er fra 2017.\",\"ledende\":[\"6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs1\",\"fde6e6f8-b32a-411d-a0e4-2bf3b94b2b36#rs5\"],\"stoettende\":[\"79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs2\",\"5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs6\"],\"afvigende\":[]},{\"titel\":\"Varetagelse af støjhensyn i lokalplaner – krav til bestemmelsernes form\",\"gaeldende_praksis\":\"Efter nævnets praksis kan der ikke stilles krav om, at støjhensynet varetages på en bestemt måde. Det anses for tilstrækkeligt, at udnyttelsen af lokalplanområdet kun kan ske under overholdelse af Miljøstyrelsens vejledende grænseværdier, og det er op til kommunen at vurdere, hvilke foranstaltninger der er behov for [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1][731e0d9d-35b2-4c2d-9702-d5d411039395#rs4]. Udfaldet afhænger af, om planen udlægger støjbelastede arealer til støjfølsom anvendelse. Gør den det, skal bestemmelser om afskærmningsforanstaltninger m.v. efter § 15a, stk. 1, udtrykkeligt være formuleret som en betingelse for ibrugtagning af ny bebyggelse, fordi en lokalplan som udgangspunkt ikke kan pålægge handlepligt. En generel bestemmelse om, at bebyggelse skal indrettes, så beboerne beskyttes mod støj, er ikke nok, når henvisningen til vejledende grænseværdier kun står i en kommentar. Manglen er væsentlig og fører til ophævelse [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. En lokalplan for erhverv til lager-, transport- og produktionsformål er derimod hverken støjfølsom anvendelse eller byomdannelsesområde. Her var det tilstrækkeligt, at redegørelsen anførte, at virksomhederne til enhver tid skal overholde Miljøstyrelsens vejledende grænseværdier [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Linjen bygger på to afgørelser fra 2014 og 2016 uden nyere bekræftelse.\",\"ledende\":[\"6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1\",\"731e0d9d-35b2-4c2d-9702-d5d411039395#rs4\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Krav til præcision og detaljeringsgrad i lokalplanbestemmelser\",\"gaeldende_praksis\":\"Hvor lovgivningen kræver præcise angivelser i en lokalplan, efterprøver nævnet, om de er tilstrækkeligt klare og entydige. En lokalplan, der giver mulighed for butikker, skal efter § 15, stk. 8, præcist angive det maksimale bruttoetageareal for den enkelte butik og samlet til butiksformål. Kravet er ikke opfyldt, når arealerne er opgjort inklusive servicefunktioner, eller når planens bestemmelser angiver indbyrdes modstridende maksimale arealer, og det har ført til ophævelse [948aa4e1-d47f-47a7-bf00-2b4f84491f3e#rs3]. Kravet om præcis placering af vindmøller, som bl.a. skal sikre korrekte visualiseringer og støj- og skyggeberegninger, blev anset for opfyldt. Møllerne var angivet med signatur på kortbilag, og afstanden var oplyst, selv om planen tillod en variation på højst 5 % (ca. 24 m ved ca. 460 m afstand) [8bdc4ac2-ba97-4743-a915-5790d802e1d4#rs9]. Bonusvirkning efter § 15, stk. 4, forudsætter, at lokalplanen som minimum har den detaljeringsgrad, der ville være krævet ved en landzonetilladelse. Det afgøres af kommunen ved en konkret ansøgning og ikke abstrakt ved prøvelsen af planen [a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs10]. Praksis er sparsom, og hver afgørelse angår sin egen særregel.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Der er kun én afgørelse for hver delregel, alle fra 2015-2016, og vindmølleafgørelsen bygger på en dagældende bekendtgørelse fra 2014.\",\"ledende\":[\"948aa4e1-d47f-47a7-bf00-2b4f84491f3e#rs3\",\"8bdc4ac2-ba97-4743-a915-5790d802e1d4#rs9\"],\"stoettende\":[\"a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs10\"],\"afvigende\":[]},{\"titel\":\"Lokalplaners virkning over for tinglyste tilstandsservitutter\",\"gaeldende_praksis\":\"En tilstandsservitut ophæves kun ved lokalplan, hvis planen udtrykkeligt bestemmer det efter § 15, stk. 2, nr. 16. En omtale af servitutten i redegørelsen er ikke tilstrækkelig. Fortrængning efter § 18 kan kun ske i ganske særlige tilfælde og forudsætter indholdsmæssigt uforenelige bestemmelser, som ikke kan opfyldes samtidig. Ellers gælder servitutten ved siden af lokalplanen [a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs9]. I den konkrete sag henviste kommunen i en note til lokalplanen selv til servitutten.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Linjen bygger på en enkelt afgørelse fra 2016.\",\"ledende\":[\"a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs9\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Saglige planlægningsmæssige hensyn ved lokalplaner for konkrete projekter\",\"gaeldende_praksis\":\"En kommune kan udarbejde en lokalplan for at muliggøre et konkret projekt, når planen er båret af planlægningsmæssige hensyn. Planlovens formålsbestemmelse varetager et meget bredt formål. Nævnet fandt det en relevant planlægningsmæssig begrundelse at sikre udviklingsmuligheder for en eksisterende virksomhed kombineret med miljømæssige og trafikale hensyn, herunder trafikafvikling og afskærmning mod støj og lugt. Hensyn til fødevaresikkerhed ved planlægning for et slagteri var ikke usagligt [5896b73b-7081-456a-9c05-36e625267fa9#rs1]. I kystnærhedszonen anså nævnet planlægning for udvidelse af en eksisterende havn for at opfylde kravet om en planlægningsmæssig og funktionel begrundelse. Ved vurderingen af høj bebyggelse lagde nævnet vægt på, at højden var begrundet, at den visuelle påvirkning var belyst med visualiseringer, og at området allerede var præget af højt byggeri [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs2]. Praksis er sparsom og meget konkret.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Linjen bygger på få afgørelser fra 2014 uden nyere bekræftelse.\",\"ledende\":[\"5896b73b-7081-456a-9c05-36e625267fa9#rs1\"],\"stoettende\":[\"6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs2\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Lokalplankatalogets udtømmende karakter og nævnets prøvelse af lokalplanens indhold\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at planlovens § 15, særligt stk. 2, udtømmende angiver, hvad der kan fastsættes bestemmelser om i en lokalplan [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs1] [5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs6] [fde6e6f8-b32a-411d-a0e4-2bf3b94b2b36#rs5]. Kataloget giver derfor ikke hjemmel til bestemmelser om stilleperioder. Støjgrænser for virksomheder følger i stedet af miljøbeskyttelseslovgivningen og støjvejledningen [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs1]. Planloven kræver heller ikke, at en lokalplan indeholder retningslinjer for maksimal anvendelse eller åbningstider for et anlæg, som planen muliggør, fx en multihal; en lokalplan skal oplyse om formål og retsvirkninger [5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs6]. Bestemmelser om ejendommes størrelse, vej- og stiforhold, bygningers beliggenhed og bebyggelsens omfang og udformning, herunder placering i forhold til naboer, har derimod hjemmel i § 15, stk. 2, nr. 3, 4, 6 og 7. Bygherren kan udforme byggeriet frit inden for lokalplanens bindende bestemmelser [fde6e6f8-b32a-411d-a0e4-2bf3b94b2b36#rs5]. Nævnet prøver alene retlige spørgsmål. Det kan efterprøve, om lokalplanen overskrider den retlige ramme, men ikke kommunens politiske skøn over, hvad der er udeladt af planen [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs1]. Nævnet kan heller ikke selv fastsætte vilkår for en lokalplan; det er kommunen som planmyndighed, der vurderer hjemlen i § 15, stk. 2, og beslutter, om der skal fastsættes bestemmelser [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs2]. Klager, der ønsker yderligere regulering i planen, får derfor typisk ikke medhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs1\",\"fde6e6f8-b32a-411d-a0e4-2bf3b94b2b36#rs5\"],\"stoettende\":[\"5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs6\",\"79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs2\"],\"afvigende\":[]},{\"titel\":\"Lokalplanens bonusvirkning i forhold til landzonetilladelse (§ 15, stk. 4)\",\"gaeldende_praksis\":\"En landzonelokalplan kan erstatte nødvendige landzonetilladelser, men kun hvis den udtrykkeligt angiver, hvilke tilladelser der anses for meddelt. Lokalplanens beskrivelse skal opfylde de betingelser, der ville kræves i en landzonetilladelse. Foranstaltninger, der ikke udtrykkeligt er reguleret, kræver særskilt landzonetilladelse, som kan påklages til nævnet [19b61c46-26f0-431b-84ab-2d684f7da3d3#rs7]. Det gælder fx terrænregulering ud over den regulering på +/- 1 meter, som planen fastsatte, i en sag hvor golfbanens endelige udformning ikke var kendt, og hvor planen selv forudsatte supplerende landzonetilladelser [19b61c46-26f0-431b-84ab-2d684f7da3d3#rs7]. Bonusvirkning forudsætter en detaljeringsgrad, der mindst svarer til den præcision, der kræves ved en landzonetilladelse. Om virkningen indtræder for et konkret projekt, tager kommunen stilling til ved en konkret ansøgning, også når planen indeholder en generel bonusbestemmelse [a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs10]. Udfaldet afhænger således af lokalplanens konkrete præcision i forhold til det enkelte projekt. Begge udsagn har kun supplerende vægt i deres afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"19b61c46-26f0-431b-84ab-2d684f7da3d3#rs7\",\"a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs10\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Varetagelse af støjhensyn i lokalplaner\",\"gaeldende_praksis\":\"Efter nævnets praksis kan der ikke stilles krav om, at støjhensyn varetages på en bestemt måde. Det anses som udgangspunkt for tilstrækkeligt, at udnyttelsen af lokalplanområdet kun kan ske under overholdelse af Miljøstyrelsens vejledende grænseværdier, og det er op til kommunen at vurdere, hvilke foranstaltninger der er behov for [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4] [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. Det afgørende er, om planen udlægger støjbelastede arealer til støjfølsom anvendelse. For et erhvervsområde til lager-, transport- og produktionsformål, som ikke er støjfølsom anvendelse eller byomdannelsesområde, finder § 15a, stk. 1, og § 16, stk. 6, ikke anvendelse. En redegørelse om, at virksomheder skal overholde de vejledende grænseværdier, er da tilstrækkelig [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4]. Udlægges støjbelastede arealer derimod til støjfølsom anvendelse, skal lokalplanen efter § 15a, stk. 1, udtrykkeligt indeholde en betingelse for ibrugtagning af ny bebyggelse om sikring mod støjgener. Begrundelsen er, at en lokalplan som udgangspunkt ikke kan pålægge handlepligt [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. En generel bestemmelse om, at bebyggelse skal indrettes, så beboere beskyttes mod støj, er ikke nok, og det gælder også, når henvisningen til vejledningerne kun står i en kommentar. Manglen er væsentlig og fører til ophævelse [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1\",\"731e0d9d-35b2-4c2d-9702-d5d411039395#rs4\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Krav om præcis angivelse af bruttoetageareal til butiksformål (§ 15, stk. 8)\",\"gaeldende_praksis\":\"En lokalplan, der giver mulighed for butikker, skal præcist angive det maksimale bruttoetageareal for den enkelte butik og det samlede maksimale bruttoetageareal til butiksformål. Kravet er ikke opfyldt, når arealerne er opgjort inklusive servicefunktioner, eller når planens bestemmelser angiver indbyrdes modstridende maksimale arealer, i sagen 200 m2 og 500 m2. Kan der ikke udledes et præcist maksimum, er planen ugyldig og ophæves [948aa4e1-d47f-47a7-bf00-2b4f84491f3e#rs3]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"948aa4e1-d47f-47a7-bf00-2b4f84491f3e#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Krav om præcis placering af vindmøller i lokalplan\",\"gaeldende_praksis\":\"Kravet om præcis placering af vindmøller skal bl.a. sikre korrekte visualiseringer og støj- og skyggeberegninger. Nævnet anså kravet for opfyldt, når møllerne var angivet med signatur på kortbilag og afstanden mellem dem var oplyst (ca. 460 m). Det gjaldt, selv om planen tillod en variation i den indbyrdes afstand på højst 5 % (ca. 24 m) [8bdc4ac2-ba97-4743-a915-5790d802e1d4#rs9]. Praksis bygger på én afgørelse, og det er uafklaret, hvor stor en variation der kan accepteres.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"8bdc4ac2-ba97-4743-a915-5790d802e1d4#rs9\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Saglige planlægningsmæssige hensyn ved lokalplan for konkret projekt\",\"gaeldende_praksis\":\"En kommune kan udarbejde en lokalplan for at muliggøre et konkret projekt, når planen er båret af planlægningsmæssige hensyn. Planlovens formålsbestemmelse varetager et meget bredt formål. Nævnet fandt, at sikring af udviklingsmuligheder for en eksisterende virksomhed, her et slagteri, kombineret med miljømæssige og trafikale hensyn er en relevant planlægningsmæssig begrundelse. Hensynet til fødevaresikkerhed, varetaget ved at hindre fri passage gennem slagteriområdet, var ikke usagligt [5896b73b-7081-456a-9c05-36e625267fa9#rs1]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"5896b73b-7081-456a-9c05-36e625267fa9#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Lokalplaners forhold til tinglyste tilstandsservitutter\",\"gaeldende_praksis\":\"En tilstandsservitut ophæves kun ved lokalplan, hvis lokalplanen udtrykkeligt bestemmer det. At servitutten kun er omtalt i redegørelsen, er ikke tilstrækkeligt. Fortrængning efter § 18 kan kun ske i ganske særlige tilfælde og forudsætter indholdsmæssigt uforenelige bestemmelser, som ikke kan opfyldes samtidig. Ellers gælder servitutten ved siden af lokalplanen [a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs9]. Praksis bygger på ét supplerende udsagn.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs9\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Lokalplan for havneudvidelse i kystnærhedszonen\",\"gaeldende_praksis\":\"Planlægning for havne opfylder kravet om en planlægningsmæssig og funktionel begrundelse for nye anlæg i kystnærhedszonen. Ved vurderingen efter § 16 af høj bebyggelse lagde nævnet vægt på tre forhold: der var givet en begrundelse for den tilladte højde, den visuelle påvirkning var belyst med visualiseringer, og området allerede var præget af højt, visuelt dominerende byggeri (industripark med 50 m byggehøjde) [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs2]. Praksis bygger på én afgørelse og afhænger af de konkrete forhold i området.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Lokalplankatalogets udtømmende karakter og grænserne for nævnets prøvelse af lokalplanens indhold",
-   "gaeldende_praksis": "Nævnet lægger til grund, at planlovens § 15 udtømmende angiver, hvilke forhold der kan reguleres i en lokalplan [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs1][5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs6][fde6e6f8-b32a-411d-a0e4-2bf3b94b2b36#rs5]. Det har to konsekvenser. For det første er der ikke hjemmel til bestemmelser uden for kataloget, fx om stilleperioder; støjgrænser følger i stedet af miljøbeskyttelseslovgivningen og støjvejledningen [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs1]. For det andet stiller loven ikke krav om, at en lokalplan regulerer forhold som maksimal anvendelse eller åbningstider for et anlæg, som planen muliggør [5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs6]. Holder kommunen sig inden for kataloget, fx med bestemmelser om ejendommes størrelse, vej- og stiforhold, bygningers beliggenhed samt bebyggelsens omfang og udformning, er der hjemmel. Bygherren kan herefter udforme byggeriet frit inden for lokalplanens bindende bestemmelser [fde6e6f8-b32a-411d-a0e4-2bf3b94b2b36#rs5]. Nævnet prøver efter § 58, stk. 1, nr. 4, alene retlige spørgsmål. Det kan derfor efterprøve, om planen overskrider den retlige ramme, men ikke kommunens politiske skøn over, hvad der er udeladt [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs1]. Nævnet kan heller ikke selv fastsætte vilkår for en lokalplan, fordi det er kommunen, der vurderer hjemlen i § 15, stk. 2, og beslutter, om der skal fastsættes vilkår [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs2]. Klagere, der ønsker yderligere regulering i planen, får derfor ikke medhold.",
+   "titel": "Lokalplankatalogets udtømmende karakter og nævnets prøvelse af lokalplanens indhold",
+   "gaeldende_praksis": "Nævnet lægger til grund, at planlovens § 15, særligt stk. 2, udtømmende angiver, hvad der kan fastsættes bestemmelser om i en lokalplan [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs1] [5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs6] [fde6e6f8-b32a-411d-a0e4-2bf3b94b2b36#rs5]. Kataloget giver derfor ikke hjemmel til bestemmelser om stilleperioder. Støjgrænser for virksomheder følger i stedet af miljøbeskyttelseslovgivningen og støjvejledningen [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs1]. Planloven kræver heller ikke, at en lokalplan indeholder retningslinjer for maksimal anvendelse eller åbningstider for et anlæg, som planen muliggør, fx en multihal; en lokalplan skal oplyse om formål og retsvirkninger [5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs6]. Bestemmelser om ejendommes størrelse, vej- og stiforhold, bygningers beliggenhed og bebyggelsens omfang og udformning, herunder placering i forhold til naboer, har derimod hjemmel i § 15, stk. 2, nr. 3, 4, 6 og 7. Bygherren kan udforme byggeriet frit inden for lokalplanens bindende bestemmelser [fde6e6f8-b32a-411d-a0e4-2bf3b94b2b36#rs5]. Nævnet prøver alene retlige spørgsmål. Det kan efterprøve, om lokalplanen overskrider den retlige ramme, men ikke kommunens politiske skøn over, hvad der er udeladt af planen [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs1]. Nævnet kan heller ikke selv fastsætte vilkår for en lokalplan; det er kommunen som planmyndighed, der vurderer hjemlen i § 15, stk. 2, og beslutter, om der skal fastsættes bestemmelser [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs2]. Klager, der ønsker yderligere regulering i planen, får derfor typisk ikke medhold.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Linjen er konsistent i afgørelser fra 2012-2017, men den nyeste afgørelse er fra 2017.",
    "ledende": [
     "6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs1",
     "fde6e6f8-b32a-411d-a0e4-2bf3b94b2b36#rs5"
    ],
    "stoettende": [
-    "79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs2",
-    "5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs6"
+    "5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs6",
+    "79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs2"
    ],
    "afvigende": [],
-   "id": "pl-452b15742a0c6db2d139-1",
-   "periode_fra": "2012-06-12",
-   "periode_til": "2017-01-30",
-   "senest_bekraeftet": "2017-01-30",
-   "lovskift_efter": []
+   "id": "pl-452b15742a0c6db2d139-1"
   },
   {
-   "titel": "Varetagelse af støjhensyn i lokalplaner – krav til bestemmelsernes form",
-   "gaeldende_praksis": "Efter nævnets praksis kan der ikke stilles krav om, at støjhensynet varetages på en bestemt måde. Det anses for tilstrækkeligt, at udnyttelsen af lokalplanområdet kun kan ske under overholdelse af Miljøstyrelsens vejledende grænseværdier, og det er op til kommunen at vurdere, hvilke foranstaltninger der er behov for [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1][731e0d9d-35b2-4c2d-9702-d5d411039395#rs4]. Udfaldet afhænger af, om planen udlægger støjbelastede arealer til støjfølsom anvendelse. Gør den det, skal bestemmelser om afskærmningsforanstaltninger m.v. efter § 15a, stk. 1, udtrykkeligt være formuleret som en betingelse for ibrugtagning af ny bebyggelse, fordi en lokalplan som udgangspunkt ikke kan pålægge handlepligt. En generel bestemmelse om, at bebyggelse skal indrettes, så beboerne beskyttes mod støj, er ikke nok, når henvisningen til vejledende grænseværdier kun står i en kommentar. Manglen er væsentlig og fører til ophævelse [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. En lokalplan for erhverv til lager-, transport- og produktionsformål er derimod hverken støjfølsom anvendelse eller byomdannelsesområde. Her var det tilstrækkeligt, at redegørelsen anførte, at virksomhederne til enhver tid skal overholde Miljøstyrelsens vejledende grænseværdier [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4].",
+   "titel": "Lokalplanens bonusvirkning i forhold til landzonetilladelse (§ 15, stk. 4)",
+   "gaeldende_praksis": "En landzonelokalplan kan erstatte nødvendige landzonetilladelser, men kun hvis den udtrykkeligt angiver, hvilke tilladelser der anses for meddelt. Lokalplanens beskrivelse skal opfylde de betingelser, der ville kræves i en landzonetilladelse. Foranstaltninger, der ikke udtrykkeligt er reguleret, kræver særskilt landzonetilladelse, som kan påklages til nævnet [19b61c46-26f0-431b-84ab-2d684f7da3d3#rs7]. Det gælder fx terrænregulering ud over den regulering på +/- 1 meter, som planen fastsatte, i en sag hvor golfbanens endelige udformning ikke var kendt, og hvor planen selv forudsatte supplerende landzonetilladelser [19b61c46-26f0-431b-84ab-2d684f7da3d3#rs7]. Bonusvirkning forudsætter en detaljeringsgrad, der mindst svarer til den præcision, der kræves ved en landzonetilladelse. Om virkningen indtræder for et konkret projekt, tager kommunen stilling til ved en konkret ansøgning, også når planen indeholder en generel bonusbestemmelse [a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs10]. Udfaldet afhænger således af lokalplanens konkrete præcision i forhold til det enkelte projekt. Begge udsagn har kun supplerende vægt i deres afgørelser.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Linjen bygger på to afgørelser fra 2014 og 2016 uden nyere bekræftelse.",
+   "ledende": [
+    "19b61c46-26f0-431b-84ab-2d684f7da3d3#rs7",
+    "a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs10"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-452b15742a0c6db2d139-2"
+  },
+  {
+   "titel": "Varetagelse af støjhensyn i lokalplaner",
+   "gaeldende_praksis": "Efter nævnets praksis kan der ikke stilles krav om, at støjhensyn varetages på en bestemt måde. Det anses som udgangspunkt for tilstrækkeligt, at udnyttelsen af lokalplanområdet kun kan ske under overholdelse af Miljøstyrelsens vejledende grænseværdier, og det er op til kommunen at vurdere, hvilke foranstaltninger der er behov for [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4] [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. Det afgørende er, om planen udlægger støjbelastede arealer til støjfølsom anvendelse. For et erhvervsområde til lager-, transport- og produktionsformål, som ikke er støjfølsom anvendelse eller byomdannelsesområde, finder § 15a, stk. 1, og § 16, stk. 6, ikke anvendelse. En redegørelse om, at virksomheder skal overholde de vejledende grænseværdier, er da tilstrækkelig [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4]. Udlægges støjbelastede arealer derimod til støjfølsom anvendelse, skal lokalplanen efter § 15a, stk. 1, udtrykkeligt indeholde en betingelse for ibrugtagning af ny bebyggelse om sikring mod støjgener. Begrundelsen er, at en lokalplan som udgangspunkt ikke kan pålægge handlepligt [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. En generel bestemmelse om, at bebyggelse skal indrettes, så beboere beskyttes mod støj, er ikke nok, og det gælder også, når henvisningen til vejledningerne kun står i en kommentar. Manglen er væsentlig og fører til ophævelse [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1].",
+   "udvikling": null,
+   "styrke": "begyndende",
    "ledende": [
     "6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1",
     "731e0d9d-35b2-4c2d-9702-d5d411039395#rs4"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-452b15742a0c6db2d139-2",
-   "periode_fra": "2014-06-06",
-   "periode_til": "2016-03-18",
-   "senest_bekraeftet": "2016-03-18",
-   "lovskift_efter": []
+   "id": "pl-452b15742a0c6db2d139-3"
   },
   {
-   "titel": "Krav til præcision og detaljeringsgrad i lokalplanbestemmelser",
-   "gaeldende_praksis": "Hvor lovgivningen kræver præcise angivelser i en lokalplan, efterprøver nævnet, om de er tilstrækkeligt klare og entydige. En lokalplan, der giver mulighed for butikker, skal efter § 15, stk. 8, præcist angive det maksimale bruttoetageareal for den enkelte butik og samlet til butiksformål. Kravet er ikke opfyldt, når arealerne er opgjort inklusive servicefunktioner, eller når planens bestemmelser angiver indbyrdes modstridende maksimale arealer, og det har ført til ophævelse [948aa4e1-d47f-47a7-bf00-2b4f84491f3e#rs3]. Kravet om præcis placering af vindmøller, som bl.a. skal sikre korrekte visualiseringer og støj- og skyggeberegninger, blev anset for opfyldt. Møllerne var angivet med signatur på kortbilag, og afstanden var oplyst, selv om planen tillod en variation på højst 5 % (ca. 24 m ved ca. 460 m afstand) [8bdc4ac2-ba97-4743-a915-5790d802e1d4#rs9]. Bonusvirkning efter § 15, stk. 4, forudsætter, at lokalplanen som minimum har den detaljeringsgrad, der ville være krævet ved en landzonetilladelse. Det afgøres af kommunen ved en konkret ansøgning og ikke abstrakt ved prøvelsen af planen [a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs10]. Praksis er sparsom, og hver afgørelse angår sin egen særregel.",
+   "titel": "Krav om præcis angivelse af bruttoetageareal til butiksformål (§ 15, stk. 8)",
+   "gaeldende_praksis": "En lokalplan, der giver mulighed for butikker, skal præcist angive det maksimale bruttoetageareal for den enkelte butik og det samlede maksimale bruttoetageareal til butiksformål. Kravet er ikke opfyldt, når arealerne er opgjort inklusive servicefunktioner, eller når planens bestemmelser angiver indbyrdes modstridende maksimale arealer, i sagen 200 m2 og 500 m2. Kan der ikke udledes et præcist maksimum, er planen ugyldig og ophæves [948aa4e1-d47f-47a7-bf00-2b4f84491f3e#rs3]. Praksis bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Der er kun én afgørelse for hver delregel, alle fra 2015-2016, og vindmølleafgørelsen bygger på en dagældende bekendtgørelse fra 2014.",
    "ledende": [
-    "948aa4e1-d47f-47a7-bf00-2b4f84491f3e#rs3",
+    "948aa4e1-d47f-47a7-bf00-2b4f84491f3e#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-452b15742a0c6db2d139-4"
+  },
+  {
+   "titel": "Krav om præcis placering af vindmøller i lokalplan",
+   "gaeldende_praksis": "Kravet om præcis placering af vindmøller skal bl.a. sikre korrekte visualiseringer og støj- og skyggeberegninger. Nævnet anså kravet for opfyldt, når møllerne var angivet med signatur på kortbilag og afstanden mellem dem var oplyst (ca. 460 m). Det gjaldt, selv om planen tillod en variation i den indbyrdes afstand på højst 5 % (ca. 24 m) [8bdc4ac2-ba97-4743-a915-5790d802e1d4#rs9]. Praksis bygger på én afgørelse, og det er uafklaret, hvor stor en variation der kan accepteres.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
     "8bdc4ac2-ba97-4743-a915-5790d802e1d4#rs9"
    ],
-   "stoettende": [
-    "a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs10"
-   ],
+   "stoettende": [],
    "afvigende": [],
-   "id": "pl-452b15742a0c6db2d139-3",
-   "periode_fra": "2015-12-08",
-   "periode_til": "2016-08-26",
-   "senest_bekraeftet": "2016-08-26",
-   "lovskift_efter": []
+   "id": "pl-452b15742a0c6db2d139-5"
   },
   {
-   "titel": "Lokalplaners virkning over for tinglyste tilstandsservitutter",
-   "gaeldende_praksis": "En tilstandsservitut ophæves kun ved lokalplan, hvis planen udtrykkeligt bestemmer det efter § 15, stk. 2, nr. 16. En omtale af servitutten i redegørelsen er ikke tilstrækkelig. Fortrængning efter § 18 kan kun ske i ganske særlige tilfælde og forudsætter indholdsmæssigt uforenelige bestemmelser, som ikke kan opfyldes samtidig. Ellers gælder servitutten ved siden af lokalplanen [a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs9]. I den konkrete sag henviste kommunen i en note til lokalplanen selv til servitutten.",
+   "titel": "Saglige planlægningsmæssige hensyn ved lokalplan for konkret projekt",
+   "gaeldende_praksis": "En kommune kan udarbejde en lokalplan for at muliggøre et konkret projekt, når planen er båret af planlægningsmæssige hensyn. Planlovens formålsbestemmelse varetager et meget bredt formål. Nævnet fandt, at sikring af udviklingsmuligheder for en eksisterende virksomhed, her et slagteri, kombineret med miljømæssige og trafikale hensyn er en relevant planlægningsmæssig begrundelse. Hensynet til fødevaresikkerhed, varetaget ved at hindre fri passage gennem slagteriområdet, var ikke usagligt [5896b73b-7081-456a-9c05-36e625267fa9#rs1]. Praksis bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Linjen bygger på en enkelt afgørelse fra 2016.",
+   "ledende": [
+    "5896b73b-7081-456a-9c05-36e625267fa9#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-452b15742a0c6db2d139-6"
+  },
+  {
+   "titel": "Lokalplaners forhold til tinglyste tilstandsservitutter",
+   "gaeldende_praksis": "En tilstandsservitut ophæves kun ved lokalplan, hvis lokalplanen udtrykkeligt bestemmer det. At servitutten kun er omtalt i redegørelsen, er ikke tilstrækkeligt. Fortrængning efter § 18 kan kun ske i ganske særlige tilfælde og forudsætter indholdsmæssigt uforenelige bestemmelser, som ikke kan opfyldes samtidig. Ellers gælder servitutten ved siden af lokalplanen [a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs9]. Praksis bygger på ét supplerende udsagn.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
    "ledende": [
     "a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs9"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-452b15742a0c6db2d139-4",
-   "periode_fra": "2016-08-26",
-   "periode_til": "2016-08-26",
-   "senest_bekraeftet": "2016-08-26",
-   "lovskift_efter": []
+   "id": "pl-452b15742a0c6db2d139-7"
   },
   {
-   "titel": "Saglige planlægningsmæssige hensyn ved lokalplaner for konkrete projekter",
-   "gaeldende_praksis": "En kommune kan udarbejde en lokalplan for at muliggøre et konkret projekt, når planen er båret af planlægningsmæssige hensyn. Planlovens formålsbestemmelse varetager et meget bredt formål. Nævnet fandt det en relevant planlægningsmæssig begrundelse at sikre udviklingsmuligheder for en eksisterende virksomhed kombineret med miljømæssige og trafikale hensyn, herunder trafikafvikling og afskærmning mod støj og lugt. Hensyn til fødevaresikkerhed ved planlægning for et slagteri var ikke usagligt [5896b73b-7081-456a-9c05-36e625267fa9#rs1]. I kystnærhedszonen anså nævnet planlægning for udvidelse af en eksisterende havn for at opfylde kravet om en planlægningsmæssig og funktionel begrundelse. Ved vurderingen af høj bebyggelse lagde nævnet vægt på, at højden var begrundet, at den visuelle påvirkning var belyst med visualiseringer, og at området allerede var præget af højt byggeri [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs2]. Praksis er sparsom og meget konkret.",
+   "titel": "Lokalplan for havneudvidelse i kystnærhedszonen",
+   "gaeldende_praksis": "Planlægning for havne opfylder kravet om en planlægningsmæssig og funktionel begrundelse for nye anlæg i kystnærhedszonen. Ved vurderingen efter § 16 af høj bebyggelse lagde nævnet vægt på tre forhold: der var givet en begrundelse for den tilladte højde, den visuelle påvirkning var belyst med visualiseringer, og området allerede var præget af højt, visuelt dominerende byggeri (industripark med 50 m byggehøjde) [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs2]. Praksis bygger på én afgørelse og afhænger af de konkrete forhold i området.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Linjen bygger på få afgørelser fra 2014 uden nyere bekræftelse.",
    "ledende": [
-    "5896b73b-7081-456a-9c05-36e625267fa9#rs1"
-   ],
-   "stoettende": [
     "6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs2"
    ],
+   "stoettende": [],
    "afvigende": [],
-   "id": "pl-452b15742a0c6db2d139-5",
-   "periode_fra": "2014-02-05",
-   "periode_til": "2014-09-30",
-   "senest_bekraeftet": "2014-09-30",
-   "lovskift_efter": []
+   "id": "pl-452b15742a0c6db2d139-8"
   }
  ]
 }

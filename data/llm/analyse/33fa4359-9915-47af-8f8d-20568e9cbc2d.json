@@ -37,7 +37,7 @@
   "udfald": "Ikke medhold (stadfæstelse); klagen over kommuneplanen indgivet for sent",
   "projekttype": "lokalplan for dagligvarebutik og serviceerhverv",
   "klagertyper": [
-   "ukendt"
+   "virksomhed"
   ],
   "retsspoergsmaal": [
    {
@@ -179,9 +179,8 @@
     {
      "raw": "dagældende lov om miljøvurdering af planer og programmer bilag 2",
      "retsakt_key": "miljøvurderingsloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 2",
+     "key": "miljøvurderingsloven bilag 2"
     },
     {
      "raw": "planloven § 58, stk. 1, nr. 4",
@@ -196,5 +195,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "llm:claude-haiku-5-5"
 }

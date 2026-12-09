@@ -1,0 +1,72 @@
+{
+ "id": "pl-b1451f8ab5e5ea151769",
+ "gruppe": {
+  "navn": "bestemmelse:miljøvurderingsbekendtgørelsen § 3",
+  "type": "bestemmelse",
+  "key": "miljøvurderingsbekendtgørelsen § 3",
+  "klynge": null
+ },
+ "antal_udsagn": 5,
+ "input_ids": [
+  "366af208-89cc-4bd9-8396-9f6b8fc3a1f9#rs2",
+  "557c8daa-4a85-4d73-8cfc-00f45f12ae42#rs1",
+  "70506e36-aa55-40c9-9fcd-68de17b8edd4#rs1",
+  "8f9205cb-6e5c-41ed-a96f-4591b4f639cc#rs1",
+  "b12a11c2-23f0-4a69-80d7-8edbc6967ae4#rs1"
+ ],
+ "input_hash": "12fbe517ba27095c",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 3096,
+  "output_tokens": 2501,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Kompetent myndighed efter miljøvurderingsbekendtgørelsen § 3 og klage over en ikke-kompetent myndigheds manglende miljøvurderingsafgørelse\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at kun afgørelser i forvaltningsretlig forstand, der er truffet efter miljøvurderingsloven, kan påklages efter lovens § 49, stk. 1 [70506e36-aa55-40c9-9fcd-68de17b8edd4#rs1] [8f9205cb-6e5c-41ed-a96f-4591b4f639cc#rs1] [b12a11c2-23f0-4a69-80d7-8edbc6967ae4#rs1]. Har en myndighed alene truffet afgørelse efter anden lovgivning, og er den ikke kompetent myndighed efter miljøvurderingsloven, kan dens manglende stillingtagen efter miljøvurderingsloven ikke påklages, og klagen afvises. Hvem der er kompetent, afgøres efter kompetencereglerne. Kommunalbestyrelsen er som udgangspunkt myndighed for projekter på land, og kompetencen ligger kun hos Miljøstyrelsen, hvis projektet falder ind under en af undtagelserne i miljøvurderingsbekendtgørelsens § 3. Det gælder fx, hvis Miljøstyrelsen har godkendelseskompetencen efter miljøbeskyttelseslovens § 40 [70506e36-aa55-40c9-9fcd-68de17b8edd4#rs1], eller hvis staten er bygherre [8f9205cb-6e5c-41ed-a96f-4591b4f639cc#rs1]. Princippet gælder begge veje. En kommune, der kun har meddelt landzonetilladelse eller lokalplandispensation, er ikke kompetent, når Miljøstyrelsen er VVM-myndighed [70506e36-aa55-40c9-9fcd-68de17b8edd4#rs1] [8f9205cb-6e5c-41ed-a96f-4591b4f639cc#rs1]. Omvendt er Miljøstyrelsen ikke kompetent, når den kun har dispenseret efter skovloven til et skovgræsningsprojekt, der ikke falder ind under undtagelserne [b12a11c2-23f0-4a69-80d7-8edbc6967ae4#rs1]. Afgørende fakta er, (1) hvilken lovgivning den påklagede afgørelse er truffet efter, (2) om myndigheden faktisk har truffet afgørelse efter miljøvurderingsloven, og (3) om projektet efter § 3 hører under kommunen eller Miljøstyrelsen. Det sidste kan bero på bygherrens status, på godkendelseskompetencen efter miljøbeskyttelsesloven og på myndighedernes egne oplysninger om kompetencefordelingen. Klageren må i stedet rette sig mod den kompetente myndigheds eventuelle afgørelse. Nævnet havde fx tidligere behandlet Miljøstyrelsens screeningsafgørelse i statssagen [8f9205cb-6e5c-41ed-a96f-4591b4f639cc#rs1].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"8f9205cb-6e5c-41ed-a96f-4591b4f639cc#rs1\",\"b12a11c2-23f0-4a69-80d7-8edbc6967ae4#rs1\"],\"stoettende\":[\"70506e36-aa55-40c9-9fcd-68de17b8edd4#rs1\"],\"afvigende\":[]},{\"titel\":\"Tilsynsmyndighedens stillingtagen til overholdelse af en § 25-tilladelse som påklagelig afgørelse\",\"gaeldende_praksis\":\"Når en tilsynsmyndighed tager stilling til, om et projekt er udført i overensstemmelse med forudsætningerne i en § 25-tilladelse, er det en afgørelse efter miljøvurderingslovens § 46. Det gælder også, når stillingtagen sker i en mail, og afgørelsen kan påklages efter § 49, stk. 1 [557c8daa-4a85-4d73-8cfc-00f45f12ae42#rs1]. For projekter med Energinet som bygherre er Styrelsen for Grøn Arealomlægning og Vandmiljø tilsynsmyndighed [557c8daa-4a85-4d73-8cfc-00f45f12ae42#rs1]. Det afgørende var, at mailen indeholdt en konkret stillingtagen til, om overskudsjorden i anlægsfasen var fordelt i overensstemmelse med tilladelsen. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"557c8daa-4a85-4d73-8cfc-00f45f12ae42#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Kommunens habilitet som miljøvurderingsmyndighed ved overladt kompetence – klimapolitiske visioner\",\"gaeldende_praksis\":\"Det er Miljøstyrelsen, der kan beslutte at overlade miljøvurderingskompetencen til en kommune [366af208-89cc-4bd9-8396-9f6b8fc3a1f9#rs2]. Myndighedsinhabilitet kan opstå, hvis myndigheden har en uvedkommende interesse i sagens behandling og afgørelse. At en kommune har en vision om CO2-neutralitet, som et biogasanlæg kan fremme, gør den dog ikke i sig selv inhabil til at meddele tilladelse [366af208-89cc-4bd9-8396-9f6b8fc3a1f9#rs2]. Det gælder også, selv om to byrådsmedlemmer sad i bestyrelsen for den organisation, der stod bag visionen. Afgørende var, at der ikke var oplysninger om andre uvedkommende interesser, eller om at opgaverne ikke var varetaget objektivt. Praksis bygger på én afgørelse og beror på de konkrete forhold.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"366af208-89cc-4bd9-8396-9f6b8fc3a1f9#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Kompetent myndighed efter miljøvurderingsbekendtgørelsen § 3 og klage over en ikke-kompetent myndigheds manglende miljøvurderingsafgørelse",
+   "gaeldende_praksis": "Nævnet lægger til grund, at kun afgørelser i forvaltningsretlig forstand, der er truffet efter miljøvurderingsloven, kan påklages efter lovens § 49, stk. 1 [70506e36-aa55-40c9-9fcd-68de17b8edd4#rs1] [8f9205cb-6e5c-41ed-a96f-4591b4f639cc#rs1] [b12a11c2-23f0-4a69-80d7-8edbc6967ae4#rs1]. Har en myndighed alene truffet afgørelse efter anden lovgivning, og er den ikke kompetent myndighed efter miljøvurderingsloven, kan dens manglende stillingtagen efter miljøvurderingsloven ikke påklages, og klagen afvises. Hvem der er kompetent, afgøres efter kompetencereglerne. Kommunalbestyrelsen er som udgangspunkt myndighed for projekter på land, og kompetencen ligger kun hos Miljøstyrelsen, hvis projektet falder ind under en af undtagelserne i miljøvurderingsbekendtgørelsens § 3. Det gælder fx, hvis Miljøstyrelsen har godkendelseskompetencen efter miljøbeskyttelseslovens § 40 [70506e36-aa55-40c9-9fcd-68de17b8edd4#rs1], eller hvis staten er bygherre [8f9205cb-6e5c-41ed-a96f-4591b4f639cc#rs1]. Princippet gælder begge veje. En kommune, der kun har meddelt landzonetilladelse eller lokalplandispensation, er ikke kompetent, når Miljøstyrelsen er VVM-myndighed [70506e36-aa55-40c9-9fcd-68de17b8edd4#rs1] [8f9205cb-6e5c-41ed-a96f-4591b4f639cc#rs1]. Omvendt er Miljøstyrelsen ikke kompetent, når den kun har dispenseret efter skovloven til et skovgræsningsprojekt, der ikke falder ind under undtagelserne [b12a11c2-23f0-4a69-80d7-8edbc6967ae4#rs1]. Afgørende fakta er, (1) hvilken lovgivning den påklagede afgørelse er truffet efter, (2) om myndigheden faktisk har truffet afgørelse efter miljøvurderingsloven, og (3) om projektet efter § 3 hører under kommunen eller Miljøstyrelsen. Det sidste kan bero på bygherrens status, på godkendelseskompetencen efter miljøbeskyttelsesloven og på myndighedernes egne oplysninger om kompetencefordelingen. Klageren må i stedet rette sig mod den kompetente myndigheds eventuelle afgørelse. Nævnet havde fx tidligere behandlet Miljøstyrelsens screeningsafgørelse i statssagen [8f9205cb-6e5c-41ed-a96f-4591b4f639cc#rs1].",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "8f9205cb-6e5c-41ed-a96f-4591b4f639cc#rs1",
+    "b12a11c2-23f0-4a69-80d7-8edbc6967ae4#rs1"
+   ],
+   "stoettende": [
+    "70506e36-aa55-40c9-9fcd-68de17b8edd4#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-b1451f8ab5e5ea151769-1"
+  },
+  {
+   "titel": "Tilsynsmyndighedens stillingtagen til overholdelse af en § 25-tilladelse som påklagelig afgørelse",
+   "gaeldende_praksis": "Når en tilsynsmyndighed tager stilling til, om et projekt er udført i overensstemmelse med forudsætningerne i en § 25-tilladelse, er det en afgørelse efter miljøvurderingslovens § 46. Det gælder også, når stillingtagen sker i en mail, og afgørelsen kan påklages efter § 49, stk. 1 [557c8daa-4a85-4d73-8cfc-00f45f12ae42#rs1]. For projekter med Energinet som bygherre er Styrelsen for Grøn Arealomlægning og Vandmiljø tilsynsmyndighed [557c8daa-4a85-4d73-8cfc-00f45f12ae42#rs1]. Det afgørende var, at mailen indeholdt en konkret stillingtagen til, om overskudsjorden i anlægsfasen var fordelt i overensstemmelse med tilladelsen. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "557c8daa-4a85-4d73-8cfc-00f45f12ae42#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-b1451f8ab5e5ea151769-2"
+  },
+  {
+   "titel": "Kommunens habilitet som miljøvurderingsmyndighed ved overladt kompetence – klimapolitiske visioner",
+   "gaeldende_praksis": "Det er Miljøstyrelsen, der kan beslutte at overlade miljøvurderingskompetencen til en kommune [366af208-89cc-4bd9-8396-9f6b8fc3a1f9#rs2]. Myndighedsinhabilitet kan opstå, hvis myndigheden har en uvedkommende interesse i sagens behandling og afgørelse. At en kommune har en vision om CO2-neutralitet, som et biogasanlæg kan fremme, gør den dog ikke i sig selv inhabil til at meddele tilladelse [366af208-89cc-4bd9-8396-9f6b8fc3a1f9#rs2]. Det gælder også, selv om to byrådsmedlemmer sad i bestyrelsen for den organisation, der stod bag visionen. Afgørende var, at der ikke var oplysninger om andre uvedkommende interesser, eller om at opgaverne ikke var varetaget objektivt. Praksis bygger på én afgørelse og beror på de konkrete forhold.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "366af208-89cc-4bd9-8396-9f6b8fc3a1f9#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-b1451f8ab5e5ea151769-3"
+  }
+ ]
+}

@@ -6,47 +6,64 @@
   "key": "vandforsyningsloven § 42",
   "klynge": null
  },
- "antal_udsagn": 3,
+ "antal_udsagn": 7,
  "input_ids": [
+  "03f23bf5-c952-4659-92fb-9b1be93313c1#rs1",
   "0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1",
+  "16196835-54e1-4e91-9b53-2501a162cab2#rs1",
+  "276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1",
   "874d510d-642d-45bc-ad62-dd99656c9ff1#rs2",
+  "a6ab35f7-308d-4dac-aaab-e06fcc5992c9#rs1",
   "f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1"
  ],
- "input_hash": "7db2f0787365656a",
+ "input_hash": "35cf9d5616f7b62c",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1518,
-  "output_tokens": 1196,
+  "input_tokens": 4568,
+  "output_tokens": 3826,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Hjemmel i miljøbeskyttelseslovens § 24 til forbud mod i øvrigt lovlige forhold til beskyttelse af vandindvinding – fortolket ud fra 1969-vandforsyningslovens § 42\",\"gaeldende_praksis\":\"Nævnet fortolker miljøbeskyttelseslovens § 24, stk. 1, ud fra ordlyden og forarbejderne, der går tilbage til vandforsyningsloven af 1969 § 42. På dette grundlag giver § 24, sammenholdt med erstatningsbestemmelsen i § 63, hjemmel til at meddele påbud eller forbud over for et i øvrigt lovligt forhold mod fuld erstatning [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1] [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. Det afgørende er, at der foreligger en fare for et vandindvindingsanlæg. Faren behøver ikke være nærliggende eller overhængende; også fjernere liggende fare er omfattet [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1] [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2]. Det forhold, at en aktivitet hviler på en anden godkendelsesordning, fx godkendelsesordningen for plantebeskyttelsesmidler, udelukker ikke et forbud efter § 24 [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. Princippet er anvendt på sløjfning af en privat boring, som ikke i sig selv var ulovlig [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1], og på erhvervsmæssig opbevaring, håndtering, transport og anvendelse af pesticider [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. Alle afgørelserne er fra 2026 og stadfæster påbuddene eller giver ikke klageren medhold. Udsagnene belyser ikke nærmere, hvor stor eller hvor konkret faren skal være, eller hvordan erstatningen fastsættes.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1\",\"874d510d-642d-45bc-ad62-dd99656c9ff1#rs2\"],\"stoettende\":[\"f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:41",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Miljøbeskyttelseslovens § 24, stk. 1 (forgænger: 1969-vandforsyningslovens § 42) – hjemmel til forbud og påbud over for i øvrigt lovlige forhold mod fuld erstatning\",\"gaeldende_praksis\":\"Nævnet har konsekvent fastslået, at miljøbeskyttelseslovens § 24, stk. 1, sammenholdt med erstatningsbestemmelsen i § 63, giver hjemmel til at nedlægge forbud eller meddele påbud over for et i øvrigt lovligt forhold mod fuld erstatning [03f23bf5-c952-4659-92fb-9b1be93313c1#rs1] [16196835-54e1-4e91-9b53-2501a162cab2#rs1] [276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1] [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1] [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2] [a6ab35f7-308d-4dac-aaab-e06fcc5992c9#rs1] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. Nævnet støtter sig på ordlyden og på forarbejderne til forgængerbestemmelsen i 1969-vandforsyningslovens § 42, der omfatter forhold med fjernere forureningsfare, som ikke er ulovlige [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1] [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2] [a6ab35f7-308d-4dac-aaab-e06fcc5992c9#rs1] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. At en aktivitet hviler på godkendelsesordningen for plantebeskyttelsesmidler, udelukker derfor ikke et forbud [276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1] [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2] [a6ab35f7-308d-4dac-aaab-e06fcc5992c9#rs1] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. Afgørende betingelse er, at der foreligger en fare for et vandindvindingsanlæg. Faren behøver ikke være nærliggende eller overhængende, idet også fjernere liggende fare er omfattet [03f23bf5-c952-4659-92fb-9b1be93313c1#rs1] [16196835-54e1-4e91-9b53-2501a162cab2#rs1] [276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1] [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1] [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2]. Indgrebet over for det lovligt bestående forhold udløser fuld erstatning efter § 63 [a6ab35f7-308d-4dac-aaab-e06fcc5992c9#rs1] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. Princippet er anvendt på forskellige typer forhold. Det gælder anvendelse af godkendte plantebeskyttelsesmidler [16196835-54e1-4e91-9b53-2501a162cab2#rs1] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. Det gælder håndtering, transport og opbevaring af pesticider og sprøjtemateriel [03f23bf5-c952-4659-92fb-9b1be93313c1#rs1] [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2] [a6ab35f7-308d-4dac-aaab-e06fcc5992c9#rs1]. Det gælder også påbud om sløjfning af en privat boring, der ikke i sig selv var ulovlig [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1]. I alle sager er klagen afvist (stadfæstelse eller ikke medhold). Udsagnene beskriver ikke nærmere, hvilken grad af faredokumentation der kræves i den konkrete sag.\",\"udvikling\":\"Linjen er fastholdt uændret fra 2017 til 2026. I 2017-afgørelserne var begrundelsen især knyttet til en afvisning af klagernes læsning af forarbejderne til § 26 a [03f23bf5-c952-4659-92fb-9b1be93313c1#rs1] [16196835-54e1-4e91-9b53-2501a162cab2#rs1] [276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1]. I afgørelserne fra 2026 henviser nævnet udtrykkeligt til forarbejderne til 1969-vandforsyningslovens § 42 [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1] [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2] [a6ab35f7-308d-4dac-aaab-e06fcc5992c9#rs1] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. Samme år er princippet også anvendt uden for pesticidområdet, nemlig på sløjfning af en privat boring [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1]. Der er tale om en bekræftelse og bredere anvendelse, ikke en ændring af retsopfattelsen.\",\"styrke\":\"fast_praksis\",\"ledende\":[\"0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1\",\"874d510d-642d-45bc-ad62-dd99656c9ff1#rs2\",\"276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1\"],\"stoettende\":[\"03f23bf5-c952-4659-92fb-9b1be93313c1#rs1\",\"16196835-54e1-4e91-9b53-2501a162cab2#rs1\",\"a6ab35f7-308d-4dac-aaab-e06fcc5992c9#rs1\",\"f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1\"],\"afvigende\":[]},{\"titel\":\"Miljøbeskyttelseslovens § 24, stk. 1 – geografisk rækkevidde: ikke begrænset til 10-meter fredningsbælter, men knyttet til konkrete indvindinger\",\"gaeldende_praksis\":\"Nævnet har afvist, at forarbejderne til miljøbeskyttelseslovens § 26 a begrænser § 24, stk. 1, til fredningsbælter på ca. 10 meter omkring boringer [03f23bf5-c952-4659-92fb-9b1be93313c1#rs1] [16196835-54e1-4e91-9b53-2501a162cab2#rs1] [276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1]. Forbud kan derfor nedlægges i hele det boringsnære beskyttelsesområde (BNBO) eller på konkrete matrikler heri [16196835-54e1-4e91-9b53-2501a162cab2#rs1]. Nævnet forstår bemærkningen i forarbejderne sådan, at § 24 kun kan bruges til at beskytte konkrete eksisterende eller planlagte indvindinger og ikke udpegede områder for fremtidig indvinding [03f23bf5-c952-4659-92fb-9b1be93313c1#rs1] [16196835-54e1-4e91-9b53-2501a162cab2#rs1] [276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1]. Afgørende i sagerne var derfor, at forbuddet skulle beskytte en konkret eksisterende kildeplads [276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1]. Praksis består af tre enslydende afgørelser truffet samme dag i parallelle sager om plantebeskyttelsesmidler i BNBO. Der foreligger ingen udsagn om forbud til beskyttelse af alene planlagte indvindinger eller om grænsen over for områder for fremtidig indvinding.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1\"],\"stoettende\":[\"03f23bf5-c952-4659-92fb-9b1be93313c1#rs1\",\"16196835-54e1-4e91-9b53-2501a162cab2#rs1\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Hjemmel i miljøbeskyttelseslovens § 24 til forbud mod i øvrigt lovlige forhold til beskyttelse af vandindvinding – fortolket ud fra 1969-vandforsyningslovens § 42",
-   "gaeldende_praksis": "Nævnet fortolker miljøbeskyttelseslovens § 24, stk. 1, ud fra ordlyden og forarbejderne, der går tilbage til vandforsyningsloven af 1969 § 42. På dette grundlag giver § 24, sammenholdt med erstatningsbestemmelsen i § 63, hjemmel til at meddele påbud eller forbud over for et i øvrigt lovligt forhold mod fuld erstatning [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1] [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. Det afgørende er, at der foreligger en fare for et vandindvindingsanlæg. Faren behøver ikke være nærliggende eller overhængende; også fjernere liggende fare er omfattet [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1] [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2]. Det forhold, at en aktivitet hviler på en anden godkendelsesordning, fx godkendelsesordningen for plantebeskyttelsesmidler, udelukker ikke et forbud efter § 24 [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. Princippet er anvendt på sløjfning af en privat boring, som ikke i sig selv var ulovlig [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1], og på erhvervsmæssig opbevaring, håndtering, transport og anvendelse af pesticider [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. Alle afgørelserne er fra 2026 og stadfæster påbuddene eller giver ikke klageren medhold. Udsagnene belyser ikke nærmere, hvor stor eller hvor konkret faren skal være, eller hvordan erstatningen fastsættes.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
+   "titel": "Miljøbeskyttelseslovens § 24, stk. 1 (forgænger: 1969-vandforsyningslovens § 42) – hjemmel til forbud og påbud over for i øvrigt lovlige forhold mod fuld erstatning",
+   "gaeldende_praksis": "Nævnet har konsekvent fastslået, at miljøbeskyttelseslovens § 24, stk. 1, sammenholdt med erstatningsbestemmelsen i § 63, giver hjemmel til at nedlægge forbud eller meddele påbud over for et i øvrigt lovligt forhold mod fuld erstatning [03f23bf5-c952-4659-92fb-9b1be93313c1#rs1] [16196835-54e1-4e91-9b53-2501a162cab2#rs1] [276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1] [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1] [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2] [a6ab35f7-308d-4dac-aaab-e06fcc5992c9#rs1] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. Nævnet støtter sig på ordlyden og på forarbejderne til forgængerbestemmelsen i 1969-vandforsyningslovens § 42, der omfatter forhold med fjernere forureningsfare, som ikke er ulovlige [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1] [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2] [a6ab35f7-308d-4dac-aaab-e06fcc5992c9#rs1] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. At en aktivitet hviler på godkendelsesordningen for plantebeskyttelsesmidler, udelukker derfor ikke et forbud [276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1] [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2] [a6ab35f7-308d-4dac-aaab-e06fcc5992c9#rs1] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. Afgørende betingelse er, at der foreligger en fare for et vandindvindingsanlæg. Faren behøver ikke være nærliggende eller overhængende, idet også fjernere liggende fare er omfattet [03f23bf5-c952-4659-92fb-9b1be93313c1#rs1] [16196835-54e1-4e91-9b53-2501a162cab2#rs1] [276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1] [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1] [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2]. Indgrebet over for det lovligt bestående forhold udløser fuld erstatning efter § 63 [a6ab35f7-308d-4dac-aaab-e06fcc5992c9#rs1] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. Princippet er anvendt på forskellige typer forhold. Det gælder anvendelse af godkendte plantebeskyttelsesmidler [16196835-54e1-4e91-9b53-2501a162cab2#rs1] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. Det gælder håndtering, transport og opbevaring af pesticider og sprøjtemateriel [03f23bf5-c952-4659-92fb-9b1be93313c1#rs1] [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2] [a6ab35f7-308d-4dac-aaab-e06fcc5992c9#rs1]. Det gælder også påbud om sløjfning af en privat boring, der ikke i sig selv var ulovlig [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1]. I alle sager er klagen afvist (stadfæstelse eller ikke medhold). Udsagnene beskriver ikke nærmere, hvilken grad af faredokumentation der kræves i den konkrete sag.",
+   "udvikling": "Linjen er fastholdt uændret fra 2017 til 2026. I 2017-afgørelserne var begrundelsen især knyttet til en afvisning af klagernes læsning af forarbejderne til § 26 a [03f23bf5-c952-4659-92fb-9b1be93313c1#rs1] [16196835-54e1-4e91-9b53-2501a162cab2#rs1] [276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1]. I afgørelserne fra 2026 henviser nævnet udtrykkeligt til forarbejderne til 1969-vandforsyningslovens § 42 [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1] [874d510d-642d-45bc-ad62-dd99656c9ff1#rs2] [a6ab35f7-308d-4dac-aaab-e06fcc5992c9#rs1] [f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1]. Samme år er princippet også anvendt uden for pesticidområdet, nemlig på sløjfning af en privat boring [0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1]. Der er tale om en bekræftelse og bredere anvendelse, ikke en ændring af retsopfattelsen.",
+   "styrke": "fast_praksis",
    "ledende": [
     "0a3299ff-1c85-432e-98fc-1b3b366b8968#rs1",
-    "874d510d-642d-45bc-ad62-dd99656c9ff1#rs2"
+    "874d510d-642d-45bc-ad62-dd99656c9ff1#rs2",
+    "276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1"
    ],
    "stoettende": [
+    "03f23bf5-c952-4659-92fb-9b1be93313c1#rs1",
+    "16196835-54e1-4e91-9b53-2501a162cab2#rs1",
+    "a6ab35f7-308d-4dac-aaab-e06fcc5992c9#rs1",
     "f908005d-9bfd-4ff3-8514-9513c2b1f572#rs1"
    ],
    "afvigende": [],
-   "id": "pl-58205fe42f1121486722-1",
-   "periode_fra": "2026-03-19",
-   "periode_til": "2026-11-03",
-   "senest_bekraeftet": "2026-11-03",
-   "lovskift_efter": []
+   "id": "pl-58205fe42f1121486722-1"
+  },
+  {
+   "titel": "Miljøbeskyttelseslovens § 24, stk. 1 – geografisk rækkevidde: ikke begrænset til 10-meter fredningsbælter, men knyttet til konkrete indvindinger",
+   "gaeldende_praksis": "Nævnet har afvist, at forarbejderne til miljøbeskyttelseslovens § 26 a begrænser § 24, stk. 1, til fredningsbælter på ca. 10 meter omkring boringer [03f23bf5-c952-4659-92fb-9b1be93313c1#rs1] [16196835-54e1-4e91-9b53-2501a162cab2#rs1] [276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1]. Forbud kan derfor nedlægges i hele det boringsnære beskyttelsesområde (BNBO) eller på konkrete matrikler heri [16196835-54e1-4e91-9b53-2501a162cab2#rs1]. Nævnet forstår bemærkningen i forarbejderne sådan, at § 24 kun kan bruges til at beskytte konkrete eksisterende eller planlagte indvindinger og ikke udpegede områder for fremtidig indvinding [03f23bf5-c952-4659-92fb-9b1be93313c1#rs1] [16196835-54e1-4e91-9b53-2501a162cab2#rs1] [276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1]. Afgørende i sagerne var derfor, at forbuddet skulle beskytte en konkret eksisterende kildeplads [276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1]. Praksis består af tre enslydende afgørelser truffet samme dag i parallelle sager om plantebeskyttelsesmidler i BNBO. Der foreligger ingen udsagn om forbud til beskyttelse af alene planlagte indvindinger eller om grænsen over for områder for fremtidig indvinding.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "276556d1-2eb2-4584-8e7e-ac5dcefa5f7c#rs1"
+   ],
+   "stoettende": [
+    "03f23bf5-c952-4659-92fb-9b1be93313c1#rs1",
+    "16196835-54e1-4e91-9b53-2501a162cab2#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-58205fe42f1121486722-2"
   }
  ]
 }

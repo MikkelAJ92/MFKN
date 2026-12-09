@@ -38,7 +38,7 @@
   "udfald": "Stadfæstelse",
   "projekttype": "genbrugsstation",
   "klagertyper": [
-   "ukendt"
+   "nabo"
   ],
   "retsspoergsmaal": [
    {
@@ -106,16 +106,14 @@
     {
      "raw": "miljøbeskyttelsesloven kapitel 5",
      "retsakt_key": "miljøbeskyttelsesloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "kap. 5",
+     "key": "miljøbeskyttelsesloven kap. 5"
     },
     {
      "raw": "godkendelsesbekendtgørelsen bilag 5, afsnit 7",
      "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 5",
+     "key": "miljøgodkendelsesbekendtgørelsen bilag 5"
     },
     {
      "raw": "godkendelsesbekendtgørelsen listepunkt K 211",
@@ -160,5 +158,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "llm:claude-haiku-5-5"
 }

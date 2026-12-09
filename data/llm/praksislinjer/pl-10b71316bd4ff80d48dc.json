@@ -8,47 +8,41 @@
  },
  "antal_udsagn": 4,
  "input_ids": [
-  "c8eb9a67-8f31-4454-84d4-bb038cef7684#rs3",
   "a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs4",
-  "fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6",
-  "c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7"
+  "c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7",
+  "c8eb9a67-8f31-4454-84d4-bb038cef7684#rs3",
+  "fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6"
  ],
- "input_hash": "2c3dd529e4eae202",
+ "input_hash": "e41f1713cc9350ad",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1383,
-  "output_tokens": 1215,
+  "input_tokens": 1419,
+  "output_tokens": 1126,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Autoværkstedsbekendtgørelsens anvendelse på benzinstationers forvaskeplads og vaskehal\",\"gaeldende_praksis\":\"Nævnet har gentagne gange fastslået, at autoværkstedsbekendtgørelsen ikke finder anvendelse på en benzinstations forvaskeplads og vaskehal [c8eb9a67-8f31-4454-84d4-bb038cef7684#rs3] [a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs4] [fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6] [c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7]. Det afgørende har været, at anlægget er en benzinstation med forvask og vaskehal og ikke et autoværksted, som bekendtgørelsen regulerer [c8eb9a67-8f31-4454-84d4-bb038cef7684#rs3]. Nævnet har henvist til bekendtgørelsens anvendelsesområde i § 3 og til § 12, stk. 1 [c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7]. Spørgsmålet er typisk rejst, fordi klager har påberåbt sig bekendtgørelsen [a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs4] [fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6] [c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7]. Begrundelserne er dog sparsomme: i flere afgørelser er der ikke givet en nærmere begrundelse ud over en henvisning til bekendtgørelsens bestemmelser [a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs4] [fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6]. Spørgsmålet har i alle sager kun haft supplerende vægt for afgørelsens udfald.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på fire afgørelser fra 2016–2017 med sparsom begrundelse, og der foreligger ingen nyere bekræftelse.\",\"ledende\":[\"c8eb9a67-8f31-4454-84d4-bb038cef7684#rs3\",\"c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7\"],\"stoettende\":[\"a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs4\",\"fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Autoværkstedsbekendtgørelsens anvendelse på forvaskeplads og vaskehal ved benzinstationer\",\"gaeldende_praksis\":\"Nævnet har i en række sager fundet, at autoværkstedsbekendtgørelsen ikke finder anvendelse på en benzinstations forvaskeplads og vaskehal [c8eb9a67-8f31-4454-84d4-bb038cef7684#rs3] [fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6] [a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs4] [c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7]. Spørgsmålet er rejst, fordi klager har påberåbt sig bekendtgørelsen [a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs4] [c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7] [fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6]. Det afgørende synes at være, at anlægget er en benzinstation med forvaskeplads og vaskehal og ikke et autoværksted, og at det dermed falder uden for bekendtgørelsens anvendelsesområde, som angår forurening fra autoværksteder [c8eb9a67-8f31-4454-84d4-bb038cef7684#rs3] [c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7]. Nævnet har dog ikke begrundet resultatet nærmere end med en henvisning til bekendtgørelsens bestemmelser og anvendelsesområde [fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6] [a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs4]. Spørgsmålet har i alle sager kun haft supplerende vægt. Afgørelserne har fortløbende sagsnumre og angår ensartede benzinstationsanlæg, så de kan være parallelle sager, og praksis giver derfor kun begrænset vejledning om, hvor grænsen for bekendtgørelsens anvendelsesområde går i andre typer anlæg.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"c8eb9a67-8f31-4454-84d4-bb038cef7684#rs3\",\"fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6\"],\"stoettende\":[\"a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs4\",\"c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Autoværkstedsbekendtgørelsens anvendelse på benzinstationers forvaskeplads og vaskehal",
-   "gaeldende_praksis": "Nævnet har gentagne gange fastslået, at autoværkstedsbekendtgørelsen ikke finder anvendelse på en benzinstations forvaskeplads og vaskehal [c8eb9a67-8f31-4454-84d4-bb038cef7684#rs3] [a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs4] [fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6] [c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7]. Det afgørende har været, at anlægget er en benzinstation med forvask og vaskehal og ikke et autoværksted, som bekendtgørelsen regulerer [c8eb9a67-8f31-4454-84d4-bb038cef7684#rs3]. Nævnet har henvist til bekendtgørelsens anvendelsesområde i § 3 og til § 12, stk. 1 [c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7]. Spørgsmålet er typisk rejst, fordi klager har påberåbt sig bekendtgørelsen [a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs4] [fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6] [c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7]. Begrundelserne er dog sparsomme: i flere afgørelser er der ikke givet en nærmere begrundelse ud over en henvisning til bekendtgørelsens bestemmelser [a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs4] [fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6]. Spørgsmålet har i alle sager kun haft supplerende vægt for afgørelsens udfald.",
+   "titel": "Autoværkstedsbekendtgørelsens anvendelse på forvaskeplads og vaskehal ved benzinstationer",
+   "gaeldende_praksis": "Nævnet har i en række sager fundet, at autoværkstedsbekendtgørelsen ikke finder anvendelse på en benzinstations forvaskeplads og vaskehal [c8eb9a67-8f31-4454-84d4-bb038cef7684#rs3] [fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6] [a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs4] [c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7]. Spørgsmålet er rejst, fordi klager har påberåbt sig bekendtgørelsen [a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs4] [c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7] [fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6]. Det afgørende synes at være, at anlægget er en benzinstation med forvaskeplads og vaskehal og ikke et autoværksted, og at det dermed falder uden for bekendtgørelsens anvendelsesområde, som angår forurening fra autoværksteder [c8eb9a67-8f31-4454-84d4-bb038cef7684#rs3] [c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7]. Nævnet har dog ikke begrundet resultatet nærmere end med en henvisning til bekendtgørelsens bestemmelser og anvendelsesområde [fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6] [a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs4]. Spørgsmålet har i alle sager kun haft supplerende vægt. Afgørelserne har fortløbende sagsnumre og angår ensartede benzinstationsanlæg, så de kan være parallelle sager, og praksis giver derfor kun begrænset vejledning om, hvor grænsen for bekendtgørelsens anvendelsesområde går i andre typer anlæg.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på fire afgørelser fra 2016–2017 med sparsom begrundelse, og der foreligger ingen nyere bekræftelse.",
    "ledende": [
     "c8eb9a67-8f31-4454-84d4-bb038cef7684#rs3",
-    "c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7"
+    "fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6"
    ],
    "stoettende": [
     "a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs4",
-    "fade7f61-c124-4b78-a7e4-8c861ef47da5#rs6"
+    "c1575a4f-2471-43ff-881d-85c76fff7ccf#rs7"
    ],
    "afvigende": [],
-   "id": "pl-10b71316bd4ff80d48dc-1",
-   "periode_fra": "2016-01-11",
-   "periode_til": "2017-01-13",
-   "senest_bekraeftet": "2017-01-13",
-   "lovskift_efter": []
+   "id": "pl-10b71316bd4ff80d48dc-1"
   }
  ]
 }

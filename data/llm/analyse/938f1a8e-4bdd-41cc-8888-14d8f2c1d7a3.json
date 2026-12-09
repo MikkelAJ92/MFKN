@@ -39,7 +39,7 @@
   "udfald": "Stadfæstelse (klagen ikke medhold)",
   "projekttype": "kommuneplantillæg (temaplan for mindre landsbyer, ændring af miljøklasser i kommuneplanramme)",
   "klagertyper": [
-   "ukendt"
+   "nabo"
   ],
   "retsspoergsmaal": [
    {
@@ -149,9 +149,8 @@
     {
      "raw": "miljøvurderingsloven bilag 2",
      "retsakt_key": "miljøvurderingsloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 2",
+     "key": "miljøvurderingsloven bilag 2"
     }
    ],
    "henvisninger": {
@@ -175,9 +174,8 @@
     {
      "raw": "miljøbeskyttelsesloven kapitel 5",
      "retsakt_key": "miljøbeskyttelsesloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "kap. 5",
+     "key": "miljøbeskyttelsesloven kap. 5"
     }
    ],
    "henvisninger": {
@@ -185,5 +183,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "llm:claude-haiku-5-5"
 }

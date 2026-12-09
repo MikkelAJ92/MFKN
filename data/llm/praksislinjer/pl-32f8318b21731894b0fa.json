@@ -8,53 +8,45 @@
  },
  "antal_udsagn": 5,
  "input_ids": [
-  "f6e63272-4b80-437b-8e27-71edecdf348d#rs5",
-  "28a969ab-cf54-4ac5-956c-84f5d437de5f#rs3",
   "037662db-9383-4374-a0c4-c2deee085a0a#rs5",
   "037662db-9383-4374-a0c4-c2deee085a0a#rs6",
-  "4958bdc6-3a14-48fd-8d86-746c04f518f8#rs2"
+  "28a969ab-cf54-4ac5-956c-84f5d437de5f#rs3",
+  "4958bdc6-3a14-48fd-8d86-746c04f518f8#rs2",
+  "f6e63272-4b80-437b-8e27-71edecdf348d#rs5"
  ],
- "input_hash": "600d7db72e8533fc",
+ "input_hash": "6760b5fd85fff0dd",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 2413,
-  "output_tokens": 1946,
+  "input_tokens": 2805,
+  "output_tokens": 2628,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Generelle kvalitetskrav (VKK) og korttidskvalitetskrav (KVKK) ved længerevarende udledninger af antibiotika fra havbrug\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at overskridelser af det generelle kvalitetskrav efter § 10, stk. 5, kun er tilladt i højst 24 timer, gennemsnitligt én gang om måneden og med mindst 6 dage imellem, og at korttidskvalitetskravet (KVKK) sætter den øvre grænse [037662db-9383-4374-a0c4-c2deee085a0a#rs6] [4958bdc6-3a14-48fd-8d86-746c04f518f8#rs2]. Disse begrænsninger må efter nævnets opfattelse så meget desto mere gælde for længerevarende udledninger. Der skal derfor fastlægges en kontrolperiode, der sikrer, at begrænsningerne i § 6 overholdes. Et vilkår, der tillod gennemsnitsberegning over 14 dage, kunne ikke opretholdes uændret [037662db-9383-4374-a0c4-c2deee085a0a#rs6]. Afgørende for udfaldet var i begge sager, at beregningsgrundlaget ikke belyste, hvor hyppigt der opstår koncentrationstoppe under længerevarende udledninger. I den ene sag byggede beregningerne desuden på en antagelse om lineær frigivelse over 7 dage, og den maksimale daglige udledning var estimeret uden redegørelse for metoden [4958bdc6-3a14-48fd-8d86-746c04f518f8#rs2]. Praksis er sparsom og knytter sig til antibiotikaudledning fra havbrug. Begge afgørelser endte med stadfæstelse med ændring.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på to afgørelser fra 2010 og 2011, og den nyeste afgørelse er således af ældre dato.\",\"ledende\":[\"4958bdc6-3a14-48fd-8d86-746c04f518f8#rs2\",\"037662db-9383-4374-a0c4-c2deee085a0a#rs6\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Ændrede vandkvalitetsregler under klagesagen — anvendelse af nugældende krav\",\"gaeldende_praksis\":\"Når en ny bekendtgørelse om vandmiljøkvalitetskrav selv bestemmer, at den finder anvendelse på verserende sager, herunder klagesager, lægger nævnet de nugældende generelle kvalitetskrav og korttidskvalitetskrav til grund ved fastsættelse af vilkår i klagesagen [037662db-9383-4374-a0c4-c2deee085a0a#rs5]. Det gælder også, selv om tilladelsen var fastsat efter tidligere (regionplanens) kvalitetskrav [037662db-9383-4374-a0c4-c2deee085a0a#rs5]. I samme retning har nævnet fundet, at monitering af miljøfremmede stoffer og tungmetaller med henblik på regulering må ses i lyset af de nugældende regler. Spørgsmålet skal behandles af de myndigheder, der efter disse regler skal fastsætte kravene. Et moniteringsvilkår fastsat uden kvalitets- eller udlederkrav blev derfor ophævet og hjemvist, da bekendtgørelsen var ændret under klagesagen [28a969ab-cf54-4ac5-956c-84f5d437de5f#rs3]. Dette udsagn bygger dog på et citat, der ikke kunne verificeres. Udfaldet afhænger af, om de nye regler selv giver sig virkning for verserende sager, og af, om der foreligger fastsatte kvalitets- eller udlederkrav.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2010, og praksis er knyttet til de dagældende overgangsregler.\",\"ledende\":[\"037662db-9383-4374-a0c4-c2deee085a0a#rs5\"],\"stoettende\":[\"28a969ab-cf54-4ac5-956c-84f5d437de5f#rs3\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:39",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Kontrolperiode for overholdelse af det generelle kvalitetskrav (VKK) ved længerevarende udledninger af antibiotika fra havbrug\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at reglerne om korttidsudledninger også begrænser længerevarende udledninger. Efter vandkvalitetsbekendtgørelsens § 10, stk. 5, må det generelle kvalitetskrav (VKK) kun overskrides i højst 24 timer, gennemsnitligt én gang om måneden og med mindst 6 dage imellem, mens korttidskvalitetskravet (KVKK) er den øvre grænse. Disse begrænsninger må efter nævnets opfattelse så meget desto mere gælde for længerevarende udledninger [037662db-9383-4374-a0c4-c2deee085a0a#rs6] [4958bdc6-3a14-48fd-8d86-746c04f518f8#rs2]. Derfor skal myndigheden fastlægge en kontrolperiode, der sikrer, at begrænsningerne overholdes. I doseringsperioden kan VKK for medikamenterne kun accepteres som et gennemsnit over 1 døgn. Nævnet har ændret vilkår, der tillod gennemsnitsberegning over 14 dage, til døgngennemsnit [037662db-9383-4374-a0c4-c2deee085a0a#rs6] [4958bdc6-3a14-48fd-8d86-746c04f518f8#rs2]. Afgørende i begge sager var, at modelberegningerne ikke belyste, hvor hyppigt der opstår koncentrationstoppe under længerevarende udledninger. I den ene sag byggede beregningerne desuden på en antagelse om lineær frigivelse over 7 dage, og den maksimale daglige udledning var estimeret uden nærmere redegørelse for metoden [4958bdc6-3a14-48fd-8d86-746c04f518f8#rs2]. Praksis omfatter kun to havbrugssager om antibiotika. Det er uafklaret, om nævnet vil acceptere en længere kontrolperiode, hvis beregningerne dokumenterer hyppigheden af koncentrationstoppe.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"4958bdc6-3a14-48fd-8d86-746c04f518f8#rs2\",\"037662db-9383-4374-a0c4-c2deee085a0a#rs6\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Anvendelse af ændrede vandkvalitetsregler på verserende klagesager\",\"gaeldende_praksis\":\"Når en ny bekendtgørelse om miljøkvalitetskrav for vandmiljøet selv bestemmer, at den finder anvendelse på verserende sager, herunder klagesager, lægger nævnet de nugældende generelle kvalitetskrav (VKK) og korttidskvalitetskrav (KVKK) til grund, når vilkår fastsættes i klagesagen. Det gælder, selv om tilladelsen var fastsat efter tidligere krav, fx regionplanens krav. Nævnet har derfor ændret et vilkår for kobber og antibiotika, så det svarer til de nye krav [037662db-9383-4374-a0c4-c2deee085a0a#rs5]. Tilsvarende har nævnet vurderet et moniteringsvilkår for miljøfremmede stoffer og tungmetaller i lyset af de nugældende regler, da reglerne var ændret under klagesagen. Vilkåret var fastsat uden kvalitets- eller udlederkrav. Nævnet ophævede det og hjemviste spørgsmålet til den statslige myndighed, der efter de nye regler skal medvirke ved fastsættelsen af kravene og er tilsynsmyndighed [28a969ab-cf54-4ac5-956c-84f5d437de5f#rs3]. Dette udsagn bygger dog på et citat, der ikke kunne genfindes i afgørelsen, og bør tillægges mindre vægt. Udfaldet afhænger af, om de nye regler kan anvendes direkte i vilkårsfastsættelsen eller kræver medvirken fra en anden myndighed. I det første tilfælde ændrer nævnet vilkåret, i det sidste ophæver og hjemviser nævnet. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"037662db-9383-4374-a0c4-c2deee085a0a#rs5\"],\"stoettende\":[\"28a969ab-cf54-4ac5-956c-84f5d437de5f#rs3\"],\"afvigende\":[]},{\"titel\":\"Strengere kvalitetskrav end de generelle krav efter § 10, stk. 4, ved udledning nær Natura 2000-område\",\"gaeldende_praksis\":\"Efter vandkvalitetsbekendtgørelsens § 10, stk. 4, kan der fastsættes strengere krav end de generelle kvalitetskrav, når der er et begrundet behov. Nævnet har udtalt, at beliggenhed i et forholdsvis lukket farvandsområde i umiddelbar tilknytning til et Natura 2000-område kan tale for strengere krav. Sagen angik et spulefelt i Vadehavet, hvor godkendelsens krav i hovedtræk fulgte de generelle krav [f6e63272-4b80-437b-8e27-71edecdf348d#rs5]. Nævnet tog ikke endelig stilling, og sagen endte med ophævelse. Udsagnet har kun supplerende vægt og bygger på et citat, der ikke kunne genfindes i afgørelsen. Praksis giver derfor kun en svag indikation af, hvilke forhold der kan begrunde skærpede krav.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"f6e63272-4b80-437b-8e27-71edecdf348d#rs5\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Generelle kvalitetskrav (VKK) og korttidskvalitetskrav (KVKK) ved længerevarende udledninger af antibiotika fra havbrug",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at overskridelser af det generelle kvalitetskrav efter § 10, stk. 5, kun er tilladt i højst 24 timer, gennemsnitligt én gang om måneden og med mindst 6 dage imellem, og at korttidskvalitetskravet (KVKK) sætter den øvre grænse [037662db-9383-4374-a0c4-c2deee085a0a#rs6] [4958bdc6-3a14-48fd-8d86-746c04f518f8#rs2]. Disse begrænsninger må efter nævnets opfattelse så meget desto mere gælde for længerevarende udledninger. Der skal derfor fastlægges en kontrolperiode, der sikrer, at begrænsningerne i § 6 overholdes. Et vilkår, der tillod gennemsnitsberegning over 14 dage, kunne ikke opretholdes uændret [037662db-9383-4374-a0c4-c2deee085a0a#rs6]. Afgørende for udfaldet var i begge sager, at beregningsgrundlaget ikke belyste, hvor hyppigt der opstår koncentrationstoppe under længerevarende udledninger. I den ene sag byggede beregningerne desuden på en antagelse om lineær frigivelse over 7 dage, og den maksimale daglige udledning var estimeret uden redegørelse for metoden [4958bdc6-3a14-48fd-8d86-746c04f518f8#rs2]. Praksis er sparsom og knytter sig til antibiotikaudledning fra havbrug. Begge afgørelser endte med stadfæstelse med ændring.",
+   "titel": "Kontrolperiode for overholdelse af det generelle kvalitetskrav (VKK) ved længerevarende udledninger af antibiotika fra havbrug",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at reglerne om korttidsudledninger også begrænser længerevarende udledninger. Efter vandkvalitetsbekendtgørelsens § 10, stk. 5, må det generelle kvalitetskrav (VKK) kun overskrides i højst 24 timer, gennemsnitligt én gang om måneden og med mindst 6 dage imellem, mens korttidskvalitetskravet (KVKK) er den øvre grænse. Disse begrænsninger må efter nævnets opfattelse så meget desto mere gælde for længerevarende udledninger [037662db-9383-4374-a0c4-c2deee085a0a#rs6] [4958bdc6-3a14-48fd-8d86-746c04f518f8#rs2]. Derfor skal myndigheden fastlægge en kontrolperiode, der sikrer, at begrænsningerne overholdes. I doseringsperioden kan VKK for medikamenterne kun accepteres som et gennemsnit over 1 døgn. Nævnet har ændret vilkår, der tillod gennemsnitsberegning over 14 dage, til døgngennemsnit [037662db-9383-4374-a0c4-c2deee085a0a#rs6] [4958bdc6-3a14-48fd-8d86-746c04f518f8#rs2]. Afgørende i begge sager var, at modelberegningerne ikke belyste, hvor hyppigt der opstår koncentrationstoppe under længerevarende udledninger. I den ene sag byggede beregningerne desuden på en antagelse om lineær frigivelse over 7 dage, og den maksimale daglige udledning var estimeret uden nærmere redegørelse for metoden [4958bdc6-3a14-48fd-8d86-746c04f518f8#rs2]. Praksis omfatter kun to havbrugssager om antibiotika. Det er uafklaret, om nævnet vil acceptere en længere kontrolperiode, hvis beregningerne dokumenterer hyppigheden af koncentrationstoppe.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på to afgørelser fra 2010 og 2011, og den nyeste afgørelse er således af ældre dato.",
    "ledende": [
     "4958bdc6-3a14-48fd-8d86-746c04f518f8#rs2",
     "037662db-9383-4374-a0c4-c2deee085a0a#rs6"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-32f8318b21731894b0fa-1",
-   "periode_fra": "2010-03-29",
-   "periode_til": "2011-06-01",
-   "senest_bekraeftet": "2011-06-01",
-   "lovskift_efter": []
+   "id": "pl-32f8318b21731894b0fa-1"
   },
   {
-   "titel": "Ændrede vandkvalitetsregler under klagesagen — anvendelse af nugældende krav",
-   "gaeldende_praksis": "Når en ny bekendtgørelse om vandmiljøkvalitetskrav selv bestemmer, at den finder anvendelse på verserende sager, herunder klagesager, lægger nævnet de nugældende generelle kvalitetskrav og korttidskvalitetskrav til grund ved fastsættelse af vilkår i klagesagen [037662db-9383-4374-a0c4-c2deee085a0a#rs5]. Det gælder også, selv om tilladelsen var fastsat efter tidligere (regionplanens) kvalitetskrav [037662db-9383-4374-a0c4-c2deee085a0a#rs5]. I samme retning har nævnet fundet, at monitering af miljøfremmede stoffer og tungmetaller med henblik på regulering må ses i lyset af de nugældende regler. Spørgsmålet skal behandles af de myndigheder, der efter disse regler skal fastsætte kravene. Et moniteringsvilkår fastsat uden kvalitets- eller udlederkrav blev derfor ophævet og hjemvist, da bekendtgørelsen var ændret under klagesagen [28a969ab-cf54-4ac5-956c-84f5d437de5f#rs3]. Dette udsagn bygger dog på et citat, der ikke kunne verificeres. Udfaldet afhænger af, om de nye regler selv giver sig virkning for verserende sager, og af, om der foreligger fastsatte kvalitets- eller udlederkrav.",
+   "titel": "Anvendelse af ændrede vandkvalitetsregler på verserende klagesager",
+   "gaeldende_praksis": "Når en ny bekendtgørelse om miljøkvalitetskrav for vandmiljøet selv bestemmer, at den finder anvendelse på verserende sager, herunder klagesager, lægger nævnet de nugældende generelle kvalitetskrav (VKK) og korttidskvalitetskrav (KVKK) til grund, når vilkår fastsættes i klagesagen. Det gælder, selv om tilladelsen var fastsat efter tidligere krav, fx regionplanens krav. Nævnet har derfor ændret et vilkår for kobber og antibiotika, så det svarer til de nye krav [037662db-9383-4374-a0c4-c2deee085a0a#rs5]. Tilsvarende har nævnet vurderet et moniteringsvilkår for miljøfremmede stoffer og tungmetaller i lyset af de nugældende regler, da reglerne var ændret under klagesagen. Vilkåret var fastsat uden kvalitets- eller udlederkrav. Nævnet ophævede det og hjemviste spørgsmålet til den statslige myndighed, der efter de nye regler skal medvirke ved fastsættelsen af kravene og er tilsynsmyndighed [28a969ab-cf54-4ac5-956c-84f5d437de5f#rs3]. Dette udsagn bygger dog på et citat, der ikke kunne genfindes i afgørelsen, og bør tillægges mindre vægt. Udfaldet afhænger af, om de nye regler kan anvendes direkte i vilkårsfastsættelsen eller kræver medvirken fra en anden myndighed. I det første tilfælde ændrer nævnet vilkåret, i det sidste ophæver og hjemviser nævnet. Praksis er sparsom.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2010, og praksis er knyttet til de dagældende overgangsregler.",
    "ledende": [
     "037662db-9383-4374-a0c4-c2deee085a0a#rs5"
    ],
@@ -62,11 +54,19 @@
     "28a969ab-cf54-4ac5-956c-84f5d437de5f#rs3"
    ],
    "afvigende": [],
-   "id": "pl-32f8318b21731894b0fa-2",
-   "periode_fra": "2009-03-17",
-   "periode_til": "2010-03-29",
-   "senest_bekraeftet": "2010-03-29",
-   "lovskift_efter": []
+   "id": "pl-32f8318b21731894b0fa-2"
+  },
+  {
+   "titel": "Strengere kvalitetskrav end de generelle krav efter § 10, stk. 4, ved udledning nær Natura 2000-område",
+   "gaeldende_praksis": "Efter vandkvalitetsbekendtgørelsens § 10, stk. 4, kan der fastsættes strengere krav end de generelle kvalitetskrav, når der er et begrundet behov. Nævnet har udtalt, at beliggenhed i et forholdsvis lukket farvandsområde i umiddelbar tilknytning til et Natura 2000-område kan tale for strengere krav. Sagen angik et spulefelt i Vadehavet, hvor godkendelsens krav i hovedtræk fulgte de generelle krav [f6e63272-4b80-437b-8e27-71edecdf348d#rs5]. Nævnet tog ikke endelig stilling, og sagen endte med ophævelse. Udsagnet har kun supplerende vægt og bygger på et citat, der ikke kunne genfindes i afgørelsen. Praksis giver derfor kun en svag indikation af, hvilke forhold der kan begrunde skærpede krav.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "f6e63272-4b80-437b-8e27-71edecdf348d#rs5"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-32f8318b21731894b0fa-3"
   }
  ]
 }

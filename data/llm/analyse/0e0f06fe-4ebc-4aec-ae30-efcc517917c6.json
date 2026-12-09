@@ -43,7 +43,8 @@
   "udfald": "Ikke medhold; planerne opretholdes; VVM-tilladelsen stadfæstes",
   "projekttype": "vindmøller (lokalplan, kommuneplantillæg og VVM-tilladelse)",
   "klagertyper": [
-   "ukendt"
+   "nabo",
+   "forening"
   ],
   "retsspoergsmaal": [
    {
@@ -187,9 +188,8 @@
     {
      "raw": "dagældende VVM-bekendtgørelse bilag 1, pkt. 38",
      "retsakt_key": "vvm-bekendtgørelsen",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 1",
+     "key": "vvm-bekendtgørelsen bilag 1"
     },
     {
      "raw": "dagældende VVM-bekendtgørelse § 7, stk. 1 og 2",
@@ -201,9 +201,8 @@
     {
      "raw": "dagældende VVM-bekendtgørelse bilag 4",
      "retsakt_key": "vvm-bekendtgørelsen",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 4",
+     "key": "vvm-bekendtgørelsen bilag 4"
     },
     {
      "raw": "dagældende lov om miljøvurdering af planer og programmer § 3, stk. 1, nr. 1",
@@ -215,9 +214,8 @@
     {
      "raw": "dagældende lov om miljøvurdering af planer og programmer bilag 4, pkt. 3, litra i",
      "retsakt_key": "miljøvurderingsloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 4",
+     "key": "miljøvurderingsloven bilag 4"
     },
     {
      "raw": "dagældende lov om miljøvurdering af planer og programmer § 7",
@@ -305,5 +303,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "llm:claude-haiku-5-5"
 }

@@ -41,7 +41,7 @@
   "udfald": "Ikke medhold (stadfæstelse)",
   "projekttype": "boligbebyggelse på tidligere hotelgrund (lokalplan og kommuneplantillæg)",
   "klagertyper": [
-   "ukendt"
+   "nabo"
   ],
   "retsspoergsmaal": [
    {
@@ -131,9 +131,8 @@
     {
      "raw": "dagældende VVM-bekendtgørelse bilag 1 og 2",
      "retsakt_key": "vvm-bekendtgørelsen",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 1",
+     "key": "vvm-bekendtgørelsen bilag 1"
     },
     {
      "raw": "planloven § 58, stk. 1, nr. 4",
@@ -171,9 +170,8 @@
     {
      "raw": "dagældende lov om miljøvurdering af planer og programmer bilag 2",
      "retsakt_key": "miljøvurderingsloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 2",
+     "key": "miljøvurderingsloven bilag 2"
     },
     {
      "raw": "dagældende lov om miljøvurdering af planer og programmer § 16, stk. 1",
@@ -221,5 +219,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "regex"
 }

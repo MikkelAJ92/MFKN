@@ -8,51 +8,43 @@
  },
  "antal_udsagn": 3,
  "input_ids": [
+  "914d4a11-968c-4356-aa8c-5766b1744ad4#rs3",
   "f87ac26e-a087-4951-abea-37bc237da282#rs4",
-  "f87ac26e-a087-4951-abea-37bc237da282#rs5",
-  "914d4a11-968c-4356-aa8c-5766b1744ad4#rs3"
+  "f87ac26e-a087-4951-abea-37bc237da282#rs5"
  ],
- "input_hash": "e77d5ad11d079481",
+ "input_hash": "be06306b7586749a",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1406,
-  "output_tokens": 1538,
+  "input_tokens": 1545,
+  "output_tokens": 1743,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Grundejers status som forurener efter jordforureningslovens § 41, stk. 3, ved forurening opstået ved brand\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at påbud efter jordforureningslovens § 41, stk. 3, nr. 2, kræver, at myndigheden godtgør to ting: at adressaten har handlet uforsvarligt, og at forureningen skyldes denne adfærd [f87ac26e-a087-4951-abea-37bc237da282#rs5] [914d4a11-968c-4356-aa8c-5766b1744ad4#rs3]. Er jordforureningen opstået ved en brand, kan grundejeren ikke anses som forurener, når ansvarspådragende adfærd ikke er godtgjort. Det gælder både, når branden fandt sted på grundejerens egen ejendom [f87ac26e-a087-4951-abea-37bc237da282#rs5], og når ejendommen blev forurenet med asbest ved brand på naboejendommen [914d4a11-968c-4356-aa8c-5766b1744ad4#rs3]. Udfaldet afhang af tre forhold. For det første var der ikke godtgjort ansvarspådragende adfærd i forbindelse med eller efter branden. For det andet stammede forureningen ikke fra virksomhed eller anlæg, som klager drev i erhvervsmæssigt eller offentligt øjemed, så § 41, stk. 3, nr. 1, var ikke anvendelig. For det tredje var påbuddet efterlevet. I begge sager blev påbuddet ophævet. Praksis bygger på to afgørelser fra 2022 med næsten identiske fakta. Der foreligger ingen afgørelser om, hvilke konkrete forhold der kan godtgøre uforsvarlig adfærd i brandsituationer.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"f87ac26e-a087-4951-abea-37bc237da282#rs5\",\"914d4a11-968c-4356-aa8c-5766b1744ad4#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Forholdet mellem jordforureningslovens § 41 og miljøbeskyttelseslovens § 46 (lex specialis)\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at jordforureningslovens § 41 efter fortolkningsprincippet lex specialis går forud for miljøbeskyttelseslovens § 46, når begge bestemmelser kan finde anvendelse og betingelserne i øvrigt er opfyldt [f87ac26e-a087-4951-abea-37bc237da282#rs4] [914d4a11-968c-4356-aa8c-5766b1744ad4#rs3]. Spørgsmålet opstod, fordi et påbud var meddelt efter miljøbeskyttelseslovens § 46, men også angik forurenet jord [f87ac26e-a087-4951-abea-37bc237da282#rs4]. Påbud vedrørende jordforurening skal derfor vurderes efter jordforureningslovens § 41 og dennes betingelser for at anse adressaten som forurener. Praksis består af to afgørelser fra 2022, hvor princippet indgik som et led i begrundelsen og ikke var det centrale spørgsmål.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"f87ac26e-a087-4951-abea-37bc237da282#rs4\"],\"stoettende\":[\"914d4a11-968c-4356-aa8c-5766b1744ad4#rs3\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Grundejer som forurener efter jordforureningslovens § 41, stk. 3, ved brandforårsaget forurening – myndighedens bevisbyrde\",\"gaeldende_praksis\":\"Nævnet har i to afgørelser fra 2022 ophævet påbud efter jordforureningslovens § 41 til grundejere, hvis jord var blevet forurenet som følge af brand, enten på grundejerens egen ejendom [f87ac26e-a087-4951-abea-37bc237da282#rs5] eller på naboejendommen med asbestforurening til følge [914d4a11-968c-4356-aa8c-5766b1744ad4#rs3]. Grundejeren var ikke forurener efter § 41, stk. 3, nr. 1, fordi forureningen ikke stammede fra en virksomhed eller et anlæg, som grundejeren drev i erhvervsmæssigt eller offentligt øjemed [f87ac26e-a087-4951-abea-37bc237da282#rs5] [914d4a11-968c-4356-aa8c-5766b1744ad4#rs3]. Efter § 41, stk. 3, nr. 2, påhviler det myndigheden at godtgøre, at adressaten har handlet uforsvarligt, og at forureningen skyldes denne adfærd [914d4a11-968c-4356-aa8c-5766b1744ad4#rs3] [f87ac26e-a087-4951-abea-37bc237da282#rs5]. Var der ikke godtgjort ansvarspådragende adfærd i forbindelse med branden eller efterfølgende, kunne grundejeren ikke anses som forurener, og påbuddet manglede hjemmel [f87ac26e-a087-4951-abea-37bc237da282#rs5] [914d4a11-968c-4356-aa8c-5766b1744ad4#rs3]. Det afgørende er altså to forhold: om forureningen stammer fra grundejerens erhvervsmæssige eller offentlige virksomhed eller anlæg, og om myndigheden har ført bevis for uforsvarlig adfærd og årsagssammenhæng. I begge sager var der enighed om, at påbuddet var efterlevet, men nævnet tog alligevel stilling til hjemmelsspørgsmålet. Praksis er sparsom og omfatter kun brandtilfælde. Udsagnene viser ikke, hvilke konkrete forhold der vil være tilstrækkelige til at godtgøre uforsvarlig adfærd.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"914d4a11-968c-4356-aa8c-5766b1744ad4#rs3\",\"f87ac26e-a087-4951-abea-37bc237da282#rs5\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Forholdet mellem jordforureningslovens § 41 og miljøbeskyttelseslovens § 46 (lex specialis)\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at jordforureningslovens § 41 efter lex specialis-princippet går forud for miljøbeskyttelseslovens § 46, når begge bestemmelser kan finde anvendelse og betingelserne i øvrigt er opfyldt [f87ac26e-a087-4951-abea-37bc237da282#rs4] [914d4a11-968c-4356-aa8c-5766b1744ad4#rs3]. I den ene sag var påbuddet meddelt efter miljøbeskyttelseslovens § 46, men det angik også forurenet jord, og nævnet vurderede derfor hjemmelsspørgsmålet efter jordforureningsloven [f87ac26e-a087-4951-abea-37bc237da282#rs4]. Princippet er udtalt i to afgørelser fra 2022, der begge drejede sig om brandforårsaget forurening. Praksis er derfor sparsom, og udsagnene belyser ikke nærmere, hvornår begge bestemmelser kan anvendes.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"f87ac26e-a087-4951-abea-37bc237da282#rs4\"],\"stoettende\":[\"914d4a11-968c-4356-aa8c-5766b1744ad4#rs3\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Grundejers status som forurener efter jordforureningslovens § 41, stk. 3, ved forurening opstået ved brand",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at påbud efter jordforureningslovens § 41, stk. 3, nr. 2, kræver, at myndigheden godtgør to ting: at adressaten har handlet uforsvarligt, og at forureningen skyldes denne adfærd [f87ac26e-a087-4951-abea-37bc237da282#rs5] [914d4a11-968c-4356-aa8c-5766b1744ad4#rs3]. Er jordforureningen opstået ved en brand, kan grundejeren ikke anses som forurener, når ansvarspådragende adfærd ikke er godtgjort. Det gælder både, når branden fandt sted på grundejerens egen ejendom [f87ac26e-a087-4951-abea-37bc237da282#rs5], og når ejendommen blev forurenet med asbest ved brand på naboejendommen [914d4a11-968c-4356-aa8c-5766b1744ad4#rs3]. Udfaldet afhang af tre forhold. For det første var der ikke godtgjort ansvarspådragende adfærd i forbindelse med eller efter branden. For det andet stammede forureningen ikke fra virksomhed eller anlæg, som klager drev i erhvervsmæssigt eller offentligt øjemed, så § 41, stk. 3, nr. 1, var ikke anvendelig. For det tredje var påbuddet efterlevet. I begge sager blev påbuddet ophævet. Praksis bygger på to afgørelser fra 2022 med næsten identiske fakta. Der foreligger ingen afgørelser om, hvilke konkrete forhold der kan godtgøre uforsvarlig adfærd i brandsituationer.",
+   "titel": "Grundejer som forurener efter jordforureningslovens § 41, stk. 3, ved brandforårsaget forurening – myndighedens bevisbyrde",
+   "gaeldende_praksis": "Nævnet har i to afgørelser fra 2022 ophævet påbud efter jordforureningslovens § 41 til grundejere, hvis jord var blevet forurenet som følge af brand, enten på grundejerens egen ejendom [f87ac26e-a087-4951-abea-37bc237da282#rs5] eller på naboejendommen med asbestforurening til følge [914d4a11-968c-4356-aa8c-5766b1744ad4#rs3]. Grundejeren var ikke forurener efter § 41, stk. 3, nr. 1, fordi forureningen ikke stammede fra en virksomhed eller et anlæg, som grundejeren drev i erhvervsmæssigt eller offentligt øjemed [f87ac26e-a087-4951-abea-37bc237da282#rs5] [914d4a11-968c-4356-aa8c-5766b1744ad4#rs3]. Efter § 41, stk. 3, nr. 2, påhviler det myndigheden at godtgøre, at adressaten har handlet uforsvarligt, og at forureningen skyldes denne adfærd [914d4a11-968c-4356-aa8c-5766b1744ad4#rs3] [f87ac26e-a087-4951-abea-37bc237da282#rs5]. Var der ikke godtgjort ansvarspådragende adfærd i forbindelse med branden eller efterfølgende, kunne grundejeren ikke anses som forurener, og påbuddet manglede hjemmel [f87ac26e-a087-4951-abea-37bc237da282#rs5] [914d4a11-968c-4356-aa8c-5766b1744ad4#rs3]. Det afgørende er altså to forhold: om forureningen stammer fra grundejerens erhvervsmæssige eller offentlige virksomhed eller anlæg, og om myndigheden har ført bevis for uforsvarlig adfærd og årsagssammenhæng. I begge sager var der enighed om, at påbuddet var efterlevet, men nævnet tog alligevel stilling til hjemmelsspørgsmålet. Praksis er sparsom og omfatter kun brandtilfælde. Udsagnene viser ikke, hvilke konkrete forhold der vil være tilstrækkelige til at godtgøre uforsvarlig adfærd.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "f87ac26e-a087-4951-abea-37bc237da282#rs5",
-    "914d4a11-968c-4356-aa8c-5766b1744ad4#rs3"
+    "914d4a11-968c-4356-aa8c-5766b1744ad4#rs3",
+    "f87ac26e-a087-4951-abea-37bc237da282#rs5"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-9c96284e1c3bf8f253ea-1",
-   "periode_fra": "2022-05-09",
-   "periode_til": "2022-06-13",
-   "senest_bekraeftet": "2022-06-13",
-   "lovskift_efter": []
+   "id": "pl-9c96284e1c3bf8f253ea-1"
   },
   {
    "titel": "Forholdet mellem jordforureningslovens § 41 og miljøbeskyttelseslovens § 46 (lex specialis)",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at jordforureningslovens § 41 efter fortolkningsprincippet lex specialis går forud for miljøbeskyttelseslovens § 46, når begge bestemmelser kan finde anvendelse og betingelserne i øvrigt er opfyldt [f87ac26e-a087-4951-abea-37bc237da282#rs4] [914d4a11-968c-4356-aa8c-5766b1744ad4#rs3]. Spørgsmålet opstod, fordi et påbud var meddelt efter miljøbeskyttelseslovens § 46, men også angik forurenet jord [f87ac26e-a087-4951-abea-37bc237da282#rs4]. Påbud vedrørende jordforurening skal derfor vurderes efter jordforureningslovens § 41 og dennes betingelser for at anse adressaten som forurener. Praksis består af to afgørelser fra 2022, hvor princippet indgik som et led i begrundelsen og ikke var det centrale spørgsmål.",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at jordforureningslovens § 41 efter lex specialis-princippet går forud for miljøbeskyttelseslovens § 46, når begge bestemmelser kan finde anvendelse og betingelserne i øvrigt er opfyldt [f87ac26e-a087-4951-abea-37bc237da282#rs4] [914d4a11-968c-4356-aa8c-5766b1744ad4#rs3]. I den ene sag var påbuddet meddelt efter miljøbeskyttelseslovens § 46, men det angik også forurenet jord, og nævnet vurderede derfor hjemmelsspørgsmålet efter jordforureningsloven [f87ac26e-a087-4951-abea-37bc237da282#rs4]. Princippet er udtalt i to afgørelser fra 2022, der begge drejede sig om brandforårsaget forurening. Praksis er derfor sparsom, og udsagnene belyser ikke nærmere, hvornår begge bestemmelser kan anvendes.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "f87ac26e-a087-4951-abea-37bc237da282#rs4"
    ],
@@ -60,11 +52,7 @@
     "914d4a11-968c-4356-aa8c-5766b1744ad4#rs3"
    ],
    "afvigende": [],
-   "id": "pl-9c96284e1c3bf8f253ea-2",
-   "periode_fra": "2022-05-09",
-   "periode_til": "2022-06-13",
-   "senest_bekraeftet": "2022-06-13",
-   "lovskift_efter": []
+   "id": "pl-9c96284e1c3bf8f253ea-2"
   }
  ]
 }

@@ -8,82 +8,75 @@
  },
  "antal_udsagn": 5,
  "input_ids": [
-  "2f573e32-2322-4f71-a8e0-615020fa6803#rs1",
-  "ddec8b65-9426-486b-94e2-6e90046618b2#rs7",
   "17cac66f-895d-4a05-8cdd-8df07e06ad80#rs3",
   "17cac66f-895d-4a05-8cdd-8df07e06ad80#rs4",
-  "17cac66f-895d-4a05-8cdd-8df07e06ad80#rs5"
+  "17cac66f-895d-4a05-8cdd-8df07e06ad80#rs5",
+  "2f573e32-2322-4f71-a8e0-615020fa6803#rs1",
+  "ddec8b65-9426-486b-94e2-6e90046618b2#rs7"
  ],
- "input_hash": "57fdba0ddbf358d6",
+ "input_hash": "c377604c99d2d3d8",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 3228,
-  "output_tokens": 2915,
+  "input_tokens": 3487,
+  "output_tokens": 2974,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Habitatbekendtgørelsens anvendelsesområde – kun afgørelser oplistet i §§ 8 og 9 udløser krav om Natura 2000-vurdering\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at kravet om vurdering af væsentlig påvirkning af Natura 2000-områder efter habitatbekendtgørelsens § 7 kun gælder for de afgørelser, der er oplistet i bekendtgørelsens §§ 8 eller 9. Er en afgørelsestype ikke oplistet, er der ikke hjemmel i habitatbekendtgørelsen til at kræve en sådan vurdering. Det gælder fx tilladelse efter miljøbeskyttelseslovens § 27, stk. 2, til optagning af forurenet sediment ved vedligeholdelse af vanddybder og anlægsarbejder i en havn [2f573e32-2322-4f71-a8e0-615020fa6803#rs1]. Afgørende var, hvilken hjemmel tilladelsen var meddelt efter, og at klagen alene angik den manglende Natura 2000-vurdering. Praksis bygger på én afgørelse, og resultatet afhænger af, hvilke afgørelsestyper den til enhver tid gældende bekendtgørelse oplister.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på en afgørelse fra 2015, og resultatet afhænger af oplistningen i den dagældende bekendtgørelse.\",\"ledende\":[\"2f573e32-2322-4f71-a8e0-615020fa6803#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Fravigelse af habitatbeskyttelsen efter § 9 – bydende nødvendige samfundsinteresser, alternativer og kompensation\",\"gaeldende_praksis\":\"Fravigelsesbestemmelsen i habitatbekendtgørelsens § 9, stk. 1 (habitatdirektivets artikel 6, stk. 4), fortolkes strengt, og det skal være bevist, at der ikke findes alternative løsninger [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs4]. El- og varmeforsyningssikkerhed og beredskabet for elforsyningssektoren er væsentlige samfundsinteresser, som kan være bydende nødvendige at opretholde. Privatøkonomiske hensyn, herunder erhvervsdrivendes og forbrugeres interesse i billig varme, er derimod ikke omfattet af § 9, stk. 1 [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs3]. Kan skaden helt undgås fra et bestemt tidspunkt, samtidig med at samfundsinteresserne varetages, er fravigelsen ikke bydende nødvendig efter dette tidspunkt, selv om alternativet medfører stigende forbrugerpriser. Indtil da skal den skadelige påvirkning begrænses mest muligt [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs4]. Efter § 9, stk. 3, skal der skelnes mellem afhjælpende foranstaltninger og kompensationsforanstaltninger. Kompensation skal i princippet være funktionsdygtig, når skaden indtræder, ellers kræves overkompensation. Det kan derfor ikke begrunde at undlade kompensation, at foranstaltningerne ikke når at virke, før projektet afsluttes. Kompensation fastsættes i det omfang, det er nødvendigt for at beskytte den globale sammenhæng i Natura 2000 [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs5]. Afgørende fakta var:\\n- værkets status som klasse 1-anlæg i elberedskabet,\\n- Energinets vurdering af, at der fandtes alternativer, om end med øgede omkostninger,\\n- muligheden for helt at undgå kølevandsudledning senest ved udgangen af 2020,\\n- muligheden for straks at reducere udledningen ved drift i modtryk,\\n- udledningens begrænsede omfang, og at den gik forud for områdernes udpegning,\\n- kompensationens begrænsede og usikre effekt.\\n\\nPraksis bygger på én afgørelse og er i høj grad konkret begrundet.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Linjen bygger alene på én afgørelse fra 2018, og der er ikke angivet lovskift, men praksis er sparsom.\",\"ledende\":[\"17cac66f-895d-4a05-8cdd-8df07e06ad80#rs4\",\"17cac66f-895d-4a05-8cdd-8df07e06ad80#rs3\",\"17cac66f-895d-4a05-8cdd-8df07e06ad80#rs5\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Kompetent myndighed ved fravigelse efter § 9 i forbindelse med VVM-tilladelse\",\"gaeldende_praksis\":\"Når der skal meddeles VVM-tilladelse til et projekt, der også omfatter kystbeskyttelsesanlæg, er det den myndighed, der meddeler VVM-tilladelsen, der skal sikre, at habitatbekendtgørelsen overholdes. Denne myndighed er efter § 9, stk. 4, kompetent til at træffe beslutning om fravigelse og forpligtet til forinden at indhente udtalelse fra Styrelsen for Vand- og Naturforvaltning. VVM-tilladelse kan først meddeles, når habitatreglerne er iagttaget [ddec8b65-9426-486b-94e2-6e90046618b2#rs7]. I sagen havde konsekvensvurderingen konkluderet, at projektet skulle behandles efter habitatdirektivets artikel 6, stk. 4, mens sagens oplysninger og VVM-redegørelsen henviste til Kystdirektoratet som myndighed. Praksis er sparsom og bygger på et supplerende udsagn i én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Udsagnet bygger på bekendtgørelse nr. 926 af 27. juni 2016, og afgørelsen fra 2017 er ikke senere bekræftet.\",\"ledende\":[\"ddec8b65-9426-486b-94e2-6e90046618b2#rs7\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Fravigelse efter § 9, stk. 1: bydende nødvendige hensyn til væsentlige samfundsinteresser og krav om manglende alternativer\",\"gaeldende_praksis\":\"Nævnet har anerkendt, at el- og varmeforsyningssikkerhed og beredskabet for elforsyningssektoren er væsentlige samfundsinteresser, som kan være bydende nødvendige at opretholde. Privatøkonomiske hensyn, herunder erhvervsdrivendes og øvrige forbrugeres interesse i billig varme, falder derimod uden for de interesser, der er omfattet af habitatbekendtgørelsens § 9, stk. 1. Kommissionens meddelelse om forsyningspligtydelser fra 1996 er alene et hensigtsdokument og ændrer ikke herved [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs3]. I vurderingen indgik, at værket var klasse 1-anlæg i elberedskabet, og at forbrugerne ikke ville blive stillet væsentligt ringere end andre steder i landet, fordi fjernvarmepriserne i forvejen varierer meget [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs3]. Fravigelsesbestemmelsen fortolkes strengt, og det skal være bevist, at der ikke findes alternative løsninger. Kan skaden helt undgås fra et givent tidspunkt, samtidig med at samfundsinteresserne varetages, er fravigelse ikke bydende nødvendig efter dette tidspunkt. Det gælder også, selv om alternativet medfører stigende forbrugerpriser. Indtil da skal den skadelige påvirkning begrænses mest muligt til de tilfælde, hvor den er bydende nødvendig. Nævnet ændrede derfor vilkåret, så kølevandsudledningen kun var tilladt til udgangen af 2020 og i mellemtiden blev begrænset til varmesæsonen og de nødvendige situationer [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs4]. Afgørende fakta var Energinets vurdering af, at der fandtes alternativer (om end dyrere), oplysningen om, at udledningen kunne undgås helt senest ved udgangen af 2020, og at drift i modtryk kunne iværksættes straks. Praksis bygger på én afgørelse og er dermed sparsom.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"17cac66f-895d-4a05-8cdd-8df07e06ad80#rs4\",\"17cac66f-895d-4a05-8cdd-8df07e06ad80#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Kompensationsforanstaltninger ved fravigelse af habitatbeskyttelsen\",\"gaeldende_praksis\":\"Nævnet skelner mellem afhjælpende foranstaltninger og kompensationsforanstaltninger. En kompensationsforanstaltning skal i princippet være funktionsdygtig, når skaden indtræder, og ellers kræves overkompensation. At foranstaltningerne ikke kan nå at virke, før projektet afsluttes, kan derfor ikke i sig selv begrunde, at kompensation undlades. Kompensation skal fastsættes i det omfang, det er nødvendigt for at beskytte den globale sammenhæng i Natura 2000-nettet [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs5]. I den konkrete sag fandt nævnet ud fra en samlet vurdering ikke grundlag for at påbyde kompensation. Nævnet lagde vægt på tre forhold: udledningen var begrænset i omfang og tid (varmesæson og ophør 31. december 2020), udledningen havde fundet sted siden 1990 og dermed før udpegningen af områderne i 1994 og 1998, og de mulige kompensationsforanstaltninger havde begrænset og usikker effekt [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs5]. Udfaldet beror således på en konkret helhedsvurdering, og der foreligger kun én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"17cac66f-895d-4a05-8cdd-8df07e06ad80#rs5\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Habitatbekendtgørelsens anvendelsesområde: kun afgørelser oplistet i §§ 8 og 9 kræver Natura 2000-vurdering\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at kravet om vurdering af væsentlig påvirkning af Natura 2000-områder efter habitatbekendtgørelsens § 7 kun gælder for afgørelser, der er oplistet i bekendtgørelsens §§ 8 eller 9. Tilladelse efter miljøbeskyttelseslovens § 27, stk. 2, til optagning af forurenet sediment i forbindelse med vedligeholdelse af vanddybder og anlægsarbejder i en havn er ikke oplistet. Der var derfor ikke hjemmel i habitatbekendtgørelsen til at kræve en sådan vurdering forud for tilladelsen [2f573e32-2322-4f71-a8e0-615020fa6803#rs1]. Afgørende var alene, hvilken hjemmel tilladelsen var meddelt efter. Der foreligger kun én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"2f573e32-2322-4f71-a8e0-615020fa6803#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Kompetent myndighed for fravigelse efter § 9, stk. 4, ved VVM-tilladelse\",\"gaeldende_praksis\":\"Den myndighed, der meddeler VVM-tilladelsen, skal sikre, at habitatbekendtgørelsen er overholdt. Den er efter § 9, stk. 4, kompetent til at træffe beslutning om fravigelse og forpligtet til forinden at indhente udtalelse fra Styrelsen for Vand- og Naturforvaltning (Miljøstyrelsen). VVM-tilladelse kan først meddeles, når habitatreglerne er iagttaget. Ved et projekt, der også omfattede kystbeskyttelsesanlæg, var det derfor kommunen som VVM-myndighed og ikke Kystdirektoratet, der skulle træffe beslutning om fravigelse [ddec8b65-9426-486b-94e2-6e90046618b2#rs7]. Afgørende var, at konsekvensvurderingen konkluderede, at projektet skulle behandles efter habitatdirektivets artikel 6, stk. 4, mens sagens materiale fejlagtigt henviste til Kystdirektoratet som habitatmyndighed. Udsagnet har supplerende vægt i afgørelsen, og praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"ddec8b65-9426-486b-94e2-6e90046618b2#rs7\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Habitatbekendtgørelsens anvendelsesområde – kun afgørelser oplistet i §§ 8 og 9 udløser krav om Natura 2000-vurdering",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at kravet om vurdering af væsentlig påvirkning af Natura 2000-områder efter habitatbekendtgørelsens § 7 kun gælder for de afgørelser, der er oplistet i bekendtgørelsens §§ 8 eller 9. Er en afgørelsestype ikke oplistet, er der ikke hjemmel i habitatbekendtgørelsen til at kræve en sådan vurdering. Det gælder fx tilladelse efter miljøbeskyttelseslovens § 27, stk. 2, til optagning af forurenet sediment ved vedligeholdelse af vanddybder og anlægsarbejder i en havn [2f573e32-2322-4f71-a8e0-615020fa6803#rs1]. Afgørende var, hvilken hjemmel tilladelsen var meddelt efter, og at klagen alene angik den manglende Natura 2000-vurdering. Praksis bygger på én afgørelse, og resultatet afhænger af, hvilke afgørelsestyper den til enhver tid gældende bekendtgørelse oplister.",
+   "titel": "Fravigelse efter § 9, stk. 1: bydende nødvendige hensyn til væsentlige samfundsinteresser og krav om manglende alternativer",
+   "gaeldende_praksis": "Nævnet har anerkendt, at el- og varmeforsyningssikkerhed og beredskabet for elforsyningssektoren er væsentlige samfundsinteresser, som kan være bydende nødvendige at opretholde. Privatøkonomiske hensyn, herunder erhvervsdrivendes og øvrige forbrugeres interesse i billig varme, falder derimod uden for de interesser, der er omfattet af habitatbekendtgørelsens § 9, stk. 1. Kommissionens meddelelse om forsyningspligtydelser fra 1996 er alene et hensigtsdokument og ændrer ikke herved [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs3]. I vurderingen indgik, at værket var klasse 1-anlæg i elberedskabet, og at forbrugerne ikke ville blive stillet væsentligt ringere end andre steder i landet, fordi fjernvarmepriserne i forvejen varierer meget [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs3]. Fravigelsesbestemmelsen fortolkes strengt, og det skal være bevist, at der ikke findes alternative løsninger. Kan skaden helt undgås fra et givent tidspunkt, samtidig med at samfundsinteresserne varetages, er fravigelse ikke bydende nødvendig efter dette tidspunkt. Det gælder også, selv om alternativet medfører stigende forbrugerpriser. Indtil da skal den skadelige påvirkning begrænses mest muligt til de tilfælde, hvor den er bydende nødvendig. Nævnet ændrede derfor vilkåret, så kølevandsudledningen kun var tilladt til udgangen af 2020 og i mellemtiden blev begrænset til varmesæsonen og de nødvendige situationer [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs4]. Afgørende fakta var Energinets vurdering af, at der fandtes alternativer (om end dyrere), oplysningen om, at udledningen kunne undgås helt senest ved udgangen af 2020, og at drift i modtryk kunne iværksættes straks. Praksis bygger på én afgørelse og er dermed sparsom.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger alene på en afgørelse fra 2015, og resultatet afhænger af oplistningen i den dagældende bekendtgørelse.",
+   "ledende": [
+    "17cac66f-895d-4a05-8cdd-8df07e06ad80#rs4",
+    "17cac66f-895d-4a05-8cdd-8df07e06ad80#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-46e9577dd669dcc32ce4-1"
+  },
+  {
+   "titel": "Kompensationsforanstaltninger ved fravigelse af habitatbeskyttelsen",
+   "gaeldende_praksis": "Nævnet skelner mellem afhjælpende foranstaltninger og kompensationsforanstaltninger. En kompensationsforanstaltning skal i princippet være funktionsdygtig, når skaden indtræder, og ellers kræves overkompensation. At foranstaltningerne ikke kan nå at virke, før projektet afsluttes, kan derfor ikke i sig selv begrunde, at kompensation undlades. Kompensation skal fastsættes i det omfang, det er nødvendigt for at beskytte den globale sammenhæng i Natura 2000-nettet [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs5]. I den konkrete sag fandt nævnet ud fra en samlet vurdering ikke grundlag for at påbyde kompensation. Nævnet lagde vægt på tre forhold: udledningen var begrænset i omfang og tid (varmesæson og ophør 31. december 2020), udledningen havde fundet sted siden 1990 og dermed før udpegningen af områderne i 1994 og 1998, og de mulige kompensationsforanstaltninger havde begrænset og usikker effekt [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs5]. Udfaldet beror således på en konkret helhedsvurdering, og der foreligger kun én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "17cac66f-895d-4a05-8cdd-8df07e06ad80#rs5"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-46e9577dd669dcc32ce4-2"
+  },
+  {
+   "titel": "Habitatbekendtgørelsens anvendelsesområde: kun afgørelser oplistet i §§ 8 og 9 kræver Natura 2000-vurdering",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at kravet om vurdering af væsentlig påvirkning af Natura 2000-områder efter habitatbekendtgørelsens § 7 kun gælder for afgørelser, der er oplistet i bekendtgørelsens §§ 8 eller 9. Tilladelse efter miljøbeskyttelseslovens § 27, stk. 2, til optagning af forurenet sediment i forbindelse med vedligeholdelse af vanddybder og anlægsarbejder i en havn er ikke oplistet. Der var derfor ikke hjemmel i habitatbekendtgørelsen til at kræve en sådan vurdering forud for tilladelsen [2f573e32-2322-4f71-a8e0-615020fa6803#rs1]. Afgørende var alene, hvilken hjemmel tilladelsen var meddelt efter. Der foreligger kun én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
    "ledende": [
     "2f573e32-2322-4f71-a8e0-615020fa6803#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-46e9577dd669dcc32ce4-1",
-   "periode_fra": "2015-05-26",
-   "periode_til": "2015-05-26",
-   "senest_bekraeftet": "2015-05-26",
-   "lovskift_efter": []
+   "id": "pl-46e9577dd669dcc32ce4-3"
   },
   {
-   "titel": "Fravigelse af habitatbeskyttelsen efter § 9 – bydende nødvendige samfundsinteresser, alternativer og kompensation",
-   "gaeldende_praksis": "Fravigelsesbestemmelsen i habitatbekendtgørelsens § 9, stk. 1 (habitatdirektivets artikel 6, stk. 4), fortolkes strengt, og det skal være bevist, at der ikke findes alternative løsninger [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs4]. El- og varmeforsyningssikkerhed og beredskabet for elforsyningssektoren er væsentlige samfundsinteresser, som kan være bydende nødvendige at opretholde. Privatøkonomiske hensyn, herunder erhvervsdrivendes og forbrugeres interesse i billig varme, er derimod ikke omfattet af § 9, stk. 1 [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs3]. Kan skaden helt undgås fra et bestemt tidspunkt, samtidig med at samfundsinteresserne varetages, er fravigelsen ikke bydende nødvendig efter dette tidspunkt, selv om alternativet medfører stigende forbrugerpriser. Indtil da skal den skadelige påvirkning begrænses mest muligt [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs4]. Efter § 9, stk. 3, skal der skelnes mellem afhjælpende foranstaltninger og kompensationsforanstaltninger. Kompensation skal i princippet være funktionsdygtig, når skaden indtræder, ellers kræves overkompensation. Det kan derfor ikke begrunde at undlade kompensation, at foranstaltningerne ikke når at virke, før projektet afsluttes. Kompensation fastsættes i det omfang, det er nødvendigt for at beskytte den globale sammenhæng i Natura 2000 [17cac66f-895d-4a05-8cdd-8df07e06ad80#rs5]. Afgørende fakta var:\n- værkets status som klasse 1-anlæg i elberedskabet,\n- Energinets vurdering af, at der fandtes alternativer, om end med øgede omkostninger,\n- muligheden for helt at undgå kølevandsudledning senest ved udgangen af 2020,\n- muligheden for straks at reducere udledningen ved drift i modtryk,\n- udledningens begrænsede omfang, og at den gik forud for områdernes udpegning,\n- kompensationens begrænsede og usikre effekt.\n\nPraksis bygger på én afgørelse og er i høj grad konkret begrundet.",
+   "titel": "Kompetent myndighed for fravigelse efter § 9, stk. 4, ved VVM-tilladelse",
+   "gaeldende_praksis": "Den myndighed, der meddeler VVM-tilladelsen, skal sikre, at habitatbekendtgørelsen er overholdt. Den er efter § 9, stk. 4, kompetent til at træffe beslutning om fravigelse og forpligtet til forinden at indhente udtalelse fra Styrelsen for Vand- og Naturforvaltning (Miljøstyrelsen). VVM-tilladelse kan først meddeles, når habitatreglerne er iagttaget. Ved et projekt, der også omfattede kystbeskyttelsesanlæg, var det derfor kommunen som VVM-myndighed og ikke Kystdirektoratet, der skulle træffe beslutning om fravigelse [ddec8b65-9426-486b-94e2-6e90046618b2#rs7]. Afgørende var, at konsekvensvurderingen konkluderede, at projektet skulle behandles efter habitatdirektivets artikel 6, stk. 4, mens sagens materiale fejlagtigt henviste til Kystdirektoratet som habitatmyndighed. Udsagnet har supplerende vægt i afgørelsen, og praksis er sparsom.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Linjen bygger alene på én afgørelse fra 2018, og der er ikke angivet lovskift, men praksis er sparsom.",
-   "ledende": [
-    "17cac66f-895d-4a05-8cdd-8df07e06ad80#rs4",
-    "17cac66f-895d-4a05-8cdd-8df07e06ad80#rs3",
-    "17cac66f-895d-4a05-8cdd-8df07e06ad80#rs5"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-46e9577dd669dcc32ce4-2",
-   "periode_fra": "2018-12-19",
-   "periode_til": "2018-12-19",
-   "senest_bekraeftet": "2018-12-19",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Kompetent myndighed ved fravigelse efter § 9 i forbindelse med VVM-tilladelse",
-   "gaeldende_praksis": "Når der skal meddeles VVM-tilladelse til et projekt, der også omfatter kystbeskyttelsesanlæg, er det den myndighed, der meddeler VVM-tilladelsen, der skal sikre, at habitatbekendtgørelsen overholdes. Denne myndighed er efter § 9, stk. 4, kompetent til at træffe beslutning om fravigelse og forpligtet til forinden at indhente udtalelse fra Styrelsen for Vand- og Naturforvaltning. VVM-tilladelse kan først meddeles, når habitatreglerne er iagttaget [ddec8b65-9426-486b-94e2-6e90046618b2#rs7]. I sagen havde konsekvensvurderingen konkluderet, at projektet skulle behandles efter habitatdirektivets artikel 6, stk. 4, mens sagens oplysninger og VVM-redegørelsen henviste til Kystdirektoratet som myndighed. Praksis er sparsom og bygger på et supplerende udsagn i én afgørelse.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Udsagnet bygger på bekendtgørelse nr. 926 af 27. juni 2016, og afgørelsen fra 2017 er ikke senere bekræftet.",
    "ledende": [
     "ddec8b65-9426-486b-94e2-6e90046618b2#rs7"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-46e9577dd669dcc32ce4-3",
-   "periode_fra": "2017-06-30",
-   "periode_til": "2017-06-30",
-   "senest_bekraeftet": "2017-06-30",
-   "lovskift_efter": []
+   "id": "pl-46e9577dd669dcc32ce4-4"
   }
  ]
 }

@@ -6,39 +6,38 @@
   "key": "spildevandsbekendtgørelsen § 14",
   "klynge": null
  },
- "antal_udsagn": 8,
+ "antal_udsagn": 9,
  "input_ids": [
-  "8d7067b3-b6b0-4019-9124-3cc0f08a21c3#rs1",
-  "4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs1",
-  "4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs2",
-  "980f5e97-2a0f-45a4-a321-e777774205c0#rs1",
-  "b00637f3-afa8-44d1-bb67-b49fe5312c2e#rs1",
   "1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs2",
   "4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs1",
-  "4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs2"
+  "4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs2",
+  "4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs1",
+  "4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs2",
+  "8d7067b3-b6b0-4019-9124-3cc0f08a21c3#rs1",
+  "980f5e97-2a0f-45a4-a321-e777774205c0#rs1",
+  "b00637f3-afa8-44d1-bb67-b49fe5312c2e#rs1",
+  "bd7cd8e7-4244-4633-9637-8fcf4b3c92f0#rs1"
  ],
- "input_hash": "d6c72c8c40fd49a0",
+ "input_hash": "c94a64cc1ddb8b41",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 4278,
-  "output_tokens": 4465,
+  "input_tokens": 5088,
+  "output_tokens": 3825,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Begrænset klageadgang for tilslutningstilladelser – husspildevand under 30 PE over for processpildevand\",\"gaeldende_praksis\":\"Spildevandsbekendtgørelsens § 14 begrænser klageadgangen over tilslutningstilladelser efter miljøbeskyttelseslovens § 28, stk. 3. Tilslutning af husspildevand under 30 PE kan ikke påklages [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs1]. Undtagelsen omfatter kun spildevand, der ikke indeholder andre stoffer end dem, der normalt findes i husspildevand. Processpildevand fra virksomheder er derfor ikke omfattet, når det har et andet indhold eller en væsentlig anden sammensætning, og nævnet er i så fald kompetent efter miljøbeskyttelseslovens § 91, stk. 1 [8d7067b3-b6b0-4019-9124-3cc0f08a21c3#rs1] [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs1] [980f5e97-2a0f-45a4-a321-e777774205c0#rs1]. Processpildevand, der efter sit indhold ikke umiddelbart kan omregnes til PE, kan påklages, også når det tilsluttes sammen med sanitært spildevand under 30 PE. I den sag blev klageadgangen vurderet særskilt for de to typer spildevand [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs1]. Spildevand med sand og grus fra maskinvask falder uden for undtagelsen [980f5e97-2a0f-45a4-a321-e777774205c0#rs1]. Det samme gælder spildevand fra en virksomhed med andre stoffer end husspildevand, når der ikke er tale om tag- og overfladevand som defineret i bekendtgørelsen [8d7067b3-b6b0-4019-9124-3cc0f08a21c3#rs1]. Afgørende er altså spildevandets oprindelse og sammensætning. Den samlede mængde er ikke i sig selv afgørende. Praksis bygger på få afgørelser, og vurderingen af, om sammensætningen afviger væsentligt, beror på de konkrete forhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Linjen er senest bekræftet i 2021 under bekendtgørelse nr. 2292/2020, og begrænsningerne i § 14 er omtalt som gældende i 2023. I 2024 anvendes § 14 dog om BAT-frister, så det bør kontrolleres, om klagebegrænsningerne siden er flyttet til en anden paragraf.\",\"ledende\":[\"980f5e97-2a0f-45a4-a321-e777774205c0#rs1\",\"4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs1\"],\"stoettende\":[\"8d7067b3-b6b0-4019-9124-3cc0f08a21c3#rs1\"],\"afvigende\":[]},{\"titel\":\"Begrænset klageadgang for tilslutning af tag- og overfladevand – veje, parkering og større befæstede arealer\",\"gaeldende_praksis\":\"Afgørelser efter miljøbeskyttelseslovens § 28, stk. 3, om tilslutning af tag- og overfladevand er som udgangspunkt undtaget fra klageadgang efter spildevandsbekendtgørelsens § 14, nr. 3. Undtagelsen gælder ikke overfladevand fra veje, jernbaner og befæstede arealer til parkering for mere end 20 biler [b00637f3-afa8-44d1-bb67-b49fe5312c2e#rs1]. Nævnet har sidestillet et befæstet areal af betydelig størrelse (ca. 9.500 m2) med veje og parkeringsarealer for mere end 20 biler. Tilslutning af overfladevand herfra kunne derfor påklages, selv om arealet hverken var vej eller parkeringsplads [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs2]. Derimod kunne tilslutning af overfladevand fra en oplagsplads til stilladser og en parkeringsplads til 10 personbiler ikke påklages, og klagen blev afvist [b00637f3-afa8-44d1-bb67-b49fe5312c2e#rs1]. Afgørende er arealets anvendelse og størrelse, herunder antallet af parkeringspladser. Det er uafklaret, hvor stort et andet befæstet areal skal være for at blive sidestillet med vej- og parkeringsarealer, da arealstørrelsen ikke er oplyst i sagen om oplagspladsen.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Praksis er senest bekræftet i 2022, og der er ikke angivet lovskift for emnet. I 2024 anvendes § 14 dog om BAT-frister, hvilket kan tyde på en omnummerering af klagebegrænsningerne.\",\"ledende\":[\"b00637f3-afa8-44d1-bb67-b49fe5312c2e#rs1\",\"4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klage over afslag på tilslutningstilladelse, der forudsætter ændring af spildevandsplanen\",\"gaeldende_praksis\":\"Et afslag på tilslutningstilladelse kan som udgangspunkt påklages efter miljøbeskyttelseslovens § 28, stk. 3, jf. § 91, stk. 1. Det gælder med de begrænsninger, der følger af § 28, stk. 5, og spildevandsbekendtgørelsens § 14 [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs2]. Forudsætter en tilladelse en ændring af spildevandsplanen, er spørgsmålet så snævert knyttet til planens indhold, at en prøvelse reelt vil være en prøvelse af planen. Planen kan ikke påklages, jf. § 32, stk. 3, og klagen afvises [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs2]. Nævnet lagde vægt på, at spildevandsplanen fastlægger, hvilke ejendomme der er omfattet af tilslutningsretten og -pligten. I sagen var området udlagt til spildevandskloakering med egen håndtering af overfladevand [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs2]. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"BAT-baserede vilkår og gennemførelsesfrister i tilslutningstilladelser\",\"gaeldende_praksis\":\"Ved revurdering af en tilslutningstilladelse for en virksomhed, der er omfattet af BAT-konklusioner, kan der stilles vilkår i overensstemmelse med BAT-konklusionen. Det gælder fx et vilkår om løbende flowmåling af spildevand, der afledes til kloak, jf. BAT 3. Nævnet lagde vægt på, at foranstaltningen gør det muligt at overvåge spildevandets indhold og flow [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs1]. Gennemførelsesfristen for vilkår, der er fastsat i overensstemmelse med en BAT-konklusion, skal efter spildevandsbekendtgørelsens § 14, stk. 2 og 5, udløbe senest fire år efter offentliggørelsen af BAT-konklusionen i EU-Tidende. Der er ikke hjemmel til at fastsætte en senere frist [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs2]. Kommunens frist til den 1. juli 2021 lå efter fristen den 9. juni 2020 og blev derfor ændret [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs2]. Linjen bygger på én afgørelse. Det bemærkes, at § 14 her anvendes om en anden regel end klagebegrænsningerne i de tidligere afgørelser.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs2\"],\"stoettende\":[\"4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs1\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Klageadgang ved tilslutning af processpildevand – afgrænsning over for husspildevand under 30 PE\",\"gaeldende_praksis\":\"Klageadgangen er afskåret for tilslutning af husspildevand og processpildevand på 30 PE eller derunder. Det gælder dog kun spildevand, der ikke indeholder andre stoffer end dem, der sædvanligt forekommer i husspildevand [980f5e97-2a0f-45a4-a321-e777774205c0#rs1]. Processpildevand fra en virksomhed kan påklages, når det efter sit indhold ikke umiddelbart kan omregnes til PE og må antages at indeholde andre stoffer eller have en væsentlig anden sammensætning end husspildevand [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs1][8d7067b3-b6b0-4019-9124-3cc0f08a21c3#rs1]. I en og samme tilladelse kan klageadgangen være afskåret for den del, der angår sanitært spildevand (ca. 25 personer), men åben for den del, der angår processpildevand fra et vaskeanlæg [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs1]. Spildevand med sand og grus fra maskinvask falder uden for undtagelsen [980f5e97-2a0f-45a4-a321-e777774205c0#rs1]. Er begrænsningerne i §§ 14 og 42 ikke anvendelige, er nævnet kompetent efter miljøbeskyttelseslovens § 91, stk. 1, og behandler herefter bl.a. klageberettigelsen [8d7067b3-b6b0-4019-9124-3cc0f08a21c3#rs1]. Det afgørende er spildevandets indhold og sammensætning sammenlignet med sædvanligt husspildevand. Praksis bygger på tre afgørelser, der er indbyrdes konsistente.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"980f5e97-2a0f-45a4-a321-e777774205c0#rs1\",\"4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs1\"],\"stoettende\":[\"8d7067b3-b6b0-4019-9124-3cc0f08a21c3#rs1\"],\"afvigende\":[]},{\"titel\":\"Klageadgang ved tilslutning af tag- og overfladevand – undtagelsen for veje og parkering for mere end 20 biler\",\"gaeldende_praksis\":\"Afgørelser efter miljøbeskyttelseslovens § 28, stk. 3, om tilslutning af tag- og overfladevand kan efter spildevandsbekendtgørelsens § 14, nr. 3, ikke påklages. Det gælder dog ikke overfladevand fra veje, jernbaner eller befæstede arealer til parkering for mere end 20 biler [b00637f3-afa8-44d1-bb67-b49fe5312c2e#rs1]. Overfladevand fra en parkeringsplads til 10 personbiler og en oplagsplads til stilladser var ikke omfattet af undtagelsen, og klagen blev afvist [b00637f3-afa8-44d1-bb67-b49fe5312c2e#rs1]. Nævnet har imidlertid sidestillet et befæstet areal af betydelig størrelse (ca. 9.500 m2) med veje og parkeringsarealer for mere end 20 biler. Tilslutning af overfladevand herfra kunne derfor påklages, selv om arealet hverken var vej eller parkeringsplads [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs2]. Udfaldet afhænger af arealets karakter og størrelse. Praksis er sparsom, og det er ikke nærmere afklaret, hvor grænsen går for, hvornår andre befæstede arealer end veje og parkering kan sidestilles hermed. Udsagnene oplyser ikke oplagspladsens størrelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"b00637f3-afa8-44d1-bb67-b49fe5312c2e#rs1\",\"4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klage over afslag på tilslutningstilladelse, der forudsætter ændring af spildevandsplanen\",\"gaeldende_praksis\":\"Et afslag på tilslutningstilladelse kan som udgangspunkt påklages efter miljøbeskyttelseslovens § 28, stk. 3, jf. § 91, stk. 1. Det gælder med de begrænsninger, der følger af § 28, stk. 5, og spildevandsbekendtgørelsens § 14 [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs2]. Forudsætter en tilladelse en ændring af spildevandsplanen, har spørgsmålet så snæver tilknytning til planens indhold, at en prøvelse reelt vil være en prøvelse af planen. Planen kan ikke påklages, jf. § 32, stk. 3, og klagen afvises derfor. Nævnet lagde vægt på, at det er spildevandsplanen, der fastlægger, hvilke ejendomme der er omfattet af tilslutningsretten og -pligten. I sagen var området i planen udlagt til spildevandskloakering med egen håndtering af overfladevand [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs2]. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"BAT-baserede vilkår i tilslutningstilladelser – gennemførelsesfrist og overvågning\",\"gaeldende_praksis\":\"Ved revurdering af en tilslutningstilladelse for en virksomhed, der er omfattet af BAT-konklusioner, skal gennemførelsesfristen for vilkår fastsat i overensstemmelse med BAT-konklusionen efter spildevandsbekendtgørelsens § 14, stk. 2 og 5, udløbe senest fire år efter offentliggørelsen i EU-Tidende. Der er ikke hjemmel til en senere frist. Nævnet ændrede derfor en frist fastsat til 1. juli 2021, når BAT-konklusionen var offentliggjort den 9. juni 2016 [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs2]. I samme sag fandt nævnet, at et vilkår om løbende flowmåling af det spildevand, der afledes til kloak, er i overensstemmelse med BAT 3 om løbende overvågning af flow, pH og temperatur. Nævnet lagde vægt på, at foranstaltningen muliggør overvågning af spildevandets indhold og flow [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs1]. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs2\"],\"stoettende\":[\"4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs1\"],\"afvigende\":[]},{\"titel\":\"Kompetence til udledningstilladelse – 30 PE-grænsen og parkering for mere end 20 biler\",\"gaeldende_praksis\":\"Efter den dagældende kompetencefordeling kunne kommunalbestyrelsen kun meddele tilladelse til direkte udledning fra anlæg med en kapacitet på 30 PE eller derunder. Udledning af overfladevand fra befæstede arealer til parkering for mere end 20 biler hørte under amtsrådets kompetence [bd7cd8e7-4244-4633-9637-8fcf4b3c92f0#rs1]. Ved bedømmelsen af kompetencen lagde nævnet vægt på den tilladte udledningsret (70-100 PE) og ikke på kommunens skøn over den faktiske belastning (ca. 30 PE), når udledningsretten ikke var begrænset ved afgørelsen [bd7cd8e7-4244-4633-9637-8fcf4b3c92f0#rs1]. Linjen bygger på én ældre afgørelse fra 1998, som vedrører den daværende fordeling mellem kommune og amt. Dens aktuelle rækkevidde er derfor usikker.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"bd7cd8e7-4244-4633-9637-8fcf4b3c92f0#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Begrænset klageadgang for tilslutningstilladelser – husspildevand under 30 PE over for processpildevand",
-   "gaeldende_praksis": "Spildevandsbekendtgørelsens § 14 begrænser klageadgangen over tilslutningstilladelser efter miljøbeskyttelseslovens § 28, stk. 3. Tilslutning af husspildevand under 30 PE kan ikke påklages [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs1]. Undtagelsen omfatter kun spildevand, der ikke indeholder andre stoffer end dem, der normalt findes i husspildevand. Processpildevand fra virksomheder er derfor ikke omfattet, når det har et andet indhold eller en væsentlig anden sammensætning, og nævnet er i så fald kompetent efter miljøbeskyttelseslovens § 91, stk. 1 [8d7067b3-b6b0-4019-9124-3cc0f08a21c3#rs1] [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs1] [980f5e97-2a0f-45a4-a321-e777774205c0#rs1]. Processpildevand, der efter sit indhold ikke umiddelbart kan omregnes til PE, kan påklages, også når det tilsluttes sammen med sanitært spildevand under 30 PE. I den sag blev klageadgangen vurderet særskilt for de to typer spildevand [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs1]. Spildevand med sand og grus fra maskinvask falder uden for undtagelsen [980f5e97-2a0f-45a4-a321-e777774205c0#rs1]. Det samme gælder spildevand fra en virksomhed med andre stoffer end husspildevand, når der ikke er tale om tag- og overfladevand som defineret i bekendtgørelsen [8d7067b3-b6b0-4019-9124-3cc0f08a21c3#rs1]. Afgørende er altså spildevandets oprindelse og sammensætning. Den samlede mængde er ikke i sig selv afgørende. Praksis bygger på få afgørelser, og vurderingen af, om sammensætningen afviger væsentligt, beror på de konkrete forhold.",
+   "titel": "Klageadgang ved tilslutning af processpildevand – afgrænsning over for husspildevand under 30 PE",
+   "gaeldende_praksis": "Klageadgangen er afskåret for tilslutning af husspildevand og processpildevand på 30 PE eller derunder. Det gælder dog kun spildevand, der ikke indeholder andre stoffer end dem, der sædvanligt forekommer i husspildevand [980f5e97-2a0f-45a4-a321-e777774205c0#rs1]. Processpildevand fra en virksomhed kan påklages, når det efter sit indhold ikke umiddelbart kan omregnes til PE og må antages at indeholde andre stoffer eller have en væsentlig anden sammensætning end husspildevand [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs1][8d7067b3-b6b0-4019-9124-3cc0f08a21c3#rs1]. I en og samme tilladelse kan klageadgangen være afskåret for den del, der angår sanitært spildevand (ca. 25 personer), men åben for den del, der angår processpildevand fra et vaskeanlæg [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs1]. Spildevand med sand og grus fra maskinvask falder uden for undtagelsen [980f5e97-2a0f-45a4-a321-e777774205c0#rs1]. Er begrænsningerne i §§ 14 og 42 ikke anvendelige, er nævnet kompetent efter miljøbeskyttelseslovens § 91, stk. 1, og behandler herefter bl.a. klageberettigelsen [8d7067b3-b6b0-4019-9124-3cc0f08a21c3#rs1]. Det afgørende er spildevandets indhold og sammensætning sammenlignet med sædvanligt husspildevand. Praksis bygger på tre afgørelser, der er indbyrdes konsistente.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Linjen er senest bekræftet i 2021 under bekendtgørelse nr. 2292/2020, og begrænsningerne i § 14 er omtalt som gældende i 2023. I 2024 anvendes § 14 dog om BAT-frister, så det bør kontrolleres, om klagebegrænsningerne siden er flyttet til en anden paragraf.",
    "ledende": [
     "980f5e97-2a0f-45a4-a321-e777774205c0#rs1",
     "4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs1"
@@ -47,56 +46,38 @@
     "8d7067b3-b6b0-4019-9124-3cc0f08a21c3#rs1"
    ],
    "afvigende": [],
-   "id": "pl-d5cab4826e257f55a432-1",
-   "periode_fra": "2018-12-14",
-   "periode_til": "2021-06-04",
-   "senest_bekraeftet": "2021-06-04",
-   "lovskift_efter": []
+   "id": "pl-d5cab4826e257f55a432-1"
   },
   {
-   "titel": "Begrænset klageadgang for tilslutning af tag- og overfladevand – veje, parkering og større befæstede arealer",
-   "gaeldende_praksis": "Afgørelser efter miljøbeskyttelseslovens § 28, stk. 3, om tilslutning af tag- og overfladevand er som udgangspunkt undtaget fra klageadgang efter spildevandsbekendtgørelsens § 14, nr. 3. Undtagelsen gælder ikke overfladevand fra veje, jernbaner og befæstede arealer til parkering for mere end 20 biler [b00637f3-afa8-44d1-bb67-b49fe5312c2e#rs1]. Nævnet har sidestillet et befæstet areal af betydelig størrelse (ca. 9.500 m2) med veje og parkeringsarealer for mere end 20 biler. Tilslutning af overfladevand herfra kunne derfor påklages, selv om arealet hverken var vej eller parkeringsplads [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs2]. Derimod kunne tilslutning af overfladevand fra en oplagsplads til stilladser og en parkeringsplads til 10 personbiler ikke påklages, og klagen blev afvist [b00637f3-afa8-44d1-bb67-b49fe5312c2e#rs1]. Afgørende er arealets anvendelse og størrelse, herunder antallet af parkeringspladser. Det er uafklaret, hvor stort et andet befæstet areal skal være for at blive sidestillet med vej- og parkeringsarealer, da arealstørrelsen ikke er oplyst i sagen om oplagspladsen.",
+   "titel": "Klageadgang ved tilslutning af tag- og overfladevand – undtagelsen for veje og parkering for mere end 20 biler",
+   "gaeldende_praksis": "Afgørelser efter miljøbeskyttelseslovens § 28, stk. 3, om tilslutning af tag- og overfladevand kan efter spildevandsbekendtgørelsens § 14, nr. 3, ikke påklages. Det gælder dog ikke overfladevand fra veje, jernbaner eller befæstede arealer til parkering for mere end 20 biler [b00637f3-afa8-44d1-bb67-b49fe5312c2e#rs1]. Overfladevand fra en parkeringsplads til 10 personbiler og en oplagsplads til stilladser var ikke omfattet af undtagelsen, og klagen blev afvist [b00637f3-afa8-44d1-bb67-b49fe5312c2e#rs1]. Nævnet har imidlertid sidestillet et befæstet areal af betydelig størrelse (ca. 9.500 m2) med veje og parkeringsarealer for mere end 20 biler. Tilslutning af overfladevand herfra kunne derfor påklages, selv om arealet hverken var vej eller parkeringsplads [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs2]. Udfaldet afhænger af arealets karakter og størrelse. Praksis er sparsom, og det er ikke nærmere afklaret, hvor grænsen går for, hvornår andre befæstede arealer end veje og parkering kan sidestilles hermed. Udsagnene oplyser ikke oplagspladsens størrelse.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Praksis er senest bekræftet i 2022, og der er ikke angivet lovskift for emnet. I 2024 anvendes § 14 dog om BAT-frister, hvilket kan tyde på en omnummerering af klagebegrænsningerne.",
    "ledende": [
     "b00637f3-afa8-44d1-bb67-b49fe5312c2e#rs1",
     "4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs2"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-d5cab4826e257f55a432-2",
-   "periode_fra": "2020-05-04",
-   "periode_til": "2022-12-22",
-   "senest_bekraeftet": "2022-12-22",
-   "lovskift_efter": []
+   "id": "pl-d5cab4826e257f55a432-2"
   },
   {
    "titel": "Klage over afslag på tilslutningstilladelse, der forudsætter ændring af spildevandsplanen",
-   "gaeldende_praksis": "Et afslag på tilslutningstilladelse kan som udgangspunkt påklages efter miljøbeskyttelseslovens § 28, stk. 3, jf. § 91, stk. 1. Det gælder med de begrænsninger, der følger af § 28, stk. 5, og spildevandsbekendtgørelsens § 14 [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs2]. Forudsætter en tilladelse en ændring af spildevandsplanen, er spørgsmålet så snævert knyttet til planens indhold, at en prøvelse reelt vil være en prøvelse af planen. Planen kan ikke påklages, jf. § 32, stk. 3, og klagen afvises [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs2]. Nævnet lagde vægt på, at spildevandsplanen fastlægger, hvilke ejendomme der er omfattet af tilslutningsretten og -pligten. I sagen var området udlagt til spildevandskloakering med egen håndtering af overfladevand [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs2]. Linjen bygger på én afgørelse.",
+   "gaeldende_praksis": "Et afslag på tilslutningstilladelse kan som udgangspunkt påklages efter miljøbeskyttelseslovens § 28, stk. 3, jf. § 91, stk. 1. Det gælder med de begrænsninger, der følger af § 28, stk. 5, og spildevandsbekendtgørelsens § 14 [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs2]. Forudsætter en tilladelse en ændring af spildevandsplanen, har spørgsmålet så snæver tilknytning til planens indhold, at en prøvelse reelt vil være en prøvelse af planen. Planen kan ikke påklages, jf. § 32, stk. 3, og klagen afvises derfor. Nævnet lagde vægt på, at det er spildevandsplanen, der fastlægger, hvilke ejendomme der er omfattet af tilslutningsretten og -pligten. I sagen var området i planen udlagt til spildevandskloakering med egen håndtering af overfladevand [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs2]. Linjen bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs2"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-d5cab4826e257f55a432-3",
-   "periode_fra": "2023-09-19",
-   "periode_til": "2023-09-19",
-   "senest_bekraeftet": "2023-09-19",
-   "lovskift_efter": []
+   "id": "pl-d5cab4826e257f55a432-3"
   },
   {
-   "titel": "BAT-baserede vilkår og gennemførelsesfrister i tilslutningstilladelser",
-   "gaeldende_praksis": "Ved revurdering af en tilslutningstilladelse for en virksomhed, der er omfattet af BAT-konklusioner, kan der stilles vilkår i overensstemmelse med BAT-konklusionen. Det gælder fx et vilkår om løbende flowmåling af spildevand, der afledes til kloak, jf. BAT 3. Nævnet lagde vægt på, at foranstaltningen gør det muligt at overvåge spildevandets indhold og flow [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs1]. Gennemførelsesfristen for vilkår, der er fastsat i overensstemmelse med en BAT-konklusion, skal efter spildevandsbekendtgørelsens § 14, stk. 2 og 5, udløbe senest fire år efter offentliggørelsen af BAT-konklusionen i EU-Tidende. Der er ikke hjemmel til at fastsætte en senere frist [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs2]. Kommunens frist til den 1. juli 2021 lå efter fristen den 9. juni 2020 og blev derfor ændret [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs2]. Linjen bygger på én afgørelse. Det bemærkes, at § 14 her anvendes om en anden regel end klagebegrænsningerne i de tidligere afgørelser.",
+   "titel": "BAT-baserede vilkår i tilslutningstilladelser – gennemførelsesfrist og overvågning",
+   "gaeldende_praksis": "Ved revurdering af en tilslutningstilladelse for en virksomhed, der er omfattet af BAT-konklusioner, skal gennemførelsesfristen for vilkår fastsat i overensstemmelse med BAT-konklusionen efter spildevandsbekendtgørelsens § 14, stk. 2 og 5, udløbe senest fire år efter offentliggørelsen i EU-Tidende. Der er ikke hjemmel til en senere frist. Nævnet ændrede derfor en frist fastsat til 1. juli 2021, når BAT-konklusionen var offentliggjort den 9. juni 2016 [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs2]. I samme sag fandt nævnet, at et vilkår om løbende flowmåling af det spildevand, der afledes til kloak, er i overensstemmelse med BAT 3 om løbende overvågning af flow, pH og temperatur. Nævnet lagde vægt på, at foranstaltningen muliggør overvågning af spildevandets indhold og flow [4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs1]. Linjen bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs2"
    ],
@@ -104,11 +85,19 @@
     "4530deaf-06d5-4fbe-9b8e-99cee1e2c19a#rs1"
    ],
    "afvigende": [],
-   "id": "pl-d5cab4826e257f55a432-4",
-   "periode_fra": "2024-08-13",
-   "periode_til": "2024-08-13",
-   "senest_bekraeftet": "2024-08-13",
-   "lovskift_efter": []
+   "id": "pl-d5cab4826e257f55a432-4"
+  },
+  {
+   "titel": "Kompetence til udledningstilladelse – 30 PE-grænsen og parkering for mere end 20 biler",
+   "gaeldende_praksis": "Efter den dagældende kompetencefordeling kunne kommunalbestyrelsen kun meddele tilladelse til direkte udledning fra anlæg med en kapacitet på 30 PE eller derunder. Udledning af overfladevand fra befæstede arealer til parkering for mere end 20 biler hørte under amtsrådets kompetence [bd7cd8e7-4244-4633-9637-8fcf4b3c92f0#rs1]. Ved bedømmelsen af kompetencen lagde nævnet vægt på den tilladte udledningsret (70-100 PE) og ikke på kommunens skøn over den faktiske belastning (ca. 30 PE), når udledningsretten ikke var begrænset ved afgørelsen [bd7cd8e7-4244-4633-9637-8fcf4b3c92f0#rs1]. Linjen bygger på én ældre afgørelse fra 1998, som vedrører den daværende fordeling mellem kommune og amt. Dens aktuelle rækkevidde er derfor usikker.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "bd7cd8e7-4244-4633-9637-8fcf4b3c92f0#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-d5cab4826e257f55a432-5"
   }
  ]
 }

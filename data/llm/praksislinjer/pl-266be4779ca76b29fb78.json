@@ -8,64 +8,52 @@
  },
  "antal_udsagn": 4,
  "input_ids": [
-  "70ad1cbc-c733-48a6-abb4-a889437a06af#rs1",
   "25038dec-40e4-421b-b1c1-778f06f21663#rs1",
+  "70ad1cbc-c733-48a6-abb4-a889437a06af#rs1",
   "a48bbac6-e099-450a-bb2c-01acc234adaf#rs1",
   "b5605187-b64a-4181-8e8f-7e3c230a74af#rs1"
  ],
- "input_hash": "9203a3d983b53683",
+ "input_hash": "f0ef2f34cff3a8fe",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 3089,
-  "output_tokens": 2669,
+  "input_tokens": 2982,
+  "output_tokens": 2020,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Tilladelse efter miljøbeskyttelseslovens § 19 til jordvarmeanlæg, der opfylder bekendtgørelsens krav: Udgangspunkt og krav til begrundelse for afslag\",\"gaeldende_praksis\":\"Nævnet forstår miljøbeskyttelseslovens § 19 sammen med jordvarmebekendtgørelsen sådan, at der som udgangspunkt kan gives tilladelse til et jordvarmeanlæg, der opfylder bekendtgørelsens krav til placering og konstruktion, herunder afstandskravet i § 9, stk. 3 [70ad1cbc-c733-48a6-abb4-a889437a06af#rs1] [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1]. Kommunen kan give afslag, hvis afslaget bygger på en konkret vurdering af risikoen for forurening af jord eller grundvand på netop den lokalitet, hvor anlægget skal etableres [70ad1cbc-c733-48a6-abb4-a889437a06af#rs1]. Desuden må risikoen ikke kunne imødegås ved skærpede afstandskrav eller vilkår om særlig indretning efter bekendtgørelsens § 11, stk. 3 [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1]. En henvisning til en generel, mulig risiko kan ikke bære et afslag. Det gælder også, når kommunen henviser til, at terrænnære grundvandsmagasiner overvejende sandsynligt er forurenet med DMS fra træbygninger i området, og at anlægget eventuelt kan sprede forureningen til dybere kalklag med drikkevandsindvinding [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1]. Udfaldet afhænger af to forhold. Det første er, om kommunen har foretaget en konkret risikovurdering af det ansøgte projekt på lokaliteten. Det andet er, om kommunen har overvejet mildere midler i form af skærpede afstandskrav eller indretningsvilkår. Mangler begge dele, ophæver nævnet afgørelsen og hjemviser sagen [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1]. Praksis er sparsom. Alle sagerne angår dybe, vertikale anlæg, og de to afgørelser fra 2024 er truffet samme dag på tilsvarende faktum. Der er ikke i input eksempler på, hvad der udgør en tilstrækkelig konkret vurdering til at bære et afslag.\",\"udvikling\":\"Afgørelsen fra 2023 formulerer udgangspunktet og kravet om en konkret, lokalitetsbestemt risikovurdering [70ad1cbc-c733-48a6-abb4-a889437a06af#rs1]. Afgørelserne fra 2024 præciserer, at afslag også forudsætter, at risikoen ikke kan imødegås ved skærpede afstandskrav eller vilkår efter § 11, stk. 3 [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1]. Der er tale om en præcisering og ikke en ændring af praksis.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Jordvarmebekendtgørelsen blev ændret med virkning fra 17. oktober 2025 for så vidt angår afstandskrav, men intet i input tyder på, at udgangspunktet for anvendelsen af § 19 eller kravet om konkret begrundelse af afslag er ændret; praksis er senest bekræftet i 2024.\",\"ledende\":[\"25038dec-40e4-421b-b1c1-778f06f21663#rs1\",\"70ad1cbc-c733-48a6-abb4-a889437a06af#rs1\"],\"stoettende\":[\"a48bbac6-e099-450a-bb2c-01acc234adaf#rs1\"],\"afvigende\":[]},{\"titel\":\"Genoptagelse af jordvarmesager ved senere ændring af jordvarmebekendtgørelsen uden tilbagevirkende kraft\",\"gaeldende_praksis\":\"Nævnet har afslået at genoptage en klagesag om et dybt jordvarmeanlæg. Sagen var afgjort 22. august 2025 efter den dagældende jordvarmebekendtgørelse, hvorefter der efter afstandskravene ikke var hjemmel til at tillade anlægget. Ansøgeren henviste til en ændringsbekendtgørelse, der trådte i kraft 17. oktober 2025 [b5605187-b64a-4181-8e8f-7e3c230a74af#rs1]. Nævnet lagde vægt på, at afgørelsen var truffet på grundlag af det dagældende retsgrundlag, og at en senere regelændring uden tilbagevirkende kraft ikke ændrer dette retsgrundlag. Der forelå derfor ikke nye retlige forhold, der kunne begrunde genoptagelse. Ønsker ansøgeren en vurdering efter de nye regler, må ansøgeren henvende sig til førsteinstansen, dvs. kommunen [b5605187-b64a-4181-8e8f-7e3c230a74af#rs1]. Det afgørende er, at ændringsbekendtgørelsen ikke har tilbagevirkende kraft. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"b5605187-b64a-4181-8e8f-7e3c230a74af#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:39",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Tilladelse eller afslag til jordvarmeanlæg efter miljøbeskyttelseslovens § 19 – krav om konkret risikovurdering\",\"gaeldende_praksis\":\"Nævnet fortolker miljøbeskyttelseslovens § 19 sammen med jordvarmebekendtgørelsen. Udgangspunktet er, at der kan gives tilladelse til et jordvarmeanlæg, der opfylder bekendtgørelsens krav til placering og konstruktion [70ad1cbc-c733-48a6-abb4-a889437a06af#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1] [25038dec-40e4-421b-b1c1-778f06f21663#rs1]. Kommunen kan give afslag, men kun på grundlag af en konkret vurdering af risikoen for forurening af jord eller grundvand på den lokalitet, hvor boringerne skal ske [70ad1cbc-c733-48a6-abb4-a889437a06af#rs1]. Der skal også være taget stilling til, om risikoen kan imødegås ved skærpede afstandskrav eller vilkår om særlig indretning efter bekendtgørelsens § 11, stk. 3 [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1] [25038dec-40e4-421b-b1c1-778f06f21663#rs1]. En henvisning til en generel, mulig risiko kan ikke bære et afslag. Det gælder fx en antagelse om, at terrænnære grundvandsmagasiner overvejende sandsynligt er forurenet med DMS fra træbygninger i området, og at et dybt anlæg eventuelt kan sprede forureningen til dybereliggende kalklag med drikkevandsindvinding. Når kommunen hverken har vurderet projektets konkrete risiko på stedet eller overvejet skærpede afstandskrav og vilkår, er der tale om en væsentlig retlig mangel, og afslaget ophæves og hjemvises [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1] [25038dec-40e4-421b-b1c1-778f06f21663#rs1]. Afgørende for udfaldet er altså, om anlægget opfylder bekendtgørelsens krav til placering og konstruktion, og om myndighedens begrundelse bygger på en konkret, lokalitetsspecifik risikovurdering og har inddraget mindre indgribende muligheder. Praksis er sparsom. De to sager fra 2024 er afgjort samme dag på stort set identiske fakta og bør nærmest ses som én vurdering. Sagen fra 2023 angår et anlæg, der opfyldte bekendtgørelsens krav, herunder afstandskravet i § 9, stk. 3, men udsagnet oplyser ikke nærmere, hvad klagen angik.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"a48bbac6-e099-450a-bb2c-01acc234adaf#rs1\",\"70ad1cbc-c733-48a6-abb4-a889437a06af#rs1\"],\"stoettende\":[\"25038dec-40e4-421b-b1c1-778f06f21663#rs1\"],\"afvigende\":[]},{\"titel\":\"Genoptagelse af jordvarmesag efter senere ændring af jordvarmebekendtgørelsen\",\"gaeldende_praksis\":\"En ændring af jordvarmebekendtgørelsen, der sker efter nævnets afgørelse og ikke har tilbagevirkende kraft, er ikke et nyt retligt forhold, der kan begrunde genoptagelse af en sag afgjort efter de dagældende regler [b5605187-b64a-4181-8e8f-7e3c230a74af#rs1]. I sagen var den oprindelige afgørelse truffet 22. august 2025 efter de dagældende afstandskrav, som ikke gav hjemmel til at tillade det ansøgte dybe anlæg. Ændringsbekendtgørelsen trådte i kraft 17. oktober 2025. Nævnet henviste ansøger til at søge førsteinstansen, hvis ansøger ønsker en vurdering efter de nye regler [b5605187-b64a-4181-8e8f-7e3c230a74af#rs1]. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"b5605187-b64a-4181-8e8f-7e3c230a74af#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Tilladelse efter miljøbeskyttelseslovens § 19 til jordvarmeanlæg, der opfylder bekendtgørelsens krav: Udgangspunkt og krav til begrundelse for afslag",
-   "gaeldende_praksis": "Nævnet forstår miljøbeskyttelseslovens § 19 sammen med jordvarmebekendtgørelsen sådan, at der som udgangspunkt kan gives tilladelse til et jordvarmeanlæg, der opfylder bekendtgørelsens krav til placering og konstruktion, herunder afstandskravet i § 9, stk. 3 [70ad1cbc-c733-48a6-abb4-a889437a06af#rs1] [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1]. Kommunen kan give afslag, hvis afslaget bygger på en konkret vurdering af risikoen for forurening af jord eller grundvand på netop den lokalitet, hvor anlægget skal etableres [70ad1cbc-c733-48a6-abb4-a889437a06af#rs1]. Desuden må risikoen ikke kunne imødegås ved skærpede afstandskrav eller vilkår om særlig indretning efter bekendtgørelsens § 11, stk. 3 [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1]. En henvisning til en generel, mulig risiko kan ikke bære et afslag. Det gælder også, når kommunen henviser til, at terrænnære grundvandsmagasiner overvejende sandsynligt er forurenet med DMS fra træbygninger i området, og at anlægget eventuelt kan sprede forureningen til dybere kalklag med drikkevandsindvinding [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1]. Udfaldet afhænger af to forhold. Det første er, om kommunen har foretaget en konkret risikovurdering af det ansøgte projekt på lokaliteten. Det andet er, om kommunen har overvejet mildere midler i form af skærpede afstandskrav eller indretningsvilkår. Mangler begge dele, ophæver nævnet afgørelsen og hjemviser sagen [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1]. Praksis er sparsom. Alle sagerne angår dybe, vertikale anlæg, og de to afgørelser fra 2024 er truffet samme dag på tilsvarende faktum. Der er ikke i input eksempler på, hvad der udgør en tilstrækkelig konkret vurdering til at bære et afslag.",
-   "udvikling": "Afgørelsen fra 2023 formulerer udgangspunktet og kravet om en konkret, lokalitetsbestemt risikovurdering [70ad1cbc-c733-48a6-abb4-a889437a06af#rs1]. Afgørelserne fra 2024 præciserer, at afslag også forudsætter, at risikoen ikke kan imødegås ved skærpede afstandskrav eller vilkår efter § 11, stk. 3 [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1]. Der er tale om en præcisering og ikke en ændring af praksis.",
+   "titel": "Tilladelse eller afslag til jordvarmeanlæg efter miljøbeskyttelseslovens § 19 – krav om konkret risikovurdering",
+   "gaeldende_praksis": "Nævnet fortolker miljøbeskyttelseslovens § 19 sammen med jordvarmebekendtgørelsen. Udgangspunktet er, at der kan gives tilladelse til et jordvarmeanlæg, der opfylder bekendtgørelsens krav til placering og konstruktion [70ad1cbc-c733-48a6-abb4-a889437a06af#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1] [25038dec-40e4-421b-b1c1-778f06f21663#rs1]. Kommunen kan give afslag, men kun på grundlag af en konkret vurdering af risikoen for forurening af jord eller grundvand på den lokalitet, hvor boringerne skal ske [70ad1cbc-c733-48a6-abb4-a889437a06af#rs1]. Der skal også være taget stilling til, om risikoen kan imødegås ved skærpede afstandskrav eller vilkår om særlig indretning efter bekendtgørelsens § 11, stk. 3 [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1] [25038dec-40e4-421b-b1c1-778f06f21663#rs1]. En henvisning til en generel, mulig risiko kan ikke bære et afslag. Det gælder fx en antagelse om, at terrænnære grundvandsmagasiner overvejende sandsynligt er forurenet med DMS fra træbygninger i området, og at et dybt anlæg eventuelt kan sprede forureningen til dybereliggende kalklag med drikkevandsindvinding. Når kommunen hverken har vurderet projektets konkrete risiko på stedet eller overvejet skærpede afstandskrav og vilkår, er der tale om en væsentlig retlig mangel, og afslaget ophæves og hjemvises [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1] [25038dec-40e4-421b-b1c1-778f06f21663#rs1]. Afgørende for udfaldet er altså, om anlægget opfylder bekendtgørelsens krav til placering og konstruktion, og om myndighedens begrundelse bygger på en konkret, lokalitetsspecifik risikovurdering og har inddraget mindre indgribende muligheder. Praksis er sparsom. De to sager fra 2024 er afgjort samme dag på stort set identiske fakta og bør nærmest ses som én vurdering. Sagen fra 2023 angår et anlæg, der opfyldte bekendtgørelsens krav, herunder afstandskravet i § 9, stk. 3, men udsagnet oplyser ikke nærmere, hvad klagen angik.",
+   "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Jordvarmebekendtgørelsen blev ændret med virkning fra 17. oktober 2025 for så vidt angår afstandskrav, men intet i input tyder på, at udgangspunktet for anvendelsen af § 19 eller kravet om konkret begrundelse af afslag er ændret; praksis er senest bekræftet i 2024.",
    "ledende": [
-    "25038dec-40e4-421b-b1c1-778f06f21663#rs1",
+    "a48bbac6-e099-450a-bb2c-01acc234adaf#rs1",
     "70ad1cbc-c733-48a6-abb4-a889437a06af#rs1"
    ],
    "stoettende": [
-    "a48bbac6-e099-450a-bb2c-01acc234adaf#rs1"
+    "25038dec-40e4-421b-b1c1-778f06f21663#rs1"
    ],
    "afvigende": [],
-   "id": "pl-266be4779ca76b29fb78-1",
-   "periode_fra": "2023-10-26",
-   "periode_til": "2024-09-18",
-   "senest_bekraeftet": "2024-09-18",
-   "lovskift_efter": []
+   "id": "pl-266be4779ca76b29fb78-1"
   },
   {
-   "titel": "Genoptagelse af jordvarmesager ved senere ændring af jordvarmebekendtgørelsen uden tilbagevirkende kraft",
-   "gaeldende_praksis": "Nævnet har afslået at genoptage en klagesag om et dybt jordvarmeanlæg. Sagen var afgjort 22. august 2025 efter den dagældende jordvarmebekendtgørelse, hvorefter der efter afstandskravene ikke var hjemmel til at tillade anlægget. Ansøgeren henviste til en ændringsbekendtgørelse, der trådte i kraft 17. oktober 2025 [b5605187-b64a-4181-8e8f-7e3c230a74af#rs1]. Nævnet lagde vægt på, at afgørelsen var truffet på grundlag af det dagældende retsgrundlag, og at en senere regelændring uden tilbagevirkende kraft ikke ændrer dette retsgrundlag. Der forelå derfor ikke nye retlige forhold, der kunne begrunde genoptagelse. Ønsker ansøgeren en vurdering efter de nye regler, må ansøgeren henvende sig til førsteinstansen, dvs. kommunen [b5605187-b64a-4181-8e8f-7e3c230a74af#rs1]. Det afgørende er, at ændringsbekendtgørelsen ikke har tilbagevirkende kraft. Praksis bygger på én afgørelse.",
+   "titel": "Genoptagelse af jordvarmesag efter senere ændring af jordvarmebekendtgørelsen",
+   "gaeldende_praksis": "En ændring af jordvarmebekendtgørelsen, der sker efter nævnets afgørelse og ikke har tilbagevirkende kraft, er ikke et nyt retligt forhold, der kan begrunde genoptagelse af en sag afgjort efter de dagældende regler [b5605187-b64a-4181-8e8f-7e3c230a74af#rs1]. I sagen var den oprindelige afgørelse truffet 22. august 2025 efter de dagældende afstandskrav, som ikke gav hjemmel til at tillade det ansøgte dybe anlæg. Ændringsbekendtgørelsen trådte i kraft 17. oktober 2025. Nævnet henviste ansøger til at søge førsteinstansen, hvis ansøger ønsker en vurdering efter de nye regler [b5605187-b64a-4181-8e8f-7e3c230a74af#rs1]. Linjen bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "b5605187-b64a-4181-8e8f-7e3c230a74af#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-266be4779ca76b29fb78-2",
-   "periode_fra": "2025-11-11",
-   "periode_til": "2025-11-11",
-   "senest_bekraeftet": "2025-11-11",
-   "lovskift_efter": []
+   "id": "pl-266be4779ca76b29fb78-2"
   }
  ]
 }

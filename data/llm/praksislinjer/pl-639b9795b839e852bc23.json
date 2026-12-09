@@ -1,0 +1,130 @@
+{
+ "id": "pl-639b9795b839e852bc23",
+ "gruppe": {
+  "navn": "emne:miljøgodkendelse (klynge 16/18)",
+  "type": "emne",
+  "key": "miljøgodkendelse",
+  "klynge": 16
+ },
+ "antal_udsagn": 18,
+ "input_ids": [
+  "117ce180-6d53-4ea3-9620-0007bc7ff627#rs2",
+  "24a26899-2d40-42f7-9102-ea80ed29a03c#rs2",
+  "2db9b843-d420-4332-908b-857fee925a5c#rs4",
+  "31b7b61b-9209-4cba-91b3-3409e0265ce4#rs3",
+  "380f99a2-3ebd-4121-83d9-c3ccc9d21983#rs8",
+  "4a4b42ec-4909-4886-9593-b96e660b24ad#rs3",
+  "4f47ce10-489c-4cb5-8130-ed0a777fbb8b#rs3",
+  "77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs10",
+  "7c617649-b888-434f-ad1e-8ec97d4d91fe#rs2",
+  "97364cab-2a1c-4858-9b03-00b55c82d9fa#rs2",
+  "a21551e2-1c90-4e27-9e8e-275c4b772190#rs1",
+  "aada56bd-283e-45d4-9249-a91cd00dc07c#rs5",
+  "b73b20e8-d70c-469b-8fab-17d656fc9b61#rs6",
+  "c082f2e9-69c5-4231-9389-a4787d28d2d8#rs12",
+  "cf7d50cc-8e9c-4965-a7c6-833b234c5e8e#rs2",
+  "e0ce2066-39fe-4c14-9500-7d17a8c8ca33#rs5",
+  "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs4",
+  "f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1"
+ ],
+ "input_hash": "ed89e39248908768",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 7747,
+  "output_tokens": 4316,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:39",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Sikkerhedsforhold ved skydebaner hører ikke under miljøgodkendelsen\",\"gaeldende_praksis\":\"Nævnet har gennem en årrække fastholdt, at sikkerhedsmæssige forhold ved skydebaner ikke er reguleret efter miljøbeskyttelsesloven. De kan derfor hverken reguleres ved vilkår i miljøgodkendelsen eller prøves i klagesagen [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1] [7c617649-b888-434f-ad1e-8ec97d4d91fe#rs2]. Det gælder bl.a. kuglefang og risikoen for projektiler uden for banen [7c617649-b888-434f-ad1e-8ec97d4d91fe#rs2] og afspærring af vandområder [97364cab-2a1c-4858-9b03-00b55c82d9fa#rs2]. Det gælder også sikkerheden ved skydning efter solnedgang [aada56bd-283e-45d4-9249-a91cd00dc07c#rs5], adgang, markering og skiltning [380f99a2-3ebd-4121-83d9-c3ccc9d21983#rs8] samt sikkerhedsafstande omkring anlægget [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1]. Nævnet lægger til grund, at miljøgodkendelsen alene vedrører de miljømæssige forhold ved banens anvendelse. Sikkerheden varetages af politiet [aada56bd-283e-45d4-9249-a91cd00dc07c#rs5] [380f99a2-3ebd-4121-83d9-c3ccc9d21983#rs8] [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1]. For Forsvarets baner varetages den af skydebaneinspektøren [97364cab-2a1c-4858-9b03-00b55c82d9fa#rs2]. Udfaldet afhænger alene af, om klagepunktet angår sikkerhed eller miljøpåvirkning. Klagepunkter om sikkerhed er enten afvist eller ikke taget til følge.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1\",\"97364cab-2a1c-4858-9b03-00b55c82d9fa#rs2\",\"380f99a2-3ebd-4121-83d9-c3ccc9d21983#rs8\"],\"stoettende\":[\"7c617649-b888-434f-ad1e-8ec97d4d91fe#rs2\",\"aada56bd-283e-45d4-9249-a91cd00dc07c#rs5\"],\"afvigende\":[]},{\"titel\":\"Brand-, eksplosions- og risikoforhold uden for miljøgodkendelsens rammer\",\"gaeldende_praksis\":\"Forebyggelse af brand og eksplosion og formindskelse af brand- og eksplosionsfare kan ikke varetages inden for miljøbeskyttelseslovens rammer. Der kan derfor ikke stilles vilkår herom i en miljøgodkendelse [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs4] [4a4b42ec-4909-4886-9593-b96e660b24ad#rs3]. Brand- og eksplosionsforhold varetages af kommunalbestyrelsen som beredskabsmyndighed [117ce180-6d53-4ea3-9620-0007bc7ff627#rs2] [b73b20e8-d70c-469b-8fab-17d656fc9b61#rs6]. Er virksomheden ikke omfattet af risikobekendtgørelsen, fordi mængderne af farlige stoffer ligger under grænserne, skal der ikke udarbejdes sikkerhedsdokument. Der skal heller ikke fastsættes vilkår om forebyggelse af større uheld [117ce180-6d53-4ea3-9620-0007bc7ff627#rs2] [b73b20e8-d70c-469b-8fab-17d656fc9b61#rs6]. Er virksomheden omfattet, reguleres sikkerhedsdokumentets indhold efter risikobekendtgørelsen og ikke efter miljøbeskyttelsesloven. Et vilkår herom i miljøgodkendelsen blev derfor slettet [c082f2e9-69c5-4231-9389-a4787d28d2d8#rs12]. Afgørende er således, om virksomhedens oplag af farlige stoffer bringer den ind under risikobekendtgørelsen. Selv da sker reguleringen uden for miljøgodkendelsen. Nævnet har i én sag også anset lysgener for at ligge uden for miljøbeskyttelseslovgivningen [4a4b42ec-4909-4886-9593-b96e660b24ad#rs3]. Den sag begrundes kun kort, og praksis om lysgener er sparsom.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"117ce180-6d53-4ea3-9620-0007bc7ff627#rs2\",\"c082f2e9-69c5-4231-9389-a4787d28d2d8#rs12\",\"f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs4\"],\"stoettende\":[\"b73b20e8-d70c-469b-8fab-17d656fc9b61#rs6\",\"4a4b42ec-4909-4886-9593-b96e660b24ad#rs3\"],\"afvigende\":[]},{\"titel\":\"Anlæg drevet af forskellige aktører – selvstændige godkendelser\",\"gaeldende_praksis\":\"Aktiviteter i samme område eller på samme adresse, der drives af forskellige aktører, vurderes hver for sig. Der kan ikke meddeles én samlet miljøgodkendelse til dem [24a26899-2d40-42f7-9102-ea80ed29a03c#rs2]. Ved to skydebaneanlæg lagde nævnet vægt på, at de var fysisk og teknisk adskilt og blev drevet af to forskellige klubber. Hvert anlæg var derfor et selvstændigt anlæg i miljøbeskyttelseslovens forstand [a21551e2-1c90-4e27-9e8e-275c4b772190#rs1]. Nævnet har ikke fundet at kunne tage stilling til gensidig koordinering af aktiviteterne. Initiativet til aftaler herom må komme fra kommunen [24a26899-2d40-42f7-9102-ea80ed29a03c#rs2]. Afgørende er forskellige driftsherrer og, i skydebanesagen, fysisk og teknisk adskillelse. Praksis bygger på få sager.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"24a26899-2d40-42f7-9102-ea80ed29a03c#rs2\"],\"stoettende\":[\"a21551e2-1c90-4e27-9e8e-275c4b772190#rs1\"],\"afvigende\":[]},{\"titel\":\"Blyhagl på skydebaner – forholdet til særskilt bekendtgørelse\",\"gaeldende_praksis\":\"Brugen af blyhagl er reguleret i en særskilt bekendtgørelse, der forbyder blyhagl til flugtskydning. Miljøstyrelsen kan dispensere, og dens afgørelser kan ikke påklages. De miljømæssige konsekvenser skal derfor vurderes inden for den bekendtgørelses rammer, og nævnet kan ikke tage stilling hertil i en klagesag om miljøgodkendelse. Godkendelsens vilkår skal tilpasses reguleringen. I sagen blev et vilkår ændret, så blyhagl kun må bruges med dispensation, og et andet vilkår udgik [31b7b61b-9209-4cba-91b3-3409e0265ce4#rs3]. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"31b7b61b-9209-4cba-91b3-3409e0265ce4#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Brugerkreds som kriterium i miljøgodkendelse af skydebane\",\"gaeldende_praksis\":\"Miljølovgivningen indeholder ingen regler om, at godkendelsesmyndigheden skal eller kan begrænse en godkendelse til bestemte brugere. Brugerkredsen er derfor ikke et lovligt kriterium ved fastsættelse af skydetider m.v. Klagers ønske om at begrænse banen til Forsvarets uddannelse af værnepligtige blev derfor ikke imødekommet [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs10]. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs10\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Beskyttelse af rekreative områder mod lugtgener fra husdyrbrug\",\"gaeldende_praksis\":\"Der er ikke fastsat særlige genekriterier for rekreative områder. Områder, hvis brugere kun opholder sig der nogle timer ad gangen i forbindelse med fritidsaktiviteter, kan som udgangspunkt ikke opnå bedre beskyttelse mod lugtgener end boliger i landzone. I sagen lå en golfbane ca. 200 m fra svineproduktionen og uden for GK III-området, og golfbanens ejer havde ikke klaget [2db9b843-d420-4332-908b-857fee925a5c#rs4]. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"2db9b843-d420-4332-908b-857fee925a5c#rs4\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Sikkerhedsforhold ved skydebaner hører ikke under miljøgodkendelsen",
+   "gaeldende_praksis": "Nævnet har gennem en årrække fastholdt, at sikkerhedsmæssige forhold ved skydebaner ikke er reguleret efter miljøbeskyttelsesloven. De kan derfor hverken reguleres ved vilkår i miljøgodkendelsen eller prøves i klagesagen [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1] [7c617649-b888-434f-ad1e-8ec97d4d91fe#rs2]. Det gælder bl.a. kuglefang og risikoen for projektiler uden for banen [7c617649-b888-434f-ad1e-8ec97d4d91fe#rs2] og afspærring af vandområder [97364cab-2a1c-4858-9b03-00b55c82d9fa#rs2]. Det gælder også sikkerheden ved skydning efter solnedgang [aada56bd-283e-45d4-9249-a91cd00dc07c#rs5], adgang, markering og skiltning [380f99a2-3ebd-4121-83d9-c3ccc9d21983#rs8] samt sikkerhedsafstande omkring anlægget [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1]. Nævnet lægger til grund, at miljøgodkendelsen alene vedrører de miljømæssige forhold ved banens anvendelse. Sikkerheden varetages af politiet [aada56bd-283e-45d4-9249-a91cd00dc07c#rs5] [380f99a2-3ebd-4121-83d9-c3ccc9d21983#rs8] [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1]. For Forsvarets baner varetages den af skydebaneinspektøren [97364cab-2a1c-4858-9b03-00b55c82d9fa#rs2]. Udfaldet afhænger alene af, om klagepunktet angår sikkerhed eller miljøpåvirkning. Klagepunkter om sikkerhed er enten afvist eller ikke taget til følge.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs1",
+    "97364cab-2a1c-4858-9b03-00b55c82d9fa#rs2",
+    "380f99a2-3ebd-4121-83d9-c3ccc9d21983#rs8"
+   ],
+   "stoettende": [
+    "7c617649-b888-434f-ad1e-8ec97d4d91fe#rs2",
+    "aada56bd-283e-45d4-9249-a91cd00dc07c#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-639b9795b839e852bc23-1"
+  },
+  {
+   "titel": "Brand-, eksplosions- og risikoforhold uden for miljøgodkendelsens rammer",
+   "gaeldende_praksis": "Forebyggelse af brand og eksplosion og formindskelse af brand- og eksplosionsfare kan ikke varetages inden for miljøbeskyttelseslovens rammer. Der kan derfor ikke stilles vilkår herom i en miljøgodkendelse [f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs4] [4a4b42ec-4909-4886-9593-b96e660b24ad#rs3]. Brand- og eksplosionsforhold varetages af kommunalbestyrelsen som beredskabsmyndighed [117ce180-6d53-4ea3-9620-0007bc7ff627#rs2] [b73b20e8-d70c-469b-8fab-17d656fc9b61#rs6]. Er virksomheden ikke omfattet af risikobekendtgørelsen, fordi mængderne af farlige stoffer ligger under grænserne, skal der ikke udarbejdes sikkerhedsdokument. Der skal heller ikke fastsættes vilkår om forebyggelse af større uheld [117ce180-6d53-4ea3-9620-0007bc7ff627#rs2] [b73b20e8-d70c-469b-8fab-17d656fc9b61#rs6]. Er virksomheden omfattet, reguleres sikkerhedsdokumentets indhold efter risikobekendtgørelsen og ikke efter miljøbeskyttelsesloven. Et vilkår herom i miljøgodkendelsen blev derfor slettet [c082f2e9-69c5-4231-9389-a4787d28d2d8#rs12]. Afgørende er således, om virksomhedens oplag af farlige stoffer bringer den ind under risikobekendtgørelsen. Selv da sker reguleringen uden for miljøgodkendelsen. Nævnet har i én sag også anset lysgener for at ligge uden for miljøbeskyttelseslovgivningen [4a4b42ec-4909-4886-9593-b96e660b24ad#rs3]. Den sag begrundes kun kort, og praksis om lysgener er sparsom.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "117ce180-6d53-4ea3-9620-0007bc7ff627#rs2",
+    "c082f2e9-69c5-4231-9389-a4787d28d2d8#rs12",
+    "f2e30b8e-fa2c-44e5-a63c-66f715693c2f#rs4"
+   ],
+   "stoettende": [
+    "b73b20e8-d70c-469b-8fab-17d656fc9b61#rs6",
+    "4a4b42ec-4909-4886-9593-b96e660b24ad#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-639b9795b839e852bc23-2"
+  },
+  {
+   "titel": "Anlæg drevet af forskellige aktører – selvstændige godkendelser",
+   "gaeldende_praksis": "Aktiviteter i samme område eller på samme adresse, der drives af forskellige aktører, vurderes hver for sig. Der kan ikke meddeles én samlet miljøgodkendelse til dem [24a26899-2d40-42f7-9102-ea80ed29a03c#rs2]. Ved to skydebaneanlæg lagde nævnet vægt på, at de var fysisk og teknisk adskilt og blev drevet af to forskellige klubber. Hvert anlæg var derfor et selvstændigt anlæg i miljøbeskyttelseslovens forstand [a21551e2-1c90-4e27-9e8e-275c4b772190#rs1]. Nævnet har ikke fundet at kunne tage stilling til gensidig koordinering af aktiviteterne. Initiativet til aftaler herom må komme fra kommunen [24a26899-2d40-42f7-9102-ea80ed29a03c#rs2]. Afgørende er forskellige driftsherrer og, i skydebanesagen, fysisk og teknisk adskillelse. Praksis bygger på få sager.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "24a26899-2d40-42f7-9102-ea80ed29a03c#rs2"
+   ],
+   "stoettende": [
+    "a21551e2-1c90-4e27-9e8e-275c4b772190#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-639b9795b839e852bc23-3"
+  },
+  {
+   "titel": "Blyhagl på skydebaner – forholdet til særskilt bekendtgørelse",
+   "gaeldende_praksis": "Brugen af blyhagl er reguleret i en særskilt bekendtgørelse, der forbyder blyhagl til flugtskydning. Miljøstyrelsen kan dispensere, og dens afgørelser kan ikke påklages. De miljømæssige konsekvenser skal derfor vurderes inden for den bekendtgørelses rammer, og nævnet kan ikke tage stilling hertil i en klagesag om miljøgodkendelse. Godkendelsens vilkår skal tilpasses reguleringen. I sagen blev et vilkår ændret, så blyhagl kun må bruges med dispensation, og et andet vilkår udgik [31b7b61b-9209-4cba-91b3-3409e0265ce4#rs3]. Linjen bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "31b7b61b-9209-4cba-91b3-3409e0265ce4#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-639b9795b839e852bc23-4"
+  },
+  {
+   "titel": "Brugerkreds som kriterium i miljøgodkendelse af skydebane",
+   "gaeldende_praksis": "Miljølovgivningen indeholder ingen regler om, at godkendelsesmyndigheden skal eller kan begrænse en godkendelse til bestemte brugere. Brugerkredsen er derfor ikke et lovligt kriterium ved fastsættelse af skydetider m.v. Klagers ønske om at begrænse banen til Forsvarets uddannelse af værnepligtige blev derfor ikke imødekommet [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs10]. Linjen bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs10"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-639b9795b839e852bc23-5"
+  },
+  {
+   "titel": "Beskyttelse af rekreative områder mod lugtgener fra husdyrbrug",
+   "gaeldende_praksis": "Der er ikke fastsat særlige genekriterier for rekreative områder. Områder, hvis brugere kun opholder sig der nogle timer ad gangen i forbindelse med fritidsaktiviteter, kan som udgangspunkt ikke opnå bedre beskyttelse mod lugtgener end boliger i landzone. I sagen lå en golfbane ca. 200 m fra svineproduktionen og uden for GK III-området, og golfbanens ejer havde ikke klaget [2db9b843-d420-4332-908b-857fee925a5c#rs4]. Linjen bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "2db9b843-d420-4332-908b-857fee925a5c#rs4"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-639b9795b839e852bc23-6"
+  }
+ ]
+}

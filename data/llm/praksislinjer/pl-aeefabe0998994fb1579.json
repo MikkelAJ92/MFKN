@@ -6,63 +6,77 @@
   "key": "husdyrgødningsbekendtgørelsen § 25",
   "klynge": null
  },
- "antal_udsagn": 3,
+ "antal_udsagn": 5,
  "input_ids": [
-  "cdc8a982-a358-4b34-a267-d5b99ffc56aa#rs4",
   "369dd4bd-9f57-4c69-a560-aadcaddfbefa#rs2",
-  "562c5219-f957-4edb-94d2-9747278f1902#rs2"
+  "562c5219-f957-4edb-94d2-9747278f1902#rs2",
+  "9d56b553-b71b-4516-bbb0-73ab5ea51ff3#rs3",
+  "b01414ec-7bd6-4abc-b383-3f4cbc3b2381#rs1",
+  "cdc8a982-a358-4b34-a267-d5b99ffc56aa#rs4"
  ],
- "input_hash": "e9b61ac41a42d7ec",
+ "input_hash": "97612a6fa3cf83c7",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1529,
-  "output_tokens": 1387,
+  "input_tokens": 2936,
+  "output_tokens": 2732,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Lokaliseringsgodkendelse – ingen hjemmel til vilkår om udbringning af husdyrgødning\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at en lokaliseringsgodkendelse efter husdyrgødningsbekendtgørelsen alene regulerer de forureningsmæssige forhold ved driften af de faste anlæg, som stalde og gødningsopbevaringsanlæg [cdc8a982-a358-4b34-a267-d5b99ffc56aa#rs4] [369dd4bd-9f57-4c69-a560-aadcaddfbefa#rs2]. Godkendelsen giver ikke hjemmel til at regulere driften af arealerne, herunder udkørsel og udbringning af husdyrgødning. Disse forhold er i stedet underlagt bekendtgørelsens generelle regler [cdc8a982-a358-4b34-a267-d5b99ffc56aa#rs4] [369dd4bd-9f57-4c69-a560-aadcaddfbefa#rs2]. I begge sager havde kommunen fastsat vilkår om forbud mod udbringning på bestemte matrikler på fredage, i weekender og på helligdage. Det skete af hensyn til et boligområde, der i lokalplan var udlagt til boligformål. Nævnet fandt, at sådanne vilkår ligger uden for godkendelsens rammer. Det var afgørende, at vilkåret angik arealdriften og ikke de faste anlæg. Praksis bygger på to ensartede afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger alene på afgørelser fra 2009 og 2010 om lokaliseringsgodkendelser efter husdyrgødningsbekendtgørelsen og er ikke bekræftet siden.\",\"ledende\":[\"369dd4bd-9f57-4c69-a560-aadcaddfbefa#rs2\",\"cdc8a982-a358-4b34-a267-d5b99ffc56aa#rs4\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Anmelderordningen for gødningsopbevaringsanlæg – klageadgang over indirekte afgørelse\",\"gaeldende_praksis\":\"Når en kommune på baggrund af en anmeldelse efter husdyrgødningsbekendtgørelsens § 25, stk. 1, træffer afgørelse om, at et gødningsopbevaringsanlæg kræver miljøgodkendelse, har kommunen samtidig truffet en indirekte afgørelse. Den går ud på, at anlægget ikke kan etableres efter anmelderreglerne [562c5219-f957-4edb-94d2-9747278f1902#rs2]. Denne indirekte afgørelse kan ikke påklages, jf. bekendtgørelsens § 35, og nævnet afviste derfor klagen [562c5219-f957-4edb-94d2-9747278f1902#rs2]. Praksis hviler på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"562c5219-f957-4edb-94d2-9747278f1902#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Vilkår om udbringning af husdyrgødning i lokaliseringsgodkendelser – manglende hjemmel\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at en lokaliseringsgodkendelse efter husdyrgødningsbekendtgørelsen kun regulerer de forureningsmæssige forhold ved driften af de faste anlæg, som stalde og gødningsopbevaringsanlæg. Der er derfor ikke hjemmel til i godkendelsen at regulere driften af ejendommens arealer, herunder udkørsel og udbringning af husdyrgødning. Udbringningen er i stedet underlagt bekendtgørelsens generelle regler, herunder reglerne om udbringning nær boligområder [cdc8a982-a358-4b34-a267-d5b99ffc56aa#rs4] [369dd4bd-9f57-4c69-a560-aadcaddfbefa#rs2]. I begge sager havde kommunen forbudt udbringning på bestemte matrikler på bestemte ugedage samt søn- og helligdage. Boligområdet nord for bedriften var i lokalplan udlagt til boligformål, så 200 m-reglen i § 25, stk. 1, gjaldt. Vilkårene blev ophævet [cdc8a982-a358-4b34-a267-d5b99ffc56aa#rs4] [369dd4bd-9f57-4c69-a560-aadcaddfbefa#rs2]. Udfaldet afhænger således ikke af konkrete forhold, men af, at der mangler hjemmel. Praksis består af to sager fra 2009 og 2010 med i det væsentlige samme faktum.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"369dd4bd-9f57-4c69-a560-aadcaddfbefa#rs2\",\"cdc8a982-a358-4b34-a267-d5b99ffc56aa#rs4\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Skærpende udbringningsvilkår i miljøgodkendelser af husdyrbrug – krav om særlige forhold\",\"gaeldende_praksis\":\"Husdyrgødningsbekendtgørelsen regulerer udbringning generelt. Nævnet har derfor lagt til grund, at vilkår i en miljøgodkendelse, der skærper reglerne om udbringning, skal være begrundet i særlige forhold. Det kan enten være forureningsforhold, der er typiske for større husdyrbrug, eller konkrete forhold i den enkelte sag [b01414ec-7bd6-4abc-b383-3f4cbc3b2381#rs1]. Bekendtgørelsen er udtryk for, at omboende uden for de beskyttede zoner i § 25, stk. 1, må tåle generne ved sædvanlig udbringning på søn- og helligdage. Generne er de samme, uanset om husdyrbruget er godkendelsespligtigt. Et generelt forbud mod udbringning på søn- og helligdage, der alene skulle beskytte omboende i landzone, kunne derfor ikke opretholdes [b01414ec-7bd6-4abc-b383-3f4cbc3b2381#rs1]. Afgørende var, at forbuddet ikke var begrundet i særlige, konkrete forhold. Praksis bygger på én afgørelse fra 2005. Det er uafklaret, hvilke konkrete forhold der kan bære et skærpende vilkår.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"b01414ec-7bd6-4abc-b383-3f4cbc3b2381#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klageberettigelse over husdyrbrugs miljøgodkendelse – afstand til udspredningsarealer og 200 m-grænsen\",\"gaeldende_praksis\":\"Gylleudbringning kan i et vist omfang reguleres i en miljøgodkendelse. Nævnet har derfor lagt til grund, at beliggenheden af udspredningsarealer skal indgå i vurderingen af, om en nabo er klageberettiget. Er afstanden fra klagers bolig til udspredningsarealerne større end de 200 m i husdyrgødningsbekendtgørelsens § 25, stk. 1, kræver det dog en særlig begrundelse at tillægge afstanden afgørende betydning [9d56b553-b71b-4516-bbb0-73ab5ea51ff3#rs3]. Ved en afstand på ca. 220 m og uden særlige omstændigheder var klager ikke klageberettiget. Det ændrede ikke herpå, at klager regelmæssigt passerede tættere end 200 m på virksomheden på vej til sin bolig [9d56b553-b71b-4516-bbb0-73ab5ea51ff3#rs3]. Praksis bygger på én afgørelse fra 2006. Det er ikke belyst, hvad der kan udgøre en særlig begrundelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"9d56b553-b71b-4516-bbb0-73ab5ea51ff3#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klageadgang over kommunens afgørelse om, at et gødningsopbevaringsanlæg ikke kan etableres efter anmelderordningen i § 25, stk. 1\",\"gaeldende_praksis\":\"Nævnet har lagt følgende til grund: Når en kommune på baggrund af en anmeldelse efter husdyrgødningsbekendtgørelsens § 25, stk. 1, træffer afgørelse om, at anlægget kræver miljøgodkendelse, har kommunen samtidig truffet en indirekte afgørelse om, at anlægget ikke kan etableres efter anmelderreglerne. Kommunalbestyrelsens afgørelser efter bekendtgørelsen kan ikke påklages, jf. § 35, og en klage over den indirekte afgørelse afvises derfor [562c5219-f957-4edb-94d2-9747278f1902#rs2]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"562c5219-f957-4edb-94d2-9747278f1902#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Lokaliseringsgodkendelse – ingen hjemmel til vilkår om udbringning af husdyrgødning",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at en lokaliseringsgodkendelse efter husdyrgødningsbekendtgørelsen alene regulerer de forureningsmæssige forhold ved driften af de faste anlæg, som stalde og gødningsopbevaringsanlæg [cdc8a982-a358-4b34-a267-d5b99ffc56aa#rs4] [369dd4bd-9f57-4c69-a560-aadcaddfbefa#rs2]. Godkendelsen giver ikke hjemmel til at regulere driften af arealerne, herunder udkørsel og udbringning af husdyrgødning. Disse forhold er i stedet underlagt bekendtgørelsens generelle regler [cdc8a982-a358-4b34-a267-d5b99ffc56aa#rs4] [369dd4bd-9f57-4c69-a560-aadcaddfbefa#rs2]. I begge sager havde kommunen fastsat vilkår om forbud mod udbringning på bestemte matrikler på fredage, i weekender og på helligdage. Det skete af hensyn til et boligområde, der i lokalplan var udlagt til boligformål. Nævnet fandt, at sådanne vilkår ligger uden for godkendelsens rammer. Det var afgørende, at vilkåret angik arealdriften og ikke de faste anlæg. Praksis bygger på to ensartede afgørelser.",
+   "titel": "Vilkår om udbringning af husdyrgødning i lokaliseringsgodkendelser – manglende hjemmel",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at en lokaliseringsgodkendelse efter husdyrgødningsbekendtgørelsen kun regulerer de forureningsmæssige forhold ved driften af de faste anlæg, som stalde og gødningsopbevaringsanlæg. Der er derfor ikke hjemmel til i godkendelsen at regulere driften af ejendommens arealer, herunder udkørsel og udbringning af husdyrgødning. Udbringningen er i stedet underlagt bekendtgørelsens generelle regler, herunder reglerne om udbringning nær boligområder [cdc8a982-a358-4b34-a267-d5b99ffc56aa#rs4] [369dd4bd-9f57-4c69-a560-aadcaddfbefa#rs2]. I begge sager havde kommunen forbudt udbringning på bestemte matrikler på bestemte ugedage samt søn- og helligdage. Boligområdet nord for bedriften var i lokalplan udlagt til boligformål, så 200 m-reglen i § 25, stk. 1, gjaldt. Vilkårene blev ophævet [cdc8a982-a358-4b34-a267-d5b99ffc56aa#rs4] [369dd4bd-9f57-4c69-a560-aadcaddfbefa#rs2]. Udfaldet afhænger således ikke af konkrete forhold, men af, at der mangler hjemmel. Praksis består af to sager fra 2009 og 2010 med i det væsentlige samme faktum.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger alene på afgørelser fra 2009 og 2010 om lokaliseringsgodkendelser efter husdyrgødningsbekendtgørelsen og er ikke bekræftet siden.",
    "ledende": [
     "369dd4bd-9f57-4c69-a560-aadcaddfbefa#rs2",
     "cdc8a982-a358-4b34-a267-d5b99ffc56aa#rs4"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-aeefabe0998994fb1579-1",
-   "periode_fra": "2009-02-27",
-   "periode_til": "2010-02-24",
-   "senest_bekraeftet": "2010-02-24",
-   "lovskift_efter": []
+   "id": "pl-aeefabe0998994fb1579-1"
   },
   {
-   "titel": "Anmelderordningen for gødningsopbevaringsanlæg – klageadgang over indirekte afgørelse",
-   "gaeldende_praksis": "Når en kommune på baggrund af en anmeldelse efter husdyrgødningsbekendtgørelsens § 25, stk. 1, træffer afgørelse om, at et gødningsopbevaringsanlæg kræver miljøgodkendelse, har kommunen samtidig truffet en indirekte afgørelse. Den går ud på, at anlægget ikke kan etableres efter anmelderreglerne [562c5219-f957-4edb-94d2-9747278f1902#rs2]. Denne indirekte afgørelse kan ikke påklages, jf. bekendtgørelsens § 35, og nævnet afviste derfor klagen [562c5219-f957-4edb-94d2-9747278f1902#rs2]. Praksis hviler på én afgørelse.",
+   "titel": "Skærpende udbringningsvilkår i miljøgodkendelser af husdyrbrug – krav om særlige forhold",
+   "gaeldende_praksis": "Husdyrgødningsbekendtgørelsen regulerer udbringning generelt. Nævnet har derfor lagt til grund, at vilkår i en miljøgodkendelse, der skærper reglerne om udbringning, skal være begrundet i særlige forhold. Det kan enten være forureningsforhold, der er typiske for større husdyrbrug, eller konkrete forhold i den enkelte sag [b01414ec-7bd6-4abc-b383-3f4cbc3b2381#rs1]. Bekendtgørelsen er udtryk for, at omboende uden for de beskyttede zoner i § 25, stk. 1, må tåle generne ved sædvanlig udbringning på søn- og helligdage. Generne er de samme, uanset om husdyrbruget er godkendelsespligtigt. Et generelt forbud mod udbringning på søn- og helligdage, der alene skulle beskytte omboende i landzone, kunne derfor ikke opretholdes [b01414ec-7bd6-4abc-b383-3f4cbc3b2381#rs1]. Afgørende var, at forbuddet ikke var begrundet i særlige, konkrete forhold. Praksis bygger på én afgørelse fra 2005. Det er uafklaret, hvilke konkrete forhold der kan bære et skærpende vilkår.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
+   "ledende": [
+    "b01414ec-7bd6-4abc-b383-3f4cbc3b2381#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-aeefabe0998994fb1579-2"
+  },
+  {
+   "titel": "Klageberettigelse over husdyrbrugs miljøgodkendelse – afstand til udspredningsarealer og 200 m-grænsen",
+   "gaeldende_praksis": "Gylleudbringning kan i et vist omfang reguleres i en miljøgodkendelse. Nævnet har derfor lagt til grund, at beliggenheden af udspredningsarealer skal indgå i vurderingen af, om en nabo er klageberettiget. Er afstanden fra klagers bolig til udspredningsarealerne større end de 200 m i husdyrgødningsbekendtgørelsens § 25, stk. 1, kræver det dog en særlig begrundelse at tillægge afstanden afgørende betydning [9d56b553-b71b-4516-bbb0-73ab5ea51ff3#rs3]. Ved en afstand på ca. 220 m og uden særlige omstændigheder var klager ikke klageberettiget. Det ændrede ikke herpå, at klager regelmæssigt passerede tættere end 200 m på virksomheden på vej til sin bolig [9d56b553-b71b-4516-bbb0-73ab5ea51ff3#rs3]. Praksis bygger på én afgørelse fra 2006. Det er ikke belyst, hvad der kan udgøre en særlig begrundelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "9d56b553-b71b-4516-bbb0-73ab5ea51ff3#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-aeefabe0998994fb1579-3"
+  },
+  {
+   "titel": "Klageadgang over kommunens afgørelse om, at et gødningsopbevaringsanlæg ikke kan etableres efter anmelderordningen i § 25, stk. 1",
+   "gaeldende_praksis": "Nævnet har lagt følgende til grund: Når en kommune på baggrund af en anmeldelse efter husdyrgødningsbekendtgørelsens § 25, stk. 1, træffer afgørelse om, at anlægget kræver miljøgodkendelse, har kommunen samtidig truffet en indirekte afgørelse om, at anlægget ikke kan etableres efter anmelderreglerne. Kommunalbestyrelsens afgørelser efter bekendtgørelsen kan ikke påklages, jf. § 35, og en klage over den indirekte afgørelse afvises derfor [562c5219-f957-4edb-94d2-9747278f1902#rs2]. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
    "ledende": [
     "562c5219-f957-4edb-94d2-9747278f1902#rs2"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-aeefabe0998994fb1579-2",
-   "periode_fra": "2026-10-27",
-   "periode_til": "2026-10-27",
-   "senest_bekraeftet": "2026-10-27",
-   "lovskift_efter": []
+   "id": "pl-aeefabe0998994fb1579-4"
   }
  ]
 }

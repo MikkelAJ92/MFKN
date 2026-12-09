@@ -8,45 +8,39 @@
  },
  "antal_udsagn": 3,
  "input_ids": [
-  "ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3",
   "1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4",
-  "9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5"
+  "9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5",
+  "ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3"
  ],
- "input_hash": "97e4cb0bf71be696",
+ "input_hash": "2494cb09a646f88e",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1895,
-  "output_tokens": 1108,
+  "input_tokens": 1833,
+  "output_tokens": 1461,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Vindmølleprojekter uden for fuglebeskyttelsesområder — krav til VVM-redegørelsens vurdering af påvirkningen af fugle (artsfredningsbekendtgørelsen § 4, stk. 1)\",\"gaeldende_praksis\":\"Nævnet har i sager om vindmølleprojekter ikke fundet grundlag for at anfægte VVM-redegørelsens faglige vurderinger af påvirkningen af fugle, heller ikke når der ikke er foretaget systematiske optællinger. Det har været tilstrækkeligt, at vurderingen byggede på eksisterende data og faglig viden, fx DOF-basen, kontakt til DOF's artskoordinator, NOVANA og faglitteratur [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3] [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5]. Det gælder også for arter på fuglebeskyttelsesdirektivets bilag 1, fx trane [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4]. Afgørende har været:\\n\\n- at mølleområdet ligger uden for fuglebeskyttelsesområder, typisk 3,5-6 km fra det nærmeste;\\n- at den berørte art ikke er på udpegningsgrundlaget for de nærmeste områder, eller at udpegningsarterne overvejende er knyttet til åbent vand og strandenge;\\n- at påvirkningen vurderes at være begrænset og uden væsentlig betydning for den konkrete forekomst eller for arten på populationsniveau.\\n\\nDet gælder også ved konkrete forekomster nær projektet, fx fiskeørne, der fouragerer andre steder [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3], et ynglepar af rød glente ca. 2,1 km fra nærmeste mølle [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5] og en tranebestand, der er rødlistevurderet som ikke truet [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4]. Praksis bygger på tre afgørelser fra 2017 med ensartede fakta. Den belyser ikke, hvordan nævnet stiller sig til projekter inden for eller tæt på fuglebeskyttelsesområder, eller til arter på udpegningsgrundlaget.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2017, og praksis er ikke bekræftet siden.\",\"ledende\":[\"1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4\",\"9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5\"],\"stoettende\":[\"ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"VVM-redegørelsers vurdering af vindmølleprojekters påvirkning af fugle (bilag 1-arter) uden for fuglebeskyttelsesområder\",\"gaeldende_praksis\":\"Nævnet har i tre afgørelser fra 2017 om vindmølleprojekter ikke fundet grundlag for at anfægte VVM-redegørelsernes faglige vurderinger af påvirkningen af fugle, herunder fuglebeskyttelsesdirektivets bilag 1-arter som trane, rød glente og fiskeørn [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4] [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5] [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3]. Nævnet har lagt afgørende vægt på flere forhold. Mølleområdet lå uden for fuglebeskyttelsesområder, og afstanden til nærmeste område var ca. 3,5 km eller 5-6 km [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4] [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5] [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3]. Den pågældende art var ikke på udpegningsgrundlaget for de nærmeste områder, eller udpegningsarterne var knyttet til levesteder som åben vandflade og strandenge [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5] [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3]. Endelig blev påvirkningen vurderet som begrænset eller uden væsentlig betydning for den konkrete forekomst og for arten på populationsniveau [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4]. At der ikke var foretaget systematiske optællinger, gjorde ikke i sig selv redegørelsen mangelfuld. Det gjaldt, når vurderingen byggede på DOF-basen, NOVANA-data, kontakt til DOF's artskoordinator og faglitteratur [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5] [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3]. Et ynglepar af rød glente ca. 2,1 km fra nærmeste mølle førte heller ikke til et andet resultat [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5]. Det samme gjaldt fiskeørne, der overvejende fouragerede ved dambrug ca. 2 km fra yngleområdet [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3]. For tranen tillagde nævnet det betydning, at arten er rødlistevurderet som ikke truet [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4]. Praksis er sparsom og afhænger af de konkrete afstande, af artens forhold til udpegningsgrundlaget og af kvaliteten af det faglige datagrundlag. Udsagnene belyser ikke, hvordan nævnet vil vurdere projekter inden for eller tæt på et fuglebeskyttelsesområde med den pågældende art på udpegningsgrundlaget. De forholder sig heller ikke udtrykkeligt til indholdet af artsfredningsbekendtgørelsens § 4.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3\",\"1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4\"],\"stoettende\":[\"9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Vindmølleprojekter uden for fuglebeskyttelsesområder — krav til VVM-redegørelsens vurdering af påvirkningen af fugle (artsfredningsbekendtgørelsen § 4, stk. 1)",
-   "gaeldende_praksis": "Nævnet har i sager om vindmølleprojekter ikke fundet grundlag for at anfægte VVM-redegørelsens faglige vurderinger af påvirkningen af fugle, heller ikke når der ikke er foretaget systematiske optællinger. Det har været tilstrækkeligt, at vurderingen byggede på eksisterende data og faglig viden, fx DOF-basen, kontakt til DOF's artskoordinator, NOVANA og faglitteratur [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3] [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5]. Det gælder også for arter på fuglebeskyttelsesdirektivets bilag 1, fx trane [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4]. Afgørende har været:\n\n- at mølleområdet ligger uden for fuglebeskyttelsesområder, typisk 3,5-6 km fra det nærmeste;\n- at den berørte art ikke er på udpegningsgrundlaget for de nærmeste områder, eller at udpegningsarterne overvejende er knyttet til åbent vand og strandenge;\n- at påvirkningen vurderes at være begrænset og uden væsentlig betydning for den konkrete forekomst eller for arten på populationsniveau.\n\nDet gælder også ved konkrete forekomster nær projektet, fx fiskeørne, der fouragerer andre steder [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3], et ynglepar af rød glente ca. 2,1 km fra nærmeste mølle [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5] og en tranebestand, der er rødlistevurderet som ikke truet [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4]. Praksis bygger på tre afgørelser fra 2017 med ensartede fakta. Den belyser ikke, hvordan nævnet stiller sig til projekter inden for eller tæt på fuglebeskyttelsesområder, eller til arter på udpegningsgrundlaget.",
+   "titel": "VVM-redegørelsers vurdering af vindmølleprojekters påvirkning af fugle (bilag 1-arter) uden for fuglebeskyttelsesområder",
+   "gaeldende_praksis": "Nævnet har i tre afgørelser fra 2017 om vindmølleprojekter ikke fundet grundlag for at anfægte VVM-redegørelsernes faglige vurderinger af påvirkningen af fugle, herunder fuglebeskyttelsesdirektivets bilag 1-arter som trane, rød glente og fiskeørn [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4] [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5] [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3]. Nævnet har lagt afgørende vægt på flere forhold. Mølleområdet lå uden for fuglebeskyttelsesområder, og afstanden til nærmeste område var ca. 3,5 km eller 5-6 km [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4] [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5] [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3]. Den pågældende art var ikke på udpegningsgrundlaget for de nærmeste områder, eller udpegningsarterne var knyttet til levesteder som åben vandflade og strandenge [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5] [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3]. Endelig blev påvirkningen vurderet som begrænset eller uden væsentlig betydning for den konkrete forekomst og for arten på populationsniveau [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4]. At der ikke var foretaget systematiske optællinger, gjorde ikke i sig selv redegørelsen mangelfuld. Det gjaldt, når vurderingen byggede på DOF-basen, NOVANA-data, kontakt til DOF's artskoordinator og faglitteratur [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5] [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3]. Et ynglepar af rød glente ca. 2,1 km fra nærmeste mølle førte heller ikke til et andet resultat [9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5]. Det samme gjaldt fiskeørne, der overvejende fouragerede ved dambrug ca. 2 km fra yngleområdet [ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3]. For tranen tillagde nævnet det betydning, at arten er rødlistevurderet som ikke truet [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4]. Praksis er sparsom og afhænger af de konkrete afstande, af artens forhold til udpegningsgrundlaget og af kvaliteten af det faglige datagrundlag. Udsagnene belyser ikke, hvordan nævnet vil vurdere projekter inden for eller tæt på et fuglebeskyttelsesområde med den pågældende art på udpegningsgrundlaget. De forholder sig heller ikke udtrykkeligt til indholdet af artsfredningsbekendtgørelsens § 4.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2017, og praksis er ikke bekræftet siden.",
    "ledende": [
-    "1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4",
-    "9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5"
+    "ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3",
+    "1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs4"
    ],
    "stoettende": [
-    "ca0c3acd-3b57-4a98-91ce-99c8f70a81a5#rs3"
+    "9c5dce1d-1ea2-4ed6-8532-95f742b50cea#rs5"
    ],
    "afvigende": [],
-   "id": "pl-66a5e648bf211e04eacf-1",
-   "periode_fra": "2017-01-25",
-   "periode_til": "2017-11-22",
-   "senest_bekraeftet": "2017-11-22",
-   "lovskift_efter": []
+   "id": "pl-66a5e648bf211e04eacf-1"
   }
  ]
 }

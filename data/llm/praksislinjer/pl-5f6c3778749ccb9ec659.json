@@ -6,79 +6,81 @@
   "key": "vindmøllebekendtgørelsen § 12",
   "klynge": null
  },
- "antal_udsagn": 10,
+ "antal_udsagn": 16,
  "input_ids": [
-  "5fb607a9-7f8c-41e9-a1f9-72edace84ac4#rs1",
-  "e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs2",
   "0f20345d-07b8-4744-bbb5-2e2208818866#rs1",
   "2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10",
-  "ee2b6978-207e-4f23-8049-2b0b2ad172de#rs1",
-  "ee2b6978-207e-4f23-8049-2b0b2ad172de#rs2",
-  "ee2b6978-207e-4f23-8049-2b0b2ad172de#rs3",
+  "3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2",
   "5780cd32-22a0-496e-9c52-c2b185f0023c#rs1",
   "5780cd32-22a0-496e-9c52-c2b185f0023c#rs2",
-  "5780cd32-22a0-496e-9c52-c2b185f0023c#rs3"
+  "5780cd32-22a0-496e-9c52-c2b185f0023c#rs3",
+  "5fb607a9-7f8c-41e9-a1f9-72edace84ac4#rs1",
+  "7e17e893-aae9-41fd-86c3-8bf43a3cc6e5#rs1",
+  "8221a08e-297e-4537-ac41-af2d7639133c#rs2",
+  "8221a08e-297e-4537-ac41-af2d7639133c#rs3",
+  "ac3b7341-0062-4fed-9165-0f712cadc1d7#rs1",
+  "c78d1cc6-0079-446a-a190-92fb2fa444c2#rs2",
+  "e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs2",
+  "ee2b6978-207e-4f23-8049-2b0b2ad172de#rs1",
+  "ee2b6978-207e-4f23-8049-2b0b2ad172de#rs2",
+  "ee2b6978-207e-4f23-8049-2b0b2ad172de#rs3"
  ],
- "input_hash": "4eb923d5e6692d86",
+ "input_hash": "60708a57cb2e70ca",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 4818,
-  "output_tokens": 2939,
+  "input_tokens": 8636,
+  "output_tokens": 4440,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Klageadgang efter vindmøllebekendtgørelsen – kun afgørelser efter § 12 og om kommunale vindmøller kan påklages\",\"gaeldende_praksis\":\"Nævnet har fastslået, at kommunalbestyrelsens afgørelser efter vindmøllebekendtgørelsen ikke kan påklages. Undtaget er afgørelser efter § 12 (påbud til ejeren om at udføre støjmålinger og -beregninger, i den nyeste afgørelse angivet som § 12, stk. 1 og 2) og afgørelser om kommunalt ejede eller drevne vindmøller [5fb607a9-7f8c-41e9-a1f9-72edace84ac4#rs1] [e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs2] [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10]. Kommunens godkendelse af en støjrapport, der er udarbejdet efter et påbud efter § 12, er en tilsynsafgørelse og kan ikke påklages. Det gælder også, når rapporten ikke viser overskridelse af støjgrænserne [5fb607a9-7f8c-41e9-a1f9-72edace84ac4#rs1] [e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs2]. Klagen afvises derfor, selv om den påklagede afgørelse følger efter et påklageligt § 12-påbud. Kommunalbestyrelsen afgør endeligt, hvordan et område klassificeres som støjfølsom arealanvendelse. Nævnet kan derfor heller ikke prøve klassifikationen under en klage over en VVM-afgørelse, når der ikke er truffet afgørelse efter § 12, stk. 1 og 2 [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10]. Afgørende er, om den påklagede afgørelse selv er et påbud efter § 12 eller vedrører en kommunal vindmølle. At der tidligere er givet et § 12-påbud i sagen, er ikke afgørende.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Praksis fra 2012-2013 under bekendtgørelserne fra 2011 er bekræftet af nævnet i 2020 under en senere version af vindmøllebekendtgørelsen.\",\"ledende\":[\"5fb607a9-7f8c-41e9-a1f9-72edace84ac4#rs1\",\"2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10\"],\"stoettende\":[\"e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs2\"],\"afvigende\":[]},{\"titel\":\"Påbud om støjmåling efter § 12 – krav om sandsynliggørelse af væsentlige støjgener\",\"gaeldende_praksis\":\"Et påbud om støjmåling efter vindmøllebekendtgørelsens § 12 svarer til et undersøgelsespåbud efter miljøbeskyttelseslovens § 72, stk. 1, nr. 1. Forudsætningen for påbuddet er, at kommunen har sandsynliggjort, at vindmøllen giver anledning til væsentlige støjgener [ee2b6978-207e-4f23-8049-2b0b2ad172de#rs1] [5780cd32-22a0-496e-9c52-c2b185f0023c#rs1]. Tilsynsmyndigheden kan foretage orienterende støjmålinger til brug for vurderingen af, om et påbud er nødvendigt. Finder myndigheden herefter, at en overskridelse af støjgrænserne er sandsynliggjort, kan ejeren pålægges at foretage en Miljømåling – ekstern støj [ee2b6978-207e-4f23-8049-2b0b2ad172de#rs3] [5780cd32-22a0-496e-9c52-c2b185f0023c#rs1]. De orienterende målinger skal udføres under en hyppigt forekommende høj støjbelastning. Ligger måleresultatet plus ubestemtheden under støjgrænsen, er grænsen overholdt. Kommunen kan derfor undlade at kræve støjmåling for ejerens regning, når flere ensartede orienterende målinger ligger mindst 5 dB(A) under grænseværdierne, fordi usikkerheden falder med antallet af målinger [0f20345d-07b8-4744-bbb5-2e2208818866#rs1]. Nævnet har ophævet påbud, der alene byggede på kommunens subjektive vurderinger ved fysiske tilsyn uden egentlige støjmålinger. I disse sager dokumenterede en støjrapport ved anmeldelsen, at støjgrænsen var overholdt, og der var ingen indikationer på, at støj fra vindmøller øges over tid [ee2b6978-207e-4f23-8049-2b0b2ad172de#rs2] [5780cd32-22a0-496e-9c52-c2b185f0023c#rs2]. Det gælder både for en nyere mølle omfattet af bekendtgørelsen fra 2015, hvor støjen lå mindst 5 dB(A) under grænsen, og for en ældre mølle omfattet af bekendtgørelsen fra 1991, hvor en orienterende måling bekræftede, at støjen ikke var øget siden opstillingen. Manglende vedligeholdelse kan begrunde et påbud om nødvendig vedligeholdelse, men kan ikke i sig selv begrunde et påbud om støjmålinger og -beregninger [5780cd32-22a0-496e-9c52-c2b185f0023c#rs3]. Afgørende fakta er altså, om der foreligger objektiv støjdokumentation, herunder hvor stor margin der er til grænseværdierne, og om kommunen har egentlige eller orienterende målinger, der peger på overskridelse. Praksis bygger på tre afgørelser og er knyttet til de konkrete forhold i sagerne.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"ee2b6978-207e-4f23-8049-2b0b2ad172de#rs2\",\"5780cd32-22a0-496e-9c52-c2b185f0023c#rs2\",\"ee2b6978-207e-4f23-8049-2b0b2ad172de#rs1\"],\"stoettende\":[\"0f20345d-07b8-4744-bbb5-2e2208818866#rs1\",\"ee2b6978-207e-4f23-8049-2b0b2ad172de#rs3\",\"5780cd32-22a0-496e-9c52-c2b185f0023c#rs1\",\"5780cd32-22a0-496e-9c52-c2b185f0023c#rs3\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Klageadgang efter vindmøllebekendtgørelsen – kun påbud om støjmåling efter § 12 kan påklages\",\"gaeldende_praksis\":\"Nævnet lægger fast til grund, at kommunalbestyrelsens afgørelser efter vindmøllebekendtgørelsen ikke kan påklages. Undtaget er afgørelser efter § 12 om påbud om støjmålinger og -beregninger samt afgørelser om kommunalt ejede eller drevne vindmøller [5fb607a9-7f8c-41e9-a1f9-72edace84ac4#rs1] [ac3b7341-0062-4fed-9165-0f712cadc1d7#rs1] [3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2] [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10]. Klageadgangen efter § 13 forstås sådan, at den tilkommer adressaten for et påbud efter § 12 [c78d1cc6-0079-446a-a190-92fb2fa444c2#rs2] [7e17e893-aae9-41fd-86c3-8bf43a3cc6e5#rs1]. Nævnet har på det grundlag afvist klager over flere typer afgørelser. Det gælder kommunens efterfølgende godkendelse af en støjrapport udarbejdet efter et påbud, som anses for en tilsynsafgørelse [5fb607a9-7f8c-41e9-a1f9-72edace84ac4#rs1] [e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs2]. Det gælder også kommunens vurdering af, at dokumentationen ved en anmeldelse efter § 8 er tilstrækkelig [ac3b7341-0062-4fed-9165-0f712cadc1d7#rs1]. Endelig gælder det kommunens beslutning om ikke at påbyde støjmåling. Vurderingen af, hvornår sagen er tilstrækkeligt undersøgt, og om kommunen vil bygge på egne undersøgelser, er en del af tilsynet og kan ikke påklages, jf. miljøbeskyttelseslovens § 69, stk. 3 [c78d1cc6-0079-446a-a190-92fb2fa444c2#rs2] [7e17e893-aae9-41fd-86c3-8bf43a3cc6e5#rs1]. I klager over VVM-afgørelser for vindmøller har nævnet heller ikke prøvet kommunens klassifikation af et område som støjfølsom arealanvendelse. Kommunalbestyrelsen afgør dette endeligt, og der var ikke truffet afgørelse efter § 12, stk. 1 og 2 [3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2] [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10]. Afgørende for udfaldet er derfor, om den påklagede afgørelse er et påbud efter § 12 rettet mod klager som adressat, eller om den angår en kommunal vindmølle. Det faktum, at sagen tidligere har omfattet et § 12-påbud, gør ikke en senere tilsynsafgørelse klagebar [e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs2].\",\"udvikling\":\"I 2014 realitetsprøvede og stadfæstede nævnet en kommunes vurdering af ikke at kræve støjmåling for vindmølleejerens regning på grundlag af orienterende målinger [0f20345d-07b8-4744-bbb5-2e2208818866#rs1]. Fra 2017 har nævnet derimod afvist klager over kommunens beslutning om ikke at påbyde støjmåling, fordi den anses for en ikke-klagebar tilsynsafgørelse, og klageadgangen kun tilkommer adressaten for et påbud [c78d1cc6-0079-446a-a190-92fb2fa444c2#rs2] [7e17e893-aae9-41fd-86c3-8bf43a3cc6e5#rs1]. Afgørelsen fra 2014 tager ikke udtrykkeligt stilling til klageadgangen.\",\"styrke\":\"fast_praksis\",\"ledende\":[\"7e17e893-aae9-41fd-86c3-8bf43a3cc6e5#rs1\",\"c78d1cc6-0079-446a-a190-92fb2fa444c2#rs2\",\"ac3b7341-0062-4fed-9165-0f712cadc1d7#rs1\",\"2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10\"],\"stoettende\":[\"5fb607a9-7f8c-41e9-a1f9-72edace84ac4#rs1\",\"e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs2\",\"3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2\"],\"afvigende\":[\"0f20345d-07b8-4744-bbb5-2e2208818866#rs1\"]},{\"titel\":\"Betingelser for påbud om støjmåling efter § 12 – sandsynliggørelse af væsentlige støjgener\",\"gaeldende_praksis\":\"Påbud om støjmåling efter vindmøllebekendtgørelsens § 12 svarer til et undersøgelsespåbud efter miljøbeskyttelseslovens § 72, stk. 1, nr. 1. Forudsætningen er, at kommunen har sandsynliggjort, at vindmøllen giver anledning til væsentlige støjgener, og dermed at påbuddet er nødvendigt [8221a08e-297e-4537-ac41-af2d7639133c#rs2] [ee2b6978-207e-4f23-8049-2b0b2ad172de#rs1] [5780cd32-22a0-496e-9c52-c2b185f0023c#rs1]. Tilsynsmyndigheden kan til brug for vurderingen selv foretage orienterende støjmålinger. Sandsynliggør de en overskridelse, kan ejeren pålægges en \\\"Miljømåling – ekstern støj\\\" [ee2b6978-207e-4f23-8049-2b0b2ad172de#rs3] [8221a08e-297e-4537-ac41-af2d7639133c#rs3]. Orienterende målinger skal udføres under en hyppigt forekommende høj støjbelastning, og usikkerheden falder med antallet af målinger [0f20345d-07b8-4744-bbb5-2e2208818866#rs1]. Ved lavfrekvent støj er orienterende målinger vanskeligt anvendelige, og Miljøstyrelsens orientering nr. 9/1997 skal indgå i vurderingen [8221a08e-297e-4537-ac41-af2d7639133c#rs3]. I alle de foreliggende sager er påbuddet ophævet. Nævnet har lagt vægt på tre forhold. For det første var det ved en (akkrediteret) støjrapport, typisk fra anmeldelsen, dokumenteret, at støjgrænserne var overholdt. For det andet var der ingen indikationer på, at støj fra vindmøller øges over tid, og møllernes støjindstillinger var uændrede. For det tredje byggede påbuddet alene på kommunens subjektive vurderinger ved fysiske tilsyn eller på en naboes ikke-akkrediterede orienterende måling, uden egentlige målinger, der viste uacceptabel støj [8221a08e-297e-4537-ac41-af2d7639133c#rs2] [ee2b6978-207e-4f23-8049-2b0b2ad172de#rs2] [5780cd32-22a0-496e-9c52-c2b185f0023c#rs2]. Udfaldet har ikke afhængt af, hvor stor margin den tidligere dokumentation viste: den var 1 dB(A) eller mere i én sag og 5 dB(A) eller mere i en anden. Manglende vedligeholdelse kan begrunde påbud om vedligeholdelse efter § 3, men ikke i sig selv et påbud om støjmålinger [5780cd32-22a0-496e-9c52-c2b185f0023c#rs3]. Praksis består af tre konsistente afgørelser fra 2021-2022. Der foreligger ikke eksempler på, hvor tærsklen for sandsynliggørelse er nået.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"8221a08e-297e-4537-ac41-af2d7639133c#rs2\",\"ee2b6978-207e-4f23-8049-2b0b2ad172de#rs2\",\"5780cd32-22a0-496e-9c52-c2b185f0023c#rs2\"],\"stoettende\":[\"ee2b6978-207e-4f23-8049-2b0b2ad172de#rs1\",\"5780cd32-22a0-496e-9c52-c2b185f0023c#rs1\",\"5780cd32-22a0-496e-9c52-c2b185f0023c#rs3\",\"8221a08e-297e-4537-ac41-af2d7639133c#rs3\",\"ee2b6978-207e-4f23-8049-2b0b2ad172de#rs3\",\"0f20345d-07b8-4744-bbb5-2e2208818866#rs1\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Klageadgang efter vindmøllebekendtgørelsen – kun afgørelser efter § 12 og om kommunale vindmøller kan påklages",
-   "gaeldende_praksis": "Nævnet har fastslået, at kommunalbestyrelsens afgørelser efter vindmøllebekendtgørelsen ikke kan påklages. Undtaget er afgørelser efter § 12 (påbud til ejeren om at udføre støjmålinger og -beregninger, i den nyeste afgørelse angivet som § 12, stk. 1 og 2) og afgørelser om kommunalt ejede eller drevne vindmøller [5fb607a9-7f8c-41e9-a1f9-72edace84ac4#rs1] [e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs2] [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10]. Kommunens godkendelse af en støjrapport, der er udarbejdet efter et påbud efter § 12, er en tilsynsafgørelse og kan ikke påklages. Det gælder også, når rapporten ikke viser overskridelse af støjgrænserne [5fb607a9-7f8c-41e9-a1f9-72edace84ac4#rs1] [e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs2]. Klagen afvises derfor, selv om den påklagede afgørelse følger efter et påklageligt § 12-påbud. Kommunalbestyrelsen afgør endeligt, hvordan et område klassificeres som støjfølsom arealanvendelse. Nævnet kan derfor heller ikke prøve klassifikationen under en klage over en VVM-afgørelse, når der ikke er truffet afgørelse efter § 12, stk. 1 og 2 [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10]. Afgørende er, om den påklagede afgørelse selv er et påbud efter § 12 eller vedrører en kommunal vindmølle. At der tidligere er givet et § 12-påbud i sagen, er ikke afgørende.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Praksis fra 2012-2013 under bekendtgørelserne fra 2011 er bekræftet af nævnet i 2020 under en senere version af vindmøllebekendtgørelsen.",
+   "titel": "Klageadgang efter vindmøllebekendtgørelsen – kun påbud om støjmåling efter § 12 kan påklages",
+   "gaeldende_praksis": "Nævnet lægger fast til grund, at kommunalbestyrelsens afgørelser efter vindmøllebekendtgørelsen ikke kan påklages. Undtaget er afgørelser efter § 12 om påbud om støjmålinger og -beregninger samt afgørelser om kommunalt ejede eller drevne vindmøller [5fb607a9-7f8c-41e9-a1f9-72edace84ac4#rs1] [ac3b7341-0062-4fed-9165-0f712cadc1d7#rs1] [3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2] [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10]. Klageadgangen efter § 13 forstås sådan, at den tilkommer adressaten for et påbud efter § 12 [c78d1cc6-0079-446a-a190-92fb2fa444c2#rs2] [7e17e893-aae9-41fd-86c3-8bf43a3cc6e5#rs1]. Nævnet har på det grundlag afvist klager over flere typer afgørelser. Det gælder kommunens efterfølgende godkendelse af en støjrapport udarbejdet efter et påbud, som anses for en tilsynsafgørelse [5fb607a9-7f8c-41e9-a1f9-72edace84ac4#rs1] [e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs2]. Det gælder også kommunens vurdering af, at dokumentationen ved en anmeldelse efter § 8 er tilstrækkelig [ac3b7341-0062-4fed-9165-0f712cadc1d7#rs1]. Endelig gælder det kommunens beslutning om ikke at påbyde støjmåling. Vurderingen af, hvornår sagen er tilstrækkeligt undersøgt, og om kommunen vil bygge på egne undersøgelser, er en del af tilsynet og kan ikke påklages, jf. miljøbeskyttelseslovens § 69, stk. 3 [c78d1cc6-0079-446a-a190-92fb2fa444c2#rs2] [7e17e893-aae9-41fd-86c3-8bf43a3cc6e5#rs1]. I klager over VVM-afgørelser for vindmøller har nævnet heller ikke prøvet kommunens klassifikation af et område som støjfølsom arealanvendelse. Kommunalbestyrelsen afgør dette endeligt, og der var ikke truffet afgørelse efter § 12, stk. 1 og 2 [3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2] [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10]. Afgørende for udfaldet er derfor, om den påklagede afgørelse er et påbud efter § 12 rettet mod klager som adressat, eller om den angår en kommunal vindmølle. Det faktum, at sagen tidligere har omfattet et § 12-påbud, gør ikke en senere tilsynsafgørelse klagebar [e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs2].",
+   "udvikling": "I 2014 realitetsprøvede og stadfæstede nævnet en kommunes vurdering af ikke at kræve støjmåling for vindmølleejerens regning på grundlag af orienterende målinger [0f20345d-07b8-4744-bbb5-2e2208818866#rs1]. Fra 2017 har nævnet derimod afvist klager over kommunens beslutning om ikke at påbyde støjmåling, fordi den anses for en ikke-klagebar tilsynsafgørelse, og klageadgangen kun tilkommer adressaten for et påbud [c78d1cc6-0079-446a-a190-92fb2fa444c2#rs2] [7e17e893-aae9-41fd-86c3-8bf43a3cc6e5#rs1]. Afgørelsen fra 2014 tager ikke udtrykkeligt stilling til klageadgangen.",
+   "styrke": "fast_praksis",
    "ledende": [
-    "5fb607a9-7f8c-41e9-a1f9-72edace84ac4#rs1",
+    "7e17e893-aae9-41fd-86c3-8bf43a3cc6e5#rs1",
+    "c78d1cc6-0079-446a-a190-92fb2fa444c2#rs2",
+    "ac3b7341-0062-4fed-9165-0f712cadc1d7#rs1",
     "2778f914-56ae-4fcc-bbca-0a06eff30c14#rs10"
    ],
    "stoettende": [
-    "e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs2"
+    "5fb607a9-7f8c-41e9-a1f9-72edace84ac4#rs1",
+    "e29398b6-05f7-4ca0-ad60-d12f7f6d184d#rs2",
+    "3165a258-80d3-4f61-ab90-5cc60bcc217a#rs2"
    ],
-   "afvigende": [],
-   "id": "pl-5f6c3778749ccb9ec659-1",
-   "periode_fra": "2012-10-31",
-   "periode_til": "2020-12-16",
-   "senest_bekraeftet": "2020-12-16",
-   "lovskift_efter": []
+   "afvigende": [
+    "0f20345d-07b8-4744-bbb5-2e2208818866#rs1"
+   ],
+   "id": "pl-5f6c3778749ccb9ec659-1"
   },
   {
-   "titel": "Påbud om støjmåling efter § 12 – krav om sandsynliggørelse af væsentlige støjgener",
-   "gaeldende_praksis": "Et påbud om støjmåling efter vindmøllebekendtgørelsens § 12 svarer til et undersøgelsespåbud efter miljøbeskyttelseslovens § 72, stk. 1, nr. 1. Forudsætningen for påbuddet er, at kommunen har sandsynliggjort, at vindmøllen giver anledning til væsentlige støjgener [ee2b6978-207e-4f23-8049-2b0b2ad172de#rs1] [5780cd32-22a0-496e-9c52-c2b185f0023c#rs1]. Tilsynsmyndigheden kan foretage orienterende støjmålinger til brug for vurderingen af, om et påbud er nødvendigt. Finder myndigheden herefter, at en overskridelse af støjgrænserne er sandsynliggjort, kan ejeren pålægges at foretage en Miljømåling – ekstern støj [ee2b6978-207e-4f23-8049-2b0b2ad172de#rs3] [5780cd32-22a0-496e-9c52-c2b185f0023c#rs1]. De orienterende målinger skal udføres under en hyppigt forekommende høj støjbelastning. Ligger måleresultatet plus ubestemtheden under støjgrænsen, er grænsen overholdt. Kommunen kan derfor undlade at kræve støjmåling for ejerens regning, når flere ensartede orienterende målinger ligger mindst 5 dB(A) under grænseværdierne, fordi usikkerheden falder med antallet af målinger [0f20345d-07b8-4744-bbb5-2e2208818866#rs1]. Nævnet har ophævet påbud, der alene byggede på kommunens subjektive vurderinger ved fysiske tilsyn uden egentlige støjmålinger. I disse sager dokumenterede en støjrapport ved anmeldelsen, at støjgrænsen var overholdt, og der var ingen indikationer på, at støj fra vindmøller øges over tid [ee2b6978-207e-4f23-8049-2b0b2ad172de#rs2] [5780cd32-22a0-496e-9c52-c2b185f0023c#rs2]. Det gælder både for en nyere mølle omfattet af bekendtgørelsen fra 2015, hvor støjen lå mindst 5 dB(A) under grænsen, og for en ældre mølle omfattet af bekendtgørelsen fra 1991, hvor en orienterende måling bekræftede, at støjen ikke var øget siden opstillingen. Manglende vedligeholdelse kan begrunde et påbud om nødvendig vedligeholdelse, men kan ikke i sig selv begrunde et påbud om støjmålinger og -beregninger [5780cd32-22a0-496e-9c52-c2b185f0023c#rs3]. Afgørende fakta er altså, om der foreligger objektiv støjdokumentation, herunder hvor stor margin der er til grænseværdierne, og om kommunen har egentlige eller orienterende målinger, der peger på overskridelse. Praksis bygger på tre afgørelser og er knyttet til de konkrete forhold i sagerne.",
+   "titel": "Betingelser for påbud om støjmåling efter § 12 – sandsynliggørelse af væsentlige støjgener",
+   "gaeldende_praksis": "Påbud om støjmåling efter vindmøllebekendtgørelsens § 12 svarer til et undersøgelsespåbud efter miljøbeskyttelseslovens § 72, stk. 1, nr. 1. Forudsætningen er, at kommunen har sandsynliggjort, at vindmøllen giver anledning til væsentlige støjgener, og dermed at påbuddet er nødvendigt [8221a08e-297e-4537-ac41-af2d7639133c#rs2] [ee2b6978-207e-4f23-8049-2b0b2ad172de#rs1] [5780cd32-22a0-496e-9c52-c2b185f0023c#rs1]. Tilsynsmyndigheden kan til brug for vurderingen selv foretage orienterende støjmålinger. Sandsynliggør de en overskridelse, kan ejeren pålægges en \"Miljømåling – ekstern støj\" [ee2b6978-207e-4f23-8049-2b0b2ad172de#rs3] [8221a08e-297e-4537-ac41-af2d7639133c#rs3]. Orienterende målinger skal udføres under en hyppigt forekommende høj støjbelastning, og usikkerheden falder med antallet af målinger [0f20345d-07b8-4744-bbb5-2e2208818866#rs1]. Ved lavfrekvent støj er orienterende målinger vanskeligt anvendelige, og Miljøstyrelsens orientering nr. 9/1997 skal indgå i vurderingen [8221a08e-297e-4537-ac41-af2d7639133c#rs3]. I alle de foreliggende sager er påbuddet ophævet. Nævnet har lagt vægt på tre forhold. For det første var det ved en (akkrediteret) støjrapport, typisk fra anmeldelsen, dokumenteret, at støjgrænserne var overholdt. For det andet var der ingen indikationer på, at støj fra vindmøller øges over tid, og møllernes støjindstillinger var uændrede. For det tredje byggede påbuddet alene på kommunens subjektive vurderinger ved fysiske tilsyn eller på en naboes ikke-akkrediterede orienterende måling, uden egentlige målinger, der viste uacceptabel støj [8221a08e-297e-4537-ac41-af2d7639133c#rs2] [ee2b6978-207e-4f23-8049-2b0b2ad172de#rs2] [5780cd32-22a0-496e-9c52-c2b185f0023c#rs2]. Udfaldet har ikke afhængt af, hvor stor margin den tidligere dokumentation viste: den var 1 dB(A) eller mere i én sag og 5 dB(A) eller mere i en anden. Manglende vedligeholdelse kan begrunde påbud om vedligeholdelse efter § 3, men ikke i sig selv et påbud om støjmålinger [5780cd32-22a0-496e-9c52-c2b185f0023c#rs3]. Praksis består af tre konsistente afgørelser fra 2021-2022. Der foreligger ikke eksempler på, hvor tærsklen for sandsynliggørelse er nået.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
+    "8221a08e-297e-4537-ac41-af2d7639133c#rs2",
     "ee2b6978-207e-4f23-8049-2b0b2ad172de#rs2",
-    "5780cd32-22a0-496e-9c52-c2b185f0023c#rs2",
-    "ee2b6978-207e-4f23-8049-2b0b2ad172de#rs1"
+    "5780cd32-22a0-496e-9c52-c2b185f0023c#rs2"
    ],
    "stoettende": [
-    "0f20345d-07b8-4744-bbb5-2e2208818866#rs1",
-    "ee2b6978-207e-4f23-8049-2b0b2ad172de#rs3",
+    "ee2b6978-207e-4f23-8049-2b0b2ad172de#rs1",
     "5780cd32-22a0-496e-9c52-c2b185f0023c#rs1",
-    "5780cd32-22a0-496e-9c52-c2b185f0023c#rs3"
+    "5780cd32-22a0-496e-9c52-c2b185f0023c#rs3",
+    "8221a08e-297e-4537-ac41-af2d7639133c#rs3",
+    "ee2b6978-207e-4f23-8049-2b0b2ad172de#rs3",
+    "0f20345d-07b8-4744-bbb5-2e2208818866#rs1"
    ],
    "afvigende": [],
-   "id": "pl-5f6c3778749ccb9ec659-2",
-   "periode_fra": "2014-03-18",
-   "periode_til": "2022-08-16",
-   "senest_bekraeftet": "2022-08-16",
-   "lovskift_efter": []
+   "id": "pl-5f6c3778749ccb9ec659-2"
   }
  ]
 }

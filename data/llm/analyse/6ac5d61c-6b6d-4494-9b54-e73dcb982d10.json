@@ -39,7 +39,8 @@
   "udfald": "Ikke medhold (kommunens afgørelse står ved magt)",
   "projekttype": "lokalplan og kommuneplantillæg for dagligvarebutik",
   "klagertyper": [
-   "ukendt"
+   "nabo",
+   "borger"
   ],
   "retsspoergsmaal": [
    {
@@ -133,9 +134,8 @@
     {
      "raw": "miljøvurderingsloven bilag 2",
      "retsakt_key": "miljøvurderingsloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 2",
+     "key": "miljøvurderingsloven bilag 2"
     }
    ],
    "henvisninger": {
@@ -143,5 +143,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "regex"
 }

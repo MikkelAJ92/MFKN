@@ -8,76 +8,34 @@
  },
  "antal_udsagn": 7,
  "input_ids": [
-  "75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1",
   "59411337-e6ee-418a-8027-f00a42115b0d#rs1",
   "59411337-e6ee-418a-8027-f00a42115b0d#rs2",
   "59411337-e6ee-418a-8027-f00a42115b0d#rs3",
   "609e0563-4f55-4aee-b77f-123ba3f11b36#rs1",
+  "75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1",
   "e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs3",
   "e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs4"
  ],
- "input_hash": "c06e6afe629aa894",
+ "input_hash": "99463c787543823b",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 3481,
-  "output_tokens": 2710,
+  "input_tokens": 3806,
+  "output_tokens": 2741,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Oplysningsgrundlag og begrundelse i nedsivningstilladelser efter § 31\",\"gaeldende_praksis\":\"Nævnet kræver, at en tilladelse til nedsivning efter spildevandsbekendtgørelsens § 31 bygger på et oplysningsgrundlag, der dokumenterer og belyser bl.a. grundvandsforhold og undergrund. Udokumenterede oplysninger om grundvandsstrømningens retning er ikke nok, og kommunen skal med henvisning til konkret dokumentation tage stilling til betingelserne [59411337-e6ee-418a-8027-f00a42115b0d#rs2]. Tilladelsen skal indeholde en udtrykkelig og konkret stillingtagen til, om hver enkelt betingelse er opfyldt. Det er ikke tilstrækkeligt, at tilladelsen intet siger om de enkelte betingelser i §§ 29 eller 31 [59411337-e6ee-418a-8027-f00a42115b0d#rs3]. Træffer kommunen en samlet afgørelse om nedsivning fra flere kilder, skal den samlede tilledning vurderes og begrundes, og der skal tages konkret stilling til alle betingelser i de relevante bestemmelser. Det er utilstrækkeligt kun at vurdere mertilledningen fra et nyt areal og at henvise til, at et eksisterende areal allerede afvandes via grøfter, når grøfterne nedlægges og erstattes [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs4]. Afgørende har været, at der manglede dokumentation for grundvandsspejl og undergrund, at afgørelsen primært bestod af konklusioner, og at den var uklar om, hvad der blev givet tilladelse til. Følgen har været hjemvisning eller ophævelse og hjemvisning. Praksis bygger på to afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Der er ikke angivet noget lovskift, men den nyeste afgørelse i linjen er fra 2015.\",\"ledende\":[\"59411337-e6ee-418a-8027-f00a42115b0d#rs2\",\"e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs4\"],\"stoettende\":[\"59411337-e6ee-418a-8027-f00a42115b0d#rs3\"],\"afvigende\":[]},{\"titel\":\"Materiel vurdering af grundvandsbeskyttelse ved nedsivning efter § 31\",\"gaeldende_praksis\":\"Ved vurderingen efter § 31 lægger nævnet afgørende vægt på de konkrete hydrogeologiske forhold og hensynet til drikkevandsforsyningen. Lempelse af afstandskravet til indvindingsboringer forudsætter bl.a., at hensynet til vandforsyning og grundvandsbeskyttelse ikke taler imod, fx fordi der er særlig gunstige geologiske eller andre grundvandsbeskyttende forhold. Lempelse er nægtet, hvor anlægget lå meget nær overfladenære boringer (ca. 2,2 m og 9,5 m dybe), grundvandet var meget overfladenært, og strømningen gik mod boringerne [75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1]. Omvendt har nævnet, efter en konkret gennemgang af hver af de fem betingelser, fundet betingelserne opfyldt for nedsivning af vejvand. Her strømmede det nedsivende vand mod et vandløb ca. 170 m væk, som fungerede som hydraulisk barriere mod et vandværk. Anlægget lå uden for områder med særlige drikkevandsinteresser og indvindingsoplande. Tungmetaller og PAH udfældes normalt i det øverste jordlag, mens lettere olieforbindelser og salt strømmer mod vandløbet [609e0563-4f55-4aee-b77f-123ba3f11b36#rs1]. Udfaldet afhænger således af anlæggets afstand til og placering i forhold til indvindinger, grundvandets dybde og strømningsretning og eventuelle barrierer. Praksis er sparsom og meget konkret.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Der er ikke angivet noget lovskift, men den nyeste afgørelse i linjen er fra 2014.\",\"ledende\":[\"75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1\",\"609e0563-4f55-4aee-b77f-123ba3f11b36#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Afgrænsning af § 31's anvendelsesområde i forhold til §§ 29 og 30\",\"gaeldende_praksis\":\"Efter § 28 kan der gives tilladelse til nedsivning, hvis betingelserne i §§ 29-31 er opfyldt. Nævnet har fastslået, at § 29 kun omfatter husspildevandsanlæg på 30 PE eller derunder. Større anlæg, i sagen på 146 PE, skal derfor vurderes efter § 31 [59411337-e6ee-418a-8027-f00a42115b0d#rs1]. Undtagelsesbestemmelsen i § 31 gælder kun vand fra den offentlige vej. Vand fra en offentlig cykelsti, der ikke er en del af en offentlig vej efter vejloven, rammes ikke af § 30's betingelse om vand fra offentlige veje og skal derfor vurderes efter § 30. Det var fejlagtigt, at kommunen havde truffet afgørelse alene efter § 31 for både vej og cykelsti [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs3]. Afgørende er anlæggets kapacitet og vandets oprindelse. Linjen bygger på to afgørelser om hver sit delspørgsmål.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Der er ikke angivet noget lovskift, men den nyeste afgørelse i linjen er fra 2015.\",\"ledende\":[\"e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs3\"],\"stoettende\":[\"59411337-e6ee-418a-8027-f00a42115b0d#rs1\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:39",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Afgrænsning af § 31 over for §§ 29 og 30 – anlægsstørrelse og vandets oprindelse\",\"gaeldende_praksis\":\"Nævnet afgør først, hvilken bestemmelse nedsivningen skal vurderes efter. Efter § 28 kan tilladelse meddeles, hvis betingelserne i §§ 29-31 er opfyldt. § 29 omfatter kun husspildevandsanlæg på 30 PE eller derunder, og et anlæg på 146 PE skal derfor vurderes efter § 31 [59411337-e6ee-418a-8027-f00a42115b0d#rs1]. § 31 er en undtagelsesbestemmelse, der kun gælder vand fra offentlig vej. En offentlig cykelsti er ikke en del af en offentlig vej efter vejloven. Vand fra cykelstien skal derfor vurderes efter § 30, mens § 31 kun gælder vandet fra vejen. Har kommunen behandlet både vej og cykelsti alene efter § 31, er afgørelsen ophævet og sagen hjemvist [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs3]. Det afgørende er dermed anlæggets kapacitet i PE og den juridiske kvalifikation af det areal, vandet kommer fra. Praksis er sparsom og består af to afgørelser, der hver belyser et særskilt afgrænsningsspørgsmål.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs3\"],\"stoettende\":[\"59411337-e6ee-418a-8027-f00a42115b0d#rs1\"],\"afvigende\":[]},{\"titel\":\"Krav til oplysningsgrundlag og konkret stillingtagen til betingelserne i § 31\",\"gaeldende_praksis\":\"En nedsivningstilladelse efter § 31 skal bygge på et oplysningsgrundlag, der dokumenterer bl.a. grundvandsforhold og undergrund. Udokumenterede oplysninger, fx klagerens oplysning om grundvandsstrømningens retning mod en drikkevandsboring, er ikke tilstrækkelige. Manglende oplysninger om grundvandsspejlets højde og undergrunden har ført til ophævelse og hjemvisning [59411337-e6ee-418a-8027-f00a42115b0d#rs2]. Kommunen skal udtrykkeligt og konkret tage stilling til hver af de enkelte betingelser med henvisning til relevant dokumentation [59411337-e6ee-418a-8027-f00a42115b0d#rs3]. Nævnet gennemgår selv hver af de fem betingelser i § 31 konkret, når det prøver en tilladelse [609e0563-4f55-4aee-b77f-123ba3f11b36#rs1]. Træffer kommunen en samlet afgørelse om nedsivning fra flere kilder, kræves en begrundet vurdering af den samlede tilledning, ikke kun mertilledningen. Det er utilstrækkeligt at henvise til, at arealet allerede afvandes via grøfter, når grøfterne nedlægges og erstattes. En afgørelse, der primært består af konklusioner og er uklar om, hvad der gives tilladelse til, lider af væsentlige retlige mangler [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs4]. Udfaldet afhænger af, om der foreligger konkret dokumentation for de hydrogeologiske forhold, og om afgørelsen forholder sig til hver betingelse og til hele tilledningen.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"59411337-e6ee-418a-8027-f00a42115b0d#rs2\",\"e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs4\"],\"stoettende\":[\"59411337-e6ee-418a-8027-f00a42115b0d#rs3\",\"609e0563-4f55-4aee-b77f-123ba3f11b36#rs1\"],\"afvigende\":[]},{\"titel\":\"Materiel vurdering af risiko for grundvand og vandindvinding ved nedsivning\",\"gaeldende_praksis\":\"Nævnet vurderer konkret, om nedsivningen indebærer risiko for eksisterende eller fremtidige vandindvindinger. Ved nedsivning af vejvand er betingelserne i § 31 fundet opfyldt [609e0563-4f55-4aee-b77f-123ba3f11b36#rs1]. Der lagde nævnet vægt på følgende:\\n- Anlægget lå uden for områder med særlige drikkevandsinteresser, indvindingsoplande og nitratfølsomme indvindingsområder.\\n- Vandet strømmede mod et vandløb, der fungerede som hydraulisk barriere mod et vandværk.\\n- Den korte afstand til vandløbet gjorde fremtidige boringer uaktuelle.\\n- Tungmetaller og PAH udfældes normalt i det øverste jordlag.\\n- Afstanden til vandløbet var over 25 m (ca. 170 m).\\n\\nOmvendt er lempelse af afstandskravet til indvindingsboringer nægtet [75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1]. Lempelse forudsætter, at hensynet til vandforsyning og grundvandsbeskyttelse ikke taler imod, fx ved særligt gunstige geologiske forhold. I sagen lå anlægget meget nær overfladenære boringer (ca. 2,2 og 9,5 m dybe), og grundvandet var overfladenært og strømmede mod boringerne. Nævnet fandt derfor, at risikoen for forurening udelukkede lempelse.\\n\\nDe forskellige udfald forklares af fakta: grundvandets strømningsretning, tilstedeværelsen af en hydraulisk barriere, afstand og boringernes dybde er afgørende. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"609e0563-4f55-4aee-b77f-123ba3f11b36#rs1\",\"75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Oplysningsgrundlag og begrundelse i nedsivningstilladelser efter § 31",
-   "gaeldende_praksis": "Nævnet kræver, at en tilladelse til nedsivning efter spildevandsbekendtgørelsens § 31 bygger på et oplysningsgrundlag, der dokumenterer og belyser bl.a. grundvandsforhold og undergrund. Udokumenterede oplysninger om grundvandsstrømningens retning er ikke nok, og kommunen skal med henvisning til konkret dokumentation tage stilling til betingelserne [59411337-e6ee-418a-8027-f00a42115b0d#rs2]. Tilladelsen skal indeholde en udtrykkelig og konkret stillingtagen til, om hver enkelt betingelse er opfyldt. Det er ikke tilstrækkeligt, at tilladelsen intet siger om de enkelte betingelser i §§ 29 eller 31 [59411337-e6ee-418a-8027-f00a42115b0d#rs3]. Træffer kommunen en samlet afgørelse om nedsivning fra flere kilder, skal den samlede tilledning vurderes og begrundes, og der skal tages konkret stilling til alle betingelser i de relevante bestemmelser. Det er utilstrækkeligt kun at vurdere mertilledningen fra et nyt areal og at henvise til, at et eksisterende areal allerede afvandes via grøfter, når grøfterne nedlægges og erstattes [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs4]. Afgørende har været, at der manglede dokumentation for grundvandsspejl og undergrund, at afgørelsen primært bestod af konklusioner, og at den var uklar om, hvad der blev givet tilladelse til. Følgen har været hjemvisning eller ophævelse og hjemvisning. Praksis bygger på to afgørelser.",
+   "titel": "Afgrænsning af § 31 over for §§ 29 og 30 – anlægsstørrelse og vandets oprindelse",
+   "gaeldende_praksis": "Nævnet afgør først, hvilken bestemmelse nedsivningen skal vurderes efter. Efter § 28 kan tilladelse meddeles, hvis betingelserne i §§ 29-31 er opfyldt. § 29 omfatter kun husspildevandsanlæg på 30 PE eller derunder, og et anlæg på 146 PE skal derfor vurderes efter § 31 [59411337-e6ee-418a-8027-f00a42115b0d#rs1]. § 31 er en undtagelsesbestemmelse, der kun gælder vand fra offentlig vej. En offentlig cykelsti er ikke en del af en offentlig vej efter vejloven. Vand fra cykelstien skal derfor vurderes efter § 30, mens § 31 kun gælder vandet fra vejen. Har kommunen behandlet både vej og cykelsti alene efter § 31, er afgørelsen ophævet og sagen hjemvist [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs3]. Det afgørende er dermed anlæggets kapacitet i PE og den juridiske kvalifikation af det areal, vandet kommer fra. Praksis er sparsom og består af to afgørelser, der hver belyser et særskilt afgrænsningsspørgsmål.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Der er ikke angivet noget lovskift, men den nyeste afgørelse i linjen er fra 2015.",
-   "ledende": [
-    "59411337-e6ee-418a-8027-f00a42115b0d#rs2",
-    "e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs4"
-   ],
-   "stoettende": [
-    "59411337-e6ee-418a-8027-f00a42115b0d#rs3"
-   ],
-   "afvigende": [],
-   "id": "pl-1c59fe66cc8eb84eab49-1",
-   "periode_fra": "2013-04-22",
-   "periode_til": "2015-09-24",
-   "senest_bekraeftet": "2015-09-24",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Materiel vurdering af grundvandsbeskyttelse ved nedsivning efter § 31",
-   "gaeldende_praksis": "Ved vurderingen efter § 31 lægger nævnet afgørende vægt på de konkrete hydrogeologiske forhold og hensynet til drikkevandsforsyningen. Lempelse af afstandskravet til indvindingsboringer forudsætter bl.a., at hensynet til vandforsyning og grundvandsbeskyttelse ikke taler imod, fx fordi der er særlig gunstige geologiske eller andre grundvandsbeskyttende forhold. Lempelse er nægtet, hvor anlægget lå meget nær overfladenære boringer (ca. 2,2 m og 9,5 m dybe), grundvandet var meget overfladenært, og strømningen gik mod boringerne [75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1]. Omvendt har nævnet, efter en konkret gennemgang af hver af de fem betingelser, fundet betingelserne opfyldt for nedsivning af vejvand. Her strømmede det nedsivende vand mod et vandløb ca. 170 m væk, som fungerede som hydraulisk barriere mod et vandværk. Anlægget lå uden for områder med særlige drikkevandsinteresser og indvindingsoplande. Tungmetaller og PAH udfældes normalt i det øverste jordlag, mens lettere olieforbindelser og salt strømmer mod vandløbet [609e0563-4f55-4aee-b77f-123ba3f11b36#rs1]. Udfaldet afhænger således af anlæggets afstand til og placering i forhold til indvindinger, grundvandets dybde og strømningsretning og eventuelle barrierer. Praksis er sparsom og meget konkret.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Der er ikke angivet noget lovskift, men den nyeste afgørelse i linjen er fra 2014.",
-   "ledende": [
-    "75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1",
-    "609e0563-4f55-4aee-b77f-123ba3f11b36#rs1"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-1c59fe66cc8eb84eab49-2",
-   "periode_fra": "2013-04-17",
-   "periode_til": "2014-12-19",
-   "senest_bekraeftet": "2014-12-19",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Afgrænsning af § 31's anvendelsesområde i forhold til §§ 29 og 30",
-   "gaeldende_praksis": "Efter § 28 kan der gives tilladelse til nedsivning, hvis betingelserne i §§ 29-31 er opfyldt. Nævnet har fastslået, at § 29 kun omfatter husspildevandsanlæg på 30 PE eller derunder. Større anlæg, i sagen på 146 PE, skal derfor vurderes efter § 31 [59411337-e6ee-418a-8027-f00a42115b0d#rs1]. Undtagelsesbestemmelsen i § 31 gælder kun vand fra den offentlige vej. Vand fra en offentlig cykelsti, der ikke er en del af en offentlig vej efter vejloven, rammes ikke af § 30's betingelse om vand fra offentlige veje og skal derfor vurderes efter § 30. Det var fejlagtigt, at kommunen havde truffet afgørelse alene efter § 31 for både vej og cykelsti [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs3]. Afgørende er anlæggets kapacitet og vandets oprindelse. Linjen bygger på to afgørelser om hver sit delspørgsmål.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Der er ikke angivet noget lovskift, men den nyeste afgørelse i linjen er fra 2015.",
    "ledende": [
     "e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs3"
    ],
@@ -85,11 +43,36 @@
     "59411337-e6ee-418a-8027-f00a42115b0d#rs1"
    ],
    "afvigende": [],
-   "id": "pl-1c59fe66cc8eb84eab49-3",
-   "periode_fra": "2013-04-22",
-   "periode_til": "2015-09-24",
-   "senest_bekraeftet": "2015-09-24",
-   "lovskift_efter": []
+   "id": "pl-1c59fe66cc8eb84eab49-1"
+  },
+  {
+   "titel": "Krav til oplysningsgrundlag og konkret stillingtagen til betingelserne i § 31",
+   "gaeldende_praksis": "En nedsivningstilladelse efter § 31 skal bygge på et oplysningsgrundlag, der dokumenterer bl.a. grundvandsforhold og undergrund. Udokumenterede oplysninger, fx klagerens oplysning om grundvandsstrømningens retning mod en drikkevandsboring, er ikke tilstrækkelige. Manglende oplysninger om grundvandsspejlets højde og undergrunden har ført til ophævelse og hjemvisning [59411337-e6ee-418a-8027-f00a42115b0d#rs2]. Kommunen skal udtrykkeligt og konkret tage stilling til hver af de enkelte betingelser med henvisning til relevant dokumentation [59411337-e6ee-418a-8027-f00a42115b0d#rs3]. Nævnet gennemgår selv hver af de fem betingelser i § 31 konkret, når det prøver en tilladelse [609e0563-4f55-4aee-b77f-123ba3f11b36#rs1]. Træffer kommunen en samlet afgørelse om nedsivning fra flere kilder, kræves en begrundet vurdering af den samlede tilledning, ikke kun mertilledningen. Det er utilstrækkeligt at henvise til, at arealet allerede afvandes via grøfter, når grøfterne nedlægges og erstattes. En afgørelse, der primært består af konklusioner og er uklar om, hvad der gives tilladelse til, lider af væsentlige retlige mangler [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs4]. Udfaldet afhænger af, om der foreligger konkret dokumentation for de hydrogeologiske forhold, og om afgørelsen forholder sig til hver betingelse og til hele tilledningen.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "59411337-e6ee-418a-8027-f00a42115b0d#rs2",
+    "e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs4"
+   ],
+   "stoettende": [
+    "59411337-e6ee-418a-8027-f00a42115b0d#rs3",
+    "609e0563-4f55-4aee-b77f-123ba3f11b36#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-1c59fe66cc8eb84eab49-2"
+  },
+  {
+   "titel": "Materiel vurdering af risiko for grundvand og vandindvinding ved nedsivning",
+   "gaeldende_praksis": "Nævnet vurderer konkret, om nedsivningen indebærer risiko for eksisterende eller fremtidige vandindvindinger. Ved nedsivning af vejvand er betingelserne i § 31 fundet opfyldt [609e0563-4f55-4aee-b77f-123ba3f11b36#rs1]. Der lagde nævnet vægt på følgende:\n- Anlægget lå uden for områder med særlige drikkevandsinteresser, indvindingsoplande og nitratfølsomme indvindingsområder.\n- Vandet strømmede mod et vandløb, der fungerede som hydraulisk barriere mod et vandværk.\n- Den korte afstand til vandløbet gjorde fremtidige boringer uaktuelle.\n- Tungmetaller og PAH udfældes normalt i det øverste jordlag.\n- Afstanden til vandløbet var over 25 m (ca. 170 m).\n\nOmvendt er lempelse af afstandskravet til indvindingsboringer nægtet [75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1]. Lempelse forudsætter, at hensynet til vandforsyning og grundvandsbeskyttelse ikke taler imod, fx ved særligt gunstige geologiske forhold. I sagen lå anlægget meget nær overfladenære boringer (ca. 2,2 og 9,5 m dybe), og grundvandet var overfladenært og strømmede mod boringerne. Nævnet fandt derfor, at risikoen for forurening udelukkede lempelse.\n\nDe forskellige udfald forklares af fakta: grundvandets strømningsretning, tilstedeværelsen af en hydraulisk barriere, afstand og boringernes dybde er afgørende. Praksis er sparsom.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "609e0563-4f55-4aee-b77f-123ba3f11b36#rs1",
+    "75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-1c59fe66cc8eb84eab49-3"
   }
  ]
 }

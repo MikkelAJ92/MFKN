@@ -1,0 +1,64 @@
+{
+ "id": "pl-0d6fc9f26eba77f1a35f",
+ "gruppe": {
+  "navn": "bestemmelse:vvm-bekendtgørelsen § 8",
+  "type": "bestemmelse",
+  "key": "vvm-bekendtgørelsen § 8",
+  "klynge": null
+ },
+ "antal_udsagn": 5,
+ "input_ids": [
+  "0232bd6a-bec7-49d5-93b4-f6469def1d89#rs1",
+  "3194537e-b5d5-4645-b419-91d1f552792d#rs1",
+  "930f40a8-5574-4094-bda8-b17e3743c0b0#rs12",
+  "e70f95ac-2bb4-407b-9a2a-fc0539686b06#rs1",
+  "f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs4"
+ ],
+ "input_hash": "978f8fcf091a41bc",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 3232,
+  "output_tokens": 2458,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Manglende VVM-screening før miljøgodkendelse eller anden tilladelse – væsentlig retlig mangel og ophævelse\",\"gaeldende_praksis\":\"Nævnet har fast lagt til grund, at der skal foretages en VVM-screening, før der meddeles en miljøgodkendelse efter miljøbeskyttelseslovens § 33 til en virksomhed på VVM-bekendtgørelsens bilag 2. Resultatet af screeningen skal offentliggøres senest samtidig med godkendelsen [3194537e-b5d5-4645-b419-91d1f552792d#rs1]. Afgørelsen om miljøgodkendelse og afgørelsen om VVM-pligt skal så vidt muligt meddeles samtidigt. Er projektet VVM-pligtigt, kan miljøgodkendelsen tidligst meddeles, når VVM-proceduren er gennemført [0232bd6a-bec7-49d5-93b4-f6469def1d89#rs1]. Det samme gælder en udledningstilladelse efter miljøbeskyttelseslovens § 28, når den helt eller delvist erstatter VVM-tilladelsen. Et bilag 2-projekt må ikke påbegyndes, før der er gennemført en VVM-procedure eller truffet afgørelse om, at der ikke skal foretages miljøvurdering [e70f95ac-2bb4-407b-9a2a-fc0539686b06#rs1].\\n\\nNævnets begrundelse er gennemgående, at det uden en korrekt screening er uafklaret, om projektet er VVM-pligtigt. Det kan få betydning for indholdet af godkendelsen eller tilladelsen. Manglen anses derfor som en væsentlig retlig mangel, der fører til ophævelse og hjemvisning. En ny afgørelse skal afvente screening og eventuel miljøvurdering [0232bd6a-bec7-49d5-93b4-f6469def1d89#rs1] [e70f95ac-2bb4-407b-9a2a-fc0539686b06#rs1].\\n\\nResultatet er det samme i følgende situationer:\\n- Kommunen har slet ikke screenet, fordi den fejlagtigt mente, at projektet ikke var omfattet af VVM-reglerne. Her lagde nævnet også vægt på, at vurderingen og begrundelsen hverken fremgik af godkendelsen eller af sagens øvrige materiale [3194537e-b5d5-4645-b419-91d1f552792d#rs1].\\n- Kommunens screening var tidligere underkendt af nævnet [0232bd6a-bec7-49d5-93b4-f6469def1d89#rs1].\\n- Myndigheden traf en indirekte afgørelse om, at der ikke var screeningspligt, fordi den fejlagtigt anså et delprojekt for omfattet af en tidligere VVM-godkendelse [f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs4].\\n\\nAfgørende er, at projektet er omfattet af bilag 2, og at der ikke foreligger en korrekt screening før tilladelsen.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"3194537e-b5d5-4645-b419-91d1f552792d#rs1\",\"e70f95ac-2bb4-407b-9a2a-fc0539686b06#rs1\"],\"stoettende\":[\"0232bd6a-bec7-49d5-93b4-f6469def1d89#rs1\",\"f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs4\"],\"afvigende\":[]},{\"titel\":\"Miljøgodkendelse som erstatning for VVM-tilladelse – rækkevidde\",\"gaeldende_praksis\":\"En miljøgodkendelse efter miljøbeskyttelseslovens § 33 erstatter VVM-tilladelsen, men kun for de forhold, som godkendelsen regulerer [930f40a8-5574-4094-bda8-b17e3743c0b0#rs12] [f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs4]. Det har to konsekvenser.\\n\\nFor det første reguleres begrænsninger i niveauet for tilladelige miljøpåvirkninger, fx overholdelse af vejledende støjgrænser, ikke i VVM-redegørelsen. De reguleres i miljøgodkendelsen [930f40a8-5574-4094-bda8-b17e3743c0b0#rs12].\\n\\nFor det andet er forhold, som godkendelsen udtrykkeligt ikke regulerer, ikke VVM-godkendt. Et senere delprojekt om sådanne forhold udgør derfor en udvidelse af det oprindelige projekt, som er screeningspligtig efter bilag 2, pkt. 13, litra a. Det var afgørende i sagen, at den oprindelige godkendelse udtrykkeligt havde undtaget håndtering af overfladevand fra befæstede arealer og krævet en særskilt ansøgning [f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs4].\\n\\nTilsvarende kan en udledningstilladelse efter § 28 helt eller delvist erstatte VVM-tilladelsen. Det udløser kravet om forudgående screening [e70f95ac-2bb4-407b-9a2a-fc0539686b06#rs1].\\n\\nPraksis er sparsom, og vurderingen beror på, hvad den konkrete godkendelse faktisk regulerer.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs4\"],\"stoettende\":[\"930f40a8-5574-4094-bda8-b17e3743c0b0#rs12\",\"e70f95ac-2bb4-407b-9a2a-fc0539686b06#rs1\"],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Manglende VVM-screening før miljøgodkendelse eller anden tilladelse – væsentlig retlig mangel og ophævelse",
+   "gaeldende_praksis": "Nævnet har fast lagt til grund, at der skal foretages en VVM-screening, før der meddeles en miljøgodkendelse efter miljøbeskyttelseslovens § 33 til en virksomhed på VVM-bekendtgørelsens bilag 2. Resultatet af screeningen skal offentliggøres senest samtidig med godkendelsen [3194537e-b5d5-4645-b419-91d1f552792d#rs1]. Afgørelsen om miljøgodkendelse og afgørelsen om VVM-pligt skal så vidt muligt meddeles samtidigt. Er projektet VVM-pligtigt, kan miljøgodkendelsen tidligst meddeles, når VVM-proceduren er gennemført [0232bd6a-bec7-49d5-93b4-f6469def1d89#rs1]. Det samme gælder en udledningstilladelse efter miljøbeskyttelseslovens § 28, når den helt eller delvist erstatter VVM-tilladelsen. Et bilag 2-projekt må ikke påbegyndes, før der er gennemført en VVM-procedure eller truffet afgørelse om, at der ikke skal foretages miljøvurdering [e70f95ac-2bb4-407b-9a2a-fc0539686b06#rs1].\n\nNævnets begrundelse er gennemgående, at det uden en korrekt screening er uafklaret, om projektet er VVM-pligtigt. Det kan få betydning for indholdet af godkendelsen eller tilladelsen. Manglen anses derfor som en væsentlig retlig mangel, der fører til ophævelse og hjemvisning. En ny afgørelse skal afvente screening og eventuel miljøvurdering [0232bd6a-bec7-49d5-93b4-f6469def1d89#rs1] [e70f95ac-2bb4-407b-9a2a-fc0539686b06#rs1].\n\nResultatet er det samme i følgende situationer:\n- Kommunen har slet ikke screenet, fordi den fejlagtigt mente, at projektet ikke var omfattet af VVM-reglerne. Her lagde nævnet også vægt på, at vurderingen og begrundelsen hverken fremgik af godkendelsen eller af sagens øvrige materiale [3194537e-b5d5-4645-b419-91d1f552792d#rs1].\n- Kommunens screening var tidligere underkendt af nævnet [0232bd6a-bec7-49d5-93b4-f6469def1d89#rs1].\n- Myndigheden traf en indirekte afgørelse om, at der ikke var screeningspligt, fordi den fejlagtigt anså et delprojekt for omfattet af en tidligere VVM-godkendelse [f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs4].\n\nAfgørende er, at projektet er omfattet af bilag 2, og at der ikke foreligger en korrekt screening før tilladelsen.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "3194537e-b5d5-4645-b419-91d1f552792d#rs1",
+    "e70f95ac-2bb4-407b-9a2a-fc0539686b06#rs1"
+   ],
+   "stoettende": [
+    "0232bd6a-bec7-49d5-93b4-f6469def1d89#rs1",
+    "f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-0d6fc9f26eba77f1a35f-1"
+  },
+  {
+   "titel": "Miljøgodkendelse som erstatning for VVM-tilladelse – rækkevidde",
+   "gaeldende_praksis": "En miljøgodkendelse efter miljøbeskyttelseslovens § 33 erstatter VVM-tilladelsen, men kun for de forhold, som godkendelsen regulerer [930f40a8-5574-4094-bda8-b17e3743c0b0#rs12] [f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs4]. Det har to konsekvenser.\n\nFor det første reguleres begrænsninger i niveauet for tilladelige miljøpåvirkninger, fx overholdelse af vejledende støjgrænser, ikke i VVM-redegørelsen. De reguleres i miljøgodkendelsen [930f40a8-5574-4094-bda8-b17e3743c0b0#rs12].\n\nFor det andet er forhold, som godkendelsen udtrykkeligt ikke regulerer, ikke VVM-godkendt. Et senere delprojekt om sådanne forhold udgør derfor en udvidelse af det oprindelige projekt, som er screeningspligtig efter bilag 2, pkt. 13, litra a. Det var afgørende i sagen, at den oprindelige godkendelse udtrykkeligt havde undtaget håndtering af overfladevand fra befæstede arealer og krævet en særskilt ansøgning [f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs4].\n\nTilsvarende kan en udledningstilladelse efter § 28 helt eller delvist erstatte VVM-tilladelsen. Det udløser kravet om forudgående screening [e70f95ac-2bb4-407b-9a2a-fc0539686b06#rs1].\n\nPraksis er sparsom, og vurderingen beror på, hvad den konkrete godkendelse faktisk regulerer.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "f4fc0705-deb1-4c60-9226-6b5168d71ce0#rs4"
+   ],
+   "stoettende": [
+    "930f40a8-5574-4094-bda8-b17e3743c0b0#rs12",
+    "e70f95ac-2bb4-407b-9a2a-fc0539686b06#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-0d6fc9f26eba77f1a35f-2"
+  }
+ ]
+}
