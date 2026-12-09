@@ -9,6 +9,9 @@ Design og datamodel: [docs/DESIGN.md](docs/DESIGN.md).
 
 **Brug grafen fra Claude:** se [docs/MCP_SETUP.md](docs/MCP_SETUP.md) – opsætning af MCP-værktøjet
 `mfkn-praksis` i Claude Desktop / Claude Code (design: [docs/TOOL_DESIGN.md](docs/TOOL_DESIGN.md)).
+14 værktøjer: søgning, afgørelser afsnit for afsnit, praksislinjer med kontrolstatus, principielle afgørelser og
+`om_datagrundlag`. Den færdige database (med praksistolkning og embeddings) hentes med `python scripts/hent_dump.py`
+fra branchen `data-dump` og importeres i Neo4j Desktop.
 
 ## Hurtig start (Windows PowerShell)
 

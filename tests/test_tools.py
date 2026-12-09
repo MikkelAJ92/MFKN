@@ -355,6 +355,35 @@ class TestAfsnit:
 # lignende_sager med mock af semantic()
 # ---------------------------------------------------------------------------
 
+class TestKontrolOgUdsnit:
+    def test_qa_status(self):
+        assert q._qa({}) == {}
+        assert q._qa({"qa": "ikke json"}) == {}
+        k = q._qa({"qa": json.dumps({"vurdering": "korrekt", "dato": "2026-12-08", "begrundelse": "ok"})})["kontrol"]
+        assert k["status"] == "kontrolleret_korrekt" and k["begrundelse"] == "ok"
+        assert "begrundelse" not in q._qa({"qa": json.dumps({"vurdering": "korrekt", "begrundelse": "ok"})},
+                                          kort=True)["kontrol"]
+        k = q._qa({"qa": json.dumps({"vurdering": "delvist_korrekt", "rettet": ["gaeldende_praksis"]})})["kontrol"]
+        assert k["status"] == "kontrolleret_og_rettet" and k["rettede_felter"] == ["gaeldende_praksis"]
+        k = q._qa({"qa": {"vurdering": "forkert"}})["kontrol"]
+        assert k["status"] == "kontrolleret_fejl_ikke_rettet"
+
+    def test_begraens_laeser_i_dele(self):
+        ord_ = " ".join(f"ord{i}" for i in range(2000))
+        sekt = [{"overskrift": "A", "sektionstype": "klagen", "tekst": ord_[:6000]},
+                {"overskrift": "B", "sektionstype": "naevnets_vurdering", "tekst": ord_[6000:]}]
+        total = sum(len(x["tekst"]) for x in sekt)
+        laest, fra, runder = "", 0, 0
+        while fra is not None and runder < 20:
+            dele, info = q._begraens(sekt, 2500, fra)
+            assert info["tegn_i_alt"] == total and info["fra_tegn"] == fra
+            assert sum(len(d["tekst"].replace("[…]", "").strip()) for d in dele) <= 2600
+            laest += " ".join(d["tekst"].replace("[…]", " ") for d in dele) + " "
+            fra, runder = info["naeste_fra_tegn"], runder + 1
+        assert fra is None and runder >= 4
+        assert set(laest.split()) == set(ord_.split())  # intet tabt ved ordgrænserne
+
+
 class TestLignendeMock:
     def _db(self, monkeypatch):
         def fake_read(query, **p):
@@ -530,7 +559,8 @@ class TestHent:
         assert r["domme"] and r["omraader"] and r["emner"] and r["paaklagede"]
         assert {s["sektionstype"] for s in r["sektioner"]} >= {"naevnets_vurdering", "klagen"}
         assert "afsnit" not in r  # tekst kun på forlangende
-        assert len(json.dumps(r, ensure_ascii=False)) < 9000
+        # kompakt standardvisning: metadata + kort analyse + praksislinjer, uden tekst
+        assert len(json.dumps(r, ensure_ascii=False)) < 12500
 
     def test_id_og_jnr_giver_samme(self, graf):
         a = q.hent_afgoerelse(jnr="j.nr. 23/04985")
@@ -560,6 +590,27 @@ class TestHent:
         r = q.hent_afgoerelse(jnr="99/99999")
         assert r["resultater"] == [] and "23/04985" in r["bemaerkning"]
         assert "Angiv" in q.hent_afgoerelse()["bemaerkning"]
+
+    def test_fra_tegn_laeser_videre(self, graf):
+        a = q.hent_afgoerelse(jnr="23/04985", med_tekst=True, max_tegn=2000, analyse="ingen")
+        assert "analyse" not in a
+        del_ = a["tekstdel"]
+        assert del_["fra_tegn"] == 0 and del_["naeste_fra_tegn"] and del_["tegn_i_alt"] > 2000
+        b = q.hent_afgoerelse(jnr="23/04985", med_tekst=True, max_tegn=2000, fra_tegn=del_["naeste_fra_tegn"])
+        assert b["tekstdel"]["fra_tegn"] == del_["naeste_fra_tegn"]
+        assert b["afsnit"][0]["tekst"] != a["afsnit"][0]["tekst"]
+        assert "fra_tegn" in a["bemaerkning"]
+
+    def test_analyse_og_praksislinjer(self, graf):
+        kort = q.hent_afgoerelse(jnr="23/04985")
+        fuld = q.hent_afgoerelse(jnr="23/04985", analyse="fuld")
+        assert kort["analyse"]["resume"] and kort["analyse"]["retsspoergsmaal"]
+        assert len(json.dumps(fuld["analyse"], ensure_ascii=False)) > len(json.dumps(kort["analyse"], ensure_ascii=False))
+        pl = kort["praksislinjer"]
+        assert pl and len(pl) <= 6
+        for p in pl:
+            assert p["id"].startswith("pl-") and p["rolle"] and p["retsspoergsmaal"]
+            assert set(p["rolle"]) <= {"ledende", "stoettende", "afvigende"}
 
     def test_aeldre_afgoerelse_uden_overskrifter(self, graf):
         id_ = db.read("MATCH (a:Afgoerelse) WHERE a.aar < 2000 RETURN a.id AS id LIMIT 1")[0]["id"]
@@ -667,6 +718,14 @@ class TestRelaterede:
             assert a["id"] != r["udgangspunkt"]["id"] and a["faelles"]
         assert len(json.dumps(r, ensure_ascii=False)) < 15000
 
+    def test_ligner_i_indhold(self, graf):
+        r = q.relaterede_afgoerelser(jnr="23/04985", limit=5)
+        lig = r["ligner_i_indhold"]
+        assert 0 < len(lig) <= 5
+        assert all(a["id"] != r["udgangspunkt"]["id"] and 0 < a["score"] <= 1 for a in lig)
+        assert [a["score"] for a in lig] == sorted((a["score"] for a in lig), reverse=True)
+        _ok_afg(lig[0])
+
     def test_ukendt(self, graf):
         assert q.relaterede_afgoerelser(jnr="99/99999")["resultater"] == []
 
@@ -692,3 +751,25 @@ class TestLignende:
         assert "ikke tilgængelig" not in (r.get("bemaerkning") or "")
         assert r["sorteret_efter"] == "semantisk lighed"
         assert r["resultater"][0]["uddrag"] and "score" in r["resultater"][0]
+
+
+@GRAF
+class TestDatagrundlagOgKontrol:
+    def test_om_datagrundlag(self, graf):
+        r = q.om_datagrundlag()
+        assert r["afgoerelser"] == graf
+        assert r["nyeste_afgoerelse"] >= "2025-01-01" and r["nyeste_afgoerelse"] in r["periode"]
+        assert r["nyeste_afgoerelse"] in r["bemaerkning"]
+        if r["praksislinjer"]:
+            assert sum(r["praksislinjer_pr_styrke"].values()) == r["praksislinjer"]
+            assert set(r["praksislinjer_kontrolleret"]) <= {"kontrolleret_korrekt", "kontrolleret_og_rettet",
+                                                            "kontrolleret_fejl_ikke_rettet"}
+
+    def test_kun_kontrollerede(self, graf):
+        if not q.om_datagrundlag()["praksislinjer_kontrolleret"]:
+            pytest.skip("Ingen kontrollerede praksislinjer i grafen")
+        r = q.praksislinjer(kun_kontrollerede=True, limit=20)
+        assert r["resultater"] and all("kontrol" in p for p in r["resultater"])
+        assert "kontrol" in r["bemaerkning"]
+        h = q.hent_praksislinje(r["resultater"][0]["id"])
+        assert h["kontrol"]["status"] == r["resultater"][0]["kontrol"]["status"]

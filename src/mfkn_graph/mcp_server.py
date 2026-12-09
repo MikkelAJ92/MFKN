@@ -30,35 +30,40 @@ logging.basicConfig(stream=sys.stderr, level=logging.WARNING, format="[mfkn-prak
 log = logging.getLogger("mfkn-praksis")
 
 INSTRUCTIONS = """\
-Værktøjer til at slå op i Miljø- og Fødevareklagenævnets (MFKN) praksis — ca. 3.800 afgørelser fra 1994 til i dag
-inden for miljøbeskyttelsesloven, miljøvurdering (VVM/SMV), havmiljøloven m.fl. — lagret i en grafdatabase.
+Miljø- og Fødevareklagenævnets (MFKN) praksis i en grafdatabase: ca. 3.800 offentliggjorte afgørelser fra 1994 til
+{nyeste} (miljøbeskyttelsesloven, miljøvurdering/VVM, husdyrbrug, havmiljø, natur m.fl.), hver med en maskinlavet
+analyse, og ca. 3.500 maskinlavede praksislinjer, der samler nævnets udsagn om samme retsspørgsmål.
 
-Sådan bruges værktøjerne:
-- Start bredt og indsnævr bagefter: soeg_afgoerelser / lignende_sager -> hent_afgoerelse på de bedste hits.
-- Er du i tvivl om gyldige filterværdier (lovområde, emne, udfald, retsakt), så kald vokabular først. Filtre matches
-  case-insensitivt på delstreng ('havmiljø', 'støj', 'ophævelse'); ukendte værdier giver en besked med forslag.
-- Brug lignende_sager til 'find sager der ligner ...' (semantisk, på beskrivelse af faktum); soeg_afgoerelser til
-  søgeord/frase og filtre; praksis_for_bestemmelse til 'hvordan er § X brugt'; praksis_for_omraade til
-  Natura 2000-/habitat-/vandområder; statistik til 'hvor ofte' og andele; citerede_domme til EU-/højesteretsdomme;
-  relaterede_afgoerelser til citationer og lignende sager ud fra én afgørelse.
-- Læs nævnets begrundelse med hent_afgoerelse(jnr=..., afsnit="naevnets_vurdering") FØR du drager juridiske
-  konklusioner. Resultatlister viser kun metadata og korte uddrag — ikke nok til at fastslå hvad nævnet har udtalt.
-- CITÉR ALTID afgørelser med journalnummer (jnr), dato og url, fx 'MFKN j.nr. 23/04985, 14. nov. 2025
-  (https://mfkn.naevneneshus.dk/afgoerelse/...)'. Opdigt aldrig afgørelser eller jnr.
-- Metadata (udfald, hjemmel, påklaget myndighed, emner, områder, kommuner) er udtrukket automatisk med regex og kan
-  indeholde fejl, især i afgørelser før ca. 2016; verificér vigtige pointer i afgørelsens tekst. Tal i statistik er
-  optællinger i dette korpus, ikke officielle tal. Grafen indeholder kun offentliggjorte afgørelser.
-- Praksistolkning (maskinlavet): praksislinjer(bestemmelse/emne/tekst) giver syntetiserede beskrivelser af nævnets praksis med
-  styrke (fast_praksis ... uklar_modstridende), ledende afgørelser og kildehenvisninger; hent_praksislinje viser alle underliggende
-  retsspørgsmål, ordrette citater og afgørelser; soeg_retsspoergsmaal søger semantisk/fuldtekst i de enkelte praksisudsagn;
-  hent_afgoerelse indeholder også afgørelsens analyse (resumé, retsspørgsmål, citater) hvis den findes. Praksislinjer og
-  praksisudsagn er SYNTESER lavet af en sprogmodel — CITÉR ALTID de underliggende afgørelser (jnr, dato, url) og citaterne,
-  læs afgørelsen (afsnit='naevnets_vurdering') før juridisk brug, og vær opmærksom på citat_verificeret=false (citatet kunne
-  ikke genfindes ordret i afgørelsen). Er praksistolkning ikke indlæst endnu, siger værktøjerne det i 'bemaerkning'.
-- Mangler et resultat, så læs 'bemaerkning' i svaret: den forklarer hvorfor og foreslår næste skridt.
+Arbejdsgang for et juridisk spørgsmål:
+1. Praksis først: praksislinjer(bestemmelse/emne/tekst) giver overblikket med styrke (fast_praksis, begyndende,
+   enkeltstaaende, uklar_modstridende), aktualitet og ledende afgørelser. hent_praksislinje(id) giver de underliggende
+   udsagn opdelt i ledende/støttende/afvigende, med ordrette citater og afgørelserne.
+2. Kilderne: hent_afgoerelse(jnr=..., afsnit="naevnets_vurdering") læser nævnets egen begrundelse. Gør det FØR du
+   konkluderer: praksislinjer og analyser er SYNTESER, ikke nævnets ord. Er teksten længere end max_tegn, læs videre
+   med fra_tegn=tekstdel.naeste_fra_tegn. hent_afgoerelse viser også de praksislinjer, afgørelsen indgår i, og dens rolle.
+3. Bredden: soeg_retsspoergsmaal finder enkelte udsagn på tværs af sager; lignende_sager finder sager med samme faktum;
+   relaterede_afgoerelser følger citationer og sager, der ligner i indhold; principielle_afgoerelser giver de sager,
+   nævnet selv bygger videre på; praksis_for_bestemmelse og statistik giver tal og fordelinger.
+4. Svaret: citér ALTID afgørelser med journalnummer, dato og url, fx 'MFKN j.nr. 23/04985 af 14. nov. 2025
+   (https://mfkn.naevneneshus.dk/afgoerelse/...)'. Opdigt aldrig afgørelser, jnr eller citater. Angiv praksislinjens
+   styrke og 'kontrol'-status, og nævn datagrundlagets dato (om_datagrundlag), når du udtaler dig om gældende praksis.
+
+Vigtigt om kvaliteten:
+- Praksislinjer, analyser, retsspørgsmål og principiel-markering er lavet af en sprogmodel. Feltet 'kontrol' viser
+  linjer, der er gennemgået manuelt: kontrolleret_korrekt, kontrolleret_og_rettet eller kontrolleret_fejl_ikke_rettet
+  (brug med ekstra forsigtighed). Uden 'kontrol' er linjen ikke kontrolleret. citat_verificeret=false betyder, at
+  citatet ikke kunne genfindes ordret i afgørelsen.
+- Metadata (udfald, hjemmel, myndighed, emner, områder) er udtrukket automatisk og kan have fejl, især før ca. 2016.
+  Tal fra statistik er optællinger i dette korpus, ikke officielle tal.
+- Er du i tvivl om en filterværdi, så kald vokabular. Filtre matcher case-insensitivt på delstreng.
+- Mangler et resultat, så læs 'bemaerkning': den forklarer hvorfor og foreslår næste skridt.
 """
 
-mcp = FastMCP("mfkn-praksis", instructions=INSTRUCTIONS)
+def _instruktioner(nyeste: str | None = None) -> str:
+    return INSTRUCTIONS.format(nyeste=nyeste or "i dag")
+
+
+mcp = FastMCP("mfkn-praksis", instructions=_instruktioner())
 
 
 def _json(obj: Any) -> str:
@@ -151,18 +156,24 @@ def hent_afgoerelse(
     med_tekst: bool = False,
     afsnit: str | None = None,
     max_tegn: int = 9000,
+    fra_tegn: int = 0,
+    analyse: str = "kort",
 ) -> dict[str, Any]:
-    """Hent én afgørelse: fuld metadata (hjemmel, påklagede afgørelser, udfald, emner, områder, kommuner, citerede
-    domme, retsakt-udgaver, citationer til/fra andre afgørelser, sektionsoversigt) og — hvis ønsket — selve teksten.
-    Brug efter en søgning, og ALTID før du konkluderer noget juridisk.
+    """Hent én afgørelse: metadata (hjemmel, påklagede afgørelser, udfald, emner, områder, kommuner, citerede domme,
+    citationer til/fra andre afgørelser, sektionsoversigt), den maskinlavede analyse, de praksislinjer afgørelsen indgår
+    i (med rolle og kontrolstatus) og — hvis ønsket — selve teksten. Brug efter en søgning, og ALTID før du konkluderer
+    noget juridisk.
 
     id: afgørelsens UUID (fra et søgeresultat) — ELLER jnr: journalnummer, fx '23/04985'.
     afsnit: hent kun ét afsnit af teksten: 'naevnets_vurdering' (nævnets bemærkninger og begrundelse — det vigtigste),
       'klagen', 'sagens_oplysninger', 'retsgrundlag', 'bemaerkninger' (parternes), eller en del af en overskrift.
     med_tekst: true henter hele teksten (afkortet til max_tegn); afsnit har forrang.
-    max_tegn: maks. tekstlængde (1.000-80.000, standard 9.000 ≈ 2.700 tokens).
+    max_tegn: maks. tekstlængde pr. kald (1.000-80.000, standard 9.000 ≈ 2.700 tokens).
+    fra_tegn: læs videre i en lang tekst; brug tekstdel.naeste_fra_tegn fra forrige svar.
+    analyse: 'kort' (standard: resumé, retsspørgsmål og praksisudsagn), 'fuld' (også svar, afgørende fakta og
+      ordrette citater) eller 'ingen'.
     Eksempel: hent_afgoerelse(jnr='23/04985', afsnit='naevnets_vurdering')."""
-    return queries.hent_afgoerelse(id, jnr, med_tekst, afsnit, max_tegn)
+    return queries.hent_afgoerelse(id, jnr, med_tekst, afsnit, max_tegn, fra_tegn, analyse)
 
 
 @_tool
@@ -192,7 +203,8 @@ def praksis_for_bestemmelse(
 def relaterede_afgoerelser(id: str | None = None, jnr: str | None = None, limit: int = 6) -> dict[str, Any]:
     """Find afgørelser der hænger sammen med en given afgørelse: dem den citerer, dem der citerer den, og dem der
     deler hjemmelsparagraffer, emner, Natura 2000-/vandområder eller EU-domme med den (rangeret efter overlap, hvor
-    sjældne fællestræk vægter tungest). Brug til at følge en retlig linje frem og tilbage i tid.
+    sjældne fællestræk vægter tungest), og 'ligner_i_indhold': sager, hvis tekst og retsspørgsmål ligner semantisk
+    (med score). Brug til at følge en retlig linje frem og tilbage i tid og til at finde parallelle sager.
 
     id: afgørelsens UUID — ELLER jnr: journalnummer, fx '18/05071'.
     limit: 1-50 pr. liste (standard 6)."""
@@ -293,6 +305,7 @@ def praksislinjer(
     tekst: str | None = None,
     styrke: str | None = None,
     limit: int = 10,
+    kun_kontrollerede: bool = False,
 ) -> dict[str, Any]:
     """Nævnets PRAKSIS på et retsspørgsmål: maskinlavede praksislinjer (synteser af mange afgørelser) med styrke, ledende
     afgørelser og kildehenvisninger. Brug til 'hvad er nævnets praksis for naboers klageberettigelse efter mbl § 98',
@@ -302,9 +315,11 @@ def praksislinjer(
     bestemmelse: fritekst som i praksis_for_bestemmelse ('mbl § 98', 'miljøvurderingsloven § 21').
     emne: fx 'støj', 'screening' (se vokabular('emner')). tekst: beskrivelse/søgeord (semantisk + fuldtekst).
     styrke: 'fast_praksis' | 'begyndende' | 'enkeltstaaende' | 'uklar_modstridende'.
-    limit: 1-50 (standard 10).
+    limit: 1-50 (standard 10). kun_kontrollerede: true = kun linjer, der er gennemgået manuelt.
+    Hver linje kan have 'kontrol' {status, vurdering, dato}: kontrolleret_korrekt, kontrolleret_og_rettet eller
+    kontrolleret_fejl_ikke_rettet. Uden 'kontrol' er linjen ikke kontrolleret.
     Svaret er SYNTESER lavet af en sprogmodel: citér de underliggende afgørelser og læs dem før juridisk brug."""
-    return queries.praksislinjer(bestemmelse, emne, tekst, styrke, limit)
+    return queries.praksislinjer(bestemmelse, emne, tekst, styrke, limit, kun_kontrollerede)
 
 
 @_tool
@@ -313,6 +328,7 @@ def hent_praksislinje(id: str, max_udsagn: int = 15) -> dict[str, Any]:
     støttende / afvigende — hver med praksisudsagn, ordret citat (citat_verificeret), afgørende fakta og afgørelsen
     (jnr, dato, udfald, url). Brug efter praksislinjer for at kunne citere kilderne.
 
+    Har linjen 'kontrol', er den gennemgået manuelt; 'kontrol.begrundelse' og 'rettede_felter' forklarer hvordan.
     id: praksislinjens id fra praksislinjer(...). max_udsagn: maks. udsagn pr. rolle (1-60, standard 15)."""
     return queries.hent_praksislinje(id, max_udsagn)
 
@@ -340,10 +356,34 @@ def soeg_retsspoergsmaal(
     return queries.soeg_retsspoergsmaal(tekst, bestemmelse, type, fra_dato, til_dato, udfald, vaegt, kun_verificerede, limit)
 
 
+@_tool
+def om_datagrundlag() -> dict[str, Any]:
+    """Hvad databasen indeholder og hvor ny den er: periode og nyeste afgørelse, antal afgørelser med analyse og tekst,
+    antal praksislinjer pr. styrke og kontrolstatus, principielle afgørelser, og hvornår praksistolkning og semantisk
+    søgning sidst blev opdateret. Brug når brugeren spørger om aktualitet, eller før du udtaler dig om gældende praksis."""
+    return queries.om_datagrundlag()
+
+
+def _saet_nyeste_dato() -> None:
+    """Skriv den nyeste afgørelses dato ind i serverens instruktioner (bedste forsøg: kører Neo4j ikke, står der 'i dag')."""
+    try:
+        nyeste = queries.om_datagrundlag().get("nyeste_afgoerelse")
+    except Exception:  # pragma: no cover - databasen kan være nede ved opstart
+        nyeste = None
+    if not nyeste:
+        return
+    tekst = _instruktioner(nyeste)
+    for navn in ("_lowlevel_server", "_mcp_server"):
+        server = getattr(mcp, navn, None)
+        if server is not None and hasattr(server, "instructions"):
+            server.instructions = tekst
+
+
 def main() -> None:
     """Start serveren på stdio."""
     s = db.settings()
     log.warning("Starter mfkn-praksis (Neo4j: %s, database: %s)", s["uri"], s["database"])
+    _saet_nyeste_dato()
     mcp.run(transport="stdio")
 
 

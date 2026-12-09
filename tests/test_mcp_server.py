@@ -19,7 +19,8 @@ GRAF = pytest.mark.skipif(os.environ.get("MFKN_TEST_GRAPH") != "1",
 
 FORVENTEDE = {"soeg_afgoerelser", "lignende_sager", "hent_afgoerelse", "praksis_for_bestemmelse",
               "relaterede_afgoerelser", "praksis_for_omraade", "statistik", "vokabular", "citerede_domme",
-              "praksislinjer", "hent_praksislinje", "soeg_retsspoergsmaal", "principielle_afgoerelser"}
+              "praksislinjer", "hent_praksislinje", "soeg_retsspoergsmaal", "principielle_afgoerelser",
+              "om_datagrundlag"}
 
 
 def _params(**env) -> StdioServerParameters:
@@ -50,7 +51,8 @@ def test_server_info_og_instructions():
     init = _run(f)
     assert init.server_info.name == "mfkn-praksis"
     ins = init.instructions
-    for ord_ in ("jnr", "url", "vokabular", "naevnets_vurdering", "regex"):
+    for ord_ in ("jnr", "url", "vokabular", "naevnets_vurdering", "kontrol", "fra_tegn", "om_datagrundlag",
+                 "praksislinjer"):
         assert ord_ in ins
 
 
@@ -71,7 +73,9 @@ def test_list_tools_alle_med_beskrivelser():
     props = tools["soeg_afgoerelser"].input_schema["properties"]
     assert {"tekst", "lovomraade", "emne", "udfald", "myndighed", "kommune", "fra_dato", "til_dato", "limit"} <= set(props)
     assert "kun_naevnets_vurdering" in tools["lignende_sager"].input_schema["properties"]
-    assert {"id", "jnr", "med_tekst", "afsnit"} <= set(tools["hent_afgoerelse"].input_schema["properties"])
+    assert {"id", "jnr", "med_tekst", "afsnit", "fra_tegn", "analyse"} <= set(tools["hent_afgoerelse"].input_schema["properties"])
+    assert "kun_kontrollerede" in tools["praksislinjer"].input_schema["properties"]
+    assert tools["om_datagrundlag"].input_schema.get("required") in (None, [])
 
 
 def test_brugerfejl_giver_besked_uden_database():

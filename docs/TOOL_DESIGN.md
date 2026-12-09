@@ -1,6 +1,6 @@
 # Design: MFKN-praksisværktøj (MCP-server over grafen)
 
-Status: v1 · Dato: 2026-12-04 · Bygger på [DESIGN.md](DESIGN.md)
+Status: v2 · Dato: 2026-12-09 (v1: 2026-12-04) · Bygger på [DESIGN.md](DESIGN.md) og [PRAKSIS_DESIGN.md](PRAKSIS_DESIGN.md)
 
 ## 1. Formål
 
@@ -39,28 +39,46 @@ src/mfkn_graph/search/
 Neo4j (eksisterende graf + (:Tekstafsnit) med vektorindeks)
 ```
 
-## 3. MCP-værktøjer (v1)
+## 3. MCP-værktøjer (v2)
 
 Alle returnerer kompakte JSON-strukturer. Hver afgørelse repræsenteres ens (`format.afg_kort`):
 `{id, jnr, dato, titel, udfald[], paaklaget_myndighed[], lovomraader[], url}`.
-Lister er begrænset (default `limit=10`, max 50) og sorteret efter relevans eller dato.
+Lister er begrænset (default `limit=10`, max 50) og sorteret efter relevans eller dato. Mangler et resultat, forklarer
+`bemaerkning` hvorfor og foreslår næste skridt.
+
+**Afgørelser (regex-metadata og tekst)**
 
 | Værktøj | Parametre | Beskrivelse |
 |---|---|---|
 | `soeg_afgoerelser` | `tekst?, lovomraade?, emne?, udfald?, myndighed?, kommune?, fra_dato?, til_dato?, limit` | Fuldtekst (`afg_tekst`) kombineret med graffiltre. Uden `tekst`: nyeste først. |
 | `lignende_sager` | `beskrivelse, lovomraade?, fra_dato?, kun_naevnets_vurdering=true, limit` | Semantisk søgning i tekstafsnit; aggregeres pr. afgørelse; returnerer bedste afsnit som uddrag. |
-| `hent_afgoerelse` | `id \| jnr, med_tekst=false, afsnit?` | Fuld metadata: hjemmel, påklagede (myndighed, dato, emne), udfald, emner, områder, kommuner, citerede domme, udgaver, citationer ind/ud, sektionsoversigt. `med_tekst` / `afsnit` giver selve teksten (evt. kun én sektion, fx "Nævnets bemærkninger"). |
-| `praksis_for_bestemmelse` | `bestemmelse` (fritekst, fx "mbl § 24 a", "miljøvurderingslovens § 21"), `som_hjemmel=false, fra_dato?, limit` | Normaliserer via `extract.laws.normalize_retsakt`; returnerer antal pr. år, udfaldsfordeling, nyeste/mest citerede afgørelser. |
-| `relaterede_afgoerelser` | `id \| jnr` | Citerer / citeres af / deler hjemmel og emne (top-n efter overlap). |
-| `praksis_for_omraade` | `omraade` (fx "Natura 2000 nr. 162", "H143", "vandområde 206", navn) | Afgørelser vedr. området. |
+| `hent_afgoerelse` | `id \| jnr, med_tekst=false, afsnit?, max_tegn=9000, fra_tegn=0, analyse='kort'` | Metadata (hjemmel, påklagede, udfald, emner, områder, kommuner, domme, udgaver, citationer ind/ud, sektionsoversigt), analysen (`kort`: resumé, retsspørgsmål og praksisudsagn; `fuld`: også svar, afgørende fakta og citater; `ingen`), de praksislinjer afgørelsen indgår i (højst 6, med rolle og kontrolstatus; `praksislinjer_i_alt` hvis flere) og evt. teksten. Lange tekster læses i dele: `tekstdel.naeste_fra_tegn` → næste kald med `fra_tegn`. Standardvisningen uden tekst er ca. 10-12.000 tegn. |
+| `praksis_for_bestemmelse` | `bestemmelse` (fritekst, fx "mbl § 24 a"), `som_hjemmel=false, fra_dato?, til_dato?, emne?, myndighed?, limit` | Antal pr. år, udfaldsfordeling, nyeste/mest citerede afgørelser. |
+| `relaterede_afgoerelser` | `id \| jnr, limit` | Citerer / citeres af / deler hjemmel, emne, område og domme (vægtet overlap) og `ligner_i_indhold`: semantisk lighed (middelvektor af afgørelsens tekstafsnit og retsspørgsmål mod vektorindeksene, gennemsnit af de to kilder, med `score`). |
+| `praksis_for_omraade` | `omraade` (fx "Natura 2000 nr. 162", "H143", "vandområde 206", navn), `fra_dato?, til_dato?, limit` | Afgørelser vedr. området. |
 | `statistik` | `dimension` ∈ {udfald, myndighedstype, myndighed, emne, lovomraade, aar}, filtre som `soeg_afgoerelser` | Optællinger + `medhold_for_klager`-andel. |
 | `vokabular` | `type` ∈ {lovomraader, emner, udfald, myndighedstyper, retsakter} | Gyldige filterværdier (så Claude ikke gætter). |
-| `citerede_domme` | `dom?` (fx "C-461/13"), `limit` | Uden argument: mest citerede domme; med: afgørelser der citerer dommen. |
+| `citerede_domme` | `dom?` (fx "C-461/13", "Weser"), `limit` | Uden argument: mest citerede domme; med: afgørelser der citerer dommen. |
 
-Serverens `instructions` fortæller Claude: start med `vokabular` ved tvivl om filterværdier;
-brug `lignende_sager` til "sager der ligner"; **citér altid afgørelser med jnr, dato og url**;
-læs relevante sektioner med `hent_afgoerelse(afsnit=...)` før juridiske konklusioner; gør
-opmærksom på at metadata er regex-udtrukket og kan indeholde fejl.
+**Praksistolkning (maskinlavet, se PRAKSIS_DESIGN.md)**
+
+| Værktøj | Parametre | Beskrivelse |
+|---|---|---|
+| `praksislinjer` | `bestemmelse?, emne?, tekst?, styrke?, limit, kun_kontrollerede=false` | Praksislinjer med styrke, aktualitet, ledende afgørelser, overlap/dubletter og `kontrol` (se nedenfor). |
+| `hent_praksislinje` | `id, max_udsagn=15` | Én linje med alle retsspørgsmål opdelt i ledende/støttende/afvigende, citater (`citat_verificeret`) og afgørelser; `kontrol` med begrundelse og rettede felter. |
+| `soeg_retsspoergsmaal` | `tekst?, bestemmelse?, type?, fra_dato?, til_dato?, udfald?, vaegt?, kun_verificerede=false, limit` | Semantisk + fuldtekst i de enkelte praksisudsagn; hvert resultat viser de praksislinjer, det indgår i. |
+| `principielle_afgoerelser` | `lovomraade?, emne?, bestemmelse?, niveau='sandsynlig', fra_dato?, til_dato?, limit, eksterne=false` | Sager, senere afgørelser bygger på (vægtede henvisninger); `eksterne=True`: ofte citerede sager uden for grafen. |
+| `om_datagrundlag` | – | Periode og nyeste afgørelse, antal analyser, tekstafsnit, retsspørgsmål, praksislinjer pr. styrke og kontrolstatus, principielle afgørelser, og hvornår praksistolkning og embeddings sidst blev opdateret. |
+
+**Kontrolstatus.** Praksislinjer, der er gennemgået i kvalitetskontrollen (README, "Kvalitetskontrol og rettelser"),
+har `p.qa` i grafen. Værktøjerne viser det som `kontrol: {status, vurdering, dato, rettede_felter?, begrundelse?}` med
+`status` ∈ {`kontrolleret_korrekt`, `kontrolleret_og_rettet`, `kontrolleret_fejl_ikke_rettet`}. Uden `kontrol` er linjen
+ikke kontrolleret.
+
+**Serverens `instructions`** beskriver en arbejdsgang: (1) praksislinjer → hent_praksislinje, (2) nævnets begrundelse
+med `hent_afgoerelse(afsnit='naevnets_vurdering')` før konklusioner, (3) bredden med de øvrige værktøjer, (4) svaret
+citerer jnr, dato og url, angiver styrke og kontrolstatus og nævner datagrundlagets dato. Ved opstart skrives den
+nyeste afgørelses dato ind i instruktionerne (`_saet_nyeste_dato`; står der "i dag", kørte Neo4j ikke ved opstart).
 
 Sikkerhed: kun læsning (READ-sessioner, parametriserede queries, ingen fri Cypher).
 
@@ -74,10 +92,11 @@ Sikkerhed: kun læsning (READ-sessioner, parametriserede queries, ingen fri Cyph
   begrundelse", "Nævnets vurdering", …), `retsgrundlag`, `andet`.
 - **Node**: `(:Tekstafsnit {id: "<afg-id>#<nr>", afgoerelse_id, nr, overskrift, sektionstype, tekst, embedding})`
   `-[:I_AFGOERELSE]->(:Afgoerelse)`. Vektorindeks `tekstafsnit_embedding` (cosine).
-- **Model**: `fastembed` lokal ONNX-model (kører på CPU, Windows/Mac/Linux, ingen nøgle). Valg
-  mellem `paraphrase-multilingual-mpnet-base-v2` (768), `multilingual-e5-large` (1024) og
-  `paraphrase-multilingual-MiniLM-L12-v2` (384) afgøres af en lille dansk retrieval-test og
-  tidsforbrug (fuld indeksering ≤ ~30 min på en bærbar CPU). Model-navn gemmes i grafen
+- **Model**: `fastembed` lokal ONNX-model (kører på CPU, Windows/Mac/Linux, ingen nøgle). Valgt:
+  `paraphrase-multilingual-MiniLM-L12-v2` (384) ud fra en lille dansk retrieval-test og tidsforbrug; de andre
+  kandidater var `paraphrase-multilingual-mpnet-base-v2` (768) og `multilingual-e5-large` (1024). Embeddings caches i
+  `data/cache/embeddings.sqlite`, så en genopbygning kun beregner nye tekster. Retsspørgsmål og praksislinjer har egne
+  vektorindeks (`retsspoergsmaal_embedding`, `praksislinje_embedding`). Model-navn gemmes i grafen
   (`(:Meta {key:'embedding'})`) så forespørgsler bruger samme model.
 - `mfkn-graph embed` (inkrementel: kun afgørelser uden Tekstafsnit) og `mfkn-graph all` kører den til sidst.
 
@@ -110,3 +129,4 @@ Claude Code: `claude mcp add mfkn-praksis -- <sti>/mfkn-graph-mcp`.
 | A | `search/` (chunking, sektionstyper, embed, semantic), modelvalg, `embed`-kommando, embed fuldt korpus | Sonnet-agent 1 |
 | B | `tools/` (db, queries, format), `mcp_server.py`, entrypoint, tests mod fuld graf | Sonnet-agent 2 |
 | C | Evalueringssæt + `mfkn-graph eval`, justering, README/Claude-konfiguration, ny dump | Sonnet-agent 3 / hovedagent |
+| v2 | Praksisværktøjer, principielle afgørelser, kontrolstatus, `om_datagrundlag`, kompakt `hent_afgoerelse` med `fra_tegn`, praksislinjer pr. afgørelse, `ligner_i_indhold`, instruktioner som arbejdsgang | hovedagent |

@@ -9,6 +9,7 @@ from __future__ import annotations
 import calendar
 import difflib
 import functools
+import json
 import logging
 import re
 from collections import Counter, defaultdict
@@ -28,7 +29,7 @@ DEFAULT_LIMIT = 10
 __all__ = [
     "soeg_afgoerelser", "lignende_sager", "hent_afgoerelse", "praksis_for_bestemmelse",
     "relaterede_afgoerelser", "praksis_for_omraade", "statistik", "vokabular", "citerede_domme",
-    "praksislinjer", "hent_praksislinje", "soeg_retsspoergsmaal",
+    "praksislinjer", "hent_praksislinje", "soeg_retsspoergsmaal", "principielle_afgoerelser", "om_datagrundlag",
     "lucene_escape", "lucene_queries", "parse_bestemmelse", "parse_omraade", "parse_dato",
     "clear_cache",
 ]
@@ -761,10 +762,16 @@ def _fmt_hjemmel(h: dict[str, Any]) -> str:
 
 @_safe
 def hent_afgoerelse(id: str | None = None, jnr: str | None = None, med_tekst: bool = False,
-                    afsnit: str | None = None, max_tegn: int = 9000) -> dict[str, Any]:
-    """Fuld metadata for én afgørelse; evt. hele teksten (`med_tekst`) eller kun ét afsnit (`afsnit`)."""
+                    afsnit: str | None = None, max_tegn: int = 9000, fra_tegn: int = 0,
+                    analyse: str = "kort") -> dict[str, Any]:
+    """Fuld metadata for én afgørelse; evt. hele teksten (`med_tekst`) eller kun ét afsnit (`afsnit`), læst i dele
+    fra `fra_tegn`. `analyse`: 'kort' (standard), 'fuld' (med svar, afgørende fakta og citater) eller 'ingen'."""
     afg_id, ekstra = _find_afg(id, jnr)
     max_tegn = max(1000, min(int(max_tegn or 9000), 80000))
+    fra_tegn = max(0, int(fra_tegn or 0))
+    analyse = _norm(analyse or "kort")
+    if analyse not in ("kort", "fuld", "ingen"):
+        raise _Hjaelp("analyse skal være 'kort', 'fuld' eller 'ingen'.")
     base = db.read(f"""
         MATCH (a:Afgoerelse {{id: $id}})
         RETURN {AFG_KORT_RETURN},
@@ -823,9 +830,15 @@ def hent_afgoerelse(id: str | None = None, jnr: str | None = None, med_tekst: bo
                      "RETURN count(x) AS n", id=afg_id)
     if uloest and uloest[0]["n"]:
         out["citerer"]["uloeste_henvisninger"] = uloest[0]["n"]
-    analyse = _analyse_for(afg_id, slim)
-    if analyse:
-        out["analyse"] = analyse
+    if analyse != "ingen":
+        an = _analyse_for(afg_id, fuld=analyse == "fuld")
+        if an:
+            out["analyse"] = an
+    pls, pl_i_alt = _praksislinjer_for(afg_id)
+    if pls:
+        out["praksislinjer"] = pls
+        if pl_i_alt > len(pls):
+            out["praksislinjer_i_alt"] = pl_i_alt
     # sektioner / tekst
     sekt, kilde = _sektioner(afg_id, med_tekst=True)
     out["sektioner"] = [{"overskrift": afkort(s["overskrift"], 90), "sektionstype": s["sektionstype"],
@@ -842,14 +855,17 @@ def hent_afgoerelse(id: str | None = None, jnr: str | None = None, med_tekst: bo
                          + "; ".join(f"{s['sektionstype']} ('{s['overskrift']}')" for s in out["sektioner"])
                          + ". Brug en sektionstype (fx 'naevnets_vurdering') eller del af en overskrift.")
         else:
-            out["afsnit"], afkortet = _begraens(valgt, max_tegn)
-            if afkortet:
-                noter.append(f"Teksten er afkortet til {max_tegn} tegn; hent resten med hæv max_tegn.")
+            out["afsnit"], del_ = _begraens(valgt, max_tegn, fra_tegn)
+            out["tekstdel"] = del_
+            if del_.get("naeste_fra_tegn") is not None:
+                noter.append(f"Teksten er afkortet: viser tegn {del_['fra_tegn']}-{del_['naeste_fra_tegn']} af {del_['tegn_i_alt']}; "
+                             f"læs videre med fra_tegn={del_['naeste_fra_tegn']} (samme afsnit).")
     elif med_tekst:
-        out["afsnit"], afkortet = _begraens(sekt, max_tegn)
-        if afkortet:
-            noter.append(f"Teksten er afkortet til {max_tegn} tegn (af {base['tekst_tegn']}); "
-                         "brug afsnit='naevnets_vurdering' for begrundelsen eller hæv max_tegn.")
+        out["afsnit"], del_ = _begraens(sekt, max_tegn, fra_tegn)
+        out["tekstdel"] = del_
+        if del_.get("naeste_fra_tegn") is not None:
+            noter.append(f"Teksten er afkortet: viser tegn {del_['fra_tegn']}-{del_['naeste_fra_tegn']} af {del_['tegn_i_alt']}; læs videre med "
+                         f"fra_tegn={del_['naeste_fra_tegn']}, eller brug afsnit='naevnets_vurdering' for begrundelsen.")
     else:
         noter.append("Selve teksten er ikke hentet. Brug afsnit='naevnets_vurdering' for nævnets begrundelse "
                      "eller med_tekst=true.")
@@ -873,8 +889,9 @@ ANALYSE_NOTE = ("Analysen er maskinlavet (LLM) og kontrolleret automatisk: citat
                 "citatet findes ordret i afgørelsen. Læs afgørelsens tekst (afsnit='naevnets_vurdering') før juridisk brug.")
 
 
-def _analyse_for(afg_id: str, slim: bool) -> dict[str, Any] | None:
-    """Maskinlavet analyse (resumé, retsspørgsmål, citater) hvis `mfkn-graph load-praksis` er kørt for afgørelsen."""
+def _analyse_for(afg_id: str, fuld: bool = False) -> dict[str, Any] | None:
+    """Maskinlavet analyse (resumé, retsspørgsmål, citater) hvis `mfkn-graph load-praksis` er kørt for afgørelsen.
+    Kort form (standard): spørgsmål og praksisudsagn afkortet, uden svar, fakta og citater."""
     rows = db.read(_ANALYSE, id=afg_id)
     if not rows:
         return None
@@ -882,34 +899,86 @@ def _analyse_for(afg_id: str, slim: bool) -> dict[str, Any] | None:
     rs = sorted(r["retsspoergsmaal"], key=lambda x: int(x["id"].rsplit("rs", 1)[-1]) if "rs" in x["id"] else 0)
     ud = []
     for x in rs:
-        d = {"id": x["id"], "spoergsmaal": x["spoergsmaal"], "svar": x["svar"], "type": x["type"], "vaegt": x["vaegt"],
-             "praksisudsagn": x["praksisudsagn"], "bestemmelser": x["bestemmelser"] or x.get("bestemmelser_tekst") or []}
-        if not slim:
+        d = {"id": x["id"], "spoergsmaal": x["spoergsmaal"] if fuld else afkort(x["spoergsmaal"], 180),
+             "type": x["type"], "vaegt": x["vaegt"],
+             "praksisudsagn": x["praksisudsagn"] if fuld else afkort(x["praksisudsagn"], 300),
+             "bestemmelser": x["bestemmelser"] or x.get("bestemmelser_tekst") or []}
+        if fuld:
+            d["svar"] = x["svar"]
             d["afgoerende_fakta"] = x["afgoerende_fakta"]
             d["citat"] = x["citat"]
         d["citat_verificeret"] = x["citat_verificeret"]
         ud.append(d)
-    out = {"resume": r["resume"], "udfald": r.get("udfald"), "projekttype": r["projekttype"], "klagertyper": r["klagertyper"],
-           "retsspoergsmaal": ud, "model": r["model"], "bemaerkning": ANALYSE_NOTE}
+    out = {"resume": r["resume"] if fuld else afkort(r["resume"], 600), "udfald": r.get("udfald"),
+           "projekttype": r["projekttype"], "klagertyper": r["klagertyper"],
+           "retsspoergsmaal": ud, "model": r["model"],
+           "bemaerkning": ANALYSE_NOTE + ("" if fuld else " Kort form: analyse='fuld' giver svar, afgørende fakta og ordrette citater.")}
     if r["praksisaendring"]:
         out["praksisaendring"] = r["praksisaendring_begrundelse"] or True
     return out
 
 
-def _begraens(sektioner: list[dict[str, Any]], max_tegn: int) -> tuple[list[dict[str, Any]], bool]:
-    brugt, afkortet, ud = 0, False, []
+def _begraens(sektioner: list[dict[str, Any]], max_tegn: int, fra_tegn: int = 0) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Udsnit af sektionernes samlede tekst: fra `fra_tegn`, højst `max_tegn` tegn, skåret ved ordgrænse.
+    -> (sektioner i udsnittet, {fra_tegn, tegn_i_alt, naeste_fra_tegn (None når resten er med)})."""
+    total = sum(len(s["tekst"] or "") for s in sektioner)
+    fra = min(max(0, fra_tegn), total)
+    slut = min(total, fra + max_tegn)
+    if slut < total:  # skær ved et mellemrum, så ord ikke deles
+        pos, rest = 0, None
+        for s in sektioner:
+            t = s["tekst"] or ""
+            if pos + len(t) >= slut:
+                lokal = t[: slut - pos]
+                k = lokal.rfind(" ")
+                if k > (fra - pos) + max_tegn // 2:
+                    slut = pos + k
+                break
+            pos += len(t)
+    ud, pos = [], 0
     for s in sektioner:
         t = s["tekst"] or ""
-        rest = max_tegn - brugt
-        if rest <= 0:
-            afkortet = True
-            break
-        if len(t) > rest:
-            t = t[:rest].rsplit(" ", 1)[0] + " […afkortet]"
-            afkortet = True
-        ud.append({"overskrift": s["overskrift"], "sektionstype": s["sektionstype"], "tekst": t})
-        brugt += len(t)
-    return ud, afkortet
+        a, b = max(fra, pos), min(slut, pos + len(t))
+        if a < b:
+            stykke = t[a - pos:b - pos]
+            if a > pos:
+                stykke = "[…] " + stykke
+            if b < pos + len(t):
+                stykke += " […]"
+            ud.append({"overskrift": s["overskrift"], "sektionstype": s["sektionstype"], "tekst": stykke})
+        pos += len(t)
+    return ud, {"fra_tegn": fra, "tegn_i_alt": total, "naeste_fra_tegn": slut if slut < total else None}
+
+
+_PL_FOR_AFG = """
+MATCH (a:Afgoerelse {id: $id})<-[:I_AFGOERELSE]-(r:Retsspoergsmaal)<-[b:BASERET_PAA]-(p:Praksislinje)
+WITH p, collect(DISTINCT b.rolle) AS roller, collect(DISTINCT r.id) AS rs
+RETURN p.id AS id, p.titel AS titel, p.styrke AS styrke, p.aktualitet AS aktualitet, p.dublet_af AS dublet_af,
+       p.antal_afgoerelser AS antal, p.qa AS qa, roller, rs
+"""
+_ROLLE_RANK = {"ledende": 0, "stoettende": 1, "afvigende": 2}
+
+
+def _praksislinjer_for(afg_id: str, maks: int = 6) -> tuple[list[dict[str, Any]], int]:
+    """Praksislinjer, afgørelsen indgår i, med dens rolle (ledende/støttende/afvigende), og antallet i alt.
+    Dubletter udelades; de vigtigste (ledende rolle, stærk praksis, mange afgørelser) kommer først."""
+    try:
+        rows = db.read(_PL_FOR_AFG, id=afg_id)
+    except db.QueryError:
+        return [], 0
+    rows = [r for r in rows if not r.get("dublet_af")]
+    rows.sort(key=lambda r: (min(_ROLLE_RANK.get(x, 9) for x in r["roller"] or ["x"]), _STYRKE_RANK.get(r["styrke"], 9),
+                             -(r["antal"] or 0)))
+    ud = []
+    for r in rows[:maks]:
+        d = {"id": r["id"], "titel": r["titel"], "styrke": r["styrke"], "aktualitet": r["aktualitet"],
+             "antal_afgoerelser": r["antal"],
+             "rolle": sorted(r["roller"] or [], key=lambda x: _ROLLE_RANK.get(x, 9)), "retsspoergsmaal": sorted(r["rs"])}
+        q = _qa(r, kort=True).get("kontrol")
+        if q:
+            d["kontrol"] = q["status"]
+        ud.append(d)
+    return ud, len(rows)
 
 
 # ---------------------------------------------------------------------------
@@ -1147,15 +1216,60 @@ def relaterede_afgoerelser(id: str | None = None, jnr: str | None = None, limit:
         faelles = list(dict.fromkeys(f["n"] for f in fx))[:5]
         res.append(afg_kort(r, score=round(r["score"], 2), faelles=faelles))
     out["deler_hjemmel_emne_omraade"] = res
-    if not (out["citerer"]["antal"] or out["citeres_af"]["antal"] or res):
+    lig = _ligner_i_indhold(afg_id, limit)
+    if lig:
+        out["ligner_i_indhold"] = lig
+    if not (out["citerer"]["antal"] or out["citeres_af"]["antal"] or res or lig):
         out["bemaerkning"] = "Ingen relaterede afgørelser fundet i grafen."
     else:
         out["bemaerkning"] = ("'deler_...' er rangeret efter vægtet overlap (sjældne fælles noder — områder, "
                               "hjemmelsparagraffer, EU-domme — vægter tungere end almindelige emner); "
-                              "'faelles' viser hvad der deles.")
+                              "'faelles' viser hvad der deles. 'ligner_i_indhold' er semantisk lighed i afgørelsens "
+                              "tekst og retsspørgsmål (cosinus; over ca. 0,85 er sagerne som regel tæt beslægtede).")
     if ekstra.get("bemaerkning"):
         out["bemaerkning"] += " " + ekstra["bemaerkning"]
     return out
+
+
+def _middel(vektorer: list[list[float]]) -> list[float] | None:
+    vs = [v for v in vektorer if v]
+    if not vs:
+        return None
+    n = len(vs[0])
+    m = [sum(v[i] for v in vs) / len(vs) for i in range(n)]
+    norm = sum(x * x for x in m) ** 0.5 or 1.0
+    return [x / norm for x in m]
+
+
+def _ligner_i_indhold(afg_id: str, limit: int) -> list[dict[str, Any]]:
+    """Afgørelser, der ligner i indhold: afgørelsens middelvektor (tekstafsnit og retsspørgsmål, som i viewerens
+    'Lignende afgørelser') mod vektorindeksene; bedste træf pr. afgørelse, gennemsnit over de to kilder."""
+    scorer: dict[str, dict[str, float]] = defaultdict(dict)
+    for kilde, hent, indeks, label in (
+            ("tekst", "MATCH (t:Tekstafsnit {afgoerelse_id: $id}) WHERE t.embedding IS NOT NULL RETURN t.embedding AS e",
+             "tekstafsnit_embedding", "t.afgoerelse_id"),
+            ("rs", "MATCH (r:Retsspoergsmaal)-[:I_AFGOERELSE]->(:Afgoerelse {id: $id}) WHERE r.embedding IS NOT NULL "
+                   "RETURN r.embedding AS e", "retsspoergsmaal_embedding", None)):
+        try:
+            vec = _middel([x["e"] for x in db.read(hent, id=afg_id)])
+            if vec is None:
+                continue
+            if label:
+                rows = db.read(f"CALL db.index.vector.queryNodes('{indeks}', 400, $vec) YIELD node AS t, score "
+                               f"RETURN t.afgoerelse_id AS a, max(score) AS s", vec=vec)
+            else:
+                rows = db.read(f"CALL db.index.vector.queryNodes('{indeks}', 300, $vec) YIELD node AS r, score "
+                               "MATCH (r)-[:I_AFGOERELSE]->(a:Afgoerelse) RETURN a.id AS a, max(score) AS s", vec=vec)
+        except db.QueryError:
+            continue
+        for r in rows:
+            if r["a"] and r["a"] != afg_id:
+                scorer[r["a"]][kilde] = r["s"]
+    if not scorer:
+        return []
+    samlet = sorted(((a, sum(d.values()) / len(d)) for a, d in scorer.items()), key=lambda x: -x[1])[:limit]
+    kort = {x["id"]: x for x in _kort_by_ids([a for a, _ in samlet])}
+    return [dict(kort[a], score=round(s, 3)) for a, s in samlet if a in kort]
 
 
 # ---------------------------------------------------------------------------
@@ -1515,7 +1629,7 @@ _PL_RETURN = """
   p.udvikling AS udvikling, p.model AS model,
   p.aktualitet AS aktualitet, p.aktualitet_begrundelse AS aktualitet_begrundelse,
   p.senest_bekraeftet AS senest_bekraeftet, p.lovskift_efter AS lovskift_efter, p.lovfamilie AS lovfamilie,
-  p.aktualitet_advarsler AS aktualitet_advarsler, p.dublet_af AS dublet_af,
+  p.aktualitet_advarsler AS aktualitet_advarsler, p.dublet_af AS dublet_af, p.qa AS qa,
   [(p)-[o:OVERLAPPER_MED]-(q:Praksislinje) | {id: q.id, titel: q.titel, score: o.score, dublet: o.dublet}]
     AS overlappende,
   [(p)-[:VEDROERER]->(x) | coalesce(x.label, x.navn)] AS vedroerer,
@@ -1533,6 +1647,32 @@ def _aktualitet(r: dict[str, Any]) -> dict[str, Any]:
     if r.get("aktualitet_advarsler"):
         out["aktualitet_advarsler"] = r["aktualitet_advarsler"]
     return {"aktualitet": out}
+
+
+QA_STATUS = {"korrekt": "kontrolleret_korrekt", "rettet": "kontrolleret_og_rettet", "fejl": "kontrolleret_fejl_ikke_rettet"}
+QA_NOTE = ("'kontrol' betyder, at en fagperson/Claude har kontrolleret linjen mod afgørelsernes tekst: "
+           "kontrolleret_korrekt, kontrolleret_og_rettet (teksten er allerede rettet; 'rettede_felter' viser hvad) eller "
+           "kontrolleret_fejl_ikke_rettet (læs 'begrundelse' og brug linjen med forsigtighed). Linjer uden 'kontrol' er "
+           "ikke kontrolleret manuelt.")
+
+
+def _qa(r: dict[str, Any], kort: bool = False) -> dict[str, Any]:
+    """Kontrolstatus fra kvalitetskontrollen (data/llm/qa/rettelser.json, lagt på ved load-praksis)."""
+    raa = r.get("qa")
+    if not raa:
+        return {}
+    try:
+        q = json.loads(raa) if isinstance(raa, str) else dict(raa)
+    except (TypeError, ValueError):
+        return {}
+    rettet = [str(x) for x in q.get("rettet") or []]
+    status = QA_STATUS["rettet"] if rettet else QA_STATUS["korrekt"] if q.get("vurdering") == "korrekt" else QA_STATUS["fejl"]
+    out: dict[str, Any] = {"status": status, "vurdering": q.get("vurdering"), "dato": q.get("dato")}
+    if rettet:
+        out["rettede_felter"] = rettet
+    if q.get("begrundelse") and (not kort or status != QA_STATUS["korrekt"]):
+        out["begrundelse"] = afkort(q["begrundelse"], 350) if kort else q["begrundelse"]
+    return {"kontrol": out}
 
 
 def _overlap(r: dict[str, Any], maks: int = 20) -> dict[str, Any]:
@@ -1560,6 +1700,7 @@ def _pl_kort(r: dict[str, Any], score: float | None = None) -> dict[str, Any]:
     if r.get("udvikling"):
         out["udvikling"] = afkort(r["udvikling"], 500)
     out.update(_aktualitet(r))
+    out.update(_qa(r, kort=True))
     out.update(_overlap(r, maks=5))
     out["ledende"] = [{"retsspoergsmaal_id": x["rs"],
                        "jnr": ", ".join(x["jnr"]) if isinstance(x["jnr"], list) else x["jnr"],
@@ -1573,7 +1714,7 @@ def _pl_kort(r: dict[str, Any], score: float | None = None) -> dict[str, Any]:
 
 @_safe
 def praksislinjer(bestemmelse: str | None = None, emne: str | None = None, tekst: str | None = None,
-                  styrke: str | None = None, limit: int = DEFAULT_LIMIT) -> dict[str, Any]:
+                  styrke: str | None = None, limit: int = DEFAULT_LIMIT, kun_kontrollerede: bool = False) -> dict[str, Any]:
     """Maskinlavede praksislinjer (synteser af nævnets afgørelser) for en bestemmelse, et emne og/eller en tekst."""
     if not _antal_praksis("Praksislinje"):
         return _tom(_INGEN_PRAKSIS.format(hvad="praksislinjer"))
@@ -1596,8 +1737,10 @@ def praksislinjer(bestemmelse: str | None = None, emne: str | None = None, tekst
     where = """($keys IS NULL OR EXISTS { (p)-[:VEDROERER]->(b:Bestemmelse) WHERE b.key IN $keys })
       AND ($emner IS NULL OR EXISTS { (p)-[:BASERET_PAA]->(:Retsspoergsmaal)-[:I_AFGOERELSE]->(:Afgoerelse)-[:HAR_EMNE]->(e:Emne)
                                      WHERE e.navn IN $emner })
-      AND ($styrker IS NULL OR p.styrke IN $styrker)"""
-    par = {"keys": keys, "emner": emner, "styrker": styrker}
+      AND ($styrker IS NULL OR p.styrke IN $styrker) AND ($kun_qa = false OR p.qa IS NOT NULL)"""
+    par = {"keys": keys, "emner": emner, "styrker": styrker, "kun_qa": bool(kun_kontrollerede)}
+    if kun_kontrollerede:
+        beskr["kun_kontrollerede"] = True
     scores: dict[str, float] = {}
     note = None
     if tekst and tekst.strip():
@@ -1619,6 +1762,8 @@ def praksislinjer(bestemmelse: str | None = None, emne: str | None = None, tekst
     if beskr:
         out["filtre"] = beskr
     out["bemaerkning"] = PRAKSIS_NOTE + (f" {total - len(res)} flere praksislinjer; indsnævr eller hæv limit." if total > len(res) else "")
+    if any(x.get("kontrol") for x in res):
+        out["bemaerkning"] += " " + QA_NOTE
     if foldet:
         out["bemaerkning"] += (f" {foldet} næsten enslydende praksislinjer er foldet ind under deres hovedlinje "
                                "('overlappende' med dublet=true); hent dem med hent_praksislinje.")
@@ -1691,8 +1836,11 @@ def hent_praksislinje(id: str, max_udsagn: int = 15) -> dict[str, Any]:
     out.update(_aktualitet(p))
     if p.get("lovskift_efter"):
         out["aktualitet"]["lovskift_efter"] = p["lovskift_efter"]
+    out.update(_qa(p))
     out.update(_overlap(p))
     noter = [PRAKSIS_NOTE]
+    if out.get("kontrol"):
+        noter.append(QA_NOTE)
     for rolle in ("ledende", "stoettende", "afvigende"):
         mine = [x for x in ud if x["rolle"] == rolle]
         liste = []
@@ -1716,7 +1864,8 @@ _RS_COMMON = """
   [(r)-[:VEDROERER]->(b:Bestemmelse) | b.label] AS bestemmelser,
   a.id AS afg_id, a.jnr AS jnr, a.dato AS dato, a.titel AS titel, a.url AS url,
   [(a)-[:HAR_UDFALD]->(u:Udfald) | u.navn] AS udfald, [(a)-[:I_LOVOMRAADE]->(l:Lovomraade) | l.navn] AS lovomraader,
-  [(a)-[:PAAKLAGET_AFGOERELSE_FRA]->(m:Myndighed) | m.navn] AS paaklaget_myndighed"""
+  [(a)-[:PAAKLAGET_AFGOERELSE_FRA]->(m:Myndighed) | m.navn] AS paaklaget_myndighed,
+  [(p:Praksislinje)-[b:BASERET_PAA]->(r) | {id: p.id, titel: p.titel, rolle: b.rolle, dublet_af: p.dublet_af}] AS praksislinjer"""
 
 
 def _rs_where() -> str:
@@ -1733,6 +1882,9 @@ def _rs_kort(r: dict[str, Any], score: float | None = None) -> dict[str, Any]:
            "afgoerelse": afg_kort({"id": r["afg_id"], "jnr": r["jnr"], "dato": r["dato"], "titel": r["titel"],
                                    "udfald": r["udfald"], "lovomraader": r["lovomraader"],
                                    "paaklaget_myndighed": r["paaklaget_myndighed"], "url": r["url"]})}
+    pls = [x for x in r.get("praksislinjer") or [] if not x.get("dublet_af")] or (r.get("praksislinjer") or [])
+    if pls:
+        out["praksislinjer"] = [{"id": x["id"], "titel": x["titel"], "rolle": x["rolle"]} for x in pls[:3]]
     if score is not None:
         out["score"] = round(score, 3)
     return out
@@ -1894,4 +2046,60 @@ def principielle_afgoerelser(lovomraade: str | None = None, emne: str | None = N
     if beskr:
         out["filtre"] = beskr
     out["bemaerkning"] = PRINCIPIEL_NOTE
+    return out
+
+
+# ---------------------------------------------------------------------------
+# Datagrundlag: hvad grafen indeholder, og hvor ny den er
+# ---------------------------------------------------------------------------
+
+_DATAGRUNDLAG = """
+MATCH (a:Afgoerelse)
+WITH count(a) AS afg, min(a.dato) AS fra, max(a.dato) AS til, count(a.analyse_resume) AS analyseret,
+     count(CASE WHEN a.principiel_niveau = 'principiel' THEN 1 END) AS principielle,
+     count(CASE WHEN a.principiel_niveau = 'sandsynlig' THEN 1 END) AS sandsynlige
+OPTIONAL MATCH (m:Meta)
+WITH afg, fra, til, analyseret, principielle, sandsynlige, collect(properties(m)) AS meta
+RETURN afg, fra, til, analyseret, principielle, sandsynlige, meta,
+  COUNT { MATCH (t:Tekstafsnit) WHERE t.embedding IS NOT NULL } AS tekstafsnit,
+  COUNT { MATCH (a:Afgoerelse) WHERE EXISTS { MATCH (t:Tekstafsnit {afgoerelse_id: a.id}) } } AS med_tekstafsnit,
+  COUNT { MATCH (r:Retsspoergsmaal) } AS retsspoergsmaal,
+  COUNT { MATCH (r:Retsspoergsmaal) WHERE r.citat_verificeret = true } AS verificerede,
+  [x IN COLLECT { MATCH (p:Praksislinje) RETURN p.styrke AS s } | x] AS styrker,
+  [x IN COLLECT { MATCH (p:Praksislinje) WHERE p.qa IS NOT NULL RETURN p.qa AS q } | x] AS qa
+"""
+
+
+@_safe
+def om_datagrundlag() -> dict[str, Any]:
+    """Hvad grafen indeholder: periode og nyeste afgørelse, antal analyser, praksislinjer (fordelt på styrke og
+    kontrolstatus), principielle afgørelser og semantisk søgning, med tidspunkter for seneste indlæsning."""
+    r = db.read(_DATAGRUNDLAG)[0]
+    meta = {m.get("key"): m for m in r["meta"] if m}
+    styrker = Counter(r["styrker"])
+    qa = Counter()
+    for q in r["qa"]:
+        status = _qa({"qa": q}).get("kontrol", {}).get("status")
+        if status:
+            qa[status] += 1
+    til = _iso(r["til"])
+    out = {
+        "afgoerelser": r["afg"], "periode": f"{_iso(r['fra'])} – {til}", "nyeste_afgoerelse": til,
+        "afgoerelser_med_analyse": r["analyseret"],
+        "afgoerelser_med_tekstafsnit": r["med_tekstafsnit"], "tekstafsnit_med_embedding": r["tekstafsnit"],
+        "retsspoergsmaal": r["retsspoergsmaal"], "retsspoergsmaal_med_verificeret_citat": r["verificerede"],
+        "praksislinjer": sum(styrker.values()), "praksislinjer_pr_styrke": dict(styrker.most_common()),
+        "praksislinjer_kontrolleret": dict(qa), "principielle_afgoerelser": {"principiel": r["principielle"],
+                                                                            "sandsynlig": r["sandsynlige"]},
+    }
+    if meta.get("praksis"):
+        out["praksistolkning_indlaest"] = str(meta["praksis"].get("opdateret") or "")[:19] or None
+        out["prompt_version"] = meta["praksis"].get("prompt_version")
+    if meta.get("embedding"):
+        out["embeddings_opdateret"] = str(meta["embedding"].get("opdateret") or "")[:19] or None
+        out["embedding_model"] = meta["embedding"].get("model")
+    out["bemaerkning"] = (f"Grafen rummer offentliggjorte afgørelser til og med {til}. Nyere afgørelser og ændringer i "
+                          "lovgivningen efter den dato indgår ikke; nævn datagrundlagets dato, når du svarer om gældende "
+                          "praksis. Praksislinjer, analyser og principiel-markering er maskinlavede; se 'kontrolleret' for "
+                          "den manuelle kvalitetskontrol.")
     return out
