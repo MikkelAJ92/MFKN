@@ -8,61 +8,49 @@
  },
  "antal_udsagn": 3,
  "input_ids": [
-  "de504677-a214-44d1-b585-d5a76ddae682#rs1",
+  "7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs3",
   "b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1",
-  "7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs3"
+  "de504677-a214-44d1-b585-d5a76ddae682#rs1"
  ],
- "input_hash": "c9fd5ad67836fe90",
+ "input_hash": "47c9459741ff47aa",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 2026,
-  "output_tokens": 1256,
+  "input_tokens": 1871,
+  "output_tokens": 1340,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Kommunale tilsynsafgørelser efter affaldsregulativet – ingen klageadgang til nævnet\",\"gaeldende_praksis\":\"Nævnet anser kommunale afgørelser, hvor kommunen vurderer, om konkrete forhold lever op til kommunens affaldsregulativ, som tilsynsafgørelser. De kan ikke påklages til Miljø- og Fødevareklagenævnet, og nævnet afviser derfor klagen. Klager over kommunens tilsyn kan i stedet rettes til Ankestyrelsen [de504677-a214-44d1-b585-d5a76ddae682#rs1] [b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1]. Det gælder både, når kommunen fastslår et nyt anbringelsessted for affaldsbeholdere, fordi adgangsvejen ikke opfylder regulativets krav om plan, jævn vej med fast køreunderlag [de504677-a214-44d1-b585-d5a76ddae682#rs1], og når kommunen afslår at meddele påbud, fordi afhentningen af husholdningsaffald er i overensstemmelse med kommunens ordning, herunder det tilladte tidsrum for afhentning [b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1]. Det afgørende er, at kommunen håndhæver eller fortolker et regulativ, der er udstedt efter miljøbeskyttelsesloven, affaldsbekendtgørelsen og affaldsaktørbekendtgørelsen, som led i sit tilsyn. Praksis bygger på to afgørelser fra 2026, der begge vedrører afhentning af husholdningsaffald.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"de504677-a214-44d1-b585-d5a76ddae682#rs1\",\"b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Afgørelse om, hvorvidt et materiale er affald – Miljøstyrelsens kompetence og ingen klageadgang\",\"gaeldende_praksis\":\"Nævnet har bemærket, at det er Miljøstyrelsen, der afgør, om et stof eller en genstand er affald efter affaldsbekendtgørelsen. Sådanne afgørelser kan ikke påklages til anden administrativ myndighed. Nævnet kan derfor ikke tage stilling til spørgsmålet, når det rejses i en klage, her om tilført jord havde karakter af affald eller forurenet materiale [7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs3]. Praksis bygger på én supplerende bemærkning fra 2026 og er derfor sparsom.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs3\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Ingen klageadgang til nævnet over kommunale tilsynsafgørelser om ordninger for husholdningsaffald\",\"gaeldende_praksis\":\"Nævnet anser kommunale afgørelser, hvor kommunen tager stilling til, om de konkrete forhold lever op til kommunens affaldsregulativ eller ordning for husholdningsaffald, for truffet som led i kommunens tilsynsvirksomhed. Sådanne tilsynsafgørelser efter miljøbeskyttelsesloven, affaldsbekendtgørelsen og affaldsaktørbekendtgørelsen kan ikke påklages til nævnet. Nævnet har derfor ikke kompetence og afviser klagen. Klager over kommunens tilsyn kan i stedet rettes til Ankestyrelsen [b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1] [de504677-a214-44d1-b585-d5a76ddae682#rs1]. Det gælder både, når kommunen afslår at meddele påbud, fordi afhentningen sker i overensstemmelse med ordningen, herunder inden for det tilladte tidsrum [b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1], og når kommunen konstaterer, at adgangsvejen til beholderne ikke opfylder regulativets krav om plan, jævn og fast køreunderlag, og derfor fastsætter et nyt anbringelsessted ved vejen [de504677-a214-44d1-b585-d5a76ddae682#rs1]. Afgørende i begge sager er, at kommunen håndhæver et regulativ udstedt i medfør af miljøbeskyttelsesloven og affaldsbekendtgørelserne, og at afgørelsen derfor har karakter af tilsyn. Praksis bygger på to afgørelser fra 2026 med samme begrundelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1\",\"de504677-a214-44d1-b585-d5a76ddae682#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Afgørelse om, hvorvidt et materiale er affald – Miljøstyrelsens kompetence og ingen klageadgang\",\"gaeldende_praksis\":\"Nævnet har bemærket, at det er Miljøstyrelsen, der træffer afgørelse om, hvorvidt et stof eller en genstand er affald efter affaldsbekendtgørelsen. Sådanne afgørelser kan ikke påklages til anden administrativ myndighed. Nævnet kan derfor ikke tage stilling til spørgsmålet, når det rejses i en klagesag [7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs3]. Spørgsmålet opstod i en sag om, hvorvidt tilført jord havde karakter af affald eller forurenet materiale. Bemærkningen havde kun supplerende vægt i afgørelsen, og praksis er dermed sparsom.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs3\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Kommunale tilsynsafgørelser efter affaldsregulativet – ingen klageadgang til nævnet",
-   "gaeldende_praksis": "Nævnet anser kommunale afgørelser, hvor kommunen vurderer, om konkrete forhold lever op til kommunens affaldsregulativ, som tilsynsafgørelser. De kan ikke påklages til Miljø- og Fødevareklagenævnet, og nævnet afviser derfor klagen. Klager over kommunens tilsyn kan i stedet rettes til Ankestyrelsen [de504677-a214-44d1-b585-d5a76ddae682#rs1] [b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1]. Det gælder både, når kommunen fastslår et nyt anbringelsessted for affaldsbeholdere, fordi adgangsvejen ikke opfylder regulativets krav om plan, jævn vej med fast køreunderlag [de504677-a214-44d1-b585-d5a76ddae682#rs1], og når kommunen afslår at meddele påbud, fordi afhentningen af husholdningsaffald er i overensstemmelse med kommunens ordning, herunder det tilladte tidsrum for afhentning [b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1]. Det afgørende er, at kommunen håndhæver eller fortolker et regulativ, der er udstedt efter miljøbeskyttelsesloven, affaldsbekendtgørelsen og affaldsaktørbekendtgørelsen, som led i sit tilsyn. Praksis bygger på to afgørelser fra 2026, der begge vedrører afhentning af husholdningsaffald.",
+   "titel": "Ingen klageadgang til nævnet over kommunale tilsynsafgørelser om ordninger for husholdningsaffald",
+   "gaeldende_praksis": "Nævnet anser kommunale afgørelser, hvor kommunen tager stilling til, om de konkrete forhold lever op til kommunens affaldsregulativ eller ordning for husholdningsaffald, for truffet som led i kommunens tilsynsvirksomhed. Sådanne tilsynsafgørelser efter miljøbeskyttelsesloven, affaldsbekendtgørelsen og affaldsaktørbekendtgørelsen kan ikke påklages til nævnet. Nævnet har derfor ikke kompetence og afviser klagen. Klager over kommunens tilsyn kan i stedet rettes til Ankestyrelsen [b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1] [de504677-a214-44d1-b585-d5a76ddae682#rs1]. Det gælder både, når kommunen afslår at meddele påbud, fordi afhentningen sker i overensstemmelse med ordningen, herunder inden for det tilladte tidsrum [b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1], og når kommunen konstaterer, at adgangsvejen til beholderne ikke opfylder regulativets krav om plan, jævn og fast køreunderlag, og derfor fastsætter et nyt anbringelsessted ved vejen [de504677-a214-44d1-b585-d5a76ddae682#rs1]. Afgørende i begge sager er, at kommunen håndhæver et regulativ udstedt i medfør af miljøbeskyttelsesloven og affaldsbekendtgørelserne, og at afgørelsen derfor har karakter af tilsyn. Praksis bygger på to afgørelser fra 2026 med samme begrundelse.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "de504677-a214-44d1-b585-d5a76ddae682#rs1",
-    "b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1"
+    "b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1",
+    "de504677-a214-44d1-b585-d5a76ddae682#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-cff90e89a33f4c95156f-1",
-   "periode_fra": "2026-02-09",
-   "periode_til": "2026-03-10",
-   "senest_bekraeftet": "2026-03-10",
-   "lovskift_efter": []
+   "id": "pl-cff90e89a33f4c95156f-1"
   },
   {
    "titel": "Afgørelse om, hvorvidt et materiale er affald – Miljøstyrelsens kompetence og ingen klageadgang",
-   "gaeldende_praksis": "Nævnet har bemærket, at det er Miljøstyrelsen, der afgør, om et stof eller en genstand er affald efter affaldsbekendtgørelsen. Sådanne afgørelser kan ikke påklages til anden administrativ myndighed. Nævnet kan derfor ikke tage stilling til spørgsmålet, når det rejses i en klage, her om tilført jord havde karakter af affald eller forurenet materiale [7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs3]. Praksis bygger på én supplerende bemærkning fra 2026 og er derfor sparsom.",
+   "gaeldende_praksis": "Nævnet har bemærket, at det er Miljøstyrelsen, der træffer afgørelse om, hvorvidt et stof eller en genstand er affald efter affaldsbekendtgørelsen. Sådanne afgørelser kan ikke påklages til anden administrativ myndighed. Nævnet kan derfor ikke tage stilling til spørgsmålet, når det rejses i en klagesag [7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs3]. Spørgsmålet opstod i en sag om, hvorvidt tilført jord havde karakter af affald eller forurenet materiale. Bemærkningen havde kun supplerende vægt i afgørelsen, og praksis er dermed sparsom.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs3"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-cff90e89a33f4c95156f-2",
-   "periode_fra": "2026-06-15",
-   "periode_til": "2026-06-15",
-   "senest_bekraeftet": "2026-06-15",
-   "lovskift_efter": []
+   "id": "pl-cff90e89a33f4c95156f-2"
   }
  ]
 }

@@ -1,0 +1,108 @@
+{
+ "id": "pl-b90191d910616aef2ece",
+ "gruppe": {
+  "navn": "emne:miljøgodkendelse (klynge 17/18)",
+  "type": "emne",
+  "key": "miljøgodkendelse",
+  "klynge": 17
+ },
+ "antal_udsagn": 27,
+ "input_ids": [
+  "128011c0-15b9-4d33-9e17-9e3774571c33#rs4",
+  "215f4f15-b0ba-4623-b34c-cbf5789b828c#rs4",
+  "244356bb-7912-40f1-8056-d3dfc4e81257#rs2",
+  "36de3cba-a978-4ffd-89c4-2b1f5360a700#rs2",
+  "40b957f7-88a7-4dcd-80a5-fb7bdf602bfd#rs5",
+  "540b6a9b-e80f-485e-859b-7e748b4263cf#rs5",
+  "597e9f30-ec89-4ebd-b1a8-4521342aa179#rs5",
+  "714ee881-47e5-4131-aaba-efbe4e31c94f#rs3",
+  "7270cba6-4993-412d-ae22-1b9136ac39cb#rs4",
+  "7b57ed8b-ac5d-4ad7-90a6-22e03af35e53#rs2",
+  "8c39d91d-6ca9-4727-a9da-185e0cdd0b97#rs2",
+  "9431ed66-f410-45d4-9c02-edec5691a727#rs3",
+  "9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1",
+  "a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs9",
+  "a6551f81-8987-4b70-9185-e865dc109f74#rs5",
+  "b16c0a21-b7c7-4a64-9c62-d4271dbac11e#rs2",
+  "b242ced1-577d-43b4-b38d-2a443cd37faf#rs6",
+  "b4164999-8ece-4630-a83e-05c0d5890fb2#rs5",
+  "b7871458-8bab-4231-b1ae-cf0687f07115#rs7",
+  "bb53d2f6-e936-41b6-9b1d-ccb8b6c7ce63#rs2",
+  "bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs11",
+  "c7dd53df-f3cc-4ae9-acac-8822801a6c7d#rs1",
+  "cd7832da-ae62-4c6b-b383-f65d095a9aae#rs1",
+  "e42b4690-fa89-4501-9614-64bdee2f0138#rs4",
+  "e60f10c6-22d1-40dd-86ed-d11ecb069c2b#rs4",
+  "eef38246-58bc-4160-b117-5f196d7d9848#rs9",
+  "f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs1"
+ ],
+ "input_hash": "b13f4a7f639ddc9a",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 12116,
+  "output_tokens": 3958,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Håndbog om Miljø og Planlægning – vejledende afstande og virksomhedsklassifikation ved miljøgodkendelse\",\"gaeldende_praksis\":\"Nævnet har gennemgående fastslået, at de afstande og den virksomhedsklassifikation, der fremgår af Håndbog om Miljø og Planlægning, ikke er bindende afstandskrav. De er vejledende og et hjælperedskab i planlægningen [36de3cba-a978-4ffd-89c4-2b1f5360a700#rs2] [714ee881-47e5-4131-aaba-efbe4e31c94f#rs3] [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs1] [9431ed66-f410-45d4-9c02-edec5691a727#rs3] [b16c0a21-b7c7-4a64-9c62-d4271dbac11e#rs2]. Afstandene bliver kun bindende, hvis kommunen har indarbejdet dem som bindende retningslinjer i kommuneplanen. Klassifikationen afgør ikke, hvilke miljøkrav der stilles; de fastsættes efter miljøbeskyttelsesloven [b16c0a21-b7c7-4a64-9c62-d4271dbac11e#rs2]. Det er den godkendende myndighed, der vurderer, om de anbefalede afstande kan fraviges [36de3cba-a978-4ffd-89c4-2b1f5360a700#rs2]. En kortere afstand kan accepteres, hvis de faktiske forureningsforhold er bedre end gennemsnittet for branchen [36de3cba-a978-4ffd-89c4-2b1f5360a700#rs2] [714ee881-47e5-4131-aaba-efbe4e31c94f#rs3] [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs1]. Den branchevise klassificering er kun et udgangspunkt, og der skal foretages en konkret vurdering [9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1]. Nævnet har heller ikke anerkendt et fast afstandskrav på 500 m mellem et malerianlæg og beboelse, når placeringen var i overensstemmelse med kommuneplanen [128011c0-15b9-4d33-9e17-9e3774571c33#rs4]. Prøvelsen er tilbageholdende: nævnet har i de konkrete sager ikke fundet grundlag for at tilsidesætte kommunens vurdering. Afgørende fakta har været, at virksomheden kunne drives uden væsentlig forurening af omgivelserne [714ee881-47e5-4131-aaba-efbe4e31c94f#rs3], at aktiviteterne primært foregik indendørs og trafikken blev ført væk fra boligerne [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs1], at aktiviteten havde kort varighed [9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1], og at kommunen havde redegjort for sine overvejelser om de vejledende afstande [36de3cba-a978-4ffd-89c4-2b1f5360a700#rs2].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"714ee881-47e5-4131-aaba-efbe4e31c94f#rs3\",\"f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs1\",\"b16c0a21-b7c7-4a64-9c62-d4271dbac11e#rs2\"],\"stoettende\":[\"36de3cba-a978-4ffd-89c4-2b1f5360a700#rs2\",\"9431ed66-f410-45d4-9c02-edec5691a727#rs3\",\"9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1\",\"128011c0-15b9-4d33-9e17-9e3774571c33#rs4\"],\"afvigende\":[]},{\"titel\":\"Lokaliseringens forenelighed med kommune- og lokalplan ved miljøgodkendelse af virksomheder\",\"gaeldende_praksis\":\"Ved vurderingen af en virksomheds placering lægger nævnet vægt på, om placeringen er i overensstemmelse med den plan, der var gældende på afgørelsestidspunktet. Lokalplanens anvendelsesbestemmelser fortolkes efter aktivitetens funktionelle sammenhæng med det udlagte formål. Eksempelvis var en genbrugsplads i et havneområde i overensstemmelse med lokalplanens havneformål, fordi materialetransporten indgik i den havnerelaterede transport [244356bb-7912-40f1-8056-d3dfc4e81257#rs2]. En lovligt etableret eksisterende virksomhed i et område, der er planlagt til formålet, er ikke udelukket fra godkendelse som risikovirksomhed, selv om den ligger tæt på boliger, når sikkerhedsdokumentationen viser et acceptabelt risikoniveau [597e9f30-ec89-4ebd-b1a8-4521342aa179#rs5]. Nedknusning af beton er anset for forenelig med lokalplaner, der tillader cementstøberier eller udlægger området til virksomheder med særlige beliggenhedskrav. Det skete dels efter en konkret vurdering med vægt på aktivitetens korte varighed [9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1], dels uden nærmere begrundelse [c7dd53df-f3cc-4ae9-acac-8822801a6c7d#rs1]. Oplag sidestilles ikke med grundmurede bygninger ved beregning af bebyggelsesprocent og bygningshøjder [eef38246-58bc-4160-b117-5f196d7d9848#rs9]. Nævnet prøver, om planlægningen er begrundet i saglige planlægningsmæssige hensyn, ud fra kommunens redegørelse. Det tager derimod ikke stilling til, om lokalplanens indhold er rimeligt og hensigtsmæssigt [8c39d91d-6ca9-4727-a9da-185e0cdd0b97#rs2]. Praksis består af konkrete vurderinger af forskellige planbestemmelser, og flere afgørelser er sparsomt begrundede.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"244356bb-7912-40f1-8056-d3dfc4e81257#rs2\",\"597e9f30-ec89-4ebd-b1a8-4521342aa179#rs5\",\"8c39d91d-6ca9-4727-a9da-185e0cdd0b97#rs2\"],\"stoettende\":[\"9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1\",\"c7dd53df-f3cc-4ae9-acac-8822801a6c7d#rs1\",\"eef38246-58bc-4160-b117-5f196d7d9848#rs9\"],\"afvigende\":[]},{\"titel\":\"Placering af anlæg og afstande ved husdyrbrug\",\"gaeldende_praksis\":\"Ved husdyrbrug har nævnet accepteret kommunens placeringsvurderinger, når de gældende regler var overholdt. Placering af en ny stald uden tilknytning til de eksisterende bygninger kræver en særlig begrundelse. Naboers ønske om en mere fjern placering er ikke tilstrækkeligt, når de forureningsmæssige forhold ikke taler for at fravige udgangspunktet, og geneafstanden er overholdt [b4164999-8ece-4630-a83e-05c0d5890fb2#rs5]. Den vejledende afstandsgrænse til nabo beregnes til beboelsen og ikke til en erhvervsdel af bygningen eller til skel. Udendørs opholdsarealer anses i et vist omfang for tilgodeset gennem de sikkerhedsafstande, der indgår i afstandskravet [7270cba6-4993-412d-ae22-1b9136ac39cb#rs4]. Opbevaring af selvdøde dyr ved gyllebeholderen mere end 50 m fra offentlig vej var ikke til hinder for godkendelse [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs9]. En ændret placering og størrelse af en køresilo i forhold til en upåklaget VVM-screening gav ikke anledning til bemærkninger, når husdyrgødningsbekendtgørelsens regler var forudsat overholdt [e60f10c6-22d1-40dd-86ed-d11ecb069c2b#rs4]. Afgørelserne vedrører hver sit konkrete placeringsspørgsmål, og praksis er derfor sparsom og afhænger af de konkrete forhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"b4164999-8ece-4630-a83e-05c0d5890fb2#rs5\",\"7270cba6-4993-412d-ae22-1b9136ac39cb#rs4\"],\"stoettende\":[\"a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs9\",\"e60f10c6-22d1-40dd-86ed-d11ecb069c2b#rs4\"],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Håndbog om Miljø og Planlægning – vejledende afstande og virksomhedsklassifikation ved miljøgodkendelse",
+   "gaeldende_praksis": "Nævnet har gennemgående fastslået, at de afstande og den virksomhedsklassifikation, der fremgår af Håndbog om Miljø og Planlægning, ikke er bindende afstandskrav. De er vejledende og et hjælperedskab i planlægningen [36de3cba-a978-4ffd-89c4-2b1f5360a700#rs2] [714ee881-47e5-4131-aaba-efbe4e31c94f#rs3] [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs1] [9431ed66-f410-45d4-9c02-edec5691a727#rs3] [b16c0a21-b7c7-4a64-9c62-d4271dbac11e#rs2]. Afstandene bliver kun bindende, hvis kommunen har indarbejdet dem som bindende retningslinjer i kommuneplanen. Klassifikationen afgør ikke, hvilke miljøkrav der stilles; de fastsættes efter miljøbeskyttelsesloven [b16c0a21-b7c7-4a64-9c62-d4271dbac11e#rs2]. Det er den godkendende myndighed, der vurderer, om de anbefalede afstande kan fraviges [36de3cba-a978-4ffd-89c4-2b1f5360a700#rs2]. En kortere afstand kan accepteres, hvis de faktiske forureningsforhold er bedre end gennemsnittet for branchen [36de3cba-a978-4ffd-89c4-2b1f5360a700#rs2] [714ee881-47e5-4131-aaba-efbe4e31c94f#rs3] [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs1]. Den branchevise klassificering er kun et udgangspunkt, og der skal foretages en konkret vurdering [9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1]. Nævnet har heller ikke anerkendt et fast afstandskrav på 500 m mellem et malerianlæg og beboelse, når placeringen var i overensstemmelse med kommuneplanen [128011c0-15b9-4d33-9e17-9e3774571c33#rs4]. Prøvelsen er tilbageholdende: nævnet har i de konkrete sager ikke fundet grundlag for at tilsidesætte kommunens vurdering. Afgørende fakta har været, at virksomheden kunne drives uden væsentlig forurening af omgivelserne [714ee881-47e5-4131-aaba-efbe4e31c94f#rs3], at aktiviteterne primært foregik indendørs og trafikken blev ført væk fra boligerne [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs1], at aktiviteten havde kort varighed [9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1], og at kommunen havde redegjort for sine overvejelser om de vejledende afstande [36de3cba-a978-4ffd-89c4-2b1f5360a700#rs2].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "714ee881-47e5-4131-aaba-efbe4e31c94f#rs3",
+    "f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs1",
+    "b16c0a21-b7c7-4a64-9c62-d4271dbac11e#rs2"
+   ],
+   "stoettende": [
+    "36de3cba-a978-4ffd-89c4-2b1f5360a700#rs2",
+    "9431ed66-f410-45d4-9c02-edec5691a727#rs3",
+    "9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1",
+    "128011c0-15b9-4d33-9e17-9e3774571c33#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-b90191d910616aef2ece-1"
+  },
+  {
+   "titel": "Lokaliseringens forenelighed med kommune- og lokalplan ved miljøgodkendelse af virksomheder",
+   "gaeldende_praksis": "Ved vurderingen af en virksomheds placering lægger nævnet vægt på, om placeringen er i overensstemmelse med den plan, der var gældende på afgørelsestidspunktet. Lokalplanens anvendelsesbestemmelser fortolkes efter aktivitetens funktionelle sammenhæng med det udlagte formål. Eksempelvis var en genbrugsplads i et havneområde i overensstemmelse med lokalplanens havneformål, fordi materialetransporten indgik i den havnerelaterede transport [244356bb-7912-40f1-8056-d3dfc4e81257#rs2]. En lovligt etableret eksisterende virksomhed i et område, der er planlagt til formålet, er ikke udelukket fra godkendelse som risikovirksomhed, selv om den ligger tæt på boliger, når sikkerhedsdokumentationen viser et acceptabelt risikoniveau [597e9f30-ec89-4ebd-b1a8-4521342aa179#rs5]. Nedknusning af beton er anset for forenelig med lokalplaner, der tillader cementstøberier eller udlægger området til virksomheder med særlige beliggenhedskrav. Det skete dels efter en konkret vurdering med vægt på aktivitetens korte varighed [9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1], dels uden nærmere begrundelse [c7dd53df-f3cc-4ae9-acac-8822801a6c7d#rs1]. Oplag sidestilles ikke med grundmurede bygninger ved beregning af bebyggelsesprocent og bygningshøjder [eef38246-58bc-4160-b117-5f196d7d9848#rs9]. Nævnet prøver, om planlægningen er begrundet i saglige planlægningsmæssige hensyn, ud fra kommunens redegørelse. Det tager derimod ikke stilling til, om lokalplanens indhold er rimeligt og hensigtsmæssigt [8c39d91d-6ca9-4727-a9da-185e0cdd0b97#rs2]. Praksis består af konkrete vurderinger af forskellige planbestemmelser, og flere afgørelser er sparsomt begrundede.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "244356bb-7912-40f1-8056-d3dfc4e81257#rs2",
+    "597e9f30-ec89-4ebd-b1a8-4521342aa179#rs5",
+    "8c39d91d-6ca9-4727-a9da-185e0cdd0b97#rs2"
+   ],
+   "stoettende": [
+    "9a4b2f9b-7df9-4526-9a15-f48cbb1b48e6#rs1",
+    "c7dd53df-f3cc-4ae9-acac-8822801a6c7d#rs1",
+    "eef38246-58bc-4160-b117-5f196d7d9848#rs9"
+   ],
+   "afvigende": [],
+   "id": "pl-b90191d910616aef2ece-2"
+  },
+  {
+   "titel": "Placering af anlæg og afstande ved husdyrbrug",
+   "gaeldende_praksis": "Ved husdyrbrug har nævnet accepteret kommunens placeringsvurderinger, når de gældende regler var overholdt. Placering af en ny stald uden tilknytning til de eksisterende bygninger kræver en særlig begrundelse. Naboers ønske om en mere fjern placering er ikke tilstrækkeligt, når de forureningsmæssige forhold ikke taler for at fravige udgangspunktet, og geneafstanden er overholdt [b4164999-8ece-4630-a83e-05c0d5890fb2#rs5]. Den vejledende afstandsgrænse til nabo beregnes til beboelsen og ikke til en erhvervsdel af bygningen eller til skel. Udendørs opholdsarealer anses i et vist omfang for tilgodeset gennem de sikkerhedsafstande, der indgår i afstandskravet [7270cba6-4993-412d-ae22-1b9136ac39cb#rs4]. Opbevaring af selvdøde dyr ved gyllebeholderen mere end 50 m fra offentlig vej var ikke til hinder for godkendelse [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs9]. En ændret placering og størrelse af en køresilo i forhold til en upåklaget VVM-screening gav ikke anledning til bemærkninger, når husdyrgødningsbekendtgørelsens regler var forudsat overholdt [e60f10c6-22d1-40dd-86ed-d11ecb069c2b#rs4]. Afgørelserne vedrører hver sit konkrete placeringsspørgsmål, og praksis er derfor sparsom og afhænger af de konkrete forhold.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "b4164999-8ece-4630-a83e-05c0d5890fb2#rs5",
+    "7270cba6-4993-412d-ae22-1b9136ac39cb#rs4"
+   ],
+   "stoettende": [
+    "a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs9",
+    "e60f10c6-22d1-40dd-86ed-d11ecb069c2b#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-b90191d910616aef2ece-3"
+  }
+ ]
+}

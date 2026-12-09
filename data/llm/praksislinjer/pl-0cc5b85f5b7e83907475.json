@@ -6,60 +6,37 @@
   "key": "udledningsbekendtgørelsen § 8",
   "klynge": null
  },
- "antal_udsagn": 7,
+ "antal_udsagn": 8,
  "input_ids": [
   "1e921b99-e9c8-4d57-ae8e-5f9bfebba875#rs2",
-  "ca555217-e22c-4151-8376-63b0efd7e971#rs5",
   "768b26c8-c515-4199-b877-a39961d977d4#rs4",
   "768b26c8-c515-4199-b877-a39961d977d4#rs5",
   "768b26c8-c515-4199-b877-a39961d977d4#rs6",
   "82c9fe81-9bce-4cb5-a6d7-f6762b150c65#rs1",
-  "e0d44c6d-f56e-4a51-9ba1-ad4513132fd3#rs2"
+  "ca555217-e22c-4151-8376-63b0efd7e971#rs5",
+  "e0d44c6d-f56e-4a51-9ba1-ad4513132fd3#rs2",
+  "fc749a68-de80-4748-801e-b78d5531eb3b#rs1"
  ],
- "input_hash": "bbe21541bad544f4",
+ "input_hash": "6f1df2590991ce50",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 3759,
-  "output_tokens": 2672,
+  "input_tokens": 4464,
+  "output_tokens": 3550,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Blandingszoners anvendelsesområde – hvilke stoffer og udledninger § 8 omfatter\",\"gaeldende_praksis\":\"Nævnet afgrænser muligheden for at udpege en blandingszone efter § 8 ud fra bekendtgørelsens eget anvendelsesområde og de stoffer, der er fastsat miljøkvalitetskrav for. Direktivet om miljøkvalitetskrav, herunder artikel 4 om blandingszoner, regulerer kun de prioriterede og visse andre forurenende stoffer i bilag I, del A. § 8 i den danske bekendtgørelse omfatter derimod også nationalt specifikke stoffer som zink [ca555217-e22c-4151-8376-63b0efd7e971#rs5]. Medlemsstaterne kan efter direktivets 11. betragtning regulere andre stoffer nationalt, herunder ved regler om blandingszoner. Nævnet har her lagt vægt på, at hensynene svarer til hensynene ved de prioriterede stoffer, og at muligheden udtrykkeligt fremgår af national ret [768b26c8-c515-4199-b877-a39961d977d4#rs4]. Omvendt kan der ikke udpeges en blandingszone for temperatur, allerede fordi temperatur ikke er et forurenende stof i tabel 3-5 i bilag 2 til miljømålsbekendtgørelsen. Der er heller ikke anden hjemmel til at udlægge en termisk påvirkningszone, hvorfra temperaturpåvirkningen alene vurderes fra zonens rand. Miljøstyrelsens vejledning nr. 2/1983 giver ikke en sådan hjemmel [82c9fe81-9bce-4cb5-a6d7-f6762b150c65#rs1]. Fortynding i recipienten kan kun indgå i vurderingen, hvis der er udpeget en blandingszone efter bekendtgørelsen. Da bekendtgørelsen ikke gælder for almindeligt belastede separate regnvandsudledninger, kan der ved sådanne udledninger ikke lægges vægt på fortynding [e0d44c6d-f56e-4a51-9ba1-ad4513132fd3#rs2]. Afgørende er altså, om stoffet er omfattet af tabel 3-5 i miljømålsbekendtgørelsens bilag 2, og om udledningstypen er omfattet af bekendtgørelsen. Alle sager endte med ophævelse og hjemvisning. Temperatur og regnvand er hver kun belyst ved én afgørelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"768b26c8-c515-4199-b877-a39961d977d4#rs4\",\"82c9fe81-9bce-4cb5-a6d7-f6762b150c65#rs1\",\"e0d44c6d-f56e-4a51-9ba1-ad4513132fd3#rs2\"],\"stoettende\":[\"ca555217-e22c-4151-8376-63b0efd7e971#rs5\"],\"afvigende\":[]},{\"titel\":\"Krav til udpegning og afgrænsning af blandingszoner, herunder ved allerede overskredne miljøkvalitetskrav\",\"gaeldende_praksis\":\"En blandingszone forudsætter, at udledningen forinden er nedbragt mest muligt ved BAT. Det skal også sikres, at miljøkvalitetskravene ikke overskrides uden for zonen, og det skal ske ved beregninger, der inkluderer baggrundskoncentrationer. Zonen skal begrænses mest muligt til udledningspunktets umiddelbare nærhed. I lukkede kystvande bør zonen som udgangspunkt højst være 100 meter, mens fortyndingen afhænger af de konkrete forhold [1e921b99-e9c8-4d57-ae8e-5f9bfebba875#rs2]. I den sag manglede der oplysninger om baggrundskoncentrationer i havnebassinet, og afgørelsen blev ophævet og hjemvist. § 8, stk. 1, skelner ikke mellem, om miljøkvalitetskravet i forvejen er overholdt. Fordi der sker en faktisk opblanding, kan en blandingszone derfor udpeges, selvom grænseværdien allerede er overskredet [768b26c8-c515-4199-b877-a39961d977d4#rs5]. Er kravet allerede overskredet, må der dog ikke ske påvirkning af vandområdets opfyldelse af kravet uden for zonen. For at undgå forringelse må der heller ikke være en målbar koncentrationsstigning i zonens rand. En zone på 45 m var derfor utilstrækkelig, når der først ikke var målbar stigning efter 530 m. Nævnet tog ikke stilling til, om en større zone ville være tilstrækkeligt begrænset til udledningspunktets umiddelbare nærhed [768b26c8-c515-4199-b877-a39961d977d4#rs6]. Udfaldet afhænger således af oplysningsgrundlaget om baggrundskoncentrationer og af den faktiske udbredelse af koncentrationsstigningen. Praksis bygger på to afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"768b26c8-c515-4199-b877-a39961d977d4#rs6\",\"1e921b99-e9c8-4d57-ae8e-5f9bfebba875#rs2\"],\"stoettende\":[\"768b26c8-c515-4199-b877-a39961d977d4#rs5\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Betingelser for udpegning af blandingszoner – BAT, beregningsgrundlag, udstrækning og forholdet til allerede overskredne miljøkvalitetskrav\",\"gaeldende_praksis\":\"En blandingszone efter § 8 forudsætter, at udledningen først er nedbragt mest muligt ved BAT. Det skal ved beregninger, der inkluderer baggrundskoncentrationer, sikres, at miljøkvalitetskravene ikke overskrides uden for zonen. Zonen skal begrænses mest muligt til udledningspunktets umiddelbare nærhed, i lukkede kystvande som udgangspunkt højst 100 meter. Fortyndingen i kystvande afhænger af de konkrete forhold [1e921b99-e9c8-4d57-ae8e-5f9bfebba875#rs2]. En afgørelse er derfor ophævet, hvor der ikke var oplysninger om baggrundskoncentrationer i et havnebassin [1e921b99-e9c8-4d57-ae8e-5f9bfebba875#rs2]. Der kan udpeges en blandingszone, selv om stoffets miljøkvalitetskrav allerede er overskredet i vandområdet. § 8, stk. 1, skelner ikke herimellem, og opblandingen sker faktisk uanset den eksisterende koncentration [768b26c8-c515-4199-b877-a39961d977d4#rs5]. I så fald må der dog ikke ske en målbar koncentrationsstigning i zonens rand, da det ville forringe vandområdet. En zinkzone på 45 m var derfor i strid med § 8, stk. 1, når en målbar stigning først ophørte efter 530 m [768b26c8-c515-4199-b877-a39961d977d4#rs6]. Nævnet har ikke taget stilling til, om en større zone i sådanne tilfælde kan anses for tilstrækkeligt begrænset til den umiddelbare nærhed [768b26c8-c515-4199-b877-a39961d977d4#rs6]. Afgørende er således beregningsgrundlaget (baggrundskoncentrationer) og forholdet mellem zonens udstrækning og den beregnede påvirkning. Praksis er sparsom og bygger på to sager, der begge endte med hjemvisning.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"768b26c8-c515-4199-b877-a39961d977d4#rs6\",\"1e921b99-e9c8-4d57-ae8e-5f9bfebba875#rs2\"],\"stoettende\":[\"768b26c8-c515-4199-b877-a39961d977d4#rs5\"],\"afvigende\":[]},{\"titel\":\"Blandingszoner for nationalt specifikke stoffer (fx zink) – forholdet til direktivet om miljøkvalitetskrav\",\"gaeldende_praksis\":\"Nævnet forstår direktivet om miljøkvalitetskrav, herunder reglerne om blandingszoner i artikel 4, således, at det alene regulerer stofferne i bilag I, del A. Bekendtgørelsens § 8 omfatter derimod også nationalt specifikke stoffer som zink [ca555217-e22c-4151-8376-63b0efd7e971#rs5]. Medlemsstaterne kan efter direktivets 11. betragtning regulere andre stoffer nationalt under iagttagelse af fællesskabsbestemmelserne, herunder ved regler om blandingszoner. Nævnet har lagt vægt på, at hensynene svarer til hensynene for de prioriterede stoffer, og at muligheden udtrykkeligt fremgår af national ret [768b26c8-c515-4199-b877-a39961d977d4#rs4]. Der kan således udpeges blandingszoner for zink efter § 8 [768b26c8-c515-4199-b877-a39961d977d4#rs4].\",\"udvikling\":\"I 2025 fastslog nævnet, at direktivets blandingszoneregler ikke gælder for zink, mens § 8 også omfatter nationalt specifikke stoffer. Nævnet bad i den forbindelse myndigheden overveje den retlige betydning heraf [ca555217-e22c-4151-8376-63b0efd7e971#rs5]. I 2026 tog nævnet udtrykkeligt stilling til, at national regulering, herunder udpegning af blandingszoner for zink, er forenelig med direktivet [768b26c8-c515-4199-b877-a39961d977d4#rs4].\",\"styrke\":\"begyndende\",\"ledende\":[\"768b26c8-c515-4199-b877-a39961d977d4#rs4\"],\"stoettende\":[\"ca555217-e22c-4151-8376-63b0efd7e971#rs5\"],\"afvigende\":[]},{\"titel\":\"Ingen fortynding eller påvirkningszone uden for § 8's anvendelsesområde (temperatur og almindeligt belastede separate regnvandsudledninger)\",\"gaeldende_praksis\":\"Fortynding i recipienten kan kun indgå i vurderingen, hvis der er udpeget en blandingszone efter § 8. Uden for bekendtgørelsens anvendelsesområde kan der derfor ikke lægges vægt på fortynding [e0d44c6d-f56e-4a51-9ba1-ad4513132fd3#rs2]. Bekendtgørelsen gælder ikke for almindeligt belastede separate regnvandsudledninger, og kommunen kunne derfor ikke lægge vægt på fortynding i vandløbet [e0d44c6d-f56e-4a51-9ba1-ad4513132fd3#rs2]. Der er heller ikke hjemmel til i en udledningstilladelse at udlægge en termisk påvirkningszone, hvor temperaturen må overstige baggrundstemperaturen, så vurderingen kun foretages fra zonens rand. Miljøstyrelsens vejledning nr. 2/1983 udgør ikke hjemmel. Der kan heller ikke udpeges en blandingszone for temperatur efter § 8, allerede fordi temperatur ikke er et forurenende stof i tabel 3-5 i bilag 2 til miljømålsbekendtgørelsen [82c9fe81-9bce-4cb5-a6d7-f6762b150c65#rs1]. Afgørende er således, om udledningstypen og parameteren falder ind under § 8. Er det ikke tilfældet, skal påvirkningen vurderes uden reduktion for fortynding eller zone.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"82c9fe81-9bce-4cb5-a6d7-f6762b150c65#rs1\",\"e0d44c6d-f56e-4a51-9ba1-ad4513132fd3#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Vilkår om måling af TBT i spildevand fra skibsværft\",\"gaeldende_praksis\":\"I en sag om miljøgodkendelse af et skibsreparationsværft supplerede nævnet udledningsvilkåret med krav om måling af TBT. Det skete, selv om TBT-holdig bundmaling er forbudt, og virksomheden overgik til hydroblæsning. Nævnet lagde vægt på TBT's miljøskadelige virkning, usikkerheden om, hvornår alle skibe er fri for rester af gammel maling, og at TBT-indholdet i recipienten var stærkt forhøjet i forhold til miljøkvalitetskravene [fc749a68-de80-4748-801e-b78d5531eb3b#rs1]. Der er tale om en enkeltstående og konkret begrundet afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"fc749a68-de80-4748-801e-b78d5531eb3b#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Blandingszoners anvendelsesområde – hvilke stoffer og udledninger § 8 omfatter",
-   "gaeldende_praksis": "Nævnet afgrænser muligheden for at udpege en blandingszone efter § 8 ud fra bekendtgørelsens eget anvendelsesområde og de stoffer, der er fastsat miljøkvalitetskrav for. Direktivet om miljøkvalitetskrav, herunder artikel 4 om blandingszoner, regulerer kun de prioriterede og visse andre forurenende stoffer i bilag I, del A. § 8 i den danske bekendtgørelse omfatter derimod også nationalt specifikke stoffer som zink [ca555217-e22c-4151-8376-63b0efd7e971#rs5]. Medlemsstaterne kan efter direktivets 11. betragtning regulere andre stoffer nationalt, herunder ved regler om blandingszoner. Nævnet har her lagt vægt på, at hensynene svarer til hensynene ved de prioriterede stoffer, og at muligheden udtrykkeligt fremgår af national ret [768b26c8-c515-4199-b877-a39961d977d4#rs4]. Omvendt kan der ikke udpeges en blandingszone for temperatur, allerede fordi temperatur ikke er et forurenende stof i tabel 3-5 i bilag 2 til miljømålsbekendtgørelsen. Der er heller ikke anden hjemmel til at udlægge en termisk påvirkningszone, hvorfra temperaturpåvirkningen alene vurderes fra zonens rand. Miljøstyrelsens vejledning nr. 2/1983 giver ikke en sådan hjemmel [82c9fe81-9bce-4cb5-a6d7-f6762b150c65#rs1]. Fortynding i recipienten kan kun indgå i vurderingen, hvis der er udpeget en blandingszone efter bekendtgørelsen. Da bekendtgørelsen ikke gælder for almindeligt belastede separate regnvandsudledninger, kan der ved sådanne udledninger ikke lægges vægt på fortynding [e0d44c6d-f56e-4a51-9ba1-ad4513132fd3#rs2]. Afgørende er altså, om stoffet er omfattet af tabel 3-5 i miljømålsbekendtgørelsens bilag 2, og om udledningstypen er omfattet af bekendtgørelsen. Alle sager endte med ophævelse og hjemvisning. Temperatur og regnvand er hver kun belyst ved én afgørelse.",
+   "titel": "Betingelser for udpegning af blandingszoner – BAT, beregningsgrundlag, udstrækning og forholdet til allerede overskredne miljøkvalitetskrav",
+   "gaeldende_praksis": "En blandingszone efter § 8 forudsætter, at udledningen først er nedbragt mest muligt ved BAT. Det skal ved beregninger, der inkluderer baggrundskoncentrationer, sikres, at miljøkvalitetskravene ikke overskrides uden for zonen. Zonen skal begrænses mest muligt til udledningspunktets umiddelbare nærhed, i lukkede kystvande som udgangspunkt højst 100 meter. Fortyndingen i kystvande afhænger af de konkrete forhold [1e921b99-e9c8-4d57-ae8e-5f9bfebba875#rs2]. En afgørelse er derfor ophævet, hvor der ikke var oplysninger om baggrundskoncentrationer i et havnebassin [1e921b99-e9c8-4d57-ae8e-5f9bfebba875#rs2]. Der kan udpeges en blandingszone, selv om stoffets miljøkvalitetskrav allerede er overskredet i vandområdet. § 8, stk. 1, skelner ikke herimellem, og opblandingen sker faktisk uanset den eksisterende koncentration [768b26c8-c515-4199-b877-a39961d977d4#rs5]. I så fald må der dog ikke ske en målbar koncentrationsstigning i zonens rand, da det ville forringe vandområdet. En zinkzone på 45 m var derfor i strid med § 8, stk. 1, når en målbar stigning først ophørte efter 530 m [768b26c8-c515-4199-b877-a39961d977d4#rs6]. Nævnet har ikke taget stilling til, om en større zone i sådanne tilfælde kan anses for tilstrækkeligt begrænset til den umiddelbare nærhed [768b26c8-c515-4199-b877-a39961d977d4#rs6]. Afgørende er således beregningsgrundlaget (baggrundskoncentrationer) og forholdet mellem zonens udstrækning og den beregnede påvirkning. Praksis er sparsom og bygger på to sager, der begge endte med hjemvisning.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "768b26c8-c515-4199-b877-a39961d977d4#rs4",
-    "82c9fe81-9bce-4cb5-a6d7-f6762b150c65#rs1",
-    "e0d44c6d-f56e-4a51-9ba1-ad4513132fd3#rs2"
-   ],
-   "stoettende": [
-    "ca555217-e22c-4151-8376-63b0efd7e971#rs5"
-   ],
-   "afvigende": [],
-   "id": "pl-0cc5b85f5b7e83907475-1",
-   "periode_fra": "2025-06-11",
-   "periode_til": "2026-11-06",
-   "senest_bekraeftet": "2026-11-06",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Krav til udpegning og afgrænsning af blandingszoner, herunder ved allerede overskredne miljøkvalitetskrav",
-   "gaeldende_praksis": "En blandingszone forudsætter, at udledningen forinden er nedbragt mest muligt ved BAT. Det skal også sikres, at miljøkvalitetskravene ikke overskrides uden for zonen, og det skal ske ved beregninger, der inkluderer baggrundskoncentrationer. Zonen skal begrænses mest muligt til udledningspunktets umiddelbare nærhed. I lukkede kystvande bør zonen som udgangspunkt højst være 100 meter, mens fortyndingen afhænger af de konkrete forhold [1e921b99-e9c8-4d57-ae8e-5f9bfebba875#rs2]. I den sag manglede der oplysninger om baggrundskoncentrationer i havnebassinet, og afgørelsen blev ophævet og hjemvist. § 8, stk. 1, skelner ikke mellem, om miljøkvalitetskravet i forvejen er overholdt. Fordi der sker en faktisk opblanding, kan en blandingszone derfor udpeges, selvom grænseværdien allerede er overskredet [768b26c8-c515-4199-b877-a39961d977d4#rs5]. Er kravet allerede overskredet, må der dog ikke ske påvirkning af vandområdets opfyldelse af kravet uden for zonen. For at undgå forringelse må der heller ikke være en målbar koncentrationsstigning i zonens rand. En zone på 45 m var derfor utilstrækkelig, når der først ikke var målbar stigning efter 530 m. Nævnet tog ikke stilling til, om en større zone ville være tilstrækkeligt begrænset til udledningspunktets umiddelbare nærhed [768b26c8-c515-4199-b877-a39961d977d4#rs6]. Udfaldet afhænger således af oplysningsgrundlaget om baggrundskoncentrationer og af den faktiske udbredelse af koncentrationsstigningen. Praksis bygger på to afgørelser.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "768b26c8-c515-4199-b877-a39961d977d4#rs6",
     "1e921b99-e9c8-4d57-ae8e-5f9bfebba875#rs2"
@@ -68,11 +45,46 @@
     "768b26c8-c515-4199-b877-a39961d977d4#rs5"
    ],
    "afvigende": [],
-   "id": "pl-0cc5b85f5b7e83907475-2",
-   "periode_fra": "2021-12-14",
-   "periode_til": "2026-08-11",
-   "senest_bekraeftet": "2026-08-11",
-   "lovskift_efter": []
+   "id": "pl-0cc5b85f5b7e83907475-1"
+  },
+  {
+   "titel": "Blandingszoner for nationalt specifikke stoffer (fx zink) – forholdet til direktivet om miljøkvalitetskrav",
+   "gaeldende_praksis": "Nævnet forstår direktivet om miljøkvalitetskrav, herunder reglerne om blandingszoner i artikel 4, således, at det alene regulerer stofferne i bilag I, del A. Bekendtgørelsens § 8 omfatter derimod også nationalt specifikke stoffer som zink [ca555217-e22c-4151-8376-63b0efd7e971#rs5]. Medlemsstaterne kan efter direktivets 11. betragtning regulere andre stoffer nationalt under iagttagelse af fællesskabsbestemmelserne, herunder ved regler om blandingszoner. Nævnet har lagt vægt på, at hensynene svarer til hensynene for de prioriterede stoffer, og at muligheden udtrykkeligt fremgår af national ret [768b26c8-c515-4199-b877-a39961d977d4#rs4]. Der kan således udpeges blandingszoner for zink efter § 8 [768b26c8-c515-4199-b877-a39961d977d4#rs4].",
+   "udvikling": "I 2025 fastslog nævnet, at direktivets blandingszoneregler ikke gælder for zink, mens § 8 også omfatter nationalt specifikke stoffer. Nævnet bad i den forbindelse myndigheden overveje den retlige betydning heraf [ca555217-e22c-4151-8376-63b0efd7e971#rs5]. I 2026 tog nævnet udtrykkeligt stilling til, at national regulering, herunder udpegning af blandingszoner for zink, er forenelig med direktivet [768b26c8-c515-4199-b877-a39961d977d4#rs4].",
+   "styrke": "begyndende",
+   "ledende": [
+    "768b26c8-c515-4199-b877-a39961d977d4#rs4"
+   ],
+   "stoettende": [
+    "ca555217-e22c-4151-8376-63b0efd7e971#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-0cc5b85f5b7e83907475-2"
+  },
+  {
+   "titel": "Ingen fortynding eller påvirkningszone uden for § 8's anvendelsesområde (temperatur og almindeligt belastede separate regnvandsudledninger)",
+   "gaeldende_praksis": "Fortynding i recipienten kan kun indgå i vurderingen, hvis der er udpeget en blandingszone efter § 8. Uden for bekendtgørelsens anvendelsesområde kan der derfor ikke lægges vægt på fortynding [e0d44c6d-f56e-4a51-9ba1-ad4513132fd3#rs2]. Bekendtgørelsen gælder ikke for almindeligt belastede separate regnvandsudledninger, og kommunen kunne derfor ikke lægge vægt på fortynding i vandløbet [e0d44c6d-f56e-4a51-9ba1-ad4513132fd3#rs2]. Der er heller ikke hjemmel til i en udledningstilladelse at udlægge en termisk påvirkningszone, hvor temperaturen må overstige baggrundstemperaturen, så vurderingen kun foretages fra zonens rand. Miljøstyrelsens vejledning nr. 2/1983 udgør ikke hjemmel. Der kan heller ikke udpeges en blandingszone for temperatur efter § 8, allerede fordi temperatur ikke er et forurenende stof i tabel 3-5 i bilag 2 til miljømålsbekendtgørelsen [82c9fe81-9bce-4cb5-a6d7-f6762b150c65#rs1]. Afgørende er således, om udledningstypen og parameteren falder ind under § 8. Er det ikke tilfældet, skal påvirkningen vurderes uden reduktion for fortynding eller zone.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "82c9fe81-9bce-4cb5-a6d7-f6762b150c65#rs1",
+    "e0d44c6d-f56e-4a51-9ba1-ad4513132fd3#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-0cc5b85f5b7e83907475-3"
+  },
+  {
+   "titel": "Vilkår om måling af TBT i spildevand fra skibsværft",
+   "gaeldende_praksis": "I en sag om miljøgodkendelse af et skibsreparationsværft supplerede nævnet udledningsvilkåret med krav om måling af TBT. Det skete, selv om TBT-holdig bundmaling er forbudt, og virksomheden overgik til hydroblæsning. Nævnet lagde vægt på TBT's miljøskadelige virkning, usikkerheden om, hvornår alle skibe er fri for rester af gammel maling, og at TBT-indholdet i recipienten var stærkt forhøjet i forhold til miljøkvalitetskravene [fc749a68-de80-4748-801e-b78d5531eb3b#rs1]. Der er tale om en enkeltstående og konkret begrundet afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "fc749a68-de80-4748-801e-b78d5531eb3b#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-0cc5b85f5b7e83907475-4"
   }
  ]
 }

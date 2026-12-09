@@ -1,0 +1,87 @@
+{
+ "id": "pl-03cc59b77e8de752f4cd",
+ "gruppe": {
+  "navn": "bestemmelse:miljøvurderingsloven § 52",
+  "type": "bestemmelse",
+  "key": "miljøvurderingsloven § 52",
+  "klynge": null
+ },
+ "antal_udsagn": 7,
+ "input_ids": [
+  "1e643061-5a88-4629-87f8-74f203f7f191#rs1",
+  "40da083c-a622-4961-9634-e69f399d082c#rs1",
+  "5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1",
+  "7fcbddf7-01f6-44da-8970-83f1d572de7e#rs1",
+  "91ecea21-b3ec-4824-9629-5eaf6d70e101#rs1",
+  "ada69707-5546-48e8-8b93-3f51210b7236#rs1",
+  "f1bc26ad-2be5-4e3e-b573-702e6c522698#rs1"
+ ],
+ "input_hash": "3807e148d4e354dc",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 3934,
+  "output_tokens": 2383,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Hvornår en klage er indgivet – tilgængelighed for myndigheden i klageportalen\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at klagefristen efter miljøvurderingsloven er 4 uger fra offentliggørelsen, og at en klage anses for indgivet, når den er tilgængelig for den myndighed, der har truffet afgørelsen [7fcbddf7-01f6-44da-8970-83f1d572de7e#rs1] [1e643061-5a88-4629-87f8-74f203f7f191#rs1] [91ecea21-b3ec-4824-9629-5eaf6d70e101#rs1]. Afgørende er, om klagen er færdiggjort i klageportalen inden fristens udløb. En klage, der blot er oprettet, men først færdiggøres efter fristens udløb, er ikke tilgængelig for myndigheden i tide og afvises som for sent indgivet [7fcbddf7-01f6-44da-8970-83f1d572de7e#rs1]. Omvendt er en klage over en § 25-tilladelse rettidig, når den er indgivet via klageportalen og dermed tilgængelig for kommunen før fristens udløb. Det gælder, selv om klagen samtidig retter sig mod plangrundlaget, først senere oversendes fra Planklagenævnet og først efter nævnets anmodning oprettes som klage til nævnet, når klager opretter den inden for den frist, nævnet har fastsat [1e643061-5a88-4629-87f8-74f203f7f191#rs1] [91ecea21-b3ec-4824-9629-5eaf6d70e101#rs1]. Praksis er konsistent, men bygger på få afgørelser. De to sager om klager, der også omfatter plangrundlaget, har næsten identiske fakta.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"7fcbddf7-01f6-44da-8970-83f1d572de7e#rs1\",\"91ecea21-b3ec-4824-9629-5eaf6d70e101#rs1\"],\"stoettende\":[\"1e643061-5a88-4629-87f8-74f203f7f191#rs1\"],\"afvigende\":[]},{\"titel\":\"Klagefrist for indirekte afgørelser om, at et projekt ikke er omfattet af miljøvurderingsloven\",\"gaeldende_praksis\":\"Miljøvurderingsloven fastsætter ikke en klagefrist for afgørelser om, at et projekt ikke er omfattet af loven. Nævnet anvender derfor 4-ugers fristen i forretningsordenens § 7, stk. 1, regnet fra afgørelsens meddelelse [40da083c-a622-4961-9634-e69f399d082c#rs1] [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1]. Ved indirekte afgørelser fastlægger nævnet konkret, hvornår afgørelsen senest er truffet. Det kan være datoen for kommunens tilkendegivelse [40da083c-a622-4961-9634-e69f399d082c#rs1]. Er afgørelsen truffet i forbindelse med en landzonetilladelse, anses den senest for truffet ved meddelelsen af tilladelsen. Er tilladelsen offentligt bekendtgjort, regnes fristen fra bekendtgørelsen [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1]. I begge sager blev klagen indgivet måneder til år efter fristens udløb og afvist. Praksis er konsistent, men sparsom, og tidspunktet for den indirekte afgørelse afhænger af de konkrete forhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1\",\"40da083c-a622-4961-9634-e69f399d082c#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Ingen påklagelig afgørelse, når myndigheden ikke fastholder afgørelsen, og forslaget er bortfaldet\",\"gaeldende_praksis\":\"Det er en forudsætning for nævnets behandling, at der foreligger en afgørelse truffet af 1. instansmyndigheden efter en lov, som nævnet er klageinstans for. Nævnet afviste en klage over en afgørelse om ikke pligt til miljøvurdering af et forslag til fællesregulativ. Kommunen havde tilkendegivet, at den ville hjemkalde afgørelsen, og bekræftet, at forslaget var bortfaldet og ikke ville blive vedtaget. Der forelå derfor ikke længere en afgørelse, der kunne påklages [f1bc26ad-2be5-4e3e-b573-702e6c522698#rs1]. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"f1bc26ad-2be5-4e3e-b573-702e6c522698#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Digital kommunikation via klageportalen og genoptagelse\",\"gaeldende_praksis\":\"Kommunikation om klagesager skal ske via digital selvbetjening. Nævnet fandt ikke, at der var begået en sagsbehandlingsfejl, der kunne begrunde genoptagelse, når klager var orienteret om en høring på klageportalen ved en notifikation til den mailadresse, klager selv havde oplyst [ada69707-5546-48e8-8b93-3f51210b7236#rs1]. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"ada69707-5546-48e8-8b93-3f51210b7236#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Hvornår en klage er indgivet – tilgængelighed for myndigheden i klageportalen",
+   "gaeldende_praksis": "Nævnet lægger til grund, at klagefristen efter miljøvurderingsloven er 4 uger fra offentliggørelsen, og at en klage anses for indgivet, når den er tilgængelig for den myndighed, der har truffet afgørelsen [7fcbddf7-01f6-44da-8970-83f1d572de7e#rs1] [1e643061-5a88-4629-87f8-74f203f7f191#rs1] [91ecea21-b3ec-4824-9629-5eaf6d70e101#rs1]. Afgørende er, om klagen er færdiggjort i klageportalen inden fristens udløb. En klage, der blot er oprettet, men først færdiggøres efter fristens udløb, er ikke tilgængelig for myndigheden i tide og afvises som for sent indgivet [7fcbddf7-01f6-44da-8970-83f1d572de7e#rs1]. Omvendt er en klage over en § 25-tilladelse rettidig, når den er indgivet via klageportalen og dermed tilgængelig for kommunen før fristens udløb. Det gælder, selv om klagen samtidig retter sig mod plangrundlaget, først senere oversendes fra Planklagenævnet og først efter nævnets anmodning oprettes som klage til nævnet, når klager opretter den inden for den frist, nævnet har fastsat [1e643061-5a88-4629-87f8-74f203f7f191#rs1] [91ecea21-b3ec-4824-9629-5eaf6d70e101#rs1]. Praksis er konsistent, men bygger på få afgørelser. De to sager om klager, der også omfatter plangrundlaget, har næsten identiske fakta.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "7fcbddf7-01f6-44da-8970-83f1d572de7e#rs1",
+    "91ecea21-b3ec-4824-9629-5eaf6d70e101#rs1"
+   ],
+   "stoettende": [
+    "1e643061-5a88-4629-87f8-74f203f7f191#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-03cc59b77e8de752f4cd-1"
+  },
+  {
+   "titel": "Klagefrist for indirekte afgørelser om, at et projekt ikke er omfattet af miljøvurderingsloven",
+   "gaeldende_praksis": "Miljøvurderingsloven fastsætter ikke en klagefrist for afgørelser om, at et projekt ikke er omfattet af loven. Nævnet anvender derfor 4-ugers fristen i forretningsordenens § 7, stk. 1, regnet fra afgørelsens meddelelse [40da083c-a622-4961-9634-e69f399d082c#rs1] [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1]. Ved indirekte afgørelser fastlægger nævnet konkret, hvornår afgørelsen senest er truffet. Det kan være datoen for kommunens tilkendegivelse [40da083c-a622-4961-9634-e69f399d082c#rs1]. Er afgørelsen truffet i forbindelse med en landzonetilladelse, anses den senest for truffet ved meddelelsen af tilladelsen. Er tilladelsen offentligt bekendtgjort, regnes fristen fra bekendtgørelsen [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1]. I begge sager blev klagen indgivet måneder til år efter fristens udløb og afvist. Praksis er konsistent, men sparsom, og tidspunktet for den indirekte afgørelse afhænger af de konkrete forhold.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1",
+    "40da083c-a622-4961-9634-e69f399d082c#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-03cc59b77e8de752f4cd-2"
+  },
+  {
+   "titel": "Ingen påklagelig afgørelse, når myndigheden ikke fastholder afgørelsen, og forslaget er bortfaldet",
+   "gaeldende_praksis": "Det er en forudsætning for nævnets behandling, at der foreligger en afgørelse truffet af 1. instansmyndigheden efter en lov, som nævnet er klageinstans for. Nævnet afviste en klage over en afgørelse om ikke pligt til miljøvurdering af et forslag til fællesregulativ. Kommunen havde tilkendegivet, at den ville hjemkalde afgørelsen, og bekræftet, at forslaget var bortfaldet og ikke ville blive vedtaget. Der forelå derfor ikke længere en afgørelse, der kunne påklages [f1bc26ad-2be5-4e3e-b573-702e6c522698#rs1]. Linjen bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "f1bc26ad-2be5-4e3e-b573-702e6c522698#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-03cc59b77e8de752f4cd-3"
+  },
+  {
+   "titel": "Digital kommunikation via klageportalen og genoptagelse",
+   "gaeldende_praksis": "Kommunikation om klagesager skal ske via digital selvbetjening. Nævnet fandt ikke, at der var begået en sagsbehandlingsfejl, der kunne begrunde genoptagelse, når klager var orienteret om en høring på klageportalen ved en notifikation til den mailadresse, klager selv havde oplyst [ada69707-5546-48e8-8b93-3f51210b7236#rs1]. Linjen bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "ada69707-5546-48e8-8b93-3f51210b7236#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-03cc59b77e8de752f4cd-4"
+  }
+ ]
+}

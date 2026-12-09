@@ -1,0 +1,86 @@
+{
+ "id": "pl-be10a517918dbcb12a15",
+ "gruppe": {
+  "navn": "bestemmelse:mfkn-loven § 22",
+  "type": "bestemmelse",
+  "key": "mfkn-loven § 22",
+  "klynge": null
+ },
+ "antal_udsagn": 8,
+ "input_ids": [
+  "40da083c-a622-4961-9634-e69f399d082c#rs1",
+  "5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1",
+  "5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs1",
+  "61318d8a-8efa-46e5-943a-7bbabf50d388#rs1",
+  "7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1",
+  "914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs1",
+  "c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs1",
+  "fc33fb37-9c80-4fd6-b025-aa825a88adc8#rs1"
+ ],
+ "input_hash": "85dc6b7351085e91",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 4615,
+  "output_tokens": 3243,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Klagefrist for afgørelser om, at et projekt eller en plan ikke er omfattet af miljøvurderingsloven\",\"gaeldende_praksis\":\"Nævnet lægger fast til grund, at miljøvurderingsloven ikke fastsætter en klagefrist for afgørelser om, at et projekt eller en plan ikke er omfattet af loven. Derfor anvendes den generelle 4-ugers frist i nævnets forretningsorden (§ 7, stk. 1) [fc33fb37-9c80-4fd6-b025-aa825a88adc8#rs1] [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs1] [40da083c-a622-4961-9634-e69f399d082c#rs1] [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1] [61318d8a-8efa-46e5-943a-7bbabf50d388#rs1] [7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs1] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs1]. Det gælder både for projekter og for planer [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs1]. Fristen regnes fra afgørelsens meddelelse, men er afgørelsen offentligt bekendtgjort, regnes den altid fra bekendtgørelsen [fc33fb37-9c80-4fd6-b025-aa825a88adc8#rs1] [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs1]. Det gælder også, når den indirekte afgørelse er knyttet til en offentligt bekendtgjort landzonetilladelse [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1]. Det afgørende for udfaldet er alene, om klagen er indgivet inden for 4 uger fra det relevante tidspunkt. I alle sagerne var klagen indgivet måneder eller år efter fristens udløb, og den blev afvist. I et enkelt tilfælde var overskridelsen dog kun på én dag (frist 19. august 2024, men klagen indgivet langt senere – her januar 2025) [40da083c-a622-4961-9634-e69f399d082c#rs1].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"fc33fb37-9c80-4fd6-b025-aa825a88adc8#rs1\",\"5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs1\",\"7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1\"],\"stoettende\":[\"40da083c-a622-4961-9634-e69f399d082c#rs1\",\"5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1\",\"61318d8a-8efa-46e5-943a-7bbabf50d388#rs1\",\"914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs1\",\"c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs1\"],\"afvigende\":[]},{\"titel\":\"Tidspunktet for en indirekte afgørelse om, at der ikke er tale om et projekt efter miljøvurderingsloven\",\"gaeldende_praksis\":\"Kommunen har undertiden ikke truffet en udtrykkelig afgørelse efter miljøvurderingsloven (fx efter § 21 eller § 25). I disse tilfælde anser nævnet en indirekte afgørelse om, at der ikke er tale om et projekt i lovens forstand, for truffet senest samtidig med kommunens tilladelse eller afgørelse om selve projektet. Klagefristen løber fra dette tidspunkt [61318d8a-8efa-46e5-943a-7bbabf50d388#rs1] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs1]. Nævnet har knyttet tidspunktet til forskellige typer af tilladelser og afgørelser:\\n- en byggetilladelse [61318d8a-8efa-46e5-943a-7bbabf50d388#rs1] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs1] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs1];\\n- en landzonetilladelse, hvor fristen regnes fra den offentlige bekendtgørelse [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1];\\n- en afgørelse om jordforbedring [7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1];\\n- kommunens tilkendegivelse om projektet [40da083c-a622-4961-9634-e69f399d082c#rs1].\\nKræver projektet flere tilladelser på forskellige tidspunkter, regnes fristen fra den første relevante tilladelse (byggetilladelsen). Det gælder også for dele af projektet, der først senere får særskilt tilladelse, som udledning af kølevand [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs1]. Det afgørende faktum er således datoen for kommunens første tilladelse eller afgørelse vedrørende projektet. Den senere særskilte tilladelse åbner ikke en ny frist for spørgsmålet om, hvorvidt der er tale om et projekt. Det sidste bygger dog på én afgørelse.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs1\",\"61318d8a-8efa-46e5-943a-7bbabf50d388#rs1\",\"5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1\"],\"stoettende\":[\"c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs1\",\"7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1\",\"40da083c-a622-4961-9634-e69f399d082c#rs1\"],\"afvigende\":[]},{\"titel\":\"Adgang til at se bort fra overskridelse af klagefristen\",\"gaeldende_praksis\":\"Nævnet har betegnet sin praksis om klagefrister som restriktiv. Der kan kun i særlige tilfælde ses bort fra en overskridelse. Ved vurderingen kan der lægges vægt på bl.a.:\\n- overskridelsens længde;\\n- undskyldelige omstændigheder, herunder om der er givet korrekt klagevejledning;\\n- hensynet til parter med modstående interesser.\\nEn overskridelse på over to år kunne ikke tilsidesættes, når klager ikke havde anført særlige forhold [7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1]. Praksis er sparsom, da kun én afgørelse i udvalget behandler spørgsmålet udtrykkeligt. I de øvrige sager blev klagerne afvist som for sent indgivet uden selvstændig drøftelse af dispensation.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Klagefrist for afgørelser om, at et projekt eller en plan ikke er omfattet af miljøvurderingsloven",
+   "gaeldende_praksis": "Nævnet lægger fast til grund, at miljøvurderingsloven ikke fastsætter en klagefrist for afgørelser om, at et projekt eller en plan ikke er omfattet af loven. Derfor anvendes den generelle 4-ugers frist i nævnets forretningsorden (§ 7, stk. 1) [fc33fb37-9c80-4fd6-b025-aa825a88adc8#rs1] [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs1] [40da083c-a622-4961-9634-e69f399d082c#rs1] [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1] [61318d8a-8efa-46e5-943a-7bbabf50d388#rs1] [7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs1] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs1]. Det gælder både for projekter og for planer [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs1]. Fristen regnes fra afgørelsens meddelelse, men er afgørelsen offentligt bekendtgjort, regnes den altid fra bekendtgørelsen [fc33fb37-9c80-4fd6-b025-aa825a88adc8#rs1] [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs1]. Det gælder også, når den indirekte afgørelse er knyttet til en offentligt bekendtgjort landzonetilladelse [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1]. Det afgørende for udfaldet er alene, om klagen er indgivet inden for 4 uger fra det relevante tidspunkt. I alle sagerne var klagen indgivet måneder eller år efter fristens udløb, og den blev afvist. I et enkelt tilfælde var overskridelsen dog kun på én dag (frist 19. august 2024, men klagen indgivet langt senere – her januar 2025) [40da083c-a622-4961-9634-e69f399d082c#rs1].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "fc33fb37-9c80-4fd6-b025-aa825a88adc8#rs1",
+    "5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs1",
+    "7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1"
+   ],
+   "stoettende": [
+    "40da083c-a622-4961-9634-e69f399d082c#rs1",
+    "5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1",
+    "61318d8a-8efa-46e5-943a-7bbabf50d388#rs1",
+    "914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs1",
+    "c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-be10a517918dbcb12a15-1"
+  },
+  {
+   "titel": "Tidspunktet for en indirekte afgørelse om, at der ikke er tale om et projekt efter miljøvurderingsloven",
+   "gaeldende_praksis": "Kommunen har undertiden ikke truffet en udtrykkelig afgørelse efter miljøvurderingsloven (fx efter § 21 eller § 25). I disse tilfælde anser nævnet en indirekte afgørelse om, at der ikke er tale om et projekt i lovens forstand, for truffet senest samtidig med kommunens tilladelse eller afgørelse om selve projektet. Klagefristen løber fra dette tidspunkt [61318d8a-8efa-46e5-943a-7bbabf50d388#rs1] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs1]. Nævnet har knyttet tidspunktet til forskellige typer af tilladelser og afgørelser:\n- en byggetilladelse [61318d8a-8efa-46e5-943a-7bbabf50d388#rs1] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs1] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs1];\n- en landzonetilladelse, hvor fristen regnes fra den offentlige bekendtgørelse [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1];\n- en afgørelse om jordforbedring [7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1];\n- kommunens tilkendegivelse om projektet [40da083c-a622-4961-9634-e69f399d082c#rs1].\nKræver projektet flere tilladelser på forskellige tidspunkter, regnes fristen fra den første relevante tilladelse (byggetilladelsen). Det gælder også for dele af projektet, der først senere får særskilt tilladelse, som udledning af kølevand [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs1]. Det afgørende faktum er således datoen for kommunens første tilladelse eller afgørelse vedrørende projektet. Den senere særskilte tilladelse åbner ikke en ny frist for spørgsmålet om, hvorvidt der er tale om et projekt. Det sidste bygger dog på én afgørelse.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs1",
+    "61318d8a-8efa-46e5-943a-7bbabf50d388#rs1",
+    "5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs1"
+   ],
+   "stoettende": [
+    "c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs1",
+    "7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1",
+    "40da083c-a622-4961-9634-e69f399d082c#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-be10a517918dbcb12a15-2"
+  },
+  {
+   "titel": "Adgang til at se bort fra overskridelse af klagefristen",
+   "gaeldende_praksis": "Nævnet har betegnet sin praksis om klagefrister som restriktiv. Der kan kun i særlige tilfælde ses bort fra en overskridelse. Ved vurderingen kan der lægges vægt på bl.a.:\n- overskridelsens længde;\n- undskyldelige omstændigheder, herunder om der er givet korrekt klagevejledning;\n- hensynet til parter med modstående interesser.\nEn overskridelse på over to år kunne ikke tilsidesættes, når klager ikke havde anført særlige forhold [7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1]. Praksis er sparsom, da kun én afgørelse i udvalget behandler spørgsmålet udtrykkeligt. I de øvrige sager blev klagerne afvist som for sent indgivet uden selvstændig drøftelse af dispensation.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "7d9fe105-fe8c-4c95-8e6c-8e35a5e751fe#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-be10a517918dbcb12a15-3"
+  }
+ ]
+}

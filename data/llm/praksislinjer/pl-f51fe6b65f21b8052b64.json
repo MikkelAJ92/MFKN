@@ -8,45 +8,49 @@
  },
  "antal_udsagn": 3,
  "input_ids": [
+  "8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2",
   "a7b6db76-0441-4b1a-a23c-f18da5c313d3#rs2",
-  "a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1",
-  "8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2"
+  "a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1"
  ],
- "input_hash": "b7507cfc92af089e",
+ "input_hash": "a71d1ac0acb09202",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1705,
-  "output_tokens": 1222,
+  "input_tokens": 1849,
+  "output_tokens": 1549,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-08T14:40:33",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Klageadgang efter naturbeskyttelseslovens § 78, stk. 1 – krav om en påklagelig og aktuel afgørelse\",\"gaeldende_praksis\":\"Nævnet realitetsbehandler kun klager over administrative afgørelser i forvaltningsretlig forstand, dvs. retsakter, der fastsætter, hvad der er eller skal være ret i et foreliggende tilfælde. Foreligger der ikke en sådan afgørelse, afvises klagen [U2]. Ved vurderingen lægger nævnet vægt på klagens indhold, sagens materiale og myndighedens oplysning om, at der ikke er truffet afgørelse over for klager. I den konkrete sag angik klagen arbejder udført omkring 1989 uden angivelse af en konkret afgørelse [U2]. På samme linje afvises klager, når afgørelsen om tilladelses- eller dispensationskrav angår et uaktuelt projekt. Det gælder fx når der ikke er udarbejdet en ansøgning, og vejmyndigheden ikke ønsker at gennemføre ændringen [U3]. Endelig har nævnet lagt til grund, at en kommunes vurdering af, at en aktivitet ikke er i strid med en fredning og ikke kræver dispensation, er truffet som tilsynsmyndighed og efter § 78, stk. 1, ikke kan påklages. Det gælder også, når vurderingen kun er foretaget implicit i en tilladelse efter anden lovgivning [U1]. Afgørende er således, om der foreligger en konkret, aktuel afgørelse efter de bestemmelser, som klageadgangen omfatter, rettet mod et foreliggende tilfælde. Praksis er sparsom: hver af de tre varianter – tilsynsvurdering, manglende afgørelse og uaktuelt projekt – er kun belyst ved én afgørelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U2\",\"U3\"],\"stoettende\":[\"U1\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Krav om en aktuel afgørelse i forvaltningsretlig forstand som betingelse for realitetsbehandling\",\"gaeldende_praksis\":\"Nævnet behandler kun klager over administrative afgørelser i forvaltningsretlig forstand, dvs. retsakter, der fastsætter, hvad der er eller skal være ret i et foreliggende tilfælde. Foreligger der ikke en sådan afgørelse efter den relevante lovgivning, afvises klagen [a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1]. Nævnet ser på klagens indhold og sagens materiale og lægger vægt på myndighedens oplysning om, at der ikke er truffet afgørelse over for klager. Det gælder fx en klage over arbejder udført omkring 1989, hvor der ikke var nogen konkret afgørelse rettet mod klager, og hvor der ikke havde været korrespondance i mange år [a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1]. Selv når der formelt er truffet en afgørelse om, at et projekt vil kræve tilladelse efter vandløbsloven og dispensation fra naturbeskyttelseslovens § 3, afviser nævnet at realitetsbehandle klagen, hvis afgørelsen angår et uaktuelt projekt. Afgørende var, at der ikke var udarbejdet en ansøgning, og at vejmyndigheden ikke ønskede at gennemføre ændringen af vejafvandingen [8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2]. Praksis bygger på to afgørelser, der belyser hver sin side af kravet om en aktuel og konkret retsakt. Udfaldet afhænger af de konkrete oplysninger om, hvorvidt der foreligger en afgørelse og et aktuelt projekt.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2\",\"a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Kommunens tilsynsvurdering af, at fredningsdispensation ikke er påkrævet, kan ikke påklages (§ 78, stk. 1)\",\"gaeldende_praksis\":\"En kommunes vurdering af, at en aktivitet ikke er i strid med en fredning og derfor ikke kræver dispensation, er truffet som tilsynsmyndighed efter naturbeskyttelseslovens § 73. Efter § 78, stk. 1, kan en sådan afgørelse ikke påklages til nævnet, og klagen afvises [a7b6db76-0441-4b1a-a23c-f18da5c313d3#rs2]. Nævnet har lagt til grund, at vurderingen kan være foretaget implicit, fx i en tilladelse efter anden lovgivning. I sagen havde kommunen ikke meddelt fredningsdispensation, men implicit vurderet, at genbrug af kulslagge ved vejreparation lå inden for fredningens bestemmelser. At klageren mente, at kulslagge ikke er bygningsmateriale, førte ikke til realitetsbehandling [a7b6db76-0441-4b1a-a23c-f18da5c313d3#rs2]. Praksis hviler på en enkelt afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"a7b6db76-0441-4b1a-a23c-f18da5c313d3#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Klageadgang efter naturbeskyttelseslovens § 78, stk. 1 – krav om en påklagelig og aktuel afgørelse",
-   "gaeldende_praksis": "Nævnet realitetsbehandler kun klager over administrative afgørelser i forvaltningsretlig forstand, dvs. retsakter, der fastsætter, hvad der er eller skal være ret i et foreliggende tilfælde. Foreligger der ikke en sådan afgørelse, afvises klagen [a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1]. Ved vurderingen lægger nævnet vægt på klagens indhold, sagens materiale og myndighedens oplysning om, at der ikke er truffet afgørelse over for klager. I den konkrete sag angik klagen arbejder udført omkring 1989 uden angivelse af en konkret afgørelse [a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1]. På samme linje afvises klager, når afgørelsen om tilladelses- eller dispensationskrav angår et uaktuelt projekt. Det gælder fx når der ikke er udarbejdet en ansøgning, og vejmyndigheden ikke ønsker at gennemføre ændringen [8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2]. Endelig har nævnet lagt til grund, at en kommunes vurdering af, at en aktivitet ikke er i strid med en fredning og ikke kræver dispensation, er truffet som tilsynsmyndighed og efter § 78, stk. 1, ikke kan påklages. Det gælder også, når vurderingen kun er foretaget implicit i en tilladelse efter anden lovgivning [a7b6db76-0441-4b1a-a23c-f18da5c313d3#rs2]. Afgørende er således, om der foreligger en konkret, aktuel afgørelse efter de bestemmelser, som klageadgangen omfatter, rettet mod et foreliggende tilfælde. Praksis er sparsom: hver af de tre varianter – tilsynsvurdering, manglende afgørelse og uaktuelt projekt – er kun belyst ved én afgørelse.",
+   "titel": "Krav om en aktuel afgørelse i forvaltningsretlig forstand som betingelse for realitetsbehandling",
+   "gaeldende_praksis": "Nævnet behandler kun klager over administrative afgørelser i forvaltningsretlig forstand, dvs. retsakter, der fastsætter, hvad der er eller skal være ret i et foreliggende tilfælde. Foreligger der ikke en sådan afgørelse efter den relevante lovgivning, afvises klagen [a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1]. Nævnet ser på klagens indhold og sagens materiale og lægger vægt på myndighedens oplysning om, at der ikke er truffet afgørelse over for klager. Det gælder fx en klage over arbejder udført omkring 1989, hvor der ikke var nogen konkret afgørelse rettet mod klager, og hvor der ikke havde været korrespondance i mange år [a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1]. Selv når der formelt er truffet en afgørelse om, at et projekt vil kræve tilladelse efter vandløbsloven og dispensation fra naturbeskyttelseslovens § 3, afviser nævnet at realitetsbehandle klagen, hvis afgørelsen angår et uaktuelt projekt. Afgørende var, at der ikke var udarbejdet en ansøgning, og at vejmyndigheden ikke ønskede at gennemføre ændringen af vejafvandingen [8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2]. Praksis bygger på to afgørelser, der belyser hver sin side af kravet om en aktuel og konkret retsakt. Udfaldet afhænger af de konkrete oplysninger om, hvorvidt der foreligger en afgørelse og et aktuelt projekt.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1",
-    "8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2"
+    "8034433d-7a9c-48a8-b639-97f4a2dbb7cb#rs2",
+    "a967aa68-c045-406c-ad25-256d5e5a5bd7#rs1"
    ],
-   "stoettende": [
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-f51fe6b65f21b8052b64-1"
+  },
+  {
+   "titel": "Kommunens tilsynsvurdering af, at fredningsdispensation ikke er påkrævet, kan ikke påklages (§ 78, stk. 1)",
+   "gaeldende_praksis": "En kommunes vurdering af, at en aktivitet ikke er i strid med en fredning og derfor ikke kræver dispensation, er truffet som tilsynsmyndighed efter naturbeskyttelseslovens § 73. Efter § 78, stk. 1, kan en sådan afgørelse ikke påklages til nævnet, og klagen afvises [a7b6db76-0441-4b1a-a23c-f18da5c313d3#rs2]. Nævnet har lagt til grund, at vurderingen kan være foretaget implicit, fx i en tilladelse efter anden lovgivning. I sagen havde kommunen ikke meddelt fredningsdispensation, men implicit vurderet, at genbrug af kulslagge ved vejreparation lå inden for fredningens bestemmelser. At klageren mente, at kulslagge ikke er bygningsmateriale, førte ikke til realitetsbehandling [a7b6db76-0441-4b1a-a23c-f18da5c313d3#rs2]. Praksis hviler på en enkelt afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
     "a7b6db76-0441-4b1a-a23c-f18da5c313d3#rs2"
    ],
+   "stoettende": [],
    "afvigende": [],
-   "id": "pl-f51fe6b65f21b8052b64-1",
-   "periode_fra": "2013-07-03",
-   "periode_til": "2024-04-09",
-   "senest_bekraeftet": "2024-04-09",
-   "lovskift_efter": []
+   "id": "pl-f51fe6b65f21b8052b64-2"
   }
  ]
 }

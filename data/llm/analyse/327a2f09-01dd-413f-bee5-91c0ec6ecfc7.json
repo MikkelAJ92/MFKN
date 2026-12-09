@@ -38,7 +38,8 @@
   "udfald": "Stadfæstelse",
   "projekttype": "listevirksomhed (godkendelsespligtig industrivirksomhed)",
   "klagertyper": [
-   "ukendt"
+   "nabo",
+   "ansoeger"
   ],
   "retsspoergsmaal": [
    {
@@ -120,16 +121,14 @@
     {
      "raw": "miljøbeskyttelsesloven kapitel 5",
      "retsakt_key": "miljøbeskyttelsesloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "kap. 5",
+     "key": "miljøbeskyttelsesloven kap. 5"
     },
     {
      "raw": "godkendelsesbekendtgørelsen bilag 5 (afsnit 8)",
      "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 5",
+     "key": "miljøgodkendelsesbekendtgørelsen bilag 5"
     },
     {
      "raw": "bekendtgørelse nr. 904 af 26. august 2006 (overgangsbestemmelser)",
@@ -192,5 +191,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "llm:claude-haiku-5-5"
 }

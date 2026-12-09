@@ -1,0 +1,81 @@
+{
+ "id": "pl-9f11bf4c02e082cc0c2c",
+ "gruppe": {
+  "navn": "bestemmelse:jordvarmebekendtgørelsen § 23",
+  "type": "bestemmelse",
+  "key": "jordvarmebekendtgørelsen § 23",
+  "klynge": null
+ },
+ "antal_udsagn": 11,
+ "input_ids": [
+  "26a93faf-a21f-46a8-98b9-97192b9f5827#rs1",
+  "2849fef6-35f9-4859-b591-a300d1927f33#rs1",
+  "4966ad7c-a54d-496e-aa83-319dad8f668d#rs1",
+  "552bc837-7bb7-403f-92d3-3653d3310689#rs1",
+  "73ae609f-77d9-4cf4-bc7a-5f70960a20ac#rs1",
+  "948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1",
+  "95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1",
+  "ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1",
+  "b408999c-3f39-4321-a35a-cadc35287e8b#rs1",
+  "bd64c643-f059-4689-a8ac-d7f2da9c360c#rs3",
+  "cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1"
+ ],
+ "input_hash": "3864c735dd3657a4",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 6915,
+  "output_tokens": 3664,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Overgangsregler – verserende sager om jordvarmeanlæg afgøres efter den nye jordvarmebekendtgørelse\",\"gaeldende_praksis\":\"Nævnet anvender fast overgangsbestemmelsen i den nye jordvarmebekendtgørelse (bekendtgørelse nr. 1019 af 25. oktober 2009, i kraft 1. november 2009). Efter den færdigbehandles verserende sager, herunder klagesager, efter de nye regler. Det gælder også, når kommunens afgørelse er truffet efter den tidligere bekendtgørelse [4966ad7c-a54d-496e-aa83-319dad8f668d#rs1] [73ae609f-77d9-4cf4-bc7a-5f70960a20ac#rs1] [ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1] [cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1] [552bc837-7bb7-403f-92d3-3653d3310689#rs1] [26a93faf-a21f-46a8-98b9-97192b9f5827#rs1] [948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1] [95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1], og når klagen er indgivet før ikrafttrædelsen [2849fef6-35f9-4859-b591-a300d1927f33#rs1]. Nævnet prøver derfor sagen efter de nugældende afstandskrav og ikke efter de regler, kommunen anvendte [73ae609f-77d9-4cf4-bc7a-5f70960a20ac#rs1]. Nævnet kan selv tage stilling til, om der efter de nye regler kan meddeles tilladelse efter miljøbeskyttelseslovens § 19 [4966ad7c-a54d-496e-aa83-319dad8f668d#rs1]. Det kan også stadfæste kommunens afgørelse med ændret hjemmelsgrundlag [2849fef6-35f9-4859-b591-a300d1927f33#rs1]. Er ansøgningen modtaget efter ikrafttrædelsen, skal den nye bekendtgørelse anvendes. Den gamle bekendtgørelse skal kun anvendes, hvis sagen var afgjort før ikrafttrædelsen [b408999c-3f39-4321-a35a-cadc35287e8b#rs1]. Afgørende er alene, om sagen – i kommunen eller i klageinstansen – verserede ved ikrafttrædelsen. Princippet er bekræftet i en senere afgørelse fra 2013 [bd64c643-f059-4689-a8ac-d7f2da9c360c#rs3].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"4966ad7c-a54d-496e-aa83-319dad8f668d#rs1\",\"2849fef6-35f9-4859-b591-a300d1927f33#rs1\",\"b408999c-3f39-4321-a35a-cadc35287e8b#rs1\",\"bd64c643-f059-4689-a8ac-d7f2da9c360c#rs3\"],\"stoettende\":[\"73ae609f-77d9-4cf4-bc7a-5f70960a20ac#rs1\",\"ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1\",\"cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1\",\"552bc837-7bb7-403f-92d3-3653d3310689#rs1\",\"26a93faf-a21f-46a8-98b9-97192b9f5827#rs1\",\"948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1\",\"95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1\"],\"afvigende\":[]},{\"titel\":\"Hjemvisning når anlægget opfylder de nye afstandskrav, men kommunen har et uudøvet skøn efter § 8\",\"gaeldende_praksis\":\"Nævnet hjemviser sagen til kommunen til fornyet behandling efter de nye regler, når to betingelser er opfyldt. For det første skal en verserende klagesag efter overgangsbestemmelsen afgøres efter den nye bekendtgørelse, og anlægget skal opfylde de nye afstandskrav til vandforsyningsanlæg. For det andet skal kommunen efter den nye § 8 kunne skærpe afstandskravene eller fastsætte vilkår om særlig indretning for at beskytte vandforsyningsanlæg mod forurening. Begrundelsen er, at kommunen skal have mulighed for at udøve det skøn, som de nye regler tillægger den [ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1] [95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1] [552bc837-7bb7-403f-92d3-3653d3310689#rs1] [26a93faf-a21f-46a8-98b9-97192b9f5827#rs1] [948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1] [cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1]. Udfaldet afhænger ikke af afstanden eller af resultatet af kommunens oprindelige afgørelse. Der er hjemvist ved afstande fra 15 m til egen drikkevandsboring [948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1] over ca. 80 m og 160–220 m til almene vandværksboringer [cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1] [95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1] [ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1] [26a93faf-a21f-46a8-98b9-97192b9f5827#rs1] til 260–270 m inden for kildepladszonen til en stor kildeplads [552bc837-7bb7-403f-92d3-3653d3310689#rs1]. Der er også hjemvist både efter kommunale afslag og efter en meddelt dispensation [95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1]. Et yderligere eksempel på hjemvisning efter vurdering efter de nugældende afstandskrav foreligger, men her er grundlaget mindre udførligt beskrevet [73ae609f-77d9-4cf4-bc7a-5f70960a20ac#rs1]. Afgørelserne er stort set alle truffet i november 2009 i forbindelse med regelskiftet. Hjemvisning er ikke en automatisk følge af regelskiftet. I andre sager har nævnet selv vurderet sagen efter de nye regler eller stadfæstet med ændret hjemmel [4966ad7c-a54d-496e-aa83-319dad8f668d#rs1] [2849fef6-35f9-4859-b591-a300d1927f33#rs1]. Udsagnene oplyser dog ikke, om anlæggene i de sager opfyldte de nye afstandskrav. Afgrænsningen beror derfor på de konkrete forhold.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1\",\"95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1\",\"552bc837-7bb7-403f-92d3-3653d3310689#rs1\"],\"stoettende\":[\"26a93faf-a21f-46a8-98b9-97192b9f5827#rs1\",\"948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1\",\"cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1\",\"73ae609f-77d9-4cf4-bc7a-5f70960a20ac#rs1\"],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Overgangsregler – verserende sager om jordvarmeanlæg afgøres efter den nye jordvarmebekendtgørelse",
+   "gaeldende_praksis": "Nævnet anvender fast overgangsbestemmelsen i den nye jordvarmebekendtgørelse (bekendtgørelse nr. 1019 af 25. oktober 2009, i kraft 1. november 2009). Efter den færdigbehandles verserende sager, herunder klagesager, efter de nye regler. Det gælder også, når kommunens afgørelse er truffet efter den tidligere bekendtgørelse [4966ad7c-a54d-496e-aa83-319dad8f668d#rs1] [73ae609f-77d9-4cf4-bc7a-5f70960a20ac#rs1] [ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1] [cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1] [552bc837-7bb7-403f-92d3-3653d3310689#rs1] [26a93faf-a21f-46a8-98b9-97192b9f5827#rs1] [948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1] [95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1], og når klagen er indgivet før ikrafttrædelsen [2849fef6-35f9-4859-b591-a300d1927f33#rs1]. Nævnet prøver derfor sagen efter de nugældende afstandskrav og ikke efter de regler, kommunen anvendte [73ae609f-77d9-4cf4-bc7a-5f70960a20ac#rs1]. Nævnet kan selv tage stilling til, om der efter de nye regler kan meddeles tilladelse efter miljøbeskyttelseslovens § 19 [4966ad7c-a54d-496e-aa83-319dad8f668d#rs1]. Det kan også stadfæste kommunens afgørelse med ændret hjemmelsgrundlag [2849fef6-35f9-4859-b591-a300d1927f33#rs1]. Er ansøgningen modtaget efter ikrafttrædelsen, skal den nye bekendtgørelse anvendes. Den gamle bekendtgørelse skal kun anvendes, hvis sagen var afgjort før ikrafttrædelsen [b408999c-3f39-4321-a35a-cadc35287e8b#rs1]. Afgørende er alene, om sagen – i kommunen eller i klageinstansen – verserede ved ikrafttrædelsen. Princippet er bekræftet i en senere afgørelse fra 2013 [bd64c643-f059-4689-a8ac-d7f2da9c360c#rs3].",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "4966ad7c-a54d-496e-aa83-319dad8f668d#rs1",
+    "2849fef6-35f9-4859-b591-a300d1927f33#rs1",
+    "b408999c-3f39-4321-a35a-cadc35287e8b#rs1",
+    "bd64c643-f059-4689-a8ac-d7f2da9c360c#rs3"
+   ],
+   "stoettende": [
+    "73ae609f-77d9-4cf4-bc7a-5f70960a20ac#rs1",
+    "ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1",
+    "cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1",
+    "552bc837-7bb7-403f-92d3-3653d3310689#rs1",
+    "26a93faf-a21f-46a8-98b9-97192b9f5827#rs1",
+    "948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1",
+    "95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-9f11bf4c02e082cc0c2c-1"
+  },
+  {
+   "titel": "Hjemvisning når anlægget opfylder de nye afstandskrav, men kommunen har et uudøvet skøn efter § 8",
+   "gaeldende_praksis": "Nævnet hjemviser sagen til kommunen til fornyet behandling efter de nye regler, når to betingelser er opfyldt. For det første skal en verserende klagesag efter overgangsbestemmelsen afgøres efter den nye bekendtgørelse, og anlægget skal opfylde de nye afstandskrav til vandforsyningsanlæg. For det andet skal kommunen efter den nye § 8 kunne skærpe afstandskravene eller fastsætte vilkår om særlig indretning for at beskytte vandforsyningsanlæg mod forurening. Begrundelsen er, at kommunen skal have mulighed for at udøve det skøn, som de nye regler tillægger den [ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1] [95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1] [552bc837-7bb7-403f-92d3-3653d3310689#rs1] [26a93faf-a21f-46a8-98b9-97192b9f5827#rs1] [948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1] [cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1]. Udfaldet afhænger ikke af afstanden eller af resultatet af kommunens oprindelige afgørelse. Der er hjemvist ved afstande fra 15 m til egen drikkevandsboring [948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1] over ca. 80 m og 160–220 m til almene vandværksboringer [cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1] [95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1] [ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1] [26a93faf-a21f-46a8-98b9-97192b9f5827#rs1] til 260–270 m inden for kildepladszonen til en stor kildeplads [552bc837-7bb7-403f-92d3-3653d3310689#rs1]. Der er også hjemvist både efter kommunale afslag og efter en meddelt dispensation [95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1]. Et yderligere eksempel på hjemvisning efter vurdering efter de nugældende afstandskrav foreligger, men her er grundlaget mindre udførligt beskrevet [73ae609f-77d9-4cf4-bc7a-5f70960a20ac#rs1]. Afgørelserne er stort set alle truffet i november 2009 i forbindelse med regelskiftet. Hjemvisning er ikke en automatisk følge af regelskiftet. I andre sager har nævnet selv vurderet sagen efter de nye regler eller stadfæstet med ændret hjemmel [4966ad7c-a54d-496e-aa83-319dad8f668d#rs1] [2849fef6-35f9-4859-b591-a300d1927f33#rs1]. Udsagnene oplyser dog ikke, om anlæggene i de sager opfyldte de nye afstandskrav. Afgrænsningen beror derfor på de konkrete forhold.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "ad7c0fad-bf7b-47af-b99e-9e216ef09cf2#rs1",
+    "95c9b5ec-7fd5-4694-9f00-264d5e1b4024#rs1",
+    "552bc837-7bb7-403f-92d3-3653d3310689#rs1"
+   ],
+   "stoettende": [
+    "26a93faf-a21f-46a8-98b9-97192b9f5827#rs1",
+    "948ec3b7-65ad-48fe-99f7-ae59f2cc68c0#rs1",
+    "cf40b5fe-4f56-4d81-a12b-ff65f866571e#rs1",
+    "73ae609f-77d9-4cf4-bc7a-5f70960a20ac#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-9f11bf4c02e082cc0c2c-2"
+  }
+ ]
+}

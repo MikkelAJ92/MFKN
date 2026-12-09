@@ -38,7 +38,9 @@
   "udfald": "Stadfæstelse",
   "projekttype": "jagtskydebane",
   "klagertyper": [
-   "ukendt"
+   "nabo",
+   "forening",
+   "borger"
   ],
   "retsspoergsmaal": [
    {
@@ -122,16 +124,14 @@
     {
      "raw": "miljøbeskyttelsesloven kapitel 5",
      "retsakt_key": "miljøbeskyttelsesloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "kap. 5",
+     "key": "miljøbeskyttelsesloven kap. 5"
     },
     {
      "raw": "godkendelsesbekendtgørelsens bilag 5, afsnit 16",
      "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 5",
+     "key": "miljøgodkendelsesbekendtgørelsen bilag 5"
     },
     {
      "raw": "ændringsbekendtgørelsen § 2, stk. 5",
@@ -194,5 +194,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "llm:claude-haiku-5-5"
 }

@@ -12,57 +12,45 @@
   "64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs1",
   "64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2"
  ],
- "input_hash": "38be8de1a98f9b20",
+ "input_hash": "ccabbf10b80626d3",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1575,
-  "output_tokens": 2056,
+  "input_tokens": 1778,
+  "output_tokens": 1447,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Lempelse af afstandskravet mellem olietank og drikkevandsboring (§ 53 sammenholdt med § 28, stk. 1)\",\"gaeldende_praksis\":\"Nævnet har stadfæstet afslag på lempelse af afstandskravet i olietankbekendtgørelsens § 28, stk. 1, nr. 1, mellem olietankanlæg og drikkevandsboringer [4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1] [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2]. Efter § 53 kræver lempelse to ting: der skal foreligge et særligt tilfælde, og hensynet til vandforsyning og grundvandsbeskyttelse må ikke tale imod. Betingelserne gælder kumulativt [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2].\\n\\nNævnet har lagt Miljøstyrelsens opfattelse til grund på ét punkt: Udskiftning af en tank, der var lovligt etableret efter de dagældende afstandskrav, men som nu ligger for tæt på en drikkevandsboring, kan betragtes som et særligt tilfælde. Det er dog ikke i sig selv nok til at opnå lempelse [4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1].\\n\\nLempelse kan fx komme på tale ved særligt gode geologiske eller andre vandforsynings- og grundvandsbeskyttende forhold [4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1] [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2].\\n\\nAfgørende har været:\\n- afstanden mellem tank/anlæg og boring,\\n- boringens dybde,\\n- om der findes fysiske hindringer for, at olie ved uheld kan nå boringen og grundvandet.\\n\\nI begge sager talte grundvandshensynet imod lempelse. I den ene sag lå tanken meget tæt på en kun ca. 5,5 m dyb boring [4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1]. I den anden lå tank og rørføring ca. 7,5 m fra en ca. 13 m dyb boring [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2]. I ingen af sagerne var der fysiske hindringer.\\n\\nPraksis er sparsom. Den belyser kun afslag ved korte afstande og lave boringer uden beskyttende forhold. Der foreligger ingen afgørelse, hvor lempelse er meddelt, så det er uafklaret, hvilke konkrete forhold der er tilstrækkelige.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger alene på to afgørelser fra 2013, og der foreligger ingen nyere bekræftelse.\",\"ledende\":[\"64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2\",\"4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Indendørs tank og afstandskravets anvendelse på hele anlægget\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at en olietank kun er indendørs, hvis den er omfattet af en opvarmet bygnings ydervægge. En tank i en uopvarmet garage er derfor ikke indendørs. Det samme gælder, når rørføringen til oliefyret går udendørs [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs1].\\n\\nAfstandskravet til en indvindingsboring efter § 28, stk. 1, nr. 1, gælder for anlægget. Det vil sige tanken med det tilhørende rørsystem, så rørføringen indgår ved vurderingen af afstanden [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs1].\\n\\nAfgørende fakta var, at bygningen var uopvarmet, og at rørføringen lå udendørs.\\n\\nLinjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger på en enkelt afgørelse fra 2013 uden nyere bekræftelse.\",\"ledende\":[\"64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Lempelse af afstandskravet mellem olietank og drikkevandsboring\",\"gaeldende_praksis\":\"Nævnet anvender en todelt betingelse for lempelse af afstandskravet til drikkevandsboringer efter olietankbekendtgørelsens § 53. Der skal både foreligge et særligt tilfælde, og hensynet til vandforsyning og grundvandsbeskyttelse må ikke tale imod. Betingelserne er kumulative ('og') [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2]. Nævnet har lagt Miljøstyrelsens opfattelse til grund: Udskiftning af en tank, der var lovligt etableret efter de dagældende afstandskrav, men nu ligger for tæt på en drikkevandsboring, kan betragtes som et særligt tilfælde [4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1]. Lempelse kan fx ske ved særligt gode geologiske eller andre vandforsynings- og grundvandsbeskyttende forhold [4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1] [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2]. Udfaldet afgøres af tre forhold: afstanden mellem anlæg og boring, boringens dybde og om der er fysiske hindringer for, at olie ved uheld kan nå boringen og grundvandet. I begge sager blev lempelse nægtet. I den ene stod tanken meget tæt på en kun ca. 5,5 m dyb boring uden fysiske forhindringer [4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1]. I den anden lå tank og rørføring ca. 7,5 m fra en ca. 13 m dyb boring uden fysiske hindringer. Her blev lempelse afvist, uanset om der forelå et særligt tilfælde [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2]. Praksis er sparsom: Der foreligger kun to afgørelser, begge fra samme dato og begge med afslag. Der er ingen eksempler på, hvilke konkrete forhold der har ført til, at lempelse blev meddelt.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2\",\"4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Begrebet indendørs tank og afstandskravets anvendelse på anlægget\",\"gaeldende_praksis\":\"En olietank er kun indendørs, hvis den er omfattet af en opvarmet bygnings ydervægge. En tank i en uopvarmet garage er derfor ikke en indendørs tank. Afstandskravet på 25 meter til en indvindingsboring gælder for anlægget, dvs. tanken med det tilhørende rørsystem [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs1]. Det var afgørende, at tanken stod i en uopvarmet garage med udendørs rørføring til oliefyret i stuehuset. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Lempelse af afstandskravet mellem olietank og drikkevandsboring (§ 53 sammenholdt med § 28, stk. 1)",
-   "gaeldende_praksis": "Nævnet har stadfæstet afslag på lempelse af afstandskravet i olietankbekendtgørelsens § 28, stk. 1, nr. 1, mellem olietankanlæg og drikkevandsboringer [4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1] [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2]. Efter § 53 kræver lempelse to ting: der skal foreligge et særligt tilfælde, og hensynet til vandforsyning og grundvandsbeskyttelse må ikke tale imod. Betingelserne gælder kumulativt [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2].\n\nNævnet har lagt Miljøstyrelsens opfattelse til grund på ét punkt: Udskiftning af en tank, der var lovligt etableret efter de dagældende afstandskrav, men som nu ligger for tæt på en drikkevandsboring, kan betragtes som et særligt tilfælde. Det er dog ikke i sig selv nok til at opnå lempelse [4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1].\n\nLempelse kan fx komme på tale ved særligt gode geologiske eller andre vandforsynings- og grundvandsbeskyttende forhold [4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1] [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2].\n\nAfgørende har været:\n- afstanden mellem tank/anlæg og boring,\n- boringens dybde,\n- om der findes fysiske hindringer for, at olie ved uheld kan nå boringen og grundvandet.\n\nI begge sager talte grundvandshensynet imod lempelse. I den ene sag lå tanken meget tæt på en kun ca. 5,5 m dyb boring [4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1]. I den anden lå tank og rørføring ca. 7,5 m fra en ca. 13 m dyb boring [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2]. I ingen af sagerne var der fysiske hindringer.\n\nPraksis er sparsom. Den belyser kun afslag ved korte afstande og lave boringer uden beskyttende forhold. Der foreligger ingen afgørelse, hvor lempelse er meddelt, så det er uafklaret, hvilke konkrete forhold der er tilstrækkelige.",
+   "titel": "Lempelse af afstandskravet mellem olietank og drikkevandsboring",
+   "gaeldende_praksis": "Nævnet anvender en todelt betingelse for lempelse af afstandskravet til drikkevandsboringer efter olietankbekendtgørelsens § 53. Der skal både foreligge et særligt tilfælde, og hensynet til vandforsyning og grundvandsbeskyttelse må ikke tale imod. Betingelserne er kumulative ('og') [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2]. Nævnet har lagt Miljøstyrelsens opfattelse til grund: Udskiftning af en tank, der var lovligt etableret efter de dagældende afstandskrav, men nu ligger for tæt på en drikkevandsboring, kan betragtes som et særligt tilfælde [4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1]. Lempelse kan fx ske ved særligt gode geologiske eller andre vandforsynings- og grundvandsbeskyttende forhold [4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1] [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2]. Udfaldet afgøres af tre forhold: afstanden mellem anlæg og boring, boringens dybde og om der er fysiske hindringer for, at olie ved uheld kan nå boringen og grundvandet. I begge sager blev lempelse nægtet. I den ene stod tanken meget tæt på en kun ca. 5,5 m dyb boring uden fysiske forhindringer [4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1]. I den anden lå tank og rørføring ca. 7,5 m fra en ca. 13 m dyb boring uden fysiske hindringer. Her blev lempelse afvist, uanset om der forelå et særligt tilfælde [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2]. Praksis er sparsom: Der foreligger kun to afgørelser, begge fra samme dato og begge med afslag. Der er ingen eksempler på, hvilke konkrete forhold der har ført til, at lempelse blev meddelt.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger alene på to afgørelser fra 2013, og der foreligger ingen nyere bekræftelse.",
    "ledende": [
     "64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs2",
     "4d55dbf4-ed28-4ba5-9d87-9cdeb7b8f08f#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-cea18c35546bffe63c9b-1",
-   "periode_fra": "2013-04-22",
-   "periode_til": "2013-04-22",
-   "senest_bekraeftet": "2013-04-22",
-   "lovskift_efter": []
+   "id": "pl-cea18c35546bffe63c9b-1"
   },
   {
-   "titel": "Indendørs tank og afstandskravets anvendelse på hele anlægget",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at en olietank kun er indendørs, hvis den er omfattet af en opvarmet bygnings ydervægge. En tank i en uopvarmet garage er derfor ikke indendørs. Det samme gælder, når rørføringen til oliefyret går udendørs [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs1].\n\nAfstandskravet til en indvindingsboring efter § 28, stk. 1, nr. 1, gælder for anlægget. Det vil sige tanken med det tilhørende rørsystem, så rørføringen indgår ved vurderingen af afstanden [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs1].\n\nAfgørende fakta var, at bygningen var uopvarmet, og at rørføringen lå udendørs.\n\nLinjen bygger på én afgørelse.",
+   "titel": "Begrebet indendørs tank og afstandskravets anvendelse på anlægget",
+   "gaeldende_praksis": "En olietank er kun indendørs, hvis den er omfattet af en opvarmet bygnings ydervægge. En tank i en uopvarmet garage er derfor ikke en indendørs tank. Afstandskravet på 25 meter til en indvindingsboring gælder for anlægget, dvs. tanken med det tilhørende rørsystem [64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs1]. Det var afgørende, at tanken stod i en uopvarmet garage med udendørs rørføring til oliefyret i stuehuset. Praksis bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger på en enkelt afgørelse fra 2013 uden nyere bekræftelse.",
    "ledende": [
     "64bbea54-d4de-4f3f-9fb4-3fa8d7449f4e#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-cea18c35546bffe63c9b-2",
-   "periode_fra": "2013-04-22",
-   "periode_til": "2013-04-22",
-   "senest_bekraeftet": "2013-04-22",
-   "lovskift_efter": []
+   "id": "pl-cea18c35546bffe63c9b-2"
   }
  ]
 }

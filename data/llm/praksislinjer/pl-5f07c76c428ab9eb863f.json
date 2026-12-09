@@ -6,63 +6,54 @@
   "key": "miljøaktivitetsbekendtgørelsen § 17",
   "klynge": null
  },
- "antal_udsagn": 3,
+ "antal_udsagn": 4,
  "input_ids": [
-  "a3808c32-9713-48cb-8392-df6452779a34#rs1",
+  "80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1",
   "82ba49c5-07ab-40ee-8079-cf0caea96aed#rs1",
-  "82ba49c5-07ab-40ee-8079-cf0caea96aed#rs2"
+  "82ba49c5-07ab-40ee-8079-cf0caea96aed#rs2",
+  "a3808c32-9713-48cb-8392-df6452779a34#rs1"
  ],
- "input_hash": "c62fb21346153ad3",
+ "input_hash": "d51dceb7bbe270ef",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1531,
-  "output_tokens": 1485,
+  "input_tokens": 2152,
+  "output_tokens": 1720,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Klageadgang over kommunens afgørelser om (undladelse af) påbud efter miljøaktivitetsbekendtgørelsens § 17\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at kommunalbestyrelsens afgørelser efter bekendtgørelsen om miljøregulering af visse aktiviteter ikke kan påklages til anden administrativ myndighed (bekendtgørelsens § 19, stk. 1). Klager over sådanne afgørelser afvises derfor [a3808c32-9713-48cb-8392-df6452779a34#rs1] [82ba49c5-07ab-40ee-8079-cf0caea96aed#rs1]. Det gælder også, når kommunen har besluttet ikke at meddele påbud. Det er sket både ved støj fra et ventilationsanlæg (emhætte) på en privat ejendom, hvor kommunen ikke fandt grundlag for påbud efter § 17, stk. 2 [a3808c32-9713-48cb-8392-df6452779a34#rs1], og ved ikke-erhvervsmæssig brug af støjende motordrevne redskaber efter § 17, stk. 1, hvor kommunen kun havde anbefalet støjdæmpende foranstaltninger [82ba49c5-07ab-40ee-8079-cf0caea96aed#rs1]. Afgørende er, om forholdet falder ind under bekendtgørelsens regulering. Er det tilfældet, afviser nævnet uden at tage stilling til sagens indhold. Praksis bygger på to afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2012, og praksis er ikke bekræftet siden.\",\"ledende\":[\"82ba49c5-07ab-40ee-8079-cf0caea96aed#rs1\",\"a3808c32-9713-48cb-8392-df6452779a34#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Afgrænsning af ikke-erhvervsmæssig anvendelse af støjende motordrevne redskaber (brændeopskæring)\",\"gaeldende_praksis\":\"Ved vurderingen af, om brændeopskæring er ikke-erhvervsmæssig anvendelse af støjende motordrevne redskaber efter § 17, stk. 1, har nævnet støttet sig på kommunens oplysninger. Det var oplyst, at der ikke skete salg af træ fra ejendommen, og at der ikke var registreret et CVR-nr. til en brændevirksomhed. På det grundlag lagde nævnet til grund, at aktiviteten var ikke-erhvervsmæssig og dermed omfattet af bekendtgørelsen [82ba49c5-07ab-40ee-8079-cf0caea96aed#rs2]. Praksis bygger på én afgørelse, hvor spørgsmålet kun blev behandlet supplerende. Det er derfor uklart, hvilke andre forhold der kan tillægges vægt, og hvor grænsen til erhvervsmæssig virksomhed går.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på en enkelt afgørelse fra 2012.\",\"ledende\":[\"82ba49c5-07ab-40ee-8079-cf0caea96aed#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:39",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Afgørelser efter miljøaktivitetsbekendtgørelsens § 17 kan ikke påklages – nævnet afviser klager over (manglende) påbud om støj fra private forhold\",\"gaeldende_praksis\":\"Nævnet afviser at behandle klager over kommunens afgørelser efter bekendtgørelse om miljøregulering af visse aktiviteter (miljøaktivitetsbekendtgørelsen), fordi afgørelser efter bekendtgørelsen ikke kan påklages til anden administrativ myndighed [80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1] [a3808c32-9713-48cb-8392-df6452779a34#rs1] [82ba49c5-07ab-40ee-8079-cf0caea96aed#rs1]. Klageadgangens afskæring er i en af afgørelserne henført til bekendtgørelsens § 19 [a3808c32-9713-48cb-8392-df6452779a34#rs1]. Afvisningen omfatter også kommunens beslutning om ikke at meddele påbud, herunder når kommunen ikke vil foretage sig yderligere [80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1], når kommunen har vurderet, at støjkilden ikke giver anledning til væsentlig forurening og derfor ikke giver grundlag for påbud efter § 17, stk. 2 [a3808c32-9713-48cb-8392-df6452779a34#rs1], og når kommunen nøjes med at anbefale støjdæmpende foranstaltninger frem for at meddele påbud [82ba49c5-07ab-40ee-8079-cf0caea96aed#rs1]. Afgørelserne angår støj fra ventilationsanlæg på private beboelsesejendomme (genvexanlæg og emhætte) efter § 17, stk. 2 [80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1] [a3808c32-9713-48cb-8392-df6452779a34#rs1] og ikke-erhvervsmæssig anvendelse af støjende motordrevne redskaber efter § 17, stk. 1 [82ba49c5-07ab-40ee-8079-cf0caea96aed#rs1]. Det afgørende for udfaldet er således, om forholdet falder ind under bekendtgørelsens § 17 – dvs. om der er tale om private/ikke-erhvervsmæssige forhold – idet klagen i så fald afvises uden realitetsprøvelse. Praksis er konsistent, men bygger på tre afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"82ba49c5-07ab-40ee-8079-cf0caea96aed#rs1\",\"a3808c32-9713-48cb-8392-df6452779a34#rs1\"],\"stoettende\":[\"80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1\"],\"afvigende\":[]},{\"titel\":\"Vurdering af om anvendelse af støjende motordrevne redskaber er ikke-erhvervsmæssig (§ 17, stk. 1)\",\"gaeldende_praksis\":\"Ved vurderingen af, om brændeopskæring på en ejendom er ikke-erhvervsmæssig anvendelse af støjende motordrevne redskaber omfattet af § 17, stk. 1, har nævnet lagt kommunens oplysninger om, at der ikke sker salg af træ fra ejendommen, og at der ikke er registreret et CVR-nr. til en brændevirksomhed, til grund og på dette grundlag fundet, at anvendelsen var ikke-erhvervsmæssig [82ba49c5-07ab-40ee-8079-cf0caea96aed#rs2]. Nævnet begrundede ikke vurderingen nærmere. Fraværet af salg og af CVR-registrering var således de afgørende fakta. Praksis er sparsom og består af en enkelt, supplerende bemærkning i en afvisningssag, og det er uafklaret, hvilken vægt andre forhold (fx omfang eller hyppighed af aktiviteten) ville have.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"82ba49c5-07ab-40ee-8079-cf0caea96aed#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Klageadgang over kommunens afgørelser om (undladelse af) påbud efter miljøaktivitetsbekendtgørelsens § 17",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at kommunalbestyrelsens afgørelser efter bekendtgørelsen om miljøregulering af visse aktiviteter ikke kan påklages til anden administrativ myndighed (bekendtgørelsens § 19, stk. 1). Klager over sådanne afgørelser afvises derfor [a3808c32-9713-48cb-8392-df6452779a34#rs1] [82ba49c5-07ab-40ee-8079-cf0caea96aed#rs1]. Det gælder også, når kommunen har besluttet ikke at meddele påbud. Det er sket både ved støj fra et ventilationsanlæg (emhætte) på en privat ejendom, hvor kommunen ikke fandt grundlag for påbud efter § 17, stk. 2 [a3808c32-9713-48cb-8392-df6452779a34#rs1], og ved ikke-erhvervsmæssig brug af støjende motordrevne redskaber efter § 17, stk. 1, hvor kommunen kun havde anbefalet støjdæmpende foranstaltninger [82ba49c5-07ab-40ee-8079-cf0caea96aed#rs1]. Afgørende er, om forholdet falder ind under bekendtgørelsens regulering. Er det tilfældet, afviser nævnet uden at tage stilling til sagens indhold. Praksis bygger på to afgørelser.",
+   "titel": "Afgørelser efter miljøaktivitetsbekendtgørelsens § 17 kan ikke påklages – nævnet afviser klager over (manglende) påbud om støj fra private forhold",
+   "gaeldende_praksis": "Nævnet afviser at behandle klager over kommunens afgørelser efter bekendtgørelse om miljøregulering af visse aktiviteter (miljøaktivitetsbekendtgørelsen), fordi afgørelser efter bekendtgørelsen ikke kan påklages til anden administrativ myndighed [80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1] [a3808c32-9713-48cb-8392-df6452779a34#rs1] [82ba49c5-07ab-40ee-8079-cf0caea96aed#rs1]. Klageadgangens afskæring er i en af afgørelserne henført til bekendtgørelsens § 19 [a3808c32-9713-48cb-8392-df6452779a34#rs1]. Afvisningen omfatter også kommunens beslutning om ikke at meddele påbud, herunder når kommunen ikke vil foretage sig yderligere [80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1], når kommunen har vurderet, at støjkilden ikke giver anledning til væsentlig forurening og derfor ikke giver grundlag for påbud efter § 17, stk. 2 [a3808c32-9713-48cb-8392-df6452779a34#rs1], og når kommunen nøjes med at anbefale støjdæmpende foranstaltninger frem for at meddele påbud [82ba49c5-07ab-40ee-8079-cf0caea96aed#rs1]. Afgørelserne angår støj fra ventilationsanlæg på private beboelsesejendomme (genvexanlæg og emhætte) efter § 17, stk. 2 [80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1] [a3808c32-9713-48cb-8392-df6452779a34#rs1] og ikke-erhvervsmæssig anvendelse af støjende motordrevne redskaber efter § 17, stk. 1 [82ba49c5-07ab-40ee-8079-cf0caea96aed#rs1]. Det afgørende for udfaldet er således, om forholdet falder ind under bekendtgørelsens § 17 – dvs. om der er tale om private/ikke-erhvervsmæssige forhold – idet klagen i så fald afvises uden realitetsprøvelse. Praksis er konsistent, men bygger på tre afgørelser.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2012, og praksis er ikke bekræftet siden.",
    "ledende": [
     "82ba49c5-07ab-40ee-8079-cf0caea96aed#rs1",
     "a3808c32-9713-48cb-8392-df6452779a34#rs1"
    ],
-   "stoettende": [],
+   "stoettende": [
+    "80f34031-acaa-45f6-ab36-ac1b4727cddb#rs1"
+   ],
    "afvigende": [],
-   "id": "pl-5f07c76c428ab9eb863f-1",
-   "periode_fra": "2010-06-24",
-   "periode_til": "2012-03-14",
-   "senest_bekraeftet": "2012-03-14",
-   "lovskift_efter": []
+   "id": "pl-5f07c76c428ab9eb863f-1"
   },
   {
-   "titel": "Afgrænsning af ikke-erhvervsmæssig anvendelse af støjende motordrevne redskaber (brændeopskæring)",
-   "gaeldende_praksis": "Ved vurderingen af, om brændeopskæring er ikke-erhvervsmæssig anvendelse af støjende motordrevne redskaber efter § 17, stk. 1, har nævnet støttet sig på kommunens oplysninger. Det var oplyst, at der ikke skete salg af træ fra ejendommen, og at der ikke var registreret et CVR-nr. til en brændevirksomhed. På det grundlag lagde nævnet til grund, at aktiviteten var ikke-erhvervsmæssig og dermed omfattet af bekendtgørelsen [82ba49c5-07ab-40ee-8079-cf0caea96aed#rs2]. Praksis bygger på én afgørelse, hvor spørgsmålet kun blev behandlet supplerende. Det er derfor uklart, hvilke andre forhold der kan tillægges vægt, og hvor grænsen til erhvervsmæssig virksomhed går.",
+   "titel": "Vurdering af om anvendelse af støjende motordrevne redskaber er ikke-erhvervsmæssig (§ 17, stk. 1)",
+   "gaeldende_praksis": "Ved vurderingen af, om brændeopskæring på en ejendom er ikke-erhvervsmæssig anvendelse af støjende motordrevne redskaber omfattet af § 17, stk. 1, har nævnet lagt kommunens oplysninger om, at der ikke sker salg af træ fra ejendommen, og at der ikke er registreret et CVR-nr. til en brændevirksomhed, til grund og på dette grundlag fundet, at anvendelsen var ikke-erhvervsmæssig [82ba49c5-07ab-40ee-8079-cf0caea96aed#rs2]. Nævnet begrundede ikke vurderingen nærmere. Fraværet af salg og af CVR-registrering var således de afgørende fakta. Praksis er sparsom og består af en enkelt, supplerende bemærkning i en afvisningssag, og det er uafklaret, hvilken vægt andre forhold (fx omfang eller hyppighed af aktiviteten) ville have.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på en enkelt afgørelse fra 2012.",
    "ledende": [
     "82ba49c5-07ab-40ee-8079-cf0caea96aed#rs2"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-5f07c76c428ab9eb863f-2",
-   "periode_fra": "2012-03-14",
-   "periode_til": "2012-03-14",
-   "senest_bekraeftet": "2012-03-14",
-   "lovskift_efter": []
+   "id": "pl-5f07c76c428ab9eb863f-2"
   }
  ]
 }

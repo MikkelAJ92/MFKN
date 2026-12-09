@@ -45,7 +45,10 @@
   "udfald": "Ophævelse; Stadfæstelse; Delvis ophævelse",
   "projekttype": "losseplads med mellemlager, sorteringsplads og jordkarteringsplads",
   "klagertyper": [
-   "ukendt"
+   "nabo",
+   "forening",
+   "virksomhed",
+   "borger"
   ],
   "retsspoergsmaal": [
    {
@@ -105,9 +108,8 @@
     {
      "raw": "godkendelsesbekendtgørelsen bilag 5, punkt K 105",
      "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 5",
+     "key": "miljøgodkendelsesbekendtgørelsen bilag 5"
     },
     {
      "raw": "godkendelsesbekendtgørelsen bilag 5, punkt K 212",
@@ -140,5 +142,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "llm:claude-haiku-5-5"
 }

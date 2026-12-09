@@ -39,7 +39,7 @@
   "udfald": "Ophævelse",
   "projekttype": "oplag af affaldsprodukter (aske, tasp, gødningsprodukter, perlit)",
   "klagertyper": [
-   "ukendt"
+   "nabo"
   ],
   "retsspoergsmaal": [
    {
@@ -107,9 +107,8 @@
     {
      "raw": "godkendelsesbekendtgørelsen bilag 2, punkt K212",
      "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 2",
+     "key": "miljøgodkendelsesbekendtgørelsen bilag 2"
     }
    ],
    "henvisninger": {
@@ -125,10 +124,9 @@
    "bestemmelser": [
     {
      "raw": "bekendtgørelse nr. 754 af 16. juni 2012 om gebyr for indbringelse af klager for Natur- og Miljøklagenævnet m.v. § 2, stk. 1",
-     "retsakt_key": null,
+     "retsakt_key": "gebyrbekendtgørelsen",
      "paragraf": "2",
-     "key": null,
-     "i_graf": false
+     "key": "gebyrbekendtgørelsen § 2"
     },
     {
      "raw": "bekendtgørelse nr. 132 af 30. januar 2017 § 3, stk. 4",
@@ -143,5 +141,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "regex"
 }

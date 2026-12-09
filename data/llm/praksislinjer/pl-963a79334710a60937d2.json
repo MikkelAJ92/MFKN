@@ -9,65 +9,53 @@
  "antal_udsagn": 5,
  "input_ids": [
   "0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1",
-  "70054678-2d3b-4407-b697-784e00698726#rs2",
-  "53227a29-5f0f-4b96-8ab7-f4480a71c798#rs5",
   "1fa0948b-a535-4d36-9371-32b1fa8b5806#rs1",
+  "53227a29-5f0f-4b96-8ab7-f4480a71c798#rs5",
+  "70054678-2d3b-4407-b697-784e00698726#rs2",
   "88150b40-d9f0-4b6c-85a5-7288353f87e2#rs2"
  ],
- "input_hash": "b698bcbdda3b3fd0",
+ "input_hash": "3254801a83a35386",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 2733,
-  "output_tokens": 1814,
+  "input_tokens": 2846,
+  "output_tokens": 1968,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-08T14:40:32",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Overgangsregel: verserende klagesager færdigbehandles efter den nugældende godkendelsesbekendtgørelse\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at verserende klagesager om godkendelse, der er indbragt den 1. januar 2016 eller senere, færdigbehandles efter den nugældende godkendelsesbekendtgørelse. Det gælder også, når den påklagede afgørelse er truffet efter de dagældende regler [U5] [U4]. Det samme gælder verserende klagesager efter deponeringsbekendtgørelsen [U5]. Konsekvensen er, at nævnet ved prøvelsen inddrager ny viden og nye retsforhold, der er opstået under klagesagen. Nævnet har således inddraget BAT-konklusioner, der først blev offentliggjort under klagesagens behandling (december 2023, klage indgivet i 2020), ved prøvelsen af en ansøgning om ændrede emissionsgrænseværdier [U4]. Overgangsreglen har også betydning for kompetencen ved hjemvisning. For havbrug nærmere end 1 sømil fra kysten blev en verserende sag færdigbehandlet efter den nugældende bekendtgørelse, og den fornyede behandling blev ved hjemvisning overført til Miljøstyrelsen, som efter de nye regler er godkendelsesmyndighed [U3]. Afgørende er tidspunktet for klagens indbringelse (1. januar 2016 eller senere), og at sagen stadig verserer ved nævnet. Praksis er sparsom og består af få, konsistente afgørelser. Udsagnene henviser skiftevis til § 65, stk. 3 [U3] og § 65, stk. 4 [U4] [U5]. Det kan afspejle forskellige versioner af bekendtgørelsen og er ikke udtryk for en ændret praksis.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U5\",\"U4\"],\"stoettende\":[\"U3\"],\"afvigende\":[]},{\"titel\":\"Basistilstandsrapport som betingelse for godkendelse af ændring af bilag 1-virksomhed\",\"gaeldende_praksis\":\"Efter godkendelsesbekendtgørelsens § 15, stk. 2, må godkendelse af en bilag 1-virksomhed, herunder af en udvidelse eller ændring, ikke meddeles, før godkendelsesmyndigheden har modtaget en basistilstandsrapport, der opfylder kravene i bilag 7. Det er en væsentlig retlig mangel at godkende uden en sådan rapport, og det fører til ophævelse og hjemvisning [U1] [U2]. Kravet kan ikke fraviges med henvisning til, at rapporten først udarbejdes ved en kommende revurdering, eller at udvidelsen ikke vil påvirke jord og grundvand [U1]. Det kan heller ikke fraviges med henvisning til, at de godkendte aktiviteter ikke indeholder anlægselementer, der vil besværliggøre udarbejdelsen af rapporten, eller at virksomheden er i færd med at udarbejde rapporten [U2]. Begge sager angik affaldsforbrændingsanlæg på bilag 1, og i den ene var det oplyst, at virksomheden bruger, fremstiller eller frigiver farlige stoffer [U2]. Praksis bygger på to afgørelser fra samme dato. Begge henviser til § 65, stk. 3, som en del af retsgrundlaget, men udsagnene uddyber ikke bestemmelsens betydning.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U1\",\"U2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Overgangsregel – verserende klagesager om godkendelse færdigbehandles efter den nugældende godkendelsesbekendtgørelse\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at verserende klagesager om godkendelse, der er indbragt den 1. januar 2016 eller senere, færdigbehandles efter den nugældende godkendelsesbekendtgørelse. Det gælder også, selv om den påklagede afgørelse er truffet efter de dagældende regler [88150b40-d9f0-4b6c-85a5-7288353f87e2#rs2] [1fa0948b-a535-4d36-9371-32b1fa8b5806#rs1]. Nævnet har tilsvarende anvendt de nugældende regler efter overgangsbestemmelserne i deponeringsbekendtgørelsen, hvor også denne var ændret efter klagens indgivelse [88150b40-d9f0-4b6c-85a5-7288353f87e2#rs2]. Følgen er, at nævnet prøver sagen på grundlag af retstilstanden og den viden, der foreligger på afgørelsestidspunktet i klagesagen. BAT-konklusioner, der først er offentliggjort under klagesagen, inddrages derfor som ny viden, selv om førsteinstansen traf afgørelse på grundlag af et tidligere BREF-dokument [1fa0948b-a535-4d36-9371-32b1fa8b5806#rs1]. De nugældende regler afgør også, hvilken myndighed der er kompetent ved hjemvisning. I en sag om et havbrug nærmere end 1 sømil fra kysten blev sagen således færdigbehandlet efter den nugældende bekendtgørelse, og den fornyede behandling blev overført til Miljøstyrelsen [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs5]. Afgørende fakta er, at klagen er indgivet den 1. januar 2016 eller senere og stadig verserer, da reglerne ændres. Udsagnene angiver ikke, hvordan klager indgivet før denne dato behandles.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"1fa0948b-a535-4d36-9371-32b1fa8b5806#rs1\",\"88150b40-d9f0-4b6c-85a5-7288353f87e2#rs2\"],\"stoettende\":[\"53227a29-5f0f-4b96-8ab7-f4480a71c798#rs5\"],\"afvigende\":[]},{\"titel\":\"Basistilstandsrapport skal foreligge, før en bilag 1-virksomhed godkendes til udvidelse eller ændring\",\"gaeldende_praksis\":\"Efter godkendelsesbekendtgørelsens § 15, stk. 2, må en bilag 1-virksomhed ikke godkendes, før godkendelsesmyndigheden har modtaget en basistilstandsrapport, der opfylder kravene i bilag 7. Det gælder også godkendelse af en udvidelse eller ændring. Nævnet anser det for en væsentlig retlig mangel at meddele godkendelse uden en sådan rapport, og afgørelsen ophæves og hjemvises [0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1] [70054678-2d3b-4407-b697-784e00698726#rs2]. Nævnet har afvist flere begrundelser for at fravige kravet: at udvidelsen ikke vil påvirke jord og grundvand, og at rapporten i stedet kan udarbejdes ved en kommende revurdering [0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1]; at de godkendte aktiviteter ikke indeholder anlægselementer, der vil besværliggøre udarbejdelsen af rapporten; og at virksomheden allerede var i gang med at udarbejde rapporten [70054678-2d3b-4407-b697-784e00698726#rs2]. Begge sager angik affaldsforbrændingsanlæg på bilag 1, listepunkt 5.2, og i den ene var det oplyst, at virksomheden bruger, fremstiller eller frigiver farlige stoffer. Praksis er sparsom: den består af to afgørelser truffet samme dag om samme anlægstype. Kravet fremstår dog ubetinget, og myndighedens konkrete vurdering af risiko eller praktiske forhold kan ikke begrunde en fravigelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"70054678-2d3b-4407-b697-784e00698726#rs2\",\"0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Overgangsregel: verserende klagesager færdigbehandles efter den nugældende godkendelsesbekendtgørelse",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at verserende klagesager om godkendelse, der er indbragt den 1. januar 2016 eller senere, færdigbehandles efter den nugældende godkendelsesbekendtgørelse. Det gælder også, når den påklagede afgørelse er truffet efter de dagældende regler [88150b40-d9f0-4b6c-85a5-7288353f87e2#rs2] [1fa0948b-a535-4d36-9371-32b1fa8b5806#rs1]. Det samme gælder verserende klagesager efter deponeringsbekendtgørelsen [88150b40-d9f0-4b6c-85a5-7288353f87e2#rs2]. Konsekvensen er, at nævnet ved prøvelsen inddrager ny viden og nye retsforhold, der er opstået under klagesagen. Nævnet har således inddraget BAT-konklusioner, der først blev offentliggjort under klagesagens behandling (december 2023, klage indgivet i 2020), ved prøvelsen af en ansøgning om ændrede emissionsgrænseværdier [1fa0948b-a535-4d36-9371-32b1fa8b5806#rs1]. Overgangsreglen har også betydning for kompetencen ved hjemvisning. For havbrug nærmere end 1 sømil fra kysten blev en verserende sag færdigbehandlet efter den nugældende bekendtgørelse, og den fornyede behandling blev ved hjemvisning overført til Miljøstyrelsen, som efter de nye regler er godkendelsesmyndighed [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs5]. Afgørende er tidspunktet for klagens indbringelse (1. januar 2016 eller senere), og at sagen stadig verserer ved nævnet. Praksis er sparsom og består af få, konsistente afgørelser. Udsagnene henviser skiftevis til § 65, stk. 3 [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs5] og § 65, stk. 4 [1fa0948b-a535-4d36-9371-32b1fa8b5806#rs1] [88150b40-d9f0-4b6c-85a5-7288353f87e2#rs2]. Det kan afspejle forskellige versioner af bekendtgørelsen og er ikke udtryk for en ændret praksis.",
+   "titel": "Overgangsregel – verserende klagesager om godkendelse færdigbehandles efter den nugældende godkendelsesbekendtgørelse",
+   "gaeldende_praksis": "Nævnet lægger til grund, at verserende klagesager om godkendelse, der er indbragt den 1. januar 2016 eller senere, færdigbehandles efter den nugældende godkendelsesbekendtgørelse. Det gælder også, selv om den påklagede afgørelse er truffet efter de dagældende regler [88150b40-d9f0-4b6c-85a5-7288353f87e2#rs2] [1fa0948b-a535-4d36-9371-32b1fa8b5806#rs1]. Nævnet har tilsvarende anvendt de nugældende regler efter overgangsbestemmelserne i deponeringsbekendtgørelsen, hvor også denne var ændret efter klagens indgivelse [88150b40-d9f0-4b6c-85a5-7288353f87e2#rs2]. Følgen er, at nævnet prøver sagen på grundlag af retstilstanden og den viden, der foreligger på afgørelsestidspunktet i klagesagen. BAT-konklusioner, der først er offentliggjort under klagesagen, inddrages derfor som ny viden, selv om førsteinstansen traf afgørelse på grundlag af et tidligere BREF-dokument [1fa0948b-a535-4d36-9371-32b1fa8b5806#rs1]. De nugældende regler afgør også, hvilken myndighed der er kompetent ved hjemvisning. I en sag om et havbrug nærmere end 1 sømil fra kysten blev sagen således færdigbehandlet efter den nugældende bekendtgørelse, og den fornyede behandling blev overført til Miljøstyrelsen [53227a29-5f0f-4b96-8ab7-f4480a71c798#rs5]. Afgørende fakta er, at klagen er indgivet den 1. januar 2016 eller senere og stadig verserer, da reglerne ændres. Udsagnene angiver ikke, hvordan klager indgivet før denne dato behandles.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "88150b40-d9f0-4b6c-85a5-7288353f87e2#rs2",
-    "1fa0948b-a535-4d36-9371-32b1fa8b5806#rs1"
+    "1fa0948b-a535-4d36-9371-32b1fa8b5806#rs1",
+    "88150b40-d9f0-4b6c-85a5-7288353f87e2#rs2"
    ],
    "stoettende": [
     "53227a29-5f0f-4b96-8ab7-f4480a71c798#rs5"
    ],
    "afvigende": [],
-   "id": "pl-963a79334710a60937d2-1",
-   "periode_fra": "2022-08-18",
-   "periode_til": "2024-05-16",
-   "senest_bekraeftet": "2024-05-16",
-   "lovskift_efter": []
+   "id": "pl-963a79334710a60937d2-1"
   },
   {
-   "titel": "Basistilstandsrapport som betingelse for godkendelse af ændring af bilag 1-virksomhed",
-   "gaeldende_praksis": "Efter godkendelsesbekendtgørelsens § 15, stk. 2, må godkendelse af en bilag 1-virksomhed, herunder af en udvidelse eller ændring, ikke meddeles, før godkendelsesmyndigheden har modtaget en basistilstandsrapport, der opfylder kravene i bilag 7. Det er en væsentlig retlig mangel at godkende uden en sådan rapport, og det fører til ophævelse og hjemvisning [0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1] [70054678-2d3b-4407-b697-784e00698726#rs2]. Kravet kan ikke fraviges med henvisning til, at rapporten først udarbejdes ved en kommende revurdering, eller at udvidelsen ikke vil påvirke jord og grundvand [0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1]. Det kan heller ikke fraviges med henvisning til, at de godkendte aktiviteter ikke indeholder anlægselementer, der vil besværliggøre udarbejdelsen af rapporten, eller at virksomheden er i færd med at udarbejde rapporten [70054678-2d3b-4407-b697-784e00698726#rs2]. Begge sager angik affaldsforbrændingsanlæg på bilag 1, og i den ene var det oplyst, at virksomheden bruger, fremstiller eller frigiver farlige stoffer [70054678-2d3b-4407-b697-784e00698726#rs2]. Praksis bygger på to afgørelser fra samme dato. Begge henviser til § 65, stk. 3, som en del af retsgrundlaget, men udsagnene uddyber ikke bestemmelsens betydning.",
+   "titel": "Basistilstandsrapport skal foreligge, før en bilag 1-virksomhed godkendes til udvidelse eller ændring",
+   "gaeldende_praksis": "Efter godkendelsesbekendtgørelsens § 15, stk. 2, må en bilag 1-virksomhed ikke godkendes, før godkendelsesmyndigheden har modtaget en basistilstandsrapport, der opfylder kravene i bilag 7. Det gælder også godkendelse af en udvidelse eller ændring. Nævnet anser det for en væsentlig retlig mangel at meddele godkendelse uden en sådan rapport, og afgørelsen ophæves og hjemvises [0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1] [70054678-2d3b-4407-b697-784e00698726#rs2]. Nævnet har afvist flere begrundelser for at fravige kravet: at udvidelsen ikke vil påvirke jord og grundvand, og at rapporten i stedet kan udarbejdes ved en kommende revurdering [0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1]; at de godkendte aktiviteter ikke indeholder anlægselementer, der vil besværliggøre udarbejdelsen af rapporten; og at virksomheden allerede var i gang med at udarbejde rapporten [70054678-2d3b-4407-b697-784e00698726#rs2]. Begge sager angik affaldsforbrændingsanlæg på bilag 1, listepunkt 5.2, og i den ene var det oplyst, at virksomheden bruger, fremstiller eller frigiver farlige stoffer. Praksis er sparsom: den består af to afgørelser truffet samme dag om samme anlægstype. Kravet fremstår dog ubetinget, og myndighedens konkrete vurdering af risiko eller praktiske forhold kan ikke begrunde en fravigelse.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1",
-    "70054678-2d3b-4407-b697-784e00698726#rs2"
+    "70054678-2d3b-4407-b697-784e00698726#rs2",
+    "0541999b-cb7c-40cb-a89d-818af4ab3b9c#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-963a79334710a60937d2-2",
-   "periode_fra": "2021-03-05",
-   "periode_til": "2021-03-05",
-   "senest_bekraeftet": "2021-03-05",
-   "lovskift_efter": []
+   "id": "pl-963a79334710a60937d2-2"
   }
  ]
 }

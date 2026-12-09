@@ -8,61 +8,49 @@
  },
  "antal_udsagn": 3,
  "input_ids": [
-  "83139292-2f74-4b63-a9f4-a0ea2cc17c95#rs3",
   "604e2465-c1df-46d6-9649-ee20250b1392#rs2",
+  "83139292-2f74-4b63-a9f4-a0ea2cc17c95#rs3",
   "dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs3"
  ],
- "input_hash": "9097ef2302c27e42",
+ "input_hash": "89c861ee9c9a767f",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1881,
-  "output_tokens": 1825,
+  "input_tokens": 1984,
+  "output_tokens": 1719,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Kompetence til VVM-screening af projekter på søterritoriet inden for en erhvervshavns havneområde\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at kommunalbestyrelsens VVM-kompetence efter miljøvurderingslovens § 17, stk. 1, alene omfatter projekter på land. Projekter på søterritoriet inden for en erhvervshavns havneområde, som er omfattet af havneloven (§ 2, stk. 1 og 2), hører under Trafik-, Bygge- og Boligstyrelsens kompetence efter havne-VVM-bekendtgørelsen. En kommunal screeningsafgørelse om et sådant projekt lider af en væsentlig retlig mangel og ophæves [83139292-2f74-4b63-a9f4-a0ea2cc17c95#rs3]. Afgørende var, at projektet foregik på en flydedok, der ifølge Den Danske Havnelods lå på søterritoriet inden for Assens erhvervshavns havneområde, og at projektet var omfattet af havneloven. Praksis hviler på en enkelt afgørelse, og afgrænsningen af havneområdet afhænger af de konkrete forhold.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på én afgørelse fra 2019 efter havne-VVM-bekendtgørelsen fra 2017 og er ikke bekræftet siden.\",\"ledende\":[\"83139292-2f74-4b63-a9f4-a0ea2cc17c95#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klaptilladelse efter havmiljølovens § 26 ved uddybning tilladt efter havneloven eller kystbeskyttelsesloven\",\"gaeldende_praksis\":\"Om en klaptilladelse efter havmiljølovens § 26 skal omfatte optagningen, afhænger af formålet med optagningen. Sker optagningen – uanset om den er uddybning eller oprensning – med henblik på klapning, skal afgørelsen efter § 26 omfatte både optagning og dumpning [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs3]. Er uddybningen derimod tilladt efter anden lovgivning (fx Trafikstyrelsens tilladelse efter havnelovens § 2) og ikke foretaget med henblik på klapning, kan der efter en samlet vurdering af kystbeskyttelsesloven, råstofloven og havmiljøloven meddeles en klaptilladelse, der alene omfatter dumpningen, selv om lovgivningen ikke tager udtrykkelig stilling hertil [604e2465-c1df-46d6-9649-ee20250b1392#rs2]. I begge situationer kan klapmyndigheden (Miljøstyrelsen) inddrage relevante og tilstrækkelige vurderinger og oplysninger fra andre myndigheders afgørelser, fx Kystdirektoratets vurderinger, miljøkonsekvensrapport, sedimentanalyser og spildmodellering, men den er ikke fritaget for selv at sikre og vurdere, at havmiljølovens krav er opfyldt [604e2465-c1df-46d6-9649-ee20250b1392#rs2] [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs3]. Afgørende fakta er således, om optagningen er sket med henblik på klapning, og hvilken myndighed der har tilladt uddybningen. Praksis består af to afgørelser fra efteråret 2024.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs3\",\"604e2465-c1df-46d6-9649-ee20250b1392#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Klaptilladelse efter havmiljølovens § 26 ved uddybning tilladt efter havnelovens § 2 – optagningens omfang og inddragelse af andre myndigheders vurderinger\",\"gaeldende_praksis\":\"Nævnet skelner efter, om optagningen af havbundsmateriale sker med henblik på klapning. Sker optagningen med henblik på klapning, skal en afgørelse efter havmiljølovens § 26 omfatte både optagning og dumpning. Det gælder, uanset om optagningen er uddybning eller oprensning [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs3]. Er uddybningen derimod tilladt efter havnelovens § 2 eller kystbeskyttelseslovens § 16 a uden henblik på klapning, og ønskes materialet først senere klappet, kan der meddeles en tilladelse, der alene omfatter klapningen. Nævnet har her lagt vægt på, at lovgivningen ikke tager stilling til situationen, og har foretaget en samlet vurdering af kystbeskyttelsesloven, råstofloven og havmiljøloven. Det er derfor ikke en retlig mangel, at optagningen ikke er omfattet af klaptilladelsen [604e2465-c1df-46d6-9649-ee20250b1392#rs2]. I begge situationer skal Miljøstyrelsen sikre, at havmiljølovens krav er opfyldt, herunder aktionsniveauerne for dumpning. Styrelsen kan inddrage relevante og tilstrækkelige vurderinger og afgørelser fra andre myndigheder, fx Trafikstyrelsens tilladelse efter havneloven, Kystdirektoratets tilladelse efter kystbeskyttelsesloven og en miljøkonsekvensrapport [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs3]. Styrelsen er dog ikke fritaget for at foretage en selvstændig vurdering af materialet efter havmiljøloven [604e2465-c1df-46d6-9649-ee20250b1392#rs2]. Udfaldet afhænger dermed af, om optagningen konkret er vurderet at være foretaget med henblik på klapning, og af om klapmyndigheden selvstændigt har vurderet materialet. Praksis er sparsom: der foreligger to afgørelser fra efteråret 2024. Kun én af dem angår direkte en uddybning tilladt efter havnelovens § 2; den anden angår kystbeskyttelseslovens § 16 a.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"604e2465-c1df-46d6-9649-ee20250b1392#rs2\",\"dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Kompetence til VVM-screening af projekter på søterritoriet inden for en erhvervshavns havneområde\",\"gaeldende_praksis\":\"Kommunalbestyrelsens kompetence efter miljøvurderingslovens § 17, stk. 1, omfatter alene projekter på land. Projekter på søterritoriet inden for en erhvervshavns havneområde, som er omfattet af havneloven, hører under Trafik-, Bygge- og Boligstyrelsens kompetence efter havne-VVM-bekendtgørelsen. En kommunal screeningsafgørelse om et sådant projekt lider af en væsentlig retlig mangel og ophæves [83139292-2f74-4b63-a9f4-a0ea2cc17c95#rs3]. Afgørende var, at projektet foregik på en flydedok, der ifølge Den Danske Havnelods lå på søterritoriet inden for erhvervshavnens havneområde, og at projektet var omfattet af havneloven. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"83139292-2f74-4b63-a9f4-a0ea2cc17c95#rs3\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
+   "titel": "Klaptilladelse efter havmiljølovens § 26 ved uddybning tilladt efter havnelovens § 2 – optagningens omfang og inddragelse af andre myndigheders vurderinger",
+   "gaeldende_praksis": "Nævnet skelner efter, om optagningen af havbundsmateriale sker med henblik på klapning. Sker optagningen med henblik på klapning, skal en afgørelse efter havmiljølovens § 26 omfatte både optagning og dumpning. Det gælder, uanset om optagningen er uddybning eller oprensning [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs3]. Er uddybningen derimod tilladt efter havnelovens § 2 eller kystbeskyttelseslovens § 16 a uden henblik på klapning, og ønskes materialet først senere klappet, kan der meddeles en tilladelse, der alene omfatter klapningen. Nævnet har her lagt vægt på, at lovgivningen ikke tager stilling til situationen, og har foretaget en samlet vurdering af kystbeskyttelsesloven, råstofloven og havmiljøloven. Det er derfor ikke en retlig mangel, at optagningen ikke er omfattet af klaptilladelsen [604e2465-c1df-46d6-9649-ee20250b1392#rs2]. I begge situationer skal Miljøstyrelsen sikre, at havmiljølovens krav er opfyldt, herunder aktionsniveauerne for dumpning. Styrelsen kan inddrage relevante og tilstrækkelige vurderinger og afgørelser fra andre myndigheder, fx Trafikstyrelsens tilladelse efter havneloven, Kystdirektoratets tilladelse efter kystbeskyttelsesloven og en miljøkonsekvensrapport [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs3]. Styrelsen er dog ikke fritaget for at foretage en selvstændig vurdering af materialet efter havmiljøloven [604e2465-c1df-46d6-9649-ee20250b1392#rs2]. Udfaldet afhænger dermed af, om optagningen konkret er vurderet at være foretaget med henblik på klapning, og af om klapmyndigheden selvstændigt har vurderet materialet. Praksis er sparsom: der foreligger to afgørelser fra efteråret 2024. Kun én af dem angår direkte en uddybning tilladt efter havnelovens § 2; den anden angår kystbeskyttelseslovens § 16 a.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "604e2465-c1df-46d6-9649-ee20250b1392#rs2",
+    "dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-9cc66523ad5d9aaa9dfa-1"
+  },
+  {
    "titel": "Kompetence til VVM-screening af projekter på søterritoriet inden for en erhvervshavns havneområde",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at kommunalbestyrelsens VVM-kompetence efter miljøvurderingslovens § 17, stk. 1, alene omfatter projekter på land. Projekter på søterritoriet inden for en erhvervshavns havneområde, som er omfattet af havneloven (§ 2, stk. 1 og 2), hører under Trafik-, Bygge- og Boligstyrelsens kompetence efter havne-VVM-bekendtgørelsen. En kommunal screeningsafgørelse om et sådant projekt lider af en væsentlig retlig mangel og ophæves [83139292-2f74-4b63-a9f4-a0ea2cc17c95#rs3]. Afgørende var, at projektet foregik på en flydedok, der ifølge Den Danske Havnelods lå på søterritoriet inden for Assens erhvervshavns havneområde, og at projektet var omfattet af havneloven. Praksis hviler på en enkelt afgørelse, og afgrænsningen af havneområdet afhænger af de konkrete forhold.",
+   "gaeldende_praksis": "Kommunalbestyrelsens kompetence efter miljøvurderingslovens § 17, stk. 1, omfatter alene projekter på land. Projekter på søterritoriet inden for en erhvervshavns havneområde, som er omfattet af havneloven, hører under Trafik-, Bygge- og Boligstyrelsens kompetence efter havne-VVM-bekendtgørelsen. En kommunal screeningsafgørelse om et sådant projekt lider af en væsentlig retlig mangel og ophæves [83139292-2f74-4b63-a9f4-a0ea2cc17c95#rs3]. Afgørende var, at projektet foregik på en flydedok, der ifølge Den Danske Havnelods lå på søterritoriet inden for erhvervshavnens havneområde, og at projektet var omfattet af havneloven. Praksis bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger alene på én afgørelse fra 2019 efter havne-VVM-bekendtgørelsen fra 2017 og er ikke bekræftet siden.",
    "ledende": [
     "83139292-2f74-4b63-a9f4-a0ea2cc17c95#rs3"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-9cc66523ad5d9aaa9dfa-1",
-   "periode_fra": "2019-10-23",
-   "periode_til": "2019-10-23",
-   "senest_bekraeftet": "2019-10-23",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Klaptilladelse efter havmiljølovens § 26 ved uddybning tilladt efter havneloven eller kystbeskyttelsesloven",
-   "gaeldende_praksis": "Om en klaptilladelse efter havmiljølovens § 26 skal omfatte optagningen, afhænger af formålet med optagningen. Sker optagningen – uanset om den er uddybning eller oprensning – med henblik på klapning, skal afgørelsen efter § 26 omfatte både optagning og dumpning [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs3]. Er uddybningen derimod tilladt efter anden lovgivning (fx Trafikstyrelsens tilladelse efter havnelovens § 2) og ikke foretaget med henblik på klapning, kan der efter en samlet vurdering af kystbeskyttelsesloven, råstofloven og havmiljøloven meddeles en klaptilladelse, der alene omfatter dumpningen, selv om lovgivningen ikke tager udtrykkelig stilling hertil [604e2465-c1df-46d6-9649-ee20250b1392#rs2]. I begge situationer kan klapmyndigheden (Miljøstyrelsen) inddrage relevante og tilstrækkelige vurderinger og oplysninger fra andre myndigheders afgørelser, fx Kystdirektoratets vurderinger, miljøkonsekvensrapport, sedimentanalyser og spildmodellering, men den er ikke fritaget for selv at sikre og vurdere, at havmiljølovens krav er opfyldt [604e2465-c1df-46d6-9649-ee20250b1392#rs2] [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs3]. Afgørende fakta er således, om optagningen er sket med henblik på klapning, og hvilken myndighed der har tilladt uddybningen. Praksis består af to afgørelser fra efteråret 2024.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs3",
-    "604e2465-c1df-46d6-9649-ee20250b1392#rs2"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-9cc66523ad5d9aaa9dfa-2",
-   "periode_fra": "2024-10-21",
-   "periode_til": "2024-10-29",
-   "senest_bekraeftet": "2024-10-29",
-   "lovskift_efter": []
+   "id": "pl-9cc66523ad5d9aaa9dfa-2"
   }
  ]
 }

@@ -6,67 +6,52 @@
   "key": "aktindsigt",
   "klynge": null
  },
- "antal_udsagn": 5,
+ "antal_udsagn": 3,
  "input_ids": [
   "5a59b51e-adb8-4ee2-89dd-b69b19e7b498#rs1",
-  "a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs1",
-  "a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs2",
-  "8c39d91d-6ca9-4727-a9da-185e0cdd0b97#rs2",
-  "7018894d-6edf-4aef-8c05-d277298b2e38#rs2"
+  "7018894d-6edf-4aef-8c05-d277298b2e38#rs2",
+  "8c39d91d-6ca9-4727-a9da-185e0cdd0b97#rs2"
  ],
- "input_hash": "c49bdedbaac871f2",
+ "input_hash": "132924e333750d8f",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 2002,
-  "output_tokens": 1790,
+  "input_tokens": 1629,
+  "output_tokens": 1935,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Nævnets kompetence til at behandle klager over aktindsigt – afhænger af klageadgangen i hovedsagen\",\"gaeldende_praksis\":\"Nævnet behandler ikke klager over afgørelser om aktindsigt i sager, hvor afgørelserne på selve sagsområdet ikke kan påklages til nævnet [a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs2]. Sagen angik kommunens behandling af en anmodning om aktindsigt i en sag om lugtgener fra en pub. Kommunale afgørelser om at nedbringe gener fra restauranter, diskoteker, grillbarer og lignende erhvervsmæssigt drevne virksomheder kunne ikke påklages efter bekendtgørelsen om miljøregulering af visse aktiviteter § 20. Klagen over aktindsigtsspørgsmålet blev derfor afvist sammen med klagen over hovedsagen [a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs1; citatet kunne ikke verificeres]. Linjen hviler på et generelt udgangspunkt: nævnet er kun klagemyndighed i det omfang, lovgivningen fastsætter det [7018894d-6edf-4aef-8c05-d277298b2e38#rs2]. Det afgørende er altså, om der er klageadgang til nævnet i den underliggende sag. Praksis om aktindsigt specifikt er sparsom og bygger reelt på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den eneste afgørelse, der direkte angår aktindsigt, er fra 2007; det generelle kompetenceprincip er dog bekræftet i 2022.\",\"ledende\":[\"a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs2\"],\"stoettende\":[\"7018894d-6edf-4aef-8c05-d277298b2e38#rs2\",\"a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs1\"],\"afvigende\":[]},{\"titel\":\"Løbende aktindsigt i en verserende sag – betydningen af, at hovedsagen er afgjort\",\"gaeldende_praksis\":\"Det giver i sagens natur kun mening at tage stilling til løbende aktindsigt i en sags materiale, før der er truffet afgørelse i sagen [5a59b51e-adb8-4ee2-89dd-b69b19e7b498#rs1]. I sagen havde Miljøstyrelsen ved en fejl afgjort en godkendelsessag uden at give den lovede samlede aktindsigt og mulighed for høring. Styrelsen beklagede bagefter, gav klager aktindsigt i det nye materiale og en frist på 3 uger til at udtale sig. Derefter vurderede styrelsen klagers bemærkninger og fandt ikke grundlag for at genoptage godkendelsessagen. Nævnet fandt herefter ikke grundlag for at genoptage aktindsigtssagen [5a59b51e-adb8-4ee2-89dd-b69b19e7b498#rs1]. Afgørende var, at hovedsagen var afgjort, og at myndigheden havde rettet op på fejlen ved at give aktindsigt og lejlighed til at udtale sig med henblik på en eventuel genoptagelse. Praksis bygger på én afgørelse og er knyttet til de konkrete omstændigheder.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på en afgørelse fra 1999 og er ikke bekræftet senere.\",\"ledende\":[\"5a59b51e-adb8-4ee2-89dd-b69b19e7b498#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Løbende aktindsigt efter at hovedsagen er afgjort – genoptagelse af aktindsigtssagen\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at en stillingtagen til adgang til løbende aktindsigt i en sags materiale i sagens natur kun har mening, inden der er truffet afgørelse i den sag, aktindsigten angår [5a59b51e-adb8-4ee2-89dd-b69b19e7b498#rs1]. Er hovedsagen afgjort, når genoptagelse af aktindsigtssagen begæres, er der ikke grundlag for at genoptage sagen om løbende aktindsigt. Det gælder i hvert fald, når myndigheden efter afgørelsen har rettet op på sin fejl ved at give klager aktindsigt i det nye materiale og en frist til at udtale sig med henblik på at overveje genoptagelse af hovedsagen [5a59b51e-adb8-4ee2-89dd-b69b19e7b498#rs1]. Afgørende i sagen var, at Miljøstyrelsen ved en fejl havde truffet afgørelse i godkendelsessagen uden at give den lovede samlede aktindsigt og høringsmulighed. Styrelsen beklagede efterfølgende, gav aktindsigt og en frist på 3 uger til bemærkninger, vurderede bemærkningerne og fandt ikke grundlag for at genoptage godkendelsessagen. Sagen sagde dermed ikke-afvisning. Praksis er sparsom og bygger på én afgørelse fra 1999. Udsagnene belyser ikke, hvordan nævnet vil stille sig, hvis myndigheden ikke har rettet op efter afgørelsen.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"5a59b51e-adb8-4ee2-89dd-b69b19e7b498#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Grænser for nævnets kompetence og prøvelse\",\"gaeldende_praksis\":\"Nævnet er klagemyndighed for administrative afgørelser i det omfang, det er fastsat i lovgivningen. Nævnet kan derfor ikke pålægge en kommune at foretage handlinger, der ligger uden for denne ramme, fx at indkøbe udstyr til måling af lavfrekvent støj og vibrationer [7018894d-6edf-4aef-8c05-d277298b2e38#rs2]. Inden for planlovens område prøver nævnet, om kommunens planlægning er begrundet i saglige, planlægningsmæssige hensyn. Det vurderes ud fra kommunens begrundelse i lokalplanens redegørelse. Nævnet kan derimod ikke tage stilling til, om indholdet af en lokalplan er rimeligt og hensigtsmæssigt [8c39d91d-6ca9-4727-a9da-185e0cdd0b97#rs2]. I den konkrete sag fandt nævnet en lokalplan med kommuneplantillæg for en eksisterende virksomhed i landzone sagligt begrundet. Kommunen havde redegjort for, at slambehandling ikke kunne placeres i et traditionelt erhvervsområde, og at beliggenheden var hensigtsmæssig på grund af trafikale forhold og en forholdsvis stor afstand til naboer [8c39d91d-6ca9-4727-a9da-185e0cdd0b97#rs2]. Praksis er sparsom. De to afgørelser angår forskellige aspekter af nævnets kompetence og ligger ikke direkte inden for emnet aktindsigt.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"8c39d91d-6ca9-4727-a9da-185e0cdd0b97#rs2\"],\"stoettende\":[\"7018894d-6edf-4aef-8c05-d277298b2e38#rs2\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Nævnets kompetence til at behandle klager over aktindsigt – afhænger af klageadgangen i hovedsagen",
-   "gaeldende_praksis": "Nævnet behandler ikke klager over afgørelser om aktindsigt i sager, hvor afgørelserne på selve sagsområdet ikke kan påklages til nævnet [a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs2]. Sagen angik kommunens behandling af en anmodning om aktindsigt i en sag om lugtgener fra en pub. Kommunale afgørelser om at nedbringe gener fra restauranter, diskoteker, grillbarer og lignende erhvervsmæssigt drevne virksomheder kunne ikke påklages efter bekendtgørelsen om miljøregulering af visse aktiviteter § 20. Klagen over aktindsigtsspørgsmålet blev derfor afvist sammen med klagen over hovedsagen [a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs1; citatet kunne ikke verificeres]. Linjen hviler på et generelt udgangspunkt: nævnet er kun klagemyndighed i det omfang, lovgivningen fastsætter det [7018894d-6edf-4aef-8c05-d277298b2e38#rs2]. Det afgørende er altså, om der er klageadgang til nævnet i den underliggende sag. Praksis om aktindsigt specifikt er sparsom og bygger reelt på én afgørelse.",
+   "titel": "Løbende aktindsigt efter at hovedsagen er afgjort – genoptagelse af aktindsigtssagen",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at en stillingtagen til adgang til løbende aktindsigt i en sags materiale i sagens natur kun har mening, inden der er truffet afgørelse i den sag, aktindsigten angår [5a59b51e-adb8-4ee2-89dd-b69b19e7b498#rs1]. Er hovedsagen afgjort, når genoptagelse af aktindsigtssagen begæres, er der ikke grundlag for at genoptage sagen om løbende aktindsigt. Det gælder i hvert fald, når myndigheden efter afgørelsen har rettet op på sin fejl ved at give klager aktindsigt i det nye materiale og en frist til at udtale sig med henblik på at overveje genoptagelse af hovedsagen [5a59b51e-adb8-4ee2-89dd-b69b19e7b498#rs1]. Afgørende i sagen var, at Miljøstyrelsen ved en fejl havde truffet afgørelse i godkendelsessagen uden at give den lovede samlede aktindsigt og høringsmulighed. Styrelsen beklagede efterfølgende, gav aktindsigt og en frist på 3 uger til bemærkninger, vurderede bemærkningerne og fandt ikke grundlag for at genoptage godkendelsessagen. Sagen sagde dermed ikke-afvisning. Praksis er sparsom og bygger på én afgørelse fra 1999. Udsagnene belyser ikke, hvordan nævnet vil stille sig, hvis myndigheden ikke har rettet op efter afgørelsen.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den eneste afgørelse, der direkte angår aktindsigt, er fra 2007; det generelle kompetenceprincip er dog bekræftet i 2022.",
-   "ledende": [
-    "a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs2"
-   ],
-   "stoettende": [
-    "7018894d-6edf-4aef-8c05-d277298b2e38#rs2",
-    "a73602a6-7809-4acb-9051-1b81d1a1b0dd#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-766f1e153e273866752d-1",
-   "periode_fra": "2007-10-01",
-   "periode_til": "2022-01-26",
-   "senest_bekraeftet": "2022-01-26",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Løbende aktindsigt i en verserende sag – betydningen af, at hovedsagen er afgjort",
-   "gaeldende_praksis": "Det giver i sagens natur kun mening at tage stilling til løbende aktindsigt i en sags materiale, før der er truffet afgørelse i sagen [5a59b51e-adb8-4ee2-89dd-b69b19e7b498#rs1]. I sagen havde Miljøstyrelsen ved en fejl afgjort en godkendelsessag uden at give den lovede samlede aktindsigt og mulighed for høring. Styrelsen beklagede bagefter, gav klager aktindsigt i det nye materiale og en frist på 3 uger til at udtale sig. Derefter vurderede styrelsen klagers bemærkninger og fandt ikke grundlag for at genoptage godkendelsessagen. Nævnet fandt herefter ikke grundlag for at genoptage aktindsigtssagen [5a59b51e-adb8-4ee2-89dd-b69b19e7b498#rs1]. Afgørende var, at hovedsagen var afgjort, og at myndigheden havde rettet op på fejlen ved at give aktindsigt og lejlighed til at udtale sig med henblik på en eventuel genoptagelse. Praksis bygger på én afgørelse og er knyttet til de konkrete omstændigheder.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger alene på en afgørelse fra 1999 og er ikke bekræftet senere.",
    "ledende": [
     "5a59b51e-adb8-4ee2-89dd-b69b19e7b498#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-766f1e153e273866752d-2",
-   "periode_fra": "1999-05-03",
-   "periode_til": "1999-05-03",
-   "senest_bekraeftet": "1999-05-03",
-   "lovskift_efter": []
+   "id": "pl-766f1e153e273866752d-1"
+  },
+  {
+   "titel": "Grænser for nævnets kompetence og prøvelse",
+   "gaeldende_praksis": "Nævnet er klagemyndighed for administrative afgørelser i det omfang, det er fastsat i lovgivningen. Nævnet kan derfor ikke pålægge en kommune at foretage handlinger, der ligger uden for denne ramme, fx at indkøbe udstyr til måling af lavfrekvent støj og vibrationer [7018894d-6edf-4aef-8c05-d277298b2e38#rs2]. Inden for planlovens område prøver nævnet, om kommunens planlægning er begrundet i saglige, planlægningsmæssige hensyn. Det vurderes ud fra kommunens begrundelse i lokalplanens redegørelse. Nævnet kan derimod ikke tage stilling til, om indholdet af en lokalplan er rimeligt og hensigtsmæssigt [8c39d91d-6ca9-4727-a9da-185e0cdd0b97#rs2]. I den konkrete sag fandt nævnet en lokalplan med kommuneplantillæg for en eksisterende virksomhed i landzone sagligt begrundet. Kommunen havde redegjort for, at slambehandling ikke kunne placeres i et traditionelt erhvervsområde, og at beliggenheden var hensigtsmæssig på grund af trafikale forhold og en forholdsvis stor afstand til naboer [8c39d91d-6ca9-4727-a9da-185e0cdd0b97#rs2]. Praksis er sparsom. De to afgørelser angår forskellige aspekter af nævnets kompetence og ligger ikke direkte inden for emnet aktindsigt.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "8c39d91d-6ca9-4727-a9da-185e0cdd0b97#rs2"
+   ],
+   "stoettende": [
+    "7018894d-6edf-4aef-8c05-d277298b2e38#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-766f1e153e273866752d-2"
   }
  ]
 }

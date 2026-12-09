@@ -6,177 +6,115 @@
   "key": "indirekte afgørelse",
   "klynge": null
  },
- "antal_udsagn": 24,
+ "antal_udsagn": 17,
  "input_ids": [
-  "5ea70107-3afb-467a-8753-61db713e45eb#rs1",
   "0d2575e5-0854-4471-b304-3dfce1a90051#rs1",
+  "1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs5",
   "226e9adc-e638-4560-a2f8-e5568e0e29b8#rs3",
   "226e9adc-e638-4560-a2f8-e5568e0e29b8#rs4",
-  "2c1fe1f3-8c6d-45c5-813c-36a550d18b20#rs1",
-  "9c307af3-996d-42d5-bf46-1b14ba425831#rs4",
-  "210b6d7e-5a53-4ab4-8b80-88b30a855b25#rs2",
-  "b3059f89-8182-44de-98ad-52e7068f8750#rs4",
-  "f96997ef-9c01-4463-b486-72fe53b564ec#rs2",
-  "5d73dd61-916b-40d1-a3de-64fa5ed9c4bf#rs2",
   "31ddca5a-92fb-420b-a897-9edfefd2d8a5#rs3",
-  "dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs2",
-  "d3bfd683-ddcf-4273-a38b-26582d25dff8#rs3",
-  "e59cf170-e5e4-4412-a99d-9a24a523c884#rs3",
+  "40da083c-a622-4961-9634-e69f399d082c#rs2",
   "56149a35-d986-4eb8-b45f-9c1497aa9803#rs4",
   "56149a35-d986-4eb8-b45f-9c1497aa9803#rs5",
-  "5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2",
+  "5d73dd61-916b-40d1-a3de-64fa5ed9c4bf#rs2",
   "5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs2",
-  "1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs3",
-  "1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs5",
-  "40da083c-a622-4961-9634-e69f399d082c#rs2",
-  "c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2",
+  "5ea70107-3afb-467a-8753-61db713e45eb#rs1",
+  "5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2",
   "61318d8a-8efa-46e5-943a-7bbabf50d388#rs2",
-  "914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2"
+  "914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2",
+  "b3059f89-8182-44de-98ad-52e7068f8750#rs4",
+  "c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2",
+  "f96997ef-9c01-4463-b486-72fe53b564ec#rs2"
  ],
- "input_hash": "f13ebb1b41afbc32",
+ "input_hash": "c30de2055279b47a",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 9569,
-  "output_tokens": 7189,
+  "input_tokens": 7835,
+  "output_tokens": 4652,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Klagefrist ved afgørelser om, at et projekt eller en plan ikke er omfattet af miljøvurderingsloven – adgang til at se bort fra fristoverskridelse\",\"gaeldende_praksis\":\"Miljøvurderingsloven giver ikke hjemmel til at se bort fra overskridelser af klagefristen. Efter almindelig forvaltningsretlig praksis kan nævnet dog i særlige tilfælde realitetsbehandle en for sent indgivet klage [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs2] [40da083c-a622-4961-9634-e69f399d082c#rs2] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2]. Ved vurderingen kan der bl.a. lægges vægt på overskridelsens længde, undskyldelige omstændigheder, herunder om der er givet korrekt klagevejledning, og hensynet til parter med modstående interesser [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2] [61318d8a-8efa-46e5-943a-7bbabf50d388#rs2]. Nævnets praksis er restriktiv, og en for sent indgivet klage afvises som udgangspunkt, også ved overskridelse med en enkelt dag [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2] [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs2] [40da083c-a622-4961-9634-e69f399d082c#rs2]. Det gælder også for klager over afgørelser om, at en plan eller et projekt ikke er omfattet af miljøvurderingsloven [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2]. I alle sagerne var overskridelsen betydelig: fra 7 måneder til over to år. Klager havde ikke anført særlige forhold, og klagerne blev afvist. At klager først senere fik kendskab til, at myndigheden havde taget stilling til projektet, blev ikke tillagt betydning [61318d8a-8efa-46e5-943a-7bbabf50d388#rs2]. Når en plan var offentliggjort på myndighedens hjemmeside, blev en overskridelse på over tre måneder heller ikke undskyldt [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2]. Udsagnene viser ingen eksempler på, at nævnet har set bort fra en overskridelse. Hvilke omstændigheder der konkret kan føre til realitetsbehandling, er derfor ikke belyst.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"61318d8a-8efa-46e5-943a-7bbabf50d388#rs2\",\"5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2\",\"914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2\"],\"stoettende\":[\"5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs2\",\"40da083c-a622-4961-9634-e69f399d082c#rs2\",\"c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2\"],\"afvigende\":[]},{\"titel\":\"Indirekte afgørelse om, at et projekt er omfattet af en eksisterende VVM-redegørelse\",\"gaeldende_praksis\":\"En kommunes meddelelse om, at et projekt (opstilling af vindmøller på 3,6 MW) er byggearbejde uden krav om byggetilladelse, kan indebære en indirekte afgørelse efter de dagældende VVM-regler i planloven. Afgørelsen går ud på, at projektet er indeholdt i en eksisterende VVM-redegørelse. Det gælder, når kommunen må have forudsat dette, selv om det ikke fremgår udtrykkeligt af meddelelsen [5ea70107-3afb-467a-8753-61db713e45eb#rs1]. Afgørende er altså, hvad kommunen nødvendigvis må have lagt til grund, ikke meddelelsens ordlyd. Praksis bygger på én supplerende afgørelse, som endte med afvisning.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Afgørelsen er fra marts 2017 og truffet efter planlovens VVM-regler før miljøvurderingsloven, og udsagnene indeholder ingen senere bekræftelse.\",\"ledende\":[\"5ea70107-3afb-467a-8753-61db713e45eb#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Ændringer og udvidelser af godkendte eller VVM-redegjorte projekter – screeningspligt og rammerne for en eksisterende VVM\",\"gaeldende_praksis\":\"En ændring eller udvidelse af et bilag 2-anlæg er kun screeningspligtig, hvis den kan være til skade for miljøet [226e9adc-e638-4560-a2f8-e5568e0e29b8#rs3] [9c307af3-996d-42d5-bf46-1b14ba425831#rs4]. Nævnet ser på, hvilke typer miljøpåvirkninger anlægget kan give, og om de forstærkes, formindskes eller er uændrede. Er det på forhånd utvivlsomt, at ændringen ikke kan påvirke miljøet negativt, eller at påvirkningen er helt ubetydelig, er der ikke screeningspligt [226e9adc-e638-4560-a2f8-e5568e0e29b8#rs3]. Ifølge den nyeste afgørelse skal ændringen medføre en væsentlig påvirkning for at udløse screeningspligt. Mindre fysiske ændringer af en skoles udearealer, herunder en legeplads, opfyldte ikke dette [9c307af3-996d-42d5-bf46-1b14ba425831#rs4]. Der er en vis fleksibilitet inden for en VVM-redegørelses rammer til mindre tilpasninger i skitse- og detailprojekteringsfasen, hvis tilpasningerne ikke skader miljøet. Nævnet tilsidesatte derfor ikke kommunens faglige vurdering af, at et detailprojekt med vandstandshævning kunne rummes inden for en VVM-redegørelse fra 2013 [226e9adc-e638-4560-a2f8-e5568e0e29b8#rs4]. Om en ændring har karakter af nyanlæg eller er en ændring efter ændringspunktet, beror på en konkret vurdering af projektets karakter [2c1fe1f3-8c6d-45c5-813c-36a550d18b20#rs1]. Nævnet har her lagt vægt på:\\n- ændringens omfang, herunder bygningsvolumen,\\n- at byggeriet videreføres på samme placering,\\n- at ændringen integreres i det oprindelige projekt,\\n- at projektområdet kun udvides marginalt.\\nNævnet udviser tilbageholdenhed med at tilsidesætte kommunens faglige vurderinger. Udfaldet afhænger dog af konkrete forhold.\",\"udvikling\":\"Afgørelserne fra 2017 og 2018 anvendte VVM-bekendtgørelsens (nr. 957 af 27. juni 2016) bilag 2, punkt 14 [226e9adc-e638-4560-a2f8-e5568e0e29b8#rs3] [2c1fe1f3-8c6d-45c5-813c-36a550d18b20#rs1]. Afgørelsen fra 2020 anvendte miljøvurderingslovens bilag 2, punkt 13, litra a [9c307af3-996d-42d5-bf46-1b14ba425831#rs4]. Skiftet følger af lovskiftet til miljøvurderingsloven og er ikke en ændring af nævnets praksis; kriteriet om skade på miljøet er videreført. Formuleringen fra 2020 om, at ændringen skal medføre en væsentlig påvirkning, er en præcisering, som kun ses i én afgørelse.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Praksis er bekræftet efter overgangen til miljøvurderingsloven i en afgørelse fra 2020, men der foreligger ingen nyere udsagn.\",\"ledende\":[\"9c307af3-996d-42d5-bf46-1b14ba425831#rs4\",\"226e9adc-e638-4560-a2f8-e5568e0e29b8#rs4\"],\"stoettende\":[\"226e9adc-e638-4560-a2f8-e5568e0e29b8#rs3\",\"2c1fe1f3-8c6d-45c5-813c-36a550d18b20#rs1\"],\"afvigende\":[]},{\"titel\":\"Afgrænsning af projekttyper i miljøvurderingslovens bilag 2\",\"gaeldende_praksis\":\"Nævnet afgør konkret, om et projekt falder ind under et bilag 2-punkt. Det er afgørende for, om der er screeningspligt, og dermed for, om en afgørelse om, at projektet ikke er omfattet, er korrekt. En screening af lokalplanen efter reglerne om planer og programmer har ingen selvstændig betydning. Det afgørende er, om projektet selv er omfattet af bilagspunkterne [56149a35-d986-4eb8-b45f-9c1497aa9803#rs4]. Nævnet har bl.a. fastlagt følgende:\\n- Det er uden betydning for omfattelse af bilag 2, pkt. 11 a, at motocrosskørsel kun sker privat og har hobby- eller fritidskarakter [210b6d7e-5a53-4ab4-8b80-88b30a855b25#rs2].\\n- Opfyldning efter pkt. 10, litra l, omfatter kun opfyldning med henblik på landindvinding, så klapning uden dette formål er ikke omfattet [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs2].\\n- En forlystelsespark efter pkt. 12, litra e, forudsætter et afgrænset område med flere hovedsageligt udendørs aktiviteter og indretninger til publikums forlystelse, typisk med støj og mange besøgende. \\\"Og lign.\\\" omfatter kun projekter, der i alt væsentligt kan sidestilles hermed. Et indendørs event- og spisested i én bygning uden udendørs aktiviteter eller forlystelsesindretninger var derfor ikke omfattet [d3bfd683-ddcf-4273-a38b-26582d25dff8#rs3].\\n- Projekter under pkt. 10 er karakteriseret ved fysiske forbindelser som veje, og projekter under pkt. 11 ved en forureningsrisiko. En 36 m antennemast er ikke omfattet af nogen af dem [e59cf170-e5e4-4412-a99d-9a24a523c884#rs3].\\n- Pkt. 10, litra b, om anlægsarbejder i byzone dækker ikke nødvendigvis sommerhusområder. Afgørende er, om der i området er forhold, der giver indtryk af byzone [1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs3].\\nTilgangen er funktionel og fokuserer på projektets karakter og påvirkning af omgivelserne. Hvert enkelt bilagspunkt er dog kun belyst ved én afgørelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"d3bfd683-ddcf-4273-a38b-26582d25dff8#rs3\",\"e59cf170-e5e4-4412-a99d-9a24a523c884#rs3\",\"1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs3\"],\"stoettende\":[\"210b6d7e-5a53-4ab4-8b80-88b30a855b25#rs2\",\"dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs2\",\"56149a35-d986-4eb8-b45f-9c1497aa9803#rs4\"],\"afvigende\":[]},{\"titel\":\"Nævnets kompetence – klagepunkter uden for den påklagede afgørelse og efter anden lovgivning\",\"gaeldende_praksis\":\"I sager efter miljøvurderingsloven og miljølovgivningen behandler nævnet kun klagepunkter, der ligger inden for dets kompetence og den påklagede afgørelse. Klagepunkter om byggetilladelser og tillæg hertil efter byggeloven og BR18 hører under Byggeklageenheden og oversendes dertil [5d73dd61-916b-40d1-a3de-64fa5ed9c4bf#rs2] [56149a35-d986-4eb8-b45f-9c1497aa9803#rs5]. Klagepunkter om tilladelser efter sommerhusloven oversendes til Planklagenævnet [31ddca5a-92fb-420b-a897-9edfefd2d8a5#rs3]. Nævnet tager heller ikke stilling til dispensationer fra lokalplan [1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs5]. Klager over en kommunes tilsyn med overholdelsen af en miljøforskrift kan indgives til Ankestyrelsen [f96997ef-9c01-4463-b486-72fe53b564ec#rs2]. Nævnet tager endelig ikke stilling til forhold, som den påklagede afgørelse ikke omfatter, og hvor klagefristen er udløbet, fx et allerede etableret anlæg [b3059f89-8182-44de-98ad-52e7068f8750#rs4]. Praksis er ensartet og følger klart af kompetencefordelingen. Udfaldet af hovedsagen påvirkes ikke heraf.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"56149a35-d986-4eb8-b45f-9c1497aa9803#rs5\",\"1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs5\",\"31ddca5a-92fb-420b-a897-9edfefd2d8a5#rs3\"],\"stoettende\":[\"5d73dd61-916b-40d1-a3de-64fa5ed9c4bf#rs2\",\"f96997ef-9c01-4463-b486-72fe53b564ec#rs2\",\"b3059f89-8182-44de-98ad-52e7068f8750#rs4\"],\"afvigende\":[]},{\"titel\":\"Genoptagelse af VVM-afgørelse på grund af nye oplysninger\",\"gaeldende_praksis\":\"Nævnet har pligt til at genoptage en sag i tre tilfælde [0d2575e5-0854-4471-b304-3dfce1a90051#rs1]:\\n- når der foreligger nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet resultat,\\n- når der er begået væsentlige sagsbehandlingsfejl,\\n- når der foreligger væsentlige nye retlige forhold.\\nOplysninger, der bygger på de samme registreringer som dem i den oprindelige behandling, er ikke nye. Supplerende registreringer fra et naboområde førte ikke til genoptagelse, da de ikke ville have ændret udfaldet [0d2575e5-0854-4471-b304-3dfce1a90051#rs1]. Afgørende var, at fund af frynseflagermus allerede var omtalt i det oprindelige materiale. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den eneste afgørelse er fra 2017, og udsagnene indeholder ingen nyere bekræftelse.\",\"ledende\":[\"0d2575e5-0854-4471-b304-3dfce1a90051#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Overskridelse af klagefristen i sager efter miljøvurderingsloven\",\"gaeldende_praksis\":\"Miljøvurderingsloven giver ikke hjemmel til at se bort fra overskridelser af klagefristen. Efter almindelig forvaltningsretlig praksis kan nævnet dog i særlige tilfælde realitetsbehandle en for sent indgivet klage. Nævnet kan her bl.a. lægge vægt på overskridelsens længde, undskyldelige omstændigheder, herunder om der er givet korrekt klagevejledning, og hensynet til parter med modstående interesser [40da083c-a622-4961-9634-e69f399d082c#rs2] [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs2] [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2] [61318d8a-8efa-46e5-943a-7bbabf50d388#rs2] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2]. Praksis er restriktiv, og en for sent indgivet klage afvises som udgangspunkt, også når fristen kun er overskredet med én dag [40da083c-a622-4961-9634-e69f399d082c#rs2] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2]. I alle sagerne blev klagen afvist. Overskridelserne lå mellem godt tre måneder og over to år, og klager havde ikke anført særlige forhold [40da083c-a622-4961-9634-e69f399d082c#rs2] [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs2] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2]. Det har ikke betydning, at klager først senere er blevet bekendt med, at myndigheden havde taget stilling til projektet [61318d8a-8efa-46e5-943a-7bbabf50d388#rs2]. Er vedtagelsen af en plan offentliggjort på myndighedens hjemmeside, taler det imod at se bort fra overskridelsen [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2]. Udsagnene viser ingen sager, hvor nævnet har fundet særlige forhold, der begrundede at se bort fra en overskridelse. Hvad der konkret skal til, er derfor ikke belyst.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"61318d8a-8efa-46e5-943a-7bbabf50d388#rs2\",\"5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2\",\"914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2\"],\"stoettende\":[\"40da083c-a622-4961-9634-e69f399d082c#rs2\",\"5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs2\",\"c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2\"],\"afvigende\":[]},{\"titel\":\"Afgrænsning af klagesagens genstand og nævnets kompetence over for andre klageinstanser\",\"gaeldende_praksis\":\"I klagesager efter miljøvurderingsloven og miljølovgivningen behandler nævnet kun forhold, der hører under dets kompetence og er omfattet af den påklagede afgørelse. Klagepunkter om byggetilladelser og tillæg hertil efter byggeloven og bygningsreglementet hører under Byggeklageenheden og oversendes dertil [5d73dd61-916b-40d1-a3de-64fa5ed9c4bf#rs2] [56149a35-d986-4eb8-b45f-9c1497aa9803#rs5]. Klagepunkter om tilladelser efter sommerhusloven oversendes til Planklagenævnet [31ddca5a-92fb-420b-a897-9edfefd2d8a5#rs3]. Nævnet tager heller ikke stilling til klagepunkter om dispensation fra lokalplan, når dispensationen er påklaget til Planklagenævnet [1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs5]. Klager over en kommunes tilsyn med overholdelsen af en miljøforskrift hører under Ankestyrelsen [f96997ef-9c01-4463-b486-72fe53b564ec#rs2]. Endelig tager nævnet ikke stilling til forhold, som den påklagede afgørelse ikke omfatter, når klagefristen for disse forhold er udløbet, fx et allerede etableret anlæg [b3059f89-8182-44de-98ad-52e7068f8750#rs4]. Det afgørende er, hvilken lov det påklagede forhold er afgjort efter, og om forholdet indgår i den påklagede afgørelse. Udsagnene har alle supplerende vægt i sagerne.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"5d73dd61-916b-40d1-a3de-64fa5ed9c4bf#rs2\",\"31ddca5a-92fb-420b-a897-9edfefd2d8a5#rs3\",\"f96997ef-9c01-4463-b486-72fe53b564ec#rs2\"],\"stoettende\":[\"56149a35-d986-4eb8-b45f-9c1497aa9803#rs5\",\"1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs5\",\"b3059f89-8182-44de-98ad-52e7068f8750#rs4\"],\"afvigende\":[]},{\"titel\":\"Indirekte afgørelse om, at et projekt er omfattet af en eksisterende VVM-redegørelse\",\"gaeldende_praksis\":\"En kommunes meddelelse om, at opstilling af vindmøller er byggearbejde, der ikke kræver byggetilladelse, kan indebære en indirekte afgørelse efter planloven om, at projektet er indeholdt i en eksisterende VVM-redegørelse. Det gælder, når kommunen må have forudsat dette, selv om meddelelsen ikke udtrykkeligt nævner VVM-redegørelsen [5ea70107-3afb-467a-8753-61db713e45eb#rs1]. Afgørende var, at meddelelsen efter sit indhold forudsatte, at projektet lå inden for redegørelsens rammer. Praksis bygger på en enkelt afgørelse fra 2017 efter de dagældende VVM-regler i planloven.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"5ea70107-3afb-467a-8753-61db713e45eb#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Screeningspligt ved ændringer og detailprojektering af projekter med en eksisterende VVM-redegørelse\",\"gaeldende_praksis\":\"En ændring eller udvidelse af et allerede godkendt anlæg er screeningspligtig, medmindre det på forhånd er utvivlsomt, at ændringen ikke kan påvirke miljøet negativt, eller at påvirkningen er helt ubetydelig. Ved vurderingen ser nævnet på, hvilke typer miljøpåvirkninger anlægget kan give, og om de forstærkes, formindskes eller er uændrede [226e9adc-e638-4560-a2f8-e5568e0e29b8#rs3]. Der er en vis fleksibilitet inden for en VVM-redegørelses rammer til mindre tilpasninger i skitse- og detailprojekteringsfasen, hvis tilpasningerne ikke er til skade for miljøet. Nævnet tilsidesatte ikke kommunens faglige vurdering af, at et detailprojekt for vandstandshævning kunne rummes inden for redegørelsen [226e9adc-e638-4560-a2f8-e5568e0e29b8#rs4]. At lokalplanen for området er screenet efter reglerne om planer og programmer, har ikke selvstændig betydning for, om et konkret projekt skal screenes. Det afgørende er, om projektet er omfattet af bilagspunkterne [56149a35-d986-4eb8-b45f-9c1497aa9803#rs4]. Praksis er sparsom og bygger i det væsentlige på én sag med konkret vurdering af kommunens faglige skøn.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"226e9adc-e638-4560-a2f8-e5568e0e29b8#rs4\"],\"stoettende\":[\"226e9adc-e638-4560-a2f8-e5568e0e29b8#rs3\",\"56149a35-d986-4eb8-b45f-9c1497aa9803#rs4\"],\"afvigende\":[]},{\"titel\":\"Genoptagelse af VVM-afgørelse på grund af nye oplysninger\",\"gaeldende_praksis\":\"Nævnet har pligt til at genoptage en sag i tre tilfælde: hvis der foreligger nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet resultat, hvis der er begået væsentlige sagsbehandlingsfejl, eller hvis der foreligger væsentlige nye retlige forhold [0d2575e5-0854-4471-b304-3dfce1a90051#rs1]. Oplysninger, der bygger på de samme registreringer som dem, der indgik i den oprindelige behandling, er ikke nye. Supplerende registreringer af bilag II-flagermus fra et tilgrænsende område førte ikke til genoptagelse, da de ikke ville have ændret udfaldet [0d2575e5-0854-4471-b304-3dfce1a90051#rs1]. Nævnet begrundede ikke nærmere, hvorfor de nye registreringer ikke var tilstrækkelige, og praksis bygger på en enkelt afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"0d2575e5-0854-4471-b304-3dfce1a90051#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Klagefrist ved afgørelser om, at et projekt eller en plan ikke er omfattet af miljøvurderingsloven – adgang til at se bort fra fristoverskridelse",
-   "gaeldende_praksis": "Miljøvurderingsloven giver ikke hjemmel til at se bort fra overskridelser af klagefristen. Efter almindelig forvaltningsretlig praksis kan nævnet dog i særlige tilfælde realitetsbehandle en for sent indgivet klage [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs2] [40da083c-a622-4961-9634-e69f399d082c#rs2] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2]. Ved vurderingen kan der bl.a. lægges vægt på overskridelsens længde, undskyldelige omstændigheder, herunder om der er givet korrekt klagevejledning, og hensynet til parter med modstående interesser [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2] [61318d8a-8efa-46e5-943a-7bbabf50d388#rs2]. Nævnets praksis er restriktiv, og en for sent indgivet klage afvises som udgangspunkt, også ved overskridelse med en enkelt dag [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2] [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs2] [40da083c-a622-4961-9634-e69f399d082c#rs2]. Det gælder også for klager over afgørelser om, at en plan eller et projekt ikke er omfattet af miljøvurderingsloven [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2]. I alle sagerne var overskridelsen betydelig: fra 7 måneder til over to år. Klager havde ikke anført særlige forhold, og klagerne blev afvist. At klager først senere fik kendskab til, at myndigheden havde taget stilling til projektet, blev ikke tillagt betydning [61318d8a-8efa-46e5-943a-7bbabf50d388#rs2]. Når en plan var offentliggjort på myndighedens hjemmeside, blev en overskridelse på over tre måneder heller ikke undskyldt [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2]. Udsagnene viser ingen eksempler på, at nævnet har set bort fra en overskridelse. Hvilke omstændigheder der konkret kan føre til realitetsbehandling, er derfor ikke belyst.",
+   "titel": "Overskridelse af klagefristen i sager efter miljøvurderingsloven",
+   "gaeldende_praksis": "Miljøvurderingsloven giver ikke hjemmel til at se bort fra overskridelser af klagefristen. Efter almindelig forvaltningsretlig praksis kan nævnet dog i særlige tilfælde realitetsbehandle en for sent indgivet klage. Nævnet kan her bl.a. lægge vægt på overskridelsens længde, undskyldelige omstændigheder, herunder om der er givet korrekt klagevejledning, og hensynet til parter med modstående interesser [40da083c-a622-4961-9634-e69f399d082c#rs2] [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs2] [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2] [61318d8a-8efa-46e5-943a-7bbabf50d388#rs2] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2]. Praksis er restriktiv, og en for sent indgivet klage afvises som udgangspunkt, også når fristen kun er overskredet med én dag [40da083c-a622-4961-9634-e69f399d082c#rs2] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2]. I alle sagerne blev klagen afvist. Overskridelserne lå mellem godt tre måneder og over to år, og klager havde ikke anført særlige forhold [40da083c-a622-4961-9634-e69f399d082c#rs2] [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs2] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2]. Det har ikke betydning, at klager først senere er blevet bekendt med, at myndigheden havde taget stilling til projektet [61318d8a-8efa-46e5-943a-7bbabf50d388#rs2]. Er vedtagelsen af en plan offentliggjort på myndighedens hjemmeside, taler det imod at se bort fra overskridelsen [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2]. Udsagnene viser ingen sager, hvor nævnet har fundet særlige forhold, der begrundede at se bort fra en overskridelse. Hvad der konkret skal til, er derfor ikke belyst.",
    "udvikling": null,
    "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "61318d8a-8efa-46e5-943a-7bbabf50d388#rs2",
     "5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2",
     "914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2"
    ],
    "stoettende": [
-    "5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs2",
     "40da083c-a622-4961-9634-e69f399d082c#rs2",
+    "5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs2",
     "c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2"
    ],
    "afvigende": [],
-   "id": "pl-f6b3c56052d40b13a1f2-1",
-   "periode_fra": "2026-03-27",
-   "periode_til": "2026-08-07",
-   "senest_bekraeftet": "2026-08-07",
-   "lovskift_efter": []
+   "id": "pl-f6b3c56052d40b13a1f2-1"
+  },
+  {
+   "titel": "Afgrænsning af klagesagens genstand og nævnets kompetence over for andre klageinstanser",
+   "gaeldende_praksis": "I klagesager efter miljøvurderingsloven og miljølovgivningen behandler nævnet kun forhold, der hører under dets kompetence og er omfattet af den påklagede afgørelse. Klagepunkter om byggetilladelser og tillæg hertil efter byggeloven og bygningsreglementet hører under Byggeklageenheden og oversendes dertil [5d73dd61-916b-40d1-a3de-64fa5ed9c4bf#rs2] [56149a35-d986-4eb8-b45f-9c1497aa9803#rs5]. Klagepunkter om tilladelser efter sommerhusloven oversendes til Planklagenævnet [31ddca5a-92fb-420b-a897-9edfefd2d8a5#rs3]. Nævnet tager heller ikke stilling til klagepunkter om dispensation fra lokalplan, når dispensationen er påklaget til Planklagenævnet [1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs5]. Klager over en kommunes tilsyn med overholdelsen af en miljøforskrift hører under Ankestyrelsen [f96997ef-9c01-4463-b486-72fe53b564ec#rs2]. Endelig tager nævnet ikke stilling til forhold, som den påklagede afgørelse ikke omfatter, når klagefristen for disse forhold er udløbet, fx et allerede etableret anlæg [b3059f89-8182-44de-98ad-52e7068f8750#rs4]. Det afgørende er, hvilken lov det påklagede forhold er afgjort efter, og om forholdet indgår i den påklagede afgørelse. Udsagnene har alle supplerende vægt i sagerne.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "5d73dd61-916b-40d1-a3de-64fa5ed9c4bf#rs2",
+    "31ddca5a-92fb-420b-a897-9edfefd2d8a5#rs3",
+    "f96997ef-9c01-4463-b486-72fe53b564ec#rs2"
+   ],
+   "stoettende": [
+    "56149a35-d986-4eb8-b45f-9c1497aa9803#rs5",
+    "1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs5",
+    "b3059f89-8182-44de-98ad-52e7068f8750#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-f6b3c56052d40b13a1f2-2"
   },
   {
    "titel": "Indirekte afgørelse om, at et projekt er omfattet af en eksisterende VVM-redegørelse",
-   "gaeldende_praksis": "En kommunes meddelelse om, at et projekt (opstilling af vindmøller på 3,6 MW) er byggearbejde uden krav om byggetilladelse, kan indebære en indirekte afgørelse efter de dagældende VVM-regler i planloven. Afgørelsen går ud på, at projektet er indeholdt i en eksisterende VVM-redegørelse. Det gælder, når kommunen må have forudsat dette, selv om det ikke fremgår udtrykkeligt af meddelelsen [5ea70107-3afb-467a-8753-61db713e45eb#rs1]. Afgørende er altså, hvad kommunen nødvendigvis må have lagt til grund, ikke meddelelsens ordlyd. Praksis bygger på én supplerende afgørelse, som endte med afvisning.",
+   "gaeldende_praksis": "En kommunes meddelelse om, at opstilling af vindmøller er byggearbejde, der ikke kræver byggetilladelse, kan indebære en indirekte afgørelse efter planloven om, at projektet er indeholdt i en eksisterende VVM-redegørelse. Det gælder, når kommunen må have forudsat dette, selv om meddelelsen ikke udtrykkeligt nævner VVM-redegørelsen [5ea70107-3afb-467a-8753-61db713e45eb#rs1]. Afgørende var, at meddelelsen efter sit indhold forudsatte, at projektet lå inden for redegørelsens rammer. Praksis bygger på en enkelt afgørelse fra 2017 efter de dagældende VVM-regler i planloven.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Afgørelsen er fra marts 2017 og truffet efter planlovens VVM-regler før miljøvurderingsloven, og udsagnene indeholder ingen senere bekræftelse.",
    "ledende": [
     "5ea70107-3afb-467a-8753-61db713e45eb#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-f6b3c56052d40b13a1f2-2",
-   "periode_fra": "2017-03-21",
-   "periode_til": "2017-03-21",
-   "senest_bekraeftet": "2017-03-21",
-   "lovskift_efter": []
+   "id": "pl-f6b3c56052d40b13a1f2-3"
   },
   {
-   "titel": "Ændringer og udvidelser af godkendte eller VVM-redegjorte projekter – screeningspligt og rammerne for en eksisterende VVM",
-   "gaeldende_praksis": "En ændring eller udvidelse af et bilag 2-anlæg er kun screeningspligtig, hvis den kan være til skade for miljøet [226e9adc-e638-4560-a2f8-e5568e0e29b8#rs3] [9c307af3-996d-42d5-bf46-1b14ba425831#rs4]. Nævnet ser på, hvilke typer miljøpåvirkninger anlægget kan give, og om de forstærkes, formindskes eller er uændrede. Er det på forhånd utvivlsomt, at ændringen ikke kan påvirke miljøet negativt, eller at påvirkningen er helt ubetydelig, er der ikke screeningspligt [226e9adc-e638-4560-a2f8-e5568e0e29b8#rs3]. Ifølge den nyeste afgørelse skal ændringen medføre en væsentlig påvirkning for at udløse screeningspligt. Mindre fysiske ændringer af en skoles udearealer, herunder en legeplads, opfyldte ikke dette [9c307af3-996d-42d5-bf46-1b14ba425831#rs4]. Der er en vis fleksibilitet inden for en VVM-redegørelses rammer til mindre tilpasninger i skitse- og detailprojekteringsfasen, hvis tilpasningerne ikke skader miljøet. Nævnet tilsidesatte derfor ikke kommunens faglige vurdering af, at et detailprojekt med vandstandshævning kunne rummes inden for en VVM-redegørelse fra 2013 [226e9adc-e638-4560-a2f8-e5568e0e29b8#rs4]. Om en ændring har karakter af nyanlæg eller er en ændring efter ændringspunktet, beror på en konkret vurdering af projektets karakter [2c1fe1f3-8c6d-45c5-813c-36a550d18b20#rs1]. Nævnet har her lagt vægt på:\n- ændringens omfang, herunder bygningsvolumen,\n- at byggeriet videreføres på samme placering,\n- at ændringen integreres i det oprindelige projekt,\n- at projektområdet kun udvides marginalt.\nNævnet udviser tilbageholdenhed med at tilsidesætte kommunens faglige vurderinger. Udfaldet afhænger dog af konkrete forhold.",
-   "udvikling": "Afgørelserne fra 2017 og 2018 anvendte VVM-bekendtgørelsens (nr. 957 af 27. juni 2016) bilag 2, punkt 14 [226e9adc-e638-4560-a2f8-e5568e0e29b8#rs3] [2c1fe1f3-8c6d-45c5-813c-36a550d18b20#rs1]. Afgørelsen fra 2020 anvendte miljøvurderingslovens bilag 2, punkt 13, litra a [9c307af3-996d-42d5-bf46-1b14ba425831#rs4]. Skiftet følger af lovskiftet til miljøvurderingsloven og er ikke en ændring af nævnets praksis; kriteriet om skade på miljøet er videreført. Formuleringen fra 2020 om, at ændringen skal medføre en væsentlig påvirkning, er en præcisering, som kun ses i én afgørelse.",
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Praksis er bekræftet efter overgangen til miljøvurderingsloven i en afgørelse fra 2020, men der foreligger ingen nyere udsagn.",
+   "titel": "Screeningspligt ved ændringer og detailprojektering af projekter med en eksisterende VVM-redegørelse",
+   "gaeldende_praksis": "En ændring eller udvidelse af et allerede godkendt anlæg er screeningspligtig, medmindre det på forhånd er utvivlsomt, at ændringen ikke kan påvirke miljøet negativt, eller at påvirkningen er helt ubetydelig. Ved vurderingen ser nævnet på, hvilke typer miljøpåvirkninger anlægget kan give, og om de forstærkes, formindskes eller er uændrede [226e9adc-e638-4560-a2f8-e5568e0e29b8#rs3]. Der er en vis fleksibilitet inden for en VVM-redegørelses rammer til mindre tilpasninger i skitse- og detailprojekteringsfasen, hvis tilpasningerne ikke er til skade for miljøet. Nævnet tilsidesatte ikke kommunens faglige vurdering af, at et detailprojekt for vandstandshævning kunne rummes inden for redegørelsen [226e9adc-e638-4560-a2f8-e5568e0e29b8#rs4]. At lokalplanen for området er screenet efter reglerne om planer og programmer, har ikke selvstændig betydning for, om et konkret projekt skal screenes. Det afgørende er, om projektet er omfattet af bilagspunkterne [56149a35-d986-4eb8-b45f-9c1497aa9803#rs4]. Praksis er sparsom og bygger i det væsentlige på én sag med konkret vurdering af kommunens faglige skøn.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
    "ledende": [
-    "9c307af3-996d-42d5-bf46-1b14ba425831#rs4",
     "226e9adc-e638-4560-a2f8-e5568e0e29b8#rs4"
    ],
    "stoettende": [
     "226e9adc-e638-4560-a2f8-e5568e0e29b8#rs3",
-    "2c1fe1f3-8c6d-45c5-813c-36a550d18b20#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-f6b3c56052d40b13a1f2-3",
-   "periode_fra": "2017-06-30",
-   "periode_til": "2020-03-03",
-   "senest_bekraeftet": "2020-03-03",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Afgrænsning af projekttyper i miljøvurderingslovens bilag 2",
-   "gaeldende_praksis": "Nævnet afgør konkret, om et projekt falder ind under et bilag 2-punkt. Det er afgørende for, om der er screeningspligt, og dermed for, om en afgørelse om, at projektet ikke er omfattet, er korrekt. En screening af lokalplanen efter reglerne om planer og programmer har ingen selvstændig betydning. Det afgørende er, om projektet selv er omfattet af bilagspunkterne [56149a35-d986-4eb8-b45f-9c1497aa9803#rs4]. Nævnet har bl.a. fastlagt følgende:\n- Det er uden betydning for omfattelse af bilag 2, pkt. 11 a, at motocrosskørsel kun sker privat og har hobby- eller fritidskarakter [210b6d7e-5a53-4ab4-8b80-88b30a855b25#rs2].\n- Opfyldning efter pkt. 10, litra l, omfatter kun opfyldning med henblik på landindvinding, så klapning uden dette formål er ikke omfattet [dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs2].\n- En forlystelsespark efter pkt. 12, litra e, forudsætter et afgrænset område med flere hovedsageligt udendørs aktiviteter og indretninger til publikums forlystelse, typisk med støj og mange besøgende. \"Og lign.\" omfatter kun projekter, der i alt væsentligt kan sidestilles hermed. Et indendørs event- og spisested i én bygning uden udendørs aktiviteter eller forlystelsesindretninger var derfor ikke omfattet [d3bfd683-ddcf-4273-a38b-26582d25dff8#rs3].\n- Projekter under pkt. 10 er karakteriseret ved fysiske forbindelser som veje, og projekter under pkt. 11 ved en forureningsrisiko. En 36 m antennemast er ikke omfattet af nogen af dem [e59cf170-e5e4-4412-a99d-9a24a523c884#rs3].\n- Pkt. 10, litra b, om anlægsarbejder i byzone dækker ikke nødvendigvis sommerhusområder. Afgørende er, om der i området er forhold, der giver indtryk af byzone [1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs3].\nTilgangen er funktionel og fokuserer på projektets karakter og påvirkning af omgivelserne. Hvert enkelt bilagspunkt er dog kun belyst ved én afgørelse.",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "d3bfd683-ddcf-4273-a38b-26582d25dff8#rs3",
-    "e59cf170-e5e4-4412-a99d-9a24a523c884#rs3",
-    "1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs3"
-   ],
-   "stoettende": [
-    "210b6d7e-5a53-4ab4-8b80-88b30a855b25#rs2",
-    "dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs2",
     "56149a35-d986-4eb8-b45f-9c1497aa9803#rs4"
    ],
    "afvigende": [],
-   "id": "pl-f6b3c56052d40b13a1f2-4",
-   "periode_fra": "2020-08-17",
-   "periode_til": "2026-05-08",
-   "senest_bekraeftet": "2026-05-08",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Nævnets kompetence – klagepunkter uden for den påklagede afgørelse og efter anden lovgivning",
-   "gaeldende_praksis": "I sager efter miljøvurderingsloven og miljølovgivningen behandler nævnet kun klagepunkter, der ligger inden for dets kompetence og den påklagede afgørelse. Klagepunkter om byggetilladelser og tillæg hertil efter byggeloven og BR18 hører under Byggeklageenheden og oversendes dertil [5d73dd61-916b-40d1-a3de-64fa5ed9c4bf#rs2] [56149a35-d986-4eb8-b45f-9c1497aa9803#rs5]. Klagepunkter om tilladelser efter sommerhusloven oversendes til Planklagenævnet [31ddca5a-92fb-420b-a897-9edfefd2d8a5#rs3]. Nævnet tager heller ikke stilling til dispensationer fra lokalplan [1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs5]. Klager over en kommunes tilsyn med overholdelsen af en miljøforskrift kan indgives til Ankestyrelsen [f96997ef-9c01-4463-b486-72fe53b564ec#rs2]. Nævnet tager endelig ikke stilling til forhold, som den påklagede afgørelse ikke omfatter, og hvor klagefristen er udløbet, fx et allerede etableret anlæg [b3059f89-8182-44de-98ad-52e7068f8750#rs4]. Praksis er ensartet og følger klart af kompetencefordelingen. Udfaldet af hovedsagen påvirkes ikke heraf.",
-   "udvikling": null,
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "56149a35-d986-4eb8-b45f-9c1497aa9803#rs5",
-    "1beadd19-fb8b-4202-acce-0c7d138e6dc3#rs5",
-    "31ddca5a-92fb-420b-a897-9edfefd2d8a5#rs3"
-   ],
-   "stoettende": [
-    "5d73dd61-916b-40d1-a3de-64fa5ed9c4bf#rs2",
-    "f96997ef-9c01-4463-b486-72fe53b564ec#rs2",
-    "b3059f89-8182-44de-98ad-52e7068f8750#rs4"
-   ],
-   "afvigende": [],
-   "id": "pl-f6b3c56052d40b13a1f2-5",
-   "periode_fra": "2021-04-27",
-   "periode_til": "2026-05-08",
-   "senest_bekraeftet": "2026-05-08",
-   "lovskift_efter": []
+   "id": "pl-f6b3c56052d40b13a1f2-4"
   },
   {
    "titel": "Genoptagelse af VVM-afgørelse på grund af nye oplysninger",
-   "gaeldende_praksis": "Nævnet har pligt til at genoptage en sag i tre tilfælde [0d2575e5-0854-4471-b304-3dfce1a90051#rs1]:\n- når der foreligger nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet resultat,\n- når der er begået væsentlige sagsbehandlingsfejl,\n- når der foreligger væsentlige nye retlige forhold.\nOplysninger, der bygger på de samme registreringer som dem i den oprindelige behandling, er ikke nye. Supplerende registreringer fra et naboområde førte ikke til genoptagelse, da de ikke ville have ændret udfaldet [0d2575e5-0854-4471-b304-3dfce1a90051#rs1]. Afgørende var, at fund af frynseflagermus allerede var omtalt i det oprindelige materiale. Praksis bygger på én afgørelse.",
+   "gaeldende_praksis": "Nævnet har pligt til at genoptage en sag i tre tilfælde: hvis der foreligger nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet resultat, hvis der er begået væsentlige sagsbehandlingsfejl, eller hvis der foreligger væsentlige nye retlige forhold [0d2575e5-0854-4471-b304-3dfce1a90051#rs1]. Oplysninger, der bygger på de samme registreringer som dem, der indgik i den oprindelige behandling, er ikke nye. Supplerende registreringer af bilag II-flagermus fra et tilgrænsende område førte ikke til genoptagelse, da de ikke ville have ændret udfaldet [0d2575e5-0854-4471-b304-3dfce1a90051#rs1]. Nævnet begrundede ikke nærmere, hvorfor de nye registreringer ikke var tilstrækkelige, og praksis bygger på en enkelt afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den eneste afgørelse er fra 2017, og udsagnene indeholder ingen nyere bekræftelse.",
    "ledende": [
     "0d2575e5-0854-4471-b304-3dfce1a90051#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-f6b3c56052d40b13a1f2-6",
-   "periode_fra": "2017-06-07",
-   "periode_til": "2017-06-07",
-   "senest_bekraeftet": "2017-06-07",
-   "lovskift_efter": []
+   "id": "pl-f6b3c56052d40b13a1f2-5"
   }
  ]
 }

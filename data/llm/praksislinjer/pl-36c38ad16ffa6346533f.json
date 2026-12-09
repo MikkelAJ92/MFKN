@@ -8,33 +8,31 @@
  },
  "antal_udsagn": 4,
  "input_ids": [
-  "2766e700-a096-4715-b65a-62baea24c492#rs1",
-  "6427bedd-11a6-4b14-80e1-4c934d19d0f3#rs1",
   "0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs1",
-  "15940718-f654-4162-9095-f1129fa068a4#rs5"
+  "15940718-f654-4162-9095-f1129fa068a4#rs5",
+  "2766e700-a096-4715-b65a-62baea24c492#rs1",
+  "6427bedd-11a6-4b14-80e1-4c934d19d0f3#rs1"
  ],
- "input_hash": "8b2a37e4ecea1cec",
+ "input_hash": "6dfb1c47e3dde201",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1465,
-  "output_tokens": 941,
+  "input_tokens": 1821,
+  "output_tokens": 1200,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-08T14:40:33",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Nævnets manglende kompetence til at prøve kommunens klassificering af affald som farligt eller forbrændingsegnet\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at det er den anvisende kommune, der efter affaldsbekendtgørelsen afgør, om affald er farligt affald og forbrændingsegnet, og at kommunens afgørelse herom ikke kan indbringes for anden administrativ myndighed [U1][U2][U3][U4]. Nævnet har derfor ikke kompetence til at prøve disse spørgsmål. Det gælder for det første, når spørgsmålet rejses som klagepunkt i en sag om miljøgodkendelse af et affaldsforbrændingsanlæg. Her afviser nævnet at behandle klagepunkter om fx egnetheden af metalimprægneret træ og shredderaffald til forbrænding, uanset om sagen i øvrigt fører til stadfæstelse eller ophævelse og hjemvisning [U1][U2][U3]. Det gælder for det andet, når der klages direkte over kommunens klassificering af affald, fx jord uden for kategori klassificeret som ikke-farligt affald [U4]. Afgørende er, at klagepunktet reelt angår affaldets klassificering som farligt eller forbrændingsegnet. Udfaldet af sagen i øvrigt afhænger af de øvrige klagepunkter. Praksis er ensartet, men bygger på få afgørelser, som alle er fra 2021. Den direkte klage over klassificering beror på en enkelt afgørelse [U4].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U2\",\"U4\"],\"stoettende\":[\"U1\",\"U3\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Nævnets manglende kompetence til at prøve kommunens vurdering af, om affald er farligt eller forbrændingsegnet (affaldsbekendtgørelsens § 79)\",\"gaeldende_praksis\":\"Nævnet har konsekvent lagt til grund, at det er den anvisende kommune, der afgør, om affald er farligt affald og/eller forbrændingsegnet efter affaldsbekendtgørelsens definition. Kommunens afgørelse herom kan ikke indbringes for anden administrativ myndighed, og nævnet har derfor ikke kompetence til at behandle klagepunkter om spørgsmålet [6427bedd-11a6-4b14-80e1-4c934d19d0f3#rs1] [2766e700-a096-4715-b65a-62baea24c492#rs1] [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs1] [15940718-f654-4162-9095-f1129fa068a4#rs5]. Dette gælder også, når spørgsmålet rejses som led i en klage over en miljøgodkendelse til et affaldsforbrændingsanlæg. Nævnet afviser da at behandle den del af klagen, der angår affaldets egnethed til forbrænding, fx af metalimprægneret træ og shredderaffald [6427bedd-11a6-4b14-80e1-4c934d19d0f3#rs1] [2766e700-a096-4715-b65a-62baea24c492#rs1] eller efterbehandlet shredderaffald [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs1]. Ligeledes kan nævnet ikke prøve en klage over kommunens klassificering af jord uden for kategori som ikke-farligt affald [15940718-f654-4162-9095-f1129fa068a4#rs5]. Det afgørende er alene, at klagepunktet angår klassificeringen af affaldet som farligt eller forbrændingsegnet. Udfaldet i hovedsagen har ikke betydning for afgrænsningen: nævnet har både stadfæstet og ophævet de påklagede afgørelser af andre grunde, men har i alle sagerne afskåret prøvelse af klassificeringsspørgsmålet. Alle udsagnene er af supplerende vægt. To af afgørelserne er truffet samme dag og angår formentlig parallelle sager om forbrænding af de samme affaldsfraktioner, så det reelle antal selvstændige sagskomplekser er begrænset.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"6427bedd-11a6-4b14-80e1-4c934d19d0f3#rs1\",\"15940718-f654-4162-9095-f1129fa068a4#rs5\"],\"stoettende\":[\"2766e700-a096-4715-b65a-62baea24c492#rs1\",\"0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs1\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Nævnets manglende kompetence til at prøve kommunens klassificering af affald som farligt eller forbrændingsegnet",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at det er den anvisende kommune, der efter affaldsbekendtgørelsen afgør, om affald er farligt affald og forbrændingsegnet, og at kommunens afgørelse herom ikke kan indbringes for anden administrativ myndighed [2766e700-a096-4715-b65a-62baea24c492#rs1][6427bedd-11a6-4b14-80e1-4c934d19d0f3#rs1][0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs1][15940718-f654-4162-9095-f1129fa068a4#rs5]. Nævnet har derfor ikke kompetence til at prøve disse spørgsmål. Det gælder for det første, når spørgsmålet rejses som klagepunkt i en sag om miljøgodkendelse af et affaldsforbrændingsanlæg. Her afviser nævnet at behandle klagepunkter om fx egnetheden af metalimprægneret træ og shredderaffald til forbrænding, uanset om sagen i øvrigt fører til stadfæstelse eller ophævelse og hjemvisning [2766e700-a096-4715-b65a-62baea24c492#rs1][6427bedd-11a6-4b14-80e1-4c934d19d0f3#rs1][0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs1]. Det gælder for det andet, når der klages direkte over kommunens klassificering af affald, fx jord uden for kategori klassificeret som ikke-farligt affald [15940718-f654-4162-9095-f1129fa068a4#rs5]. Afgørende er, at klagepunktet reelt angår affaldets klassificering som farligt eller forbrændingsegnet. Udfaldet af sagen i øvrigt afhænger af de øvrige klagepunkter. Praksis er ensartet, men bygger på få afgørelser, som alle er fra 2021. Den direkte klage over klassificering beror på en enkelt afgørelse [15940718-f654-4162-9095-f1129fa068a4#rs5].",
+   "titel": "Nævnets manglende kompetence til at prøve kommunens vurdering af, om affald er farligt eller forbrændingsegnet (affaldsbekendtgørelsens § 79)",
+   "gaeldende_praksis": "Nævnet har konsekvent lagt til grund, at det er den anvisende kommune, der afgør, om affald er farligt affald og/eller forbrændingsegnet efter affaldsbekendtgørelsens definition. Kommunens afgørelse herom kan ikke indbringes for anden administrativ myndighed, og nævnet har derfor ikke kompetence til at behandle klagepunkter om spørgsmålet [6427bedd-11a6-4b14-80e1-4c934d19d0f3#rs1] [2766e700-a096-4715-b65a-62baea24c492#rs1] [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs1] [15940718-f654-4162-9095-f1129fa068a4#rs5]. Dette gælder også, når spørgsmålet rejses som led i en klage over en miljøgodkendelse til et affaldsforbrændingsanlæg. Nævnet afviser da at behandle den del af klagen, der angår affaldets egnethed til forbrænding, fx af metalimprægneret træ og shredderaffald [6427bedd-11a6-4b14-80e1-4c934d19d0f3#rs1] [2766e700-a096-4715-b65a-62baea24c492#rs1] eller efterbehandlet shredderaffald [0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs1]. Ligeledes kan nævnet ikke prøve en klage over kommunens klassificering af jord uden for kategori som ikke-farligt affald [15940718-f654-4162-9095-f1129fa068a4#rs5]. Det afgørende er alene, at klagepunktet angår klassificeringen af affaldet som farligt eller forbrændingsegnet. Udfaldet i hovedsagen har ikke betydning for afgrænsningen: nævnet har både stadfæstet og ophævet de påklagede afgørelser af andre grunde, men har i alle sagerne afskåret prøvelse af klassificeringsspørgsmålet. Alle udsagnene er af supplerende vægt. To af afgørelserne er truffet samme dag og angår formentlig parallelle sager om forbrænding af de samme affaldsfraktioner, så det reelle antal selvstændige sagskomplekser er begrænset.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "6427bedd-11a6-4b14-80e1-4c934d19d0f3#rs1",
     "15940718-f654-4162-9095-f1129fa068a4#rs5"
@@ -44,11 +42,7 @@
     "0c5eb221-467f-4f3a-b5e9-798f2528fea6#rs1"
    ],
    "afvigende": [],
-   "id": "pl-36c38ad16ffa6346533f-1",
-   "periode_fra": "2021-02-26",
-   "periode_til": "2021-12-20",
-   "senest_bekraeftet": "2021-12-20",
-   "lovskift_efter": []
+   "id": "pl-36c38ad16ffa6346533f-1"
   }
  ]
 }

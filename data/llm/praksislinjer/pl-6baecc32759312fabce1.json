@@ -9,44 +9,38 @@
  "antal_udsagn": 3,
  "input_ids": [
   "a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2",
-  "de504677-a214-44d1-b585-d5a76ddae682#rs1",
-  "b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1"
+  "b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1",
+  "de504677-a214-44d1-b585-d5a76ddae682#rs1"
  ],
- "input_hash": "7f4326e2f197ce97",
+ "input_hash": "8156143b25c097a2",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 2147,
-  "output_tokens": 1765,
+  "input_tokens": 1960,
+  "output_tokens": 1060,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Ingen klageadgang til nævnet over kommunale afgørelser efter affaldsreglerne, herunder tilsynsafgørelser om husholdningsaffald\",\"gaeldende_praksis\":\"Nævnet afviser klager over kommunale afgørelser, der træffes efter affaldsreglerne, fordi de ikke kan påklages til nævnet. Det gælder også, når kommunen formelt har henvist til miljøbeskyttelseslovens § 42. Det afgørende er, at forholdet reelt reguleres af affaldsreglerne, fx bortskaffelse af bildele som affald [a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2]. I nyere praksis kvalificerer nævnet kommunens afgørelser om husholdningsaffaldsordningen som tilsynsafgørelser. Det gælder, når kommunen konstaterer, at forholdene ikke lever op til kravene i affaldsregulativet, og derfor fastsætter et nyt anbringelsessted for affaldsbeholderne [de504677-a214-44d1-b585-d5a76ddae682#rs1]. Det gælder også, når kommunen konstaterer, at forholdene er i overensstemmelse med ordningen, og derfor beslutter ikke at meddele påbud, fx om tidspunktet for afhentning [b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1]. Tilsynsafgørelser efter miljøbeskyttelsesloven, affaldsbekendtgørelsen og affaldsaktørbekendtgørelsen kan ikke påklages til nævnet, som derfor ikke har kompetence. Klager over kommunens tilsyn kan i stedet rettes til Ankestyrelsen [de504677-a214-44d1-b585-d5a76ddae682#rs1][b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1]. Det er uden betydning, om tilsynsafgørelsen går ud på at gribe ind eller at undlade påbud. Det afgørende er, at kommunen håndhæver eller fortolker sit affaldsregulativ. Praksis bygger på få afgørelser, og grænsen til eventuelle påklagelige afgørelser efter affaldsreglerne er ikke belyst i udsagnene.\",\"udvikling\":\"Afgørelsen fra 2008 blev truffet af Miljøklagenævnet efter den dagældende affaldsbekendtgørelse (bek. nr. 1634 af 13. december 2006) [a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2]. Afgørelserne fra 2026 er truffet af Miljø- og Fødevareklagenævnet efter den gældende affaldsbekendtgørelse og affaldsaktørbekendtgørelsen [de504677-a214-44d1-b585-d5a76ddae682#rs1][b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1]. Forskellene skyldes lovskift og nyt nævn. Resultatet, at klager afvises, er uændret. Begrundelsen er i 2026 præciseret med kvalifikationen som tilsynsafgørelser og henvisningen til Ankestyrelsen. Det er ikke en egentlig ændring af praksis.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1\",\"de504677-a214-44d1-b585-d5a76ddae682#rs1\"],\"stoettende\":[\"a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Klageadgang over kommunale afgørelser efter affaldsreglerne — tilsynsafgørelser kan ikke påklages til nævnet\",\"gaeldende_praksis\":\"Nævnet afviser klager over kommunale afgørelser, der er truffet efter affaldsreglerne, med den begrundelse, at kommunalbestyrelsens afgørelser efter affaldsbekendtgørelsen ikke kan påklages, jf. affaldsbekendtgørelsens § 71. Det gælder også, når afgørelsen angår, om noget er affald [a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2]. Tilsvarende kan tilsynsafgørelser efter miljøbeskyttelsesloven, affaldsbekendtgørelsen og affaldsaktørbekendtgørelsen ikke indbringes for nævnet, som derfor ikke har kompetence [b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1][de504677-a214-44d1-b585-d5a76ddae682#rs1].\\n\\nDet afgørende er, at forholdet reelt reguleres af affaldsreglerne, eller at afgørelsen er truffet som led i kommunens tilsyn med affaldsordningen. Det har ikke betydning, at kommunen formelt har henvist til miljøbeskyttelseslovens § 42 [a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2].\\n\\nSom tilsynsafgørelser er anset:\\n- en afgørelse om ikke at meddele påbud, hvor kommunen konstaterer, at afhentningen af husholdningsaffald følger kommunens ordning og regulativ, herunder det tilladte tidsrum [b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1];\\n- en afgørelse, hvor kommunen konstaterer, at adgangsvejen til affaldsbeholdere ikke opfylder regulativets krav, og derfor fastsætter et nyt anbringelsessted ved vejen [de504677-a214-44d1-b585-d5a76ddae682#rs1].\\n\\nI de nyere afgørelser henviser nævnet til, at klager over kommunens tilsyn i stedet kan rettes til Ankestyrelsen [b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1][de504677-a214-44d1-b585-d5a76ddae682#rs1].\\n\\nPraksis er sparsom, med tre afgørelser. Den er dog konsistent: alle sager er afvist.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1\",\"a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2\"],\"stoettende\":[\"de504677-a214-44d1-b585-d5a76ddae682#rs1\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Ingen klageadgang til nævnet over kommunale afgørelser efter affaldsreglerne, herunder tilsynsafgørelser om husholdningsaffald",
-   "gaeldende_praksis": "Nævnet afviser klager over kommunale afgørelser, der træffes efter affaldsreglerne, fordi de ikke kan påklages til nævnet. Det gælder også, når kommunen formelt har henvist til miljøbeskyttelseslovens § 42. Det afgørende er, at forholdet reelt reguleres af affaldsreglerne, fx bortskaffelse af bildele som affald [a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2]. I nyere praksis kvalificerer nævnet kommunens afgørelser om husholdningsaffaldsordningen som tilsynsafgørelser. Det gælder, når kommunen konstaterer, at forholdene ikke lever op til kravene i affaldsregulativet, og derfor fastsætter et nyt anbringelsessted for affaldsbeholderne [de504677-a214-44d1-b585-d5a76ddae682#rs1]. Det gælder også, når kommunen konstaterer, at forholdene er i overensstemmelse med ordningen, og derfor beslutter ikke at meddele påbud, fx om tidspunktet for afhentning [b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1]. Tilsynsafgørelser efter miljøbeskyttelsesloven, affaldsbekendtgørelsen og affaldsaktørbekendtgørelsen kan ikke påklages til nævnet, som derfor ikke har kompetence. Klager over kommunens tilsyn kan i stedet rettes til Ankestyrelsen [de504677-a214-44d1-b585-d5a76ddae682#rs1][b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1]. Det er uden betydning, om tilsynsafgørelsen går ud på at gribe ind eller at undlade påbud. Det afgørende er, at kommunen håndhæver eller fortolker sit affaldsregulativ. Praksis bygger på få afgørelser, og grænsen til eventuelle påklagelige afgørelser efter affaldsreglerne er ikke belyst i udsagnene.",
-   "udvikling": "Afgørelsen fra 2008 blev truffet af Miljøklagenævnet efter den dagældende affaldsbekendtgørelse (bek. nr. 1634 af 13. december 2006) [a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2]. Afgørelserne fra 2026 er truffet af Miljø- og Fødevareklagenævnet efter den gældende affaldsbekendtgørelse og affaldsaktørbekendtgørelsen [de504677-a214-44d1-b585-d5a76ddae682#rs1][b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1]. Forskellene skyldes lovskift og nyt nævn. Resultatet, at klager afvises, er uændret. Begrundelsen er i 2026 præciseret med kvalifikationen som tilsynsafgørelser og henvisningen til Ankestyrelsen. Det er ikke en egentlig ændring af praksis.",
+   "titel": "Klageadgang over kommunale afgørelser efter affaldsreglerne — tilsynsafgørelser kan ikke påklages til nævnet",
+   "gaeldende_praksis": "Nævnet afviser klager over kommunale afgørelser, der er truffet efter affaldsreglerne, med den begrundelse, at kommunalbestyrelsens afgørelser efter affaldsbekendtgørelsen ikke kan påklages, jf. affaldsbekendtgørelsens § 71. Det gælder også, når afgørelsen angår, om noget er affald [a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2]. Tilsvarende kan tilsynsafgørelser efter miljøbeskyttelsesloven, affaldsbekendtgørelsen og affaldsaktørbekendtgørelsen ikke indbringes for nævnet, som derfor ikke har kompetence [b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1][de504677-a214-44d1-b585-d5a76ddae682#rs1].\n\nDet afgørende er, at forholdet reelt reguleres af affaldsreglerne, eller at afgørelsen er truffet som led i kommunens tilsyn med affaldsordningen. Det har ikke betydning, at kommunen formelt har henvist til miljøbeskyttelseslovens § 42 [a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2].\n\nSom tilsynsafgørelser er anset:\n- en afgørelse om ikke at meddele påbud, hvor kommunen konstaterer, at afhentningen af husholdningsaffald følger kommunens ordning og regulativ, herunder det tilladte tidsrum [b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1];\n- en afgørelse, hvor kommunen konstaterer, at adgangsvejen til affaldsbeholdere ikke opfylder regulativets krav, og derfor fastsætter et nyt anbringelsessted ved vejen [de504677-a214-44d1-b585-d5a76ddae682#rs1].\n\nI de nyere afgørelser henviser nævnet til, at klager over kommunens tilsyn i stedet kan rettes til Ankestyrelsen [b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1][de504677-a214-44d1-b585-d5a76ddae682#rs1].\n\nPraksis er sparsom, med tre afgørelser. Den er dog konsistent: alle sager er afvist.",
+   "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "b7028802-1553-464b-bf1d-8ce2ff3b493e#rs1",
-    "de504677-a214-44d1-b585-d5a76ddae682#rs1"
-   ],
-   "stoettende": [
     "a8b3d844-6e1e-406b-adbe-1ae833ab3d09#rs2"
    ],
+   "stoettende": [
+    "de504677-a214-44d1-b585-d5a76ddae682#rs1"
+   ],
    "afvigende": [],
-   "id": "pl-6baecc32759312fabce1-1",
-   "periode_fra": "2008-04-10",
-   "periode_til": "2026-03-10",
-   "senest_bekraeftet": "2026-03-10",
-   "lovskift_efter": []
+   "id": "pl-6baecc32759312fabce1-1"
   }
  ]
 }

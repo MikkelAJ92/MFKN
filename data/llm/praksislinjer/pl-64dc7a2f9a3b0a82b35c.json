@@ -1,0 +1,103 @@
+{
+ "id": "pl-64dc7a2f9a3b0a82b35c",
+ "gruppe": {
+  "navn": "bestemmelse:vvm-bekendtgørelsen § 9",
+  "type": "bestemmelse",
+  "key": "vvm-bekendtgørelsen § 9",
+  "klynge": null
+ },
+ "antal_udsagn": 14,
+ "input_ids": [
+  "32c5397f-cf0c-439f-8369-495074f0431d#rs1",
+  "360a418f-3e40-4aa9-9b65-623f78ca0648#rs1",
+  "3e8b40c5-5857-4aff-ae7a-4038093bb1f7#rs1",
+  "48f1fba6-1dfd-41da-a488-12d1afcbbc80#rs1",
+  "73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs2",
+  "77175261-5ee1-4550-a107-71bb4e8835c4#rs1",
+  "7b57ed8b-ac5d-4ad7-90a6-22e03af35e53#rs1",
+  "7f484f0c-59c6-4256-869f-2b404c853259#rs1",
+  "a3da0bea-84ad-4145-a495-494a7776bc48#rs1",
+  "a62de9ba-f07a-404f-8d06-5806d966391c#rs1",
+  "aa82801d-d5ae-4305-a98a-e6fd70dfdce0#rs1",
+  "bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs3",
+  "d44f5204-196f-4fd3-8432-77607b5b787b#rs1",
+  "fae21ce6-7133-4f4a-9f43-714925ef7145#rs1"
+ ],
+ "input_hash": "ae5e71dbe8bb491f",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 8299,
+  "output_tokens": 4183,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Miljøgodkendelse efter miljøbeskyttelseslovens § 33 til VVM-pligtigt anlæg før endeligt vedtagne kommuneplanretningslinjer\",\"gaeldende_praksis\":\"Nævnet lægger fast til grund, at en miljøgodkendelse efter miljøbeskyttelseslovens § 33 til et VVM-pligtigt anlæg tidligst må meddeles, når der på grundlag af en afsluttet VVM-procedure foreligger endeligt vedtagne kommuneplanretningslinjer (tidligere regionplanretningslinjer) for anlægget. Grundlaget er VVM-bekendtgørelsens § 9, stk. 3 [7b57ed8b-ac5d-4ad7-90a6-22e03af35e53#rs1]. Har kommunen selv afgjort, at projektet kræver VVM-redegørelse, men oplyst, at den ikke vil udarbejde en, kan godkendelse allerede af den grund ikke meddeles [7b57ed8b-ac5d-4ad7-90a6-22e03af35e53#rs1]. Det typiske sagsforløb er, at kommunen ved screening har fundet projektet ikke VVM-pligtigt og samtidig har meddelt miljøgodkendelse. Fastslår nævnet derefter VVM-pligt, ofte ved separat afgørelse samme dag, ophæves den allerede meddelte miljøgodkendelse, fordi det planmæssige grundlag mangler [7f484f0c-59c6-4256-869f-2b404c853259#rs1] [32c5397f-cf0c-439f-8369-495074f0431d#rs1] [aa82801d-d5ae-4305-a98a-e6fd70dfdce0#rs1] [fae21ce6-7133-4f4a-9f43-714925ef7145#rs1] [3e8b40c5-5857-4aff-ae7a-4038093bb1f7#rs1]. Det samme gælder, når det er fastslået, at kommunen mangler at foretage den nødvendige VVM-screening, og VVM-spørgsmålet er hjemvist. Også her foreligger der ikke det nødvendige planmæssige beslutningsgrundlag [48f1fba6-1dfd-41da-a488-12d1afcbbc80#rs1]. I samme retning har nævnet ophævet en tilladelse efter miljøbeskyttelsesloven til udspredning af spildevandsslam. Kommunen havde meddelt tilladelsen uden at foretage den VVM-screening, som Naturklagenævnet havde pålagt den, og nævnet anså det for en væsentlig mangel [d44f5204-196f-4fd3-8432-77607b5b787b#rs1]. Afgørende fakta er, om VVM-pligt er fastslået eller screening mangler, og om der på tidspunktet for godkendelsen forelå endeligt vedtagne kommuneplanretningslinjer på grundlag af en miljøvurdering. Er det ikke tilfældet, ophæves godkendelsen uden yderligere konkret vurdering.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"7b57ed8b-ac5d-4ad7-90a6-22e03af35e53#rs1\",\"7f484f0c-59c6-4256-869f-2b404c853259#rs1\",\"3e8b40c5-5857-4aff-ae7a-4038093bb1f7#rs1\"],\"stoettende\":[\"48f1fba6-1dfd-41da-a488-12d1afcbbc80#rs1\",\"32c5397f-cf0c-439f-8369-495074f0431d#rs1\",\"aa82801d-d5ae-4305-a98a-e6fd70dfdce0#rs1\",\"fae21ce6-7133-4f4a-9f43-714925ef7145#rs1\",\"d44f5204-196f-4fd3-8432-77607b5b787b#rs1\"],\"afvigende\":[]},{\"titel\":\"Miljøgodkendelsens skæbne når det planmæssige grundlag (kommune-/regionplantillæg med VVM) ophæves\",\"gaeldende_praksis\":\"Ophæver klagenævnet det plantillæg med VVM-redegørelse, som en miljøgodkendelse til et VVM-pligtigt anlæg bygger på, bortfalder grundlaget for godkendelsen, og nævnet ophæver den. Det er sket ved ophævelse af et regionplantillæg på grund af retlige mangler [a62de9ba-f07a-404f-8d06-5806d966391c#rs1], ved ophævelse af et regionplantillæg som ugyldigt [a3da0bea-84ad-4145-a495-494a7776bc48#rs1] og ved ophævelse af kommuneplantillæg, miljøvurdering og lokalplan [77175261-5ee1-4550-a107-71bb4e8835c4#rs1]. Nævnet har begrundet dette med, at miljøgodkendelsen er en integreret del af VVM-proceduren, når den helt eller delvis udgør VVM-tilladelsen. Bortfalder det planmæssige grundlag, er godkendelsen derfor ugyldig [77175261-5ee1-4550-a107-71bb4e8835c4#rs1]. Kravet er, at plangrundlaget er både endeligt og gyldigt vedtaget. Nævnet har udtrykt det sådan, at godkendelsen tidligst kan træffes samtidig med vedtagelsen af planretningslinjerne [a3da0bea-84ad-4145-a495-494a7776bc48#rs1]. Godkendelsen kan hjemvises til fornyet behandling i sammenhæng med den nye VVM-behandling [a62de9ba-f07a-404f-8d06-5806d966391c#rs1]. Praksis bygger på tre konsistente afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"77175261-5ee1-4550-a107-71bb4e8835c4#rs1\",\"a62de9ba-f07a-404f-8d06-5806d966391c#rs1\"],\"stoettende\":[\"a3da0bea-84ad-4145-a495-494a7776bc48#rs1\"],\"afvigende\":[]},{\"titel\":\"Tidsmæssig rækkefølge mellem planvedtagelse og VVM-tilladelse\",\"gaeldende_praksis\":\"VVM-bekendtgørelsen forbyder alene, at VVM-tilladelsen meddeles, før kommuneplanretningslinjerne er endeligt vedtaget. Desuden kræver bekendtgørelsen, at tilladelsen offentligt bekendtgøres umiddelbart efter, at den er meddelt bygherren. Der er derimod ikke krav om, at tilladelsen gives og offentliggøres samtidig med den endelige planvedtagelse [360a418f-3e40-4aa9-9b65-623f78ca0648#rs1]. Er kommuneplanretningslinjerne med miljøvurdering endeligt vedtaget forud for tilladelsen, fører en klage over manglende særskilt forudgående strategisk miljøvurdering ikke til medhold. Miljøvurderingen af planen og af projektet kan samles i én fælles rapport, når de processuelle og indholdsmæssige krav er overholdt [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs2]. Afgørende er, at tilladelsen faktisk er meddelt efter den endelige planvedtagelse; i den ene sag skete det otte dage efter. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs2\"],\"stoettende\":[\"360a418f-3e40-4aa9-9b65-623f78ca0648#rs1\"],\"afvigende\":[]},{\"titel\":\"Indarbejdelse af VVM-forudsætninger som vilkår i miljøgodkendelse, der rummer VVM-tilladelsen\",\"gaeldende_praksis\":\"Når VVM-tilladelsen anses for indeholdt i miljøgodkendelsen, indarbejder nævnet i godkendelsen de vilkår, som VVM-redegørelsens forudsætninger om næringsstofudledning bygger på. Vilkårene skal klart angive, at kvælstofudledningen reduceres i overensstemmelse med disse forudsætninger. Sagen angik et husdyrbrug, hvor amtets særskilte VVM-tilladelse var ophævet på grund af manglende kompetence. Nævnet præciserede derfor udvaskningsvilkåret til niveauet for et standardplanteavlssædskifte og indsatte vilkår om aftalearealer i nitratfølsomme indvindingsområder, som erstatter vilkårene i den ophævede tilladelse [bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs3]. Praksis beror på én afgørelse og knytter sig til de konkrete forudsætninger i regionplantillæg og VVM-redegørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs3\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Miljøgodkendelse efter miljøbeskyttelseslovens § 33 til VVM-pligtigt anlæg før endeligt vedtagne kommuneplanretningslinjer",
+   "gaeldende_praksis": "Nævnet lægger fast til grund, at en miljøgodkendelse efter miljøbeskyttelseslovens § 33 til et VVM-pligtigt anlæg tidligst må meddeles, når der på grundlag af en afsluttet VVM-procedure foreligger endeligt vedtagne kommuneplanretningslinjer (tidligere regionplanretningslinjer) for anlægget. Grundlaget er VVM-bekendtgørelsens § 9, stk. 3 [7b57ed8b-ac5d-4ad7-90a6-22e03af35e53#rs1]. Har kommunen selv afgjort, at projektet kræver VVM-redegørelse, men oplyst, at den ikke vil udarbejde en, kan godkendelse allerede af den grund ikke meddeles [7b57ed8b-ac5d-4ad7-90a6-22e03af35e53#rs1]. Det typiske sagsforløb er, at kommunen ved screening har fundet projektet ikke VVM-pligtigt og samtidig har meddelt miljøgodkendelse. Fastslår nævnet derefter VVM-pligt, ofte ved separat afgørelse samme dag, ophæves den allerede meddelte miljøgodkendelse, fordi det planmæssige grundlag mangler [7f484f0c-59c6-4256-869f-2b404c853259#rs1] [32c5397f-cf0c-439f-8369-495074f0431d#rs1] [aa82801d-d5ae-4305-a98a-e6fd70dfdce0#rs1] [fae21ce6-7133-4f4a-9f43-714925ef7145#rs1] [3e8b40c5-5857-4aff-ae7a-4038093bb1f7#rs1]. Det samme gælder, når det er fastslået, at kommunen mangler at foretage den nødvendige VVM-screening, og VVM-spørgsmålet er hjemvist. Også her foreligger der ikke det nødvendige planmæssige beslutningsgrundlag [48f1fba6-1dfd-41da-a488-12d1afcbbc80#rs1]. I samme retning har nævnet ophævet en tilladelse efter miljøbeskyttelsesloven til udspredning af spildevandsslam. Kommunen havde meddelt tilladelsen uden at foretage den VVM-screening, som Naturklagenævnet havde pålagt den, og nævnet anså det for en væsentlig mangel [d44f5204-196f-4fd3-8432-77607b5b787b#rs1]. Afgørende fakta er, om VVM-pligt er fastslået eller screening mangler, og om der på tidspunktet for godkendelsen forelå endeligt vedtagne kommuneplanretningslinjer på grundlag af en miljøvurdering. Er det ikke tilfældet, ophæves godkendelsen uden yderligere konkret vurdering.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "7b57ed8b-ac5d-4ad7-90a6-22e03af35e53#rs1",
+    "7f484f0c-59c6-4256-869f-2b404c853259#rs1",
+    "3e8b40c5-5857-4aff-ae7a-4038093bb1f7#rs1"
+   ],
+   "stoettende": [
+    "48f1fba6-1dfd-41da-a488-12d1afcbbc80#rs1",
+    "32c5397f-cf0c-439f-8369-495074f0431d#rs1",
+    "aa82801d-d5ae-4305-a98a-e6fd70dfdce0#rs1",
+    "fae21ce6-7133-4f4a-9f43-714925ef7145#rs1",
+    "d44f5204-196f-4fd3-8432-77607b5b787b#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-64dc7a2f9a3b0a82b35c-1"
+  },
+  {
+   "titel": "Miljøgodkendelsens skæbne når det planmæssige grundlag (kommune-/regionplantillæg med VVM) ophæves",
+   "gaeldende_praksis": "Ophæver klagenævnet det plantillæg med VVM-redegørelse, som en miljøgodkendelse til et VVM-pligtigt anlæg bygger på, bortfalder grundlaget for godkendelsen, og nævnet ophæver den. Det er sket ved ophævelse af et regionplantillæg på grund af retlige mangler [a62de9ba-f07a-404f-8d06-5806d966391c#rs1], ved ophævelse af et regionplantillæg som ugyldigt [a3da0bea-84ad-4145-a495-494a7776bc48#rs1] og ved ophævelse af kommuneplantillæg, miljøvurdering og lokalplan [77175261-5ee1-4550-a107-71bb4e8835c4#rs1]. Nævnet har begrundet dette med, at miljøgodkendelsen er en integreret del af VVM-proceduren, når den helt eller delvis udgør VVM-tilladelsen. Bortfalder det planmæssige grundlag, er godkendelsen derfor ugyldig [77175261-5ee1-4550-a107-71bb4e8835c4#rs1]. Kravet er, at plangrundlaget er både endeligt og gyldigt vedtaget. Nævnet har udtrykt det sådan, at godkendelsen tidligst kan træffes samtidig med vedtagelsen af planretningslinjerne [a3da0bea-84ad-4145-a495-494a7776bc48#rs1]. Godkendelsen kan hjemvises til fornyet behandling i sammenhæng med den nye VVM-behandling [a62de9ba-f07a-404f-8d06-5806d966391c#rs1]. Praksis bygger på tre konsistente afgørelser.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "77175261-5ee1-4550-a107-71bb4e8835c4#rs1",
+    "a62de9ba-f07a-404f-8d06-5806d966391c#rs1"
+   ],
+   "stoettende": [
+    "a3da0bea-84ad-4145-a495-494a7776bc48#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-64dc7a2f9a3b0a82b35c-2"
+  },
+  {
+   "titel": "Tidsmæssig rækkefølge mellem planvedtagelse og VVM-tilladelse",
+   "gaeldende_praksis": "VVM-bekendtgørelsen forbyder alene, at VVM-tilladelsen meddeles, før kommuneplanretningslinjerne er endeligt vedtaget. Desuden kræver bekendtgørelsen, at tilladelsen offentligt bekendtgøres umiddelbart efter, at den er meddelt bygherren. Der er derimod ikke krav om, at tilladelsen gives og offentliggøres samtidig med den endelige planvedtagelse [360a418f-3e40-4aa9-9b65-623f78ca0648#rs1]. Er kommuneplanretningslinjerne med miljøvurdering endeligt vedtaget forud for tilladelsen, fører en klage over manglende særskilt forudgående strategisk miljøvurdering ikke til medhold. Miljøvurderingen af planen og af projektet kan samles i én fælles rapport, når de processuelle og indholdsmæssige krav er overholdt [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs2]. Afgørende er, at tilladelsen faktisk er meddelt efter den endelige planvedtagelse; i den ene sag skete det otte dage efter. Praksis er sparsom.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs2"
+   ],
+   "stoettende": [
+    "360a418f-3e40-4aa9-9b65-623f78ca0648#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-64dc7a2f9a3b0a82b35c-3"
+  },
+  {
+   "titel": "Indarbejdelse af VVM-forudsætninger som vilkår i miljøgodkendelse, der rummer VVM-tilladelsen",
+   "gaeldende_praksis": "Når VVM-tilladelsen anses for indeholdt i miljøgodkendelsen, indarbejder nævnet i godkendelsen de vilkår, som VVM-redegørelsens forudsætninger om næringsstofudledning bygger på. Vilkårene skal klart angive, at kvælstofudledningen reduceres i overensstemmelse med disse forudsætninger. Sagen angik et husdyrbrug, hvor amtets særskilte VVM-tilladelse var ophævet på grund af manglende kompetence. Nævnet præciserede derfor udvaskningsvilkåret til niveauet for et standardplanteavlssædskifte og indsatte vilkår om aftalearealer i nitratfølsomme indvindingsområder, som erstatter vilkårene i den ophævede tilladelse [bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs3]. Praksis beror på én afgørelse og knytter sig til de konkrete forudsætninger i regionplantillæg og VVM-redegørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "bc2fffdb-0770-444d-8bd7-7371e7a2a24e#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-64dc7a2f9a3b0a82b35c-4"
+  }
+ ]
+}

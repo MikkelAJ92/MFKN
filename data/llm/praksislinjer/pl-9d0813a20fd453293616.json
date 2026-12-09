@@ -8,32 +8,30 @@
  },
  "antal_udsagn": 3,
  "input_ids": [
+  "00718abb-f773-461d-8f15-539c6a370bd1#rs1",
   "b5e1fea6-2543-4524-a77f-e12fc74e7335#rs1",
-  "ca16da9f-3363-4200-85c2-e63e97e288f8#rs1",
-  "00718abb-f773-461d-8f15-539c6a370bd1#rs1"
+  "ca16da9f-3363-4200-85c2-e63e97e288f8#rs1"
  ],
- "input_hash": "5d17cec389f89de5",
+ "input_hash": "3c120bc8147340ae",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1337,
-  "output_tokens": 913,
+  "input_tokens": 1503,
+  "output_tokens": 1046,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Overgangsregel i dambrugsbekendtgørelsen § 21 — verserende klagesager behandles efter hidtil gældende regler\",\"gaeldende_praksis\":\"Når en ny dambrugsbekendtgørelse træder i kraft, mens en klage over en miljøgodkendelse af et dambrug verserer for nævnet, behandler nævnet klagen efter den dagældende bekendtgørelse (bekendtgørelse nr. 1325 af 20. november 2006 om ferskvandsdambrug), fordi den nye bekendtgørelses § 21 indeholder en overgangsregel om, at verserende klagesager behandles efter hidtil gældende regler [ca16da9f-3363-4200-85c2-e63e97e288f8#rs1] [b5e1fea6-2543-4524-a77f-e12fc74e7335#rs1] [00718abb-f773-461d-8f15-539c6a370bd1#rs1]. Det betyder også, at dambruget skal overholde kravene i den dagældende bekendtgørelse [ca16da9f-3363-4200-85c2-e63e97e288f8#rs1]. Afgørende er, at klagen var under behandling i nævnet, da den nye bekendtgørelse trådte i kraft den 15. februar 2012. I den sag, hvor spørgsmålet var centralt, var kommunens afgørelse truffet den 1. februar 2012 [ca16da9f-3363-4200-85c2-e63e97e288f8#rs1]. Spørgsmålet om, hvilke regler der finder anvendelse, har ikke selvstændig betydning for, om afgørelsen stadfæstes eller hjemvises. Det er alene udgangspunktet for nævnets prøvelse. Alle tre afgørelser er fra 2014 og angår samme bekendtgørelsesskift, så praksis er knyttet til denne overgangssituation.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2014 om overgangen ved bekendtgørelsesskiftet den 15. februar 2012 og har kun begrænset betydning for nyere sager, hvor overgangssituationen ikke længere er aktuel.\",\"ledende\":[\"ca16da9f-3363-4200-85c2-e63e97e288f8#rs1\"],\"stoettende\":[\"b5e1fea6-2543-4524-a77f-e12fc74e7335#rs1\",\"00718abb-f773-461d-8f15-539c6a370bd1#rs1\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Overgangsregel i dambrugsbekendtgørelsen § 21 – verserende klagesager behandles efter hidtil gældende regler\",\"gaeldende_praksis\":\"Når en ny dambrugsbekendtgørelse træder i kraft, mens en klage over en miljøgodkendelse af et dambrug verserer, behandler nævnet klagen efter den dagældende bekendtgørelse. Begrundelsen er, at den nye bekendtgørelses overgangsbestemmelse (§ 21) fastsætter, at verserende klagesager behandles efter de hidtil gældende regler [ca16da9f-3363-4200-85c2-e63e97e288f8#rs1] [b5e1fea6-2543-4524-a77f-e12fc74e7335#rs1] [00718abb-f773-461d-8f15-539c6a370bd1#rs1]. I praksis har det betydet, at sager, der verserede ved den nye bekendtgørelses ikrafttræden den 15. februar 2012, er prøvet efter bekendtgørelse nr. 1325 af 20. november 2006 om ferskvandsdambrug [ca16da9f-3363-4200-85c2-e63e97e288f8#rs1] [b5e1fea6-2543-4524-a77f-e12fc74e7335#rs1]. Overgangsreglen indebærer også, at dambruget skal overholde kravene i den dagældende bekendtgørelse [ca16da9f-3363-4200-85c2-e63e97e288f8#rs1]. Det afgørende faktum er, at klagen var under behandling i nævnet, da den nye bekendtgørelse trådte i kraft. I én sag var kommunens afgørelse truffet kort før ikrafttrædelsen, nemlig den 1. februar 2012 [ca16da9f-3363-4200-85c2-e63e97e288f8#rs1]. Spørgsmålet om lovvalg har ikke i sig selv været afgørende for sagernes udfald. Udfaldet har varieret mellem stadfæstelse og ophævelse med hjemvisning, men det skyldes andre forhold i sagerne. Praksis er sparsom: de tre afgørelser er alle fra 2014 og vedrører den samme bekendtgørelsesændring.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"ca16da9f-3363-4200-85c2-e63e97e288f8#rs1\"],\"stoettende\":[\"b5e1fea6-2543-4524-a77f-e12fc74e7335#rs1\",\"00718abb-f773-461d-8f15-539c6a370bd1#rs1\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Overgangsregel i dambrugsbekendtgørelsen § 21 — verserende klagesager behandles efter hidtil gældende regler",
-   "gaeldende_praksis": "Når en ny dambrugsbekendtgørelse træder i kraft, mens en klage over en miljøgodkendelse af et dambrug verserer for nævnet, behandler nævnet klagen efter den dagældende bekendtgørelse (bekendtgørelse nr. 1325 af 20. november 2006 om ferskvandsdambrug), fordi den nye bekendtgørelses § 21 indeholder en overgangsregel om, at verserende klagesager behandles efter hidtil gældende regler [ca16da9f-3363-4200-85c2-e63e97e288f8#rs1] [b5e1fea6-2543-4524-a77f-e12fc74e7335#rs1] [00718abb-f773-461d-8f15-539c6a370bd1#rs1]. Det betyder også, at dambruget skal overholde kravene i den dagældende bekendtgørelse [ca16da9f-3363-4200-85c2-e63e97e288f8#rs1]. Afgørende er, at klagen var under behandling i nævnet, da den nye bekendtgørelse trådte i kraft den 15. februar 2012. I den sag, hvor spørgsmålet var centralt, var kommunens afgørelse truffet den 1. februar 2012 [ca16da9f-3363-4200-85c2-e63e97e288f8#rs1]. Spørgsmålet om, hvilke regler der finder anvendelse, har ikke selvstændig betydning for, om afgørelsen stadfæstes eller hjemvises. Det er alene udgangspunktet for nævnets prøvelse. Alle tre afgørelser er fra 2014 og angår samme bekendtgørelsesskift, så praksis er knyttet til denne overgangssituation.",
+   "titel": "Overgangsregel i dambrugsbekendtgørelsen § 21 – verserende klagesager behandles efter hidtil gældende regler",
+   "gaeldende_praksis": "Når en ny dambrugsbekendtgørelse træder i kraft, mens en klage over en miljøgodkendelse af et dambrug verserer, behandler nævnet klagen efter den dagældende bekendtgørelse. Begrundelsen er, at den nye bekendtgørelses overgangsbestemmelse (§ 21) fastsætter, at verserende klagesager behandles efter de hidtil gældende regler [ca16da9f-3363-4200-85c2-e63e97e288f8#rs1] [b5e1fea6-2543-4524-a77f-e12fc74e7335#rs1] [00718abb-f773-461d-8f15-539c6a370bd1#rs1]. I praksis har det betydet, at sager, der verserede ved den nye bekendtgørelses ikrafttræden den 15. februar 2012, er prøvet efter bekendtgørelse nr. 1325 af 20. november 2006 om ferskvandsdambrug [ca16da9f-3363-4200-85c2-e63e97e288f8#rs1] [b5e1fea6-2543-4524-a77f-e12fc74e7335#rs1]. Overgangsreglen indebærer også, at dambruget skal overholde kravene i den dagældende bekendtgørelse [ca16da9f-3363-4200-85c2-e63e97e288f8#rs1]. Det afgørende faktum er, at klagen var under behandling i nævnet, da den nye bekendtgørelse trådte i kraft. I én sag var kommunens afgørelse truffet kort før ikrafttrædelsen, nemlig den 1. februar 2012 [ca16da9f-3363-4200-85c2-e63e97e288f8#rs1]. Spørgsmålet om lovvalg har ikke i sig selv været afgørende for sagernes udfald. Udfaldet har varieret mellem stadfæstelse og ophævelse med hjemvisning, men det skyldes andre forhold i sagerne. Praksis er sparsom: de tre afgørelser er alle fra 2014 og vedrører den samme bekendtgørelsesændring.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2014 om overgangen ved bekendtgørelsesskiftet den 15. februar 2012 og har kun begrænset betydning for nyere sager, hvor overgangssituationen ikke længere er aktuel.",
    "ledende": [
     "ca16da9f-3363-4200-85c2-e63e97e288f8#rs1"
    ],
@@ -42,11 +40,7 @@
     "00718abb-f773-461d-8f15-539c6a370bd1#rs1"
    ],
    "afvigende": [],
-   "id": "pl-9d0813a20fd453293616-1",
-   "periode_fra": "2014-05-19",
-   "periode_til": "2014-06-24",
-   "senest_bekraeftet": "2014-06-24",
-   "lovskift_efter": []
+   "id": "pl-9d0813a20fd453293616-1"
   }
  ]
 }

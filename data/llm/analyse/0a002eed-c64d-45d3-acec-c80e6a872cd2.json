@@ -38,7 +38,8 @@
   "udfald": "Ikke medhold (stadfæstelse); afvisning af klagepunkter om udbygningsaftale",
   "projekttype": "lokalplan og kommuneplantillæg for centerområde ved station",
   "klagertyper": [
-   "ukendt"
+   "forening",
+   "virksomhed"
   ],
   "retsspoergsmaal": [
    {
@@ -144,9 +145,8 @@
     {
      "raw": "dagældende lov om miljøvurdering af planer og programmer bilag 1",
      "retsakt_key": "miljøvurderingsloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 1",
+     "key": "miljøvurderingsloven bilag 1"
     }
    ],
    "henvisninger": {
@@ -218,5 +218,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "llm:claude-haiku-5-5"
 }

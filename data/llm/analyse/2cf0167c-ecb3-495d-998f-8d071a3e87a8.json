@@ -40,7 +40,7 @@
   "udfald": "Stadfæstelse",
   "projekttype": "deponeringsanlæg (losseplads) under nedlukning",
   "klagertyper": [
-   "ukendt"
+   "myndighed"
   ],
   "retsspoergsmaal": [
    {
@@ -168,9 +168,8 @@
     {
      "raw": "deponeringsbekendtgørelsen bilag 2",
      "retsakt_key": "deponeringsbekendtgørelsen",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 2",
+     "key": "deponeringsbekendtgørelsen bilag 2"
     }
    ],
    "henvisninger": {
@@ -194,9 +193,8 @@
     {
      "raw": "miljøbeskyttelsesloven kapitel 5",
      "retsakt_key": "miljøbeskyttelsesloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "kap. 5",
+     "key": "miljøbeskyttelsesloven kap. 5"
     }
    ],
    "henvisninger": {
@@ -230,5 +228,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "llm:claude-haiku-5-5"
 }

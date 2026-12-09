@@ -8,45 +8,39 @@
  },
  "antal_udsagn": 3,
  "input_ids": [
-  "bb4c347a-eeaa-4d7b-ab8c-64581e199766#rs4",
   "77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs6",
-  "888a7b0d-914e-4e3d-b907-61d7d85308e7#rs2"
+  "888a7b0d-914e-4e3d-b907-61d7d85308e7#rs2",
+  "bb4c347a-eeaa-4d7b-ab8c-64581e199766#rs4"
  ],
- "input_hash": "cc82db09fabfbb5f",
+ "input_hash": "5f9937e068fb05c8",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1182,
-  "output_tokens": 1226,
+  "input_tokens": 1378,
+  "output_tokens": 1259,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Ministerens overtagelse af kommunal kompetence efter § 82: kommunens kompetence og nævnets rolle\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at det er ministeren, der efter § 82 beslutter at overtage en kommunalbestyrelses kompetence i sager af større betydning eller væsentlige sager. Uden en sådan beslutning har kommunen kompetence til at meddele miljøgodkendelse [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs6] [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs2]. Kommunen mister derfor ikke sin kompetence, fordi støjen fra en listevirksomhed rækker ud over kommunegrænsen [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs6]. Den mister den heller ikke, fordi kommunen selv driver virksomheden. Kompetencefordelingen i miljøbeskyttelsesloven forudsætter, at kommunen kan træffe afgørelse efter § 33, selv om den selv er adressat eller har betydelige økonomiske eller andre uvedkommende interesser i sagens udfald [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs2]. Det afgørende faktum har i begge sager været, at ministeren ikke havde truffet beslutning om at overtage kompetencen. Nævnet har desuden fundet, at det ikke tilkommer nævnet at tage stilling til en eventuel statslig overtagelse efter § 82. Det samme gælder spørgsmålet om, hvad der skal ske, når to kommuner ikke kan enes om en fælles godkendelse: det kan ikke løses inden for lovens almindelige klagesystem, når godkendelsesbekendtgørelsen ikke regulerer situationen [bb4c347a-eeaa-4d7b-ab8c-64581e199766#rs4]. Praksis er sparsom og består af tre afgørelser, hvoraf kun én tillægger spørgsmålet central vægt.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Synspunktet er senest bekræftet i 2020, og udsagnene viser ikke et lovskift, der har ændret § 82's indhold.\",\"ledende\":[\"888a7b0d-914e-4e3d-b907-61d7d85308e7#rs2\",\"77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs6\"],\"stoettende\":[\"bb4c347a-eeaa-4d7b-ab8c-64581e199766#rs4\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Kommunens kompetence som godkendelsesmyndighed og ministerens overtagelse efter miljøbeskyttelseslovens § 82\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at det er ministeren, der efter § 82 beslutter at overtage en kommunalbestyrelses kompetence i sager af større betydning eller i væsentlige sager. Uden en sådan beslutning bevarer kommunen sin kompetence til at meddele miljøgodkendelse [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs6] [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs2]. Kommunen mister derfor ikke kompetencen, fordi støjen fra en listevirksomhed rækker ud over kommunegrænsen [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs6]. Den mister den heller ikke, fordi kommunen selv driver virksomheden. Kompetencefordelingen bygger på en forudsætning om, at kommunen kan træffe afgørelse efter § 33, selv om den selv er adressat eller har betydelige økonomiske eller andre uvedkommende interesser i udfaldet [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs2]. Det afgørende faktum har i begge sager været, at ministeren ikke havde truffet beslutning om at overtage kompetencen. Nævnet har desuden fastslået, at det ikke tilkommer nævnet at tage stilling til en eventuel statslig overtagelse efter § 82. Nævnet har også fundet, at uenighed mellem to kommuner om en fælles godkendelse ikke kan løses inden for lovens almindelige klagesystem, når godkendelsesbekendtgørelsen ikke regulerer situationen [bb4c347a-eeaa-4d7b-ab8c-64581e199766#rs4]. Praksis er sparsom og bygger på få afgørelser, men de peger i samme retning: spørgsmålet om overtagelse hører under ministeren og ikke under nævnet, og kommunens kompetence består, indtil ministeren har besluttet andet.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"888a7b0d-914e-4e3d-b907-61d7d85308e7#rs2\"],\"stoettende\":[\"77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs6\",\"bb4c347a-eeaa-4d7b-ab8c-64581e199766#rs4\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Ministerens overtagelse af kommunal kompetence efter § 82: kommunens kompetence og nævnets rolle",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at det er ministeren, der efter § 82 beslutter at overtage en kommunalbestyrelses kompetence i sager af større betydning eller væsentlige sager. Uden en sådan beslutning har kommunen kompetence til at meddele miljøgodkendelse [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs6] [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs2]. Kommunen mister derfor ikke sin kompetence, fordi støjen fra en listevirksomhed rækker ud over kommunegrænsen [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs6]. Den mister den heller ikke, fordi kommunen selv driver virksomheden. Kompetencefordelingen i miljøbeskyttelsesloven forudsætter, at kommunen kan træffe afgørelse efter § 33, selv om den selv er adressat eller har betydelige økonomiske eller andre uvedkommende interesser i sagens udfald [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs2]. Det afgørende faktum har i begge sager været, at ministeren ikke havde truffet beslutning om at overtage kompetencen. Nævnet har desuden fundet, at det ikke tilkommer nævnet at tage stilling til en eventuel statslig overtagelse efter § 82. Det samme gælder spørgsmålet om, hvad der skal ske, når to kommuner ikke kan enes om en fælles godkendelse: det kan ikke løses inden for lovens almindelige klagesystem, når godkendelsesbekendtgørelsen ikke regulerer situationen [bb4c347a-eeaa-4d7b-ab8c-64581e199766#rs4]. Praksis er sparsom og består af tre afgørelser, hvoraf kun én tillægger spørgsmålet central vægt.",
+   "titel": "Kommunens kompetence som godkendelsesmyndighed og ministerens overtagelse efter miljøbeskyttelseslovens § 82",
+   "gaeldende_praksis": "Nævnet lægger til grund, at det er ministeren, der efter § 82 beslutter at overtage en kommunalbestyrelses kompetence i sager af større betydning eller i væsentlige sager. Uden en sådan beslutning bevarer kommunen sin kompetence til at meddele miljøgodkendelse [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs6] [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs2]. Kommunen mister derfor ikke kompetencen, fordi støjen fra en listevirksomhed rækker ud over kommunegrænsen [77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs6]. Den mister den heller ikke, fordi kommunen selv driver virksomheden. Kompetencefordelingen bygger på en forudsætning om, at kommunen kan træffe afgørelse efter § 33, selv om den selv er adressat eller har betydelige økonomiske eller andre uvedkommende interesser i udfaldet [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs2]. Det afgørende faktum har i begge sager været, at ministeren ikke havde truffet beslutning om at overtage kompetencen. Nævnet har desuden fastslået, at det ikke tilkommer nævnet at tage stilling til en eventuel statslig overtagelse efter § 82. Nævnet har også fundet, at uenighed mellem to kommuner om en fælles godkendelse ikke kan løses inden for lovens almindelige klagesystem, når godkendelsesbekendtgørelsen ikke regulerer situationen [bb4c347a-eeaa-4d7b-ab8c-64581e199766#rs4]. Praksis er sparsom og bygger på få afgørelser, men de peger i samme retning: spørgsmålet om overtagelse hører under ministeren og ikke under nævnet, og kommunens kompetence består, indtil ministeren har besluttet andet.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Synspunktet er senest bekræftet i 2020, og udsagnene viser ikke et lovskift, der har ændret § 82's indhold.",
    "ledende": [
-    "888a7b0d-914e-4e3d-b907-61d7d85308e7#rs2",
-    "77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs6"
+    "888a7b0d-914e-4e3d-b907-61d7d85308e7#rs2"
    ],
    "stoettende": [
+    "77f48b96-cf48-4c7b-9bf8-97b6a9822b34#rs6",
     "bb4c347a-eeaa-4d7b-ab8c-64581e199766#rs4"
    ],
    "afvigende": [],
-   "id": "pl-cf538e10cdf8a6ba593d-1",
-   "periode_fra": "2007-03-22",
-   "periode_til": "2020-02-20",
-   "senest_bekraeftet": "2020-02-20",
-   "lovskift_efter": []
+   "id": "pl-cf538e10cdf8a6ba593d-1"
   }
  ]
 }

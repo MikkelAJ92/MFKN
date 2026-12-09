@@ -8,51 +8,43 @@
  },
  "antal_udsagn": 3,
  "input_ids": [
-  "79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs3",
   "6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1",
-  "731e0d9d-35b2-4c2d-9702-d5d411039395#rs4"
+  "731e0d9d-35b2-4c2d-9702-d5d411039395#rs4",
+  "79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs3"
  ],
- "input_hash": "4139e08cb5a78ff0",
+ "input_hash": "8cc432d7f5c10425",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1653,
-  "output_tokens": 2169,
+  "input_tokens": 1971,
+  "output_tokens": 2014,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Planlovens § 15 a, stk. 1 – anvendelsesområde: kun lokalplaner for støjfølsom anvendelse\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at planlovens § 15 a, stk. 1, alene retter sig mod lokalplanlægning for støjfølsom anvendelse, fx boliger, i støjbelastede områder. Bestemmelsen gælder derfor ikke for en lokalplan, der ikke udlægger arealer til støjfølsom anvendelse [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs3]. Det afgørende er den anvendelse, lokalplanen fastlægger. En lokalplan for havnepark/havnebad er ikke anset for støjfølsom anvendelse [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs3]. Det samme gælder en lokalplan for erhverv til lager-, transport- og produktionsformål, som heller ikke er et byomdannelsesområde [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4]. For sådanne lokalplaner kan der ikke stilles krav om, at støjhensyn varetages på en bestemt måde. Det er tilstrækkeligt, at området kun kan udnyttes under overholdelse af Miljøstyrelsens vejledende grænseværdier, og det er op til kommunen at vurdere, hvilke foranstaltninger der er behov for [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4]. Praksis bygger på to afgørelser, og hvad der i øvrigt falder ind under støjfølsom anvendelse, er kun belyst gennem disse konkrete eksempler.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Linjen er bekræftet senest i 2016, og der er ikke angivet lovskift, men der foreligger ingen nyere afgørelser i materialet.\",\"ledende\":[\"79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs3\",\"731e0d9d-35b2-4c2d-9702-d5d411039395#rs4\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Krav til lokalplanens støjbestemmelser ved støjfølsom anvendelse – sikring mod støj som betingelse for ibrugtagning\",\"gaeldende_praksis\":\"Udlægger en lokalplan støjbelastede arealer til støjfølsom anvendelse, kan der efter nævnets praksis ikke stilles krav om, at støjhensynet varetages på en bestemt måde. Det er anset for tilstrækkeligt, at udnyttelsen kun kan ske under overholdelse af Miljøstyrelsens vejledende grænseværdier [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]; se også [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4] om det generelle udgangspunkt. En lokalplan kan som udgangspunkt ikke pålægge handlepligt. Derfor skal bestemmelser om afskærmningsforanstaltninger m.v. udtrykkeligt være formuleret som en betingelse for ibrugtagning af ny bebyggelse for at opfylde § 15 a, stk. 1. Mangler en sådan betingelse, er det en væsentlig mangel, som kan føre til ophævelse [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. Det var afgørende i sagen, at lokalplanens støjbestemmelse alene krævede, at bebyggelse og arealer blev indrettet, så beboere beskyttes mod støj. Bestemmelsen var ikke knyttet til ibrugtagning. Ibrugtagningsbetingelserne angik kun fællesanlæg og grundejerforening, og henvisningen til Miljøstyrelsens vejledninger stod kun i en kommentar til planbestemmelsen [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. Kravet om en udtrykkelig ibrugtagningsbetingelse hviler på en enkelt afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Kravet om ibrugtagningsbetingelse bygger alene på en afgørelse fra 2014 og er ikke bekræftet senere i materialet.\",\"ledende\":[\"6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1\"],\"stoettende\":[\"731e0d9d-35b2-4c2d-9702-d5d411039395#rs4\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Anvendelsesområdet for planlovens § 15 a, stk. 1 – kun lokalplaner for støjfølsom anvendelse\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at planlovens § 15 a, stk. 1, alene gælder, når en lokalplan udlægger støjbelastede arealer til støjfølsom anvendelse, fx boliger. Bestemmelsen finder derfor ikke anvendelse på lokalplaner, der ikke omhandler støjfølsom anvendelse [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs3] [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4]. Afgørende er, hvilken anvendelse lokalplanen udlægger området til. Et havnebad/en havnepark er ikke anset for støjfølsom anvendelse [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs3]. Det samme gælder et erhvervsområde til lager-, transport- og produktionsformål, som hverken er støjfølsom anvendelse eller byomdannelsesområde. Her finder hverken § 15 a, stk. 1, eller § 16, stk. 6, anvendelse [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4]. Uden for bestemmelsens anvendelsesområde kan der ikke stilles krav om, at støjhensyn varetages på en bestemt måde. Det er tilstrækkeligt, at udnyttelsen kun kan ske under overholdelse af Miljøstyrelsens vejledende grænseværdier, og det er op til kommunen at vurdere, hvilke foranstaltninger der er behov for [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4]. I begge sager fik klager ikke medhold. Praksis bygger på to afgørelser, som er konsistente.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"731e0d9d-35b2-4c2d-9702-d5d411039395#rs4\",\"79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Krav om udtrykkelig ibrugtagningsbetingelse om støjsikring ved udlæg af støjbelastede arealer til støjfølsom anvendelse\",\"gaeldende_praksis\":\"Når en lokalplan udlægger støjbelastede arealer til støjfølsom anvendelse, kræver nævnet ikke, at lokalplanen fastsætter bestemte afskærmningsforanstaltninger. Det er anset for tilstrækkeligt, at udnyttelsen kun kan ske under overholdelse af Miljøstyrelsens vejledende grænseværdier [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. En lokalplan kan som udgangspunkt ikke pålægge handlepligt. Derfor skal sikringen mod støjgener udtrykkeligt være formuleret som en betingelse for ibrugtagning af ny bebyggelse for at opfylde § 15 a, stk. 1 [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. En generel bestemmelse er ikke tilstrækkelig, fx en bestemmelse om, at bebyggelse og ubebyggede arealer skal anvendes, placeres, udføres og indrettes, så beboere og brugere beskyttes mod støj. Det gælder også, når henvisningen til Miljøstyrelsens vejledninger kun står i en kommentar til planbestemmelsen, og når lokalplanens ibrugtagningsbetingelser kun angår fællesanlæg og grundejerforening [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. Nævnet anså manglen for væsentlig, og den førte til ophævelse af lokalplanen [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. Afgørende er altså, om lokalplanen indeholder en udtrykkelig ibrugtagningsbetingelse, ikke hvilke konkrete foranstaltninger der fastsættes. Praksis på dette punkt bygger på én central afgørelse. Udgangspunktet om, at der ikke kan kræves en bestemt måde at varetage støjhensynet på, genfindes som generel praksis i en senere afgørelse om et ikke-støjfølsomt erhvervsområde [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4].\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1\"],\"stoettende\":[\"731e0d9d-35b2-4c2d-9702-d5d411039395#rs4\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Planlovens § 15 a, stk. 1 – anvendelsesområde: kun lokalplaner for støjfølsom anvendelse",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at planlovens § 15 a, stk. 1, alene retter sig mod lokalplanlægning for støjfølsom anvendelse, fx boliger, i støjbelastede områder. Bestemmelsen gælder derfor ikke for en lokalplan, der ikke udlægger arealer til støjfølsom anvendelse [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs3]. Det afgørende er den anvendelse, lokalplanen fastlægger. En lokalplan for havnepark/havnebad er ikke anset for støjfølsom anvendelse [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs3]. Det samme gælder en lokalplan for erhverv til lager-, transport- og produktionsformål, som heller ikke er et byomdannelsesområde [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4]. For sådanne lokalplaner kan der ikke stilles krav om, at støjhensyn varetages på en bestemt måde. Det er tilstrækkeligt, at området kun kan udnyttes under overholdelse af Miljøstyrelsens vejledende grænseværdier, og det er op til kommunen at vurdere, hvilke foranstaltninger der er behov for [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4]. Praksis bygger på to afgørelser, og hvad der i øvrigt falder ind under støjfølsom anvendelse, er kun belyst gennem disse konkrete eksempler.",
+   "titel": "Anvendelsesområdet for planlovens § 15 a, stk. 1 – kun lokalplaner for støjfølsom anvendelse",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at planlovens § 15 a, stk. 1, alene gælder, når en lokalplan udlægger støjbelastede arealer til støjfølsom anvendelse, fx boliger. Bestemmelsen finder derfor ikke anvendelse på lokalplaner, der ikke omhandler støjfølsom anvendelse [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs3] [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4]. Afgørende er, hvilken anvendelse lokalplanen udlægger området til. Et havnebad/en havnepark er ikke anset for støjfølsom anvendelse [79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs3]. Det samme gælder et erhvervsområde til lager-, transport- og produktionsformål, som hverken er støjfølsom anvendelse eller byomdannelsesområde. Her finder hverken § 15 a, stk. 1, eller § 16, stk. 6, anvendelse [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4]. Uden for bestemmelsens anvendelsesområde kan der ikke stilles krav om, at støjhensyn varetages på en bestemt måde. Det er tilstrækkeligt, at udnyttelsen kun kan ske under overholdelse af Miljøstyrelsens vejledende grænseværdier, og det er op til kommunen at vurdere, hvilke foranstaltninger der er behov for [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4]. I begge sager fik klager ikke medhold. Praksis bygger på to afgørelser, som er konsistente.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Linjen er bekræftet senest i 2016, og der er ikke angivet lovskift, men der foreligger ingen nyere afgørelser i materialet.",
    "ledende": [
-    "79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs3",
-    "731e0d9d-35b2-4c2d-9702-d5d411039395#rs4"
+    "731e0d9d-35b2-4c2d-9702-d5d411039395#rs4",
+    "79aa19f0-1d8f-4f67-88fb-0c9a484b8a3f#rs3"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-69e2e3c42e9a6e0b3b1b-1",
-   "periode_fra": "2012-06-12",
-   "periode_til": "2016-03-18",
-   "senest_bekraeftet": "2016-03-18",
-   "lovskift_efter": []
+   "id": "pl-69e2e3c42e9a6e0b3b1b-1"
   },
   {
-   "titel": "Krav til lokalplanens støjbestemmelser ved støjfølsom anvendelse – sikring mod støj som betingelse for ibrugtagning",
-   "gaeldende_praksis": "Udlægger en lokalplan støjbelastede arealer til støjfølsom anvendelse, kan der efter nævnets praksis ikke stilles krav om, at støjhensynet varetages på en bestemt måde. Det er anset for tilstrækkeligt, at udnyttelsen kun kan ske under overholdelse af Miljøstyrelsens vejledende grænseværdier [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]; se også [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4] om det generelle udgangspunkt. En lokalplan kan som udgangspunkt ikke pålægge handlepligt. Derfor skal bestemmelser om afskærmningsforanstaltninger m.v. udtrykkeligt være formuleret som en betingelse for ibrugtagning af ny bebyggelse for at opfylde § 15 a, stk. 1. Mangler en sådan betingelse, er det en væsentlig mangel, som kan føre til ophævelse [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. Det var afgørende i sagen, at lokalplanens støjbestemmelse alene krævede, at bebyggelse og arealer blev indrettet, så beboere beskyttes mod støj. Bestemmelsen var ikke knyttet til ibrugtagning. Ibrugtagningsbetingelserne angik kun fællesanlæg og grundejerforening, og henvisningen til Miljøstyrelsens vejledninger stod kun i en kommentar til planbestemmelsen [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. Kravet om en udtrykkelig ibrugtagningsbetingelse hviler på en enkelt afgørelse.",
+   "titel": "Krav om udtrykkelig ibrugtagningsbetingelse om støjsikring ved udlæg af støjbelastede arealer til støjfølsom anvendelse",
+   "gaeldende_praksis": "Når en lokalplan udlægger støjbelastede arealer til støjfølsom anvendelse, kræver nævnet ikke, at lokalplanen fastsætter bestemte afskærmningsforanstaltninger. Det er anset for tilstrækkeligt, at udnyttelsen kun kan ske under overholdelse af Miljøstyrelsens vejledende grænseværdier [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. En lokalplan kan som udgangspunkt ikke pålægge handlepligt. Derfor skal sikringen mod støjgener udtrykkeligt være formuleret som en betingelse for ibrugtagning af ny bebyggelse for at opfylde § 15 a, stk. 1 [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. En generel bestemmelse er ikke tilstrækkelig, fx en bestemmelse om, at bebyggelse og ubebyggede arealer skal anvendes, placeres, udføres og indrettes, så beboere og brugere beskyttes mod støj. Det gælder også, når henvisningen til Miljøstyrelsens vejledninger kun står i en kommentar til planbestemmelsen, og når lokalplanens ibrugtagningsbetingelser kun angår fællesanlæg og grundejerforening [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. Nævnet anså manglen for væsentlig, og den førte til ophævelse af lokalplanen [6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1]. Afgørende er altså, om lokalplanen indeholder en udtrykkelig ibrugtagningsbetingelse, ikke hvilke konkrete foranstaltninger der fastsættes. Praksis på dette punkt bygger på én central afgørelse. Udgangspunktet om, at der ikke kan kræves en bestemt måde at varetage støjhensynet på, genfindes som generel praksis i en senere afgørelse om et ikke-støjfølsomt erhvervsområde [731e0d9d-35b2-4c2d-9702-d5d411039395#rs4].",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Kravet om ibrugtagningsbetingelse bygger alene på en afgørelse fra 2014 og er ikke bekræftet senere i materialet.",
    "ledende": [
     "6dc7ffd9-5d39-468c-a080-eae9ef826600#rs1"
    ],
@@ -60,11 +52,7 @@
     "731e0d9d-35b2-4c2d-9702-d5d411039395#rs4"
    ],
    "afvigende": [],
-   "id": "pl-69e2e3c42e9a6e0b3b1b-2",
-   "periode_fra": "2014-06-06",
-   "periode_til": "2016-03-18",
-   "senest_bekraeftet": "2016-03-18",
-   "lovskift_efter": []
+   "id": "pl-69e2e3c42e9a6e0b3b1b-2"
   }
  ]
 }

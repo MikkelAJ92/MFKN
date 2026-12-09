@@ -8,35 +8,33 @@
  },
  "antal_udsagn": 6,
  "input_ids": [
-  "e19dc952-11b0-4c31-9a6f-08f2d1c43f9d#rs1",
-  "908f9b1e-8084-48b7-8437-be94ac7cffcf#rs1",
+  "304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs4",
+  "304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs9",
   "7f880531-c918-4202-8372-e3e599f5420f#rs2",
   "7f880531-c918-4202-8372-e3e599f5420f#rs3",
-  "304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs4",
-  "304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs9"
+  "908f9b1e-8084-48b7-8437-be94ac7cffcf#rs1",
+  "e19dc952-11b0-4c31-9a6f-08f2d1c43f9d#rs1"
  ],
- "input_hash": "94d57f186e832d88",
+ "input_hash": "5d9ffc9f8446d15c",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 3657,
-  "output_tokens": 2743,
+  "input_tokens": 3662,
+  "output_tokens": 2754,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Klageadgang over kommunens beslutning om ikke at revurdere en miljøgodkendelse (§ 49, stk. 1)\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at en kommunes beslutning om ikke at tage en miljøgodkendelse af en bilag 2-virksomhed op til revision hører under kommunens tilsynsopgaver efter miljøbeskyttelseslovens § 65. Det skyldes, at godkendelsesbekendtgørelsens § 49, stk. 1, ikke fastsætter en pligt til revurdering. Nævnet er ikke klagemyndighed for kommunens beslutninger om, hvordan tilsynsvirksomheden tilrettelægges, og en klage over en sådan beslutning afvises [e19dc952-11b0-4c31-9a6f-08f2d1c43f9d#rs1]. Nævnet har gentaget dette med det forbehold, at beslutningen ikke kan påklages »i det omfang« den falder under kommunens tilsynsvirksomhed [7f880531-c918-4202-8372-e3e599f5420f#rs3]. I den sag ophævede og hjemviste nævnet dog afgørelsen, fordi den byggede på en forkert opfattelse af hjemmelsgrundlaget (se linjen om revurderingsadgang efter otte år). Udsagnene præciserer ikke, hvor grænsen nærmere går mellem en ikke-påklagelig tilsynsbeslutning og en afgørelse, som nævnet kan efterprøve. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Praksis er senest bekræftet i 2021, og input angiver intet senere lovskift.\",\"ledende\":[\"e19dc952-11b0-4c31-9a6f-08f2d1c43f9d#rs1\"],\"stoettende\":[\"7f880531-c918-4202-8372-e3e599f5420f#rs3\"],\"afvigende\":[]},{\"titel\":\"Adgang til revurdering efter otte år uden nye oplysninger\",\"gaeldende_praksis\":\"Når der er gået otte år efter meddelelsen af en godkendelse af en bilag 2-virksomhed, kan tilsynsmyndigheden revurdere godkendelsen efter godkendelsesbekendtgørelsens § 49, stk. 1. Det gælder, uanset om betingelserne for pligtmæssig revurdering efter miljøbeskyttelseslovens § 41 b, stk. 2, er opfyldt. En afgørelse om ikke at revurdere, som bygger på, at der ikke er hjemmel til revurdering uden nye oplysninger om faktiske forhold eller skadevirkninger, og som overser denne hjemmel, er ikke truffet på korrekt juridisk grundlag. Den lider derfor af en væsentlig retlig mangel og ophæves og hjemvises [7f880531-c918-4202-8372-e3e599f5420f#rs2]. Afgørende var, at godkendelsen (fra 1998) var mere end otte år gammel, og at kommunen ikke havde været opmærksom på hjemlen i § 49, stk. 1. Linjen hviler på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Bygger på én afgørelse fra 2021; input angiver intet senere lovskift.\",\"ledende\":[\"7f880531-c918-4202-8372-e3e599f5420f#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Standardvilkår ved revurdering af listevirksomheder — fravigelse og supplerende vilkår\",\"gaeldende_praksis\":\"Ved revurdering af listevirksomheder, der er omfattet af standardvilkårsbekendtgørelsen, skal tilsynsmyndigheden anvende standardvilkårene. Ændrede eller yderligere vilkår kan kun fastsættes undtagelsesvist [908f9b1e-8084-48b7-8437-be94ac7cffcf#rs1][304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs4]. En fravigelse kræver en særlig begrundelse, fx at virksomheden er atypisk i forhold til bilagets beskrivelse. Nævnet har lagt vægt på, at standardvilkårene er fastsat i samarbejde med brancherne og bygger på bedste tilgængelige teknik. Et tilføjet krav om frist og underretningspligt til et standardvilkår om tæt belægning blev derfor ændret, fordi der ikke var oplysninger om, at komposteringsanlægget adskilte sig væsentligt fra anvendelsesområdet [908f9b1e-8084-48b7-8437-be94ac7cffcf#rs1]. Nævnet har omvendt accepteret fravigelser og tilføjelser, når de var begrundet i specifikke aktiviteter på virksomheden og i risikoen for forurening. Det gjaldt en frist på tre måneder for redegørelse ved driftsophør og yderligere oplysninger i driftsjournalen for en skydebane, hvor dele af vilkåret også var videreført fra den tidligere godkendelse [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs4]. Giver virksomheden anledning til forurening, der ikke er reguleret i standardvilkårene, skal godkendelsen suppleres med de nødvendige krav. Nævnet har ikke tilsidesat kommunens vurdering af vilkår om bl.a. støvflugt, beskyttelse af jord og grundvand og håndtering af farligt affald. Her blev der lagt vægt på blyholdigt kuglefangsmateriale og spildevand, tidligere støvgener og hensynet til de omkringboende [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs9]. Udfaldet afhænger således af, om der foreligger konkrete, virksomhedsspecifikke forureningsforhold, der begrunder fravigelsen. Generelle tilføjelser uden en sådan begrundelse godtages ikke. Praksis er sparsom og bygger på to afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"908f9b1e-8084-48b7-8437-be94ac7cffcf#rs1\",\"304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs4\"],\"stoettende\":[\"304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs9\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Klageadgang over kommunens beslutning om ikke at revurdere en miljøgodkendelse (godkendelsesbekendtgørelsens § 49, stk. 1)\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at en kommunes beslutning om ikke at tage en miljøgodkendelse af en bilag 2-virksomhed op til revurdering hører under kommunens tilsynsopgaver. Begrundelsen er, at § 49, stk. 1, ikke fastsætter en pligt til revurdering, og at nævnet ikke er klagemyndighed for kommunens tilrettelæggelse af tilsynsvirksomheden efter miljøbeskyttelsesloven. Sådanne klager afvises derfor [e19dc952-11b0-4c31-9a6f-08f2d1c43f9d#rs1]. Det samme er gentaget med den præcisering, at beslutningen ikke kan påklages, »i det omfang« den falder under tilsynsvirksomheden efter miljøbeskyttelseslovens § 65 [7f880531-c918-4202-8372-e3e599f5420f#rs3]. I samme sag ophævede og hjemviste nævnet dog en afgørelse om ikke at revurdere, fordi kommunen havde bygget på en forkert hjemmelsopfattelse [7f880531-c918-4202-8372-e3e599f5420f#rs2]. Det tyder på, at en afgørelse om afslag på revurdering, der hviler på en retlig fejl om myndighedens kompetence, kan prøves, selv om selve skønnet over, om der skal revurderes, ikke kan. Grænsen er ikke nærmere afklaret i udsagnene.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"e19dc952-11b0-4c31-9a6f-08f2d1c43f9d#rs1\"],\"stoettende\":[\"7f880531-c918-4202-8372-e3e599f5420f#rs3\"],\"afvigende\":[]},{\"titel\":\"Hjemmel til fakultativ revurdering efter otte år (godkendelsesbekendtgørelsens § 49, stk. 1)\",\"gaeldende_praksis\":\"Når der er forløbet otte år efter meddelelsen af en godkendelse, kan tilsynsmyndigheden revurdere godkendelsen af en bilag 2-virksomhed efter godkendelsesbekendtgørelsens § 49, stk. 1. Det gælder, uanset om betingelserne for pligtmæssig revurdering efter miljøbeskyttelseslovens § 41 b, stk. 2, er opfyldt [7f880531-c918-4202-8372-e3e599f5420f#rs2]. I sagen var godkendelsen af en skydebane meddelt i 1998. Kommunen havde afvist at revurdere med den begrundelse, at der ikke var hjemmel uden nye oplysninger om faktiske forhold eller skadevirkninger, og den havde overset hjemlen i § 49, stk. 1. Nævnet fandt, at afgørelsen ikke var truffet på korrekt juridisk grundlag og led af en væsentlig retlig mangel. Afgørelsen blev derfor ophævet og hjemvist [7f880531-c918-4202-8372-e3e599f5420f#rs2]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"7f880531-c918-4202-8372-e3e599f5420f#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Standardvilkår ved revurdering af listevirksomheder – fravigelse og supplerende vilkår\",\"gaeldende_praksis\":\"Ved revurdering af listevirksomheder omfattet af standardvilkårsbekendtgørelsen skal tilsynsmyndigheden anvende standardvilkårene. Ændrede eller yderligere vilkår kan kun fastsættes undtagelsesvist [908f9b1e-8084-48b7-8437-be94ac7cffcf#rs1] [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs4].\\n\\nFravigelse kræver en særlig begrundelse, fx at virksomheden er atypisk i forhold til bilagets beskrivelse. Nævnet har lagt vægt på, at standardvilkårene er fastsat i samarbejde med brancherne ud fra virksomhedstypens forurening og bedste tilgængelige teknik. Når der ikke foreligger oplysninger om, at virksomheden adskiller sig væsentligt fra anvendelsesområdet, kan en fravigelse ikke ske. Det gjaldt fx et ønske om at fravige standardvilkåret om tæt belægning for et komposteringsanlæg [908f9b1e-8084-48b7-8437-be94ac7cffcf#rs1].\\n\\nGiver virksomheden derimod anledning til forurening, som standardvilkårene ikke regulerer, skal godkendelsen suppleres med de nødvendige krav. Nævnet har her ikke fundet grundlag for at tilsidesætte kommunens vurdering af nødvendighed og relevans [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs9]. For en skydebane blev følgende opretholdt:\\n- en frist på 3 måneder for redegørelse ved driftsophør og udvidede krav til driftsjournalen [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs4];\\n- vilkår om støvflugt, beskyttelse af jord og grundvand, farligt affald og implementeringsfrist [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs9].\\n\\nAfgørende var de konkrete forureningsrisici: blyholdigt kuglefangsmateriale og spildevand, tidligere dokumenterede støvgener for naboer og risikoen ved driftsophør. Det talte også med, at vilkårene var begrundet i specifikke aktiviteter, og at dele af dem var videreført fra den tidligere godkendelse.\\n\\nUdfaldet beror således på, om der er konkret dokumenterede særlige forhold ved virksomheden. Praksis er sparsom og bygger på to afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"908f9b1e-8084-48b7-8437-be94ac7cffcf#rs1\",\"304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs4\"],\"stoettende\":[\"304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs9\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Klageadgang over kommunens beslutning om ikke at revurdere en miljøgodkendelse (§ 49, stk. 1)",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at en kommunes beslutning om ikke at tage en miljøgodkendelse af en bilag 2-virksomhed op til revision hører under kommunens tilsynsopgaver efter miljøbeskyttelseslovens § 65. Det skyldes, at godkendelsesbekendtgørelsens § 49, stk. 1, ikke fastsætter en pligt til revurdering. Nævnet er ikke klagemyndighed for kommunens beslutninger om, hvordan tilsynsvirksomheden tilrettelægges, og en klage over en sådan beslutning afvises [e19dc952-11b0-4c31-9a6f-08f2d1c43f9d#rs1]. Nævnet har gentaget dette med det forbehold, at beslutningen ikke kan påklages »i det omfang« den falder under kommunens tilsynsvirksomhed [7f880531-c918-4202-8372-e3e599f5420f#rs3]. I den sag ophævede og hjemviste nævnet dog afgørelsen, fordi den byggede på en forkert opfattelse af hjemmelsgrundlaget (se linjen om revurderingsadgang efter otte år). Udsagnene præciserer ikke, hvor grænsen nærmere går mellem en ikke-påklagelig tilsynsbeslutning og en afgørelse, som nævnet kan efterprøve. Praksis er sparsom.",
+   "titel": "Klageadgang over kommunens beslutning om ikke at revurdere en miljøgodkendelse (godkendelsesbekendtgørelsens § 49, stk. 1)",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at en kommunes beslutning om ikke at tage en miljøgodkendelse af en bilag 2-virksomhed op til revurdering hører under kommunens tilsynsopgaver. Begrundelsen er, at § 49, stk. 1, ikke fastsætter en pligt til revurdering, og at nævnet ikke er klagemyndighed for kommunens tilrettelæggelse af tilsynsvirksomheden efter miljøbeskyttelsesloven. Sådanne klager afvises derfor [e19dc952-11b0-4c31-9a6f-08f2d1c43f9d#rs1]. Det samme er gentaget med den præcisering, at beslutningen ikke kan påklages, »i det omfang« den falder under tilsynsvirksomheden efter miljøbeskyttelseslovens § 65 [7f880531-c918-4202-8372-e3e599f5420f#rs3]. I samme sag ophævede og hjemviste nævnet dog en afgørelse om ikke at revurdere, fordi kommunen havde bygget på en forkert hjemmelsopfattelse [7f880531-c918-4202-8372-e3e599f5420f#rs2]. Det tyder på, at en afgørelse om afslag på revurdering, der hviler på en retlig fejl om myndighedens kompetence, kan prøves, selv om selve skønnet over, om der skal revurderes, ikke kan. Grænsen er ikke nærmere afklaret i udsagnene.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Praksis er senest bekræftet i 2021, og input angiver intet senere lovskift.",
    "ledende": [
     "e19dc952-11b0-4c31-9a6f-08f2d1c43f9d#rs1"
    ],
@@ -44,37 +42,25 @@
     "7f880531-c918-4202-8372-e3e599f5420f#rs3"
    ],
    "afvigende": [],
-   "id": "pl-efcfc0a6fde00a8fdd69-1",
-   "periode_fra": "2020-11-02",
-   "periode_til": "2021-05-05",
-   "senest_bekraeftet": "2021-05-05",
-   "lovskift_efter": []
+   "id": "pl-efcfc0a6fde00a8fdd69-1"
   },
   {
-   "titel": "Adgang til revurdering efter otte år uden nye oplysninger",
-   "gaeldende_praksis": "Når der er gået otte år efter meddelelsen af en godkendelse af en bilag 2-virksomhed, kan tilsynsmyndigheden revurdere godkendelsen efter godkendelsesbekendtgørelsens § 49, stk. 1. Det gælder, uanset om betingelserne for pligtmæssig revurdering efter miljøbeskyttelseslovens § 41 b, stk. 2, er opfyldt. En afgørelse om ikke at revurdere, som bygger på, at der ikke er hjemmel til revurdering uden nye oplysninger om faktiske forhold eller skadevirkninger, og som overser denne hjemmel, er ikke truffet på korrekt juridisk grundlag. Den lider derfor af en væsentlig retlig mangel og ophæves og hjemvises [7f880531-c918-4202-8372-e3e599f5420f#rs2]. Afgørende var, at godkendelsen (fra 1998) var mere end otte år gammel, og at kommunen ikke havde været opmærksom på hjemlen i § 49, stk. 1. Linjen hviler på én afgørelse.",
+   "titel": "Hjemmel til fakultativ revurdering efter otte år (godkendelsesbekendtgørelsens § 49, stk. 1)",
+   "gaeldende_praksis": "Når der er forløbet otte år efter meddelelsen af en godkendelse, kan tilsynsmyndigheden revurdere godkendelsen af en bilag 2-virksomhed efter godkendelsesbekendtgørelsens § 49, stk. 1. Det gælder, uanset om betingelserne for pligtmæssig revurdering efter miljøbeskyttelseslovens § 41 b, stk. 2, er opfyldt [7f880531-c918-4202-8372-e3e599f5420f#rs2]. I sagen var godkendelsen af en skydebane meddelt i 1998. Kommunen havde afvist at revurdere med den begrundelse, at der ikke var hjemmel uden nye oplysninger om faktiske forhold eller skadevirkninger, og den havde overset hjemlen i § 49, stk. 1. Nævnet fandt, at afgørelsen ikke var truffet på korrekt juridisk grundlag og led af en væsentlig retlig mangel. Afgørelsen blev derfor ophævet og hjemvist [7f880531-c918-4202-8372-e3e599f5420f#rs2]. Praksis bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Bygger på én afgørelse fra 2021; input angiver intet senere lovskift.",
    "ledende": [
     "7f880531-c918-4202-8372-e3e599f5420f#rs2"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-efcfc0a6fde00a8fdd69-2",
-   "periode_fra": "2021-05-05",
-   "periode_til": "2021-05-05",
-   "senest_bekraeftet": "2021-05-05",
-   "lovskift_efter": []
+   "id": "pl-efcfc0a6fde00a8fdd69-2"
   },
   {
-   "titel": "Standardvilkår ved revurdering af listevirksomheder — fravigelse og supplerende vilkår",
-   "gaeldende_praksis": "Ved revurdering af listevirksomheder, der er omfattet af standardvilkårsbekendtgørelsen, skal tilsynsmyndigheden anvende standardvilkårene. Ændrede eller yderligere vilkår kan kun fastsættes undtagelsesvist [908f9b1e-8084-48b7-8437-be94ac7cffcf#rs1][304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs4]. En fravigelse kræver en særlig begrundelse, fx at virksomheden er atypisk i forhold til bilagets beskrivelse. Nævnet har lagt vægt på, at standardvilkårene er fastsat i samarbejde med brancherne og bygger på bedste tilgængelige teknik. Et tilføjet krav om frist og underretningspligt til et standardvilkår om tæt belægning blev derfor ændret, fordi der ikke var oplysninger om, at komposteringsanlægget adskilte sig væsentligt fra anvendelsesområdet [908f9b1e-8084-48b7-8437-be94ac7cffcf#rs1]. Nævnet har omvendt accepteret fravigelser og tilføjelser, når de var begrundet i specifikke aktiviteter på virksomheden og i risikoen for forurening. Det gjaldt en frist på tre måneder for redegørelse ved driftsophør og yderligere oplysninger i driftsjournalen for en skydebane, hvor dele af vilkåret også var videreført fra den tidligere godkendelse [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs4]. Giver virksomheden anledning til forurening, der ikke er reguleret i standardvilkårene, skal godkendelsen suppleres med de nødvendige krav. Nævnet har ikke tilsidesat kommunens vurdering af vilkår om bl.a. støvflugt, beskyttelse af jord og grundvand og håndtering af farligt affald. Her blev der lagt vægt på blyholdigt kuglefangsmateriale og spildevand, tidligere støvgener og hensynet til de omkringboende [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs9]. Udfaldet afhænger således af, om der foreligger konkrete, virksomhedsspecifikke forureningsforhold, der begrunder fravigelsen. Generelle tilføjelser uden en sådan begrundelse godtages ikke. Praksis er sparsom og bygger på to afgørelser.",
+   "titel": "Standardvilkår ved revurdering af listevirksomheder – fravigelse og supplerende vilkår",
+   "gaeldende_praksis": "Ved revurdering af listevirksomheder omfattet af standardvilkårsbekendtgørelsen skal tilsynsmyndigheden anvende standardvilkårene. Ændrede eller yderligere vilkår kan kun fastsættes undtagelsesvist [908f9b1e-8084-48b7-8437-be94ac7cffcf#rs1] [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs4].\n\nFravigelse kræver en særlig begrundelse, fx at virksomheden er atypisk i forhold til bilagets beskrivelse. Nævnet har lagt vægt på, at standardvilkårene er fastsat i samarbejde med brancherne ud fra virksomhedstypens forurening og bedste tilgængelige teknik. Når der ikke foreligger oplysninger om, at virksomheden adskiller sig væsentligt fra anvendelsesområdet, kan en fravigelse ikke ske. Det gjaldt fx et ønske om at fravige standardvilkåret om tæt belægning for et komposteringsanlæg [908f9b1e-8084-48b7-8437-be94ac7cffcf#rs1].\n\nGiver virksomheden derimod anledning til forurening, som standardvilkårene ikke regulerer, skal godkendelsen suppleres med de nødvendige krav. Nævnet har her ikke fundet grundlag for at tilsidesætte kommunens vurdering af nødvendighed og relevans [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs9]. For en skydebane blev følgende opretholdt:\n- en frist på 3 måneder for redegørelse ved driftsophør og udvidede krav til driftsjournalen [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs4];\n- vilkår om støvflugt, beskyttelse af jord og grundvand, farligt affald og implementeringsfrist [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs9].\n\nAfgørende var de konkrete forureningsrisici: blyholdigt kuglefangsmateriale og spildevand, tidligere dokumenterede støvgener for naboer og risikoen ved driftsophør. Det talte også med, at vilkårene var begrundet i specifikke aktiviteter, og at dele af dem var videreført fra den tidligere godkendelse.\n\nUdfaldet beror således på, om der er konkret dokumenterede særlige forhold ved virksomheden. Praksis er sparsom og bygger på to afgørelser.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "908f9b1e-8084-48b7-8437-be94ac7cffcf#rs1",
     "304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs4"
@@ -83,11 +69,7 @@
     "304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs9"
    ],
    "afvigende": [],
-   "id": "pl-efcfc0a6fde00a8fdd69-3",
-   "periode_fra": "2020-12-11",
-   "periode_til": "2025-09-09",
-   "senest_bekraeftet": "2025-09-09",
-   "lovskift_efter": []
+   "id": "pl-efcfc0a6fde00a8fdd69-3"
   }
  ]
 }

@@ -6,131 +6,138 @@
   "key": "miljøaktivitetsbekendtgørelsen § 21",
   "klynge": null
  },
- "antal_udsagn": 18,
+ "antal_udsagn": 22,
  "input_ids": [
-  "c1dfbf70-5d1c-4302-bc98-a00b4b572210#rs1",
-  "6b6596bc-c10e-4d3c-9bc3-71010bdef349#rs2",
-  "ad83f415-932b-4d1f-b0c8-319629178fc1#rs1",
-  "4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs2",
+  "0650dab1-79bd-4121-8e21-65443ac51707#rs2",
   "1e4a4351-d93d-4152-b83c-4ea2645696f8#rs2",
-  "5749cf9c-8e48-4153-bec4-7796791d8a69#rs2",
-  "9758705e-4355-4d40-b34f-8839746bea1a#rs1",
-  "bb07f722-3405-4fa2-b5e1-479264d09645#rs1",
-  "9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1",
-  "543ce577-e7fc-475d-9aaa-78ba92911132#rs2",
   "46aaf011-a416-4f8a-9654-417fb805699a#rs2",
-  "6bcd901a-5f82-4603-9d43-908ecb28b4d4#rs1",
-  "de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs1",
-  "9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1",
-  "58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1",
-  "f96997ef-9c01-4463-b486-72fe53b564ec#rs1",
+  "46c0d8db-e925-4ade-bdf8-ac7da5ea5152#rs1",
   "4dfd79ba-9071-46e6-80bd-07a8aafb3931#rs2",
-  "8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1"
+  "4e234667-a53c-4c15-9876-049597394878#rs1",
+  "4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs2",
+  "543ce577-e7fc-475d-9aaa-78ba92911132#rs2",
+  "5749cf9c-8e48-4153-bec4-7796791d8a69#rs2",
+  "58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1",
+  "6b6596bc-c10e-4d3c-9bc3-71010bdef349#rs2",
+  "6bcd901a-5f82-4603-9d43-908ecb28b4d4#rs1",
+  "78f38848-291b-4d3c-b883-fbf221b30e5d#rs1",
+  "8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1",
+  "9758705e-4355-4d40-b34f-8839746bea1a#rs1",
+  "9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1",
+  "9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1",
+  "ad83f415-932b-4d1f-b0c8-319629178fc1#rs1",
+  "bb07f722-3405-4fa2-b5e1-479264d09645#rs1",
+  "c1dfbf70-5d1c-4302-bc98-a00b4b572210#rs1",
+  "de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs1",
+  "f96997ef-9c01-4463-b486-72fe53b564ec#rs1"
  ],
- "input_hash": "bb2304ec097260f6",
+ "input_hash": "37e57bef6835bc3d",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 9035,
-  "output_tokens": 6127,
+  "input_tokens": 11885,
+  "output_tokens": 6343,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Ingen klageadgang over kommunalbestyrelsens afgørelser truffet direkte efter miljøaktivitetsbekendtgørelsen (§ 21, stk. 1)\",\"gaeldende_praksis\":\"Nævnet lægger fast til grund, at kommunalbestyrelsens afgørelser efter miljøaktivitetsbekendtgørelsen ikke kan påklages til anden administrativ myndighed. Nævnet har derfor ikke kompetence, og klagerne afvises [1e4a4351-d93d-4152-b83c-4ea2645696f8#rs2] [6bcd901a-5f82-4603-9d43-908ecb28b4d4#rs1] [58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1]. Afskæringen gælder uanset afgørelsestypen. Den omfatter forbud efter § 4 [1e4a4351-d93d-4152-b83c-4ea2645696f8#rs2] og påbud efter § 10 om afhjælpende foranstaltninger ved væsentlige gener fra ikke-erhvervsmæssigt dyrehold, fx et bihold [6bcd901a-5f82-4603-9d43-908ecb28b4d4#rs1]. Den omfatter også afslag på genoptagelse af en sag om dispensation til hestehold i byzone efter § 8 [58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1]. Indeholder en påklaget afgørelse både forhold, nævnet kan prøve, og forhold om ikke-erhvervsmæssigt hundehold efter bekendtgørelsen, prøver nævnet kun de førstnævnte. Nævnet udskiller den del, der hører under bekendtgørelsen [de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs1]. Afskæringen gælder også påbud om forbedret spildevandsrensning efter bekendtgørelsens § 12. Nævnet har fundet, at klageadgangen er afskåret, uanset om kommunen har brugt bekendtgørelsen, spildevandsbekendtgørelsen eller reglerne om spredt bebyggelse som hjemmel. Det gælder i hvert fald, når anlægget er på 30 PE eller derunder [4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs2]. Afgørende er, at afgørelsen materielt er truffet efter bekendtgørelsen. Undtagelsen i § 23 for kommunalt ejede eller drevne anlæg nævnes som forbehold [58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1].\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"1e4a4351-d93d-4152-b83c-4ea2645696f8#rs2\",\"6bcd901a-5f82-4603-9d43-908ecb28b4d4#rs1\",\"58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1\"],\"stoettende\":[\"de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs1\",\"4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs2\"],\"afvigende\":[]},{\"titel\":\"Afgørelser efter lokale forskrifter (§ 20) – udgangspunktet om ingen klageadgang og undtagelsen for kommunalt ejede eller drevne anlæg\",\"gaeldende_praksis\":\"Kommunale afgørelser truffet efter lokale forskrifter udstedt med hjemmel i miljøaktivitetsbekendtgørelsens § 20 kan som udgangspunkt ikke påklages, jf. § 21, stk. 2. Det gælder også dispensationer og afgørelser om ikke at gribe ind [5749cf9c-8e48-4153-bec4-7796791d8a69#rs2] [bb07f722-3405-4fa2-b5e1-479264d09645#rs1] [9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1] [9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1] [8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1].\\n\\nReglen er anvendt på flere typer forskrifter:\\n- bygge- og anlægsforskrifter, fx dispensation fra støjkrav ved pæleramning og afgørelse om støj fra afstivningsarbejder [5749cf9c-8e48-4153-bec4-7796791d8a69#rs2] [bb07f722-3405-4fa2-b5e1-479264d09645#rs1] [9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1];\\n- restaurationsforskrifter, herunder ikke-påbud om støj-, røg- og lugtgener, også når afgørelsen tillige kunne træffes efter miljøbeskyttelseslovens § 42 [9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1] [543ce577-e7fc-475d-9aaa-78ba92911132#rs2];\\n- forskrifter for dyrehold i byzone [8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1].\\n\\nUndtaget er afgørelser om kommunalt ejede eller drevne anlæg, jf. § 23. Det omfatter også anlæg, hvor kommunalbestyrelsen har væsentlig indflydelse på tilrettelæggelsen af driften [5749cf9c-8e48-4153-bec4-7796791d8a69#rs2] [bb07f722-3405-4fa2-b5e1-479264d09645#rs1]. Afgørende fakta er, om kommunen (eller et kommunalt selskab) er bygherre eller kan antages at have væsentlig indflydelse på driften af projektet. Når det ikke er tilfældet, afviser nævnet klagen [5749cf9c-8e48-4153-bec4-7796791d8a69#rs2] [bb07f722-3405-4fa2-b5e1-479264d09645#rs1] [9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1]. Nævnet har udtalt, at et kommunalt vejanlægsprojekt er omfattet af undtagelsen [9758705e-4355-4d40-b34f-8839746bea1a#rs1]. Sagen endte dog med afvisning, og udsagnet oplyser ikke, hvorfor. Der foreligger således ingen afgørelse i udvalget, hvor nævnet har realitetsbehandlet en klage i medfør af undtagelsen for forskriftsafgørelser.\",\"udvikling\":\"Fra 2017 henviser nævnet konsekvent til § 21, stk. 2, for forskriftsafgørelser og til § 23 for undtagelsen om kommunalt ejede eller drevne anlæg [5749cf9c-8e48-4153-bec4-7796791d8a69#rs2] [8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1]. Forskelle i paragrafhenvisningerne i ældre sager er ikke udtryk for en ændring af selve praksis.\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"5749cf9c-8e48-4153-bec4-7796791d8a69#rs2\",\"bb07f722-3405-4fa2-b5e1-479264d09645#rs1\",\"9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1\",\"8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1\"],\"stoettende\":[\"9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1\",\"543ce577-e7fc-475d-9aaa-78ba92911132#rs2\",\"9758705e-4355-4d40-b34f-8839746bea1a#rs1\"],\"afvigende\":[]},{\"titel\":\"Klageadgang over § 42-afgørelser om fritidsaktiviteter, institutioner og idrætsanlæg – kommunalt ejede eller drevne anlæg\",\"gaeldende_praksis\":\"Nævnet har fastslået, at børnehaver, vuggestuer, fritidshjem og ungdomsklubber er omfattet af miljøbeskyttelseslovens § 42, stk. 3. Kommunens afgørelser og påbud over for kommunalt drevne institutioner kan påklages til nævnet [c1dfbf70-5d1c-4302-bc98-a00b4b572210#rs1] [ad83f415-932b-4d1f-b0c8-319629178fc1#rs1].\\n\\nKommunale § 42-afgørelser om støj fra idrætsanlæg og fritidsaktiviteter kan derimod ikke påklages, medmindre de vedrører kommunalt ejede eller drevne anlæg. Det omfatter anlæg, hvor kommunalbestyrelsen har væsentlig indflydelse på tilrettelæggelsen af driften [6b6596bc-c10e-4d3c-9bc3-71010bdef349#rs2]. Afgørende fakta er kommunens ejerskab, drift eller væsentlige økonomiske og politiske indflydelse på anlægget.\\n\\nFor restaurationer er § 42-afgørelser, herunder ikke-påbud, ikke påklagelige [543ce577-e7fc-475d-9aaa-78ba92911132#rs2]. Ved vurderingen ser nævnet på retsaktens faktiske karakter. Er der tale om en generel forskrift og ikke et påbud, finder §§ 21-23 ikke anvendelse. At kommunen har angivet § 42 som lovgrundlag, ændrer ikke vurderingen af klageadgangen [4dfd79ba-9071-46e6-80bd-07a8aafb3931#rs2]. Praksis om den positive klageadgang for kommunalt drevne institutioner er sparsom og ældre.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Den positive klageadgang for kommunalt drevne institutioner er kun direkte bekræftet til og med 2012, men selve undtagelsen for kommunalt ejede eller drevne anlæg er gentaget i afgørelser frem til 2026.\",\"ledende\":[\"ad83f415-932b-4d1f-b0c8-319629178fc1#rs1\",\"6b6596bc-c10e-4d3c-9bc3-71010bdef349#rs2\",\"4dfd79ba-9071-46e6-80bd-07a8aafb3931#rs2\"],\"stoettende\":[\"c1dfbf70-5d1c-4302-bc98-a00b4b572210#rs1\",\"543ce577-e7fc-475d-9aaa-78ba92911132#rs2\"],\"afvigende\":[]},{\"titel\":\"Begrænset prøvelse af forskrifter efter miljøaktivitetsbekendtgørelsen i klagesager efter anden lovgivning\",\"gaeldende_praksis\":\"Når nævnet behandler en klage efter anden lovgivning, kan det ikke prøve spørgsmål, der hører under miljøaktivitetsbekendtgørelsen og kommunens forskrifter, fordi afgørelser efter bekendtgørelsen ikke kan påklages. Det gælder klager over en VVM-tilladelse og klager efter miljøvurderingsloven. I en VVM-sag fandt nævnet, at det beror på kommunens konkrete skøn, om et bygge- og anlægsprojekt helt eller delvist kan reguleres efter en bygge- og anlægsforskrift udstedt efter § 20. Det spørgsmål kunne nævnet ikke tage stilling til [46aaf011-a416-4f8a-9654-417fb805699a#rs2]. Ved klage efter miljøvurderingslovens § 48, stk. 4, over en forskrift vedtaget efter bekendtgørelsen er kompetencen begrænset til spørgsmålet om miljøvurderingslovens anvendelse. Forskriftens indhold, herunder forholdet til en lokalplan, kan ikke prøves [f96997ef-9c01-4463-b486-72fe53b564ec#rs1]. Praksis bygger på få afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"f96997ef-9c01-4463-b486-72fe53b564ec#rs1\",\"46aaf011-a416-4f8a-9654-417fb805699a#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Ingen klageadgang over kommunalbestyrelsens afgørelser efter miljøaktivitetsbekendtgørelsen\",\"gaeldende_praksis\":\"Nævnet lægger fast til grund, at kommunalbestyrelsens afgørelser efter miljøaktivitetsbekendtgørelsen (tidligere bekendtgørelsen om miljøregulering af visse aktiviteter) ikke kan påklages til anden administrativ myndighed. Nævnet har derfor ikke kompetence, og klagen afvises [1e4a4351-d93d-4152-b83c-4ea2645696f8#rs2] [58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1] [6bcd901a-5f82-4603-9d43-908ecb28b4d4#rs1]. Begrænsningen gælder alle typer afgørelser efter bekendtgørelsen. Det gælder forbud efter § 4 [1e4a4351-d93d-4152-b83c-4ea2645696f8#rs2] og påbud efter § 10 om gener fra ikke-erhvervsmæssigt dyrehold, herunder bistader og bihold [46c0d8db-e925-4ade-bdf8-ac7da5ea5152#rs1] [6bcd901a-5f82-4603-9d43-908ecb28b4d4#rs1]. Det gælder også påbud efter § 12 om forbedret spildevandsrensning [78f38848-291b-4d3c-b883-fbf221b30e5d#rs1] [4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs2] og dispensationer efter § 8, stk. 3, til hobbydyrehold [4e234667-a53c-4c15-9876-049597394878#rs1]. Endelig omfatter den afslag på genoptagelse af en sag om dispensation til hestehold i byzone [58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1]. Indeholder en påklaget afgørelse både punkter efter andre regler og punkter om ikke-erhvervsmæssigt hundehold, prøver nævnet ikke de sidstnævnte punkter [de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs1]. Udgangspunktet gælder med forbehold for undtagelsen i § 23 om kommunalt ejede eller drevne anlæg [58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1] [4e234667-a53c-4c15-9876-049597394878#rs1]. I en enkelt ældre sag om træningstider på et idrætsanlæg konstaterede nævnet blot uden nærmere begrundelse, at der ikke var oplysninger, som tydede på klageret efter § 21 [0650dab1-79bd-4121-8e21-65443ac51707#rs2]. Afgørende for udfaldet er alene, at afgørelsen er truffet efter bekendtgørelsen, og at undtagelsen ikke finder anvendelse.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1\",\"6bcd901a-5f82-4603-9d43-908ecb28b4d4#rs1\",\"1e4a4351-d93d-4152-b83c-4ea2645696f8#rs2\",\"4e234667-a53c-4c15-9876-049597394878#rs1\"],\"stoettende\":[\"46c0d8db-e925-4ade-bdf8-ac7da5ea5152#rs1\",\"78f38848-291b-4d3c-b883-fbf221b30e5d#rs1\",\"4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs2\",\"de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs1\",\"0650dab1-79bd-4121-8e21-65443ac51707#rs2\"],\"afvigende\":[]},{\"titel\":\"Ingen klageadgang over afgørelser efter lokale forskrifter udstedt efter § 20 (§ 21, stk. 2)\",\"gaeldende_praksis\":\"Kommunale afgørelser truffet efter lokale forskrifter udstedt med hjemmel i miljøaktivitetsbekendtgørelsens § 20 kan ikke påklages til anden administrativ myndighed, jf. § 21, stk. 2, medmindre de vedrører kommunalt ejede eller drevne anlæg. Nævnet afviser derfor sådanne klager [9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1] [8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1] [bb07f722-3405-4fa2-b5e1-479264d09645#rs1]. Begrænsningen omfatter dispensationer fra forskrifternes krav. Det gælder forskrifter for bygge- og anlægsaktiviteter, fx støj ved pæleramning [5749cf9c-8e48-4153-bec4-7796791d8a69#rs2] [bb07f722-3405-4fa2-b5e1-479264d09645#rs1], og restaurationsforskrifter [9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1]. Den omfatter også afgørelser om ikke at gribe ind og ikke-påbud. Det er fx tilfældet ved gener fra en restaurant [543ce577-e7fc-475d-9aaa-78ba92911132#rs2] og fra et hønsehold efter en forskrift for dyrehold i byzone [8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1]. Endelig omfatter den afgørelser om støj fra afstivningsarbejder [9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1]. Afgørende fakta er, at afgørelsen er truffet efter forskriften, og at aktiviteten ikke er kommunalt ejet eller drevet.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1\",\"9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1\",\"bb07f722-3405-4fa2-b5e1-479264d09645#rs1\"],\"stoettende\":[\"5749cf9c-8e48-4153-bec4-7796791d8a69#rs2\",\"9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1\",\"543ce577-e7fc-475d-9aaa-78ba92911132#rs2\"],\"afvigende\":[]},{\"titel\":\"Undtagelsen for kommunalt ejede eller drevne anlæg (§ 23)\",\"gaeldende_praksis\":\"Klageadgangsbegrænsningen fraviges for afgørelser vedrørende kommunalt ejede eller drevne anlæg. Det omfatter også anlæg, hvor kommunalbestyrelsen har væsentlig indflydelse på tilrettelæggelsen af driften [5749cf9c-8e48-4153-bec4-7796791d8a69#rs2] [bb07f722-3405-4fa2-b5e1-479264d09645#rs1] [6b6596bc-c10e-4d3c-9bc3-71010bdef349#rs2]. Undtagelsen er anvendt på et kommunalt vejanlægsprojekt [9758705e-4355-4d40-b34f-8839746bea1a#rs1]. Den er også anvendt på påbud efter miljøbeskyttelseslovens § 42, stk. 3, over for kommunalt drevne fritidshjem, børnehaver, vuggestuer og ungdomsklubber [c1dfbf70-5d1c-4302-bc98-a00b4b572210#rs1] [ad83f415-932b-4d1f-b0c8-319629178fc1#rs1]. Endelig er den anvendt på idrætshaller, hvor kommunen havde væsentlig økonomisk og politisk indflydelse på driften [6b6596bc-c10e-4d3c-9bc3-71010bdef349#rs2]. Ved byggeprojekter afgøres spørgsmålet af, om kommunen eller et kommunalt selskab er bygherre eller kan antages at have væsentlig indflydelse på driften. Er det ikke tilfældet, finder undtagelsen ikke anvendelse [5749cf9c-8e48-4153-bec4-7796791d8a69#rs2] [bb07f722-3405-4fa2-b5e1-479264d09645#rs1]. Undtagelsen omfatter heller ikke private virksomheder og dyrehold [9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1] [9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1] [8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1]. Begrebet 'anlæg' fortolkes snævert: afgræsning af et areal er ikke et anlæg i bekendtgørelsens forstand [4e234667-a53c-4c15-9876-049597394878#rs1]. Praksis om, hvornår indflydelsen er 'væsentlig', beror på konkrete forhold og er begrundet relativt kortfattet.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"5749cf9c-8e48-4153-bec4-7796791d8a69#rs2\",\"bb07f722-3405-4fa2-b5e1-479264d09645#rs1\",\"9758705e-4355-4d40-b34f-8839746bea1a#rs1\",\"4e234667-a53c-4c15-9876-049597394878#rs1\"],\"stoettende\":[\"6b6596bc-c10e-4d3c-9bc3-71010bdef349#rs2\",\"ad83f415-932b-4d1f-b0c8-319629178fc1#rs1\",\"c1dfbf70-5d1c-4302-bc98-a00b4b572210#rs1\",\"8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1\",\"9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1\",\"9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1\"],\"afvigende\":[]},{\"titel\":\"Betydningen af anført hjemmel, retsaktens karakter og klagevejledning for klageadgangen\",\"gaeldende_praksis\":\"Nævnet lægger vægt på retsaktens faktiske karakter frem for den hjemmel, kommunen har angivet. Er der tale om en generel forskrift og ikke et påbud, finder §§ 21-23 ikke anvendelse. At kommunen har anført miljøbeskyttelseslovens § 42 som hjemmel, fører ikke til en anden vurdering [4dfd79ba-9071-46e6-80bd-07a8aafb3931#rs2]. Ved påbud om forbedret spildevandsrensning er klageadgangen afskåret, uanset om kommunen har brugt bekendtgørelsens § 12, spildevandsbekendtgørelsen eller miljøbeskyttelseslovens regler om spredt bebyggelse. Det gælder ved anlæg på 30 PE eller derunder [4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs2] [78f38848-291b-4d3c-b883-fbf221b30e5d#rs1]. Afgørelser om restaurationer, der kan træffes både efter en lokal forskrift og efter miljøbeskyttelseslovens § 42, kan heller ikke påklages [543ce577-e7fc-475d-9aaa-78ba92911132#rs2]. En fejlagtig klagevejledning fra kommunen skaber ikke klageadgang [4e234667-a53c-4c15-9876-049597394878#rs1]. Praksis er konsistent, men bygger på få afgørelser med forskellige konkrete konstellationer.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"4dfd79ba-9071-46e6-80bd-07a8aafb3931#rs2\",\"4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs2\",\"4e234667-a53c-4c15-9876-049597394878#rs1\"],\"stoettende\":[\"78f38848-291b-4d3c-b883-fbf221b30e5d#rs1\",\"543ce577-e7fc-475d-9aaa-78ba92911132#rs2\"],\"afvigende\":[]},{\"titel\":\"Nævnets kompetence ved klager efter andre regelsæt, der berører afgørelser efter miljøaktivitetsbekendtgørelsen\",\"gaeldende_praksis\":\"Når en klage behandles efter andre regler, fx miljøvurderingsloven eller VVM-reglerne, kan nævnet ikke prøve forhold, der hører under miljøaktivitetsbekendtgørelsen. Ved klage efter miljøvurderingslovens § 48, stk. 4, over en forskrift vedtaget efter bekendtgørelsens § 20 er kompetencen begrænset til spørgsmålet om miljøvurderingslovens anvendelse. Forskriftens indhold, herunder forholdet til en lokalplan, kan ikke prøves [f96997ef-9c01-4463-b486-72fe53b564ec#rs1]. Under en klage over en VVM-tilladelse kan nævnet ikke tage stilling til, om projektet kan reguleres efter kommunens bygge- og anlægsforskrift. Spørgsmålet beror på kommunens skøn [46aaf011-a416-4f8a-9654-417fb805699a#rs2]. Rummer et påbud punkter om ikke-erhvervsmæssigt hundehold, tager nævnet ikke stilling til disse punkter, men kan behandle resten [de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs1]. Praksis er sparsom, men konsistent.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"f96997ef-9c01-4463-b486-72fe53b564ec#rs1\",\"46aaf011-a416-4f8a-9654-417fb805699a#rs2\"],\"stoettende\":[\"de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs1\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Ingen klageadgang over kommunalbestyrelsens afgørelser truffet direkte efter miljøaktivitetsbekendtgørelsen (§ 21, stk. 1)",
-   "gaeldende_praksis": "Nævnet lægger fast til grund, at kommunalbestyrelsens afgørelser efter miljøaktivitetsbekendtgørelsen ikke kan påklages til anden administrativ myndighed. Nævnet har derfor ikke kompetence, og klagerne afvises [1e4a4351-d93d-4152-b83c-4ea2645696f8#rs2] [6bcd901a-5f82-4603-9d43-908ecb28b4d4#rs1] [58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1]. Afskæringen gælder uanset afgørelsestypen. Den omfatter forbud efter § 4 [1e4a4351-d93d-4152-b83c-4ea2645696f8#rs2] og påbud efter § 10 om afhjælpende foranstaltninger ved væsentlige gener fra ikke-erhvervsmæssigt dyrehold, fx et bihold [6bcd901a-5f82-4603-9d43-908ecb28b4d4#rs1]. Den omfatter også afslag på genoptagelse af en sag om dispensation til hestehold i byzone efter § 8 [58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1]. Indeholder en påklaget afgørelse både forhold, nævnet kan prøve, og forhold om ikke-erhvervsmæssigt hundehold efter bekendtgørelsen, prøver nævnet kun de førstnævnte. Nævnet udskiller den del, der hører under bekendtgørelsen [de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs1]. Afskæringen gælder også påbud om forbedret spildevandsrensning efter bekendtgørelsens § 12. Nævnet har fundet, at klageadgangen er afskåret, uanset om kommunen har brugt bekendtgørelsen, spildevandsbekendtgørelsen eller reglerne om spredt bebyggelse som hjemmel. Det gælder i hvert fald, når anlægget er på 30 PE eller derunder [4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs2]. Afgørende er, at afgørelsen materielt er truffet efter bekendtgørelsen. Undtagelsen i § 23 for kommunalt ejede eller drevne anlæg nævnes som forbehold [58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1].",
+   "titel": "Ingen klageadgang over kommunalbestyrelsens afgørelser efter miljøaktivitetsbekendtgørelsen",
+   "gaeldende_praksis": "Nævnet lægger fast til grund, at kommunalbestyrelsens afgørelser efter miljøaktivitetsbekendtgørelsen (tidligere bekendtgørelsen om miljøregulering af visse aktiviteter) ikke kan påklages til anden administrativ myndighed. Nævnet har derfor ikke kompetence, og klagen afvises [1e4a4351-d93d-4152-b83c-4ea2645696f8#rs2] [58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1] [6bcd901a-5f82-4603-9d43-908ecb28b4d4#rs1]. Begrænsningen gælder alle typer afgørelser efter bekendtgørelsen. Det gælder forbud efter § 4 [1e4a4351-d93d-4152-b83c-4ea2645696f8#rs2] og påbud efter § 10 om gener fra ikke-erhvervsmæssigt dyrehold, herunder bistader og bihold [46c0d8db-e925-4ade-bdf8-ac7da5ea5152#rs1] [6bcd901a-5f82-4603-9d43-908ecb28b4d4#rs1]. Det gælder også påbud efter § 12 om forbedret spildevandsrensning [78f38848-291b-4d3c-b883-fbf221b30e5d#rs1] [4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs2] og dispensationer efter § 8, stk. 3, til hobbydyrehold [4e234667-a53c-4c15-9876-049597394878#rs1]. Endelig omfatter den afslag på genoptagelse af en sag om dispensation til hestehold i byzone [58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1]. Indeholder en påklaget afgørelse både punkter efter andre regler og punkter om ikke-erhvervsmæssigt hundehold, prøver nævnet ikke de sidstnævnte punkter [de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs1]. Udgangspunktet gælder med forbehold for undtagelsen i § 23 om kommunalt ejede eller drevne anlæg [58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1] [4e234667-a53c-4c15-9876-049597394878#rs1]. I en enkelt ældre sag om træningstider på et idrætsanlæg konstaterede nævnet blot uden nærmere begrundelse, at der ikke var oplysninger, som tydede på klageret efter § 21 [0650dab1-79bd-4121-8e21-65443ac51707#rs2]. Afgørende for udfaldet er alene, at afgørelsen er truffet efter bekendtgørelsen, og at undtagelsen ikke finder anvendelse.",
    "udvikling": null,
    "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "1e4a4351-d93d-4152-b83c-4ea2645696f8#rs2",
+    "58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1",
     "6bcd901a-5f82-4603-9d43-908ecb28b4d4#rs1",
-    "58b34a91-f467-4b93-bfbb-7baaac3e93a5#rs1"
+    "1e4a4351-d93d-4152-b83c-4ea2645696f8#rs2",
+    "4e234667-a53c-4c15-9876-049597394878#rs1"
    ],
    "stoettende": [
+    "46c0d8db-e925-4ade-bdf8-ac7da5ea5152#rs1",
+    "78f38848-291b-4d3c-b883-fbf221b30e5d#rs1",
+    "4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs2",
     "de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs1",
-    "4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs2"
+    "0650dab1-79bd-4121-8e21-65443ac51707#rs2"
    ],
    "afvigende": [],
-   "id": "pl-c122d1df5231f0c04b7a-1",
-   "periode_fra": "2013-11-01",
-   "periode_til": "2023-12-07",
-   "senest_bekraeftet": "2023-12-07",
-   "lovskift_efter": []
+   "id": "pl-c122d1df5231f0c04b7a-1"
   },
   {
-   "titel": "Afgørelser efter lokale forskrifter (§ 20) – udgangspunktet om ingen klageadgang og undtagelsen for kommunalt ejede eller drevne anlæg",
-   "gaeldende_praksis": "Kommunale afgørelser truffet efter lokale forskrifter udstedt med hjemmel i miljøaktivitetsbekendtgørelsens § 20 kan som udgangspunkt ikke påklages, jf. § 21, stk. 2. Det gælder også dispensationer og afgørelser om ikke at gribe ind [5749cf9c-8e48-4153-bec4-7796791d8a69#rs2] [bb07f722-3405-4fa2-b5e1-479264d09645#rs1] [9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1] [9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1] [8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1].\n\nReglen er anvendt på flere typer forskrifter:\n- bygge- og anlægsforskrifter, fx dispensation fra støjkrav ved pæleramning og afgørelse om støj fra afstivningsarbejder [5749cf9c-8e48-4153-bec4-7796791d8a69#rs2] [bb07f722-3405-4fa2-b5e1-479264d09645#rs1] [9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1];\n- restaurationsforskrifter, herunder ikke-påbud om støj-, røg- og lugtgener, også når afgørelsen tillige kunne træffes efter miljøbeskyttelseslovens § 42 [9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1] [543ce577-e7fc-475d-9aaa-78ba92911132#rs2];\n- forskrifter for dyrehold i byzone [8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1].\n\nUndtaget er afgørelser om kommunalt ejede eller drevne anlæg, jf. § 23. Det omfatter også anlæg, hvor kommunalbestyrelsen har væsentlig indflydelse på tilrettelæggelsen af driften [5749cf9c-8e48-4153-bec4-7796791d8a69#rs2] [bb07f722-3405-4fa2-b5e1-479264d09645#rs1]. Afgørende fakta er, om kommunen (eller et kommunalt selskab) er bygherre eller kan antages at have væsentlig indflydelse på driften af projektet. Når det ikke er tilfældet, afviser nævnet klagen [5749cf9c-8e48-4153-bec4-7796791d8a69#rs2] [bb07f722-3405-4fa2-b5e1-479264d09645#rs1] [9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1]. Nævnet har udtalt, at et kommunalt vejanlægsprojekt er omfattet af undtagelsen [9758705e-4355-4d40-b34f-8839746bea1a#rs1]. Sagen endte dog med afvisning, og udsagnet oplyser ikke, hvorfor. Der foreligger således ingen afgørelse i udvalget, hvor nævnet har realitetsbehandlet en klage i medfør af undtagelsen for forskriftsafgørelser.",
-   "udvikling": "Fra 2017 henviser nævnet konsekvent til § 21, stk. 2, for forskriftsafgørelser og til § 23 for undtagelsen om kommunalt ejede eller drevne anlæg [5749cf9c-8e48-4153-bec4-7796791d8a69#rs2] [8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1]. Forskelle i paragrafhenvisningerne i ældre sager er ikke udtryk for en ændring af selve praksis.",
-   "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "5749cf9c-8e48-4153-bec4-7796791d8a69#rs2",
-    "bb07f722-3405-4fa2-b5e1-479264d09645#rs1",
-    "9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1",
-    "8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1"
-   ],
-   "stoettende": [
-    "9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1",
-    "543ce577-e7fc-475d-9aaa-78ba92911132#rs2",
-    "9758705e-4355-4d40-b34f-8839746bea1a#rs1"
-   ],
-   "afvigende": [],
-   "id": "pl-c122d1df5231f0c04b7a-2",
-   "periode_fra": "2017-01-27",
-   "periode_til": "2026-02-17",
-   "senest_bekraeftet": "2026-02-17",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Klageadgang over § 42-afgørelser om fritidsaktiviteter, institutioner og idrætsanlæg – kommunalt ejede eller drevne anlæg",
-   "gaeldende_praksis": "Nævnet har fastslået, at børnehaver, vuggestuer, fritidshjem og ungdomsklubber er omfattet af miljøbeskyttelseslovens § 42, stk. 3. Kommunens afgørelser og påbud over for kommunalt drevne institutioner kan påklages til nævnet [c1dfbf70-5d1c-4302-bc98-a00b4b572210#rs1] [ad83f415-932b-4d1f-b0c8-319629178fc1#rs1].\n\nKommunale § 42-afgørelser om støj fra idrætsanlæg og fritidsaktiviteter kan derimod ikke påklages, medmindre de vedrører kommunalt ejede eller drevne anlæg. Det omfatter anlæg, hvor kommunalbestyrelsen har væsentlig indflydelse på tilrettelæggelsen af driften [6b6596bc-c10e-4d3c-9bc3-71010bdef349#rs2]. Afgørende fakta er kommunens ejerskab, drift eller væsentlige økonomiske og politiske indflydelse på anlægget.\n\nFor restaurationer er § 42-afgørelser, herunder ikke-påbud, ikke påklagelige [543ce577-e7fc-475d-9aaa-78ba92911132#rs2]. Ved vurderingen ser nævnet på retsaktens faktiske karakter. Er der tale om en generel forskrift og ikke et påbud, finder §§ 21-23 ikke anvendelse. At kommunen har angivet § 42 som lovgrundlag, ændrer ikke vurderingen af klageadgangen [4dfd79ba-9071-46e6-80bd-07a8aafb3931#rs2]. Praksis om den positive klageadgang for kommunalt drevne institutioner er sparsom og ældre.",
+   "titel": "Ingen klageadgang over afgørelser efter lokale forskrifter udstedt efter § 20 (§ 21, stk. 2)",
+   "gaeldende_praksis": "Kommunale afgørelser truffet efter lokale forskrifter udstedt med hjemmel i miljøaktivitetsbekendtgørelsens § 20 kan ikke påklages til anden administrativ myndighed, jf. § 21, stk. 2, medmindre de vedrører kommunalt ejede eller drevne anlæg. Nævnet afviser derfor sådanne klager [9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1] [8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1] [bb07f722-3405-4fa2-b5e1-479264d09645#rs1]. Begrænsningen omfatter dispensationer fra forskrifternes krav. Det gælder forskrifter for bygge- og anlægsaktiviteter, fx støj ved pæleramning [5749cf9c-8e48-4153-bec4-7796791d8a69#rs2] [bb07f722-3405-4fa2-b5e1-479264d09645#rs1], og restaurationsforskrifter [9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1]. Den omfatter også afgørelser om ikke at gribe ind og ikke-påbud. Det er fx tilfældet ved gener fra en restaurant [543ce577-e7fc-475d-9aaa-78ba92911132#rs2] og fra et hønsehold efter en forskrift for dyrehold i byzone [8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1]. Endelig omfatter den afgørelser om støj fra afstivningsarbejder [9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1]. Afgørende fakta er, at afgørelsen er truffet efter forskriften, og at aktiviteten ikke er kommunalt ejet eller drevet.",
    "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Den positive klageadgang for kommunalt drevne institutioner er kun direkte bekræftet til og med 2012, men selve undtagelsen for kommunalt ejede eller drevne anlæg er gentaget i afgørelser frem til 2026.",
+   "styrke": "fast_praksis",
    "ledende": [
-    "ad83f415-932b-4d1f-b0c8-319629178fc1#rs1",
-    "6b6596bc-c10e-4d3c-9bc3-71010bdef349#rs2",
-    "4dfd79ba-9071-46e6-80bd-07a8aafb3931#rs2"
+    "8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1",
+    "9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1",
+    "bb07f722-3405-4fa2-b5e1-479264d09645#rs1"
    ],
    "stoettende": [
-    "c1dfbf70-5d1c-4302-bc98-a00b4b572210#rs1",
+    "5749cf9c-8e48-4153-bec4-7796791d8a69#rs2",
+    "9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1",
     "543ce577-e7fc-475d-9aaa-78ba92911132#rs2"
    ],
    "afvigende": [],
-   "id": "pl-c122d1df5231f0c04b7a-3",
-   "periode_fra": "2008-07-10",
-   "periode_til": "2025-10-09",
-   "senest_bekraeftet": "2025-10-09",
-   "lovskift_efter": []
+   "id": "pl-c122d1df5231f0c04b7a-2"
   },
   {
-   "titel": "Begrænset prøvelse af forskrifter efter miljøaktivitetsbekendtgørelsen i klagesager efter anden lovgivning",
-   "gaeldende_praksis": "Når nævnet behandler en klage efter anden lovgivning, kan det ikke prøve spørgsmål, der hører under miljøaktivitetsbekendtgørelsen og kommunens forskrifter, fordi afgørelser efter bekendtgørelsen ikke kan påklages. Det gælder klager over en VVM-tilladelse og klager efter miljøvurderingsloven. I en VVM-sag fandt nævnet, at det beror på kommunens konkrete skøn, om et bygge- og anlægsprojekt helt eller delvist kan reguleres efter en bygge- og anlægsforskrift udstedt efter § 20. Det spørgsmål kunne nævnet ikke tage stilling til [46aaf011-a416-4f8a-9654-417fb805699a#rs2]. Ved klage efter miljøvurderingslovens § 48, stk. 4, over en forskrift vedtaget efter bekendtgørelsen er kompetencen begrænset til spørgsmålet om miljøvurderingslovens anvendelse. Forskriftens indhold, herunder forholdet til en lokalplan, kan ikke prøves [f96997ef-9c01-4463-b486-72fe53b564ec#rs1]. Praksis bygger på få afgørelser.",
+   "titel": "Undtagelsen for kommunalt ejede eller drevne anlæg (§ 23)",
+   "gaeldende_praksis": "Klageadgangsbegrænsningen fraviges for afgørelser vedrørende kommunalt ejede eller drevne anlæg. Det omfatter også anlæg, hvor kommunalbestyrelsen har væsentlig indflydelse på tilrettelæggelsen af driften [5749cf9c-8e48-4153-bec4-7796791d8a69#rs2] [bb07f722-3405-4fa2-b5e1-479264d09645#rs1] [6b6596bc-c10e-4d3c-9bc3-71010bdef349#rs2]. Undtagelsen er anvendt på et kommunalt vejanlægsprojekt [9758705e-4355-4d40-b34f-8839746bea1a#rs1]. Den er også anvendt på påbud efter miljøbeskyttelseslovens § 42, stk. 3, over for kommunalt drevne fritidshjem, børnehaver, vuggestuer og ungdomsklubber [c1dfbf70-5d1c-4302-bc98-a00b4b572210#rs1] [ad83f415-932b-4d1f-b0c8-319629178fc1#rs1]. Endelig er den anvendt på idrætshaller, hvor kommunen havde væsentlig økonomisk og politisk indflydelse på driften [6b6596bc-c10e-4d3c-9bc3-71010bdef349#rs2]. Ved byggeprojekter afgøres spørgsmålet af, om kommunen eller et kommunalt selskab er bygherre eller kan antages at have væsentlig indflydelse på driften. Er det ikke tilfældet, finder undtagelsen ikke anvendelse [5749cf9c-8e48-4153-bec4-7796791d8a69#rs2] [bb07f722-3405-4fa2-b5e1-479264d09645#rs1]. Undtagelsen omfatter heller ikke private virksomheder og dyrehold [9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1] [9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1] [8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1]. Begrebet 'anlæg' fortolkes snævert: afgræsning af et areal er ikke et anlæg i bekendtgørelsens forstand [4e234667-a53c-4c15-9876-049597394878#rs1]. Praksis om, hvornår indflydelsen er 'væsentlig', beror på konkrete forhold og er begrundet relativt kortfattet.",
+   "udvikling": null,
+   "styrke": "fast_praksis",
+   "ledende": [
+    "5749cf9c-8e48-4153-bec4-7796791d8a69#rs2",
+    "bb07f722-3405-4fa2-b5e1-479264d09645#rs1",
+    "9758705e-4355-4d40-b34f-8839746bea1a#rs1",
+    "4e234667-a53c-4c15-9876-049597394878#rs1"
+   ],
+   "stoettende": [
+    "6b6596bc-c10e-4d3c-9bc3-71010bdef349#rs2",
+    "ad83f415-932b-4d1f-b0c8-319629178fc1#rs1",
+    "c1dfbf70-5d1c-4302-bc98-a00b4b572210#rs1",
+    "8a8526fe-6557-4f1c-ba41-8763dc10870f#rs1",
+    "9b6199be-6e94-46c7-b0c1-4f8f7974838f#rs1",
+    "9ca1ca7a-1faa-446a-a297-ed00363370ac#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-c122d1df5231f0c04b7a-3"
+  },
+  {
+   "titel": "Betydningen af anført hjemmel, retsaktens karakter og klagevejledning for klageadgangen",
+   "gaeldende_praksis": "Nævnet lægger vægt på retsaktens faktiske karakter frem for den hjemmel, kommunen har angivet. Er der tale om en generel forskrift og ikke et påbud, finder §§ 21-23 ikke anvendelse. At kommunen har anført miljøbeskyttelseslovens § 42 som hjemmel, fører ikke til en anden vurdering [4dfd79ba-9071-46e6-80bd-07a8aafb3931#rs2]. Ved påbud om forbedret spildevandsrensning er klageadgangen afskåret, uanset om kommunen har brugt bekendtgørelsens § 12, spildevandsbekendtgørelsen eller miljøbeskyttelseslovens regler om spredt bebyggelse. Det gælder ved anlæg på 30 PE eller derunder [4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs2] [78f38848-291b-4d3c-b883-fbf221b30e5d#rs1]. Afgørelser om restaurationer, der kan træffes både efter en lokal forskrift og efter miljøbeskyttelseslovens § 42, kan heller ikke påklages [543ce577-e7fc-475d-9aaa-78ba92911132#rs2]. En fejlagtig klagevejledning fra kommunen skaber ikke klageadgang [4e234667-a53c-4c15-9876-049597394878#rs1]. Praksis er konsistent, men bygger på få afgørelser med forskellige konkrete konstellationer.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
+   "ledende": [
+    "4dfd79ba-9071-46e6-80bd-07a8aafb3931#rs2",
+    "4f4c0997-a65a-4ce2-a964-30494f08ccb1#rs2",
+    "4e234667-a53c-4c15-9876-049597394878#rs1"
+   ],
+   "stoettende": [
+    "78f38848-291b-4d3c-b883-fbf221b30e5d#rs1",
+    "543ce577-e7fc-475d-9aaa-78ba92911132#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-c122d1df5231f0c04b7a-4"
+  },
+  {
+   "titel": "Nævnets kompetence ved klager efter andre regelsæt, der berører afgørelser efter miljøaktivitetsbekendtgørelsen",
+   "gaeldende_praksis": "Når en klage behandles efter andre regler, fx miljøvurderingsloven eller VVM-reglerne, kan nævnet ikke prøve forhold, der hører under miljøaktivitetsbekendtgørelsen. Ved klage efter miljøvurderingslovens § 48, stk. 4, over en forskrift vedtaget efter bekendtgørelsens § 20 er kompetencen begrænset til spørgsmålet om miljøvurderingslovens anvendelse. Forskriftens indhold, herunder forholdet til en lokalplan, kan ikke prøves [f96997ef-9c01-4463-b486-72fe53b564ec#rs1]. Under en klage over en VVM-tilladelse kan nævnet ikke tage stilling til, om projektet kan reguleres efter kommunens bygge- og anlægsforskrift. Spørgsmålet beror på kommunens skøn [46aaf011-a416-4f8a-9654-417fb805699a#rs2]. Rummer et påbud punkter om ikke-erhvervsmæssigt hundehold, tager nævnet ikke stilling til disse punkter, men kan behandle resten [de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs1]. Praksis er sparsom, men konsistent.",
+   "udvikling": null,
+   "styrke": "begyndende",
    "ledende": [
     "f96997ef-9c01-4463-b486-72fe53b564ec#rs1",
     "46aaf011-a416-4f8a-9654-417fb805699a#rs2"
    ],
-   "stoettende": [],
+   "stoettende": [
+    "de8ba236-17fa-4cf4-ab8b-f8f3918753ce#rs1"
+   ],
    "afvigende": [],
-   "id": "pl-c122d1df5231f0c04b7a-4",
-   "periode_fra": "2020-09-11",
-   "periode_til": "2023-12-20",
-   "senest_bekraeftet": "2023-12-20",
-   "lovskift_efter": []
+   "id": "pl-c122d1df5231f0c04b7a-5"
   }
  ]
 }

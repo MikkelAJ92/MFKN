@@ -8,122 +8,98 @@
  },
  "antal_udsagn": 11,
  "input_ids": [
-  "a7b6db76-0441-4b1a-a23c-f18da5c313d3#rs1",
   "45757cca-eac6-4ad0-8704-8062304cc28e#rs1",
   "57da1501-d1bd-4529-8d48-60030b80abcc#rs2",
+  "5c58243c-618c-411b-993a-ee0cb5ebc320#rs1",
   "5def03b3-916f-4c82-9a2e-27b5f7c68882#rs1",
   "5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2",
   "79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1",
   "9fee3beb-9100-43c6-bc03-cba06102ff31#rs1",
   "9fee3beb-9100-43c6-bc03-cba06102ff31#rs2",
+  "a7b6db76-0441-4b1a-a23c-f18da5c313d3#rs1",
   "d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1",
-  "5c58243c-618c-411b-993a-ee0cb5ebc320#rs1",
   "edeb8c53-23ff-42a2-b471-15f4306a0641#rs4"
  ],
- "input_hash": "9e618a9b3a1ce403",
+ "input_hash": "02255dff2eb1f3bf",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_013iEZJYHo1Lebqnzvbm7Sfr",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 6438,
-  "output_tokens": 4810,
+  "input_tokens": 6846,
+  "output_tokens": 5288,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-08T14:40:32",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Anvendelse af restprodukter uden for bekendtgørelsens kategorier og bygge- og anlægstyper kræver tilladelse efter miljøbeskyttelsesloven\",\"gaeldende_praksis\":\"Nævnet anser restproduktbekendtgørelsen for at være udtømmende, når et projekt ligger inden for dens rammer. Bruges kategori 1-restprodukter til et bygge- og anlægsarbejde i bilag 1, fx reparation af en markvej, kræves hverken tilladelse efter bekendtgørelsens § 4 eller efter miljøbeskyttelsesloven, jf. § 5, stk. 4. En meddelt § 19-tilladelse ophæves derfor [U1]. Omvendt kan anvendelsen ikke ske efter bekendtgørelsen, når den ligger uden for dens rammer. Så kræver den tilladelse efter miljøbeskyttelsesloven [U2] [U3] [U11]. Det gælder i tre typer situationer. For det første når restprodukterne overskrider grænseværdierne i bilag 6 og derfor falder uden for kategorierne [U3]. For det andet når affaldets modtagerkriterier omfatter stoffer, der ikke er med i bilag 8, fx kulbrinter og PAH, så det ikke kan kategoriseres som kategori 1, 2 eller 3 [U11]. For det tredje når kategori 3-restprodukter ikke opfylder betingelserne i bilag 4 eller 5, særligt kravet om en lagtykkelse på højst 1 m, uden at der er dispenseret efter § 7 [U3] [U9], eller når anvendelsen ikke er en af de oplistede bygge- og anlægstyper [U5] [U11]. Der kan dispenseres fra anvendelseskravene i bilag 4 og 5 efter § 7, men ikke fra typen af bygge- og anlægsarbejde [U5]. Afgørende fakta er altså restproduktets kategori (analyser og deklaration), lagtykkelsen, den konkrete anlægstype og om der foreligger en § 7-dispensation. Bundsikring under en havneplads [U11] og et køreareal i over 1 m højde [U9] er ikke omfattet af bilag 5.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U3\",\"U11\",\"U9\"],\"stoettende\":[\"U1\",\"U2\",\"U5\"],\"afvigende\":[]},{\"titel\":\"Hjemmelsgrundlaget uden for restproduktbekendtgørelsen — § 19-tilladelse eller § 33-miljøgodkendelse\",\"gaeldende_praksis\":\"Er anvendelsen af slagger eller andre restprodukter ikke omfattet af restproduktbekendtgørelsen, lægger nævnet nu til grund, at der ikke kan gives tilladelse efter miljøbeskyttelseslovens § 19, hvis aktiviteten er omfattet af et listepunkt i godkendelsesbekendtgørelsen. Anvendelsen kræver i så fald miljøgodkendelse efter § 33 [U7]. Nævnet begrunder det med, at slagger er affald, og at projektet må betragtes som et anlæg for nyttiggørelse eller deponering af affald [U7]. Om der er tale om nyttiggørelse eller deponering afhænger af, om slaggen alene erstatter andre materialer, eller om der fyldes mere på end nødvendigt af hensyn til terrænregulering og anlægget [U7]. Et permanent køreareal [U9] eller en permanent plansilo [U10] med kategori 3-slagger som bundsikring er anset som et anlæg, der nyttiggør ikke-farligt affald (K 206). Nævnet har lagt vægt på, at anlægget er permanent, at slaggen ellers skulle bortskaffes som affald, og at anlægget ellers skulle etableres med andet tilkørt materiale [U9] [U10]. Affald, der ikke kan kategoriseres efter bilag 8, skal ligeledes godkendes efter miljøbeskyttelsesloven [U11]. Kommunen skal selv vurdere, om anvendelsen er omfattet af bekendtgørelsens kategorier og bygge- og anlægstyper, før hjemmelsgrundlaget fastlægges. Mangler vurderingen, og kan nævnet ikke foretage den ud fra sagens oplysninger, ophæves afgørelsen og hjemvises [U8]. Praksis om sondringen mellem nyttiggørelse og deponering er sparsom og afhænger af konkrete oplysninger om fyldmængder og formål.\",\"udvikling\":\"I 2015 lagde nævnet til grund, at et projekt, der overskred bekendtgørelsens krav, skulle afgøres efter miljøbeskyttelseslovens § 19. Afgørelsen skulle bygge på en fyldestgørende, selvstændig risikovurdering, hvor sammenligninger med bekendtgørelsens krav kun kunne udgøre en mindre del af argumentationen [U2]. I 2016 og 2019 henviste nævnet mere generelt til miljøbeskyttelsesloven [U3] [U5]. Fra 2020 har nævnet fastslået, at § 19 ikke kan anvendes, når aktiviteten er omfattet af et listepunkt, og at der i stedet kræves miljøgodkendelse efter § 33 [U7]. Det er fulgt op i 2022, 2023 og 2024 [U9] [U10] [U11]. Afgørelsen fra 2020 henviser til godkendelsesbekendtgørelsen fra 2019, men udsagnene viser ikke, om skiftet skyldes ændrede listepunkter eller er en egentlig ændring i nævnets praksis.\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Linjen om § 33-miljøgodkendelse er bekræftet senest i 2023 og 2024, mens den § 19-baserede tilgang fra 2015 ikke ses anvendt siden.\",\"ledende\":[\"U7\",\"U10\",\"U9\"],\"stoettende\":[\"U8\",\"U11\",\"U5\",\"U3\"],\"afvigende\":[\"U2\"]},{\"titel\":\"Plansiloer er ikke \\\"fundamenter og gulve\\\" i bilag 5\",\"gaeldende_praksis\":\"Nævnet har fastslået, at en plansilo ikke er omfattet af \\\"fundamenter og gulve\\\" i restproduktbekendtgørelsens bilag 5. Kategori 3-restprodukter kan derfor ikke anvendes under en plansilo uden tilladelse [U4]. Nævnet lagde vægt på to forhold [U4]: efter almindelig sproglig forståelse er plansiloer ikke fundamenter eller gulve, og bilag 5's krav om en maksimal højde på 1 m under bygninger forstås sådan, at kun fundamenter og gulve under bygninger er omfattet. Ud fra det bagvedliggende tekniske grundlag kan plansiloer i stedet betragtes som \\\"pladser\\\" under bilag 4, fordi beregningsforudsætningerne for pladser med tæt belægning også dækker plansiloer [U5]. Anvendelse af kategori 3 under en plansilo skal derfor reguleres efter miljøbeskyttelsesloven. Har kommunen fastsat vilkår efter § 16, stk. 4, ud fra bilag 5, ophæves afgørelsen og hjemvises [U5]. Nævnet har senere omtalt dette som sin praksis og anset en permanent plansilo med slagger som bundsikring for et godkendelsespligtigt anlæg til nyttiggørelse af ikke-farligt affald (K 206) [U10].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U4\",\"U10\"],\"stoettende\":[\"U5\"],\"afvigende\":[]},{\"titel\":\"Klageadgang over kommunens dispensation efter § 7\",\"gaeldende_praksis\":\"Efter restproduktbekendtgørelsens § 19 kan alene kommunalbestyrelsens afgørelser efter § 16, stk. 4, påklages til nævnet. En kommunes dispensation efter § 7 fra kravene i bilag 5 kan derfor ikke påklages, og nævnet afviser klagen [U6]. Sagen angik dispensation til en lagtykkelse af kategori 3-slagger på over 1 m under fundamenter og gulve i staldbygninger. Praksis bygger på en enkelt afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"U6\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Hvornår falder anvendelse af restprodukter uden for restproduktbekendtgørelsen (§ 5, stk. 4) – kategorier, grænseværdier og bilag 4/5\",\"gaeldende_praksis\":\"Nævnet afgør spørgsmålet ud fra to forhold: restproduktets kategori og om den konkrete anvendelse passer til de bygge- og anlægsarbejder og betingelser, der er knyttet til kategorien i bilagene.\\n\\nNår et projekt er omfattet af bekendtgørelsen og kan gennemføres uden tilladelse efter § 4, fx med kategori 1-kulslagge til reparation af en markvej (bilag 1), kræver det heller ikke tilladelse efter miljøbeskyttelsesloven, jf. § 5, stk. 4. En meddelt § 19-tilladelse ophæves i så fald [a7b6db76-0441-4b1a-a23c-f18da5c313d3#rs1].\\n\\nAnvendelsen falder derimod uden for bekendtgørelsen og skal reguleres efter miljøbeskyttelsesloven i disse tilfælde:\\n- Restprodukterne overskrider grænseværdierne i bilag 6, fx for selen eller krom [57da1501-d1bd-4529-8d48-60030b80abcc#rs2] [45757cca-eac6-4ad0-8704-8062304cc28e#rs1].\\n- Affaldet indeholder stoffer, der ikke er omfattet af bilag 8, fx kulbrinter og PAH, så det ikke kan kategoriseres som kategori 1, 2 eller 3 [edeb8c53-23ff-42a2-b471-15f4306a0641#rs4].\\n- Kategori 3-restprodukter anvendes uden at opfylde betingelserne i bilag 4/5. Det gælder især udlægning i en lagtykkelse/højde over 1 m uden dispensation efter § 7 [57da1501-d1bd-4529-8d48-60030b80abcc#rs2] [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1].\\n- Kategori 3-restprodukter anvendes til en type anlæg, der ikke er nævnt i bilag 5, fx bundsikring under en havneplads [edeb8c53-23ff-42a2-b471-15f4306a0641#rs4] eller en plansilo [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2] [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1].\\n\\nDer kan dispenseres fra anvendelseskravene i bilag 4 og 5, men ikke fra typen af bygge- og anlægsarbejde [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2].\\n\\nAfgørende fakta er analyseresultaterne (kategori og eventuel overskridelse af grænseværdier), lagtykkelsen, anlægstypen og om der foreligger en § 7-dispensation.\",\"udvikling\":null,\"styrke\":\"fast_praksis\",\"ledende\":[\"57da1501-d1bd-4529-8d48-60030b80abcc#rs2\",\"d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1\",\"edeb8c53-23ff-42a2-b471-15f4306a0641#rs4\"],\"stoettende\":[\"a7b6db76-0441-4b1a-a23c-f18da5c313d3#rs1\",\"5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2\",\"5c58243c-618c-411b-993a-ee0cb5ebc320#rs1\",\"45757cca-eac6-4ad0-8704-8062304cc28e#rs1\"],\"afvigende\":[]},{\"titel\":\"Plansiloer er ikke 'fundamenter og gulve' i bilag 5\",\"gaeldende_praksis\":\"Nævnet anser ikke en plansilo for omfattet af bygge- og anlægsarbejderne i bilag 5. Kategori 3-restprodukter kan derfor ikke anvendes under en plansilo uden tilladelse efter bekendtgørelsen.\\n\\nNævnet har begrundet det sådan:\\n- Plansiloer er efter almindelig sproglig forståelse ikke fundamenter eller gulve.\\n- Bilag 5's krav om en maksimal højde på 1 m under bygninger viser, at kun fundamenter og gulve under bygninger er omfattet [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs1].\\n- Det tekniske grundlag og beregningsforudsætningerne for pladser med tæt belægning taler for at betragte plansiloer som 'pladser' under bilag 4, og bilag 4 omfatter kun kategori 2 [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2].\\n\\nAnvendelsen skal derfor tillades eller godkendes efter miljøbeskyttelsesloven. En kommunal vilkårsfastsættelse efter § 16, stk. 4, ud fra bilag 5 har forkert hjemmel [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2].\\n\\nNævnet har senere udtrykkeligt bekræftet dette som sin praksis. Nævnet fandt også, at en permanent plansilo med kategori 3-slagger som bundsikring er godkendelsespligtig efter listepunkt K 206 [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1]. En lignende vurdering er lagt til grund for en ensilageplads med slagge i et lag over 1 m [57da1501-d1bd-4529-8d48-60030b80abcc#rs2].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"5def03b3-916f-4c82-9a2e-27b5f7c68882#rs1\",\"5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2\",\"5c58243c-618c-411b-993a-ee0cb5ebc320#rs1\"],\"stoettende\":[\"57da1501-d1bd-4529-8d48-60030b80abcc#rs2\"],\"afvigende\":[]},{\"titel\":\"Hjemmelsgrundlag uden for bekendtgørelsen: § 19-tilladelse eller miljøgodkendelse efter § 33\",\"gaeldende_praksis\":\"Når genindbygning af slagger ikke er omfattet af restproduktbekendtgørelsen, kræver det efter nyere praksis miljøgodkendelse efter miljøbeskyttelseslovens § 33. Der kan ikke gives tilladelse efter § 19, når aktiviteten er omfattet af et listepunkt i godkendelsesbekendtgørelsen. Begrundelsen er, at slagger er affald, og at projektet må betragtes som et anlæg for nyttiggørelse eller deponering af affald (K 201, K 206, K 207 eller K 217) [9fee3beb-9100-43c6-bc03-cba06102ff31#rs1].\\n\\nOm der er tale om nyttiggørelse eller deponering, afhænger af, om slaggen alene erstatter andre materialer, eller om der fyldes mere på end nødvendigt af hensyn til terrænregulering og anlægget [9fee3beb-9100-43c6-bc03-cba06102ff31#rs1].\\n\\nNævnet har kvalificeret projektet som nyttiggørelse af ikke-farligt affald (K 206) ud fra disse forhold:\\n- Anlægget er permanent.\\n- Slaggen skulle alternativt bortskaffes som affald.\\n- Anlægget skulle alternativt etableres med andet tilkørt materiale.\\n\\nDet gælder både et permanent køreareal [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1] og en plansilo [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1]. Også opfyld med forurenet jord og slagger, der falder uden for bekendtgørelsen, skal godkendes [edeb8c53-23ff-42a2-b471-15f4306a0641#rs4].\\n\\nKommunen skal først vurdere, om anvendelsen er omfattet af bekendtgørelsens kategorier og bygge- og anlægstyper. Fremgår det ikke, at kommunen har gjort det, og kan nævnet ikke selv vurdere spørgsmålet ud fra sagens oplysninger, ophæves og hjemvises afgørelsen. Det skete i en sag, hvor slaggen alene var vurderet efter jordflytningsbekendtgørelsens kategorier [9fee3beb-9100-43c6-bc03-cba06102ff31#rs2].\",\"udvikling\":\"I 2015 behandlede nævnet anvendelse af restprodukter uden for bekendtgørelsens krav efter miljøbeskyttelseslovens § 19. Afgørelsen skulle som udgangspunkt træffes på grundlag af en fyldestgørende, selvstændig risikovurdering, hvor sammenligning med bekendtgørelsens krav kun kunne udgøre en mindre del af argumentationen ved betydelige afvigelser [45757cca-eac6-4ad0-8704-8062304cc28e#rs1].\\n\\nI 2016 og 2019 talte nævnet mere åbent om tilladelse eller godkendelse efter miljøbeskyttelsesloven [57da1501-d1bd-4529-8d48-60030b80abcc#rs2] [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2].\\n\\nFra december 2020 har nævnet fastslået, at § 19 ikke kan anvendes, når aktiviteten er omfattet af et listepunkt, og at genindbygning af slagger kræver § 33-godkendelse [9fee3beb-9100-43c6-bc03-cba06102ff31#rs1]. Dette er fulgt i 2022, 2023 og 2024 med kvalifikation som K 206 [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1] [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1] [edeb8c53-23ff-42a2-b471-15f4306a0641#rs4].\",\"styrke\":\"begyndende\",\"ledende\":[\"9fee3beb-9100-43c6-bc03-cba06102ff31#rs1\",\"d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1\",\"5c58243c-618c-411b-993a-ee0cb5ebc320#rs1\"],\"stoettende\":[\"edeb8c53-23ff-42a2-b471-15f4306a0641#rs4\",\"9fee3beb-9100-43c6-bc03-cba06102ff31#rs2\"],\"afvigende\":[\"45757cca-eac6-4ad0-8704-8062304cc28e#rs1\"]},{\"titel\":\"Klageadgang over dispensation efter restproduktbekendtgørelsens § 7\",\"gaeldende_praksis\":\"Efter bekendtgørelsens § 19 kan alene kommunalbestyrelsens afgørelser efter § 16, stk. 4, påklages til nævnet. Kommunens dispensation efter § 7 fra kravene i bilag 5 kan derfor ikke påklages. I sagen angik dispensationen øget lagtykkelse af kategori 3-slagger ud over 1 m under fundamenter og gulve i staldbygninger. Nævnet har ikke kompetence, og klagen afvises [79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1].\\n\\nPraksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Anvendelse af restprodukter uden for bekendtgørelsens kategorier og bygge- og anlægstyper kræver tilladelse efter miljøbeskyttelsesloven",
-   "gaeldende_praksis": "Nævnet anser restproduktbekendtgørelsen for at være udtømmende, når et projekt ligger inden for dens rammer. Bruges kategori 1-restprodukter til et bygge- og anlægsarbejde i bilag 1, fx reparation af en markvej, kræves hverken tilladelse efter bekendtgørelsens § 4 eller efter miljøbeskyttelsesloven, jf. § 5, stk. 4. En meddelt § 19-tilladelse ophæves derfor [a7b6db76-0441-4b1a-a23c-f18da5c313d3#rs1]. Omvendt kan anvendelsen ikke ske efter bekendtgørelsen, når den ligger uden for dens rammer. Så kræver den tilladelse efter miljøbeskyttelsesloven [45757cca-eac6-4ad0-8704-8062304cc28e#rs1] [57da1501-d1bd-4529-8d48-60030b80abcc#rs2] [edeb8c53-23ff-42a2-b471-15f4306a0641#rs4]. Det gælder i tre typer situationer. For det første når restprodukterne overskrider grænseværdierne i bilag 6 og derfor falder uden for kategorierne [57da1501-d1bd-4529-8d48-60030b80abcc#rs2]. For det andet når affaldets modtagerkriterier omfatter stoffer, der ikke er med i bilag 8, fx kulbrinter og PAH, så det ikke kan kategoriseres som kategori 1, 2 eller 3 [edeb8c53-23ff-42a2-b471-15f4306a0641#rs4]. For det tredje når kategori 3-restprodukter ikke opfylder betingelserne i bilag 4 eller 5, særligt kravet om en lagtykkelse på højst 1 m, uden at der er dispenseret efter § 7 [57da1501-d1bd-4529-8d48-60030b80abcc#rs2] [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1], eller når anvendelsen ikke er en af de oplistede bygge- og anlægstyper [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2] [edeb8c53-23ff-42a2-b471-15f4306a0641#rs4]. Der kan dispenseres fra anvendelseskravene i bilag 4 og 5 efter § 7, men ikke fra typen af bygge- og anlægsarbejde [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2]. Afgørende fakta er altså restproduktets kategori (analyser og deklaration), lagtykkelsen, den konkrete anlægstype og om der foreligger en § 7-dispensation. Bundsikring under en havneplads [edeb8c53-23ff-42a2-b471-15f4306a0641#rs4] og et køreareal i over 1 m højde [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1] er ikke omfattet af bilag 5.",
+   "titel": "Hvornår falder anvendelse af restprodukter uden for restproduktbekendtgørelsen (§ 5, stk. 4) – kategorier, grænseværdier og bilag 4/5",
+   "gaeldende_praksis": "Nævnet afgør spørgsmålet ud fra to forhold: restproduktets kategori og om den konkrete anvendelse passer til de bygge- og anlægsarbejder og betingelser, der er knyttet til kategorien i bilagene.\n\nNår et projekt er omfattet af bekendtgørelsen og kan gennemføres uden tilladelse efter § 4, fx med kategori 1-kulslagge til reparation af en markvej (bilag 1), kræver det heller ikke tilladelse efter miljøbeskyttelsesloven, jf. § 5, stk. 4. En meddelt § 19-tilladelse ophæves i så fald [a7b6db76-0441-4b1a-a23c-f18da5c313d3#rs1].\n\nAnvendelsen falder derimod uden for bekendtgørelsen og skal reguleres efter miljøbeskyttelsesloven i disse tilfælde:\n- Restprodukterne overskrider grænseværdierne i bilag 6, fx for selen eller krom [57da1501-d1bd-4529-8d48-60030b80abcc#rs2] [45757cca-eac6-4ad0-8704-8062304cc28e#rs1].\n- Affaldet indeholder stoffer, der ikke er omfattet af bilag 8, fx kulbrinter og PAH, så det ikke kan kategoriseres som kategori 1, 2 eller 3 [edeb8c53-23ff-42a2-b471-15f4306a0641#rs4].\n- Kategori 3-restprodukter anvendes uden at opfylde betingelserne i bilag 4/5. Det gælder især udlægning i en lagtykkelse/højde over 1 m uden dispensation efter § 7 [57da1501-d1bd-4529-8d48-60030b80abcc#rs2] [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1].\n- Kategori 3-restprodukter anvendes til en type anlæg, der ikke er nævnt i bilag 5, fx bundsikring under en havneplads [edeb8c53-23ff-42a2-b471-15f4306a0641#rs4] eller en plansilo [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2] [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1].\n\nDer kan dispenseres fra anvendelseskravene i bilag 4 og 5, men ikke fra typen af bygge- og anlægsarbejde [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2].\n\nAfgørende fakta er analyseresultaterne (kategori og eventuel overskridelse af grænseværdier), lagtykkelsen, anlægstypen og om der foreligger en § 7-dispensation.",
    "udvikling": null,
    "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "57da1501-d1bd-4529-8d48-60030b80abcc#rs2",
-    "edeb8c53-23ff-42a2-b471-15f4306a0641#rs4",
-    "d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1"
+    "d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1",
+    "edeb8c53-23ff-42a2-b471-15f4306a0641#rs4"
    ],
    "stoettende": [
     "a7b6db76-0441-4b1a-a23c-f18da5c313d3#rs1",
-    "45757cca-eac6-4ad0-8704-8062304cc28e#rs1",
-    "5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2"
+    "5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2",
+    "5c58243c-618c-411b-993a-ee0cb5ebc320#rs1",
+    "45757cca-eac6-4ad0-8704-8062304cc28e#rs1"
    ],
    "afvigende": [],
-   "id": "pl-dfeb5bb62dce78b9999b-1",
-   "periode_fra": "2013-07-03",
-   "periode_til": "2024-12-17",
-   "senest_bekraeftet": "2024-12-17",
-   "lovskift_efter": []
+   "id": "pl-dfeb5bb62dce78b9999b-1"
   },
   {
-   "titel": "Hjemmelsgrundlaget uden for restproduktbekendtgørelsen — § 19-tilladelse eller § 33-miljøgodkendelse",
-   "gaeldende_praksis": "Er anvendelsen af slagger eller andre restprodukter ikke omfattet af restproduktbekendtgørelsen, lægger nævnet nu til grund, at der ikke kan gives tilladelse efter miljøbeskyttelseslovens § 19, hvis aktiviteten er omfattet af et listepunkt i godkendelsesbekendtgørelsen. Anvendelsen kræver i så fald miljøgodkendelse efter § 33 [9fee3beb-9100-43c6-bc03-cba06102ff31#rs1]. Nævnet begrunder det med, at slagger er affald, og at projektet må betragtes som et anlæg for nyttiggørelse eller deponering af affald [9fee3beb-9100-43c6-bc03-cba06102ff31#rs1]. Om der er tale om nyttiggørelse eller deponering afhænger af, om slaggen alene erstatter andre materialer, eller om der fyldes mere på end nødvendigt af hensyn til terrænregulering og anlægget [9fee3beb-9100-43c6-bc03-cba06102ff31#rs1]. Et permanent køreareal [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1] eller en permanent plansilo [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1] med kategori 3-slagger som bundsikring er anset som et anlæg, der nyttiggør ikke-farligt affald (K 206). Nævnet har lagt vægt på, at anlægget er permanent, at slaggen ellers skulle bortskaffes som affald, og at anlægget ellers skulle etableres med andet tilkørt materiale [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1] [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1]. Affald, der ikke kan kategoriseres efter bilag 8, skal ligeledes godkendes efter miljøbeskyttelsesloven [edeb8c53-23ff-42a2-b471-15f4306a0641#rs4]. Kommunen skal selv vurdere, om anvendelsen er omfattet af bekendtgørelsens kategorier og bygge- og anlægstyper, før hjemmelsgrundlaget fastlægges. Mangler vurderingen, og kan nævnet ikke foretage den ud fra sagens oplysninger, ophæves afgørelsen og hjemvises [9fee3beb-9100-43c6-bc03-cba06102ff31#rs2]. Praksis om sondringen mellem nyttiggørelse og deponering er sparsom og afhænger af konkrete oplysninger om fyldmængder og formål.",
-   "udvikling": "I 2015 lagde nævnet til grund, at et projekt, der overskred bekendtgørelsens krav, skulle afgøres efter miljøbeskyttelseslovens § 19. Afgørelsen skulle bygge på en fyldestgørende, selvstændig risikovurdering, hvor sammenligninger med bekendtgørelsens krav kun kunne udgøre en mindre del af argumentationen [45757cca-eac6-4ad0-8704-8062304cc28e#rs1]. I 2016 og 2019 henviste nævnet mere generelt til miljøbeskyttelsesloven [57da1501-d1bd-4529-8d48-60030b80abcc#rs2] [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2]. Fra 2020 har nævnet fastslået, at § 19 ikke kan anvendes, når aktiviteten er omfattet af et listepunkt, og at der i stedet kræves miljøgodkendelse efter § 33 [9fee3beb-9100-43c6-bc03-cba06102ff31#rs1]. Det er fulgt op i 2022, 2023 og 2024 [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1] [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1] [edeb8c53-23ff-42a2-b471-15f4306a0641#rs4]. Afgørelsen fra 2020 henviser til godkendelsesbekendtgørelsen fra 2019, men udsagnene viser ikke, om skiftet skyldes ændrede listepunkter eller er en egentlig ændring i nævnets praksis.",
+   "titel": "Plansiloer er ikke 'fundamenter og gulve' i bilag 5",
+   "gaeldende_praksis": "Nævnet anser ikke en plansilo for omfattet af bygge- og anlægsarbejderne i bilag 5. Kategori 3-restprodukter kan derfor ikke anvendes under en plansilo uden tilladelse efter bekendtgørelsen.\n\nNævnet har begrundet det sådan:\n- Plansiloer er efter almindelig sproglig forståelse ikke fundamenter eller gulve.\n- Bilag 5's krav om en maksimal højde på 1 m under bygninger viser, at kun fundamenter og gulve under bygninger er omfattet [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs1].\n- Det tekniske grundlag og beregningsforudsætningerne for pladser med tæt belægning taler for at betragte plansiloer som 'pladser' under bilag 4, og bilag 4 omfatter kun kategori 2 [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2].\n\nAnvendelsen skal derfor tillades eller godkendes efter miljøbeskyttelsesloven. En kommunal vilkårsfastsættelse efter § 16, stk. 4, ud fra bilag 5 har forkert hjemmel [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2].\n\nNævnet har senere udtrykkeligt bekræftet dette som sin praksis. Nævnet fandt også, at en permanent plansilo med kategori 3-slagger som bundsikring er godkendelsespligtig efter listepunkt K 206 [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1]. En lignende vurdering er lagt til grund for en ensilageplads med slagge i et lag over 1 m [57da1501-d1bd-4529-8d48-60030b80abcc#rs2].",
+   "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Linjen om § 33-miljøgodkendelse er bekræftet senest i 2023 og 2024, mens den § 19-baserede tilgang fra 2015 ikke ses anvendt siden.",
    "ledende": [
-    "9fee3beb-9100-43c6-bc03-cba06102ff31#rs1",
-    "5c58243c-618c-411b-993a-ee0cb5ebc320#rs1",
-    "d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1"
+    "5def03b3-916f-4c82-9a2e-27b5f7c68882#rs1",
+    "5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2",
+    "5c58243c-618c-411b-993a-ee0cb5ebc320#rs1"
    ],
    "stoettende": [
-    "9fee3beb-9100-43c6-bc03-cba06102ff31#rs2",
-    "edeb8c53-23ff-42a2-b471-15f4306a0641#rs4",
-    "5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2",
     "57da1501-d1bd-4529-8d48-60030b80abcc#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-dfeb5bb62dce78b9999b-2"
+  },
+  {
+   "titel": "Hjemmelsgrundlag uden for bekendtgørelsen: § 19-tilladelse eller miljøgodkendelse efter § 33",
+   "gaeldende_praksis": "Når genindbygning af slagger ikke er omfattet af restproduktbekendtgørelsen, kræver det efter nyere praksis miljøgodkendelse efter miljøbeskyttelseslovens § 33. Der kan ikke gives tilladelse efter § 19, når aktiviteten er omfattet af et listepunkt i godkendelsesbekendtgørelsen. Begrundelsen er, at slagger er affald, og at projektet må betragtes som et anlæg for nyttiggørelse eller deponering af affald (K 201, K 206, K 207 eller K 217) [9fee3beb-9100-43c6-bc03-cba06102ff31#rs1].\n\nOm der er tale om nyttiggørelse eller deponering, afhænger af, om slaggen alene erstatter andre materialer, eller om der fyldes mere på end nødvendigt af hensyn til terrænregulering og anlægget [9fee3beb-9100-43c6-bc03-cba06102ff31#rs1].\n\nNævnet har kvalificeret projektet som nyttiggørelse af ikke-farligt affald (K 206) ud fra disse forhold:\n- Anlægget er permanent.\n- Slaggen skulle alternativt bortskaffes som affald.\n- Anlægget skulle alternativt etableres med andet tilkørt materiale.\n\nDet gælder både et permanent køreareal [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1] og en plansilo [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1]. Også opfyld med forurenet jord og slagger, der falder uden for bekendtgørelsen, skal godkendes [edeb8c53-23ff-42a2-b471-15f4306a0641#rs4].\n\nKommunen skal først vurdere, om anvendelsen er omfattet af bekendtgørelsens kategorier og bygge- og anlægstyper. Fremgår det ikke, at kommunen har gjort det, og kan nævnet ikke selv vurdere spørgsmålet ud fra sagens oplysninger, ophæves og hjemvises afgørelsen. Det skete i en sag, hvor slaggen alene var vurderet efter jordflytningsbekendtgørelsens kategorier [9fee3beb-9100-43c6-bc03-cba06102ff31#rs2].",
+   "udvikling": "I 2015 behandlede nævnet anvendelse af restprodukter uden for bekendtgørelsens krav efter miljøbeskyttelseslovens § 19. Afgørelsen skulle som udgangspunkt træffes på grundlag af en fyldestgørende, selvstændig risikovurdering, hvor sammenligning med bekendtgørelsens krav kun kunne udgøre en mindre del af argumentationen ved betydelige afvigelser [45757cca-eac6-4ad0-8704-8062304cc28e#rs1].\n\nI 2016 og 2019 talte nævnet mere åbent om tilladelse eller godkendelse efter miljøbeskyttelsesloven [57da1501-d1bd-4529-8d48-60030b80abcc#rs2] [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2].\n\nFra december 2020 har nævnet fastslået, at § 19 ikke kan anvendes, når aktiviteten er omfattet af et listepunkt, og at genindbygning af slagger kræver § 33-godkendelse [9fee3beb-9100-43c6-bc03-cba06102ff31#rs1]. Dette er fulgt i 2022, 2023 og 2024 med kvalifikation som K 206 [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1] [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1] [edeb8c53-23ff-42a2-b471-15f4306a0641#rs4].",
+   "styrke": "begyndende",
+   "ledende": [
+    "9fee3beb-9100-43c6-bc03-cba06102ff31#rs1",
+    "d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1",
+    "5c58243c-618c-411b-993a-ee0cb5ebc320#rs1"
+   ],
+   "stoettende": [
+    "edeb8c53-23ff-42a2-b471-15f4306a0641#rs4",
+    "9fee3beb-9100-43c6-bc03-cba06102ff31#rs2"
    ],
    "afvigende": [
     "45757cca-eac6-4ad0-8704-8062304cc28e#rs1"
    ],
-   "id": "pl-dfeb5bb62dce78b9999b-2",
-   "periode_fra": "2015-09-07",
-   "periode_til": "2024-12-17",
-   "senest_bekraeftet": "2024-12-17",
-   "lovskift_efter": []
+   "id": "pl-dfeb5bb62dce78b9999b-3"
   },
   {
-   "titel": "Plansiloer er ikke \"fundamenter og gulve\" i bilag 5",
-   "gaeldende_praksis": "Nævnet har fastslået, at en plansilo ikke er omfattet af \"fundamenter og gulve\" i restproduktbekendtgørelsens bilag 5. Kategori 3-restprodukter kan derfor ikke anvendes under en plansilo uden tilladelse [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs1]. Nævnet lagde vægt på to forhold [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs1]: efter almindelig sproglig forståelse er plansiloer ikke fundamenter eller gulve, og bilag 5's krav om en maksimal højde på 1 m under bygninger forstås sådan, at kun fundamenter og gulve under bygninger er omfattet. Ud fra det bagvedliggende tekniske grundlag kan plansiloer i stedet betragtes som \"pladser\" under bilag 4, fordi beregningsforudsætningerne for pladser med tæt belægning også dækker plansiloer [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2]. Anvendelse af kategori 3 under en plansilo skal derfor reguleres efter miljøbeskyttelsesloven. Har kommunen fastsat vilkår efter § 16, stk. 4, ud fra bilag 5, ophæves afgørelsen og hjemvises [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2]. Nævnet har senere omtalt dette som sin praksis og anset en permanent plansilo med slagger som bundsikring for et godkendelsespligtigt anlæg til nyttiggørelse af ikke-farligt affald (K 206) [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "5def03b3-916f-4c82-9a2e-27b5f7c68882#rs1",
-    "5c58243c-618c-411b-993a-ee0cb5ebc320#rs1"
-   ],
-   "stoettende": [
-    "5def03b3-916f-4c82-9a2e-27b5f7c68882#rs2"
-   ],
-   "afvigende": [],
-   "id": "pl-dfeb5bb62dce78b9999b-3",
-   "periode_fra": "2019-06-12",
-   "periode_til": "2023-01-30",
-   "senest_bekraeftet": "2023-01-30",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Klageadgang over kommunens dispensation efter § 7",
-   "gaeldende_praksis": "Efter restproduktbekendtgørelsens § 19 kan alene kommunalbestyrelsens afgørelser efter § 16, stk. 4, påklages til nævnet. En kommunes dispensation efter § 7 fra kravene i bilag 5 kan derfor ikke påklages, og nævnet afviser klagen [79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1]. Sagen angik dispensation til en lagtykkelse af kategori 3-slagger på over 1 m under fundamenter og gulve i staldbygninger. Praksis bygger på en enkelt afgørelse.",
+   "titel": "Klageadgang over dispensation efter restproduktbekendtgørelsens § 7",
+   "gaeldende_praksis": "Efter bekendtgørelsens § 19 kan alene kommunalbestyrelsens afgørelser efter § 16, stk. 4, påklages til nævnet. Kommunens dispensation efter § 7 fra kravene i bilag 5 kan derfor ikke påklages. I sagen angik dispensationen øget lagtykkelse af kategori 3-slagger ud over 1 m under fundamenter og gulve i staldbygninger. Nævnet har ikke kompetence, og klagen afvises [79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1].\n\nPraksis bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-dfeb5bb62dce78b9999b-4",
-   "periode_fra": "2020-10-06",
-   "periode_til": "2020-10-06",
-   "senest_bekraeftet": "2020-10-06",
-   "lovskift_efter": []
+   "id": "pl-dfeb5bb62dce78b9999b-4"
   }
  ]
 }

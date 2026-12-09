@@ -8,37 +8,48 @@
  },
  "antal_udsagn": 8,
  "input_ids": [
+  "0f68730f-e450-4335-b033-1de8390670ae#rs4",
   "1c5c3259-19c4-43f6-b621-f7d17952f2de#rs1",
   "1c5c3259-19c4-43f6-b621-f7d17952f2de#rs2",
-  "cc6e922b-fb27-4d68-9d42-52baccb156bd#rs2",
   "4a49d30c-4327-4ae5-b5f6-c00fc664aef3#rs1",
   "6300e7ab-280f-428e-85a5-d15ca557792a#rs2",
+  "cc6e922b-fb27-4d68-9d42-52baccb156bd#rs2",
   "d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs3",
-  "d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs4",
-  "0f68730f-e450-4335-b033-1de8390670ae#rs4"
+  "d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs4"
  ],
- "input_hash": "a3baf12bb90d3796",
+ "input_hash": "5d3d3c25e946138e",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 5076,
-  "output_tokens": 3944,
+  "input_tokens": 5385,
+  "output_tokens": 3492,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Foreløbig indvindingstilladelse til prøvepumpning — manglende vurdering af påvirkning af private boringer og vilkår om pejling\",\"gaeldende_praksis\":\"Kommunen skal også i en foreløbig indvindingstilladelse angive sin vurdering af indvindingens påvirkning af omgivelserne, herunder nærliggende private vandforsyningsboringer. Mangler vurderingen, er det en væsentlig mangel, der som udgangspunkt bør føre til ophævelse og hjemvisning [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs1] [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs2]. Nævnet kan dog efter en konkret vurdering undlade at ophæve. I begge sager lagde nævnet vægt på hensynet til den fremtidige forsyningssikkerhed, forureningsproblemer i vandværkets eksisterende indvinding, at prøvepumpningen var kortvarig (4-6 uger, højst 50 m3/t) og netop skulle skaffe oplysninger, at intet tydede på tørlægning (nævnet beregnede selv en sænkning på ca. 9,5 m mod ca. 21 m vand over filter i klagers boring), og at vandværket er erstatningspligtigt [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs1] [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs2]. Da formålet med en foreløbig tilladelse er at skaffe oplysninger til en mere kvalificeret vurdering forud for en eventuel endelig tilladelse, bør tilladelsen indeholde vilkår om pejling i prøveboringen og i nærliggende boringer filtersat i samme magasin; nævnet tilføjede et sådant vilkår i stedet for at ophæve [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs2]. Praksis er sparsom: de to afgørelser har stort set identiske fakta og begrundelser og kan reelt bygge på samme sagskompleks, så undtagelsen fra udgangspunktet om ophævelse er kun belyst ved denne type kortvarig prøvepumpning med forsyningsmæssigt behov.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på afgørelser fra 2014 og 2015 og er ikke senere bekræftet for foreløbige tilladelser.\",\"ledende\":[\"1c5c3259-19c4-43f6-b621-f7d17952f2de#rs1\",\"1c5c3259-19c4-43f6-b621-f7d17952f2de#rs2\"],\"stoettende\":[\"cc6e922b-fb27-4d68-9d42-52baccb156bd#rs2\"],\"afvigende\":[]},{\"titel\":\"Krav til kommunens vurdering af påvirkning af omgivelser, naboboringer og beskyttet natur ved tilladelser efter § 20 og § 21\",\"gaeldende_praksis\":\"En tilladelse efter vandforsyningslovens § 21 (og § 20) skal bygge på en konkret vurdering af påvirkningen af omgivelserne, herunder beskyttet natur [0f68730f-e450-4335-b033-1de8390670ae#rs4]. Ved en væsentlig udvidelse af oppumpningsmængden (her fra 1,25 til 6 mio. m3) og ændret metode, som kan påvirke sænkningstragtens udbredelse, er en generel konstatering uden nye undersøgelser utilstrækkelig, og uden kendskab til boringernes placering har kommunen ikke grundlag for at vurdere påvirkningen af § 3-beskyttet natur; et vilkår om, at boringerne ikke må påvirke beskyttet natur, afhjælper ikke dette [0f68730f-e450-4335-b033-1de8390670ae#rs4]. Kommunen skal desuden selvstændigt vurdere, om projektet kan beskadige eller ødelægge yngle- eller rasteområder for bilag IV-arter, hvilket forudsætter kendskab til arternes forekomst, udbredelse, spredningsmuligheder og økologiske sammenhæng, og vurderingen skal fremgå af afgørelsen; en henvisning til en anden myndigheds afgørelse er ikke tilstrækkelig [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs4]. Omvendt tilsidesætter nævnet ikke kommunens vurdering af påvirkningen af en nabos boring, når påvirkningen er belyst ved prøvepumpninger og beregninger, der er stillet vilkår om maksimal sænkning, og forureningsrisikoen er vurderet med udtalelse fra relevant myndighed; ved renovering prøves kun den forskel, renoveringen medfører, ikke en tidligere indvindingstilladelse [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs3]. Afgørende er således, om vurderingen bygger på et konkret og opdateret oplysningsgrundlag (undersøgelser, beregninger, kendt placering, kendskab til arter) og fremgår af afgørelsen. Praksis består af få afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"0f68730f-e450-4335-b033-1de8390670ae#rs4\",\"d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs4\"],\"stoettende\":[\"d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs3\"],\"afvigende\":[]},{\"titel\":\"Vandforsyningsplanens betydning for vurderingen af nye indvindingsboringers nødvendighed og placering\",\"gaeldende_praksis\":\"Vandforsyningsplanens retningslinjer skal anvendes som et overordnet beslutningsgrundlag ved tilladelser til vandindvinding og vandindvindingsanlæg og bør kun fraviges, hvis der konkret er væsentlige hensyn herfor [6300e7ab-280f-428e-85a5-d15ca557792a#rs2]. I lyset af kommunernes opgaver efter vandforsyningsloven tilsidesatte nævnet ikke kommunens vurdering af nye boringers nødvendighed og placering, hvor planen omtalte pesticidfund i eksisterende boringer og behov for at vurdere en ny kildeplads, og boringerne lå i område med særlige drikkevandsinteresser i et lerbeskyttet magasin [6300e7ab-280f-428e-85a5-d15ca557792a#rs2]. Nævnet henviser selv til fast praksis, men input indeholder kun denne ene afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"6300e7ab-280f-428e-85a5-d15ca557792a#rs2\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Tilbagetrukket ansøgning under klagesagen\",\"gaeldende_praksis\":\"Når ansøgeren efter klagen trækker den ansøgning tilbage, som en påklaget tilladelse bygger på, anser nævnet tilladelsen for ikke længere aktuel, ophæver den, og klagen bortfalder; afgørelsen kan træffes af formanden på nævnets vegne [4a49d30c-4327-4ae5-b5f6-c00fc664aef3#rs1]. Praksis bygger på én afgørelse om moniteringsboringer.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den eneste afgørelse er fra 2016 og bygger for så vidt angår formandskompetencen på lov om Natur- og Miljøklagenævnet, der ikke længere er det relevante nævnsgrundlag.\",\"ledende\":[\"4a49d30c-4327-4ae5-b5f6-c00fc664aef3#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:39",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Krav til kommunens konkrete vurdering af påvirkning af beskyttet natur og bilag IV-arter ved tilladelser efter §§ 20-21\",\"gaeldende_praksis\":\"Nævnet kræver, at en tilladelse til vandindvinding, grundvandssænkning og boringer bygger på kommunens egen konkrete vurdering af påvirkningen af omgivelserne, herunder beskyttet natur. Vurderingen skal fremgå af afgørelsen [0f68730f-e450-4335-b033-1de8390670ae#rs4] [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs4]. Ved tilladelser efter vandforsyningslovens §§ 20 og 21 skal kommunen selvstændigt vurdere, om projektet kan beskadige eller ødelægge yngle- eller rasteområder for bilag IV-arter. Det forudsætter kendskab til arternes forekomst, udbredelse, spredningsmuligheder og økologiske sammenhæng. En henvisning til en anden myndigheds dispensation er ikke nok, særligt når den først kommer i høringssvaret og uden nærmere redegørelse [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs4]. Ved et tillæg, der væsentligt udvider oppumpningen (fra 1,25 til 6 mio. m3) og indfører nye metoder, der kan ændre sænkningstragtens udbredelse, er en generel konstatering uden nye undersøgelser utilstrækkelig. Det gælder især, når boringernes placering er ukendt, og der ligger § 3-natur på klagers ejendomme [0f68730f-e450-4335-b033-1de8390670ae#rs4]. Det afgørende er, om der foreligger et konkret oplysningsgrundlag om de naturforhold, der kan påvirkes: registrerede bilag IV-arter, anlægsarbejder i deres levesteder, mulig træfældning, kendt placering af boringerne og undersøgelser af den ændrede påvirkning. Begge afgørelser førte til ophævelse og hjemvisning på grund af væsentlige mangler. Praksis bygger dog kun på to afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"0f68730f-e450-4335-b033-1de8390670ae#rs4\",\"d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs4\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Foreløbig indvindingstilladelse til prøvepumpning — manglende vurdering af påvirkning af private boringer og vilkår om pejling\",\"gaeldende_praksis\":\"Kommunen skal også i en foreløbig indvindingstilladelse angive sin vurdering af indvindingens påvirkning af omgivelserne. Mangler vurderingen af påvirkningen af nærliggende private vandforsyningsboringer, er det en væsentlig mangel, der som udgangspunkt bør føre til ophævelse og hjemvisning [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs1] [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs2]. Nævnet kan dog efter en konkret afvejning undlade at ophæve. Nævnet har lagt vægt på hensynet til den fremtidige forsyningssikkerhed og på forureningsproblemer i vandværkets eksisterende indvinding. Desuden har det betydet noget, at prøvepumpningen var kortvarig og begrænset (4-6 uger, højst 50 m3/t) og netop skulle skaffe oplysninger, og at nævnets eget overslag (ca. 9,5 m sænkning mod ca. 21 m vand over filter) ikke tydede på tørlægning. Endelig har nævnet lagt vægt på, at vandværket er erstatningspligtigt [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs1] [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs2]. Fordi en foreløbig tilladelse skal skaffe oplysninger til en mere kvalificeret vurdering, bør den indeholde vilkår om pejling i prøveboringen og i nærliggende boringer i samme magasin. Nævnet har selv indsat vilkår om pejling før, under og efter prøvepumpningen inden for 500 m, herunder bundpejling [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs2] [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs2]. Praksis er sparsom. De to afgørelser har næsten identiske fakta og begrundelser, så de afspejler muligvis samme konkrete forløb. Resultatet afhænger af de konkrete forhold omkring prøvepumpningens omfang og den forventede sænkning.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"1c5c3259-19c4-43f6-b621-f7d17952f2de#rs1\",\"1c5c3259-19c4-43f6-b621-f7d17952f2de#rs2\"],\"stoettende\":[\"cc6e922b-fb27-4d68-9d42-52baccb156bd#rs2\"],\"afvigende\":[]},{\"titel\":\"Prøvelsen af kommunens skøn over nødvendighed, placering og påvirkning af nabo-boringer\",\"gaeldende_praksis\":\"Nævnet udviser tilbageholdenhed med at tilsidesætte kommunens faglige vurderinger, når de hviler på et tilstrækkeligt grundlag. Vandforsyningsplanens retningslinjer er et overordnet beslutningsgrundlag ved tilladelser til vandindvinding og vandindvindingsanlæg. De bør kun fraviges, hvis der konkret er væsentlige hensyn herfor. I lyset af kommunernes opgaver efter vandforsyningsloven har nævnet ikke tilsidesat kommunens vurdering af nye boringers nødvendighed og placering, hvor planen omtalte pesticidfund og behov for en ny kildeplads [6300e7ab-280f-428e-85a5-d15ca557792a#rs2]. Tilsvarende har nævnet ikke tilsidesat kommunens vurdering af, at renovering af en kildeplads ikke ville tørlægge eller forurene en nabos boring. Påvirkningen var belyst ved prøvepumpninger og beregninger, og der var stillet vilkår om maksimal sænkning, der sikrede en minimumsvandstand i klagers boring. Kommunen havde også vurderet forureningsrisikoen og indhentet udtalelse fra regionen [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs3]. Nævnet prøver i den forbindelse kun den forskel, det påklagede projekt gør, og ikke en tidligere indvindingstilladelse [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs3]. Det afgørende er, at vurderingen er dokumenteret og understøttet af vilkår. Mangler grundlaget, følger det af de øvrige linjer, at der sker ophævelse og hjemvisning.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"6300e7ab-280f-428e-85a5-d15ca557792a#rs2\"],\"stoettende\":[\"d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs3\"],\"afvigende\":[]},{\"titel\":\"Tilbagetrukket ansøgning under klagesag\",\"gaeldende_praksis\":\"Har ansøgeren trukket den ansøgning tilbage, som en påklaget tilladelse bygger på, anser nævnet tilladelsen for ikke længere aktuel. Nævnet ophæver derfor tilladelsen, og klagen bortfalder. Afgørelsen kan træffes af formanden på nævnets vegne [4a49d30c-4327-4ae5-b5f6-c00fc664aef3#rs1]. Sagen angik korte moniteringsboringer. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"4a49d30c-4327-4ae5-b5f6-c00fc664aef3#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Foreløbig indvindingstilladelse til prøvepumpning — manglende vurdering af påvirkning af private boringer og vilkår om pejling",
-   "gaeldende_praksis": "Kommunen skal også i en foreløbig indvindingstilladelse angive sin vurdering af indvindingens påvirkning af omgivelserne, herunder nærliggende private vandforsyningsboringer. Mangler vurderingen, er det en væsentlig mangel, der som udgangspunkt bør føre til ophævelse og hjemvisning [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs1] [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs2]. Nævnet kan dog efter en konkret vurdering undlade at ophæve. I begge sager lagde nævnet vægt på hensynet til den fremtidige forsyningssikkerhed, forureningsproblemer i vandværkets eksisterende indvinding, at prøvepumpningen var kortvarig (4-6 uger, højst 50 m3/t) og netop skulle skaffe oplysninger, at intet tydede på tørlægning (nævnet beregnede selv en sænkning på ca. 9,5 m mod ca. 21 m vand over filter i klagers boring), og at vandværket er erstatningspligtigt [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs1] [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs2]. Da formålet med en foreløbig tilladelse er at skaffe oplysninger til en mere kvalificeret vurdering forud for en eventuel endelig tilladelse, bør tilladelsen indeholde vilkår om pejling i prøveboringen og i nærliggende boringer filtersat i samme magasin; nævnet tilføjede et sådant vilkår i stedet for at ophæve [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs2]. Praksis er sparsom: de to afgørelser har stort set identiske fakta og begrundelser og kan reelt bygge på samme sagskompleks, så undtagelsen fra udgangspunktet om ophævelse er kun belyst ved denne type kortvarig prøvepumpning med forsyningsmæssigt behov.",
+   "titel": "Krav til kommunens konkrete vurdering af påvirkning af beskyttet natur og bilag IV-arter ved tilladelser efter §§ 20-21",
+   "gaeldende_praksis": "Nævnet kræver, at en tilladelse til vandindvinding, grundvandssænkning og boringer bygger på kommunens egen konkrete vurdering af påvirkningen af omgivelserne, herunder beskyttet natur. Vurderingen skal fremgå af afgørelsen [0f68730f-e450-4335-b033-1de8390670ae#rs4] [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs4]. Ved tilladelser efter vandforsyningslovens §§ 20 og 21 skal kommunen selvstændigt vurdere, om projektet kan beskadige eller ødelægge yngle- eller rasteområder for bilag IV-arter. Det forudsætter kendskab til arternes forekomst, udbredelse, spredningsmuligheder og økologiske sammenhæng. En henvisning til en anden myndigheds dispensation er ikke nok, særligt når den først kommer i høringssvaret og uden nærmere redegørelse [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs4]. Ved et tillæg, der væsentligt udvider oppumpningen (fra 1,25 til 6 mio. m3) og indfører nye metoder, der kan ændre sænkningstragtens udbredelse, er en generel konstatering uden nye undersøgelser utilstrækkelig. Det gælder især, når boringernes placering er ukendt, og der ligger § 3-natur på klagers ejendomme [0f68730f-e450-4335-b033-1de8390670ae#rs4]. Det afgørende er, om der foreligger et konkret oplysningsgrundlag om de naturforhold, der kan påvirkes: registrerede bilag IV-arter, anlægsarbejder i deres levesteder, mulig træfældning, kendt placering af boringerne og undersøgelser af den ændrede påvirkning. Begge afgørelser førte til ophævelse og hjemvisning på grund af væsentlige mangler. Praksis bygger dog kun på to afgørelser.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger alene på afgørelser fra 2014 og 2015 og er ikke senere bekræftet for foreløbige tilladelser.",
+   "ledende": [
+    "0f68730f-e450-4335-b033-1de8390670ae#rs4",
+    "d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs4"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-a5c2ca9b7c5d80aa590b-1"
+  },
+  {
+   "titel": "Foreløbig indvindingstilladelse til prøvepumpning — manglende vurdering af påvirkning af private boringer og vilkår om pejling",
+   "gaeldende_praksis": "Kommunen skal også i en foreløbig indvindingstilladelse angive sin vurdering af indvindingens påvirkning af omgivelserne. Mangler vurderingen af påvirkningen af nærliggende private vandforsyningsboringer, er det en væsentlig mangel, der som udgangspunkt bør føre til ophævelse og hjemvisning [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs1] [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs2]. Nævnet kan dog efter en konkret afvejning undlade at ophæve. Nævnet har lagt vægt på hensynet til den fremtidige forsyningssikkerhed og på forureningsproblemer i vandværkets eksisterende indvinding. Desuden har det betydet noget, at prøvepumpningen var kortvarig og begrænset (4-6 uger, højst 50 m3/t) og netop skulle skaffe oplysninger, og at nævnets eget overslag (ca. 9,5 m sænkning mod ca. 21 m vand over filter) ikke tydede på tørlægning. Endelig har nævnet lagt vægt på, at vandværket er erstatningspligtigt [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs1] [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs2]. Fordi en foreløbig tilladelse skal skaffe oplysninger til en mere kvalificeret vurdering, bør den indeholde vilkår om pejling i prøveboringen og i nærliggende boringer i samme magasin. Nævnet har selv indsat vilkår om pejling før, under og efter prøvepumpningen inden for 500 m, herunder bundpejling [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs2] [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs2]. Praksis er sparsom. De to afgørelser har næsten identiske fakta og begrundelser, så de afspejler muligvis samme konkrete forløb. Resultatet afhænger af de konkrete forhold omkring prøvepumpningens omfang og den forventede sænkning.",
+   "udvikling": null,
+   "styrke": "begyndende",
    "ledende": [
     "1c5c3259-19c4-43f6-b621-f7d17952f2de#rs1",
     "1c5c3259-19c4-43f6-b621-f7d17952f2de#rs2"
@@ -47,68 +58,33 @@
     "cc6e922b-fb27-4d68-9d42-52baccb156bd#rs2"
    ],
    "afvigende": [],
-   "id": "pl-a5c2ca9b7c5d80aa590b-1",
-   "periode_fra": "2014-06-27",
-   "periode_til": "2015-06-03",
-   "senest_bekraeftet": "2015-06-03",
-   "lovskift_efter": []
+   "id": "pl-a5c2ca9b7c5d80aa590b-2"
   },
   {
-   "titel": "Krav til kommunens vurdering af påvirkning af omgivelser, naboboringer og beskyttet natur ved tilladelser efter § 20 og § 21",
-   "gaeldende_praksis": "En tilladelse efter vandforsyningslovens § 21 (og § 20) skal bygge på en konkret vurdering af påvirkningen af omgivelserne, herunder beskyttet natur [0f68730f-e450-4335-b033-1de8390670ae#rs4]. Ved en væsentlig udvidelse af oppumpningsmængden (her fra 1,25 til 6 mio. m3) og ændret metode, som kan påvirke sænkningstragtens udbredelse, er en generel konstatering uden nye undersøgelser utilstrækkelig, og uden kendskab til boringernes placering har kommunen ikke grundlag for at vurdere påvirkningen af § 3-beskyttet natur; et vilkår om, at boringerne ikke må påvirke beskyttet natur, afhjælper ikke dette [0f68730f-e450-4335-b033-1de8390670ae#rs4]. Kommunen skal desuden selvstændigt vurdere, om projektet kan beskadige eller ødelægge yngle- eller rasteområder for bilag IV-arter, hvilket forudsætter kendskab til arternes forekomst, udbredelse, spredningsmuligheder og økologiske sammenhæng, og vurderingen skal fremgå af afgørelsen; en henvisning til en anden myndigheds afgørelse er ikke tilstrækkelig [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs4]. Omvendt tilsidesætter nævnet ikke kommunens vurdering af påvirkningen af en nabos boring, når påvirkningen er belyst ved prøvepumpninger og beregninger, der er stillet vilkår om maksimal sænkning, og forureningsrisikoen er vurderet med udtalelse fra relevant myndighed; ved renovering prøves kun den forskel, renoveringen medfører, ikke en tidligere indvindingstilladelse [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs3]. Afgørende er således, om vurderingen bygger på et konkret og opdateret oplysningsgrundlag (undersøgelser, beregninger, kendt placering, kendskab til arter) og fremgår af afgørelsen. Praksis består af få afgørelser.",
+   "titel": "Prøvelsen af kommunens skøn over nødvendighed, placering og påvirkning af nabo-boringer",
+   "gaeldende_praksis": "Nævnet udviser tilbageholdenhed med at tilsidesætte kommunens faglige vurderinger, når de hviler på et tilstrækkeligt grundlag. Vandforsyningsplanens retningslinjer er et overordnet beslutningsgrundlag ved tilladelser til vandindvinding og vandindvindingsanlæg. De bør kun fraviges, hvis der konkret er væsentlige hensyn herfor. I lyset af kommunernes opgaver efter vandforsyningsloven har nævnet ikke tilsidesat kommunens vurdering af nye boringers nødvendighed og placering, hvor planen omtalte pesticidfund og behov for en ny kildeplads [6300e7ab-280f-428e-85a5-d15ca557792a#rs2]. Tilsvarende har nævnet ikke tilsidesat kommunens vurdering af, at renovering af en kildeplads ikke ville tørlægge eller forurene en nabos boring. Påvirkningen var belyst ved prøvepumpninger og beregninger, og der var stillet vilkår om maksimal sænkning, der sikrede en minimumsvandstand i klagers boring. Kommunen havde også vurderet forureningsrisikoen og indhentet udtalelse fra regionen [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs3]. Nævnet prøver i den forbindelse kun den forskel, det påklagede projekt gør, og ikke en tidligere indvindingstilladelse [d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs3]. Det afgørende er, at vurderingen er dokumenteret og understøttet af vilkår. Mangler grundlaget, følger det af de øvrige linjer, at der sker ophævelse og hjemvisning.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
-    "0f68730f-e450-4335-b033-1de8390670ae#rs4",
-    "d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs4"
+    "6300e7ab-280f-428e-85a5-d15ca557792a#rs2"
    ],
    "stoettende": [
     "d1e6af55-f9f0-440a-a42f-c0f28b723f9f#rs3"
    ],
    "afvigende": [],
-   "id": "pl-a5c2ca9b7c5d80aa590b-2",
-   "periode_fra": "2021-10-29",
-   "periode_til": "2026-05-22",
-   "senest_bekraeftet": "2026-05-22",
-   "lovskift_efter": []
+   "id": "pl-a5c2ca9b7c5d80aa590b-3"
   },
   {
-   "titel": "Vandforsyningsplanens betydning for vurderingen af nye indvindingsboringers nødvendighed og placering",
-   "gaeldende_praksis": "Vandforsyningsplanens retningslinjer skal anvendes som et overordnet beslutningsgrundlag ved tilladelser til vandindvinding og vandindvindingsanlæg og bør kun fraviges, hvis der konkret er væsentlige hensyn herfor [6300e7ab-280f-428e-85a5-d15ca557792a#rs2]. I lyset af kommunernes opgaver efter vandforsyningsloven tilsidesatte nævnet ikke kommunens vurdering af nye boringers nødvendighed og placering, hvor planen omtalte pesticidfund i eksisterende boringer og behov for at vurdere en ny kildeplads, og boringerne lå i område med særlige drikkevandsinteresser i et lerbeskyttet magasin [6300e7ab-280f-428e-85a5-d15ca557792a#rs2]. Nævnet henviser selv til fast praksis, men input indeholder kun denne ene afgørelse.",
+   "titel": "Tilbagetrukket ansøgning under klagesag",
+   "gaeldende_praksis": "Har ansøgeren trukket den ansøgning tilbage, som en påklaget tilladelse bygger på, anser nævnet tilladelsen for ikke længere aktuel. Nævnet ophæver derfor tilladelsen, og klagen bortfalder. Afgørelsen kan træffes af formanden på nævnets vegne [4a49d30c-4327-4ae5-b5f6-c00fc664aef3#rs1]. Sagen angik korte moniteringsboringer. Praksis bygger på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
-   "ledende": [
-    "6300e7ab-280f-428e-85a5-d15ca557792a#rs2"
-   ],
-   "stoettende": [],
-   "afvigende": [],
-   "id": "pl-a5c2ca9b7c5d80aa590b-3",
-   "periode_fra": "2018-09-26",
-   "periode_til": "2018-09-26",
-   "senest_bekraeftet": "2018-09-26",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Tilbagetrukket ansøgning under klagesagen",
-   "gaeldende_praksis": "Når ansøgeren efter klagen trækker den ansøgning tilbage, som en påklaget tilladelse bygger på, anser nævnet tilladelsen for ikke længere aktuel, ophæver den, og klagen bortfalder; afgørelsen kan træffes af formanden på nævnets vegne [4a49d30c-4327-4ae5-b5f6-c00fc664aef3#rs1]. Praksis bygger på én afgørelse om moniteringsboringer.",
-   "udvikling": null,
-   "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den eneste afgørelse er fra 2016 og bygger for så vidt angår formandskompetencen på lov om Natur- og Miljøklagenævnet, der ikke længere er det relevante nævnsgrundlag.",
    "ledende": [
     "4a49d30c-4327-4ae5-b5f6-c00fc664aef3#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-a5c2ca9b7c5d80aa590b-4",
-   "periode_fra": "2016-09-08",
-   "periode_til": "2016-09-08",
-   "senest_bekraeftet": "2016-09-08",
-   "lovskift_efter": []
+   "id": "pl-a5c2ca9b7c5d80aa590b-4"
   }
  ]
 }

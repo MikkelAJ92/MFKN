@@ -8,36 +8,34 @@
  },
  "antal_udsagn": 7,
  "input_ids": [
-  "380faa3a-ada9-4181-ba9b-ac370d526930#rs2",
   "1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4",
   "1c5c3259-19c4-43f6-b621-f7d17952f2de#rs6",
-  "cc6e922b-fb27-4d68-9d42-52baccb156bd#rs1",
-  "e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6",
+  "380faa3a-ada9-4181-ba9b-ac370d526930#rs2",
+  "7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3",
   "8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4",
-  "7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3"
+  "cc6e922b-fb27-4d68-9d42-52baccb156bd#rs1",
+  "e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6"
  ],
- "input_hash": "955400369203e2f0",
+ "input_hash": "36954c24750f837a",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 3247,
-  "output_tokens": 3924,
+  "input_tokens": 3842,
+  "output_tokens": 3952,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Anvendelsesområdet for vandløbslovens § 63 – hvad er en \\\"foranstaltning\\\"\",\"gaeldende_praksis\":\"Nævnet afgrænser § 63 ud fra begrebet \\\"foranstaltninger\\\". Bestemmelsen finder efter nævnets opfattelse ikke anvendelse, når der afledes til et åbent, naturligt vandløb [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs1]. Den finder heller ikke anvendelse på et projekt, der ikke vurderes at påvirke en foranstaltning, fx et nedsivningsanlæg med overløb til et offentligt vandløb ved større regnhændelser. Her er det udledningsreglerne i miljøbeskyttelseslovens § 28, der normalt er relevante [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6]. Er der tale om en foranstaltning, er det uden betydning, om den er et offentligt eller privat vandløb, da bestemmelsen ikke indeholder en sådan afgrænsning. Opdelingen i offentlige og private vandløb har primært betydning for vedligeholdelsespligten. Nævnet afviste derfor en kommunes opfattelse af, at medbenyttertilladelse kun skulle søges ved private rørlagte dræn eller vandløb [8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4]. Afgørende er altså recipientens karakter: anlæg som dræn og rørledninger er omfattet, åbne naturlige vandløb er ikke, og ejerforholdet spiller ingen rolle. I en afgørelse fra 2014 lagde nævnet til grund, at afledning af grundvand fra boringer til et vandløb kræver godkendelse efter § 63, uden at udsagnet forholder sig til recipientens karakter [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4]. Praksis er sparsom og hviler på få, kort begrundede afgørelser.\",\"udvikling\":\"I 2014 blev afledning af grundvand til et vandløb antaget at kræve godkendelse efter § 63 [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4]. I 2015 præciserede nævnet, at § 63 ikke gælder ved afledning til et åbent, naturligt vandløb, og at nævnet ved en fejl havde overset dette i en oprindelig afgørelse [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs1]. Det kan ikke ud fra input fastslås, om der er tale om samme sag. Siden er afgrænsningen til \\\"foranstaltninger\\\" fastholdt [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6; 8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4].\",\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Der er ikke angivet lovskift, men den nyeste afgørelse om afgrænsningen er fra 2018.\",\"ledende\":[\"cc6e922b-fb27-4d68-9d42-52baccb156bd#rs1\",\"8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4\"],\"stoettende\":[\"e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6\"],\"afvigende\":[\"1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4\"]},{\"titel\":\"Vandløbsmyndighedens vurdering ved medbenyttelsestilladelse – afvandingshensyn, kapacitet og målsætning\",\"gaeldende_praksis\":\"Ved tilladelse efter § 63 skal vandløbsmyndigheden sikre foranstaltningens benyttelse til vandafledning under hensyn til miljøkravene, jf. § 1 [380faa3a-ada9-4181-ba9b-ac370d526930#rs2]. Ved godkendelse af afledning skal myndigheden vurdere den hydrauliske kapacitet og sikre, at målsætningen kan opfyldes [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4]. De afvandingsmæssige konsekvenser af medbenyttelse af et privat dræn vurderes ved sammenligning med afstrømningen på det tidspunkt, hvor drænet blev etableret og dimensioneret. Nævnet efterprøver kapacitetsberegningerne bag et udledningsvilkår. Et vilkår om maksimal udledning på 3,0 l/s, svarende til afledningen ved drænets etablering i 1953, blev anset for tilstrækkeligt, selv om det befæstede areal siden var øget fra ca. 700 m2 til 1,4 ha. Det var ubestridt, at målsætningen ikke blev påvirket negativt [380faa3a-ada9-4181-ba9b-ac370d526930#rs2]. Praksis er sparsom og afhænger af de konkrete dimensionerings- og kapacitetsforhold.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på to afgørelser fra 2014 og er ikke bekræftet siden.\",\"ledende\":[\"380faa3a-ada9-4181-ba9b-ac370d526930#rs2\"],\"stoettende\":[\"1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4\"],\"afvigende\":[]},{\"titel\":\"Forholdet mellem tilladelse efter § 63 og andre tilladelser og screeninger\",\"gaeldende_praksis\":\"Nævnet behandler tilladelsen efter vandløbslovens § 63 som en selvstændig tilladelse, adskilt fra tilladelser efter miljøbeskyttelsesloven og fra VVM-screening af det bagvedliggende projekt. Afledning af grundvand fra boringer til vandløb kræver ikke tilladelse efter miljøbeskyttelseslovens § 28, da grundvand ikke er spildevand. Afledningen kræver derimod godkendelse efter vandløbslovens § 63 [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4]. Da afledningen kræver særskilt tilladelse efter § 63 og skal screenes som regulering af vandløb, behøver VVM-screeningen af boring og indvinding ikke at omfatte vandløbets kapacitet. Dette blev afgjort efter de dagældende planlovsregler før 1. januar 2014 [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs6]. Omvendt er det ikke en gyldighedsbetingelse for en udledningstilladelse efter miljøbeskyttelsesloven, at der forinden er meddelt medbenyttertilladelse efter vandløbsloven. Ved klage efter miljøbeskyttelsesloven kan nævnet kun tage stilling til forhold omfattet af denne lovgivning, og manglende medbenyttertilladelse er et tilsynsanliggende, der ikke kan påklages til nævnet [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3]. Hvor projektet ikke berører en foranstaltning, er tilladelse efter miljøbeskyttelseslovens § 28 normalt det relevante grundlag [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6].\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":\"Adskillelsen er bekræftet i 2024, men screeningsudsagnet fra 2014 bygger på de dagældende VVM-regler.\",\"ledende\":[\"7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3\",\"1c5c3259-19c4-43f6-b621-f7d17952f2de#rs6\"],\"stoettende\":[\"1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4\",\"e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Vandløbslovens § 63's anvendelsesområde – begrebet \\\"foranstaltning\\\" og offentlige/private vandløb\",\"gaeldende_praksis\":\"Nævnet lægger vægt på, at § 63 angår \\\"foranstaltninger\\\". Bestemmelsen finder efter nævnets opfattelse ikke anvendelse, når recipienten er et åbent, naturligt vandløb. I en sag om afledning af grundvand erkendte nævnet, at det ved en fejl havde overset, at vandløbet var åbent og naturligt, og fandt derfor § 63 uanvendelig [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs1]. Tilsvarende fandt nævnet, at et nedsivningsanlæg med overløb til et offentligt vandløb ved større regnhændelser ikke var omfattet af § 63, fordi projektet ikke påvirkede en \\\"foranstaltning\\\" [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6]. Er der derimod tale om en foranstaltning, er det uden betydning, om den er et offentligt eller privat vandløb. Bestemmelsen indeholder ingen sådan afgrænsning, og medbenyttertilladelse kan derfor ikke begrænses til private rørlagte dræn eller vandløb. Inddelingen i offentlige og private vandløb har primært betydning for vedligeholdelsespligten [8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4]. Afgørende er således recipientens karakter: om den er en (rørlagt eller anlagt) foranstaltning eller et åbent, naturligt vandløb. En tidligere afgørelse fra 2014 lagde mere generelt til grund, at afledning af grundvand fra boringer til et vandløb kræver godkendelse efter § 63, uden at recipientens karakter fremgår [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4]. Den afgørelse er formentlig at forstå i lyset af den senere præcisering. Praksis bygger på få afgørelser, og grænsen for, hvornår der foreligger en \\\"foranstaltning\\\", er ikke nærmere udfoldet.\",\"udvikling\":\"I 2014 lagde nævnet generelt til grund, at afledning af grundvand til vandløb kræver godkendelse efter § 63 [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4]. I 2015 præciserede nævnet, at bestemmelsen ikke gælder åbne, naturlige vandløb, og at den kræver påvirkning af en \\\"foranstaltning\\\" [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs1] [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6]. I 2018 fastslog nævnet, at bestemmelsen ikke er begrænset til private vandløb [8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4].\",\"styrke\":\"begyndende\",\"ledende\":[\"cc6e922b-fb27-4d68-9d42-52baccb156bd#rs1\",\"8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4\"],\"stoettende\":[\"e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6\"],\"afvigende\":[\"1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4\"]},{\"titel\":\"Samspillet mellem vandløbslovens § 63 og miljøbeskyttelsesloven/VVM ved afledning til vandløb\",\"gaeldende_praksis\":\"Nævnet adskiller vurderingen efter vandløbsloven fra vurderingen efter miljøbeskyttelsesloven. Grundvand er ikke spildevand. Afledning af oppumpet grundvand fra en prøvepumpning til et vandløb kræver derfor ikke tilladelse efter miljøbeskyttelseslovens § 28, og kommunens § 28-tilladelse blev ophævet. Afledningen hører i stedet under godkendelse efter vandløbslovens § 63, medmindre vandet ledes til et spildevandsteknisk anlæg. Udledning af forurenende stoffer, der ikke er spildevand, er omfattet af § 27 [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4]. Udledning til vandløb af andet end grundvand kræver normalt tilladelse efter § 28 [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6]. Fordi afledningen kræver selvstændig tilladelse efter § 63 og skal screenes som regulering af vandløb, behøver VVM-screeningen af selve boringen og indvindingen ikke at omfatte recipientens kapacitet [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs6]. Omvendt kan nævnet ved klage over en udledningstilladelse efter miljøbeskyttelsesloven ikke tage stilling til forhold efter vandløbsloven. Der findes ingen rækkefølgebestemmelse, så en forudgående medbenyttertilladelse efter vandløbsloven er ikke gyldighedsbetingelse for udledningstilladelsen. Kommunen skal som tilsynsmyndighed påse, at de nødvendige tilladelser foreligger, og tilsynsspørgsmål kan ikke påklages til nævnet [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3]. Linjen bygger især på én central afgørelse fra 2014 og supplerende senere afgørelser.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4\",\"1c5c3259-19c4-43f6-b621-f7d17952f2de#rs6\",\"7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3\"],\"stoettende\":[\"e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6\"],\"afvigende\":[]},{\"titel\":\"Indholdet af vurderingen ved medbenyttelsestilladelse – afvandingsinteresser, kapacitet og referencesituation\",\"gaeldende_praksis\":\"Ved tilladelse til medbenyttelse efter § 63 skal vandløbsmyndigheden sikre vandløbets benyttelse til vandafledning under hensyn til miljøkravene, jf. lovens § 1. De afvandingsmæssige konsekvenser vurderes ved sammenligning med afstrømningssituationen på det tidspunkt, hvor drænet blev etableret og dimensioneret. Nævnet efterprøver selv kapacitetsberegningerne bag udledningsvilkår. I den konkrete sag var drænet etableret i 1953 til et befæstet areal på mindst 700 m². Et vilkår om højst 3,0 l/s fra regnvandsbassinet sikrede, at der ikke blev tilledt mere vand end ved etableringen, selv om det befæstede areal nu var 1,4 ha. Det var ubestridt, at målsætningen ikke blev påvirket negativt [380faa3a-ada9-4181-ba9b-ac370d526930#rs2]. Tilsvarende skal myndigheden ved godkendelse efter § 63 vurdere vandløbets hydrauliske kapacitet og sikre, at målsætningen kan opfyldes [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4]. Referencesituationen er kun fastlagt i én afgørelse, og udfaldet afhænger af konkrete oplysninger om drænets oprindelige dimensionering.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"380faa3a-ada9-4181-ba9b-ac370d526930#rs2\"],\"stoettende\":[\"1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4\"],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Anvendelsesområdet for vandløbslovens § 63 – hvad er en \"foranstaltning\"",
-   "gaeldende_praksis": "Nævnet afgrænser § 63 ud fra begrebet \"foranstaltninger\". Bestemmelsen finder efter nævnets opfattelse ikke anvendelse, når der afledes til et åbent, naturligt vandløb [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs1]. Den finder heller ikke anvendelse på et projekt, der ikke vurderes at påvirke en foranstaltning, fx et nedsivningsanlæg med overløb til et offentligt vandløb ved større regnhændelser. Her er det udledningsreglerne i miljøbeskyttelseslovens § 28, der normalt er relevante [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6]. Er der tale om en foranstaltning, er det uden betydning, om den er et offentligt eller privat vandløb, da bestemmelsen ikke indeholder en sådan afgrænsning. Opdelingen i offentlige og private vandløb har primært betydning for vedligeholdelsespligten. Nævnet afviste derfor en kommunes opfattelse af, at medbenyttertilladelse kun skulle søges ved private rørlagte dræn eller vandløb [8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4]. Afgørende er altså recipientens karakter: anlæg som dræn og rørledninger er omfattet, åbne naturlige vandløb er ikke, og ejerforholdet spiller ingen rolle. I en afgørelse fra 2014 lagde nævnet til grund, at afledning af grundvand fra boringer til et vandløb kræver godkendelse efter § 63, uden at udsagnet forholder sig til recipientens karakter [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4]. Praksis er sparsom og hviler på få, kort begrundede afgørelser.",
-   "udvikling": "I 2014 blev afledning af grundvand til et vandløb antaget at kræve godkendelse efter § 63 [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4]. I 2015 præciserede nævnet, at § 63 ikke gælder ved afledning til et åbent, naturligt vandløb, og at nævnet ved en fejl havde overset dette i en oprindelig afgørelse [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs1]. Det kan ikke ud fra input fastslås, om der er tale om samme sag. Siden er afgrænsningen til \"foranstaltninger\" fastholdt [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6; 8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4].",
+   "titel": "Vandløbslovens § 63's anvendelsesområde – begrebet \"foranstaltning\" og offentlige/private vandløb",
+   "gaeldende_praksis": "Nævnet lægger vægt på, at § 63 angår \"foranstaltninger\". Bestemmelsen finder efter nævnets opfattelse ikke anvendelse, når recipienten er et åbent, naturligt vandløb. I en sag om afledning af grundvand erkendte nævnet, at det ved en fejl havde overset, at vandløbet var åbent og naturligt, og fandt derfor § 63 uanvendelig [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs1]. Tilsvarende fandt nævnet, at et nedsivningsanlæg med overløb til et offentligt vandløb ved større regnhændelser ikke var omfattet af § 63, fordi projektet ikke påvirkede en \"foranstaltning\" [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6]. Er der derimod tale om en foranstaltning, er det uden betydning, om den er et offentligt eller privat vandløb. Bestemmelsen indeholder ingen sådan afgrænsning, og medbenyttertilladelse kan derfor ikke begrænses til private rørlagte dræn eller vandløb. Inddelingen i offentlige og private vandløb har primært betydning for vedligeholdelsespligten [8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4]. Afgørende er således recipientens karakter: om den er en (rørlagt eller anlagt) foranstaltning eller et åbent, naturligt vandløb. En tidligere afgørelse fra 2014 lagde mere generelt til grund, at afledning af grundvand fra boringer til et vandløb kræver godkendelse efter § 63, uden at recipientens karakter fremgår [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4]. Den afgørelse er formentlig at forstå i lyset af den senere præcisering. Praksis bygger på få afgørelser, og grænsen for, hvornår der foreligger en \"foranstaltning\", er ikke nærmere udfoldet.",
+   "udvikling": "I 2014 lagde nævnet generelt til grund, at afledning af grundvand til vandløb kræver godkendelse efter § 63 [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4]. I 2015 præciserede nævnet, at bestemmelsen ikke gælder åbne, naturlige vandløb, og at den kræver påvirkning af en \"foranstaltning\" [cc6e922b-fb27-4d68-9d42-52baccb156bd#rs1] [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6]. I 2018 fastslog nævnet, at bestemmelsen ikke er begrænset til private vandløb [8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4].",
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Der er ikke angivet lovskift, men den nyeste afgørelse om afgrænsningen er fra 2018.",
    "ledende": [
     "cc6e922b-fb27-4d68-9d42-52baccb156bd#rs1",
     "8b4d19ed-6bf7-4bb2-b09e-c6ee6fb068a8#rs4"
@@ -48,19 +46,29 @@
    "afvigende": [
     "1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4"
    ],
-   "id": "pl-6e6beb1f470ae093995d-1",
-   "periode_fra": "2014-06-27",
-   "periode_til": "2018-06-12",
-   "senest_bekraeftet": "2018-06-12",
-   "lovskift_efter": []
+   "id": "pl-6e6beb1f470ae093995d-1"
   },
   {
-   "titel": "Vandløbsmyndighedens vurdering ved medbenyttelsestilladelse – afvandingshensyn, kapacitet og målsætning",
-   "gaeldende_praksis": "Ved tilladelse efter § 63 skal vandløbsmyndigheden sikre foranstaltningens benyttelse til vandafledning under hensyn til miljøkravene, jf. § 1 [380faa3a-ada9-4181-ba9b-ac370d526930#rs2]. Ved godkendelse af afledning skal myndigheden vurdere den hydrauliske kapacitet og sikre, at målsætningen kan opfyldes [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4]. De afvandingsmæssige konsekvenser af medbenyttelse af et privat dræn vurderes ved sammenligning med afstrømningen på det tidspunkt, hvor drænet blev etableret og dimensioneret. Nævnet efterprøver kapacitetsberegningerne bag et udledningsvilkår. Et vilkår om maksimal udledning på 3,0 l/s, svarende til afledningen ved drænets etablering i 1953, blev anset for tilstrækkeligt, selv om det befæstede areal siden var øget fra ca. 700 m2 til 1,4 ha. Det var ubestridt, at målsætningen ikke blev påvirket negativt [380faa3a-ada9-4181-ba9b-ac370d526930#rs2]. Praksis er sparsom og afhænger af de konkrete dimensionerings- og kapacitetsforhold.",
+   "titel": "Samspillet mellem vandløbslovens § 63 og miljøbeskyttelsesloven/VVM ved afledning til vandløb",
+   "gaeldende_praksis": "Nævnet adskiller vurderingen efter vandløbsloven fra vurderingen efter miljøbeskyttelsesloven. Grundvand er ikke spildevand. Afledning af oppumpet grundvand fra en prøvepumpning til et vandløb kræver derfor ikke tilladelse efter miljøbeskyttelseslovens § 28, og kommunens § 28-tilladelse blev ophævet. Afledningen hører i stedet under godkendelse efter vandløbslovens § 63, medmindre vandet ledes til et spildevandsteknisk anlæg. Udledning af forurenende stoffer, der ikke er spildevand, er omfattet af § 27 [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4]. Udledning til vandløb af andet end grundvand kræver normalt tilladelse efter § 28 [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6]. Fordi afledningen kræver selvstændig tilladelse efter § 63 og skal screenes som regulering af vandløb, behøver VVM-screeningen af selve boringen og indvindingen ikke at omfatte recipientens kapacitet [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs6]. Omvendt kan nævnet ved klage over en udledningstilladelse efter miljøbeskyttelsesloven ikke tage stilling til forhold efter vandløbsloven. Der findes ingen rækkefølgebestemmelse, så en forudgående medbenyttertilladelse efter vandløbsloven er ikke gyldighedsbetingelse for udledningstilladelsen. Kommunen skal som tilsynsmyndighed påse, at de nødvendige tilladelser foreligger, og tilsynsspørgsmål kan ikke påklages til nævnet [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3]. Linjen bygger især på én central afgørelse fra 2014 og supplerende senere afgørelser.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger alene på to afgørelser fra 2014 og er ikke bekræftet siden.",
+   "ledende": [
+    "1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4",
+    "1c5c3259-19c4-43f6-b621-f7d17952f2de#rs6",
+    "7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3"
+   ],
+   "stoettende": [
+    "e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6"
+   ],
+   "afvigende": [],
+   "id": "pl-6e6beb1f470ae093995d-2"
+  },
+  {
+   "titel": "Indholdet af vurderingen ved medbenyttelsestilladelse – afvandingsinteresser, kapacitet og referencesituation",
+   "gaeldende_praksis": "Ved tilladelse til medbenyttelse efter § 63 skal vandløbsmyndigheden sikre vandløbets benyttelse til vandafledning under hensyn til miljøkravene, jf. lovens § 1. De afvandingsmæssige konsekvenser vurderes ved sammenligning med afstrømningssituationen på det tidspunkt, hvor drænet blev etableret og dimensioneret. Nævnet efterprøver selv kapacitetsberegningerne bag udledningsvilkår. I den konkrete sag var drænet etableret i 1953 til et befæstet areal på mindst 700 m². Et vilkår om højst 3,0 l/s fra regnvandsbassinet sikrede, at der ikke blev tilledt mere vand end ved etableringen, selv om det befæstede areal nu var 1,4 ha. Det var ubestridt, at målsætningen ikke blev påvirket negativt [380faa3a-ada9-4181-ba9b-ac370d526930#rs2]. Tilsvarende skal myndigheden ved godkendelse efter § 63 vurdere vandløbets hydrauliske kapacitet og sikre, at målsætningen kan opfyldes [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4]. Referencesituationen er kun fastlagt i én afgørelse, og udfaldet afhænger af konkrete oplysninger om drænets oprindelige dimensionering.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
    "ledende": [
     "380faa3a-ada9-4181-ba9b-ac370d526930#rs2"
    ],
@@ -68,33 +76,7 @@
     "1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4"
    ],
    "afvigende": [],
-   "id": "pl-6e6beb1f470ae093995d-2",
-   "periode_fra": "2014-02-07",
-   "periode_til": "2014-06-27",
-   "senest_bekraeftet": "2014-06-27",
-   "lovskift_efter": []
-  },
-  {
-   "titel": "Forholdet mellem tilladelse efter § 63 og andre tilladelser og screeninger",
-   "gaeldende_praksis": "Nævnet behandler tilladelsen efter vandløbslovens § 63 som en selvstændig tilladelse, adskilt fra tilladelser efter miljøbeskyttelsesloven og fra VVM-screening af det bagvedliggende projekt. Afledning af grundvand fra boringer til vandløb kræver ikke tilladelse efter miljøbeskyttelseslovens § 28, da grundvand ikke er spildevand. Afledningen kræver derimod godkendelse efter vandløbslovens § 63 [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4]. Da afledningen kræver særskilt tilladelse efter § 63 og skal screenes som regulering af vandløb, behøver VVM-screeningen af boring og indvinding ikke at omfatte vandløbets kapacitet. Dette blev afgjort efter de dagældende planlovsregler før 1. januar 2014 [1c5c3259-19c4-43f6-b621-f7d17952f2de#rs6]. Omvendt er det ikke en gyldighedsbetingelse for en udledningstilladelse efter miljøbeskyttelsesloven, at der forinden er meddelt medbenyttertilladelse efter vandløbsloven. Ved klage efter miljøbeskyttelsesloven kan nævnet kun tage stilling til forhold omfattet af denne lovgivning, og manglende medbenyttertilladelse er et tilsynsanliggende, der ikke kan påklages til nævnet [7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3]. Hvor projektet ikke berører en foranstaltning, er tilladelse efter miljøbeskyttelseslovens § 28 normalt det relevante grundlag [e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6].",
-   "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": "Adskillelsen er bekræftet i 2024, men screeningsudsagnet fra 2014 bygger på de dagældende VVM-regler.",
-   "ledende": [
-    "7fc71902-49e5-4b02-8b1b-ae2ec3848f42#rs3",
-    "1c5c3259-19c4-43f6-b621-f7d17952f2de#rs6"
-   ],
-   "stoettende": [
-    "1c5c3259-19c4-43f6-b621-f7d17952f2de#rs4",
-    "e9d8c9c5-9947-4e64-8451-6e3dbf1f4daa#rs6"
-   ],
-   "afvigende": [],
-   "id": "pl-6e6beb1f470ae093995d-3",
-   "periode_fra": "2014-06-27",
-   "periode_til": "2024-10-04",
-   "senest_bekraeftet": "2024-10-04",
-   "lovskift_efter": []
+   "id": "pl-6e6beb1f470ae093995d-3"
   }
  ]
 }

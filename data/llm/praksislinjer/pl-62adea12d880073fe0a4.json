@@ -1,0 +1,74 @@
+{
+ "id": "pl-62adea12d880073fe0a4",
+ "gruppe": {
+  "navn": "bestemmelse:restproduktbekendtgørelsen bilag 5",
+  "type": "bestemmelse",
+  "key": "restproduktbekendtgørelsen bilag 5",
+  "klynge": null
+ },
+ "antal_udsagn": 6,
+ "input_ids": [
+  "5c58243c-618c-411b-993a-ee0cb5ebc320#rs1",
+  "5def03b3-916f-4c82-9a2e-27b5f7c68882#rs1",
+  "5def03b3-916f-4c82-9a2e-27b5f7c68882#rs3",
+  "79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1",
+  "d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1",
+  "edeb8c53-23ff-42a2-b471-15f4306a0641#rs4"
+ ],
+ "input_hash": "05bb8ba02c1ea728",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 3398,
+  "output_tokens": 2613,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Afgrænsning af bygge- og anlægsarbejderne i bilag 5 – plansiloer, lagtykkelse over 1 meter og godkendelsespligt for anvendelse uden for bilaget\",\"gaeldende_praksis\":\"Nævnet fortolker opregningen af bygge- og anlægsarbejder i restproduktbekendtgørelsens bilag 5 snævert. Kategori 3-restprodukter kan kun anvendes uden tilladelse, når anvendelsen ligger inden for de oplistede arbejder og de tilhørende betingelser.\\n\\nPlansiloer: En plansilo er ikke et »fundament eller gulv« efter bilag 5. Nævnet har lagt vægt på to forhold [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs1]:\\n- Efter almindelig sproglig forståelse er en plansilo hverken et fundament eller et gulv.\\n- Bilagets krav om en maksimal højde på 1 m under bygninger viser, at kun fundamenter og gulve under bygninger er omfattet.\\n\\nDenne forståelse er senere omtalt som nævnets praksis og fastholdt for en permanent plansilo med slagger som bundsikring [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1].\\n\\nLagtykkelse: Udlægning af kategori 3-slagger i en højde over 1 meter falder allerede af den grund uden for bilag 5. Det gælder også, når der er tale om et køreareal [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1].\\n\\nAnvendelse uden for bilag 5: Ligger anvendelsen uden for bilaget, kræver projektet miljøgodkendelse efter miljøbeskyttelseslovens § 33 som anlæg, der nyttiggør ikke-farligt affald (listepunkt K 206) [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1] [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1]. Ved kvalifikationen som K 206-anlæg har nævnet lagt vægt på:\\n- at anlægget er permanent,\\n- at slaggen alternativt skulle bortskaffes som affald,\\n- at anlægget alternativt skulle etableres med andet tilkørt materiale [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1] [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1].\\n\\nGodkendelsespligten gælder også kategori 3-slagger til bundsikring under en fremtidig havneplads, når anvendelsen ikke er oplistet i bilag 5. Det samme gælder affald med stoffer uden for bilag 8 (kulbrinter, PAH), som ikke kan kategoriseres og derfor skal godkendes efter § 5, stk. 4 [edeb8c53-23ff-42a2-b471-15f4306a0641#rs4].\\n\\nAfgørende fakta er anlæggets art (bygning eller ej), lagtykkelsen og anlæggets permanente karakter. Praksis består af fire konsistente afgørelser; den sidste er dog kun supplerende for netop bilag 5-spørgsmålet.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"5def03b3-916f-4c82-9a2e-27b5f7c68882#rs1\",\"5c58243c-618c-411b-993a-ee0cb5ebc320#rs1\",\"d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1\"],\"stoettende\":[\"edeb8c53-23ff-42a2-b471-15f4306a0641#rs4\"],\"afvigende\":[]},{\"titel\":\"Afgrænsning mellem »veje« (bilag 5) og »pladser« (bilag 4)\",\"gaeldende_praksis\":\"Nævnet afgrænser »veje« og »pladser« ud fra anlæggets geografiske udstrækning, med støtte i de tekniske rapporter bag bekendtgørelsen.\\n\\n- Kørearealer, der anlægges rundt om eller i umiddelbar geografisk forlængelse af en plads med udlagte restprodukter, er en del af den samlede flade, der udgør pladsen. De hører derfor under bilag 4.\\n- En separat tilkørselsvej ind til anlægget er derimod en »vej« efter bilag 5 [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs3].\\n\\nAfgørende er den fysiske sammenhæng mellem køreareal og plads. Praksis beror på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"5def03b3-916f-4c82-9a2e-27b5f7c68882#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klageadgang over kommunens dispensation efter § 7 fra kravene i bilag 5\",\"gaeldende_praksis\":\"Efter restproduktbekendtgørelsens § 19 kan alene kommunalbestyrelsens afgørelser efter § 16, stk. 4, påklages til nævnet. En kommunes dispensation efter § 7 fra kravene i bilag 5 kan derfor ikke påklages. Det gælder fx en dispensation til øget lagtykkelse af kategori 3-slagger ud over 1 m under fundamenter og gulve i staldbygninger. Nævnet har ikke kompetence, og klager afvises [79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1]. Praksis beror på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Afgrænsning af bygge- og anlægsarbejderne i bilag 5 – plansiloer, lagtykkelse over 1 meter og godkendelsespligt for anvendelse uden for bilaget",
+   "gaeldende_praksis": "Nævnet fortolker opregningen af bygge- og anlægsarbejder i restproduktbekendtgørelsens bilag 5 snævert. Kategori 3-restprodukter kan kun anvendes uden tilladelse, når anvendelsen ligger inden for de oplistede arbejder og de tilhørende betingelser.\n\nPlansiloer: En plansilo er ikke et »fundament eller gulv« efter bilag 5. Nævnet har lagt vægt på to forhold [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs1]:\n- Efter almindelig sproglig forståelse er en plansilo hverken et fundament eller et gulv.\n- Bilagets krav om en maksimal højde på 1 m under bygninger viser, at kun fundamenter og gulve under bygninger er omfattet.\n\nDenne forståelse er senere omtalt som nævnets praksis og fastholdt for en permanent plansilo med slagger som bundsikring [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1].\n\nLagtykkelse: Udlægning af kategori 3-slagger i en højde over 1 meter falder allerede af den grund uden for bilag 5. Det gælder også, når der er tale om et køreareal [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1].\n\nAnvendelse uden for bilag 5: Ligger anvendelsen uden for bilaget, kræver projektet miljøgodkendelse efter miljøbeskyttelseslovens § 33 som anlæg, der nyttiggør ikke-farligt affald (listepunkt K 206) [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1] [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1]. Ved kvalifikationen som K 206-anlæg har nævnet lagt vægt på:\n- at anlægget er permanent,\n- at slaggen alternativt skulle bortskaffes som affald,\n- at anlægget alternativt skulle etableres med andet tilkørt materiale [5c58243c-618c-411b-993a-ee0cb5ebc320#rs1] [d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1].\n\nGodkendelsespligten gælder også kategori 3-slagger til bundsikring under en fremtidig havneplads, når anvendelsen ikke er oplistet i bilag 5. Det samme gælder affald med stoffer uden for bilag 8 (kulbrinter, PAH), som ikke kan kategoriseres og derfor skal godkendes efter § 5, stk. 4 [edeb8c53-23ff-42a2-b471-15f4306a0641#rs4].\n\nAfgørende fakta er anlæggets art (bygning eller ej), lagtykkelsen og anlæggets permanente karakter. Praksis består af fire konsistente afgørelser; den sidste er dog kun supplerende for netop bilag 5-spørgsmålet.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "5def03b3-916f-4c82-9a2e-27b5f7c68882#rs1",
+    "5c58243c-618c-411b-993a-ee0cb5ebc320#rs1",
+    "d549c8e0-e44a-4a32-89d4-245c25100bc9#rs1"
+   ],
+   "stoettende": [
+    "edeb8c53-23ff-42a2-b471-15f4306a0641#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-62adea12d880073fe0a4-1"
+  },
+  {
+   "titel": "Afgrænsning mellem »veje« (bilag 5) og »pladser« (bilag 4)",
+   "gaeldende_praksis": "Nævnet afgrænser »veje« og »pladser« ud fra anlæggets geografiske udstrækning, med støtte i de tekniske rapporter bag bekendtgørelsen.\n\n- Kørearealer, der anlægges rundt om eller i umiddelbar geografisk forlængelse af en plads med udlagte restprodukter, er en del af den samlede flade, der udgør pladsen. De hører derfor under bilag 4.\n- En separat tilkørselsvej ind til anlægget er derimod en »vej« efter bilag 5 [5def03b3-916f-4c82-9a2e-27b5f7c68882#rs3].\n\nAfgørende er den fysiske sammenhæng mellem køreareal og plads. Praksis beror på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "5def03b3-916f-4c82-9a2e-27b5f7c68882#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-62adea12d880073fe0a4-2"
+  },
+  {
+   "titel": "Klageadgang over kommunens dispensation efter § 7 fra kravene i bilag 5",
+   "gaeldende_praksis": "Efter restproduktbekendtgørelsens § 19 kan alene kommunalbestyrelsens afgørelser efter § 16, stk. 4, påklages til nævnet. En kommunes dispensation efter § 7 fra kravene i bilag 5 kan derfor ikke påklages. Det gælder fx en dispensation til øget lagtykkelse af kategori 3-slagger ud over 1 m under fundamenter og gulve i staldbygninger. Nævnet har ikke kompetence, og klager afvises [79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1]. Praksis beror på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "79d5dc32-f1e5-4e0c-934c-c50371f0a4f3#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-62adea12d880073fe0a4-3"
+  }
+ ]
+}

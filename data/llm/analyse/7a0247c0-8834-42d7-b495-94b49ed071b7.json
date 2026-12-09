@@ -38,7 +38,8 @@
   "udfald": "Stadfæstelse",
   "projekttype": "flyveplads",
   "klagertyper": [
-   "ukendt"
+   "nabo",
+   "forening"
   ],
   "retsspoergsmaal": [
    {
@@ -90,9 +91,8 @@
     {
      "raw": "miljøbeskyttelseslovens kapitel 5",
      "retsakt_key": "miljøbeskyttelsesloven",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "kap. 5",
+     "key": "miljøbeskyttelsesloven kap. 5"
     },
     {
      "raw": "Miljøstyrelsens flyvepladsvejledning",
@@ -126,5 +126,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "llm:claude-haiku-5-5"
 }

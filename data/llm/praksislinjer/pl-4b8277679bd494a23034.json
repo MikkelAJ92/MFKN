@@ -1,0 +1,146 @@
+{
+ "id": "pl-4b8277679bd494a23034",
+ "gruppe": {
+  "navn": "bestemmelse:miljøbeskyttelsesloven § 33 (klynge 14/17)",
+  "type": "bestemmelse",
+  "key": "miljøbeskyttelsesloven § 33",
+  "klynge": 14
+ },
+ "antal_udsagn": 19,
+ "input_ids": [
+  "0f815aab-39f2-4141-8890-f78d3287cb64#rs1",
+  "21b6b7f7-2a7b-4add-bc63-5c33a708c816#rs5",
+  "2e65a926-3d35-46d3-b558-ab8d18c6d6e3#rs1",
+  "6f5f1ab0-3bc4-47b9-8b3e-1df91a183c93#rs2",
+  "6f5f1ab0-3bc4-47b9-8b3e-1df91a183c93#rs6",
+  "71498c31-d1ae-4c76-ba77-dc7992d08d00#rs3",
+  "74b979a1-84e1-41b2-a027-b1ce0d7a3155#rs2",
+  "8d3531b1-c671-4304-aa75-bcc4289d0602#rs2",
+  "8e5f764a-00f2-44e9-9a0f-eb6cfbe4d10a#rs1",
+  "8e5f764a-00f2-44e9-9a0f-eb6cfbe4d10a#rs2",
+  "8e5f764a-00f2-44e9-9a0f-eb6cfbe4d10a#rs6",
+  "9a21176f-ab15-4fec-9dfc-cc4656b02466#rs4",
+  "b6da2e08-d3dc-4b89-b1b2-6ff1074da024#rs2",
+  "c082f2e9-69c5-4231-9389-a4787d28d2d8#rs11",
+  "d09cce59-7fc5-466a-a392-2f6c646427b6#rs2",
+  "dab6a08c-6e7a-45a0-b00d-e27c3e579228#rs2",
+  "e270980b-e2a6-4228-bed9-5e0909dfb945#rs3",
+  "fba08c77-0cad-404c-b49c-038ab045ee45#rs2",
+  "fba08c77-0cad-404c-b49c-038ab045ee45#rs3"
+ ],
+ "input_hash": "07c986aa62620347",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 9275,
+  "output_tokens": 5558,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:39",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Tilladelse til medicinanvendelse på dambrug – vurdering af behandlingsbehov og følgen af væsentlige mangler\",\"gaeldende_praksis\":\"Nævnet har i tre sager fra juli 2011 fastslået, at en tilladelse til et dambrugs anvendelse af medicin skal bygge på en vurdering af, om de tilladte stofmængder svarer til dambrugets behandlingsbehov. Mangler en sådan vurdering, er det en væsentlig mangel [6f5f1ab0-3bc4-47b9-8b3e-1df91a183c93#rs2] [74b979a1-84e1-41b2-a027-b1ce0d7a3155#rs2] [8e5f764a-00f2-44e9-9a0f-eb6cfbe4d10a#rs2]. De afgørende fakta var ens i sagerne: Tilladelsen indeholdt ingen vurdering af behandlingsbehovet, og den tilladte behandlingsmængde (1.000–4.000 kg fisk ad gangen) var lille i forhold til den stående biomasse (32.000 til over 50.000 kg). Nævnet har ved prøvelsen lagt det regelgrundlag til grund, der gjaldt på tilladelsestidspunktet. At udledningsbekendtgørelsen senere blev erstattet, gav ikke i sig selv grundlag for hjemvisning [8e5f764a-00f2-44e9-9a0f-eb6cfbe4d10a#rs1]. Om følgen af manglen har nævnet lagt til grund, at væsentlige mangler som udgangspunkt fører til ophævelse på grund af ugyldighed. I sagerne ændrede nævnet dog tilladelsen til en tidsbegrænset tilladelse til 31. december 2012 og hjemviste sagen. Nævnet lagde vægt på, at medicinanvendelsen alligevel snart skulle behandles i en afgørelse efter miljøbeskyttelseslovens kapitel 5, der efter reglerne om samtidig sagsbehandling skulle træffes sammen med en endelig vandindvindingstilladelse [6f5f1ab0-3bc4-47b9-8b3e-1df91a183c93#rs6] [8e5f764a-00f2-44e9-9a0f-eb6cfbe4d10a#rs6]. Fravigelsen af udgangspunktet om ugyldighed beror altså på den konkrete situation, hvor en snarlig samlet behandling var forestående.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"8e5f764a-00f2-44e9-9a0f-eb6cfbe4d10a#rs2\",\"8e5f764a-00f2-44e9-9a0f-eb6cfbe4d10a#rs6\"],\"stoettende\":[\"6f5f1ab0-3bc4-47b9-8b3e-1df91a183c93#rs2\",\"74b979a1-84e1-41b2-a027-b1ce0d7a3155#rs2\",\"6f5f1ab0-3bc4-47b9-8b3e-1df91a183c93#rs6\",\"8e5f764a-00f2-44e9-9a0f-eb6cfbe4d10a#rs1\"],\"afvigende\":[]},{\"titel\":\"Midlertidig kravværdi ved ophævelse og hjemvisning – fastsættelse og retlig karakter\",\"gaeldende_praksis\":\"Når nævnet ophæver og hjemviser en afgørelse, kan det fastsætte et midlertidigt udledningsvilkår, der gælder indtil ny afgørelse. Vilkåret er fastlagt med udgangspunkt i virksomhedens faktiske udledninger de seneste år ifølge det grønne regnskab, i sagen 156 g total-kvælstof/ton råvare [9a21176f-ab15-4fec-9dfc-cc4656b02466#rs4]. I en senere sag om samme forhold har nævnet fastslået, at en sådan midlertidig kravværdi alene udskyder virkningstidspunktet for ophævelsen af en lempelse og ikke er en egentlig kravværdi. En egentlig kravværdi forudsætter en godkendelsesbehandling i førsteinstansen. Om et senere påbud udgør en lempelse, skal derfor vurderes i forhold til miljøgodkendelsens kravværdi [8d3531b1-c671-4304-aa75-bcc4289d0602#rs2]. Praksis er sparsom og knytter sig til ét sagsforløb.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"8d3531b1-c671-4304-aa75-bcc4289d0602#rs2\"],\"stoettende\":[\"9a21176f-ab15-4fec-9dfc-cc4656b02466#rs4\"],\"afvigende\":[]},{\"titel\":\"Godkendelsespligtens rækkevidde efter § 33\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at det ikke i sig selv kan begrunde fritagelse fra godkendelsespligt efter et listepunkt, at en aktivitet er en samling af funktioner, der tidligere blev udført på et ikke-godkendelsespligtigt sygehus [fba08c77-0cad-404c-b49c-038ab045ee45#rs2]. Om aktiviteterne er af ganske underordnet betydning, vurderes konkret. I sagen fandt nævnet uden nærmere begrundelse, at dette ikke var tilfældet. Der blev godkendt en årlig produktion på op til 350, 150 og 15 kg af forskellige blandinger, og der var planlagt levering til flere sygehuse [fba08c77-0cad-404c-b49c-038ab045ee45#rs3]. Detailgodkendelser af nye etaper på et deponi, hvori de endelige vilkår for etablering og drift fastsættes, er godkendelser efter § 33 uanset deres betegnelse. De skal derfor meddeles efter lovens regler for godkendelser og kan påklages til nævnet [e270980b-e2a6-4228-bed9-5e0909dfb945#rs3]. Praksis bygger på få afgørelser om forskellige delspørgsmål.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"fba08c77-0cad-404c-b49c-038ab045ee45#rs2\"],\"stoettende\":[\"fba08c77-0cad-404c-b49c-038ab045ee45#rs3\",\"e270980b-e2a6-4228-bed9-5e0909dfb945#rs3\"],\"afvigende\":[]},{\"titel\":\"Standardvilkårs betydning ved godkendelse og klagebehandling\",\"gaeldende_praksis\":\"Standardvilkår, der efter overgangsbestemmelserne ikke er bindende for en verserende sag, skal alligevel vurderes, når klagen angår det forhold, standardvilkåret regulerer. I en sag om overdækning af slamlagre fandt nævnet de bagvedliggende overvejelser relevante [2e65a926-3d35-46d3-b558-ab8d18c6d6e3#rs1]. Hvor standardvilkårene kræver fastsatte afkasthøjder, bør spørgsmålet afklares, inden godkendelsen meddeles. Nævnet har dog efter omstændighederne tiltrådt et vilkår om efterfølgende dokumentation for overholdelse af B-værdier, med en fremrykket frist på 3 måneder. Nævnet lagde vægt på, at der var tale om eksisterende afkast, og at godkendelsen ikke gav ny retsbeskyttelse, så kommunen til enhver tid kan kræve ændrede afkasthøjder [71498c31-d1ae-4c76-ba77-dc7992d08d00#rs3]. Praksis er sparsom, og afvigelser fra standardvilkårene accepteres efter en konkret vurdering.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"71498c31-d1ae-4c76-ba77-dc7992d08d00#rs3\"],\"stoettende\":[\"2e65a926-3d35-46d3-b558-ab8d18c6d6e3#rs1\"],\"afvigende\":[]},{\"titel\":\"Afvisning af klager, når der ikke længere er et aktuelt forhold at tage stilling til\",\"gaeldende_praksis\":\"Nævnet har afvist klager, hvor en realitetsbehandling ikke længere kunne få betydning. En afgørelse om, at et forhold ikke er godkendelsespligtigt, har udtømt sin retsvirkning, når forholdet efterfølgende er godkendt efter § 33. En hjemvisning er da ikke længere aktuel, og sagen afvises [21b6b7f7-2a7b-4add-bc63-5c33a708c816#rs5]. Efter den tidligere ordning, hvor nævnsbehandling forudsatte, at sagen var principiel, fandt nævnet, at kritisable forhold i myndighedernes sagsbehandling ikke var tilstrækkeligt grundlag for nævnsbehandling. Det gjaldt, selv om Miljøstyrelsen burde have realitetsbehandlet klagen. Nævnet lagde vægt på, at aktiviteten var ophørt, og at en hjemvisning sandsynligvis ville føre til en afgørelse om, at aktiviteten ikke var godkendelsespligtig [b6da2e08-d3dc-4b89-b1b2-6ff1074da024#rs2]. Afgørelserne hviler på forskellige retlige vurderinger og er ældre, så praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"21b6b7f7-2a7b-4add-bc63-5c33a708c816#rs5\"],\"stoettende\":[\"b6da2e08-d3dc-4b89-b1b2-6ff1074da024#rs2\"],\"afvigende\":[]},{\"titel\":\"Klagefristens overholdelse – modtagelse inden for kontortid\",\"gaeldende_praksis\":\"Efter almindelige forvaltningsretlige principper skal en klage være modtaget inden for den påklagede myndigheds normale kontortid for at være rettidig. En mail sendt på fristens sidste dag efter kontortidens ophør er for sent indgivet. I sagen var mailen sendt kl. 15.19, mens kontortiden ifølge kommunens hjemmeside ophørte kl. 15.00. Afgørelsen indeholdt klagevejledning [0f815aab-39f2-4141-8890-f78d3287cb64#rs1]. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"0f815aab-39f2-4141-8890-f78d3287cb64#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Hjemmel til vilkår om medarbejderinddragelse i beredskabsplaner\",\"gaeldende_praksis\":\"Nævnet har fundet hjemmel i godkendelsesbekendtgørelsens § 14, stk. 1, nr. 8 og 9 til at kræve, at virksomheden i beredskabsplanen dokumenterer, hvordan og hvornår medarbejderne er inddraget. Medarbejderinddragelse er en naturlig del af krav til unormale driftssituationer og uheld. Vilkåret blev stadfæstet trods høj detaljeringsgrad, da nævnet ikke fandt det urimeligt eller særligt byrdefuldt [c082f2e9-69c5-4231-9389-a4787d28d2d8#rs11]. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"c082f2e9-69c5-4231-9389-a4787d28d2d8#rs11\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Tilladelse til medicinanvendelse på dambrug – vurdering af behandlingsbehov og følgen af væsentlige mangler",
+   "gaeldende_praksis": "Nævnet har i tre sager fra juli 2011 fastslået, at en tilladelse til et dambrugs anvendelse af medicin skal bygge på en vurdering af, om de tilladte stofmængder svarer til dambrugets behandlingsbehov. Mangler en sådan vurdering, er det en væsentlig mangel [6f5f1ab0-3bc4-47b9-8b3e-1df91a183c93#rs2] [74b979a1-84e1-41b2-a027-b1ce0d7a3155#rs2] [8e5f764a-00f2-44e9-9a0f-eb6cfbe4d10a#rs2]. De afgørende fakta var ens i sagerne: Tilladelsen indeholdt ingen vurdering af behandlingsbehovet, og den tilladte behandlingsmængde (1.000–4.000 kg fisk ad gangen) var lille i forhold til den stående biomasse (32.000 til over 50.000 kg). Nævnet har ved prøvelsen lagt det regelgrundlag til grund, der gjaldt på tilladelsestidspunktet. At udledningsbekendtgørelsen senere blev erstattet, gav ikke i sig selv grundlag for hjemvisning [8e5f764a-00f2-44e9-9a0f-eb6cfbe4d10a#rs1]. Om følgen af manglen har nævnet lagt til grund, at væsentlige mangler som udgangspunkt fører til ophævelse på grund af ugyldighed. I sagerne ændrede nævnet dog tilladelsen til en tidsbegrænset tilladelse til 31. december 2012 og hjemviste sagen. Nævnet lagde vægt på, at medicinanvendelsen alligevel snart skulle behandles i en afgørelse efter miljøbeskyttelseslovens kapitel 5, der efter reglerne om samtidig sagsbehandling skulle træffes sammen med en endelig vandindvindingstilladelse [6f5f1ab0-3bc4-47b9-8b3e-1df91a183c93#rs6] [8e5f764a-00f2-44e9-9a0f-eb6cfbe4d10a#rs6]. Fravigelsen af udgangspunktet om ugyldighed beror altså på den konkrete situation, hvor en snarlig samlet behandling var forestående.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "8e5f764a-00f2-44e9-9a0f-eb6cfbe4d10a#rs2",
+    "8e5f764a-00f2-44e9-9a0f-eb6cfbe4d10a#rs6"
+   ],
+   "stoettende": [
+    "6f5f1ab0-3bc4-47b9-8b3e-1df91a183c93#rs2",
+    "74b979a1-84e1-41b2-a027-b1ce0d7a3155#rs2",
+    "6f5f1ab0-3bc4-47b9-8b3e-1df91a183c93#rs6",
+    "8e5f764a-00f2-44e9-9a0f-eb6cfbe4d10a#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-4b8277679bd494a23034-1"
+  },
+  {
+   "titel": "Midlertidig kravværdi ved ophævelse og hjemvisning – fastsættelse og retlig karakter",
+   "gaeldende_praksis": "Når nævnet ophæver og hjemviser en afgørelse, kan det fastsætte et midlertidigt udledningsvilkår, der gælder indtil ny afgørelse. Vilkåret er fastlagt med udgangspunkt i virksomhedens faktiske udledninger de seneste år ifølge det grønne regnskab, i sagen 156 g total-kvælstof/ton råvare [9a21176f-ab15-4fec-9dfc-cc4656b02466#rs4]. I en senere sag om samme forhold har nævnet fastslået, at en sådan midlertidig kravværdi alene udskyder virkningstidspunktet for ophævelsen af en lempelse og ikke er en egentlig kravværdi. En egentlig kravværdi forudsætter en godkendelsesbehandling i førsteinstansen. Om et senere påbud udgør en lempelse, skal derfor vurderes i forhold til miljøgodkendelsens kravværdi [8d3531b1-c671-4304-aa75-bcc4289d0602#rs2]. Praksis er sparsom og knytter sig til ét sagsforløb.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "8d3531b1-c671-4304-aa75-bcc4289d0602#rs2"
+   ],
+   "stoettende": [
+    "9a21176f-ab15-4fec-9dfc-cc4656b02466#rs4"
+   ],
+   "afvigende": [],
+   "id": "pl-4b8277679bd494a23034-2"
+  },
+  {
+   "titel": "Godkendelsespligtens rækkevidde efter § 33",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at det ikke i sig selv kan begrunde fritagelse fra godkendelsespligt efter et listepunkt, at en aktivitet er en samling af funktioner, der tidligere blev udført på et ikke-godkendelsespligtigt sygehus [fba08c77-0cad-404c-b49c-038ab045ee45#rs2]. Om aktiviteterne er af ganske underordnet betydning, vurderes konkret. I sagen fandt nævnet uden nærmere begrundelse, at dette ikke var tilfældet. Der blev godkendt en årlig produktion på op til 350, 150 og 15 kg af forskellige blandinger, og der var planlagt levering til flere sygehuse [fba08c77-0cad-404c-b49c-038ab045ee45#rs3]. Detailgodkendelser af nye etaper på et deponi, hvori de endelige vilkår for etablering og drift fastsættes, er godkendelser efter § 33 uanset deres betegnelse. De skal derfor meddeles efter lovens regler for godkendelser og kan påklages til nævnet [e270980b-e2a6-4228-bed9-5e0909dfb945#rs3]. Praksis bygger på få afgørelser om forskellige delspørgsmål.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "fba08c77-0cad-404c-b49c-038ab045ee45#rs2"
+   ],
+   "stoettende": [
+    "fba08c77-0cad-404c-b49c-038ab045ee45#rs3",
+    "e270980b-e2a6-4228-bed9-5e0909dfb945#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-4b8277679bd494a23034-3"
+  },
+  {
+   "titel": "Standardvilkårs betydning ved godkendelse og klagebehandling",
+   "gaeldende_praksis": "Standardvilkår, der efter overgangsbestemmelserne ikke er bindende for en verserende sag, skal alligevel vurderes, når klagen angår det forhold, standardvilkåret regulerer. I en sag om overdækning af slamlagre fandt nævnet de bagvedliggende overvejelser relevante [2e65a926-3d35-46d3-b558-ab8d18c6d6e3#rs1]. Hvor standardvilkårene kræver fastsatte afkasthøjder, bør spørgsmålet afklares, inden godkendelsen meddeles. Nævnet har dog efter omstændighederne tiltrådt et vilkår om efterfølgende dokumentation for overholdelse af B-værdier, med en fremrykket frist på 3 måneder. Nævnet lagde vægt på, at der var tale om eksisterende afkast, og at godkendelsen ikke gav ny retsbeskyttelse, så kommunen til enhver tid kan kræve ændrede afkasthøjder [71498c31-d1ae-4c76-ba77-dc7992d08d00#rs3]. Praksis er sparsom, og afvigelser fra standardvilkårene accepteres efter en konkret vurdering.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "71498c31-d1ae-4c76-ba77-dc7992d08d00#rs3"
+   ],
+   "stoettende": [
+    "2e65a926-3d35-46d3-b558-ab8d18c6d6e3#rs1"
+   ],
+   "afvigende": [],
+   "id": "pl-4b8277679bd494a23034-4"
+  },
+  {
+   "titel": "Afvisning af klager, når der ikke længere er et aktuelt forhold at tage stilling til",
+   "gaeldende_praksis": "Nævnet har afvist klager, hvor en realitetsbehandling ikke længere kunne få betydning. En afgørelse om, at et forhold ikke er godkendelsespligtigt, har udtømt sin retsvirkning, når forholdet efterfølgende er godkendt efter § 33. En hjemvisning er da ikke længere aktuel, og sagen afvises [21b6b7f7-2a7b-4add-bc63-5c33a708c816#rs5]. Efter den tidligere ordning, hvor nævnsbehandling forudsatte, at sagen var principiel, fandt nævnet, at kritisable forhold i myndighedernes sagsbehandling ikke var tilstrækkeligt grundlag for nævnsbehandling. Det gjaldt, selv om Miljøstyrelsen burde have realitetsbehandlet klagen. Nævnet lagde vægt på, at aktiviteten var ophørt, og at en hjemvisning sandsynligvis ville føre til en afgørelse om, at aktiviteten ikke var godkendelsespligtig [b6da2e08-d3dc-4b89-b1b2-6ff1074da024#rs2]. Afgørelserne hviler på forskellige retlige vurderinger og er ældre, så praksis er sparsom.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "21b6b7f7-2a7b-4add-bc63-5c33a708c816#rs5"
+   ],
+   "stoettende": [
+    "b6da2e08-d3dc-4b89-b1b2-6ff1074da024#rs2"
+   ],
+   "afvigende": [],
+   "id": "pl-4b8277679bd494a23034-5"
+  },
+  {
+   "titel": "Klagefristens overholdelse – modtagelse inden for kontortid",
+   "gaeldende_praksis": "Efter almindelige forvaltningsretlige principper skal en klage være modtaget inden for den påklagede myndigheds normale kontortid for at være rettidig. En mail sendt på fristens sidste dag efter kontortidens ophør er for sent indgivet. I sagen var mailen sendt kl. 15.19, mens kontortiden ifølge kommunens hjemmeside ophørte kl. 15.00. Afgørelsen indeholdt klagevejledning [0f815aab-39f2-4141-8890-f78d3287cb64#rs1]. Linjen bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "0f815aab-39f2-4141-8890-f78d3287cb64#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-4b8277679bd494a23034-6"
+  },
+  {
+   "titel": "Hjemmel til vilkår om medarbejderinddragelse i beredskabsplaner",
+   "gaeldende_praksis": "Nævnet har fundet hjemmel i godkendelsesbekendtgørelsens § 14, stk. 1, nr. 8 og 9 til at kræve, at virksomheden i beredskabsplanen dokumenterer, hvordan og hvornår medarbejderne er inddraget. Medarbejderinddragelse er en naturlig del af krav til unormale driftssituationer og uheld. Vilkåret blev stadfæstet trods høj detaljeringsgrad, da nævnet ikke fandt det urimeligt eller særligt byrdefuldt [c082f2e9-69c5-4231-9389-a4787d28d2d8#rs11]. Linjen bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "c082f2e9-69c5-4231-9389-a4787d28d2d8#rs11"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-4b8277679bd494a23034-7"
+  }
+ ]
+}

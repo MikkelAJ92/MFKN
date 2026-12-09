@@ -1,0 +1,107 @@
+{
+ "id": "pl-208fd528849614cdb34c",
+ "gruppe": {
+  "navn": "bestemmelse:miljøbeskyttelsesloven § 42 (klynge 7/8)",
+  "type": "bestemmelse",
+  "key": "miljøbeskyttelsesloven § 42",
+  "klynge": 7
+ },
+ "antal_udsagn": 11,
+ "input_ids": [
+  "26152dd5-bbae-4191-bcf0-6e9bc9e85ced#rs3",
+  "38339ac5-f280-4cd7-8486-bf6daf618101#rs2",
+  "636abfe8-a072-458c-9c84-eaa98a44d5cc#rs2",
+  "8c4ce017-42a7-4d8f-82a9-0b35d79703d7#rs3",
+  "a16be1b1-8727-45c1-96b9-a75230dd77c0#rs2",
+  "a16be1b1-8727-45c1-96b9-a75230dd77c0#rs3",
+  "a16be1b1-8727-45c1-96b9-a75230dd77c0#rs4",
+  "a16be1b1-8727-45c1-96b9-a75230dd77c0#rs5",
+  "ad83f415-932b-4d1f-b0c8-319629178fc1#rs5",
+  "f8572f4a-68bd-4909-802e-c5035bc2b85d#rs1",
+  "f9c9b97f-c4f9-4d6f-a93a-30a11bafe9c1#rs1"
+ ],
+ "input_hash": "552ad221afa18565",
+ "model": "claude-opus-5-5",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
+ "usage": {
+  "input_tokens": 5609,
+  "output_tokens": 3699,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1701
+ },
+ "stop_reason": "end_turn",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Proportionalitet ved forebyggende påbud efter § 42 – gylleudlægning efter uheld\",\"gaeldende_praksis\":\"Efter et gylleuheld kan der meddeles forebyggende påbud efter § 42, stk. 2, når foranstaltningen er nødvendig og mindst muligt indgribende i forhold til en nærliggende risiko for væsentlig forurening. Nævnet godkendte et påbud om tryktabsventil, selvom der allerede var monteret en trykmåler. Netop at uheldet skete trods trykmåleren viste, at den ikke var tilstrækkelig [a16be1b1-8727-45c1-96b9-a75230dd77c0#rs2]. Et påbud om årlig udskiftning og løbende kontrol af pakninger blev også anset for proportionalt. Det gjaldt, selvom pakningernes levetid angives at være op til 5 år, fordi en defekt pakning giver en meget nærliggende risiko for væsentlig forurening, bl.a. via åbne regnvandsnedløb [a16be1b1-8727-45c1-96b9-a75230dd77c0#rs3]. Omvendt blev påbud ophævet, når de ud over de andre påbudte foranstaltninger var uforholdsmæssige. Det gjaldt timeligt eftersyn af pumpeledninger på op til 4 km, når der samtidig var påbud om pakninger. Et påbud om bemanding af en udlægger, der allerede var bemandet, manglede hjemmel. Et sådant påbud kan dog gives, hvis tilsyn viser, at bemanding mangler og er afgørende, og varslingsreglerne overholdes [a16be1b1-8727-45c1-96b9-a75230dd77c0#rs4]. Også et krav om 50 meters afstand til vandløb blev ophævet, fordi det i praksis ville hindre spredning tæt på vandløb, og fordi tryktabsventil og beredskab til inddæmning inden for 15 minutter allerede reducerede risikoen [a16be1b1-8727-45c1-96b9-a75230dd77c0#rs5]. Afgørende er således: hvor nærliggende og væsentlig risikoen er, hvordan påbuddet påvirker driften i praksis, og om andre påbudte foranstaltninger allerede dækker risikoen. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"a16be1b1-8727-45c1-96b9-a75230dd77c0#rs4\",\"a16be1b1-8727-45c1-96b9-a75230dd77c0#rs5\"],\"stoettende\":[\"a16be1b1-8727-45c1-96b9-a75230dd77c0#rs2\",\"a16be1b1-8727-45c1-96b9-a75230dd77c0#rs3\"],\"afvigende\":[]},{\"titel\":\"Nyt påbud i forhold til tidligere påbud og klagenævnsafgørelser\",\"gaeldende_praksis\":\"Når kommunens afgørelse betegner et påbud som nyt i forhold til et tidligere påbud, anser nævnet det nye påbud for i sin helhed at erstatte det tidligere. Nævnet kan derfor prøve hele påbuddet og ikke kun ændringen. Det gjaldt navnlig, hvor det tidligere påbud var meddelt en tidligere virksomhed på adressen [f8572f4a-68bd-4909-802e-c5035bc2b85d#rs1]. Et nyt påbud, der udstrækker tidligere stadfæstede brugstider til også at gælde vinterperioden, var ikke i strid med den tidligere klagenævnsafgørelse. Den tidligere stadfæstelse byggede nemlig på de daglige aktiviteter og foranstaltninger og ikke på, at anlægget kun blev brugt i en bestemt del af året [26152dd5-bbae-4191-bcf0-6e9bc9e85ced#rs3]. Afgørende er, hvad der bar den tidligere afgørelse, og hvordan det nye påbud er betegnet og afgrænset. Praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"f8572f4a-68bd-4909-802e-c5035bc2b85d#rs1\",\"26152dd5-bbae-4191-bcf0-6e9bc9e85ced#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Påbuddets afgrænsning – nævnets tilbageholdenhed over for kommunens konkrete vurdering\",\"gaeldende_praksis\":\"Nævnet har vist tilbageholdenhed med at ændre kommunens afgrænsning af et påbud, når den har et sagligt grundlag i de konkrete forhold. Nævnet udvidede ikke et påbud om overdækning af gødningsoplag fra sommerhalvåret til hele året. Der var ikke grund til at betvivle kommunens vurdering af, at behovet var størst om sommeren, hvor generne var konstateret [38339ac5-f280-4cd7-8486-bf6daf618101#rs2]. Nævnet godtog også et krav om, at dagrenovation ved en institution ikke måtte afhentes før kl. 07.00. Det gjaldt, selvom kommunen ikke konkret havde vurderet, om institutionen kunne sikre overholdelsen, fordi kommunen havde en aftale med renovationsfirmaet om afhentning i dagtimerne [ad83f415-932b-4d1f-b0c8-319629178fc1#rs5]. Udfaldet afhænger af de konkrete omstændigheder, og praksis er sparsom.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"38339ac5-f280-4cd7-8486-bf6daf618101#rs2\"],\"stoettende\":[\"ad83f415-932b-4d1f-b0c8-319629178fc1#rs5\"],\"afvigende\":[]},{\"titel\":\"Oplysningsgrundlaget for påbud over for husdyrhold\",\"gaeldende_praksis\":\"Et påbud over for et husdyrhold skal bygge på oplysninger om det aktuelle dyrehold. En lugtmåling fra 2004, foretaget ved et andet og større dyrehold end det aktuelle, kunne ikke lægges til grund. Grundlaget for en lugtmåling er nemlig dyreholdets størrelse [8c4ce017-42a7-4d8f-82a9-0b35d79703d7#rs3]. Har kommunen ikke fremlagt eller konkretiseret oplysninger, der kan tilbagevise ejerens oplysninger om dyreholdets omfang, lægger nævnet ejerens uimodsagte oplysninger til grund. I sagen var ejerens oplysning 2,7 DE, mens kommunen blot havde observeret et antal heste uden dokumentation. Det har betydning for, hvilke regler der gælder, herunder om § 42 er eneste hjemmel [636abfe8-a072-458c-9c84-eaa98a44d5cc#rs2]. Uklarhed om oplysningsgrundlaget kan føre til ophævelse og hjemvisning.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"636abfe8-a072-458c-9c84-eaa98a44d5cc#rs2\",\"8c4ce017-42a7-4d8f-82a9-0b35d79703d7#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Rettidig klage over påbud – fremkomst og postforsendelse\",\"gaeldende_praksis\":\"Om en klage er rettidig, afhænger af, hvornår den er kommet frem til myndigheden, ikke af, hvornår den er afsendt. En klage, der sendes med post på fristens sidste dag og derfor tidligst kan være modtaget dagen efter, er for sent indgivet. Det gælder også, når klagen bortkommer hos postvæsenet. Nævnet lagde den frist til grund, som kommunen havde angivet i klagevejledningen, selvom den ved en fejl var forlænget [f9c9b97f-c4f9-4d6f-a93a-30a11bafe9c1#rs1]. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"f9c9b97f-c4f9-4d6f-a93a-30a11bafe9c1#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "status": "ok",
+ "linjer": [
+  {
+   "titel": "Proportionalitet ved forebyggende påbud efter § 42 – gylleudlægning efter uheld",
+   "gaeldende_praksis": "Efter et gylleuheld kan der meddeles forebyggende påbud efter § 42, stk. 2, når foranstaltningen er nødvendig og mindst muligt indgribende i forhold til en nærliggende risiko for væsentlig forurening. Nævnet godkendte et påbud om tryktabsventil, selvom der allerede var monteret en trykmåler. Netop at uheldet skete trods trykmåleren viste, at den ikke var tilstrækkelig [a16be1b1-8727-45c1-96b9-a75230dd77c0#rs2]. Et påbud om årlig udskiftning og løbende kontrol af pakninger blev også anset for proportionalt. Det gjaldt, selvom pakningernes levetid angives at være op til 5 år, fordi en defekt pakning giver en meget nærliggende risiko for væsentlig forurening, bl.a. via åbne regnvandsnedløb [a16be1b1-8727-45c1-96b9-a75230dd77c0#rs3]. Omvendt blev påbud ophævet, når de ud over de andre påbudte foranstaltninger var uforholdsmæssige. Det gjaldt timeligt eftersyn af pumpeledninger på op til 4 km, når der samtidig var påbud om pakninger. Et påbud om bemanding af en udlægger, der allerede var bemandet, manglede hjemmel. Et sådant påbud kan dog gives, hvis tilsyn viser, at bemanding mangler og er afgørende, og varslingsreglerne overholdes [a16be1b1-8727-45c1-96b9-a75230dd77c0#rs4]. Også et krav om 50 meters afstand til vandløb blev ophævet, fordi det i praksis ville hindre spredning tæt på vandløb, og fordi tryktabsventil og beredskab til inddæmning inden for 15 minutter allerede reducerede risikoen [a16be1b1-8727-45c1-96b9-a75230dd77c0#rs5]. Afgørende er således: hvor nærliggende og væsentlig risikoen er, hvordan påbuddet påvirker driften i praksis, og om andre påbudte foranstaltninger allerede dækker risikoen. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "a16be1b1-8727-45c1-96b9-a75230dd77c0#rs4",
+    "a16be1b1-8727-45c1-96b9-a75230dd77c0#rs5"
+   ],
+   "stoettende": [
+    "a16be1b1-8727-45c1-96b9-a75230dd77c0#rs2",
+    "a16be1b1-8727-45c1-96b9-a75230dd77c0#rs3"
+   ],
+   "afvigende": [],
+   "id": "pl-208fd528849614cdb34c-1"
+  },
+  {
+   "titel": "Nyt påbud i forhold til tidligere påbud og klagenævnsafgørelser",
+   "gaeldende_praksis": "Når kommunens afgørelse betegner et påbud som nyt i forhold til et tidligere påbud, anser nævnet det nye påbud for i sin helhed at erstatte det tidligere. Nævnet kan derfor prøve hele påbuddet og ikke kun ændringen. Det gjaldt navnlig, hvor det tidligere påbud var meddelt en tidligere virksomhed på adressen [f8572f4a-68bd-4909-802e-c5035bc2b85d#rs1]. Et nyt påbud, der udstrækker tidligere stadfæstede brugstider til også at gælde vinterperioden, var ikke i strid med den tidligere klagenævnsafgørelse. Den tidligere stadfæstelse byggede nemlig på de daglige aktiviteter og foranstaltninger og ikke på, at anlægget kun blev brugt i en bestemt del af året [26152dd5-bbae-4191-bcf0-6e9bc9e85ced#rs3]. Afgørende er, hvad der bar den tidligere afgørelse, og hvordan det nye påbud er betegnet og afgrænset. Praksis er sparsom.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "f8572f4a-68bd-4909-802e-c5035bc2b85d#rs1",
+    "26152dd5-bbae-4191-bcf0-6e9bc9e85ced#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-208fd528849614cdb34c-2"
+  },
+  {
+   "titel": "Påbuddets afgrænsning – nævnets tilbageholdenhed over for kommunens konkrete vurdering",
+   "gaeldende_praksis": "Nævnet har vist tilbageholdenhed med at ændre kommunens afgrænsning af et påbud, når den har et sagligt grundlag i de konkrete forhold. Nævnet udvidede ikke et påbud om overdækning af gødningsoplag fra sommerhalvåret til hele året. Der var ikke grund til at betvivle kommunens vurdering af, at behovet var størst om sommeren, hvor generne var konstateret [38339ac5-f280-4cd7-8486-bf6daf618101#rs2]. Nævnet godtog også et krav om, at dagrenovation ved en institution ikke måtte afhentes før kl. 07.00. Det gjaldt, selvom kommunen ikke konkret havde vurderet, om institutionen kunne sikre overholdelsen, fordi kommunen havde en aftale med renovationsfirmaet om afhentning i dagtimerne [ad83f415-932b-4d1f-b0c8-319629178fc1#rs5]. Udfaldet afhænger af de konkrete omstændigheder, og praksis er sparsom.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "38339ac5-f280-4cd7-8486-bf6daf618101#rs2"
+   ],
+   "stoettende": [
+    "ad83f415-932b-4d1f-b0c8-319629178fc1#rs5"
+   ],
+   "afvigende": [],
+   "id": "pl-208fd528849614cdb34c-3"
+  },
+  {
+   "titel": "Oplysningsgrundlaget for påbud over for husdyrhold",
+   "gaeldende_praksis": "Et påbud over for et husdyrhold skal bygge på oplysninger om det aktuelle dyrehold. En lugtmåling fra 2004, foretaget ved et andet og større dyrehold end det aktuelle, kunne ikke lægges til grund. Grundlaget for en lugtmåling er nemlig dyreholdets størrelse [8c4ce017-42a7-4d8f-82a9-0b35d79703d7#rs3]. Har kommunen ikke fremlagt eller konkretiseret oplysninger, der kan tilbagevise ejerens oplysninger om dyreholdets omfang, lægger nævnet ejerens uimodsagte oplysninger til grund. I sagen var ejerens oplysning 2,7 DE, mens kommunen blot havde observeret et antal heste uden dokumentation. Det har betydning for, hvilke regler der gælder, herunder om § 42 er eneste hjemmel [636abfe8-a072-458c-9c84-eaa98a44d5cc#rs2]. Uklarhed om oplysningsgrundlaget kan føre til ophævelse og hjemvisning.",
+   "udvikling": null,
+   "styrke": "begyndende",
+   "ledende": [
+    "636abfe8-a072-458c-9c84-eaa98a44d5cc#rs2",
+    "8c4ce017-42a7-4d8f-82a9-0b35d79703d7#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-208fd528849614cdb34c-4"
+  },
+  {
+   "titel": "Rettidig klage over påbud – fremkomst og postforsendelse",
+   "gaeldende_praksis": "Om en klage er rettidig, afhænger af, hvornår den er kommet frem til myndigheden, ikke af, hvornår den er afsendt. En klage, der sendes med post på fristens sidste dag og derfor tidligst kan være modtaget dagen efter, er for sent indgivet. Det gælder også, når klagen bortkommer hos postvæsenet. Nævnet lagde den frist til grund, som kommunen havde angivet i klagevejledningen, selvom den ved en fejl var forlænget [f9c9b97f-c4f9-4d6f-a93a-30a11bafe9c1#rs1]. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "f9c9b97f-c4f9-4d6f-a93a-30a11bafe9c1#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-208fd528849614cdb34c-5"
+  }
+ ]
+}

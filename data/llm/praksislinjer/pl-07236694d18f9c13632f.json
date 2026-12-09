@@ -8,47 +8,53 @@
  },
  "antal_udsagn": 4,
  "input_ids": [
-  "f87ac26e-a087-4951-abea-37bc237da282#rs2",
-  "914d4a11-968c-4356-aa8c-5766b1744ad4#rs1",
+  "1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs3",
   "2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1",
-  "1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs3"
+  "914d4a11-968c-4356-aa8c-5766b1744ad4#rs1",
+  "f87ac26e-a087-4951-abea-37bc237da282#rs2"
  ],
- "input_hash": "ebb0a7797b0d7d64",
+ "input_hash": "dccbc761b3530175",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 2040,
-  "output_tokens": 1485,
+  "input_tokens": 2090,
+  "output_tokens": 2043,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Ingen klageadgang over kommunens afgørelse om affaldsstatus og klassificering som farligt affald (affaldsbekendtgørelsen § 78)\",\"gaeldende_praksis\":\"Nævnet lægger til grund, at kommunens afgørelser om, hvorvidt et stof eller en genstand er affald, og om klassificering som farligt affald efter affaldsbekendtgørelsens § 4, ikke kan påklages til nævnet. Begrundelsen er, at afgørelser efter affaldsbekendtgørelsen ifølge § 78 ikke kan indbringes for anden administrativ myndighed [f87ac26e-a087-4951-abea-37bc237da282#rs2] [914d4a11-968c-4356-aa8c-5766b1744ad4#rs1]. Udgangspunktet efter miljøbeskyttelseslovens §§ 91-92 er ganske vist, at kommunale afgørelser efter loven og regler udstedt i medfør heraf kan påklages, men § 78 er en sådan særlig undtagelse. Klager over klassificeringen afvises derfor uden realitetsbehandling. Det gjaldt også, da kommunen havde afgjort, at vegetabilsk fedtslam og blegejord i biomasse fremover skulle anses for affald [2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1]. Nævnet har også fremhævet, at det kun er klagemyndighed for afgørelser, i det omfang lovgivningen fastsætter det. Det er derfor heller ikke klagemyndighed for kommunens generelle sagsbehandling, fx et forslag om en frivillig aftale om fjernelse af asbestholdigt affald [914d4a11-968c-4356-aa8c-5766b1744ad4#rs1]. Fordi den stedligt kompetente kommune har kompetencen, kan nævnet heller ikke selv tage stilling til affaldsstatus, når spørgsmålet opstår i en klagesag om en anden afgørelse. Har kommunen ikke truffet afgørelse om klassificeringen, og er den nødvendig for at vurdere, om der kræves § 33-godkendelse, ophæver nævnet en § 19-tilladelse og hjemviser sagen. Kommunen kan så afgøre klassificeringen, herunder om der er tale om farligt eller ikke-farligt affald. Det skete i en sag om forurenet overskudsjord, hvor 12 af 23 prøver overskred jordkvalitetskriterierne [1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs3]. Afgørende for udfaldet er, om det påklagede reelt er kommunens vurdering af affaldsstatus eller klassificering efter bekendtgørelsen. Konsekvensen af en manglende kommunal klassificering i andre sagstyper end § 19-tilladelser bygger kun på én afgørelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1\",\"1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs3\"],\"stoettende\":[\"f87ac26e-a087-4951-abea-37bc237da282#rs2\",\"914d4a11-968c-4356-aa8c-5766b1744ad4#rs1\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Kommunale afgørelser om affaldsstatus og -klassificering kan ikke påklages til nævnet (affaldsbekendtgørelsens § 78)\",\"gaeldende_praksis\":\"Nævnet har konsekvent lagt til grund, at kommunens afgørelser efter affaldsbekendtgørelsen ikke kan påklages til nævnet, fordi bekendtgørelsens § 78 udelukker administrativ klage. Det gælder afgørelser om, hvorvidt et stof eller en genstand er affald, og om klassificering som farligt eller ikke-farligt affald [2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1] [914d4a11-968c-4356-aa8c-5766b1744ad4#rs1] [f87ac26e-a087-4951-abea-37bc237da282#rs2] [1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs3]. Nævnet har udtrykkeligt anerkendt, at kommunale afgørelser efter miljøbeskyttelsesloven og regler udstedt i medfør heraf som udgangspunkt kan påklages. Undtagelsen i § 78 betyder dog, at en afgørelse om affaldsklassificering efter bekendtgørelsens § 4 ikke kan realitetsbehandles, og klagen afvises [2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1]. Afgørelsen beror på, at klagen angår klassificering efter affaldsbekendtgørelsen. Det gælder fx en kommunes beslutning om, at vegetabilsk fedtslam og blegejord fremover skal anses for affald [2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1], eller kommunens vurdering af asbestholdigt materiale som farligt affald [914d4a11-968c-4356-aa8c-5766b1744ad4#rs1] [f87ac26e-a087-4951-abea-37bc237da282#rs2]. Nævnet har desuden fremhævet, at det kun er klagemyndighed, hvor lovgivningen fastsætter det. Det er således ikke klagemyndighed for kommunens generelle sagsbehandling, fx et forslag om en frivillig aftale [914d4a11-968c-4356-aa8c-5766b1744ad4#rs1]. Nævnet har i flere sager henvist klager til at rette sådanne klagepunkter til Ankestyrelsen som tilsynsmyndighed [914d4a11-968c-4356-aa8c-5766b1744ad4#rs1] [f87ac26e-a087-4951-abea-37bc237da282#rs2]. Praksis er ensartet, men bygger på et begrænset antal afgørelser fra 2022-2024.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1\",\"1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs3\"],\"stoettende\":[\"914d4a11-968c-4356-aa8c-5766b1744ad4#rs1\",\"f87ac26e-a087-4951-abea-37bc237da282#rs2\"],\"afvigende\":[]},{\"titel\":\"Manglende kommunal affaldsklassificering som grundlag for ophævelse og hjemvisning af § 19-tilladelse\",\"gaeldende_praksis\":\"Nævnet har ikke kompetence til selv at afgøre, om fx forurenet overskudsjord er affald, fordi denne vurdering hører under den stedligt kompetente kommune og ikke kan påklages, jf. affaldsbekendtgørelsens § 78. Klassificeringen kan dog være en nødvendig forudsætning for at vurdere, om der kræves § 33-godkendelse. Har kommunen ikke truffet afgørelse herom, ophæver nævnet § 19-tilladelsen og hjemviser sagen. Kommunen skal herefter afgøre klassificeringen, herunder om der er tale om farligt eller ikke-farligt affald [1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs3]. Afgørende var, at kommunen ikke havde truffet en egentlig afgørelse om jordens affaldsstatus. Samtidig gav prøveresultaterne anledning til tvivl: 12 ud af 23 jordprøver overskred jordkvalitetskriterierne, bl.a. for kulbrinter og benzo(a)pyren, og prøverne lå i jordklasse 2-4 [1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs3]. Linjen bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs3\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Ingen klageadgang over kommunens afgørelse om affaldsstatus og klassificering som farligt affald (affaldsbekendtgørelsen § 78)",
-   "gaeldende_praksis": "Nævnet lægger til grund, at kommunens afgørelser om, hvorvidt et stof eller en genstand er affald, og om klassificering som farligt affald efter affaldsbekendtgørelsens § 4, ikke kan påklages til nævnet. Begrundelsen er, at afgørelser efter affaldsbekendtgørelsen ifølge § 78 ikke kan indbringes for anden administrativ myndighed [f87ac26e-a087-4951-abea-37bc237da282#rs2] [914d4a11-968c-4356-aa8c-5766b1744ad4#rs1]. Udgangspunktet efter miljøbeskyttelseslovens §§ 91-92 er ganske vist, at kommunale afgørelser efter loven og regler udstedt i medfør heraf kan påklages, men § 78 er en sådan særlig undtagelse. Klager over klassificeringen afvises derfor uden realitetsbehandling. Det gjaldt også, da kommunen havde afgjort, at vegetabilsk fedtslam og blegejord i biomasse fremover skulle anses for affald [2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1]. Nævnet har også fremhævet, at det kun er klagemyndighed for afgørelser, i det omfang lovgivningen fastsætter det. Det er derfor heller ikke klagemyndighed for kommunens generelle sagsbehandling, fx et forslag om en frivillig aftale om fjernelse af asbestholdigt affald [914d4a11-968c-4356-aa8c-5766b1744ad4#rs1]. Fordi den stedligt kompetente kommune har kompetencen, kan nævnet heller ikke selv tage stilling til affaldsstatus, når spørgsmålet opstår i en klagesag om en anden afgørelse. Har kommunen ikke truffet afgørelse om klassificeringen, og er den nødvendig for at vurdere, om der kræves § 33-godkendelse, ophæver nævnet en § 19-tilladelse og hjemviser sagen. Kommunen kan så afgøre klassificeringen, herunder om der er tale om farligt eller ikke-farligt affald. Det skete i en sag om forurenet overskudsjord, hvor 12 af 23 prøver overskred jordkvalitetskriterierne [1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs3]. Afgørende for udfaldet er, om det påklagede reelt er kommunens vurdering af affaldsstatus eller klassificering efter bekendtgørelsen. Konsekvensen af en manglende kommunal klassificering i andre sagstyper end § 19-tilladelser bygger kun på én afgørelse.",
+   "titel": "Kommunale afgørelser om affaldsstatus og -klassificering kan ikke påklages til nævnet (affaldsbekendtgørelsens § 78)",
+   "gaeldende_praksis": "Nævnet har konsekvent lagt til grund, at kommunens afgørelser efter affaldsbekendtgørelsen ikke kan påklages til nævnet, fordi bekendtgørelsens § 78 udelukker administrativ klage. Det gælder afgørelser om, hvorvidt et stof eller en genstand er affald, og om klassificering som farligt eller ikke-farligt affald [2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1] [914d4a11-968c-4356-aa8c-5766b1744ad4#rs1] [f87ac26e-a087-4951-abea-37bc237da282#rs2] [1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs3]. Nævnet har udtrykkeligt anerkendt, at kommunale afgørelser efter miljøbeskyttelsesloven og regler udstedt i medfør heraf som udgangspunkt kan påklages. Undtagelsen i § 78 betyder dog, at en afgørelse om affaldsklassificering efter bekendtgørelsens § 4 ikke kan realitetsbehandles, og klagen afvises [2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1]. Afgørelsen beror på, at klagen angår klassificering efter affaldsbekendtgørelsen. Det gælder fx en kommunes beslutning om, at vegetabilsk fedtslam og blegejord fremover skal anses for affald [2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1], eller kommunens vurdering af asbestholdigt materiale som farligt affald [914d4a11-968c-4356-aa8c-5766b1744ad4#rs1] [f87ac26e-a087-4951-abea-37bc237da282#rs2]. Nævnet har desuden fremhævet, at det kun er klagemyndighed, hvor lovgivningen fastsætter det. Det er således ikke klagemyndighed for kommunens generelle sagsbehandling, fx et forslag om en frivillig aftale [914d4a11-968c-4356-aa8c-5766b1744ad4#rs1]. Nævnet har i flere sager henvist klager til at rette sådanne klagepunkter til Ankestyrelsen som tilsynsmyndighed [914d4a11-968c-4356-aa8c-5766b1744ad4#rs1] [f87ac26e-a087-4951-abea-37bc237da282#rs2]. Praksis er ensartet, men bygger på et begrænset antal afgørelser fra 2022-2024.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "2b2090f9-2e45-41e5-beee-e618a5c7068b#rs1",
     "1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs3"
    ],
    "stoettende": [
-    "f87ac26e-a087-4951-abea-37bc237da282#rs2",
-    "914d4a11-968c-4356-aa8c-5766b1744ad4#rs1"
+    "914d4a11-968c-4356-aa8c-5766b1744ad4#rs1",
+    "f87ac26e-a087-4951-abea-37bc237da282#rs2"
    ],
    "afvigende": [],
-   "id": "pl-07236694d18f9c13632f-1",
-   "periode_fra": "2022-05-09",
-   "periode_til": "2024-01-29",
-   "senest_bekraeftet": "2024-01-29",
-   "lovskift_efter": []
+   "id": "pl-07236694d18f9c13632f-1"
+  },
+  {
+   "titel": "Manglende kommunal affaldsklassificering som grundlag for ophævelse og hjemvisning af § 19-tilladelse",
+   "gaeldende_praksis": "Nævnet har ikke kompetence til selv at afgøre, om fx forurenet overskudsjord er affald, fordi denne vurdering hører under den stedligt kompetente kommune og ikke kan påklages, jf. affaldsbekendtgørelsens § 78. Klassificeringen kan dog være en nødvendig forudsætning for at vurdere, om der kræves § 33-godkendelse. Har kommunen ikke truffet afgørelse herom, ophæver nævnet § 19-tilladelsen og hjemviser sagen. Kommunen skal herefter afgøre klassificeringen, herunder om der er tale om farligt eller ikke-farligt affald [1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs3]. Afgørende var, at kommunen ikke havde truffet en egentlig afgørelse om jordens affaldsstatus. Samtidig gav prøveresultaterne anledning til tvivl: 12 ud af 23 jordprøver overskred jordkvalitetskriterierne, bl.a. for kulbrinter og benzo(a)pyren, og prøverne lå i jordklasse 2-4 [1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs3]. Linjen bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "1446a46c-3e56-4798-8ea5-264a5dfb9cb3#rs3"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-07236694d18f9c13632f-2"
   }
  ]
 }

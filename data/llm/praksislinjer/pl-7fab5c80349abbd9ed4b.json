@@ -8,32 +8,30 @@
  },
  "antal_udsagn": 3,
  "input_ids": [
-  "66996a17-f5c0-4e32-b5ad-69e7f41cd85f#rs5",
   "04fee5c9-d1da-488b-8d9f-87689e7b5219#rs1",
-  "13392fb2-c638-462c-b567-720a917ecb7e#rs1"
+  "13392fb2-c638-462c-b567-720a917ecb7e#rs1",
+  "66996a17-f5c0-4e32-b5ad-69e7f41cd85f#rs5"
  ],
- "input_hash": "0a9e8e0f4c624917",
+ "input_hash": "e995ed475db2fee4",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1594,
-  "output_tokens": 1667,
+  "input_tokens": 1795,
+  "output_tokens": 1767,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Genoptagelse af endelige afgørelser – søgsmålsfristens betydning og krav om nye oplysninger\",\"gaeldende_praksis\":\"Er der truffet en endelig administrativ afgørelse, kan nævnet i en sag om genoptagelse ikke prøve indsigelser mod realiteten i den oprindelige afgørelse. Nævnet vurderer alene, om der er kommet nye oplysninger, der kan begrunde en fornyet behandling [04fee5c9-d1da-488b-8d9f-87689e7b5219#rs1]. I den konkrete sag var klagen over amtets afslag på miljøgodkendelse afvist som for sent indgivet, og klagerens synspunkter om regionplanens vandløbsmålsætninger angik realiteten i den oprindelige afgørelse. De kunne derfor ikke prøves [04fee5c9-d1da-488b-8d9f-87689e7b5219#rs1]. I en sag om en partslignende tvist om miljøgodkendelse af et husdyrbrug lagde nævnet vægt på, at søgsmålsfristen efter § 101, stk. 1, for nævnets afgørelser var udløbet. Sagen var allerede genoptaget én gang, og afgørelsen var fastholdt. Nævnet fandt, at den nye anmodning ikke indeholdt nye oplysninger eller synspunkter, der kunne begrunde en fornyet genoptagelse. Nævnet henviste til MAD 2002, side 636 [13392fb2-c638-462c-b567-720a917ecb7e#rs1]. Afgørende for udfaldet er dermed, om søgsmålsfristen er udløbet, om der foreligger en partslignende tvist, og om anmodningen indeholder væsentlige nye oplysninger eller synspunkter frem for gentagne indsigelser mod realiteten. Praksis er sparsom og bygger på to afgørelser, hvoraf kun den ene er central.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2010, og praksis er ikke bekræftet siden.\",\"ledende\":[\"13392fb2-c638-462c-b567-720a917ecb7e#rs1\"],\"stoettende\":[\"04fee5c9-d1da-488b-8d9f-87689e7b5219#rs1\"],\"afvigende\":[]},{\"titel\":\"Søgsmålsfrist og anbefaling om udsættelse af fuldbyrdelse ved tvivl om påbuds rækkevidde\",\"gaeldende_praksis\":\"I en sag om påbud efter § 41 om oprensning af jordforurening på en tidligere opfyldt grund anbefalede nævnet, at fuldbyrdelsen udsættes, hvis adressaten anlægger søgsmål inden for lovens frist. Begrundelsen var den hidtidige tvivl om rækkevidden af § 41 [66996a17-f5c0-4e32-b5ad-69e7f41cd85f#rs5]. Det afgørende var, at retstilstanden var uafklaret, og at det var uklart, i hvilket omfang arealet var forurenet før virksomhedens start. Der er tale om en enkeltstående og supplerende udtalelse, som ikke giver grundlag for en generel praksis.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på én afgørelse fra 2002, som ikke er bekræftet senere.\",\"ledende\":[\"66996a17-f5c0-4e32-b5ad-69e7f41cd85f#rs5\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:39",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Genoptagelse af endelige afgørelser – herunder efter søgsmålsfristens udløb\",\"gaeldende_praksis\":\"Nævnet behandler anmodninger om genoptagelse af endeligt afgjorte sager snævert. Er der truffet en endelig administrativ afgørelse, kan nævnet i en genoptagelsessag ikke prøve indsigelser mod realiteten i den oprindelige afgørelse. Nævnet kan alene vurdere, om der er kommet nye oplysninger, der giver grundlag for at behandle og afgøre sagen igen [04fee5c9-d1da-488b-8d9f-87689e7b5219#rs1]. I den sag var afgørelsen endelig, fordi klagen over den var afvist som for sent indgivet. Klagerens synspunkter om regionplanens vandløbsmålsætninger angik realiteten og kunne derfor ikke prøves [04fee5c9-d1da-488b-8d9f-87689e7b5219#rs1]. I en partslignende tvist om miljøgodkendelse af et husdyrbrug lagde nævnet vægt på, at søgsmålsfristen for nævnets afgørelser var udløbet. Sagen var allerede genoptaget én gang, og den oprindelige afgørelse var fastholdt. På den baggrund fandt nævnet, at anmodningen ikke indeholdt sådanne nye oplysninger eller synspunkter, som kunne begrunde en fornyet genoptagelse. Nævnet henviste til MAD 2002, side 636 [13392fb2-c638-462c-b567-720a917ecb7e#rs1]. Afgørende er derfor, om afgørelsen er endelig, eventuelt fordi søgsmålsfristen er udløbet, og om anmodningen bringer væsentlige nye oplysninger eller synspunkter frem. Det er ikke nok at gentage indsigelser mod realiteten. Praksis bygger kun på to afgørelser, og der foreligger ikke eksempler på, hvilke nye oplysninger der har været tilstrækkelige til genoptagelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"13392fb2-c638-462c-b567-720a917ecb7e#rs1\"],\"stoettende\":[\"04fee5c9-d1da-488b-8d9f-87689e7b5219#rs1\"],\"afvigende\":[]},{\"titel\":\"Anbefaling om udsættelse af fuldbyrdelse ved søgsmål inden for lovens frist\",\"gaeldende_praksis\":\"Sagen angik et påbud efter § 41 om oprensning af jordforurening på en tidligere opfyldt grund. Nævnet anbefalede her, at fuldbyrdelsen blev udsat, hvis adressaten anlagde søgsmål inden for lovens frist. Begrundelsen var den hidtidige tvivl om rækkevidden af § 41 [66996a17-f5c0-4e32-b5ad-69e7f41cd85f#rs5]. Samtidig fastslog nævnet, at påbuddet alene kan omfatte foranstaltninger, der er nødvendige som følge af virksomhedens egen forurening, og at indgrebet skal afvejes efter proportionalitetsprincippet [66996a17-f5c0-4e32-b5ad-69e7f41cd85f#rs5]. Det afgørende for anbefalingen var den retlige usikkerhed om hjemmelsgrundlaget samt den faktiske uklarhed om, i hvilket omfang arealet var forurenet før virksomhedens start. Der er tale om en enkeltstående anbefaling uden selvstændig vægt i udsagnet, og der kan ikke udledes en generel praksis.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"66996a17-f5c0-4e32-b5ad-69e7f41cd85f#rs5\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Genoptagelse af endelige afgørelser – søgsmålsfristens betydning og krav om nye oplysninger",
-   "gaeldende_praksis": "Er der truffet en endelig administrativ afgørelse, kan nævnet i en sag om genoptagelse ikke prøve indsigelser mod realiteten i den oprindelige afgørelse. Nævnet vurderer alene, om der er kommet nye oplysninger, der kan begrunde en fornyet behandling [04fee5c9-d1da-488b-8d9f-87689e7b5219#rs1]. I den konkrete sag var klagen over amtets afslag på miljøgodkendelse afvist som for sent indgivet, og klagerens synspunkter om regionplanens vandløbsmålsætninger angik realiteten i den oprindelige afgørelse. De kunne derfor ikke prøves [04fee5c9-d1da-488b-8d9f-87689e7b5219#rs1]. I en sag om en partslignende tvist om miljøgodkendelse af et husdyrbrug lagde nævnet vægt på, at søgsmålsfristen efter § 101, stk. 1, for nævnets afgørelser var udløbet. Sagen var allerede genoptaget én gang, og afgørelsen var fastholdt. Nævnet fandt, at den nye anmodning ikke indeholdt nye oplysninger eller synspunkter, der kunne begrunde en fornyet genoptagelse. Nævnet henviste til MAD 2002, side 636 [13392fb2-c638-462c-b567-720a917ecb7e#rs1]. Afgørende for udfaldet er dermed, om søgsmålsfristen er udløbet, om der foreligger en partslignende tvist, og om anmodningen indeholder væsentlige nye oplysninger eller synspunkter frem for gentagne indsigelser mod realiteten. Praksis er sparsom og bygger på to afgørelser, hvoraf kun den ene er central.",
+   "titel": "Genoptagelse af endelige afgørelser – herunder efter søgsmålsfristens udløb",
+   "gaeldende_praksis": "Nævnet behandler anmodninger om genoptagelse af endeligt afgjorte sager snævert. Er der truffet en endelig administrativ afgørelse, kan nævnet i en genoptagelsessag ikke prøve indsigelser mod realiteten i den oprindelige afgørelse. Nævnet kan alene vurdere, om der er kommet nye oplysninger, der giver grundlag for at behandle og afgøre sagen igen [04fee5c9-d1da-488b-8d9f-87689e7b5219#rs1]. I den sag var afgørelsen endelig, fordi klagen over den var afvist som for sent indgivet. Klagerens synspunkter om regionplanens vandløbsmålsætninger angik realiteten og kunne derfor ikke prøves [04fee5c9-d1da-488b-8d9f-87689e7b5219#rs1]. I en partslignende tvist om miljøgodkendelse af et husdyrbrug lagde nævnet vægt på, at søgsmålsfristen for nævnets afgørelser var udløbet. Sagen var allerede genoptaget én gang, og den oprindelige afgørelse var fastholdt. På den baggrund fandt nævnet, at anmodningen ikke indeholdt sådanne nye oplysninger eller synspunkter, som kunne begrunde en fornyet genoptagelse. Nævnet henviste til MAD 2002, side 636 [13392fb2-c638-462c-b567-720a917ecb7e#rs1]. Afgørende er derfor, om afgørelsen er endelig, eventuelt fordi søgsmålsfristen er udløbet, og om anmodningen bringer væsentlige nye oplysninger eller synspunkter frem. Det er ikke nok at gentage indsigelser mod realiteten. Praksis bygger kun på to afgørelser, og der foreligger ikke eksempler på, hvilke nye oplysninger der har været tilstrækkelige til genoptagelse.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2010, og praksis er ikke bekræftet siden.",
    "ledende": [
     "13392fb2-c638-462c-b567-720a917ecb7e#rs1"
    ],
@@ -41,29 +39,19 @@
     "04fee5c9-d1da-488b-8d9f-87689e7b5219#rs1"
    ],
    "afvigende": [],
-   "id": "pl-7fab5c80349abbd9ed4b-1",
-   "periode_fra": "2003-09-15",
-   "periode_til": "2010-11-25",
-   "senest_bekraeftet": "2010-11-25",
-   "lovskift_efter": []
+   "id": "pl-7fab5c80349abbd9ed4b-1"
   },
   {
-   "titel": "Søgsmålsfrist og anbefaling om udsættelse af fuldbyrdelse ved tvivl om påbuds rækkevidde",
-   "gaeldende_praksis": "I en sag om påbud efter § 41 om oprensning af jordforurening på en tidligere opfyldt grund anbefalede nævnet, at fuldbyrdelsen udsættes, hvis adressaten anlægger søgsmål inden for lovens frist. Begrundelsen var den hidtidige tvivl om rækkevidden af § 41 [66996a17-f5c0-4e32-b5ad-69e7f41cd85f#rs5]. Det afgørende var, at retstilstanden var uafklaret, og at det var uklart, i hvilket omfang arealet var forurenet før virksomhedens start. Der er tale om en enkeltstående og supplerende udtalelse, som ikke giver grundlag for en generel praksis.",
+   "titel": "Anbefaling om udsættelse af fuldbyrdelse ved søgsmål inden for lovens frist",
+   "gaeldende_praksis": "Sagen angik et påbud efter § 41 om oprensning af jordforurening på en tidligere opfyldt grund. Nævnet anbefalede her, at fuldbyrdelsen blev udsat, hvis adressaten anlagde søgsmål inden for lovens frist. Begrundelsen var den hidtidige tvivl om rækkevidden af § 41 [66996a17-f5c0-4e32-b5ad-69e7f41cd85f#rs5]. Samtidig fastslog nævnet, at påbuddet alene kan omfatte foranstaltninger, der er nødvendige som følge af virksomhedens egen forurening, og at indgrebet skal afvejes efter proportionalitetsprincippet [66996a17-f5c0-4e32-b5ad-69e7f41cd85f#rs5]. Det afgørende for anbefalingen var den retlige usikkerhed om hjemmelsgrundlaget samt den faktiske uklarhed om, i hvilket omfang arealet var forurenet før virksomhedens start. Der er tale om en enkeltstående anbefaling uden selvstændig vægt i udsagnet, og der kan ikke udledes en generel praksis.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på én afgørelse fra 2002, som ikke er bekræftet senere.",
    "ledende": [
     "66996a17-f5c0-4e32-b5ad-69e7f41cd85f#rs5"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-7fab5c80349abbd9ed4b-2",
-   "periode_fra": "2002-06-10",
-   "periode_til": "2002-06-10",
-   "senest_bekraeftet": "2002-06-10",
-   "lovskift_efter": []
+   "id": "pl-7fab5c80349abbd9ed4b-2"
   }
  ]
 }

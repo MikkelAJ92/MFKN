@@ -8,80 +8,73 @@
  },
  "antal_udsagn": 4,
  "input_ids": [
-  "f93afe2a-a899-4e3f-b667-b508f95123d4#rs1",
-  "75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1",
   "59411337-e6ee-418a-8027-f00a42115b0d#rs1",
-  "59411337-e6ee-418a-8027-f00a42115b0d#rs3"
+  "59411337-e6ee-418a-8027-f00a42115b0d#rs3",
+  "75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1",
+  "f93afe2a-a899-4e3f-b667-b508f95123d4#rs1"
  ],
- "input_hash": "138d920ce06e8733",
+ "input_hash": "e1038c30cd3c5b95",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1863,
-  "output_tokens": 2826,
+  "input_tokens": 2018,
+  "output_tokens": 2335,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Afgrænsning af § 29 til anlæg på 30 PE eller derunder og begrænset klageadgang\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at spildevandsbekendtgørelsens § 29 kun gælder nedsivningsanlæg for husspildevand på 30 PE eller derunder. Større anlæg skal vurderes efter betingelserne i § 31, mens § 28 er hjemmelsbestemmelsen for tilladelse, når betingelserne i §§ 29-31 er opfyldt [59411337-e6ee-418a-8027-f00a42115b0d#rs1]. Afgørelsen blev hjemvist i en sag om et anlæg på 146 PE, som altså faldt uden for § 29 [59411337-e6ee-418a-8027-f00a42115b0d#rs1].\\n\\nKommunalbestyrelsens afgørelser efter § 29 kan efter bekendtgørelsens § 33 ikke påklages til anden administrativ myndighed. Nævnet har derfor afvist en klage over et afslag på nedsivning af spildevand fra kildesorterende toiletter [f93afe2a-a899-4e3f-b667-b508f95123d4#rs1]. I den sag svarede nedsivningen til ca. 5 PE pr. enhed (89 parceller i en haveforening), og afslaget var begrundet i miljømæssige hensyn. Det afgørende for afvisningen var, at sagen faldt ind under § 29's størrelsesgrænse [f93afe2a-a899-4e3f-b667-b508f95123d4#rs1].\\n\\nAnlæggets kapacitet i PE er dermed det afgørende faktum: den bestemmer både, hvilke materielle betingelser der gælder, og om der er klageadgang. Praksis er sparsom. Spørgsmålet om klageadgang beror på én afgørelse.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Praksis bygger på afgørelser fra 2010 og 2013, og der foreligger ingen nyere bekræftelse.\",\"ledende\":[\"f93afe2a-a899-4e3f-b667-b508f95123d4#rs1\",\"59411337-e6ee-418a-8027-f00a42115b0d#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Lempelse af afstandskrav mellem nedsivningsanlæg og indvindingsboringer\",\"gaeldende_praksis\":\"Lempelse af afstandskravene til indvindingsboringer forudsætter bl.a., at hensynet til vandforsyning og grundvandsbeskyttelse ikke taler imod. Det kan fx være tilfældet ved særligt gunstige geologiske eller andre grundvandsbeskyttende forhold [75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1].\\n\\nNævnet stadfæstede et afslag på lempelse. Nævnet lagde vægt på:\\n- anlæggets meget nære placering ved drikkevandsboringerne,\\n- boringernes ringe dybde (ca. 2,2 m og 9,5 m),\\n- et meget overfladenært grundvandsmagasin, hvor grundvandet strømmede mod boringerne.\\n\\nRisikoen for grundvandsforurening udelukkede herefter lempelse [75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1].\\n\\nUdfaldet afhænger af en konkret vurdering af de geologiske og hydrologiske forhold. Praksis beror på én afgørelse. Udsagnet oplyser ikke anlæggets størrelse, og det kan derfor ikke af input udledes, hvordan sagen forholder sig til klageadgangsbegrænsningen for § 29-afgørelser.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på en afgørelse fra 2013 uden nyere bekræftelse.\",\"ledende\":[\"75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Krav om konkret stillingtagen til betingelserne i nedsivningstilladelser\",\"gaeldende_praksis\":\"Kommunen skal i en nedsivningstilladelse tage udtrykkelig og konkret stilling til, om hver af bekendtgørelsens betingelser (§§ 29 eller 31) er opfyldt, og henvise til relevant dokumentation [59411337-e6ee-418a-8027-f00a42115b0d#rs3].\\n\\nEn tilladelse uden en sådan stillingtagen blev hjemvist [59411337-e6ee-418a-8027-f00a42115b0d#rs3]. Det afgørende var, at tilladelsen helt manglede en konkret vurdering af de enkelte betingelser. Praksis beror på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Linjen bygger alene på en afgørelse fra 2013 uden nyere bekræftelse.\",\"ledende\":[\"59411337-e6ee-418a-8027-f00a42115b0d#rs3\"],\"stoettende\":[],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Afgrænsning af § 29 – 30 PE-grænsen og henvisning til § 31 for større anlæg\",\"gaeldende_praksis\":\"Efter spildevandsbekendtgørelsens § 28 kan tilladelse til nedsivningsanlæg meddeles, hvis betingelserne i §§ 29-31 er opfyldt. Nævnet har lagt til grund, at § 29 alene omfatter husspildevandsanlæg på 30 PE eller derunder. Større anlæg skal vurderes efter betingelserne i § 31. I den konkrete sag drejede det sig om et nedsivningsanlæg på 146 PE, som derfor faldt uden for § 29 [59411337-e6ee-418a-8027-f00a42115b0d#rs1]. Afgørende er anlæggets kapacitet målt i PE. Praksis bygger på én afgørelse, hvor udsagnet har supplerende vægt.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"59411337-e6ee-418a-8027-f00a42115b0d#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klageadgang for kommunens afgørelser efter § 29\",\"gaeldende_praksis\":\"Kommunalbestyrelsens afgørelser efter spildevandsbekendtgørelsens § 29 om nedsivningsanlæg på 30 PE eller derunder kan efter bekendtgørelsens § 33 ikke påklages til anden administrativ myndighed. Nævnet afviser derfor klager over sådanne afgørelser. Det gælder også et afslag på nedsivning af spildevand fra kildesorterende toiletter [f93afe2a-a899-4e3f-b667-b508f95123d4#rs1]. I sagen angik afslaget nedsivning af sorteret urin og/eller fæces svarende til ca. 5 PE pr. enhed fra 89 parceller i en haveforening. Afslaget var begrundet i, at nedsivningen var miljømæssigt uacceptabel. Afgørende for afvisningen er, at afgørelsen henføres under § 29, dvs. at anlægget ligger inden for 30 PE-grænsen. Praksis hviler på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"f93afe2a-a899-4e3f-b667-b508f95123d4#rs1\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Krav om konkret stillingtagen til betingelserne i en nedsivningstilladelse\",\"gaeldende_praksis\":\"Kommunen skal i en nedsivningstilladelse tage udtrykkelig og konkret stilling til, om de enkelte betingelser i spildevandsbekendtgørelsen er opfyldt, med henvisning til relevant dokumentation. En tilladelse uden konkret stillingtagen til de enkelte betingelser i §§ 29 eller 31 blev hjemvist. Kommunen skulle ved den fornyede behandling udtrykkeligt tage stilling til betingelserne i § 31 [59411337-e6ee-418a-8027-f00a42115b0d#rs3]. Praksis er sparsom og bygger på én afgørelse med supplerende vægt.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"59411337-e6ee-418a-8027-f00a42115b0d#rs3\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Lempelse af afstandskrav mellem nedsivningsanlæg og indvindingsboringer\",\"gaeldende_praksis\":\"Lempelse af afstandskravene til indvindingsboringer forudsætter bl.a., at hensynet til vandforsyning og grundvandsbeskyttelse ikke taler imod lempelsen. Det kan fx være tilfældet ved særlig gunstige geologiske eller andre grundvandsbeskyttende forhold. Nævnet stadfæstede et afslag på lempelse, fordi risikoen for grundvandsforurening udelukkede lempelse [75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1]. Afgørende fakta var:\\n- anlæggets meget nære placering ved drikkevandsboringerne\\n- boringernes ringe dybde (ca. 2,2 m og 9,5 m)\\n- et meget overfladenært grundvandsmagasin\\n- grundvandsstrømning rettet mod boringerne\\n\\nUdfaldet beror på en konkret vurdering af de hydrogeologiske forhold. Praksis bygger på én central afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Afgrænsning af § 29 til anlæg på 30 PE eller derunder og begrænset klageadgang",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at spildevandsbekendtgørelsens § 29 kun gælder nedsivningsanlæg for husspildevand på 30 PE eller derunder. Større anlæg skal vurderes efter betingelserne i § 31, mens § 28 er hjemmelsbestemmelsen for tilladelse, når betingelserne i §§ 29-31 er opfyldt [59411337-e6ee-418a-8027-f00a42115b0d#rs1]. Afgørelsen blev hjemvist i en sag om et anlæg på 146 PE, som altså faldt uden for § 29 [59411337-e6ee-418a-8027-f00a42115b0d#rs1].\n\nKommunalbestyrelsens afgørelser efter § 29 kan efter bekendtgørelsens § 33 ikke påklages til anden administrativ myndighed. Nævnet har derfor afvist en klage over et afslag på nedsivning af spildevand fra kildesorterende toiletter [f93afe2a-a899-4e3f-b667-b508f95123d4#rs1]. I den sag svarede nedsivningen til ca. 5 PE pr. enhed (89 parceller i en haveforening), og afslaget var begrundet i miljømæssige hensyn. Det afgørende for afvisningen var, at sagen faldt ind under § 29's størrelsesgrænse [f93afe2a-a899-4e3f-b667-b508f95123d4#rs1].\n\nAnlæggets kapacitet i PE er dermed det afgørende faktum: den bestemmer både, hvilke materielle betingelser der gælder, og om der er klageadgang. Praksis er sparsom. Spørgsmålet om klageadgang beror på én afgørelse.",
+   "titel": "Afgrænsning af § 29 – 30 PE-grænsen og henvisning til § 31 for større anlæg",
+   "gaeldende_praksis": "Efter spildevandsbekendtgørelsens § 28 kan tilladelse til nedsivningsanlæg meddeles, hvis betingelserne i §§ 29-31 er opfyldt. Nævnet har lagt til grund, at § 29 alene omfatter husspildevandsanlæg på 30 PE eller derunder. Større anlæg skal vurderes efter betingelserne i § 31. I den konkrete sag drejede det sig om et nedsivningsanlæg på 146 PE, som derfor faldt uden for § 29 [59411337-e6ee-418a-8027-f00a42115b0d#rs1]. Afgørende er anlæggets kapacitet målt i PE. Praksis bygger på én afgørelse, hvor udsagnet har supplerende vægt.",
    "udvikling": null,
-   "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Praksis bygger på afgørelser fra 2010 og 2013, og der foreligger ingen nyere bekræftelse.",
+   "styrke": "enkeltstaaende",
    "ledende": [
-    "f93afe2a-a899-4e3f-b667-b508f95123d4#rs1",
     "59411337-e6ee-418a-8027-f00a42115b0d#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-db05c8a0c647ea42f771-1",
-   "periode_fra": "2010-10-25",
-   "periode_til": "2013-04-22",
-   "senest_bekraeftet": "2013-04-22",
-   "lovskift_efter": []
+   "id": "pl-db05c8a0c647ea42f771-1"
   },
   {
-   "titel": "Lempelse af afstandskrav mellem nedsivningsanlæg og indvindingsboringer",
-   "gaeldende_praksis": "Lempelse af afstandskravene til indvindingsboringer forudsætter bl.a., at hensynet til vandforsyning og grundvandsbeskyttelse ikke taler imod. Det kan fx være tilfældet ved særligt gunstige geologiske eller andre grundvandsbeskyttende forhold [75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1].\n\nNævnet stadfæstede et afslag på lempelse. Nævnet lagde vægt på:\n- anlæggets meget nære placering ved drikkevandsboringerne,\n- boringernes ringe dybde (ca. 2,2 m og 9,5 m),\n- et meget overfladenært grundvandsmagasin, hvor grundvandet strømmede mod boringerne.\n\nRisikoen for grundvandsforurening udelukkede herefter lempelse [75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1].\n\nUdfaldet afhænger af en konkret vurdering af de geologiske og hydrologiske forhold. Praksis beror på én afgørelse. Udsagnet oplyser ikke anlæggets størrelse, og det kan derfor ikke af input udledes, hvordan sagen forholder sig til klageadgangsbegrænsningen for § 29-afgørelser.",
+   "titel": "Klageadgang for kommunens afgørelser efter § 29",
+   "gaeldende_praksis": "Kommunalbestyrelsens afgørelser efter spildevandsbekendtgørelsens § 29 om nedsivningsanlæg på 30 PE eller derunder kan efter bekendtgørelsens § 33 ikke påklages til anden administrativ myndighed. Nævnet afviser derfor klager over sådanne afgørelser. Det gælder også et afslag på nedsivning af spildevand fra kildesorterende toiletter [f93afe2a-a899-4e3f-b667-b508f95123d4#rs1]. I sagen angik afslaget nedsivning af sorteret urin og/eller fæces svarende til ca. 5 PE pr. enhed fra 89 parceller i en haveforening. Afslaget var begrundet i, at nedsivningen var miljømæssigt uacceptabel. Afgørende for afvisningen er, at afgørelsen henføres under § 29, dvs. at anlægget ligger inden for 30 PE-grænsen. Praksis hviler på én afgørelse.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger alene på en afgørelse fra 2013 uden nyere bekræftelse.",
    "ledende": [
-    "75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1"
+    "f93afe2a-a899-4e3f-b667-b508f95123d4#rs1"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-db05c8a0c647ea42f771-2",
-   "periode_fra": "2013-04-17",
-   "periode_til": "2013-04-17",
-   "senest_bekraeftet": "2013-04-17",
-   "lovskift_efter": []
+   "id": "pl-db05c8a0c647ea42f771-2"
   },
   {
-   "titel": "Krav om konkret stillingtagen til betingelserne i nedsivningstilladelser",
-   "gaeldende_praksis": "Kommunen skal i en nedsivningstilladelse tage udtrykkelig og konkret stilling til, om hver af bekendtgørelsens betingelser (§§ 29 eller 31) er opfyldt, og henvise til relevant dokumentation [59411337-e6ee-418a-8027-f00a42115b0d#rs3].\n\nEn tilladelse uden en sådan stillingtagen blev hjemvist [59411337-e6ee-418a-8027-f00a42115b0d#rs3]. Det afgørende var, at tilladelsen helt manglede en konkret vurdering af de enkelte betingelser. Praksis beror på én afgørelse.",
+   "titel": "Krav om konkret stillingtagen til betingelserne i en nedsivningstilladelse",
+   "gaeldende_praksis": "Kommunen skal i en nedsivningstilladelse tage udtrykkelig og konkret stilling til, om de enkelte betingelser i spildevandsbekendtgørelsen er opfyldt, med henvisning til relevant dokumentation. En tilladelse uden konkret stillingtagen til de enkelte betingelser i §§ 29 eller 31 blev hjemvist. Kommunen skulle ved den fornyede behandling udtrykkeligt tage stilling til betingelserne i § 31 [59411337-e6ee-418a-8027-f00a42115b0d#rs3]. Praksis er sparsom og bygger på én afgørelse med supplerende vægt.",
    "udvikling": null,
    "styrke": "enkeltstaaende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Linjen bygger alene på en afgørelse fra 2013 uden nyere bekræftelse.",
    "ledende": [
     "59411337-e6ee-418a-8027-f00a42115b0d#rs3"
    ],
    "stoettende": [],
    "afvigende": [],
-   "id": "pl-db05c8a0c647ea42f771-3",
-   "periode_fra": "2013-04-22",
-   "periode_til": "2013-04-22",
-   "senest_bekraeftet": "2013-04-22",
-   "lovskift_efter": []
+   "id": "pl-db05c8a0c647ea42f771-3"
+  },
+  {
+   "titel": "Lempelse af afstandskrav mellem nedsivningsanlæg og indvindingsboringer",
+   "gaeldende_praksis": "Lempelse af afstandskravene til indvindingsboringer forudsætter bl.a., at hensynet til vandforsyning og grundvandsbeskyttelse ikke taler imod lempelsen. Det kan fx være tilfældet ved særlig gunstige geologiske eller andre grundvandsbeskyttende forhold. Nævnet stadfæstede et afslag på lempelse, fordi risikoen for grundvandsforurening udelukkede lempelse [75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1]. Afgørende fakta var:\n- anlæggets meget nære placering ved drikkevandsboringerne\n- boringernes ringe dybde (ca. 2,2 m og 9,5 m)\n- et meget overfladenært grundvandsmagasin\n- grundvandsstrømning rettet mod boringerne\n\nUdfaldet beror på en konkret vurdering af de hydrogeologiske forhold. Praksis bygger på én central afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "75b1cfbf-be9e-494d-9a69-d6ce33a9efa7#rs1"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-db05c8a0c647ea42f771-4"
   }
  ]
 }

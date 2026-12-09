@@ -8,55 +8,61 @@
  },
  "antal_udsagn": 8,
  "input_ids": [
+  "1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1",
   "3c5c37b2-1385-4909-9508-446fa4db6bb8#rs2",
+  "4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2",
+  "452ea0e7-d88d-48df-838f-33ed6e9321af#rs2",
+  "4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs5",
   "6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs4",
   "80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3",
-  "4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs5",
-  "f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4",
-  "452ea0e7-d88d-48df-838f-33ed6e9321af#rs2",
-  "4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2",
-  "1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1"
+  "f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4"
  ],
- "input_hash": "f7500cf1ec1be7bd",
+ "input_hash": "c23eab76c0da6f86",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 3432,
-  "output_tokens": 2470,
+  "input_tokens": 3777,
+  "output_tokens": 2717,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Klager over kommunens tilsynsudøvelse henvises til det kommunale tilsyn (Statsforvaltningen/Ankestyrelsen) og ikke til nævnet\",\"gaeldende_praksis\":\"Nævnet lægger fast til grund, at klager over den måde, kommunen udøver sin tilsynspligt på, ikke kan behandles af nævnet. Klageren henvises i stedet til den myndighed, der fører tilsyn med kommunen efter kommunestyrelseslovens § 47, stk. 1 [3c5c37b2-1385-4909-9508-446fa4db6bb8#rs2] [80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3] [452ea0e7-d88d-48df-838f-33ed6e9321af#rs2] [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1]. Begrundelsen er, at tilsynsspørgsmål efter miljøbeskyttelseslovens kapitel 9 ikke kan påklages til nævnet, jf. § 69, stk. 3 [80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3] [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs5] [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4] [452ea0e7-d88d-48df-838f-33ed6e9321af#rs2]. Det gælder også, når kommunen som led i tilsynet har konstateret et ulovligt forhold efter § 68 og har meddelt et påbud, fx om frakobling fra en spildevandsledning. Et sådant påbud er en tilsynsafgørelse efter § 69, stk. 1, og kan ikke påklages. Ankestyrelsen beslutter selv, om der skal rejses en tilsynssag [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1]. Henvisningen indgår typisk i en afgrænsning af, hvad nævnet kan prøve i en sag om en anden afgørelse. Det gælder i sager om lokalplaner [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs4], tilslutningstilladelser [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs5] og miljøgodkendelser [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4] [452ea0e7-d88d-48df-838f-33ed6e9321af#rs2] [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2]. Afgørende er, om klagepunktet reelt angår kommunens tilsynsudøvelse og ikke den påklagede afgørelse. Eksempler er manglende støjmåling [3c5c37b2-1385-4909-9508-446fa4db6bb8#rs2], overholdelse af vilkår i en eksisterende tilladelse eller godkendelse [80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3] [452ea0e7-d88d-48df-838f-33ed6e9321af#rs2], løbende bortskaffelse af affald [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4] og overholdelse af forpligtelser efter vandløbsloven [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2]. I de fleste afgørelser er henvisningen en supplerende bemærkning. Den er kun central i de to afgørelser fra 2023.\",\"udvikling\":\"I afgørelserne fra 2012 og 2014 henviste nævnet klager over tilsynet til statsforvaltningen [3c5c37b2-1385-4909-9508-446fa4db6bb8#rs2] [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs4]. Fra 2019 henvises der til Ankestyrelsen [80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3] [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1]. Ændringen afspejler alene, hvilken myndighed der fører tilsyn med kommunen. Det er ikke en ændring af nævnets praksis, som har været den samme hele perioden: nævnet prøver ikke tilsynsudøvelsen. I 2023 henvises der desuden til kommunestyrelseslovens § 48 a [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2] [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1].\",\"styrke\":\"fast_praksis\",\"aktualitet\":\"gaeldende\",\"aktualitet_begrundelse\":null,\"ledende\":[\"1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1\",\"452ea0e7-d88d-48df-838f-33ed6e9321af#rs2\",\"3c5c37b2-1385-4909-9508-446fa4db6bb8#rs2\"],\"stoettende\":[\"6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs4\",\"80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3\",\"4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs5\",\"f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4\",\"4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Klager over kommunens tilsynsudøvelse — uden for nævnets kompetence, henvisning til den kommunale tilsynsmyndighed\",\"gaeldende_praksis\":\"Nævnet behandler ikke klager over den måde, kommunen udøver sin tilsynspligt på. Tilsynsspørgsmål kan ikke påklages til nævnet. Klageren henvises i stedet til den myndighed, der fører tilsyn med kommunen [452ea0e7-d88d-48df-838f-33ed6e9321af#rs2] [80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3] [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4] [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs5]. Det gælder også, når kommunen har truffet en konkret tilsynsafgørelse. Et påbud om frakobling, som kommunen har meddelt efter at have konstateret et ulovligt forhold efter miljøbeskyttelseslovens § 68, er en tilsynsafgørelse efter § 69, stk. 1. Den kan ikke påklages, jf. § 69, stk. 3, og nævnet afviser derfor klagen. Ankestyrelsen beslutter selv, om der skal rejses en tilsynssag [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1]. Spørgsmålet opstår typisk på to måder. Enten er en klage i realiteten rettet mod kommunens tilsynsudøvelse, fx manglende støjmåling, og så afvises den [3c5c37b2-1385-4909-9508-446fa4db6bb8#rs2]. Eller klagepunkter om tilsyn indgår i en klage over en påklagelig afgørelse, og så udskiller nævnet tilsynspunkterne og behandler dem ikke. Eksempler er klagepunkter om overholdelse af vilkår i en eksisterende udledningstilladelse eller miljøgodkendelse [80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3] [452ea0e7-d88d-48df-838f-33ed6e9321af#rs2], om løbende bortskaffelse af affald [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4], om tilsyn i en sag om tilslutningstilladelse [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs5] og om virksomheders forurening i en lokalplansag [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs4]. Nævnet henviser også til tilsynsmyndigheden, når det ophæver vilkår som dobbeltregulering, fordi kommunen fører tilsyn efter anden lovgivning [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2]. Afgørende er, om klagepunktet angår kommunens håndhævelse og tilsyn og ikke indholdet af en påklagelig afgørelse.\",\"udvikling\":\"Selve afgrænsningen er uændret. Henvisningsadressen har derimod skiftet. I 2012 og 2014 henviste nævnet til statsforvaltningen eller Statsforvaltningen som tilsynsmyndighed [3c5c37b2-1385-4909-9508-446fa4db6bb8#rs2] [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs4]. Fra 2019 henviser nævnet til Ankestyrelsen [80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3] [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs5] [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4] [452ea0e7-d88d-48df-838f-33ed6e9321af#rs2] [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1].\",\"styrke\":\"fast_praksis\",\"ledende\":[\"1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1\",\"80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3\",\"452ea0e7-d88d-48df-838f-33ed6e9321af#rs2\"],\"stoettende\":[\"3c5c37b2-1385-4909-9508-446fa4db6bb8#rs2\",\"4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs5\",\"6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs4\",\"f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4\",\"4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2\"],\"afvigende\":[]},{\"titel\":\"Vilkår i miljøgodkendelse, der dobbeltregulerer forpligtelser efter vandløbsloven\",\"gaeldende_praksis\":\"Nævnet har ophævet vilkår i en miljøgodkendelse om ansøgers forpligtelser ved ændret afvanding. Begrundelsen var, at risikoen for oversvømmelse af tilstødende arealer reguleres af vandløbsloven, og at forpligtelserne allerede fulgte af den lov. Vilkårene var derfor dobbeltregulering. Det påhviler kommunen som tilsynsmyndighed at påse, at vandløbsloven overholdes, og klager over kommunens tilsyn kan rettes til Ankestyrelsen [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2]. Afgørende var, at forpligtelserne i forvejen fulgte af anden lovgivning, som kommunen fører tilsyn med. Praksis bygger på én afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Klager over kommunens tilsynsudøvelse henvises til det kommunale tilsyn (Statsforvaltningen/Ankestyrelsen) og ikke til nævnet",
-   "gaeldende_praksis": "Nævnet lægger fast til grund, at klager over den måde, kommunen udøver sin tilsynspligt på, ikke kan behandles af nævnet. Klageren henvises i stedet til den myndighed, der fører tilsyn med kommunen efter kommunestyrelseslovens § 47, stk. 1 [3c5c37b2-1385-4909-9508-446fa4db6bb8#rs2] [80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3] [452ea0e7-d88d-48df-838f-33ed6e9321af#rs2] [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1]. Begrundelsen er, at tilsynsspørgsmål efter miljøbeskyttelseslovens kapitel 9 ikke kan påklages til nævnet, jf. § 69, stk. 3 [80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3] [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs5] [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4] [452ea0e7-d88d-48df-838f-33ed6e9321af#rs2]. Det gælder også, når kommunen som led i tilsynet har konstateret et ulovligt forhold efter § 68 og har meddelt et påbud, fx om frakobling fra en spildevandsledning. Et sådant påbud er en tilsynsafgørelse efter § 69, stk. 1, og kan ikke påklages. Ankestyrelsen beslutter selv, om der skal rejses en tilsynssag [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1]. Henvisningen indgår typisk i en afgrænsning af, hvad nævnet kan prøve i en sag om en anden afgørelse. Det gælder i sager om lokalplaner [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs4], tilslutningstilladelser [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs5] og miljøgodkendelser [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4] [452ea0e7-d88d-48df-838f-33ed6e9321af#rs2] [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2]. Afgørende er, om klagepunktet reelt angår kommunens tilsynsudøvelse og ikke den påklagede afgørelse. Eksempler er manglende støjmåling [3c5c37b2-1385-4909-9508-446fa4db6bb8#rs2], overholdelse af vilkår i en eksisterende tilladelse eller godkendelse [80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3] [452ea0e7-d88d-48df-838f-33ed6e9321af#rs2], løbende bortskaffelse af affald [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4] og overholdelse af forpligtelser efter vandløbsloven [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2]. I de fleste afgørelser er henvisningen en supplerende bemærkning. Den er kun central i de to afgørelser fra 2023.",
-   "udvikling": "I afgørelserne fra 2012 og 2014 henviste nævnet klager over tilsynet til statsforvaltningen [3c5c37b2-1385-4909-9508-446fa4db6bb8#rs2] [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs4]. Fra 2019 henvises der til Ankestyrelsen [80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3] [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1]. Ændringen afspejler alene, hvilken myndighed der fører tilsyn med kommunen. Det er ikke en ændring af nævnets praksis, som har været den samme hele perioden: nævnet prøver ikke tilsynsudøvelsen. I 2023 henvises der desuden til kommunestyrelseslovens § 48 a [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2] [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1].",
+   "titel": "Klager over kommunens tilsynsudøvelse — uden for nævnets kompetence, henvisning til den kommunale tilsynsmyndighed",
+   "gaeldende_praksis": "Nævnet behandler ikke klager over den måde, kommunen udøver sin tilsynspligt på. Tilsynsspørgsmål kan ikke påklages til nævnet. Klageren henvises i stedet til den myndighed, der fører tilsyn med kommunen [452ea0e7-d88d-48df-838f-33ed6e9321af#rs2] [80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3] [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4] [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs5]. Det gælder også, når kommunen har truffet en konkret tilsynsafgørelse. Et påbud om frakobling, som kommunen har meddelt efter at have konstateret et ulovligt forhold efter miljøbeskyttelseslovens § 68, er en tilsynsafgørelse efter § 69, stk. 1. Den kan ikke påklages, jf. § 69, stk. 3, og nævnet afviser derfor klagen. Ankestyrelsen beslutter selv, om der skal rejses en tilsynssag [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1]. Spørgsmålet opstår typisk på to måder. Enten er en klage i realiteten rettet mod kommunens tilsynsudøvelse, fx manglende støjmåling, og så afvises den [3c5c37b2-1385-4909-9508-446fa4db6bb8#rs2]. Eller klagepunkter om tilsyn indgår i en klage over en påklagelig afgørelse, og så udskiller nævnet tilsynspunkterne og behandler dem ikke. Eksempler er klagepunkter om overholdelse af vilkår i en eksisterende udledningstilladelse eller miljøgodkendelse [80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3] [452ea0e7-d88d-48df-838f-33ed6e9321af#rs2], om løbende bortskaffelse af affald [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4], om tilsyn i en sag om tilslutningstilladelse [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs5] og om virksomheders forurening i en lokalplansag [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs4]. Nævnet henviser også til tilsynsmyndigheden, når det ophæver vilkår som dobbeltregulering, fordi kommunen fører tilsyn efter anden lovgivning [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2]. Afgørende er, om klagepunktet angår kommunens håndhævelse og tilsyn og ikke indholdet af en påklagelig afgørelse.",
+   "udvikling": "Selve afgrænsningen er uændret. Henvisningsadressen har derimod skiftet. I 2012 og 2014 henviste nævnet til statsforvaltningen eller Statsforvaltningen som tilsynsmyndighed [3c5c37b2-1385-4909-9508-446fa4db6bb8#rs2] [6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs4]. Fra 2019 henviser nævnet til Ankestyrelsen [80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3] [4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs5] [f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4] [452ea0e7-d88d-48df-838f-33ed6e9321af#rs2] [1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1].",
    "styrke": "fast_praksis",
-   "aktualitet": "gaeldende",
-   "aktualitet_begrundelse": null,
    "ledende": [
     "1a563eb2-d5f1-4a12-87e7-07a583bdb680#rs1",
-    "452ea0e7-d88d-48df-838f-33ed6e9321af#rs2",
-    "3c5c37b2-1385-4909-9508-446fa4db6bb8#rs2"
+    "80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3",
+    "452ea0e7-d88d-48df-838f-33ed6e9321af#rs2"
    ],
    "stoettende": [
-    "6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs4",
-    "80a2d7ec-bcd4-41a0-8bfa-72ec5f1c0eaa#rs3",
+    "3c5c37b2-1385-4909-9508-446fa4db6bb8#rs2",
     "4d199926-d1df-4f5a-9a5f-766e3eff2a1e#rs5",
+    "6a7d292f-af5e-4118-944f-e54d7d7cdb6e#rs4",
     "f050bf8b-7ef5-47d3-a8f6-7cb0021be6a3#rs4",
     "4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2"
    ],
    "afvigende": [],
-   "id": "pl-5e0e64b690765cdca248-1",
-   "periode_fra": "2012-07-02",
-   "periode_til": "2023-09-19",
-   "senest_bekraeftet": "2023-09-19",
-   "lovskift_efter": []
+   "id": "pl-5e0e64b690765cdca248-1"
+  },
+  {
+   "titel": "Vilkår i miljøgodkendelse, der dobbeltregulerer forpligtelser efter vandløbsloven",
+   "gaeldende_praksis": "Nævnet har ophævet vilkår i en miljøgodkendelse om ansøgers forpligtelser ved ændret afvanding. Begrundelsen var, at risikoen for oversvømmelse af tilstødende arealer reguleres af vandløbsloven, og at forpligtelserne allerede fulgte af den lov. Vilkårene var derfor dobbeltregulering. Det påhviler kommunen som tilsynsmyndighed at påse, at vandløbsloven overholdes, og klager over kommunens tilsyn kan rettes til Ankestyrelsen [4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2]. Afgørende var, at forpligtelserne i forvejen fulgte af anden lovgivning, som kommunen fører tilsyn med. Praksis bygger på én afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
+    "4014b116-bfbd-4ef3-91d3-1eebecf5746a#rs2"
+   ],
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-5e0e64b690765cdca248-2"
   }
  ]
 }

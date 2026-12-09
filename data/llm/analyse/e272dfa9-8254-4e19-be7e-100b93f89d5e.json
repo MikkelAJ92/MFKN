@@ -40,7 +40,8 @@
   "udfald": "Stadfæstelse med ændring",
   "projekttype": "autoophugning/miljøbehandling af biler (bilskrotvirksomhed)",
   "klagertyper": [
-   "ukendt"
+   "nabo",
+   "virksomhed"
   ],
   "retsspoergsmaal": [
    {
@@ -154,9 +155,8 @@
     {
      "raw": "dagældende godkendelsesbekendtgørelse bilag 5, afsnit 1 (standardvilkår afsnit 1.4.1, nu 19.4.1)",
      "retsakt_key": "miljøgodkendelsesbekendtgørelsen",
-     "paragraf": null,
-     "key": null,
-     "i_graf": false
+     "paragraf": "bilag 5",
+     "key": "miljøgodkendelsesbekendtgørelsen bilag 5"
     }
    ],
    "henvisninger": {
@@ -231,5 +231,6 @@
     "domme": []
    }
   }
- ]
+ ],
+ "klagertype_kilde": "regex"
 }

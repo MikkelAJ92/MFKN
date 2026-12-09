@@ -8,45 +8,49 @@
  },
  "antal_udsagn": 3,
  "input_ids": [
-  "a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs7",
   "514acdcf-7127-4da0-97df-123b859dd2a1#rs1",
-  "8cd89903-68a7-426d-b3d1-4180aa236d21#rs2"
+  "8cd89903-68a7-426d-b3d1-4180aa236d21#rs2",
+  "a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs7"
  ],
- "input_hash": "957456e33c17134d",
+ "input_hash": "b30a7d4be552cea1",
  "model": "claude-opus-5-5",
- "prompt_version": "praksislinjer-v2",
- "batch_id": "msgbatch_0179kUyFF83fhKhSSEGZtJv2",
+ "prompt_version": "praksis-v2",
+ "batch_id": "msgbatch_01CdDY4tv55X7dftcn92St9V",
  "usage": {
-  "input_tokens": 1542,
-  "output_tokens": 1152,
+  "input_tokens": 1664,
+  "output_tokens": 1666,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 2195
+  "cache_read_input_tokens": 1701
  },
  "stop_reason": "end_turn",
- "oprettet": "2026-12-07T17:58:51",
- "svar_tekst": "{\"linjer\":[{\"titel\":\"Kommunens kompetence som godkendelsesmyndighed over egne eller medejede virksomheder (miljøbeskyttelseslovens § 90)\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at kommunen efter miljøbeskyttelsesloven skal træffe afgørelse og føre tilsyn, også når den selv ejer virksomheden. Kommunens ejerskab eller medejerskab gør den derfor ikke i sig selv inhabil eller uegnet som godkendelsesmyndighed [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs7] [8cd89903-68a7-426d-b3d1-4180aa236d21#rs2]. Det gælder også, når det affald, en ændringsgodkendelse angår, leveres fra anlæg, som kommunen er medejer af. Her er kommunen fortsat rette godkendelsesmyndighed efter princippet i § 90 [8cd89903-68a7-426d-b3d1-4180aa236d21#rs2]. En påstand om, at kommunen muligvis ejer aktier i virksomheden, giver ikke anledning til nærmere undersøgelse, så længe der ikke er konkrete omstændigheder, der giver grund til at formode, at afgørelsen er påvirket af uvedkommende hensyn [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs7]. Afgørende er altså, om der foreligger konkrete holdepunkter for usaglige hensyn. Ejerskabet i sig selv er ikke tilstrækkeligt. I en sag om et bydelsråds klageret fastslog nævnet desuden, at det ikke kan tillægges vægt, at kommunen har godkendt sin egen virksomhed. Det udvider derfor ikke kredsen af klageberettigede myndigheder ud over, hvad der har særlig lovhjemmel [514acdcf-7127-4da0-97df-123b859dd2a1#rs1]. Praksis er sparsom. Alle sager angår Københavns Kommune, og udsagnene har kun supplerende vægt i afgørelserne.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"aktualitet\":\"usikker\",\"aktualitet_begrundelse\":\"Den nyeste afgørelse er fra 2002, og praksis er ikke bekræftet siden.\",\"ledende\":[\"a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs7\",\"8cd89903-68a7-426d-b3d1-4180aa236d21#rs2\"],\"stoettende\":[\"514acdcf-7127-4da0-97df-123b859dd2a1#rs1\"],\"afvigende\":[]}]}",
+ "oprettet": "2026-12-09T19:32:40",
+ "svar_tekst": "{\"linjer\":[{\"titel\":\"Kommunen som godkendelsesmyndighed for virksomheder, den selv ejer eller er medejer af\",\"gaeldende_praksis\":\"Nævnet har lagt til grund, at kommunen efter miljøbeskyttelsesloven er rette myndighed til at træffe afgørelse og føre tilsyn, også når kommunen selv ejer virksomheden [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs7]. Det gælder også, når kommunen er medejer af de anlæg, der leverer det affald, som en godkendelse til en listevirksomhed angår. Kommunens medejerskab af de affaldsforbrændingsanlæg, der leverede slaggen, ændrede således ikke ved kompetencen, jf. princippet i § 90 [8cd89903-68a7-426d-b3d1-4180aa236d21#rs2]. Indsigelser om kommunens habilitet eller ejerskab, fx en mulig aktiebesiddelse, der ikke var oplyst, fører ikke i sig selv til, at kommunen er afskåret fra at behandle sagen. Nævnet har ikke undersøgt sådanne påstande nærmere, når der ikke var omstændigheder, der gav grund til at formode, at afgørelsen var påvirket af uvedkommende hensyn [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs7]. Det afgørende er derfor, om der foreligger konkrete holdepunkter for uvedkommende hensyn, og ikke ejerforholdet som sådan. Praksis er sparsom. Begge afgørelser vedrører Københavns Kommune, og udsagnene har supplerende vægt i de pågældende sager.\",\"udvikling\":null,\"styrke\":\"begyndende\",\"ledende\":[\"8cd89903-68a7-426d-b3d1-4180aa236d21#rs2\",\"a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs7\"],\"stoettende\":[],\"afvigende\":[]},{\"titel\":\"Klageret for bydelsråd – ingen analogi fra kommunalbestyrelsens klageret\",\"gaeldende_praksis\":\"Nævnet har afvist, at et direkte valgt bydelsråd, der ikke er tillagt opgaver efter miljøbeskyttelsesloven, ved analogi kan sidestilles med en kommunalbestyrelse og dermed være klageberettiget efter § 98, stk. 2 [514acdcf-7127-4da0-97df-123b859dd2a1#rs1]. Den gensidige klageret mellem kommunalbestyrelse og amtsråd begrundes i hensynet til koordination og sammenhæng i administrationen af loven. Bydelsrådets repræsentation af lokalbefolkningen og dets høringsret kan ikke i sig selv bære en analogislutning, da klageret for offentlige myndigheder som sådanne kræver særlig lovhjemmel [514acdcf-7127-4da0-97df-123b859dd2a1#rs1]. Afgørende var, at bydelsrådet ikke havde beføjelser efter miljøbeskyttelsesloven og alene havde høringsret. Der var heller ikke ved oprettelsen tilvejebragt særlig lovhjemmel for klageret, i modsætning til Hovedstadens Udviklingsråd. Det blev ikke tillagt vægt, at kommunen havde godkendt sin egen virksomhed [514acdcf-7127-4da0-97df-123b859dd2a1#rs1]. Linjen bygger på en enkelt afgørelse.\",\"udvikling\":null,\"styrke\":\"enkeltstaaende\",\"ledende\":[\"514acdcf-7127-4da0-97df-123b859dd2a1#rs1\"],\"stoettende\":[],\"afvigende\":[]}]}",
  "status": "ok",
  "linjer": [
   {
-   "titel": "Kommunens kompetence som godkendelsesmyndighed over egne eller medejede virksomheder (miljøbeskyttelseslovens § 90)",
-   "gaeldende_praksis": "Nævnet har lagt til grund, at kommunen efter miljøbeskyttelsesloven skal træffe afgørelse og føre tilsyn, også når den selv ejer virksomheden. Kommunens ejerskab eller medejerskab gør den derfor ikke i sig selv inhabil eller uegnet som godkendelsesmyndighed [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs7] [8cd89903-68a7-426d-b3d1-4180aa236d21#rs2]. Det gælder også, når det affald, en ændringsgodkendelse angår, leveres fra anlæg, som kommunen er medejer af. Her er kommunen fortsat rette godkendelsesmyndighed efter princippet i § 90 [8cd89903-68a7-426d-b3d1-4180aa236d21#rs2]. En påstand om, at kommunen muligvis ejer aktier i virksomheden, giver ikke anledning til nærmere undersøgelse, så længe der ikke er konkrete omstændigheder, der giver grund til at formode, at afgørelsen er påvirket af uvedkommende hensyn [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs7]. Afgørende er altså, om der foreligger konkrete holdepunkter for usaglige hensyn. Ejerskabet i sig selv er ikke tilstrækkeligt. I en sag om et bydelsråds klageret fastslog nævnet desuden, at det ikke kan tillægges vægt, at kommunen har godkendt sin egen virksomhed. Det udvider derfor ikke kredsen af klageberettigede myndigheder ud over, hvad der har særlig lovhjemmel [514acdcf-7127-4da0-97df-123b859dd2a1#rs1]. Praksis er sparsom. Alle sager angår Københavns Kommune, og udsagnene har kun supplerende vægt i afgørelserne.",
+   "titel": "Kommunen som godkendelsesmyndighed for virksomheder, den selv ejer eller er medejer af",
+   "gaeldende_praksis": "Nævnet har lagt til grund, at kommunen efter miljøbeskyttelsesloven er rette myndighed til at træffe afgørelse og føre tilsyn, også når kommunen selv ejer virksomheden [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs7]. Det gælder også, når kommunen er medejer af de anlæg, der leverer det affald, som en godkendelse til en listevirksomhed angår. Kommunens medejerskab af de affaldsforbrændingsanlæg, der leverede slaggen, ændrede således ikke ved kompetencen, jf. princippet i § 90 [8cd89903-68a7-426d-b3d1-4180aa236d21#rs2]. Indsigelser om kommunens habilitet eller ejerskab, fx en mulig aktiebesiddelse, der ikke var oplyst, fører ikke i sig selv til, at kommunen er afskåret fra at behandle sagen. Nævnet har ikke undersøgt sådanne påstande nærmere, når der ikke var omstændigheder, der gav grund til at formode, at afgørelsen var påvirket af uvedkommende hensyn [a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs7]. Det afgørende er derfor, om der foreligger konkrete holdepunkter for uvedkommende hensyn, og ikke ejerforholdet som sådan. Praksis er sparsom. Begge afgørelser vedrører Københavns Kommune, og udsagnene har supplerende vægt i de pågældende sager.",
    "udvikling": null,
    "styrke": "begyndende",
-   "aktualitet": "usikker",
-   "aktualitet_begrundelse": "Den nyeste afgørelse er fra 2002, og praksis er ikke bekræftet siden.",
    "ledende": [
-    "a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs7",
-    "8cd89903-68a7-426d-b3d1-4180aa236d21#rs2"
+    "8cd89903-68a7-426d-b3d1-4180aa236d21#rs2",
+    "a59b55f5-368e-4fa8-8c62-e3e3ef1c73ab#rs7"
    ],
-   "stoettende": [
+   "stoettende": [],
+   "afvigende": [],
+   "id": "pl-d41b5bbf239c1076cb61-1"
+  },
+  {
+   "titel": "Klageret for bydelsråd – ingen analogi fra kommunalbestyrelsens klageret",
+   "gaeldende_praksis": "Nævnet har afvist, at et direkte valgt bydelsråd, der ikke er tillagt opgaver efter miljøbeskyttelsesloven, ved analogi kan sidestilles med en kommunalbestyrelse og dermed være klageberettiget efter § 98, stk. 2 [514acdcf-7127-4da0-97df-123b859dd2a1#rs1]. Den gensidige klageret mellem kommunalbestyrelse og amtsråd begrundes i hensynet til koordination og sammenhæng i administrationen af loven. Bydelsrådets repræsentation af lokalbefolkningen og dets høringsret kan ikke i sig selv bære en analogislutning, da klageret for offentlige myndigheder som sådanne kræver særlig lovhjemmel [514acdcf-7127-4da0-97df-123b859dd2a1#rs1]. Afgørende var, at bydelsrådet ikke havde beføjelser efter miljøbeskyttelsesloven og alene havde høringsret. Der var heller ikke ved oprettelsen tilvejebragt særlig lovhjemmel for klageret, i modsætning til Hovedstadens Udviklingsråd. Det blev ikke tillagt vægt, at kommunen havde godkendt sin egen virksomhed [514acdcf-7127-4da0-97df-123b859dd2a1#rs1]. Linjen bygger på en enkelt afgørelse.",
+   "udvikling": null,
+   "styrke": "enkeltstaaende",
+   "ledende": [
     "514acdcf-7127-4da0-97df-123b859dd2a1#rs1"
    ],
+   "stoettende": [],
    "afvigende": [],
-   "id": "pl-d41b5bbf239c1076cb61-1",
-   "periode_fra": "1998-01-08",
-   "periode_til": "2002-06-26",
-   "senest_bekraeftet": "2002-06-26",
-   "lovskift_efter": []
+   "id": "pl-d41b5bbf239c1076cb61-2"
   }
  ]
 }
