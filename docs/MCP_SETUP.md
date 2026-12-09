@@ -34,7 +34,7 @@ Den færdige database ligger som en dump på branchen `data-dump` i repoet. Den 
 med embeddings til semantisk søgning, analyser, retsspørgsmål, praksislinjer med kvalitetskontrol og principielle
 afgørelser. Du skal ikke køre `mfkn-graph all`, `embed` eller noget med Claude API.
 
-1. Hent og saml dumpen (ca. 300-400 MB; scriptet tjekker kontrolsummer):
+1. Hent og saml dumpen (ca. 1,1 GB, typisk et par minutter; scriptet tjekker kontrolsummer):
 
    ```powershell
    cd $HOME\MFKN
