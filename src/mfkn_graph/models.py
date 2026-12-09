@@ -46,6 +46,8 @@ class AfgoerelseInfo:
     er_principafgoerelse: bool | None
     klagegebyr_tilbagebetales: bool | None = None
     afgjort_af: Literal["formanden", "naevnet"] | None = None
+    udsteder_kode: str | None = None  # normaliseret nævnskode: "MFKN", "NMKN", "NKN", "MKN", ...
+    har_bilag: bool = False  # True hvis API-objektet har vedhæftede dokumenter/bilag
 
 
 @dataclass
@@ -144,6 +146,7 @@ class OmraadeRef:
     nr: str
     navn: str | None
     uddrag: str
+    del_af: list[str] = field(default_factory=list)  # overordnede områdenøgler, fx ["natura2000:162"]
 
 
 @dataclass

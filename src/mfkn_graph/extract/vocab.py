@@ -17,6 +17,8 @@ from dataclasses import dataclass, field
 class UdfaldDef:
     navn: str
     medhold_for_klager: bool | None
+    #: 'realitet' | 'formalitet' | 'processuel' | 'andet'
+    kategori: str = "realitet"
     #: mønstre der kun matches i titlen (i angiven rækkefølge, mest specifikke først)
     titel: tuple[str, ...] = ()
     #: mønstre for verber i nævnets afgørelsessætning (indledning/brødtekst)
@@ -28,9 +30,11 @@ class UdfaldDef:
 _OPS = r"opsættende\s+virkning"
 
 # Rækkefølgen er vigtig: specifikke mønstre først (de "forbruger" den matchede tekst).
+# medhold_for_klager er kun True/False for realitetsudfald (så formalitet og processuelle
+# delafgørelser som opsættende virkning/genoptagelse ikke forvrænger medholdsandelen).
 UDFALD: tuple[UdfaldDef, ...] = (
     UdfaldDef(
-        "Afslag på opsættende virkning", False,
+        "Afslag på opsættende virkning", None, "processuel",
         titel=(
             r"afslag\s+på\s+(?:anmodning\s+om\s+)?(?:at\s+tillægge\s+klage\w*\s+)?(?:(?:ophævelse|bortfald)\s+af\s+)?" + _OPS,
             r"delafgørelse\s+(?:om\s+)?(?:afslag\s+på\s+)?" + _OPS,
@@ -43,7 +47,7 @@ UDFALD: tuple[UdfaldDef, ...] = (
         ),
     ),
     UdfaldDef(
-        "Afslag på genoptagelse", False,
+        "Afslag på genoptagelse", None, "processuel",
         titel=(r"afslag\s+på\s+(?:anmodning\s+om\s+|begæring\s+om\s+)?genoptagelse",),
         verbum=(
             r"meddeler\s+afslag\s+på\s+(?:anmodning\s+om\s+|begæring\s+om\s+)?genoptagelse",
@@ -52,7 +56,7 @@ UDFALD: tuple[UdfaldDef, ...] = (
         ),
     ),
     UdfaldDef(
-        "Opsættende virkning tillagt", True,
+        "Opsættende virkning tillagt", None, "processuel",
         titel=(
             r"(?:tillæggelse\s+af|tilladelse\s+til|tillagt|meddelelse\s+af|med)?\s*" + _OPS,
         ),
@@ -64,12 +68,12 @@ UDFALD: tuple[UdfaldDef, ...] = (
         ),
     ),
     UdfaldDef(
-        "Genoptagelse", None,
+        "Genoptagelse", None, "processuel",
         titel=(r"genoptagelse", r"genoptager"),
         verbum=(r"genoptager\b(?!\s+ikke)", r"imødekommer\s+(?:anmodningen\s+om\s+)?genoptagelse"),
     ),
     UdfaldDef(
-        "Ophævelse og hjemvisning", True,
+        "Ophævelse og hjemvisning", True, "realitet",
         titel=(r"ophævelse\s+og\s+hjemvisning", r"ophævelse\s*/\s*hjemvisning"),
         verbum=(
             r"ophæv(?:er|ede)\b.{0,500}?\bog\s+hjemvis(?:er|te)\b",
@@ -78,7 +82,7 @@ UDFALD: tuple[UdfaldDef, ...] = (
         midt_i_titel=True,
     ),
     UdfaldDef(
-        "Stadfæstelse med ændring", False,
+        "Stadfæstelse med ændring", True, "realitet",
         titel=(
             r"stadfæstelse\s+(?:af\b[^,]*?\s+)?(?:med|og)\s+(?:følgende\s+)?(?:ændring|præcisering|tilføjelse|ændrede)\w*",
             r"delvis\s+stadfæstelse",
@@ -90,48 +94,48 @@ UDFALD: tuple[UdfaldDef, ...] = (
         midt_i_titel=True,
     ),
     UdfaldDef(
-        "Stadfæstelse", False,
+        "Stadfæstelse", False, "realitet",
         titel=(r"stadfæstelse",),
         verbum=(r"stadfæst(?:er|ede)\b", r"tiltræder\b(?:\s+\w+){0,3}\s+afgørelse"),
         midt_i_titel=True,
     ),
     UdfaldDef(
-        "Hjemvisning", True,
+        "Hjemvisning", True, "realitet",
         titel=(r"hjemvisning", r"hjemvist"),
         verbum=(r"hjemvis(?:er|te)\b",),
         midt_i_titel=True,
     ),
     UdfaldDef(
-        "Ophævelse", True,
+        "Ophævelse", True, "realitet",
         titel=(r"ophævelse", r"ophævet"),
         verbum=(r"ophæv(?:er|ede)\b",),
         midt_i_titel=True,
     ),
     UdfaldDef(
-        "Delvist medhold", True,
+        "Delvist medhold", True, "realitet",
         titel=(r"delvist\s+medhold", r"delvis\s+medhold", r"medhold\s+i\s+klagen\s+delvist"),
         verbum=(r"giver\s+delvist\s+medhold", r"giver\s+delvis\s+medhold", r"gav\s+delvist\s+medhold"),
         midt_i_titel=True,
     ),
     UdfaldDef(
-        "Ikke medhold", False,
+        "Ikke medhold", False, "realitet",
         titel=(r"ikke\s+medhold", r"afslag\s+på\s+(?:at\s+give\s+)?medhold"),
         verbum=(r"giver\s+ikke\s+medhold", r"gav\s+ikke\s+medhold", r"kan\s+ikke\s+give\s+(?:klager\w*\s+)?medhold", r"kan\s+ikke\s+tage\s+klagen\s+til\s+følge", r"kan\s+ikke\s+imødekomme\s+klagen", r"giver\s+ikke\s+klager\w*\s+medhold"),
         midt_i_titel=True,
     ),
     UdfaldDef(
-        "Medhold", True,
+        "Medhold", True, "realitet",
         titel=(r"medhold",),
         verbum=(r"(?:giver|kan\s+give)\s+(?:klager\w*\s+)?medhold", r"gav\s+(?:klager\w*\s+)?medhold"),
         midt_i_titel=True,
     ),
     UdfaldDef(
-        "Ændring", True,
+        "Ændring", True, "realitet",
         titel=(r"ændring\s+af\s+(?:afgørelse|kommunens|styrelsens|amtets)", r"ændret\s+afgørelse"),
         verbum=(r"ændr(?:er|ede)\s+(?:\w+\s+){0,3}afgørelse",),
     ),
     UdfaldDef(
-        "Afvisning", None,
+        "Afvisning", None, "formalitet",
         titel=(r"afvisning", r"afvist"),
         verbum=(
             r"afvis(?:er|te)\b",
@@ -142,22 +146,22 @@ UDFALD: tuple[UdfaldDef, ...] = (
         midt_i_titel=True,
     ),
     UdfaldDef(
-        "Nægtelse", None,
+        "Nægtelse", None, "formalitet",
         titel=(r"nægtelse", r"afslag\s+på\s+(?!anmodning\s+om\s+(?:genopt|opsætt))(?:udtræden|at\s+behandle)"),
         verbum=(r"nægter\b",),
     ),
     UdfaldDef(
-        "Ugyldighed", True,
+        "Ugyldighed", True, "realitet",
         titel=(r"ugyldig\w*",),
         verbum=(r"erklærer\b.{0,300}?\bugyldig\w*", r"er\s+ugyldig\b"),
     ),
     UdfaldDef(
-        "Sagen henlagt/bortfaldet", None,
+        "Sagen henlagt/bortfaldet", None, "processuel",
         titel=(r"henlæg\w+", r"bortfald\w*"),
         verbum=(r"henlægger\b", r"henlagde\b", r"sagen\s+er\s+(?:bortfaldet|henlagt)", r"klagen\s+er\s+(?:bortfaldet|trukket)", r"bortfalder\b"),
         midt_i_titel=True,
     ),
-    UdfaldDef("Andet", None),
+    UdfaldDef("Andet", None, "andet"),
 )
 
 #: Passive/upersonlige slutninger i ældre afgørelser ("Klagen afvises.", "Afgørelsen stadfæstes.")
@@ -178,6 +182,7 @@ UDFALD_PASSIV: tuple[tuple[str, str], ...] = (
 
 UDFALD_BY_NAVN: dict[str, UdfaldDef] = {u.navn: u for u in UDFALD}
 MEDHOLD_FOR_KLAGER: dict[str, bool | None] = {u.navn: u.medhold_for_klager for u in UDFALD}
+UDFALD_KATEGORI: dict[str, str] = {u.navn: u.kategori for u in UDFALD}
 
 # Udfald der ophæver/erstatter "svagere" udfald når begge er fundet i samme afgørelse
 UDFALD_DOMINERER: dict[str, tuple[str, ...]] = {
@@ -186,6 +191,28 @@ UDFALD_DOMINERER: dict[str, tuple[str, ...]] = {
     "Delvist medhold": ("Medhold",),
     "Afslag på opsættende virkning": ("Afvisning",),
 }
+
+
+def normalize_udsteder(udsteder: str | None) -> str | None:
+    """Normalisér klagenævnsnavn til fast kode ('MFKN', 'NMKN', 'NKN', 'MKN', 'FKN', 'PKN')."""
+    if not udsteder:
+        return None
+    low = re.sub(r"\s+", " ", udsteder.strip().lower())
+    if low in ("mfkn", "nmkn", "nkn", "mkn", "fkn", "pkn"):
+        return low.upper()
+    if "miljø" in low and "fødevare" in low:
+        return "MFKN"
+    if "natur" in low and "miljø" in low:
+        return "NMKN"
+    if "naturklage" in low:
+        return "NKN"
+    if "miljøklage" in low:
+        return "MKN"
+    if "fødevareklage" in low:
+        return "FKN"
+    if "planklage" in low:
+        return "PKN"
+    return None
 
 #: Nævnets navn som subjekt (flere generationer af klagenævnet)
 NAEVN_RX = (

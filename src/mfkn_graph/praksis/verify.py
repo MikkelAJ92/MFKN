@@ -117,18 +117,25 @@ def berig_bestemmelser(tekster: Iterable[str], graf: bool = True) -> list[dict[s
 
 _JNR = re.compile(r"\b(\d{2}/\d{3,6}|[A-ZÆØÅ]{2,5}-\d{1,3}-\d{3,6})\b")
 _DOM = re.compile(r"\b([CT])\s*[-–]?\s*(\d{1,4})\s*/\s*(\d{2,4})\b", re.I)
+_UFR = re.compile(r"(?<![\wæøåÆØÅ])(?:UfR|U)[. ]?\s?(\d{4})\s?\.\s?(\d{1,4})(/\d)?\s?([HØV])(?![\wæøåÆØÅ])")
 
 
 def parse_henvisninger(tekster: Iterable[str]) -> dict[str, list[str]]:
-    """-> {'jnr': ['23/04985'], 'domme': ['EU:C-461/13']} (kun det der kan genkendes)."""
+    """-> {'jnr': ['23/04985'], 'domme': ['EU:C-461/13', 'UFR:U.2015.123H']} (kun det der kan genkendes)."""
+    from ..extract.refs import norm_eu_sagsnr
+
     jnr: list[str] = []
     domme: list[str] = []
     for t in tekster:
         for m in _DOM.finditer(t):
-            k = f"EU:{m.group(1).upper()}-{m.group(2)}/{m.group(3)}"
+            k = f"EU:{norm_eu_sagsnr(m.group(1), m.group(2), m.group(3))}"
             if k not in domme:
                 domme.append(k)
-        rest = _DOM.sub(" ", t)
+        for m in _UFR.finditer(t):
+            k = f"UFR:U.{m.group(1)}.{m.group(2)}{m.group(3) or ''}{m.group(4)}"
+            if k not in domme:
+                domme.append(k)
+        rest = _UFR.sub(" ", _DOM.sub(" ", t))
         for m in _JNR.finditer(rest):
             if m.group(1) not in jnr:
                 jnr.append(m.group(1))

@@ -83,14 +83,17 @@ værktøjerne: man skal altid kunne gå fra linje → retsspørgsmål → citat 
 (:Retsspoergsmaal {id, spoergsmaal, svar, type, praksisudsagn, afgoerende_fakta[], citat,
                    citat_verificeret, vaegt, model, prompt_version, embedding})
    -[:I_AFGOERELSE]->(:Afgoerelse)
-   -[:VEDROERER]->(:Bestemmelse)
-   -[:HENVISER_TIL]->(:Afgoerelse | :Dom)        (når henvisningen kan løses)
+   -[:DOKUMENTERET_I]->(:Tekstafsnit)            (når verificeret citat genfindes i et afsnit)
+   -[:VEDROERER {metode}]->(:Bestemmelse)
+   -[:CITERER_AFGOERELSE {metode}]->(:Afgoerelse | :ReferenceAfgoerelse)
+   -[:CITERER_DOM {metode}]->(:Dom)
 
 (:Afgoerelse) + properties: analyse_resume, projekttype, klagertyper[], praksisaendring,
                             praksisaendring_begrundelse, analyse_model, analyse_version
+   -[:KLAGET_AF {metode}]->(:KlagerType {navn})
 
 (:Praksislinje {id, titel, gaeldende_praksis, udvikling, styrke, antal_afgoerelser,
-                periode_fra, periode_til, model, opdateret, embedding})
+                periode_fra, periode_til, input_hash, model, opdateret, embedding})
    -[:BASERET_PAA {rolle: 'ledende'|'stoettende'|'afvigende'}]->(:Retsspoergsmaal)
    -[:VEDROERER]->(:Bestemmelse | :Emne)
 ```

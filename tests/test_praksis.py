@@ -200,8 +200,8 @@ class TestVerify:
         assert any(x["key"] is None and x["raw"].startswith("bekendtgørelse") for x in r)
 
     def test_henvisninger(self):
-        assert verify.parse_henvisninger(["21/01234", "C-461/13", "dom C 115/09", "NMK-10-01185"]) == {
-            "jnr": ["21/01234", "NMK-10-01185"], "domme": ["EU:C-461/13", "EU:C-115/09"]}
+        assert verify.parse_henvisninger(["21/01234", "C-461/13", "dom C 0115/2009", "U 2015.123 H", "NMK-10-01185"]) == {
+            "jnr": ["21/01234", "NMK-10-01185"], "domme": ["EU:C-461/13", "EU:C-115/09", "UFR:U.2015.123H"]}
 
     @GRAF
     def test_bestemmelse_findes_i_graf(self):
@@ -645,10 +645,14 @@ class TestLoad:
             s.run("MERGE (a:Afgoerelse {id: 'test-afg-1'}) SET a.jnr = ['99/99999'], a.dato = date('2021-05-05'), "
                   "a.titel = 'Testafgørelse', a.url = 'https://x/test', a.aar = 2021").consume()
             s.run("MERGE (a:Afgoerelse {id: 'test-afg-2'}) SET a.jnr = ['99/99998'], a.dato = date('2023-01-02'), a.titel = 'T2', a.aar = 2023").consume()
+            s.run("MERGE (t:Tekstafsnit {id: 'test-afg-1#0'}) SET t.afgoerelse_id = 'test-afg-1', t.nr = 0, "
+                  "t.sektionstype = 'naevnets_vurdering', t.tekst = $txt "
+                  "WITH t MATCH (a:Afgoerelse {id: 'test-afg-1'}) MERGE (t)-[:I_AFGOERELSE]->(a)", txt=KILDE).consume()
         yield d
         with d.session() as s:
-            s.run("MATCH (n) WHERE (n:Retsspoergsmaal OR n:Praksislinje OR n:Afgoerelse) AND n.id STARTS WITH 'test-' DETACH DELETE n").consume()
+            s.run("MATCH (n) WHERE (n:Retsspoergsmaal OR n:Praksislinje OR n:Afgoerelse OR n:Tekstafsnit) AND n.id STARTS WITH 'test-' DETACH DELETE n").consume()
             s.run("MATCH (n:Praksislinje) WHERE n.gruppe_id STARTS WITH 'test-' DETACH DELETE n").consume()
+            s.run("MATCH (k:KlagerType) WHERE NOT (k)--() DELETE k").consume()
             s.run("MATCH (m:Meta {key:'praksis'}) WHERE NOT EXISTS { MATCH (:Retsspoergsmaal) } DELETE m").consume()
         d.close()
 
@@ -662,24 +666,30 @@ class TestLoad:
             r["analyse"]["praksisaendring"] = {"aendres": r["id"] == "test-afg-2", "begrundelse": "fraviger"}
         linje = {"id": "test-pl-1-1", "titel": "Testlinje", "gaeldende_praksis": "Praksis om støj [test-afg-1#rs1]", "udvikling": None,
                  "styrke": "begyndende", "ledende": ["test-afg-1#rs1"], "stoettende": ["test-afg-2#rs1"], "afvigende": []}
-        grp = {"id": "test-pl-1", "status": "ok", "model": "m", "prompt_version": "v", "gruppe": {"navn": "bestemmelse:miljøbeskyttelsesloven § 33",
-               "type": "bestemmelse", "key": "miljøbeskyttelsesloven § 33", "klynge": None}, "linjer": [linje]}
+        grp = {"id": "test-pl-1", "status": "ok", "model": "m", "prompt_version": "v", "input_hash": "h123",
+               "gruppe": {"navn": "bestemmelse:miljøbeskyttelsesloven § 33", "type": "bestemmelse",
+                          "key": "miljøbeskyttelsesloven § 33", "klynge": None}, "linjer": [linje]}
         an = {"test-afg-1": a1, "test-afg-2": a2, "test-findes-ikke": a3}
         s1 = load.load_praksis(analyser=an, linjer=[grp])
         s2 = load.load_praksis(analyser=an, linjer=[grp])
         assert s1["retsspoergsmaal"] == 3 and s1["afgoerelser"] == 2 and s1["afgoerelser_ikke_i_graf"] == 1
         assert s1["praksislinjer"] == 1 and s1["baseret_paa"] == 2
-        assert s1["henviser_til"] == 1 and {k: v for k, v in s1.items() if k != "sekunder"} == {k: v for k, v in s2.items() if k != "sekunder"}
+        assert s1["vedroerer_bestemmelse"] == 3  # MERGE opretter Bestemmelse selv hvis regex ikke havde den
+        assert s1["klagertyper"] == 2 and s1["dokumenteret_i"] == 2
+        assert s1["citerer_afgoerelse"] == 1 and s1["henviser_til"] == 1
+        assert {k: v for k, v in s1.items() if k != "sekunder"} == {k: v for k, v in s2.items() if k != "sekunder"}
         with graf.session() as s:
             assert s.run("MATCH (r:Retsspoergsmaal) WHERE r.id STARTS WITH 'test-' RETURN count(r) AS n").single()["n"] == 3
             r = s.run("MATCH (r:Retsspoergsmaal {id:'test-afg-1#rs1'})-[:I_AFGOERELSE]->(a) RETURN r, a.analyse_resume AS res, "
                       "a.praksisaendring AS pa, size(r.embedding) AS dim").single()
             assert r["res"] and r["pa"] is False and r["dim"] > 100 and r["r"]["citat_verificeret"] is True
+            assert s.run("MATCH (:Afgoerelse {id:'test-afg-1'})-[:KLAGET_AF]->(k:KlagerType) RETURN k.navn AS n").single()["n"] == "nabo"
+            assert s.run("MATCH (:Retsspoergsmaal {id:'test-afg-1#rs1'})-[:DOKUMENTERET_I]->(t:Tekstafsnit) RETURN t.id AS id").single()["id"] == "test-afg-1#0"
             assert s.run("MATCH (p:Praksislinje {id:'test-pl-1-1'})-[x:BASERET_PAA]->(r) RETURN x.rolle AS rolle ORDER BY rolle").data() \
                 == [{"rolle": "ledende"}, {"rolle": "stoettende"}]
-            assert s.run("MATCH (:Retsspoergsmaal {id:'test-afg-1#rs1'})-[:HENVISER_TIL]->(b:Afgoerelse) RETURN b.id AS id").single()["id"] == "test-afg-2"
-            assert s.run("MATCH (p:Praksislinje {id:'test-pl-1-1'}) RETURN p.antal_afgoerelser AS n, toString(p.periode_fra) AS f").single().data() \
-                == {"n": 2, "f": "2021-05-05"}
+            assert s.run("MATCH (:Retsspoergsmaal {id:'test-afg-1#rs1'})-[:CITERER_AFGOERELSE]->(b:Afgoerelse) RETURN b.id AS id").single()["id"] == "test-afg-2"
+            assert s.run("MATCH (p:Praksislinje {id:'test-pl-1-1'}) RETURN p.antal_afgoerelser AS n, toString(p.periode_fra) AS f, p.input_hash AS h").single().data() \
+                == {"n": 2, "f": "2021-05-05", "h": "h123"}
             idx = {r["name"] for r in s.run("SHOW INDEXES YIELD name")}
             assert {"retsspoergsmaal_embedding", "praksislinje_embedding", "retsspoergsmaal_tekst", "praksislinje_tekst"} <= idx
         # genindlæsning med færre retsspørgsmål erstatter de gamle

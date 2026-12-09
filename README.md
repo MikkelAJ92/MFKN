@@ -38,9 +38,9 @@ macOS/Linux: samme trin, men `source .venv/bin/activate`.
 | `mfkn-graph scrape [--full]` | Henter afgørelser til `data/raw/` (inkrementelt; `--full` henter alt) |
 | `mfkn-graph extract` | `data/raw/` → `data/extracted/` (udtræk efter datakontrakten i `models.py`) |
 | `mfkn-graph stats` | Dækningsrapport: hvor stor en andel fik hjemmel, udfald, myndighed … |
-| `mfkn-graph load [--keep]` | Loader i Neo4j. **Sletter eksisterende graf** medmindre `--keep` |
+| `mfkn-graph load [--reset]` | Loader i Neo4j (idempotent `MERGE`, bevarer embeddings og praksislag; `--reset` sletter alt først) |
 | `mfkn-graph export-csv` | CSV-filer til `neo4j-admin database import` |
-| `mfkn-graph all [--full]` | scrape + extract + load |
+| `mfkn-graph all [--full]` | scrape + extract + load + embed |
 
 Forbindelse styres af `NEO4J_URI`, `NEO4J_USER`, `NEO4J_PASSWORD`, `NEO4J_DATABASE`
 (eller `--uri/--user/--password/--database`).
@@ -48,14 +48,23 @@ Forbindelse styres af `NEO4J_URI`, `NEO4J_USER`, `NEO4J_PASSWORD`, `NEO4J_DATABA
 ## Grafen
 
 ```
-(Afgoerelse)-[:I_LOVOMRAADE]->(Lovomraade)
+(Afgoerelse)-[:I_LOVOMRAADE]->(Lovomraade)-[:HOVEDRETSAKT]->(Retsakt)
 (Afgoerelse)-[:HAR_HJEMMEL|HENVISER_TIL]->(Bestemmelse)-[:DEL_AF]->(Retsakt)
 (Afgoerelse)-[:ANVENDER_UDGAVE]->(RetsaktUdgave)-[:UDGAVE_AF]->(Retsakt)
+(Retsakt)-[:AFLOEST_AF]->(Retsakt)
 (Afgoerelse)-[:PAAKLAGET_AFGOERELSE_FRA]->(Myndighed)-[:ER_KOMMUNE]->(Kommune)
 (Afgoerelse)-[:HAR_UDFALD]->(Udfald)          (Afgoerelse)-[:HAR_EMNE]->(Emne)
-(Afgoerelse)-[:CITERER_DOM]->(Dom)            (Afgoerelse)-[:VEDROERER_OMRAADE]->(Omraade)
+(Afgoerelse)-[:CITERER_DOM]->(Dom)            (Afgoerelse)-[:VEDROERER_OMRAADE]->(Omraade)-[:DEL_AF_OMRAADE]->(Omraade)
 (Afgoerelse)-[:CITERER_AFGOERELSE]->(Afgoerelse | ReferenceAfgoerelse)
-(Afgoerelse)-[:I_KOMMUNE]->(Kommune)
+(Afgoerelse)-[:I_KOMMUNE]->(Kommune)          (Afgoerelse)-[:KLAGET_AF]->(KlagerType)
+(Tekstafsnit)-[:I_AFGOERELSE]->(Afgoerelse)
+(Retsspoergsmaal)-[:I_AFGOERELSE]->(Afgoerelse)
+(Retsspoergsmaal)-[:DOKUMENTERET_I]->(Tekstafsnit)
+(Retsspoergsmaal)-[:VEDROERER]->(Bestemmelse)
+(Retsspoergsmaal)-[:CITERER_AFGOERELSE]->(Afgoerelse | ReferenceAfgoerelse)
+(Retsspoergsmaal)-[:CITERER_DOM]->(Dom)
+(Praksislinje)-[:BASERET_PAA {rolle}]->(Retsspoergsmaal)
+(Praksislinje)-[:VEDROERER]->(Bestemmelse | Emne)
 ```
 
 Fuldtekstindeks `afg_tekst` (dansk analyzer) på titel, resumé og tekst.

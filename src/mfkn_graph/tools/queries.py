@@ -133,7 +133,7 @@ def parse_dato(s: Any, slut: bool = False) -> str | None:
 # ---------------------------------------------------------------------------
 
 MYNDIGHEDSTYPER = ["kommune", "styrelse", "direktorat", "region", "amt", "fredningsnaevn", "ministerium", "andet"]
-VOKABULAR_TYPER = ["lovomraader", "emner", "udfald", "myndighedstyper", "retsakter"]
+VOKABULAR_TYPER = ["lovomraader", "emner", "udfald", "myndighedstyper", "retsakter", "klagertyper"]
 
 # Aliaser for lovområder (alt andet løses ved delstreng)
 _LOV_ALIAS = {
@@ -152,10 +152,10 @@ _UDFALD_MEDHOLD = {"medhold for klager", "medhold til klager", "klager fik medho
 def _vocab() -> dict[str, Any]:
     lov = db.read("MATCH (l:Lovomraade) RETURN l.navn AS navn, count{(l)<-[:I_LOVOMRAADE]-()} AS antal "
                   "ORDER BY antal DESC, navn")
-    emner = db.read("MATCH (e:Emne) RETURN e.navn AS navn, count{(e)<-[:HAR_EMNE]-()} AS antal "
+    emner = db.read("MATCH (e:Emne) RETURN e.navn AS navn, e.kategori AS kategori, count{(e)<-[:HAR_EMNE]-()} AS antal "
                     "ORDER BY antal DESC, navn")
     udfald = db.read("MATCH (u:Udfald) RETURN u.navn AS navn, u.medhold_for_klager AS medhold_for_klager, "
-                     "count{(u)<-[:HAR_UDFALD]-()} AS antal ORDER BY antal DESC")
+                     "u.kategori AS kategori, count{(u)<-[:HAR_UDFALD]-()} AS antal ORDER BY antal DESC")
     myn = db.read("MATCH (m:Myndighed) RETURN m.key AS key, m.navn AS navn, m.type AS type, "
                   "count{(m)<-[:PAAKLAGET_AFGOERELSE_FRA]-()} AS antal ORDER BY antal DESC")
     kom = db.read("MATCH (k:Kommune) RETURN k.navn AS navn ORDER BY navn")
@@ -752,10 +752,12 @@ def _vaelg_afsnit(sektioner: list[dict[str, Any]], afsnit: str) -> list[dict[str
 
 def _fmt_hjemmel(h: dict[str, Any]) -> str:
     s = h["bestemmelse"]
-    if h.get("stk"):
-        s += ", stk. " + ", ".join(str(x) for x in h["stk"])
-    if h.get("nr"):
-        s += ", nr. " + ", ".join(str(x) for x in h["nr"])
+    stk = h.get("stk")
+    if stk:
+        s += ", stk. " + (", ".join(str(x) for x in stk) if isinstance(stk, (list, tuple)) else str(stk))
+    nr = h.get("nr")
+    if nr:
+        s += ", nr. " + (", ".join(str(x) for x in nr) if isinstance(nr, (list, tuple)) else str(nr))
     return s
 
 
@@ -768,14 +770,16 @@ def hent_afgoerelse(id: str | None = None, jnr: str | None = None, med_tekst: bo
     base = db.read(f"""
         MATCH (a:Afgoerelse {{id: $id}})
         RETURN {AFG_KORT_RETURN},
-          a.udsteder AS udsteder, a.resume AS resume, a.er_naevnsafgoerelse AS er_naevnsafgoerelse,
-          a.indbragt_for_domstol AS indbragt_for_domstol, a.er_principafgoerelse AS er_principafgoerelse,
-          a.klagegebyr_tilbagebetales AS klagegebyr_tilbagebetales, a.afgjort_af AS afgjort_af,
+          a.udsteder AS udsteder, a.udsteder_kode AS udsteder_kode, a.resume AS resume,
+          a.er_naevnsafgoerelse AS er_naevnsafgoerelse, a.indbragt_for_domstol AS indbragt_for_domstol,
+          a.er_principafgoerelse AS er_principafgoerelse, a.klagegebyr_tilbagebetales AS klagegebyr_tilbagebetales,
+          a.afgjort_af AS afgjort_af, a.har_bilag AS har_bilag,
           size(a.tekst) AS tekst_tegn,
           [(a)-[r:HAR_HJEMMEL]->(b:Bestemmelse) | {{bestemmelse: b.label, stk: r.stk, nr: r.nr}}] AS hjemmel,
           [(a)-[r:HENVISER_TIL]->(b:Bestemmelse) | {{b: b.label, antal: r.antal}}] AS henviser_til,
-          [(a)-[:HENVISER_TIL_RETSAKT]->(x:Retsakt) | x.navn] AS retsakter,
-          [(a)-[r:PAAKLAGET_AFGOERELSE_FRA]->(m:Myndighed) | {{myndighed: m.navn, dato: r.dato, emne: r.emne}}] AS paaklagede,
+          [(a)-[:HENVISER_TIL_RETSAKT]->(x:Retsakt)
+           WHERE NOT EXISTS {{ (a)-[:HAR_HJEMMEL|HENVISER_TIL]->(:Bestemmelse)-[:DEL_AF]->(x) }} | x.navn] AS retsakter,
+          [(a)-[r:PAAKLAGET_AFGOERELSE_FRA]->(m:Myndighed) | {{myndighed: m.navn, dato: r.dato, emne: r.emne, antal: r.antal}}] AS paaklagede,
           [(a)-[:HAR_EMNE]->(e:Emne) | e.navn] AS emner,
           [(a)-[:VEDROERER_OMRAADE]->(o:Omraade) | {{type: o.type, nr: o.nr, navn: o.navn}}] AS omraader,
           [(a)-[:I_KOMMUNE]->(k:Kommune) | k.navn] AS kommuner,
@@ -783,10 +787,12 @@ def hent_afgoerelse(id: str | None = None, jnr: str | None = None, med_tekst: bo
           [(a)-[:ANVENDER_UDGAVE]->(x:RetsaktUdgave) | {{nr: x.key, titel: x.titel}}] AS udgaver
         """, id=afg_id)[0]
     out = afg_kort(base)
-    for k in ("udsteder", "afgjort_af", "er_naevnsafgoerelse", "indbragt_for_domstol", "er_principafgoerelse",
-              "klagegebyr_tilbagebetales"):
+    for k in ("udsteder", "udsteder_kode", "afgjort_af", "er_naevnsafgoerelse", "indbragt_for_domstol",
+              "er_principafgoerelse", "klagegebyr_tilbagebetales"):
         if base.get(k) is not None:
             out[k] = base[k]
+    if base.get("har_bilag"):
+        out["har_bilag"] = True
     if base.get("resume"):
         out["resume"] = afkort(base["resume"], 600)
     slim = bool(afsnit or med_tekst)  # når tekst er bedt om: hold metadata kort, så svaret ikke bliver for stort
@@ -798,7 +804,8 @@ def hent_afgoerelse(id: str | None = None, jnr: str | None = None, med_tekst: bo
             out["henviser_til"].append(f"… +{len(hv) - 15} flere")
         out["retsakter_uden_paragraf"] = base["retsakter"][:10]
     out["paaklagede"] = [
-        {k: (afkort(v, 160) if k == "emne" else v) for k, v in p.items() if v is not None}
+        {k: (afkort(v, 160) if k == "emne" else v) for k, v in p.items()
+         if v is not None and not (k == "antal" and v == 1)}
         for p in base["paaklagede"]][:6]
     out["emner"] = base["emner"]
     out["omraader"] = [{k: v for k, v in o.items() if v} for o in base["omraader"]][: 6 if slim else 12]
@@ -913,15 +920,7 @@ def _begraens(sektioner: list[dict[str, Any]], max_tegn: int) -> tuple[list[dict
 # 4. praksis_for_bestemmelse
 # ---------------------------------------------------------------------------
 
-#: Forkortelser/alias -> Retsakt.key (udover hvad normalize_retsakt kender)
-RETSAKT_ALIAS = {
-    "mbl": "miljøbeskyttelsesloven", "mvl": "miljøvurderingsloven", "vvm": "miljøvurderingsloven",
-    "vvm-loven": "miljøvurderingsloven", "hml": "havmiljøloven", "nbl": "naturbeskyttelsesloven",
-    "husdyrbrugsloven": "husdyrbrugloven", "hbl": "husdyrbrugloven", "jfl": "jordforureningsloven",
-    "vvm-bek": "vvm-bekendtgørelsen", "vvm-bekendtgørelse": "vvm-bekendtgørelsen",
-    "habitatbek": "habitatbekendtgørelsen", "fvl": "forvaltningsloven", "pl": "planloven",
-    "mfkn-loven": "mfkn-loven", "klagenævnsloven": "mfkn-loven",
-}
+from ..extract.law_vocab import KORT_ALIAS as RETSAKT_ALIAS  # noqa: E402
 _STOP = {"i", "af", "jf", "efter", "og", "samt", "eller", "lov", "loven", "lovens", "bekendtgørelse", "bek",
          "stk", "nr", "litra", "den", "det", "til", "for", "om", "paragraf", "artikel", "art", "pkt"}
 _PARA = re.compile(r"(?:§+|paragraf)\s*(\d{1,4})\s?([a-h])?(?![\wæøå])", re.I)
@@ -1196,14 +1195,15 @@ def parse_omraade(tekst: str) -> dict[str, Any]:
 
 _OMRAADE_AFG = f"""
 MATCH (a:Afgoerelse)-[v:VEDROERER_OMRAADE]->(o:Omraade)
-WHERE o.key IN $keys AND ($fra IS NULL OR a.dato >= date($fra)) AND ($til IS NULL OR a.dato <= date($til))
-WITH a, collect(DISTINCT o.key) AS okeys, head(collect(v.uddrag)) AS uddrag
-WITH a, okeys, uddrag ORDER BY a.dato DESC
-WITH collect([a, okeys, uddrag]) AS rows
+WHERE (o.key IN $keys OR EXISTS {{ (o)-[:DEL_AF_OMRAADE]->(p:Omraade) WHERE p.key IN $keys }})
+  AND ($fra IS NULL OR a.dato >= date($fra)) AND ($til IS NULL OR a.dato <= date($til))
+WITH a, collect(DISTINCT o.nr) AS onrs, head(collect(v.uddrag)) AS uddrag
+WITH a, onrs, uddrag ORDER BY a.dato DESC
+WITH collect([a, onrs, uddrag]) AS rows
 WITH size(rows) AS total, rows[0..$limit] AS top
 UNWIND top AS r
-WITH total, r[0] AS a, r[1] AS okeys, r[2] AS uddrag
-RETURN total, okeys, uddrag, {AFG_KORT_RETURN}
+WITH total, r[0] AS a, r[1] AS onrs, r[2] AS uddrag
+RETURN total, onrs, uddrag, {AFG_KORT_RETURN}
 ORDER BY a.dato DESC
 """
 
@@ -1223,12 +1223,9 @@ def praksis_for_omraade(omraade: str, limit: int = DEFAULT_LIMIT, fra_dato: str 
              if (pa["type"] is None or o["type"] == pa["type"])
              and (pa["nr"] is None or str(o["nr"]).upper() == pa["nr"].upper())
              and (nn is None or nn in _norm(o["navn"]))]
-    if not match and pa["nr"] and pa["type"] is None:
-        pass
     if not match:
         navne = [o["navn"] for o in alle if o["navn"]]
         forslag = _forslag(pa["navn"] or omraade, navne) if (pa["navn"] or not pa["nr"]) else []
-        nrs = sorted({f"{o['type']} {o['nr']}" for o in alle if pa["nr"] and o["nr"] and pa["nr"][:1] == str(o["nr"])[:1]})[:8]
         tip = (f" Mente du: {', '.join(repr(f) for f in forslag)}?" if forslag else "")
         raise _Hjaelp(f"Intet område i grafen matcher '{omraade}' (tolket som {pa}).{tip} "
                       "Skriv fx 'Natura 2000 nr. 162', 'H143' (habitatområde), 'F95' (fuglebeskyttelsesområde), "
@@ -1240,18 +1237,17 @@ def praksis_for_omraade(omraade: str, limit: int = DEFAULT_LIMIT, fra_dato: str 
     rows = db.read(_OMRAADE_AFG, keys=[o["key"] for o in match], fra=fra, til=til, limit=limit)
     oms = [{"type": o["type"], "nr": o["nr"], "navn": o["navn"], "antal_afgoerelser": o["antal"]} for o in match]
     if not rows:
-        return _tom(f"Områderne findes i grafen, men ingen afgørelser matcher datoafgrænsningen.", omraader=oms)
-    by_key = {o["key"]: o for o in match}
+        return _tom("Områderne findes i grafen, men ingen afgørelser matcher datoafgrænsningen.", omraader=oms)
     res = []
     for r in rows:
-        res.append(afg_kort(r, omraade=[f"{by_key[k]['nr']}" for k in r["okeys"] if k in by_key],
+        res.append(afg_kort(r, omraade=[str(n) for n in (r["onrs"] or []) if n],
                             uddrag=afkort(r["uddrag"], 260)))
     out = {"omraader": oms, "antal_i_alt": rows[0]["total"], "viser": len(res), "sorteret_efter": "dato (nyeste først)",
            "resultater": res}
     note = []
     if any(o["type"] == "natura2000" for o in match):
-        note.append("Et Natura 2000-område består af habitatområder (H) og fuglebeskyttelsesområder (F), som er "
-                    "separate områdenumre i grafen; søg også på fx 'H143' og 'F95' for at få alle afgørelser.")
+        note.append("Afgørelser der henviser til tilknyttede habitat- (H), fuglebeskyttelses- (F) eller Ramsar-delområder "
+                    "medtages automatisk når sammenhængen er registreret i grafen (DEL_AF_OMRAADE); søg evt. også direkte på H-/F-nr.")
     if rows[0]["total"] > len(res):
         note.append(f"{rows[0]['total'] - len(res)} flere afgørelser; hæv limit eller afgræns med fra_dato.")
     if note:
@@ -1263,7 +1259,7 @@ def praksis_for_omraade(omraade: str, limit: int = DEFAULT_LIMIT, fra_dato: str 
 # 7. statistik
 # ---------------------------------------------------------------------------
 
-DIMENSIONER = ["udfald", "myndighedstype", "myndighed", "emne", "lovomraade", "aar"]
+DIMENSIONER = ["udfald", "myndighedstype", "myndighed", "emne", "lovomraade", "aar", "klagertype"]
 
 _STAT_ROWS = f"""
 MATCH (a:Afgoerelse)
@@ -1272,7 +1268,8 @@ RETURN a.id AS id, a.aar AS aar,
   [(a)-[:HAR_UDFALD]->(u:Udfald) | u.navn] AS udfald,
   [(a)-[:PAAKLAGET_AFGOERELSE_FRA]->(m:Myndighed) | [m.navn, m.type]] AS myn,
   [(a)-[:HAR_EMNE]->(e:Emne) | e.navn] AS emner,
-  [(a)-[:I_LOVOMRAADE]->(l:Lovomraade) | l.navn] AS lov
+  [(a)-[:I_LOVOMRAADE]->(l:Lovomraade) | l.navn] AS lov,
+  [(a)-[:KLAGET_AF]->(kt:KlagerType) | kt.navn] AS klagertyper
 """
 
 _STAT_IDS_TEKST = f"""
@@ -1292,6 +1289,8 @@ def _dim_vaerdier(r: dict[str, Any], dim: str) -> list[str]:
         return list(dict.fromkeys(r["emner"]))
     if dim == "lovomraade":
         return list(dict.fromkeys(r["lov"]))
+    if dim == "klagertype":
+        return list(dict.fromkeys(r.get("klagertyper") or []))
     return [str(r["aar"])] if r["aar"] else []
 
 
@@ -1302,7 +1301,8 @@ def statistik(dimension: str, tekst: str | None = None, lovomraade: str | None =
     """Optællinger pr. dimension med andel afgørelser hvor klager fik medhold."""
     d = _norm(dimension).replace("å", "aa").replace(" ", "")
     d = {"myndigheder": "myndighed", "emner": "emne", "lovomraader": "lovomraade", "år": "aar", "year": "aar",
-         "udfaldene": "udfald", "myndighedstyper": "myndighedstype", "lovområde": "lovomraade"}.get(d, d)
+         "udfaldene": "udfald", "myndighedstyper": "myndighedstype", "lovområde": "lovomraade",
+         "klagertyper": "klagertype", "klager": "klagertype"}.get(d, d)
     if d not in DIMENSIONER:
         forslag = difflib.get_close_matches(d, DIMENSIONER, n=2)
         raise _Hjaelp(f"Ukendt dimension '{dimension}'." + (f" Mente du: {', '.join(forslag)}?" if forslag else "")
@@ -1390,7 +1390,7 @@ def vokabular(type: str = "lovomraader", limit: int = 50) -> dict[str, Any]:
     """Gyldige filterværdier med antal afgørelser."""
     t = _norm(type).replace("å", "aa").replace("ø", "oe").replace("æ", "ae").replace(" ", "")
     t = {"lovomraade": "lovomraader", "emne": "emner", "myndighedstype": "myndighedstyper",
-         "retsakt": "retsakter", "love": "retsakter"}.get(t, t)
+         "retsakt": "retsakter", "love": "retsakter", "klagertype": "klagertyper"}.get(t, t)
     if t not in VOKABULAR_TYPER:
         raise _Hjaelp(f"Ukendt vokabulartype '{type}'. Gyldige: {', '.join(VOKABULAR_TYPER)}.")
     limit = _limit(limit, 50, 200)
@@ -1400,12 +1400,21 @@ def vokabular(type: str = "lovomraader", limit: int = 50) -> dict[str, Any]:
         tip = ("Brug navnet (eller del af det, case-insensitivt) som lovomraade=. 'VVM' = Miljøvurdering af konkrete "
                "projekter. En afgørelse kan have flere lovområder.")
     elif t == "emner":
-        res = [{"navn": r["navn"], "antal": r["antal"]} for r in v["emner"]]
-        tip = "Brug som emne= (delstreng virker, fx 'solcelle', 'støj', 'screening'). Emner er keyword-baserede."
+        res = [
+            {k: v_ for k, v_ in {"navn": r["navn"], "kategori": r.get("kategori"), "antal": r["antal"]}.items() if v_ is not None}
+            for r in v["emner"]
+        ]
+        tip = ("Brug som emne= (delstreng virker, fx 'solcelle', 'støj', 'screening'). Emner er keyword-baserede og "
+               "opdelt i kategori ('afgoerelsestype' vs. 'aktivitet').")
     elif t == "udfald":
-        res = [{"navn": r["navn"], "medhold_for_klager": r["medhold_for_klager"], "antal": r["antal"]}
-               for r in v["udfald"]]
-        tip = ("Brug som udfald= (delstreng virker). 'medhold for klager' samler alle udfald med "
+        res = [
+            {k: v_ for k, v_ in {
+                "navn": r["navn"], "medhold_for_klager": r["medhold_for_klager"],
+                "kategori": r.get("kategori"), "antal": r["antal"],
+            }.items() if k == "medhold_for_klager" or v_ is not None}
+            for r in v["udfald"]
+        ]
+        tip = ("Brug som udfald= (delstreng virker). 'medhold for klager' samler alle realitetsudfald med "
                "medhold_for_klager=true (ophævelse, hjemvisning, ændring, medhold).")
     elif t == "myndighedstyper":
         c: Counter = Counter()
@@ -1417,11 +1426,18 @@ def vokabular(type: str = "lovomraader", limit: int = 50) -> dict[str, Any]:
         top = [m["navn"] for m in v["myn"][:10]]
         tip = ("Myndighedstype bruges i statistik('myndighedstype'). Til filtre bruges myndighedens navn "
                f"(myndighed='Aarhus Kommune'); hyppigste påklagede: {', '.join(top)}.")
+    elif t == "klagertyper":
+        rows = db.read("MATCH (k:KlagerType) RETURN k.navn AS navn, count{(k)<-[:KLAGET_AF]-()} AS antal "
+                       "ORDER BY antal DESC, navn")
+        res = [{"navn": r["navn"], "antal": r["antal"]} for r in rows]
+        tip = ("Klagertyper stammer fra praksistolkningen (LLM) og kan bruges i statistik('klagertype')."
+               if res else "Ingen klagertyper indlæst endnu (kræver mfkn-graph load-praksis).")
     else:  # retsakter
         rows = db.read("MATCH (b:Bestemmelse)<-[:HAR_HJEMMEL|HENVISER_TIL]-(a:Afgoerelse) "
                        "WITH b.retsakt_key AS key, count(DISTINCT a) AS antal, count(DISTINCT b) AS paragraffer "
                        "OPTIONAL MATCH (r:Retsakt {key: key}) "
-                       "RETURN key, r.navn AS navn, r.type AS type, antal, paragraffer ORDER BY antal DESC LIMIT $limit",
+                       "RETURN key, r.navn AS navn, r.type AS type, r.forkortelse AS forkortelse, antal, paragraffer "
+                       "ORDER BY antal DESC LIMIT $limit",
                        limit=limit)
         res = [{k: v_ for k, v_ in r.items() if v_ is not None} for r in rows]
         tip = ("Bestemmelser skrives som '<retsakt> § <nr>' (fx 'mbl § 24 a', 'miljøvurderingsloven § 21', "
@@ -1439,6 +1455,8 @@ _DOM_RE = re.compile(r"\b([CT])\s*[-–]?\s*(\d{1,4})\s*/\s*(\d{2,4})\b", re.I)
 @_safe
 def citerede_domme(dom: str | None = None, limit: int = DEFAULT_LIMIT) -> dict[str, Any]:
     """Uden argument: mest citerede domme. Med `dom` (C-sagsnr., navn eller UfR): afgørelser der citerer den."""
+    from ..extract.refs import norm_eu_sagsnr
+
     limit = _limit(limit)
     if not dom or not dom.strip():
         rows = db.read("MATCH (d:Dom)<-[:CITERER_DOM]-(a:Afgoerelse) "
@@ -1449,7 +1467,7 @@ def citerede_domme(dom: str | None = None, limit: int = DEFAULT_LIMIT) -> dict[s
         return {"antal_i_alt": len(res), "resultater": res,
                 "bemaerkning": "Kald citerede_domme(dom='C-461/13') for at se de afgørelser, der citerer en bestemt dom."}
     m = _DOM_RE.search(dom)
-    sagsnr = f"{m.group(1).upper()}-{int(m.group(2))}/{m.group(3)}" if m else None
+    sagsnr = norm_eu_sagsnr(m.group(1), m.group(2), m.group(3)) if m else None
     doms = db.read("MATCH (d:Dom) WHERE ($sagsnr IS NOT NULL AND d.sagsnr STARTS WITH $sagsnr) "
                    "OR ($sagsnr IS NULL AND (toLower(coalesce(d.navn, '')) CONTAINS $navn "
                    "OR toLower(coalesce(d.ufr, '')) CONTAINS $navn OR toLower(d.sagsnr) CONTAINS $navn)) "
@@ -1555,8 +1573,10 @@ def praksislinjer(bestemmelse: str | None = None, emne: str | None = None, tekst
             raise _Hjaelp(f"Ukendt styrke '{styrke}'. Gyldige: {', '.join(STYRKER)}.")
         beskr["styrke"] = styrker
     where = """($keys IS NULL OR EXISTS { (p)-[:VEDROERER]->(b:Bestemmelse) WHERE b.key IN $keys })
-      AND ($emner IS NULL OR EXISTS { (p)-[:BASERET_PAA]->(:Retsspoergsmaal)-[:I_AFGOERELSE]->(:Afgoerelse)-[:HAR_EMNE]->(e:Emne)
-                                     WHERE e.navn IN $emner })
+      AND ($emner IS NULL
+           OR EXISTS { (p)-[:VEDROERER]->(e0:Emne) WHERE e0.navn IN $emner }
+           OR EXISTS { (p)-[:BASERET_PAA]->(:Retsspoergsmaal)-[:I_AFGOERELSE]->(:Afgoerelse)-[:HAR_EMNE]->(e:Emne)
+                       WHERE e.navn IN $emner })
       AND ($styrker IS NULL OR p.styrke IN $styrker)"""
     par = {"keys": keys, "emner": emner, "styrker": styrker}
     scores: dict[str, float] = {}

@@ -97,28 +97,57 @@ def test_build_graph_resolves_jnr_and_dedupes():
     g = ln.build_graph(make_extractions())
     assert g.nodes["Afgoerelse"]["id-a"]["jnr"] == ["19/00001"]
     assert g.nodes["Afgoerelse"]["id-a"]["aar"] == 2020
+    assert g.nodes["Afgoerelse"]["id-a"]["udsteder_kode"] == "MFKN"
+    assert g.nodes["Afgoerelse"]["id-b"]["udsteder_kode"] == "MFKN"
     # citat til korpus-afgørelse, uløst reference, selv-citat droppet
     assert list(g.rels[("CITERER_AFGOERELSE", "Afgoerelse", "Afgoerelse")]) == [("id-b", "id-a")]
     assert list(g.rels[("CITERER_AFGOERELSE", "Afgoerelse", "ReferenceAfgoerelse")]) == [("id-b", "jnr:10/99999")]
     assert list(g.nodes["ReferenceAfgoerelse"]) == ["jnr:10/99999"]
-    # hjemmel dedupet til ét par, med samlede properties
+    # hjemmel dedupet til ét par, med stk/nr som string[]
     hj = g.rels[("HAR_HJEMMEL", "Afgoerelse", "Bestemmelse")][("id-a", "havmiljøloven § 26")]
-    assert hj["stk"] == "1" and "havmiljølovens § 26" in hj["raw"] and hj["metode"] == "regex/v1"
-    # EU-artikel-nøgle, retsakt-stub og kommune
+    assert hj["stk"] == ["1"] and hj["nr"] == [] and "havmiljølovens § 26" in hj["raw"] and hj["metode"] == "regex/v1"
+    # EU-artikel-nøgle, berigede retsakt-stubs, forkortelse og HOVEDRETSAKT
     assert "habitatdirektivet art. 6" in g.nodes["Bestemmelse"]
-    assert g.nodes["Retsakt"]["habitatdirektivet"]["navn"] == "habitatdirektivet"
+    assert g.nodes["Retsakt"]["habitatdirektivet"]["navn"] == "Habitatdirektivet"
+    assert g.nodes["Retsakt"]["habitatdirektivet"]["type"] == "direktiv"
     assert g.nodes["Retsakt"]["havmiljøloven"]["type"] == "lov"
+    assert g.nodes["Retsakt"]["havmiljøloven"]["forkortelse"] == "HML"
+    assert ("lo-hav", "havmiljøloven") in g.rels[("HOVEDRETSAKT", "Lovomraade", "Retsakt")]
     assert ("slagelse kommune", "Slagelse") in g.rels[("ER_KOMMUNE", "Myndighed", "Kommune")]
     assert g.nodes["Udfald"]["Ophævelse"]["medhold_for_klager"] is True
+    assert g.nodes["Udfald"]["Ophævelse"]["kategori"] == "realitet"
     assert g.nodes["Udfald"]["Stadfæstelse"]["medhold_for_klager"] is False
+    assert g.nodes["Emne"]["klapning/havbundsmateriale"]["kategori"] == "aktivitet"
     assert g.rels[("HAR_EMNE", "Afgoerelse", "Emne")][("id-a", "klapning/havbundsmateriale")]["kilde"] == "titel"
     assert ("BEK-516-2020", "klapbekendtgørelsen") in g.rels[("UDGAVE_AF", "RetsaktUdgave", "Retsakt")]
 
 
+def test_build_graph_multi_paaklaget_omraade_hierarki_og_afloest():
+    a, _b = make_extractions()
+    a.paaklagede.append(
+        PaaklagetRef(MyndighedRef("slagelse kommune", "Slagelse Kommune", "kommune"), "2020-01-15", "screening")
+    )
+    a.omraader.append(
+        OmraadeRef("habitatomraade:H143", "habitatomraade", "H143", "Skælskør", "...", del_af=["natura2000:162"])
+    )
+    a.retsakter.extend([
+        RetsaktRef("vvm-bekendtgørelsen", "VVM-bekendtgørelsen", "bekendtgoerelse", 1),
+        RetsaktRef("miljøvurderingsloven", "Miljøvurderingsloven", "lov", 1),
+    ])
+    g = ln.build_graph([a])
+    pk = g.rels[("PAAKLAGET_AFGOERELSE_FRA", "Afgoerelse", "Myndighed")][("id-a", "slagelse kommune")]
+    assert pk["antal"] == 2 and pk["datoer"] == ["2019-12-01", "2020-01-15"]
+    assert pk["emner"] == ["tilladelse", "screening"]
+    assert ("habitatomraade:H143", "natura2000:162") in g.rels[("DEL_AF_OMRAADE", "Omraade", "Omraade")]
+    assert g.rels[("AFLOEST_AF", "Retsakt", "Retsakt")][("vvm-bekendtgørelsen", "miljøvurderingsloven")]["aar"] == 2017
+
+
 def test_schema_statements_parse():
     stmts = ln.schema_statements()
-    assert len(stmts) >= 20
+    assert len(stmts) >= 25
     assert any("FULLTEXT" in s and "danish" in s for s in stmts)
+    assert any("Meta" in s and "IS UNIQUE" in s for s in stmts)
+    assert any("KlagerType" in s and "IS UNIQUE" in s for s in stmts)
     assert all(s.startswith("CREATE") for s in stmts)
 
 
@@ -134,7 +163,7 @@ def test_export_csv(tmp_path):
     afg = rows("nodes_Afgoerelse.csv")
     assert afg[0][0] == "id:ID(Afgoerelse)"
     assert {"dato:date", "publiceret:datetime", "aar:int", "jnr:string[]", ":LABEL",
-            "er_naevnsafgoerelse:boolean"} <= set(afg[0])
+            "er_naevnsafgoerelse:boolean", "udsteder_kode", "har_bilag:boolean"} <= set(afg[0])
     rec = dict(zip(afg[0], afg[1]))
     assert rec["id:ID(Afgoerelse)"] == "id-a" and rec["jnr:string[]"] == "19/00001"  # dedupet
     assert rec["dato:date"] == "2020-05-04" and rec[":LABEL"] == "Afgoerelse"
@@ -216,6 +245,7 @@ def test_idempotent_and_counts(loaded):
     assert n["Bestemmelse"] == 3 and n["Retsakt"] == 5  # havmiljøloven, miljøbesk., habitat, vandramme, klapbek.
     assert r["CITERER_AFGOERELSE"] == 2
     assert r["I_LOVOMRAADE"] == 3 and r["HAR_UDFALD"] == 2 and r["VEDROERER_OMRAADE"] == 2
+    assert r["HOVEDRETSAKT"] == 2
 
 
 @pytest.mark.neo4j
@@ -224,18 +254,18 @@ def test_citations_and_types(driver, loaded):
                      "RETURN labels(t)[0] AS l, coalesce(t.id, t.key) AS k, r.metode AS m ORDER BY l")
     assert rows == [{"l": "Afgoerelse", "k": "id-a", "m": "regex/v1"},
                     {"l": "ReferenceAfgoerelse", "k": "jnr:10/99999", "m": "regex/v1"}]
-    a = q(driver, "MATCH (a:Afgoerelse {id:'id-a'}) RETURN a.aar AS aar, "
+    a = q(driver, "MATCH (a:Afgoerelse {id:'id-a'}) RETURN a.aar AS aar, a.udsteder_kode AS uk, "
                   "valueType(a.dato) AS dt, valueType(a.publiceret) AS pt, a.jnr AS jnr, toString(a.dato) AS d")[0]
-    assert a["aar"] == 2020 and a["d"] == "2020-05-04" and a["jnr"] == ["19/00001"]
+    assert a["aar"] == 2020 and a["uk"] == "MFKN" and a["d"] == "2020-05-04" and a["jnr"] == ["19/00001"]
     assert a["dt"].startswith("DATE") and a["pt"].startswith("ZONED DATETIME")
-    u = q(driver, "MATCH (u:Udfald) RETURN u.navn AS n, u.medhold_for_klager AS m ORDER BY n")
-    assert u == [{"n": "Ophævelse", "m": True}, {"n": "Stadfæstelse", "m": False}]
+    u = q(driver, "MATCH (u:Udfald) RETURN u.navn AS n, u.medhold_for_klager AS m, u.kategori AS k ORDER BY n")
+    assert u == [{"n": "Ophævelse", "m": True, "k": "realitet"}, {"n": "Stadfæstelse", "m": False, "k": "realitet"}]
     h = q(driver, "MATCH (:Afgoerelse {id:'id-a'})-[r:HAR_HJEMMEL]->(b) RETURN b.key AS k, r.stk AS stk")
-    assert h == [{"k": "havmiljøloven § 26", "stk": "1"}]
+    assert h == [{"k": "havmiljøloven § 26", "stk": ["1"]}]
     k = q(driver, "MATCH (:Myndighed {key:'slagelse kommune'})-[:ER_KOMMUNE]->(k) RETURN k.navn AS n")
     assert k == [{"n": "Slagelse"}]
-    d = q(driver, "MATCH (:Bestemmelse {key:'habitatdirektivet art. 6'})-[:DEL_AF]->(r) RETURN r.key AS k")
-    assert d == [{"k": "habitatdirektivet"}]
+    d = q(driver, "MATCH (:Bestemmelse {key:'habitatdirektivet art. 6'})-[:DEL_AF]->(r) RETURN r.key AS k, r.navn AS n")
+    assert d == [{"k": "habitatdirektivet", "n": "Habitatdirektivet"}]
 
 
 @pytest.mark.neo4j
@@ -249,14 +279,21 @@ def test_fulltext_queryable(driver, loaded):
 
 
 @pytest.mark.neo4j
-def test_resolves_previous_reference(driver):
-    """Loades den citerede afgørelse senere, skal den gamle ReferenceAfgoerelse-kant erstattes."""
+def test_resolves_previous_reference_and_preserves_coalesce(driver):
+    """Loades den citerede afgørelse senere alene, skal ReferenceAfgoerelse-kanten opgraderes til Afgoerelse,
+    og eksisterende ikke-null egenskaber på delte noder (Dom/Omraade) må ikke overskrives med null."""
     a, b = make_extractions()
     ln.load([b], reset=True)
     assert q(driver, "MATCH (r:ReferenceAfgoerelse) RETURN count(r) AS c")[0]["c"] == 2
-    ln.load([a, b])
+    # Inkrementel load af kun a: b's gamle ReferenceAfgoerelse til 19/00001 skal opgraderes til a
+    ln.load([a])
     assert q(driver, "MATCH (r:ReferenceAfgoerelse) RETURN count(r) AS c")[0]["c"] == 1
-    assert q(driver, "MATCH (:Afgoerelse)-[r:CITERER_AFGOERELSE]->(:Afgoerelse) RETURN count(r) AS c")[0]["c"] == 1
+    assert q(driver, "MATCH (:Afgoerelse {id:'id-b'})-[r:CITERER_AFGOERELSE]->(:Afgoerelse {id:'id-a'}) RETURN count(r) AS c")[0]["c"] == 1
+    # Indlæs b igen (hvor natura2000:162 har navn=None): a's navn 'Skælskør Fjord' skal bevares
+    ln.load([b])
+    assert q(driver, "MATCH (o:Omraade {key:'natura2000:162'}) RETURN o.navn AS n")[0]["n"] == "Skælskør Fjord"
+    # Genindlæs hele fixturesættet så efterfølgende tests (fx query-tests) ser den fulde graf
+    ln.load(make_extractions(), reset=True)
 
 
 def _strip(text: str) -> str:

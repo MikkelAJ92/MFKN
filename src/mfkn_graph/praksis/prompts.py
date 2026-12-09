@@ -107,10 +107,12 @@ def _liste(xs: list[str] | None) -> str:
 
 def _hjemmel(h: dict[str, Any]) -> str:
     s = h.get("bestemmelse") or ""
-    if h.get("stk"):
-        s += ", stk. " + ", ".join(str(x) for x in h["stk"])
-    if h.get("nr"):
-        s += ", nr. " + ", ".join(str(x) for x in h["nr"])
+    stk = h.get("stk")
+    if stk:
+        s += ", stk. " + (", ".join(str(x) for x in stk) if isinstance(stk, (list, tuple)) else str(stk))
+    nr = h.get("nr")
+    if nr:
+        s += ", nr. " + (", ".join(str(x) for x in nr) if isinstance(nr, (list, tuple)) else str(nr))
     return s
 
 

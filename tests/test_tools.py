@@ -271,10 +271,17 @@ class TestParseBestemmelse:
 
     def test_key_format_matcher_modellen(self):
         from mfkn_graph.models import bestemmelse_key
+        from mfkn_graph.extract.laws import normalize_retsakt
         p = q.parse_bestemmelse("mbl § 24 a")
         assert bestemmelse_key(p["retsakt_key"], p["paragraffer"][0]) == "miljøbeskyttelsesloven § 24 a"
         p = q.parse_bestemmelse("habitatdirektivet artikel 6")
         assert bestemmelse_key(p["retsakt_key"], p["paragraffer"][0]) == "habitatdirektivet art. 6"
+        assert normalize_retsakt("mbl") == ("miljøbeskyttelsesloven", "Miljøbeskyttelsesloven", "lov")
+
+    def test_fmt_hjemmel_liste_og_streng(self):
+        assert q._fmt_hjemmel({"bestemmelse": "mbl § 33", "stk": ["1", "2"], "nr": ["3"]}) == "mbl § 33, stk. 1, 2, nr. 3"
+        # Legacy streng må aldrig splittes tegn for tegn ("12" -> "12", ikke "1, 2")
+        assert q._fmt_hjemmel({"bestemmelse": "mbl § 33", "stk": "12", "nr": "10"}) == "mbl § 33, stk. 12, nr. 10"
 
 
 class TestParseOmraade:

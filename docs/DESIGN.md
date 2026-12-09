@@ -85,31 +85,34 @@ Lokalt via `docker-compose.yml`; alternativt Neo4j Desktop/Aura. Loader bruger d
 
 | Label             | Nøgle (unik)   | Vigtige properties |
 |-------------------|----------------|--------------------|
-| `Afgoerelse`      | `id`           | `titel, dato (date), publiceret (datetime), jnr [str], url, udsteder` (authority: MFKN/NKN/MKN), `resume, tekst` (ren tekst), `er_naevnsafgoerelse, indbragt_for_domstol, er_principafgoerelse, klagegebyr_tilbagebetales, afgjort_af` (`formanden`/`naevnet`/null), `aar` |
-| `Lovomraade`      | `id`           | `navn` |
-| `Retsakt`         | `key`          | `navn, type` (`lov`/`bekendtgoerelse`/`direktiv`/`forordning`/`konvention`/`andet`), `forkortelse` — den abstrakte retsakt, fx `miljøbeskyttelsesloven`, `habitatdirektivet` |
+| `Afgoerelse`      | `id`           | `titel, dato (date), publiceret (datetime), jnr [str], url, udsteder` (råt navn), `udsteder_kode` (`MFKN`/`NMKN`/`NKN`/`MKN`), `resume, tekst` (ren tekst), `er_naevnsafgoerelse, indbragt_for_domstol, er_principafgoerelse, klagegebyr_tilbagebetales, afgjort_af` (`formanden`/`naevnet`/null), `har_bilag`, `aar` |
+| `Lovomraade`      | `id` (`navn` unik) | `navn` |
+| `Retsakt`         | `key`          | `navn, type` (`lov`/`bekendtgoerelse`/`direktiv`/`forordning`/`konvention`/`andet`), `forkortelse` — den abstrakte retsakt, fx `miljøbeskyttelsesloven` (`MBL`), `habitatdirektivet` |
 | `RetsaktUdgave`   | `key`          | `type` (`LBK`/`LOV`/`BEK`/`DIR`), `nummer, dato, titel` — konkret udgave fra fodnoter, fx "Lovbekendtgørelse nr. 5 af 3. januar 2023 om miljøbeskyttelse" |
 | `Bestemmelse`     | `key`          | `retsakt_key, paragraf` (fx `24 a`), `label` (fx `miljøbeskyttelsesloven § 24 a`) — **paragrafniveau**; stk./nr. ligger på relationen |
 | `Myndighed`       | `key`          | `navn, type` (`kommune`/`styrelse`/`direktorat`/`region`/`amt`/`fredningsnaevn`/`ministerium`/`andet`) — den myndighed hvis afgørelse er påklaget |
 | `Kommune`         | `navn`         | (geografisk tilknytning, fra titel/tekst "i X Kommune") |
-| `Udfald`          | `navn`         | kontrolleret vokabular, §4.3 |
-| `Emne`            | `navn`         | kontrolleret taksonomi (sagstype/aktivitet), §4.4 |
+| `Udfald`          | `navn`         | kontrolleret vokabular, §4.3 (`medhold_for_klager`, `kategori`: `realitet`/`formalitet`/`processuel`/`andet`) |
+| `Emne`            | `navn`         | kontrolleret taksonomi (sagstype/aktivitet), §4.4 (`kategori`: `afgoerelsestype`/`aktivitet`) |
 | `Dom`             | `key`          | `domstol` (`EU-Domstolen`/`Højesteret`/`Østre Landsret`/`Vestre Landsret`/`byret`/`ukendt`), `sagsnr, dato, navn, ufr` (fx `U.2015.123H`) |
 | `ReferenceAfgoerelse` | `key`      | ekstern/uløst henvisning til anden nævnsafgørelse (`jnr`, `dato`, `udsteder`, `raw`); erstattes af kant til `Afgoerelse` når jnr kan løses |
 | `Omraade`         | `key`          | `type` (`natura2000`/`habitatomraade`/`fuglebeskyttelsesomraade`/`ramsar`/`vandomraade`), `nr, navn` |
+| `KlagerType`      | `navn`         | kontrolleret vokabular fra praksislaget (`nabo`/`forening`/`virksomhed`/`ansoeger`/`myndighed`/`borger`/`ukendt`) |
 
 ### 4.2 Relationer
 
 | Relation | Fra → Til | Properties |
 |----------|-----------|------------|
 | `I_LOVOMRAADE` | Afgoerelse → Lovomraade | – |
-| `HAR_HJEMMEL` | Afgoerelse → Bestemmelse | `stk, nr, raw` — fra indledningen "har truffet afgørelse efter …" |
+| `HOVEDRETSAKT` | Lovomraade → Retsakt | – |
+| `HAR_HJEMMEL` | Afgoerelse → Bestemmelse | `stk [str], nr [str], raw` — fra indledningen "har truffet afgørelse efter …" |
 | `HENVISER_TIL` | Afgoerelse → Bestemmelse | `antal, stk [str], uddrag` — alle §-henvisninger i teksten (aggregeret pr. bestemmelse) |
-| `HENVISER_TIL_RETSAKT` | Afgoerelse → Retsakt | `antal` — retsakt nævnt uden paragraf (fx "vandrammedirektivet") |
+| `HENVISER_TIL_RETSAKT` | Afgoerelse → Retsakt | `antal` — alle eksplicitte omtaler af retsakten i teksten |
 | `ANVENDER_UDGAVE` | Afgoerelse → RetsaktUdgave | `fodnote` |
 | `DEL_AF` | Bestemmelse → Retsakt | – |
 | `UDGAVE_AF` | RetsaktUdgave → Retsakt | – (når titlen kan mappes) |
-| `PAAKLAGET_AFGOERELSE_FRA` | Afgoerelse → Myndighed | `dato, emne` (tekst efter "om …") |
+| `AFLOEST_AF` | Retsakt → Retsakt | `aar` — historisk lov-/retsaktsafløsning |
+| `PAAKLAGET_AFGOERELSE_FRA` | Afgoerelse → Myndighed | `dato, datoer [str], emne, emner [str], antal` |
 | `I_KOMMUNE` | Afgoerelse → Kommune | – |
 | `ER_KOMMUNE` | Myndighed → Kommune | – (for `type=kommune`) |
 | `HAR_UDFALD` | Afgoerelse → Udfald | `raw` |
@@ -117,6 +120,8 @@ Lokalt via `docker-compose.yml`; alternativt Neo4j Desktop/Aura. Loader bruger d
 | `CITERER_DOM` | Afgoerelse → Dom | `praemis, uddrag` |
 | `CITERER_AFGOERELSE` | Afgoerelse → Afgoerelse \| ReferenceAfgoerelse | `raw, uddrag` |
 | `VEDROERER_OMRAADE` | Afgoerelse → Omraade | `uddrag` |
+| `DEL_AF_OMRAADE` | Omraade → Omraade | – (habitat-/fuglebeskyttelses-/Ramsar-delområde → Natura 2000-område) |
+| `KLAGET_AF` | Afgoerelse → KlagerType | `metode` (udfyldes af praksislaget) |
 
 Alle udtrukne relationer bærer desuden `metode` (fx `regex/v1`) så senere LLM-baseret berigelse
 kan skelnes og evalueres separat.
@@ -132,8 +137,9 @@ En afgørelse kan have flere udfald (flere påklagede afgørelser).
 `Opsættende virkning tillagt`, `Afslag på genoptagelse`, `Genoptagelse`, `Nægtelse`, `Ugyldighed`,
 `Sagen henlagt/bortfaldet`, `Andet`.
 
-Afledt property på `Udfald`: `medhold_for_klager` (bool/null) — ophævelse/hjemvisning/ændring/medhold = true;
-stadfæstelse/ikke medhold = false; afvisning m.fl. = null.
+Afledte properties på `Udfald`:
+- `kategori`: `realitet` / `formalitet` / `processuel` / `andet`.
+- `medhold_for_klager` (bool/null) — kun sat for realitetsudfald: ophævelse/hjemvisning/ændring/stadfæstelse med ændring/ugyldighed/medhold = `true`; stadfæstelse/ikke medhold = `false`; formalitet og processuelle delafgørelser (afvisning, opsættende virkning, genoptagelse, henlæggelse m.fl.) = `null`.
 
 ### 4.4 Emne-taksonomi (v1, keyword-baseret)
 
@@ -215,19 +221,30 @@ som ekstra relationer med `metode: "llm/<model>"`, så v1-grafen er uændret.
 
 ## 7. Neo4j-skema
 
+Det samlede skema for både kernegraf, semantisk søgning (`Tekstafsnit`, `Meta`) og
+praksis-laget (`KlagerType`, `Retsspoergsmaal`, `Praksislinje`) ligger i
+`src/mfkn_graph/graph/schema.cypher` (én sandhedskilde):
+
 ```cypher
 CREATE CONSTRAINT afg_id IF NOT EXISTS FOR (n:Afgoerelse) REQUIRE n.id IS UNIQUE;
--- tilsvarende unikke constraints for Lovomraade.id, Retsakt.key, RetsaktUdgave.key, Bestemmelse.key,
--- Myndighed.key, Kommune.navn, Udfald.navn, Emne.navn, Dom.key, ReferenceAfgoerelse.key, Omraade.key
+-- tilsvarende unikke constraints for Lovomraade.id/navn, Retsakt.key, RetsaktUdgave.key,
+-- Bestemmelse.key, Myndighed.key, Kommune.navn, Udfald.navn, Emne.navn, Dom.key,
+-- ReferenceAfgoerelse.key, Omraade.key, KlagerType.navn, Tekstafsnit.id,
+-- Retsspoergsmaal.id, Praksislinje.id og Meta.key
 CREATE INDEX afg_dato IF NOT EXISTS FOR (n:Afgoerelse) ON (n.dato);
-CREATE INDEX afg_jnr  IF NOT EXISTS FOR (n:Afgoerelse) ON (n.jnr);
+CREATE INDEX afg_udsteder_kode IF NOT EXISTS FOR (n:Afgoerelse) ON (n.udsteder_kode);
 CREATE FULLTEXT INDEX afg_tekst IF NOT EXISTS FOR (n:Afgoerelse) ON EACH [n.titel, n.tekst]
   OPTIONS {indexConfig: {`fulltext.analyzer`: 'danish'}};
+-- dertil range-indekser på bl.a. Dom.ufr, Omraade.type, Udfald.kategori, Emne.kategori,
+-- Tekstafsnit.(afgoerelse_id, sektionstype), Retsspoergsmaal og Praksislinje samt danske
+-- fulltext-indekser på Tekstafsnit, Retsspoergsmaal og Praksislinje.
 ```
 
-Loader-rækkefølge: constraints → stamnoder (Lovomraade, Udfald, Emne) → Afgoerelse → øvrige noder
-og relationer pr. type → løsning af `CITERER_AFGOERELSE` via jnr. Hele load er idempotent
-(`MERGE`), og `--reset` sletter alt først.
+Loader-rækkefølge: constraints & indekser → stamnoder (`Lovomraade`, `Udfald`, `Emne`) →
+`Afgoerelse` → øvrige noder og relationer pr. type (inkl. `HOVEDRETSAKT`, `AFLOEST_AF` og
+`DEL_AF_OMRAADE`) → løsning og opgradering af `ReferenceAfgoerelse` → `CITERER_AFGOERELSE`
+via jnr. Hele load er som standard idempotent (`MERGE`) uden at slette embeddings/LLM-lag;
+`--reset` sletter databasen først.
 
 ## 8. Repo-struktur
 

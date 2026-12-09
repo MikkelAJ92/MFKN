@@ -13,7 +13,10 @@ def _neo4j_args(p: argparse.ArgumentParser) -> None:
     p.add_argument("--user", default=config.NEO4J_USER)
     p.add_argument("--password", default=config.NEO4J_PASSWORD)
     p.add_argument("--database", default=config.NEO4J_DATABASE)
-    p.add_argument("--keep", action="store_true", help="slet IKKE eksisterende graf før load")
+    p.add_argument("--reset", action="store_true",
+                   help="slet HELE databasen (inkl. Tekstafsnit og praksislag) før load")
+    p.add_argument("--keep", action="store_true",
+                   help="(default) bevar eksisterende graf, embeddings og praksislag")
 
 
 def _llm_args(p: argparse.ArgumentParser) -> None:
@@ -93,7 +96,7 @@ def main(argv: list[str] | None = None) -> int:
         print("Extract:", extract_all())
     if a.cmd in ("load", "all"):
         from .graph.load_neo4j import load_dir
-        res = load_dir(uri=a.uri, user=a.user, password=a.password, database=a.database, reset=not a.keep)
+        res = load_dir(uri=a.uri, user=a.user, password=a.password, database=a.database, reset=a.reset and not a.keep)
         print("Load – noder:", res.get("noder"))
         print("Load – relationer:", res.get("relationer"))
         print(f"Åbn http://localhost:7474 og log ind som {a.user}.")

@@ -210,7 +210,7 @@ def praksis_for_omraade(
     Ramsar eller vandområde. Brug til 'hvad har nævnet afgjort om Vadehavet / Natura 2000 nr. 162 / vandområde 206'.
 
     omraade: 'Natura 2000 nr. 162', 'H143', 'F95', 'vandområde 206', 'Ramsar 27' eller (del af) navnet, fx 'Vadehavet'.
-      Et Natura 2000-område består af H- og F-områder med egne numre; søg også på dem for fuld dækning.
+      Tilknyttede H-/F-/Ramsar-delområder medtages automatisk når DEL_AF_OMRAADE-koblingen er registreret i grafen.
     fra_dato / til_dato: 'ÅÅÅÅ' eller 'ÅÅÅÅ-MM-DD'. limit: 1-50 (standard 10).
     Nyeste først, med uddrag af det sted i teksten hvor området nævnes."""
     return queries.praksis_for_omraade(omraade, limit, fra_dato, til_dato)
@@ -230,14 +230,15 @@ def statistik(
     limit: int = 25,
 ) -> dict[str, Any]:
     """Optællinger over afgørelser, opdelt på en dimension, evt. afgrænset med de samme filtre som soeg_afgoerelser.
-    Giver antal og andel hvor klager fik medhold (ophævelse/hjemvisning/ændring) af de afgjorte sager. Brug til 'hvor
-    ofte ophæves ...', 'udvikling over tid', 'hvilke myndigheder får flest ophævelser'.
+    Giver antal og andel hvor klager fik medhold (ophævelse/hjemvisning/ændring) af de afgjorte realitetssager. Brug til
+    'hvor ofte ophæves ...', 'udvikling over tid', 'hvilke myndigheder får flest ophævelser'.
 
-    dimension: 'udfald' | 'myndighedstype' (kommune, styrelse, amt ...) | 'myndighed' | 'emne' | 'lovomraade' | 'aar'.
+    dimension: 'udfald' | 'myndighedstype' (kommune, styrelse, amt ...) | 'myndighed' | 'emne' | 'lovomraade' | 'aar'
+      | 'klagertype' (kræver indlæst praksistolkning).
     Filtre: tekst (fuldtekst), lovomraade, emne, udfald, myndighed, kommune, fra_dato, til_dato — som i soeg_afgoerelser.
     limit: maks. rækker (standard 25; 'aar' viser alle).
     Eksempel: statistik('udfald', myndighed='Miljøstyrelsen', emne='klapning').
-    Afvisninger tæller ikke med i medhold-andelen. Tallene gælder dette korpus og er regex-udtrukket."""
+    Afvisninger og processuelle afgørelser tæller ikke med i medhold-andelen. Tallene gælder dette korpus."""
     return queries.statistik(dimension, tekst, lovomraade, emne, udfald, myndighed, kommune, fra_dato, til_dato, limit)
 
 
@@ -246,8 +247,8 @@ def vokabular(type: str = "lovomraader", limit: int = 50) -> dict[str, Any]:
     """List gyldige filterværdier med antal afgørelser, så du ikke gætter. Kald denne når et filter afvises eller du
     er i tvivl om hvad et lovområde/emne/udfald hedder.
 
-    type: 'lovomraader' | 'emner' | 'udfald' (med medhold_for_klager-flag) | 'myndighedstyper' | 'retsakter'
-      (love/bekendtgørelser/direktiver med antal afgørelser og nøgle til praksis_for_bestemmelse).
+    type: 'lovomraader' | 'emner' (med kategori) | 'udfald' (med medhold_for_klager og kategori) | 'myndighedstyper'
+      | 'retsakter' (med forkortelse og nøgle til praksis_for_bestemmelse) | 'klagertyper' (hvis praksistolkning er indlæst).
     limit: maks. antal (standard 50)."""
     return queries.vokabular(type, limit)
 

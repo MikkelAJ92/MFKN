@@ -21,6 +21,7 @@ from .extract.laws import extract_laws
 from .extract.outcome import extract_afgjort_af, extract_klagegebyr, extract_udfald
 from .extract.refs import extract_refs
 from .extract.topics import extract_emner
+from .extract.vocab import normalize_udsteder
 from .models import AfgoerelseInfo, Extraction, Lovomraade
 from .parse import clean, parse_body
 
@@ -79,6 +80,7 @@ def extract_one(raw: dict) -> Extraction:
     titel = clean(raw.get("title") or "")
     jnr = [j for j in (raw.get("jnr") or []) if j]
 
+    udsteder = raw.get("authority")
     info = AfgoerelseInfo(
         id=raw["id"],
         titel=titel,
@@ -86,7 +88,7 @@ def extract_one(raw: dict) -> Extraction:
         publiceret=raw.get("published_date"),
         jnr=jnr,
         url=config.RULING_URL.format(id=raw["id"]),
-        udsteder=raw.get("authority"),
+        udsteder=udsteder,
         lovomraader=_lovomraader(raw),
         resume=clean(parse_body(raw.get("abstract")).tekst) if raw.get("abstract") else "",
         tekst=doc.tekst,
@@ -95,6 +97,8 @@ def extract_one(raw: dict) -> Extraction:
         er_principafgoerelse=raw.get("is_principle_ruling"),
         klagegebyr_tilbagebetales=extract_klagegebyr(doc),
         afgjort_af=extract_afgjort_af(doc),
+        udsteder_kode=normalize_udsteder(udsteder),
+        har_bilag=bool(raw.get("documents") or raw.get("attachments")),
     )
     hjemmel, bestemmelser, retsakter, udgaver = extract_laws(doc)
     domme, afgrefs = extract_refs(doc, jnr)
