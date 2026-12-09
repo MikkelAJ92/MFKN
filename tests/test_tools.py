@@ -379,8 +379,9 @@ class TestLignendeMock:
         self._db(monkeypatch)
         called = {}
 
-        def semantic(query, k=10, lovomraade=None, fra_dato=None, til_dato=None, sektionstyper=None, driver=None):
-            called.update(query=query, k=k, sektionstyper=sektionstyper, fra_dato=fra_dato)
+        def semantic(query, k=10, lovomraade=None, fra_dato=None, til_dato=None, sektionstyper=None, driver=None, **extra):
+            called.clear()
+            called.update(query=query, k=k, sektionstyper=sektionstyper, fra_dato=fra_dato, til_dato=til_dato, **extra)
             return [{"afgoerelse_id": "b", "score": 0.9,
                      "uddrag": [{"overskrift": "3. Nævnets vurdering", "sektionstype": "naevnets_vurdering",
                                  "tekst": "x " * 500, "score": 0.9}]},
@@ -393,9 +394,9 @@ class TestLignendeMock:
         assert [x["id"] for x in r["resultater"]] == ["b", "a"]
         assert r["resultater"][0]["score"] == 0.9
         assert len(r["resultater"][0]["uddrag"][0]["tekst"]) < 450
-        assert called["sektionstyper"] == ["naevnets_vurdering"] and called["fra_dato"] == "2020-01-01"
-        r = q.lignende_sager("biogas", kun_naevnets_vurdering=False)
-        assert called["sektionstyper"] is None
+        assert called["sektionstyper"] is None and called["fra_dato"] == "2020-01-01"
+        r = q.lignende_sager("biogas", kun_naevnets_vurdering=True, til_dato="2024")
+        assert called["sektionstyper"] == ["naevnets_vurdering"] and called["til_dato"] == "2024-12-31"
 
     def test_fallback_hvis_modul_mangler(self, monkeypatch):
         monkeypatch.setitem(sys.modules, "mfkn_graph.search.semantic", None)  # import -> ImportError
@@ -407,6 +408,25 @@ class TestLignendeMock:
     def test_tom_beskrivelse(self):
         r = q.lignende_sager("  ")
         assert r["resultater"] == [] and "Beskriv" in r["bemaerkning"]
+
+    def test_ttl_cache_udloeber(self):
+        n = 0
+
+        @q._ttl_cache(ttl=0.02)
+        def fn():
+            nonlocal n
+            n += 1
+            return n
+
+        assert fn() == 1 and fn() == 1
+        fn.cache_clear()
+        assert fn() == 2
+
+    def test_praksis_embed_mismatch_varsles(self, monkeypatch):
+        q.clear_cache()
+        monkeypatch.setattr(q, "_praksis_meta_cache", lambda: {"embedding_model": "anden/model"})
+        msg = q._praksis_embed_mismatch()
+        assert msg and "anden/model" in msg
 
 
 # ---------------------------------------------------------------------------

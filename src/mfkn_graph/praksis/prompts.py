@@ -116,12 +116,23 @@ def _hjemmel(h: dict[str, Any]) -> str:
     return s
 
 
+def _paaklaget_str(p: dict[str, Any]) -> str:
+    myn = p.get("myndighed")
+    datoer = [str(d) for d in (p.get("datoer") or []) if d] or ([str(p["dato"])] if p.get("dato") else [])
+    emner = [str(e) for e in (p.get("emner") or []) if e] or ([str(p["emne"])] if p.get("emne") else [])
+    parts = [myn] if myn else []
+    if datoer:
+        parts.append(f"(afgørelse{'r' if len(datoer) > 1 else ''} af {', '.join(datoer)})")
+    s = " ".join(parts)
+    if emner:
+        s += f" om {'; '.join(emner)}"
+    return s
+
+
 def bygg_bruger_trin1(inp: AnalyseInput) -> str:
     """Brugerbesked: sagsmetadata + tekst i tydelige XML-lignende afsnit."""
     m = inp.metadata
-    paakl = "; ".join(
-        " ".join(x for x in (p.get("myndighed"), f"(afgørelse af {p['dato']})" if p.get("dato") else None) if x)
-        + (f" om {p['emne']}" if p.get("emne") else "") for p in (m.get("paaklagede") or [])) or "—"
+    paakl = "; ".join(x for x in (_paaklaget_str(p) for p in (m.get("paaklagede") or [])) if x) or "—"
     meta = [
         f"Titel: {m.get('titel') or '—'}",
         f"Dato: {m.get('dato') or '—'}",
@@ -149,13 +160,21 @@ def system_blokke(system: str) -> list[dict[str, Any]]:
 
 def bygg_bruger_trin2(gruppe_navn: str, udsagn: list[dict[str, Any]]) -> str:
     """Kompakt input til én gruppe/klynge. udsagn: {id, dato, udfald, spoergsmaal, praksisudsagn, vaegt,
-    citat_verificeret, afgoerende_fakta?}."""
+    citat_verificeret, svar?, type?, afgoerelse_id?, jnr?, praksisaendring?, afgoerende_fakta?}."""
     lines = []
     for u in udsagn:
+        sag = _liste(u.get("jnr")) if u.get("jnr") else (u.get("afgoerelse_id") or u["id"].split("#")[0])
+        typ = f" | type: {u['type']}" if u.get("type") else ""
+        pa = u.get("praksisaendring")
+        pa_txt = ""
+        if isinstance(pa, dict) and pa.get("aendres"):
+            begr = pa.get("begrundelse")
+            pa_txt = f"\n  praksisændring: ja{f' — {begr}' if begr else ''}"
+        svar = f"\n  svar: {u['svar']}" if u.get("svar") else ""
         fakta = f"\n  fakta: {_liste(u.get('afgoerende_fakta'))}" if u.get("afgoerende_fakta") else ""
         lines.append(
-            f"[{u['id']}] {u.get('dato') or '?'} | udfald: {_liste(u.get('udfald'))} | vægt: {u.get('vaegt') or '?'} | "
-            f"citat_verificeret={'ja' if u.get('citat_verificeret') else 'nej'}\n"
-            f"  spørgsmål: {u['spoergsmaal']}\n  udsagn: {u['praksisudsagn']}{fakta}")
+            f"[{u['id']}] sag: {sag} | {u.get('dato') or '?'} | udfald: {_liste(u.get('udfald'))}{typ} | "
+            f"vægt: {u.get('vaegt') or '?'} | citat_verificeret={'ja' if u.get('citat_verificeret') else 'nej'}\n"
+            f"  spørgsmål: {u['spoergsmaal']}{svar}\n  udsagn: {u['praksisudsagn']}{fakta}{pa_txt}")
     return (f"<emne>{gruppe_navn}</emne>\n\n<praksisudsagn antal=\"{len(udsagn)}\">\n" + "\n".join(lines)
             + "\n</praksisudsagn>\n\nSkriv praksislinjerne for dette emne.")

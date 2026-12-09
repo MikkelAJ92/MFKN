@@ -190,6 +190,12 @@ class TestVerify:
         assert not verify.verificer_citat("en … og", KILDE).verificeret
         assert verify.verificer_citat("… klageberettiget, når vedkommende bor tæt …", KILDE).verificeret
         assert verify.verificer_citat("x" * 600, "x" * 600).for_langt
+        # Maks. tegnspænd ved udeladelse ("…"): fjerne dele må ikke godkendes, men nært match ved gentaget frase skal
+        lang = "første del af sætningen " + ("fyldtekst " * 300) + "anden del af sætningen"
+        r_lang = verify.verificer_citat("første del af sætningen … anden del af sætningen", lang)
+        assert not r_lang.verificeret and "fra hinanden" in (r_lang.aarsag or "")
+        lang_gentaget = "første del af sætningen " + ("fyldtekst " * 300) + "første del af sætningen og straks anden del af sætningen"
+        assert verify.verificer_citat("første del af sætningen … anden del af sætningen", lang_gentaget).verificeret
 
     def test_bestemmelser_normaliseres(self):
         r = verify.normaliser_bestemmelser(["mbl § 24 a, stk. 2", "miljøbeskyttelseslovens § 24a", "habitatdirektivet artikel 6, stk. 3",
@@ -278,6 +284,8 @@ class TestEstimat:
     def test_priser(self):
         assert llm.omkostning("claude-opus-5-5", 1e6, 1e6, False)["total_usd"] == 24.0
         assert llm.omkostning("claude-haiku-5-5", 1e6, 1e6, True)["total_usd"] == 0.3
+        assert llm.pris_for("claude-opus-5-5-20260601") == config.LLM_PRISER["claude-opus-5-5"]
+        assert llm.pris_for("claude-opus-4-6") == config.LLM_PRISER["claude-opus-5-5"]
         with pytest.raises(ValueError):
             llm.pris_for("claude-xyz")
 
@@ -565,19 +573,32 @@ class TestTrin2:
 
     def test_hele_trin2_batch(self, miljoe):
         an = {f"a{i}": _an_rec(f"a{i}") for i in range(4)}
+        an["a0"]["analyse"]["praksisaendring"] = {"aendres": True, "begrundelse": "ny linje"}
+        # Læg en forældet gruppefil, som skal ryddes ved fejlfri kørsel
+        stale = llm.llm_dir("praksislinjer", "pl-foraeldet.json")
+        llm.skriv_json(stale, {"id": "pl-foraeldet", "status": "ok", "linjer": []})
+
         def svar(cid):
             return res(cid, message=msg(json.dumps({"linjer": [self._linje(stoettende=["a1#rs1", "a2#rs1"])]})))
         c = FakeClient(svar)
         r = run.praksislinjer(model="claude-sonnet-5-5", yes=True, client=c, analyser=an, sleep=lambda s: None, out=lambda s: None)
-        assert r["koert"] == 1 and r["praksislinjer"] == 1 and not r["fejl"]
+        assert r["koert"] == 1 and r["praksislinjer"] == 1 and r["ryddet"] == 1 and not r["fejl"]
+        assert not stale.exists()
         (reqs,) = c.messages.batches.oprettet.values()
         assert reqs[0]["params"]["output_config"]["effort"] == "high" and reqs[0]["params"]["model"] == "claude-sonnet-5-5"
+        user_txt = reqs[0]["params"]["messages"][0]["content"]
+        assert "sag:" in user_txt and "svar:" in user_txt and "praksisændring: ja — ny linje" in user_txt
         (rec,) = run.laes_praksislinjer()
         assert rec["input_hash"] and rec["model"] == "claude-sonnet-5-5" and rec["linjer"][0]["ledende"] == ["a0#rs1"]
         # inkrementel: samme input -> intet nyt
         c2 = FakeClient(svar)
         r2 = run.praksislinjer(model="claude-sonnet-5-5", yes=True, client=c2, analyser=an, out=lambda s: None)
         assert r2["koert"] == 0 and not c2.messages.batches.oprettet
+        # opdateret indhold på samme id -> input_hash ændres og udløser ny kørsel
+        an["a0"]["analyse"]["retsspoergsmaal"][0]["praksisudsagn"] = "Opdateret praksisudsagn."
+        c3 = FakeClient(svar)
+        r3 = run.praksislinjer(model="claude-sonnet-5-5", yes=True, client=c3, analyser=an, sleep=lambda s: None, out=lambda s: None)
+        assert r3["koert"] == 1
 
     def test_trin2_uden_yes(self, miljoe):
         an = {f"a{i}": _an_rec(f"a{i}") for i in range(4)}
@@ -600,6 +621,7 @@ def test_gennemgang_html(tmp_path):
     h = p.read_text(encoding="utf-8")
     assert 'class="fejl"' in h and 'class="ok"' in h and "&lt;b&gt;opfundet" in h and "<b>opfundet" not in h
     assert h.count('type="radio"') == 6 and "Eksportér vurderinger" in h and 'href="https://x/1"' in h
+    assert f'"mfkn-gennemgang-{prompts.PROMPT_VERSION}"' in h
     assert "http://" not in h.replace("https://x/", "") and "<script src" not in h
 
 
@@ -697,6 +719,13 @@ class TestLoad:
         load.load_praksis(analyser={"test-afg-1": a1b}, linjer=[])
         with graf.session() as s:
             assert s.run("MATCH (r:Retsspoergsmaal) WHERE r.id STARTS WITH 'test-afg-1' RETURN count(r) AS n").single()["n"] == 1
+        # ryd_foraeldede=True fjerner gamle Praksislinje-noder som ikke længere findes i de aktive grupper
+        with graf.session() as s:
+            s.run("MERGE (p:Praksislinje {id: 'test-stale-1'}) SET p.gruppe_id = 'test-stale-grp'").consume()
+        s_ryd = load.load_praksis(analyser={"test-afg-1": a1b}, linjer=[grp], ryd_foraeldede=True)
+        assert s_ryd["praksislinjer_ryddet"] >= 1
+        with graf.session() as s:
+            assert s.run("MATCH (p:Praksislinje {id: 'test-stale-1'}) RETURN count(p) AS n").single()["n"] == 0
 
     def test_vaerktoejer_mod_testdata(self, graf):
         from mfkn_graph.praksis import load
@@ -712,10 +741,13 @@ class TestLoad:
         assert any(x["id"] == "test-pl-2-1" for x in r["resultater"])
         h = q.hent_praksislinje("test-pl-2-1")
         assert h["ledende"][0]["afgoerelse"]["id"] == "test-afg-1" and h["ledende"][0]["citat"]
-        s = q.soeg_retsspoergsmaal(tekst="nabo klageberettiget", kun_verificerede=True)
+        s = q.soeg_retsspoergsmaal(tekst="nabo klageberettiget", kun_verificerede=True, klagertype="nabo")
         assert any(x["id"] == "test-afg-1#rs1" for x in s["resultater"])
+        s_plain = q.soeg_retsspoergsmaal(klagertype="nabo")
+        assert s_plain["antal_i_alt"] >= 1 and any(x["id"] == "test-afg-1#rs1" for x in s_plain["resultater"])
         assert q.hent_afgoerelse(id="00000000-0000-0000-0000-000000000000")["resultater"] == []
         an = q._analyse_for("test-afg-1", slim=False)
         assert an["resume"] and an["retsspoergsmaal"][0]["citat"] and an["retsspoergsmaal"][0]["bestemmelser"]
+        assert an["retsspoergsmaal"][0].get("dokumenteret_i") == ["naevnets_vurdering"]
         assert "citat" not in q._analyse_for("test-afg-1", slim=True)["retsspoergsmaal"][0]
         assert q._analyse_for("test-afg-2", slim=False) is None

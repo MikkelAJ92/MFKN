@@ -24,7 +24,7 @@ dd::after{content:"";display:block}
 """
 
 JS = """
-const KEY='mfkn-gennemgang-v1';
+const KEY=__KEY__;
 let state=JSON.parse(localStorage.getItem(KEY)||'{}');
 function save(){localStorage.setItem(KEY,JSON.stringify(state));upd();}
 function upd(){const n=document.querySelectorAll('.vur').length;
@@ -93,6 +93,9 @@ def gennemgang(ids: list[str] | None = None, ud: str | Path | None = None,
              if i in an]
     q = run.kvalitet(valgt) if valgt else {"retsspoergsmaal": 0, "andel_citater_verificeret": 0, "andel_med_central": 0,
                                            "andel_bestemmelser_i_graf": 0}
+    vers = sorted({str(r.get("prompt_version") or "v1") for r in valgt}) or ["v1"]
+    ls_key = "mfkn-gennemgang-" + "-".join(vers)
+    js = JS.replace("__KEY__", json.dumps(ls_key))
     body = "\n".join(_afg_html(r) for r in valgt)
     html = f"""<!doctype html><html lang="da"><head><meta charset="utf-8"><title>Gennemgang af praksisanalyser</title>
 <style>{CSS}</style></head><body>
@@ -104,7 +107,7 @@ def gennemgang(ids: list[str] | None = None, ud: str | Path | None = None,
 og om citatet understøtter udsagnet. Grøn kant = citatet findes ordret i afgørelsen; rød = det gør det ikke.
 Åbn afgørelsen via titlen for at kontrollere. Vurderinger gemmes i browseren, indtil du eksporterer dem.</p>
 {body}
-<script>{JS}</script></body></html>"""
+<script>{js}</script></body></html>"""
     p = Path(ud) if ud else llm.llm_dir("gennemgang.html")
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(html, encoding="utf-8")

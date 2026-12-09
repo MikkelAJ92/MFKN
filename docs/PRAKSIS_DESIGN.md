@@ -52,10 +52,11 @@ vurdering er ca. 50.000 tokens.
 | `praksisaendring` | Siger afgørelsen eksplicit, at praksis ændres/fraviges? + begrundelse |
 
 **Verifikation i kode** (ikke i modellen):
-- `citat` skal kunne findes ordret i kildeteksten (efter normalisering af mellemrum/bindestreger) →
-  `citat_verificeret: true/false`. Uverificerede udsagn bevares, men markeres og nedprioriteres.
-- `bestemmelser` normaliseres med `extract.laws.normalize_retsakt` → kobles til eksisterende
-  `Bestemmelse`-noder; ukendte bevares som tekst.
+- `citat` skal kunne findes ordret i kildeteksten (efter normalisering af mellemrum/bindestreger; ved
+  udeladelser `…` i rækkefølge og inden for maks. 2.000 tegns spænd) → `citat_verificeret: true/false`.
+  Uverificerede udsagn bevares, men markeres og nedprioriteres.
+- `bestemmelser` normaliseres med `extract.laws.normalize_retsakt` → kobles (via `MERGE`) til
+  `Bestemmelse`-noder med `metode: "llm/<model>"`; ukendte bevares som tekst.
 - Svar der ikke validerer mod skemaet eller ender i `refusal` / `max_tokens` logges og prøves igen.
 
 ### Trin 2 – Praksislinjer (syntese på tværs)
@@ -63,8 +64,10 @@ vurdering er ca. 50.000 tokens.
 1. Gruppér retsspørgsmål efter bestemmelse (for spørgsmål uden bestemmelse: efter emne).
 2. Inden for en gruppe: semantisk klyngedeling (embeddings af `spoergsmaal + praksisudsagn`).
    Store grupper (> ~150 udsagn) deles først efter klynge.
-3. Én LLM-kørsel pr. klynge med kompakt input (id, dato, udfald, spørgsmål, praksisudsagn,
-   citat_verificeret) → en eller flere **praksislinjer**:
+3. Én LLM-kørsel pr. klynge med kompakt input (id, sags-jnr, dato, udfald, type, spørgsmål, svar,
+   praksisudsagn, afgørende fakta, evt. praksisændring, citat_verificeret) → en eller flere
+   **praksislinjer**. `input_hash` beregnes over indholdet (ikke kun id'er), og forældede
+   klyngefiler/`Praksislinje`-noder ryddes automatisk ved fuld genindlæsning:
 
 | Felt | Indhold |
 |---|---|

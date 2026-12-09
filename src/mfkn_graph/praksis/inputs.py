@@ -42,7 +42,7 @@ RETURN a.id AS id, a.titel AS titel, a.dato AS dato, a.jnr AS jnr, a.url AS url,
   [(a)-[:I_LOVOMRAADE]->(l:Lovomraade) | l.navn] AS lovomraader,
   [(a)-[r:HAR_HJEMMEL]->(b:Bestemmelse) | {bestemmelse: b.label, stk: r.stk, nr: r.nr}] AS hjemmel,
   [(a)-[:HAR_UDFALD]->(u:Udfald) | u.navn] AS udfald,
-  [(a)-[r:PAAKLAGET_AFGOERELSE_FRA]->(m:Myndighed) | {myndighed: m.navn, dato: r.dato, emne: r.emne}] AS paaklagede,
+  [(a)-[r:PAAKLAGET_AFGOERELSE_FRA]->(m:Myndighed) | {myndighed: m.navn, dato: r.dato, datoer: r.datoer, emne: r.emne, emner: r.emner}] AS paaklagede,
   [(a)-[:HAR_EMNE]->(e:Emne) | e.navn] AS emner
 """
 _CHUNKS = """

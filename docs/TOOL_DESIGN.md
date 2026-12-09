@@ -47,14 +47,14 @@ Lister er begrænset (default `limit=10`, max 50) og sorteret efter relevans ell
 
 | Værktøj | Parametre | Beskrivelse |
 |---|---|---|
-| `soeg_afgoerelser` | `tekst?, lovomraade?, emne?, udfald?, myndighed?, kommune?, fra_dato?, til_dato?, limit` | Fuldtekst (`afg_tekst`) kombineret med graffiltre. Uden `tekst`: nyeste først. |
-| `lignende_sager` | `beskrivelse, lovomraade?, fra_dato?, kun_naevnets_vurdering=true, limit` | Semantisk søgning i tekstafsnit; aggregeres pr. afgørelse; returnerer bedste afsnit som uddrag. |
+| `soeg_afgoerelser` | `tekst?, lovomraade?, emne?, udfald?, myndighed?, kommune?, klagertype?, fra_dato?, til_dato?, limit` | Fuldtekst (`afg_tekst`) kombineret med graffiltre. Uden `tekst`: nyeste først. |
+| `lignende_sager` | `beskrivelse, lovomraade?, emne?, udfald?, myndighed?, fra_dato?, til_dato?, kun_naevnets_vurdering=false, limit` | Hybrid (semantisk + fuldtekst) søgning i tekstafsnit; aggregeres pr. afgørelse; returnerer bedste afsnit som uddrag. |
 | `hent_afgoerelse` | `id \| jnr, med_tekst=false, afsnit?` | Fuld metadata: hjemmel, påklagede (myndighed, dato, emne), udfald, emner, områder, kommuner, citerede domme, udgaver, citationer ind/ud, sektionsoversigt. `med_tekst` / `afsnit` giver selve teksten (evt. kun én sektion, fx "Nævnets bemærkninger"). |
-| `praksis_for_bestemmelse` | `bestemmelse` (fritekst, fx "mbl § 24 a", "miljøvurderingslovens § 21"), `som_hjemmel=false, fra_dato?, limit` | Normaliserer via `extract.laws.normalize_retsakt`; returnerer antal pr. år, udfaldsfordeling, nyeste/mest citerede afgørelser. |
+| `praksis_for_bestemmelse` | `bestemmelse` (fritekst, fx "mbl § 24 a", "miljøvurderingslovens § 21"), `som_hjemmel=false, fra_dato?, limit` | Normaliserer via `extract.laws.normalize_retsakt`; returnerer antal pr. år, udfaldsfordeling, nyeste/mest citerede afgørelser og evt. `AFLOEST_AF`-note. |
 | `relaterede_afgoerelser` | `id \| jnr` | Citerer / citeres af / deler hjemmel og emne (top-n efter overlap). |
-| `praksis_for_omraade` | `omraade` (fx "Natura 2000 nr. 162", "H143", "vandområde 206", navn) | Afgørelser vedr. området. |
-| `statistik` | `dimension` ∈ {udfald, myndighedstype, myndighed, emne, lovomraade, aar}, filtre som `soeg_afgoerelser` | Optællinger + `medhold_for_klager`-andel. |
-| `vokabular` | `type` ∈ {lovomraader, emner, udfald, myndighedstyper, retsakter} | Gyldige filterværdier (så Claude ikke gætter). |
+| `praksis_for_omraade` | `omraade` (fx "Natura 2000 nr. 162", "H143", "vandområde 206", navn) | Afgørelser vedr. området (inkl. tilknyttede delområder via `DEL_AF_OMRAADE`). |
+| `statistik` | `dimension` ∈ {udfald, myndighedstype, myndighed, emne, lovomraade, aar, klagertype}, filtre som `soeg_afgoerelser` | Optællinger + `medhold_for_klager`-andel på realitetssager. |
+| `vokabular` | `type` ∈ {lovomraader, emner, udfald, myndighedstyper, retsakter, klagertyper} | Gyldige filterværdier (så Claude ikke gætter), med TTL-cache (5 min). |
 | `citerede_domme` | `dom?` (fx "C-461/13"), `limit` | Uden argument: mest citerede domme; med: afgørelser der citerer dommen. |
 
 Serverens `instructions` fortæller Claude: start med `vokabular` ved tvivl om filterværdier;

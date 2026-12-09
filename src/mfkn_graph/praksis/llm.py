@@ -46,11 +46,23 @@ def make_client():
 # --------------------------------------------------------------------------- priser og estimat
 
 def pris_for(model: str) -> tuple[float, float]:
-    try:
+    if model in config.LLM_PRISER:
         return config.LLM_PRISER[model]
-    except KeyError:
-        raise ValueError(f"Ukendt model '{model}' i prisgrundlaget. Kendte: {', '.join(config.LLM_PRISER)} "
-                         "(tilføj til config.LLM_PRISER).") from None
+    # Datostemplede snapshots, fx 'claude-opus-5-5-20260601'
+    for kendt, pris in config.LLM_PRISER.items():
+        if model.startswith(kendt + "-"):
+            return pris
+    # Kendt Claude-familie (fx 'claude-opus-4-6' eller 'claude-sonnet-4-5') -> brug familiens referencepris med advarsel
+    low = model.lower()
+    if low.startswith("claude-"):
+        for fam in ("opus", "sonnet", "haiku"):
+            if f"-{fam}" in low:
+                for kendt, pris in config.LLM_PRISER.items():
+                    if fam in kendt:
+                        log.warning("Model '%s' er ikke eksplicit i config.LLM_PRISER; bruger prisen for '%s' til estimat.", model, kendt)
+                        return pris
+    raise ValueError(f"Ukendt model '{model}' i prisgrundlaget. Kendte: {', '.join(config.LLM_PRISER)} "
+                     "(tilføj til config.LLM_PRISER).")
 
 
 def omkostning(model: str, input_tokens: float, output_tokens: float, batch: bool) -> dict[str, float]:

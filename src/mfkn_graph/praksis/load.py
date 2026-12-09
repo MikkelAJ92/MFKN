@@ -180,8 +180,11 @@ def _match_tekstafsnit(citat: str, chunks: list[tuple[str, str]]) -> list[str]:
 def load_praksis(uri: str | None = None, user: str | None = None, password: str | None = None,
                  database: str | None = None, analyser: dict[str, dict[str, Any]] | None = None,
                  linjer: list[dict[str, Any]] | None = None, embed_fn: Callable[[list[str]], list[list[float]]] | None = None,
-                 batch_size: int = 200) -> dict[str, Any]:
-    """Indlæs gemte analyser og praksislinjer. -> tællere."""
+                 batch_size: int = 200, ryd_foraeldede: bool | None = None) -> dict[str, Any]:
+    """Indlæs gemte analyser og praksislinjer. -> tællere.
+
+    `ryd_foraeldede`: slet `Praksislinje`-noder hvis `gruppe_id` ikke længere findes i de indlæste grupper
+    (default: True ved fuld indlæsning fra disk, False ved eksplicit del-liste)."""
     from collections import Counter
     from neo4j import GraphDatabase
 
@@ -190,6 +193,9 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
     from .verify import normaliser
 
     t0 = time.time()
+    fra_disk = linjer is None
+    if ryd_foraeldede is None:
+        ryd_foraeldede = fra_disk
     analyser = run.laes_analyser() if analyser is None else analyser
     linjer = run.laes_praksislinjer() if linjer is None else linjer
     if embed_fn is None:
@@ -254,7 +260,7 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
 
     stats = {"afgoerelser": 0, "afgoerelser_ikke_i_graf": 0, "retsspoergsmaal": 0, "vedroerer_bestemmelse": 0,
              "henviser_til": 0, "citerer_afgoerelse": 0, "citerer_dom": 0, "dokumenteret_i": 0, "klagertyper": 0,
-             "praksislinjer": 0, "baseret_paa": 0, "praksislinjer_vedroerer": 0}
+             "praksislinjer": 0, "praksislinjer_ryddet": 0, "baseret_paa": 0, "praksislinjer_vedroerer": 0}
     drv = GraphDatabase.driver(uri or config.NEO4J_URI, auth=(user or config.NEO4J_USER, password or config.NEO4J_PASSWORD))
     with drv, drv.session(database=database or config.NEO4J_DATABASE) as s:
         if dim:
@@ -359,6 +365,16 @@ def load_praksis(uri: str | None = None, user: str | None = None, password: str 
             stats["praksislinjer"] += res["pl"]
             stats["baseret_paa"] += res["bp"]
             stats["praksislinjer_vedroerer"] += res["v"]
+        if ryd_foraeldede and linjer:
+            aktive_gids = [g["id"] for g in linjer]
+            ryddet = s.execute_write(
+                lambda t: t.run(
+                    "MATCH (p:Praksislinje) WHERE p.gruppe_id IS NULL OR NOT p.gruppe_id IN $aktive "
+                    "WITH collect(p) AS ps FOREACH (x IN ps | DETACH DELETE x) RETURN size(ps) AS n",
+                    aktive=aktive_gids,
+                ).single()["n"]
+            )
+            stats["praksislinjer_ryddet"] = ryddet
         if dim:
             s.run("CALL db.awaitIndexes(300)").consume()
             s.run("MERGE (m:Meta {key:'praksis'}) SET m.embedding_model = $m, m.dim = $d, m.prompt_version = $v, "

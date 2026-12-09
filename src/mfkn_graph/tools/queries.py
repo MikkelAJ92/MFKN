@@ -11,9 +11,11 @@ import difflib
 import functools
 import logging
 import re
+import time
 from collections import Counter, defaultdict
 from typing import Any, Callable
 
+from .. import config
 from ..extract.laws import normalize_retsakt
 from ..models import bestemmelse_key
 from . import db
@@ -148,7 +150,33 @@ _UDFALD_MEDHOLD = {"medhold for klager", "medhold til klager", "klager fik medho
                    "medhold_for_klager", "medhold til klagerne"}
 
 
-@functools.lru_cache(maxsize=1)
+CACHE_TTL = 300.0  # sekunder før vokabular/metadata genindlæses automatisk (så ny load ikke kræver MCP-genstart)
+
+
+def _ttl_cache(ttl: float = CACHE_TTL) -> Callable:
+    """Enkel nul-arguments cache med TTL og `.cache_clear()` (kompatibel med lru_cache-tests)."""
+    def deco(fn: Callable) -> Callable:
+        state: dict[str, Any] = {"ts": 0.0, "val": None, "set": False}
+
+        @functools.wraps(fn)
+        def wrapper():
+            now = time.monotonic()
+            if state["set"] and (now - state["ts"]) < ttl:
+                return state["val"]
+            val = fn()
+            state["val"], state["ts"], state["set"] = val, now, True
+            return val
+
+        def cache_clear() -> None:
+            state["set"], state["val"], state["ts"] = False, None, 0.0
+
+        wrapper.cache_clear = cache_clear  # type: ignore[attr-defined]
+        return wrapper
+
+    return deco
+
+
+@_ttl_cache()
 def _vocab() -> dict[str, Any]:
     lov = db.read("MATCH (l:Lovomraade) RETURN l.navn AS navn, count{(l)<-[:I_LOVOMRAADE]-()} AS antal "
                   "ORDER BY antal DESC, navn")
@@ -161,14 +189,17 @@ def _vocab() -> dict[str, Any]:
     kom = db.read("MATCH (k:Kommune) RETURN k.navn AS navn ORDER BY navn")
     oms = db.read("MATCH (o:Omraade) RETURN o.key AS key, o.type AS type, o.nr AS nr, o.navn AS navn, "
                   "count{(o)<-[:VEDROERER_OMRAADE]-()} AS antal")
+    klager = db.read("MATCH (k:KlagerType) RETURN k.navn AS navn, count{(k)<-[:KLAGET_AF]-()} AS antal "
+                     "ORDER BY antal DESC, navn")
     return {"lov": lov, "emner": emner, "udfald": udfald, "myn": myn, "kommuner": [k["navn"] for k in kom],
-            "omraader": oms}
+            "omraader": oms, "klagertyper": klager}
 
 
 def clear_cache() -> None:
     """Glem cachet vokabular (bruges af tests og efter ny load)."""
     _vocab.cache_clear()
     _retsakt_cache.cache_clear()
+    _praksis_meta_cache.cache_clear()
 
 
 def _forslag(vaerdi: str, kandidater: list[str], n: int = 4) -> list[str]:
@@ -227,12 +258,12 @@ def _match_vaerdi(vaerdi: Any, kandidater: list[str], hvad: str, vokabular_type:
 
 
 def _filters(lovomraade=None, emne=None, udfald=None, myndighed=None, kommune=None,
-             fra_dato=None, til_dato=None) -> tuple[dict[str, Any], dict[str, Any]]:
+             fra_dato=None, til_dato=None, klagertype=None) -> tuple[dict[str, Any], dict[str, Any]]:
     """Valider/løs filtre -> (Cypher-parametre, læsbar beskrivelse af hvad der blev matchet)."""
     p: dict[str, Any] = {"lov": None, "emne": None, "udfald": None, "myn": None, "kommune": None,
-                         "fra": None, "til": None}
+                         "fra": None, "til": None, "klager": None}
     beskr: dict[str, Any] = {}
-    need_vocab = any(x not in (None, "", []) for x in (lovomraade, emne, udfald, myndighed, kommune))
+    need_vocab = any(x not in (None, "", []) for x in (lovomraade, emne, udfald, myndighed, kommune, klagertype))
     voc = _vocab() if need_vocab else None
     if lovomraade not in (None, "", []):
         names = [r["navn"] for r in voc["lov"]]
@@ -277,6 +308,12 @@ def _filters(lovomraade=None, emne=None, udfald=None, myndighed=None, kommune=No
         matched = _match_vaerdi(basis, navne, "kommune", None)
         p["kommune"] = matched
         beskr["kommune"] = matched
+    if klagertype not in (None, "", []):
+        k_navne = [r["navn"] for r in voc.get("klagertyper") or []]
+        if not k_navne:
+            raise _Hjaelp("Grafen indeholder endnu ingen klagertyper (kræver indlæst praksistolkning via 'mfkn-graph load-praksis').")
+        p["klager"] = _match_vaerdi(klagertype, k_navne, "klagertype", "klagertyper")
+        beskr["klagertype"] = p["klager"]
     p["fra"] = parse_dato(fra_dato)
     p["til"] = parse_dato(til_dato, slut=True)
     if p["fra"]:
@@ -295,6 +332,7 @@ FILTER = """(
   AND ($kommune IS NULL OR EXISTS { (a)-[:I_KOMMUNE]->(k:Kommune) WHERE k.navn IN $kommune }
        OR EXISTS { (a)-[:PAAKLAGET_AFGOERELSE_FRA]->(:Myndighed)-[:ER_KOMMUNE]->(k2:Kommune)
                    WHERE k2.navn IN $kommune })
+  AND ($klager IS NULL OR EXISTS { (a)-[:KLAGET_AF]->(kt:KlagerType) WHERE kt.navn IN $klager })
   AND ($fra IS NULL OR a.dato >= date($fra))
   AND ($til IS NULL OR a.dato <= date($til))
 )"""
@@ -483,7 +521,7 @@ def _diagnose(tekst: str | None, p: dict[str, Any], beskr: dict[str, Any]) -> st
     """Forklar hvorfor 0 hits: tæl med hvert filter fjernet."""
     dele: list[str] = []
     fnames = {"lovomraade": "lov", "emne": "emne", "udfald": "udfald", "myndighed": "myn", "kommune": "kommune",
-              "fra_dato": "fra", "til_dato": "til"}
+              "klagertype": "klager", "fra_dato": "fra", "til_dato": "til"}
     brugt = [k for k in fnames if k in beskr]
     lq = None
     if tekst and tekst.strip():
@@ -519,10 +557,10 @@ def _diagnose(tekst: str | None, p: dict[str, Any], beskr: dict[str, Any]) -> st
 def soeg_afgoerelser(tekst: str | None = None, lovomraade: str | None = None, emne: str | None = None,
                      udfald: str | None = None, myndighed: str | None = None, kommune: str | None = None,
                      fra_dato: str | None = None, til_dato: str | None = None,
-                     limit: int = DEFAULT_LIMIT) -> dict[str, Any]:
+                     limit: int = DEFAULT_LIMIT, klagertype: str | None = None) -> dict[str, Any]:
     """Fuldtekst (dansk analyzer) kombineret med graffiltre; uden tekst: nyeste først."""
     limit = _limit(limit)
-    p, beskr = _filters(lovomraade, emne, udfald, myndighed, kommune, fra_dato, til_dato)
+    p, beskr = _filters(lovomraade, emne, udfald, myndighed, kommune, fra_dato, til_dato, klagertype)
     rows, tilstand = _soeg_rader(tekst, p, limit)
     if not rows:
         return _tom(_diagnose(tekst, p, beskr), filtre=beskr)
@@ -561,31 +599,48 @@ def soeg_afgoerelser(tekst: str | None = None, lovomraade: str | None = None, em
 
 @_safe
 def lignende_sager(beskrivelse: str, lovomraade: str | None = None, fra_dato: str | None = None,
-                   kun_naevnets_vurdering: bool = True, limit: int = DEFAULT_LIMIT) -> dict[str, Any]:
+                   kun_naevnets_vurdering: bool = False, limit: int = DEFAULT_LIMIT,
+                   emne: str | None = None, udfald: str | None = None, myndighed: str | None = None,
+                   til_dato: str | None = None) -> dict[str, Any]:
     """Semantisk søgning i tekstafsnit (embeddings); aggregeret pr. afgørelse med bedste afsnit som uddrag."""
     if not beskrivelse or not beskrivelse.strip():
         raise _Hjaelp("Beskriv sagen med et par sætninger, fx 'solcelleanlæg 20 ha nær Natura 2000, nabo klager over screening'.")
     limit = _limit(limit)
-    p, beskr = _filters(lovomraade, None, None, None, None, fra_dato, None)
+    p, beskr = _filters(lovomraade, emne, udfald, myndighed, None, fra_dato, til_dato)
+    fb_kwargs = {"lovomraade": lovomraade, "emne": emne, "udfald": udfald, "myndighed": myndighed,
+                 "fra_dato": fra_dato, "til_dato": til_dato}
     try:
         from ..search.semantic import semantic  # lazy: tung afhængighed (fastembed)
     except Exception as e:  # modul mangler eller model kan ikke indlæses
-        return _lignende_fallback(beskrivelse, lovomraade, fra_dato, limit,
-                                  f"Semantisk søgning er ikke tilgængelig ({type(e).__name__}).")
+        return _lignende_fallback(beskrivelse, limit, f"Semantisk søgning er ikke tilgængelig ({type(e).__name__}).", **fb_kwargs)
     n_afsnit = db.read("MATCH (t:Tekstafsnit) RETURN count(t) AS n LIMIT 1")
     if not n_afsnit or not n_afsnit[0]["n"]:
-        return _lignende_fallback(beskrivelse, lovomraade, fra_dato, limit,
-                                  "Semantisk søgning er ikke tilgængelig: grafen indeholder endnu ingen tekstafsnit med embeddings (kør 'mfkn-graph embed').")
-    single_lov = p["lov"][0] if p["lov"] and len(p["lov"]) == 1 else None
-    kwargs: dict[str, Any] = {"k": min(limit * 3, 150), "lovomraade": single_lov, "fra_dato": p["fra"],
-                              "sektionstyper": ["naevnets_vurdering"] if kun_naevnets_vurdering else None,
-                              "driver": db.get_driver()}
+        return _lignende_fallback(
+            beskrivelse, limit,
+            "Semantisk søgning er ikke tilgængelig: grafen indeholder endnu ingen tekstafsnit med embeddings (kør 'mfkn-graph embed').",
+            **fb_kwargs)
+    kwargs: dict[str, Any] = {
+        "k": limit,
+        "fra_dato": p["fra"],
+        "sektionstyper": ["naevnets_vurdering"] if kun_naevnets_vurdering else None,
+        "driver": db.get_driver(),
+    }
+    if p["til"]:
+        kwargs["til_dato"] = p["til"]
+    if p["lov"]:
+        kwargs["lovomraader"] = p["lov"]
+    if p["emne"]:
+        kwargs["emner"] = p["emne"]
+    if p["udfald"]:
+        kwargs["udfald"] = p["udfald"]
+    if p["myn"]:
+        kwargs["myndigheder"] = p["myn"]
     try:
         raa = semantic(beskrivelse, **kwargs)
     except Exception as e:
         db.log(f"semantic() fejlede: {type(e).__name__}: {e}")
-        return _lignende_fallback(beskrivelse, lovomraade, fra_dato, limit,
-                                  f"Semantisk søgning fejlede ({type(e).__name__}: {afkort(str(e), 120)}).")
+        return _lignende_fallback(beskrivelse, limit,
+                                  f"Semantisk søgning fejlede ({type(e).__name__}: {afkort(str(e), 120)}).", **fb_kwargs)
     if not raa and kun_naevnets_vurdering:
         kwargs["sektionstyper"] = None
         raa = semantic(beskrivelse, **kwargs)
@@ -594,12 +649,6 @@ def lignende_sager(beskrivelse: str, lovomraade: str | None = None, fra_dato: st
         note0 = None
     if not raa:
         return _tom("Ingen lignende sager fundet. Prøv en kortere/anderledes beskrivelse eller fjern filtre.", filtre=beskr)
-    # post-filtrér på flere lovområder (semantic() kan kun ét)
-    if p["lov"] and len(p["lov"]) > 1:
-        ok = {r["id"] for r in db.read("MATCH (a:Afgoerelse) WHERE a.id IN $ids AND "
-                                       "EXISTS { (a)-[:I_LOVOMRAADE]->(l:Lovomraade) WHERE l.navn IN $lov } "
-                                       "RETURN a.id AS id", ids=[r["afgoerelse_id"] for r in raa], lov=p["lov"])}
-        raa = [r for r in raa if r["afgoerelse_id"] in ok]
     raa = raa[:limit]
     ids = [r["afgoerelse_id"] for r in raa]
     uddrag = {}
@@ -623,19 +672,22 @@ _FALLBACK_STOP = {"over", "efter", "ikke", "med", "som", "der", "det", "den", "t
                   "klage", "klager", "sag", "sagen", "afgørelse", "afgørelsen", "nævnet"}
 
 
-def _lignende_fallback(beskrivelse: str, lovomraade, fra_dato, limit: int, aarsag: str) -> dict[str, Any]:
+def _lignende_fallback(beskrivelse: str, limit: int, aarsag: str, *, lovomraade=None, emne=None, udfald=None,
+                       myndighed=None, fra_dato=None, til_dato=None) -> dict[str, Any]:
     """Uden embeddings: fuldtekst på beskrivelsens mest karakteristiske ord (AND, så færre ord indtil der er hits,
     til sidst OR) — og sig højt at det er en nødløsning."""
     ord_ = [w for w in dict.fromkeys(w.lower() for w in _soegeord(beskrivelse))
             if len(w) >= 5 and w not in _FALLBACK_STOP]
     ord_ = sorted(ord_, key=len, reverse=True)[:6]
     r: dict[str, Any] = {}
+    fkw = {"lovomraade": lovomraade, "emne": emne, "udfald": udfald, "myndighed": myndighed,
+           "fra_dato": fra_dato, "til_dato": til_dato, "limit": limit}
     for n in range(len(ord_), 1, -1):
-        r = soeg_afgoerelser(tekst=" AND ".join(ord_[:n]), lovomraade=lovomraade, fra_dato=fra_dato, limit=limit)
+        r = soeg_afgoerelser(tekst=" AND ".join(ord_[:n]), **fkw)
         if r.get("resultater") or "fejl" in r:
             break
     else:
-        r = soeg_afgoerelser(tekst=" OR ".join(ord_), lovomraade=lovomraade, fra_dato=fra_dato, limit=limit)
+        r = soeg_afgoerelser(tekst=" OR ".join(ord_), **fkw)
     r["bemaerkning"] = (aarsag + " Viser i stedet fuldtekstresultater på ordene " + ", ".join(ord_) +
                         " — mindre præcist end semantisk søgning. " + (r.get("bemaerkning") or "")).strip()
     return r
@@ -870,7 +922,8 @@ RETURN a.analyse_resume AS resume, a.projekttype AS projekttype, a.klagertyper A
   [(r:Retsspoergsmaal)-[:I_AFGOERELSE]->(a) | {id: r.id, spoergsmaal: r.spoergsmaal, svar: r.svar, type: r.type,
       vaegt: r.vaegt, praksisudsagn: r.praksisudsagn, afgoerende_fakta: r.afgoerende_fakta, citat: r.citat,
       citat_verificeret: r.citat_verificeret, bestemmelser: [(r)-[:VEDROERER]->(b:Bestemmelse) | b.label],
-      bestemmelser_tekst: r.bestemmelser_tekst}] AS retsspoergsmaal
+      bestemmelser_tekst: r.bestemmelser_tekst,
+      dokumenteret_i: [(r)-[:DOKUMENTERET_I]->(t:Tekstafsnit) | coalesce(t.overskrift, t.sektionstype)]}] AS retsspoergsmaal
 """
 
 ANALYSE_NOTE = ("Analysen er maskinlavet (LLM) og kontrolleret automatisk: citat_verificeret=true betyder blot at "
@@ -891,6 +944,9 @@ def _analyse_for(afg_id: str, slim: bool) -> dict[str, Any] | None:
         if not slim:
             d["afgoerende_fakta"] = x["afgoerende_fakta"]
             d["citat"] = x["citat"]
+            dok = list(dict.fromkeys(s for s in (x.get("dokumenteret_i") or []) if s))
+            if dok:
+                d["dokumenteret_i"] = dok
         d["citat_verificeret"] = x["citat_verificeret"]
         ud.append(d)
     out = {"resume": r["resume"], "projekttype": r["projekttype"], "klagertyper": r["klagertyper"],
@@ -986,7 +1042,7 @@ def _find_retsakt(rest: str) -> str | None:
     return None
 
 
-@functools.lru_cache(maxsize=1)
+@_ttl_cache()
 def _retsakt_cache() -> list[dict[str, Any]]:
     return db.read("MATCH (b:Bestemmelse)<-[r:HAR_HJEMMEL|HENVISER_TIL]-(a:Afgoerelse) "
                    "RETURN b.retsakt_key AS key, count(DISTINCT a) AS antal ORDER BY antal DESC")
@@ -1064,6 +1120,31 @@ def _medhold_andel(rows: list[dict[str, Any]], flag: dict[str, bool | None]) -> 
             "medhold_for_klager_andel_pct": round(100 * medhold / afgjorte, 1) if afgjorte else None}
 
 
+def _afloest_note(retsakt_key: str | None) -> str | None:
+    if not retsakt_key:
+        return None
+    rows = db.read(
+        "MATCH (r:Retsakt {key: $rk}) "
+        "OPTIONAL MATCH (r)-[a1:AFLOEST_AF]->(ny:Retsakt) "
+        "OPTIONAL MATCH (gl:Retsakt)-[a2:AFLOEST_AF]->(r) "
+        "RETURN collect(DISTINCT CASE WHEN ny IS NULL THEN null ELSE {navn: ny.navn, key: ny.key, aar: a1.aar} END) AS ny, "
+        "       collect(DISTINCT CASE WHEN gl IS NULL THEN null ELSE {navn: gl.navn, key: gl.key, aar: a2.aar} END) AS gl",
+        rk=retsakt_key,
+    )
+    if not rows:
+        return None
+    dele: list[str] = []
+    for x in rows[0].get("ny") or []:
+        if x:
+            aar = f" ({x['aar']})" if x.get("aar") else ""
+            dele.append(f"Retsakten blev afløst af {x['navn']}{aar} — søg evt. også der for nyere praksis.")
+    for x in rows[0].get("gl") or []:
+        if x:
+            aar = f" ({x['aar']})" if x.get("aar") else ""
+            dele.append(f"Retsakten afløste {x['navn']}{aar} — søg evt. også der for ældre praksis.")
+    return " ".join(dele) if dele else None
+
+
 @_safe
 def praksis_for_bestemmelse(bestemmelse: str, som_hjemmel: bool = False, fra_dato: str | None = None,
                             limit: int = DEFAULT_LIMIT, til_dato: str | None = None, emne: str | None = None,
@@ -1100,6 +1181,9 @@ def praksis_for_bestemmelse(bestemmelse: str, som_hjemmel: bool = False, fra_dat
              + ("" if som_hjemmel else " (sæt som_hjemmel=true for kun dem hvor den er afgørelsens hjemmel)") + "."]
     if len(parsed["paragraffer"]) > 1:
         noter.append("Flere paragraffer blev slået sammen.")
+    afl = _afloest_note(parsed.get("retsakt_key"))
+    if afl:
+        noter.append(afl)
     out["bemaerkning"] = " ".join(noter)
     return out
 
@@ -1515,6 +1599,24 @@ STYRKER = list(_STYRKE_RANK)
 RS_TYPER = ["materiel_fortolkning", "skoen", "proces", "formalitet", "bevis_oplysning", "eu_ret"]
 
 
+@_ttl_cache()
+def _praksis_meta_cache() -> dict[str, Any] | None:
+    try:
+        rows = db.read("MATCH (m:Meta {key: 'praksis'}) RETURN properties(m) AS p LIMIT 1")
+        return rows[0]["p"] if rows else None
+    except db.QueryError:
+        return None
+
+
+def _praksis_embed_mismatch() -> str | None:
+    """Returnér forklarende besked hvis praksis-embeddings i grafen er lavet med en anden model end config."""
+    meta = _praksis_meta_cache()
+    if meta and meta.get("embedding_model") and meta["embedding_model"] != config.EMBEDDING_MODEL:
+        return (f"Semantisk søgning i praksislaget blev sprunget over: grafens embeddings er lavet med "
+                f"'{meta['embedding_model']}', mens MFKN_EMBEDDING_MODEL er '{config.EMBEDDING_MODEL}' (kun fuldtekst brugt).")
+    return None
+
+
 def _antal_praksis(label: str) -> int:
     try:
         return db.read(f"MATCH (n:{label}) RETURN count(n) AS n")[0]["n"]
@@ -1580,9 +1682,9 @@ def praksislinjer(bestemmelse: str | None = None, emne: str | None = None, tekst
       AND ($styrker IS NULL OR p.styrke IN $styrker)"""
     par = {"keys": keys, "emner": emner, "styrker": styrker}
     scores: dict[str, float] = {}
-    note = None
+    note_v: str | None = None
     if tekst and tekst.strip():
-        rows = _pl_tekstsoeg(tekst, where, par, limit, scores)
+        rows, note_v = _pl_tekstsoeg(tekst, where, par, limit, scores)
         if rows is None:
             return _tom("Søgeteksten indeholder ingen søgbare ord.", filtre=beskr)
         sorteret = "relevans"
@@ -1591,50 +1693,82 @@ def praksislinjer(bestemmelse: str | None = None, emne: str | None = None, tekst
         rows.sort(key=lambda r: (_STYRKE_RANK.get(r["styrke"], 9), -(r["antal_afgoerelser"] or 0), r["titel"] or ""))
         sorteret = "styrke og antal afgørelser"
     if not rows:
+        extra = f" {note_v}" if note_v else ""
         return _tom("Ingen praksislinjer matcher. Prøv en bredere bestemmelse/tekst, fjern filtre, eller brug "
-                    "soeg_retsspoergsmaal / praksis_for_bestemmelse. " + PRAKSIS_NOTE, filtre=beskr)
+                    "soeg_retsspoergsmaal / praksis_for_bestemmelse. " + PRAKSIS_NOTE + extra, filtre=beskr)
     total = len(rows)
     res = [_pl_kort(r, scores.get(r["id"])) for r in rows[:limit]]
     out: dict[str, Any] = {"antal_i_alt": total, "viser": len(res), "sorteret_efter": sorteret, "resultater": res}
     if beskr:
         out["filtre"] = beskr
-    out["bemaerkning"] = PRAKSIS_NOTE + (f" {total - len(res)} flere praksislinjer; indsnævr eller hæv limit." if total > len(res) else "")
+    noter = [PRAKSIS_NOTE]
+    if note_v:
+        noter.append(note_v)
+    if total > len(res):
+        noter.append(f"{total - len(res)} flere praksislinjer; indsnævr eller hæv limit.")
+    out["bemaerkning"] = " ".join(noter)
     return out
 
 
-def _pl_tekstsoeg(tekst: str, where: str, par: dict[str, Any], limit: int, scores: dict[str, float]):
-    """Semantisk (vektor) + fuldtekst over praksislinjer, rangeret med reciprocal rank fusion."""
+def _pl_tekstsoeg(tekst: str, where: str, par: dict[str, Any], limit: int,
+                  scores: dict[str, float]) -> tuple[list[dict[str, Any]] | None, str | None]:
+    """Semantisk (vektor) + fuldtekst over praksislinjer, rangeret med reciprocal rank fusion.
+
+    Udvider kandidatvinduet ved aktive filtre, så post-filtrering ikke tømmer vektorresultaterne."""
     from ..search.semantic import _rrf
+
+    filtered = any(v is not None for v in par.values())
+    note_v = _praksis_embed_mismatch()
+    qvec: list[float] | None = None
+    if note_v is None:
+        try:
+            from ..search.embed import embed_query
+
+            qvec = embed_query(tekst)
+        except Exception as e:  # embedding-model utilgængelig: kun fuldtekst
+            db.log(f"vektorsøgning i praksislinjer fejlede: {type(e).__name__}: {e}")
+            note_v = "Semantisk søgning var ikke tilgængelig; kun fuldtekst brugt."
+
+    fq = lucene_queries(tekst)
+    if not fq and qvec is None:
+        return None, note_v
 
     n = max(50, limit * 8)
     vec_rows: list[dict[str, Any]] = []
-    try:
-        from ..search.embed import embed_query
-
-        vec_rows = db.read(f"CALL db.index.vector.queryNodes('praksislinje_embedding', $n, $vec) YIELD node AS p, score "
-                           f"WHERE {where} RETURN {_PL_RETURN}, score", n=n, vec=embed_query(tekst), **par)
-    except db.QueryError:
-        raise
-    except Exception as e:  # embedding-model utilgængelig: kun fuldtekst
-        db.log(f"vektorsøgning i praksislinjer fejlede: {type(e).__name__}: {e}")
     ft_rows: list[dict[str, Any]] = []
-    fq = lucene_queries(tekst)
-    if not fq and not vec_rows:
-        return None
-    for _tilstand, lq in fq:
-        ft_rows = db.read(f"CALL db.index.fulltext.queryNodes('praksislinje_tekst', $q, {{limit: $n}}) YIELD node AS p, score "
-                          f"WHERE {where} RETURN {_PL_RETURN}, score", q=lq, n=n, **par)
-        if ft_rows:
+    while True:
+        if qvec is not None:
+            try:
+                vec_rows = db.read(
+                    f"CALL db.index.vector.queryNodes('praksislinje_embedding', $n, $vec) YIELD node AS p, score "
+                    f"WHERE {where} RETURN {_PL_RETURN}, score", n=n, vec=qvec, **par)
+            except db.QueryError:
+                raise
+            except Exception as e:
+                db.log(f"vektorsøgning i praksislinjer fejlede: {type(e).__name__}: {e}")
+                note_v = "Semantisk søgning var ikke tilgængelig; kun fuldtekst brugt."
+                qvec = None
+                vec_rows = []
+        ft_rows = []
+        for _tilstand, lq in fq:
+            ft_rows = db.read(
+                f"CALL db.index.fulltext.queryNodes('praksislinje_tekst', $q, {{limit: $n}}) YIELD node AS p, score "
+                f"WHERE {where} RETURN {_PL_RETURN}, score", q=lq, n=n, **par)
+            if ft_rows:
+                break
+        n_unik = len({r["id"] for r in (*vec_rows, *ft_rows)})
+        if n_unik >= limit or not filtered or n >= 2000:
             break
+        n = min(n * 4, 2000)
+
     allrows = {r["id"]: r for r in (*ft_rows, *vec_rows)}
-    for r in allrows.values():
-        pass
-    fused = _rrf([{"id": r["id"], "score": r["score"]} for r in vec_rows], [{"id": r["id"], "score": r["score"]} for r in ft_rows])
+    fused = _rrf([{"id": r["id"], "score": r["score"]} for r in vec_rows],
+                 [{"id": r["id"], "score": r["score"]} for r in ft_rows])
     out = []
     for f in fused:
         scores[f["id"]] = f["score"]
         out.append(allrows[f["id"]])
-    return out
+    return out, note_v
 
 
 @_safe
@@ -1715,12 +1849,13 @@ def _rs_kort(r: dict[str, Any], score: float | None = None) -> dict[str, Any]:
 def soeg_retsspoergsmaal(tekst: str | None = None, bestemmelse: str | None = None, type: str | None = None,
                          fra_dato: str | None = None, til_dato: str | None = None, udfald: str | None = None,
                          vaegt: str | None = None, kun_verificerede: bool = False,
-                         limit: int = DEFAULT_LIMIT) -> dict[str, Any]:
+                         limit: int = DEFAULT_LIMIT, emne: str | None = None, lovomraade: str | None = None,
+                         myndighed: str | None = None, klagertype: str | None = None) -> dict[str, Any]:
     """Semantisk + fuldtekst over retsspørgsmål og praksisudsagn (maskinlavede), med filtre."""
     if not _antal_praksis("Retsspoergsmaal"):
         return _tom(_INGEN_PRAKSIS.format(hvad="retsspørgsmål"))
     limit = _limit(limit)
-    p, beskr = _filters(None, None, udfald, None, None, fra_dato, til_dato)
+    p, beskr = _filters(lovomraade, emne, udfald, myndighed, None, fra_dato, til_dato, klagertype)
     if bestemmelse:
         rows_b, _ = _bestemmelse_keys(bestemmelse)
         p["keys"] = [r["key"] for r in rows_b]
@@ -1738,29 +1873,57 @@ def soeg_retsspoergsmaal(tekst: str | None = None, bestemmelse: str | None = Non
     p.update(typer=typer, vaegt=vaegt, verif=bool(kun_verificerede))
     where = _rs_where()
     scores: dict[str, float] = {}
+    note_v: str | None = None
+    total_eksakt: int | None = None
     if tekst and tekst.strip():
         from ..search.semantic import _rrf
 
+        filtered = any(v not in (None, False) for v in p.values())
+        note_v = _praksis_embed_mismatch()
+        qvec: list[float] | None = None
+        if note_v is None:
+            try:
+                from ..search.embed import embed_query
+
+                qvec = embed_query(tekst)
+            except Exception as e:
+                db.log(f"vektorsøgning i retsspørgsmål fejlede: {type(e).__name__}: {e}")
+                note_v = "Semantisk søgning var ikke tilgængelig; kun fuldtekst brugt."
+
+        fq = lucene_queries(tekst)
+        if not fq and qvec is None:
+            return _tom("Søgeteksten indeholder ingen søgbare ord.", filtre=beskr)
+
         n = max(60, limit * 10)
         vec_rows: list[dict[str, Any]] = []
-        try:
-            from ..search.embed import embed_query
-
-            vec_rows = db.read(f"CALL db.index.vector.queryNodes('retsspoergsmaal_embedding', $n, $vec) YIELD node AS r, score "
-                               f"MATCH (r)-[:I_AFGOERELSE]->(a:Afgoerelse) WHERE {where} RETURN {_RS_COMMON}, score",
-                               n=n, vec=embed_query(tekst), **p)
-        except db.QueryError:
-            raise
-        except Exception as e:
-            db.log(f"vektorsøgning i retsspørgsmål fejlede: {type(e).__name__}: {e}")
-            note_v = "Semantisk søgning var ikke tilgængelig; kun fuldtekst brugt."
         ft_rows: list[dict[str, Any]] = []
-        for _t, lq in lucene_queries(tekst):
-            ft_rows = db.read(f"CALL db.index.fulltext.queryNodes('retsspoergsmaal_tekst', $q, {{limit: $n}}) YIELD node AS r, score "
-                              f"MATCH (r)-[:I_AFGOERELSE]->(a:Afgoerelse) WHERE {where} RETURN {_RS_COMMON}, score",
-                              q=lq, n=n, **p)
-            if ft_rows:
+        while True:
+            if qvec is not None:
+                try:
+                    vec_rows = db.read(
+                        f"CALL db.index.vector.queryNodes('retsspoergsmaal_embedding', $n, $vec) YIELD node AS r, score "
+                        f"MATCH (r)-[:I_AFGOERELSE]->(a:Afgoerelse) WHERE {where} RETURN {_RS_COMMON}, score",
+                        n=n, vec=qvec, **p)
+                except db.QueryError:
+                    raise
+                except Exception as e:
+                    db.log(f"vektorsøgning i retsspørgsmål fejlede: {type(e).__name__}: {e}")
+                    note_v = "Semantisk søgning var ikke tilgængelig; kun fuldtekst brugt."
+                    qvec = None
+                    vec_rows = []
+            ft_rows = []
+            for _t, lq in fq:
+                ft_rows = db.read(
+                    f"CALL db.index.fulltext.queryNodes('retsspoergsmaal_tekst', $q, {{limit: $n}}) YIELD node AS r, score "
+                    f"MATCH (r)-[:I_AFGOERELSE]->(a:Afgoerelse) WHERE {where} RETURN {_RS_COMMON}, score",
+                    q=lq, n=n, **p)
+                if ft_rows:
+                    break
+            n_unik = len({r["id"] for r in (*vec_rows, *ft_rows)})
+            if n_unik >= limit or not filtered or n >= 2000:
                 break
+            n = min(n * 4, 2000)
+
         allrows = {r["id"]: r for r in (*ft_rows, *vec_rows)}
         fused = _rrf([{"id": r["id"], "score": r["score"]} for r in vec_rows],
                      [{"id": r["id"], "score": r["score"]} for r in ft_rows])
@@ -1770,14 +1933,23 @@ def soeg_retsspoergsmaal(tekst: str | None = None, bestemmelse: str | None = Non
             rows.append(allrows[f["id"]])
         sorteret = "relevans"
     else:
+        cnt = db.read(f"MATCH (r:Retsspoergsmaal)-[:I_AFGOERELSE]->(a:Afgoerelse) WHERE {where} RETURN count(r) AS n", **p)
+        total_eksakt = cnt[0]["n"] if cnt else 0
         rows = db.read(f"MATCH (r:Retsspoergsmaal)-[:I_AFGOERELSE]->(a:Afgoerelse) WHERE {where} "
-                       f"RETURN {_RS_COMMON} ORDER BY a.dato DESC, r.id LIMIT 500", **p)
+                       f"RETURN {_RS_COMMON} ORDER BY a.dato DESC, r.id LIMIT $limit", limit=limit, **p) if total_eksakt else []
         sorteret = "dato (nyeste først)"
     if not rows:
-        return _tom("Ingen retsspørgsmål matcher. Prøv færre filtre eller andre ord. " + PRAKSIS_NOTE, filtre=beskr)
+        extra = f" {note_v}" if note_v else ""
+        return _tom("Ingen retsspørgsmål matcher. Prøv færre filtre eller andre ord. " + PRAKSIS_NOTE + extra, filtre=beskr)
     res = [_rs_kort(r, scores.get(r["id"])) for r in rows[:limit]]
-    out = {"antal_i_alt": len(rows), "viser": len(res), "sorteret_efter": sorteret, "resultater": res}
+    total = total_eksakt if total_eksakt is not None else len(rows)
+    out = {"antal_i_alt": total, "viser": len(res), "sorteret_efter": sorteret, "resultater": res}
     if beskr:
         out["filtre"] = beskr
-    out["bemaerkning"] = PRAKSIS_NOTE
+    noter = [PRAKSIS_NOTE]
+    if note_v:
+        noter.append(note_v)
+    if total > len(res):
+        noter.append(f"{total - len(res)} flere retsspørgsmål; indsnævr med filtre eller hæv limit.")
+    out["bemaerkning"] = " ".join(noter)
     return out
