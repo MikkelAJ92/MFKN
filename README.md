@@ -97,6 +97,36 @@ mfkn-graph load-praksis                    # → Neo4j (ingen API-kald); nye MCP
 
 Detaljer, omkostninger og gennemgangsprocessen: [docs/PRAKSIS_KOERSEL.md](docs/PRAKSIS_KOERSEL.md).
 
+**Nye afgørelser og stabile grupper.** Når trin 2 køres igen (uden `--force`), beholder retsspørgsmålene deres
+klynge fra sidste kørsel, og nye retsspørgsmål lægges i den nærmeste klynge (`praksis/run.py`, `TOLERANCE`). Kun
+grupper, hvis input har ændret sig (ny `input_hash`), sendes til Claude igen; resten genbruges uændret.
+
+**Kvalitetskontrol og rettelser.** Praksislinjerne i `data/llm/praksislinjer/` er rå modeloutput og overskrives, når
+trin 2 køres igen. Kontrollerede linjer og manuelle rettelser ligger derfor for sig i `data/llm/qa/rettelser.json`
+og lægges oven på ved hver `load-praksis` (`praksis/rettelser.py`):
+
+```json
+{"rettelser": [{"id": "pl-…", "input_hash": "…", "vurdering": "korrekt|delvist|forkert", "dato": "2026-12-08",
+                "kilde": "praksislinjer_faste_claude_qa.json", "begrundelse": "…",
+                "felter": {"styrke": "begyndende", "gaeldende_praksis": "… [uuid#rs1] …"}}]}
+```
+
+- `felter` må kun rette `titel`, `gaeldende_praksis`, `udvikling`, `aktualitet_begrundelse`, `styrke` og
+  `aktualitet`, og henvisninger (`uuid#rsN`) skal være blandt linjens egne kilder; ellers afvises rettelsen med en
+  advarsel. Tom `felter` betyder, at linjen er kontrolleret og fundet korrekt.
+- `input_hash` er gruppens fingeraftryk, da linjen blev kontrolleret. Er gruppen syntetiseret igen siden, kan linjerne
+  være omnummereret, så rettelsen springes over og tælles som `foraeldet`: linjen skal kontrolleres igen (en ny
+  rettelse kan pege på den gamle med `afloeser`). `load-praksis` logger fx
+  `rettelser: {'kontrolleret': 64, 'rettet': 32, 'afvist': 0, 'ukendt_linje': 0, 'foraeldet': 0}`.
+- Resultatet gemmes som `p.qa` på praksislinjen i Neo4j og vises i vieweren som "Kontrolleret",
+  "Kontrolleret og rettet" eller "Kontrolleret: fejl fundet", med de rettede felter og kontrollens begrundelse.
+- `rettelser.anvend_i_graf()` lægger rettelserne direkte i en eksisterende graf (og embedder rettede linjer igen)
+  uden at køre hele `load-praksis`.
+
+**Embeddings-cache.** `data/cache/embeddings.sqlite` gemmer alle beregnede embeddings (nøgle: model + tekst), så
+`load-praksis` og `embed` kun beregner nye eller ændrede tekster. Bemærk, at `mfkn-graph load` som standard nulstiller
+hele grafen; kør derefter `load-praksis`, `principielle` og `embed` igen.
+
 ## Viewer (uden Neo4j)
 
 `mfkn-graph viewer` eksporterer grafen til en statisk side i `data/viewer/` (ca. 47 MB) og åbner den på
@@ -108,13 +138,26 @@ dobbeltklikke på `index.html`, så kolleger kan få en zip (`mfkn-graph viewer 
 - **Praksislinje:** gældende praksis med henvisninger til afgørelserne, tidslinje over ledende/støttende/afvigende
   afgørelser med lovskift, aktualitet og advarsler, overlappende linjer.
 - **Bestemmelse:** afgørelser pr. år med lovskift, praksislinjer og afgørelser.
-- Søgning på journalnummer, titel, praksislinje og bestemmelse (forkortelser som `mbl § 42` virker). Selve
-  afgørelsesteksten er ikke med; siden linker til afgørelsen på mfkn.naevneneshus.dk.
+- Søgning på journalnummer, titel, praksislinje og bestemmelse (forkortelser som `mbl § 42` virker). Skriver man et
+  helt spørgsmål, eller giver de præcise ord få træf, viser søgningen også de bedste match fra fuldtekstindekset
+  (BM25) og en knap, der sender spørgsmålet videre til Spørg-siden.
+- **Nævnets begrundelse i fuld tekst:** afgørelsessiden kan folde nævnets vurdering og afgørelse ud (afsnittene
+  "Nævnets vurdering"/"Afgørelse", ellers hele teksten, højst 60.000 tegn). Teksten bygges ved eksport fra `data/raw`
+  (`viewer/begrundelse.py`, uafhængigt af Neo4j og embeddings), pakkes som gzip+base64 i `data/t/NN.js` og hentes
+  først, når den foldes ud. Resten af afgørelsen linkes til mfkn.naevneneshus.dk.
+- **Lignende afgørelser og praksislinjer** (`data/naboer.js`) beregnes ved eksport ud fra embeddings af
+  afgørelsesteksten (tekstafsnit) og retsspørgsmålene; mangler tekstafsnittene, bruges kun retsspørgsmålene.
 - **Spørg med dokument** (kun når siden er publiceret som Claude-artifact): upload en rapport (PDF, Word eller tekst,
   eller indsæt teksten) og spørg Claude. Claude udtrækker bestemmelser og søgeord, siden søger lokalt i
   `data/fuldtekst.js` (BM25), og Claude kan slå praksislinjer, afgørelser, bestemmelser og dokumentet op med
-  værktøjer. Henvisninger vises som links og kontrolleres mod datasættet. Dokumentet læses i browseren
+  værktøjer, herunder nævnets begrundelse i fuld tekst (`hent_begrundelse`, i dele á 18.000 tegn, så Claude kan
+  citere ordret). Henvisninger vises som links og kontrolleres mod datasættet. Hvert svar dateres ("Besvaret …") med
+  datagrundlagets dato, og Claude får besked om, at nyere afgørelser ikke indgår. Dokumentet læses i browseren
   (`dokumentlaeser.js`, ingen eksterne biblioteker) og sendes kun til Claude på brugerens egen konto.
+- **Eksport af samtalen:** siden gemmer ikke samtaler, så de forsvinder, når siden lukkes. Knapperne "Word",
+  "Markdown" og "Kopiér" gemmer hele samtalen (spørgsmål, svar, tidspunkter, datagrundlag og kildeliste med
+  journalnumre, datoer og links til mfkn.naevneneshus.dk). Selve dokumentet kommer ikke med, kun dets navn. Word-filen
+  bygges i browseren uden eksterne biblioteker (`eksport.js`). Som artifact kræver filgemning `downloads`-kapabiliteten.
 
 `--ingen-eksport` viser en eksisterende eksport uden Neo4j; `--kun-eksport --ud MAPPE` skriver siden uden at starte serveren.
 

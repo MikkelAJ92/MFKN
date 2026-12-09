@@ -605,6 +605,9 @@ function spoergUI(sample, limits) {
   const forslag = el("div", { class: "chips" });
   const samtale = el("div", { class: "samtale" });
   const fejl = el("div", { role: "alert" });
+  const eksport = el("div", { class: "kort eksport skjult" }, Eksport.knapper(SP),
+    el("p", { class: "meta" }, "Siden gemmer ikke samtalen: den forsvinder, når du lukker siden, genindlæser eller trykker \"Ny samtale\". " +
+      "Eksporten indeholder spørgsmål, svar, tidspunkter, datagrundlag og kildeliste med links til afgørelserne – ikke selve dokumentet."));
 
   const tegnDok = () => {
     const d = SP.doc;
@@ -628,6 +631,7 @@ function spoergUI(sample, limits) {
           t.faerdig && t.tid ? el("p", { class: "meta svardato" }, `Besvaret ${tidDK(t.tid)} · Datagrundlag: ${grundlagTekst()}`) : null,
           t.faerdig ? kildeliste(t.tekst || "", SP) : null);
       })()));
+    eksport.classList.toggle("skjult", !SP.samtale.some(t => t.rolle !== "bruger" && t.faerdig && t.tekst));
   };
   ny.addEventListener("click", () => { if (!SP.travl) { nulstil(); fejl.replaceChildren(); } });
   stop.addEventListener("click", () => SP.ctl?.abort());
@@ -745,5 +749,5 @@ function spoergUI(sample, limits) {
   tegnSamtale();
   return el("div", {}, kort(el("h2", {}, "Dokument (valgfrit)"), drop, dokInfo, indsaet),
     kort(el("h2", {}, "Spørgsmål"), forslag, form, fejl, kanTools ? null : el("p", { class: "meta" }, "Denne visning kan ikke køre opslagsværktøjerne, så Claude svarer kun ud fra det materiale, siden finder på forhånd.")),
-    samtale);
+    samtale, eksport);
 }
