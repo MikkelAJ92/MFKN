@@ -129,7 +129,7 @@ og lægges oven på ved hver `load-praksis` (`praksis/rettelser.py`):
 - `input_hash` er gruppens fingeraftryk, da linjen blev kontrolleret. Er gruppen syntetiseret igen siden, kan linjerne
   være omnummereret, så rettelsen springes over og tælles som `foraeldet`: linjen skal kontrolleres igen (en ny
   rettelse kan pege på den gamle med `afloeser`). `load-praksis` logger fx
-  `rettelser: {'kontrolleret': 64, 'rettet': 32, 'afvist': 0, 'ukendt_linje': 0, 'foraeldet': 0}`.
+  `rettelser: {'kontrolleret': 80, 'rettet': 51, 'afvist': 0, 'ukendt_linje': 0, 'foraeldet': 0}`.
 - Resultatet gemmes som `p.qa` på praksislinjen i Neo4j og vises i vieweren som "Kontrolleret",
   "Kontrolleret og rettet" eller "Kontrolleret: fejl fundet", med de rettede felter og kontrollens begrundelse.
 - Er trin 2 kørt igen, findes de nye efterfølgere af de kontrollerede linjer via fælles kilder og titel, og

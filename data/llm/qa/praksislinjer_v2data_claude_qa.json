@@ -1,0 +1,1466 @@
+{
+ "beskrivelse": "Claude-QA af 80 praksislinjer efter trin 2 på v2-data (praksis-data-v2): 64 linjer, der afløser de tidligere kontrollerede (matchet via fælles kilder og titel), og 16 nye, stratificerede faste praksislinjer. Kontrolleret mod retsspørgsmålene og afgørelsernes fulde tekst. Rettelserne er lagt i rettelser.json; de tidligere rettelser er flyttet til arkiv/rettelser_praksis-v2.json.",
+ "dato": "2026-12-09",
+ "opsummering": {
+  "vurdering": {
+   "delvist": 51,
+   "korrekt": 29
+  },
+  "fejltyper": {
+   "manglende_nuance": 22,
+   "upraecis": 16,
+   "overgeneralisering": 14,
+   "fejlplacerede_udsagn": 12,
+   "forkert_gengivelse": 8,
+   "andet": 8,
+   "forkert_styrke": 7,
+   "forkert_udvikling": 3,
+   "forkert_aktualitet": 1
+  },
+  "rettede_felter": {
+   "gaeldende_praksis": 49,
+   "styrke": 7,
+   "udvikling": 5,
+   "aktualitet": 3,
+   "aktualitet_begrundelse": 3
+  },
+  "efterfoelgere_af_tidligere_kontrollerede": 64,
+  "nye_faste": 16
+ },
+ "linjer": [
+  {
+   "fil": "linje_01.md",
+   "id": "pl-05871ffc78cf4cc80bff-1",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "manglende_nuance"
+   ],
+   "begrundelse": "Kravene til BAT-vurderingen er korrekt gengivet og dækket af ca. 19 ensartede afgørelser 2009-2010, så fast_praksis holder. Fuldteksten til MKN-100-00166 (e2c404c9) bekræfter kravet for eksisterende anlægsdele med rimelig frist, og MKN-100-00154 (f0e030fa) bekræfter oplistningen management, foder, staldindretning, vand/energi og husdyrgødning. Linjen udelader dog fortsat retsfølgen, som den tidligere kontrol påpegede: i MKN-100-00166 stadfæstede nævnet med et nyt vilkår om BAT-redegørelse, ligesom i MKN-104-00009, MKN-104-00114, MKN-100-00109 og MKN-104-00053. MKN-100-00154 og MKN-100-00142 (2ba9867a) blev derimod ophævet, og i MKN-100-00142 fandt nævnet udtrykkeligt afgørelsen for mangelfuld til at reparere med vilkår, mens MKN-100-00104 ikke blev underkendt pga. fremskyndet revurdering. Disse forbehold er tilføjet, og 'overvejende fra 2009-2010' er præciseret, da alle sager er fra 2009-2010.",
+   "kontrolleret_i_fuldtekst": [
+    "f0e030fa-ded3-4d9f-ad04-c572bee3aa51",
+    "e2c404c9-0291-455a-9cbf-773330abb285",
+    "2ba9867a-59e5-4f17-b706-7bd180005f0c"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Ved godkendelse efter miljøbeskyttelseslovens § 33 skal kommunen sikre sig, at ansøgeren har truffet de nødvendige foranstaltninger til at forebygge og begrænse forurening ved anvendelse af BAT [f0e030fa-ded3-4d9f-ad04-c572bee3aa51#rs1] [2ba9867a-59e5-4f17-b706-7bd180005f0c#rs1] [75de1578-fe7f-4bd9-99f9-79768cdeb7c1#rs2]. Vurderingen skal være konkret. En generel konstatering af, at brugets teknik i vid udstrækning er BAT, er ikke nok, når der ikke er taget stilling til alternative teknikker, og forholdene ikke er udmøntet i vilkår [af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs1]. Det er heller ikke nok, at gulvtypen fremgår af det fællesamtslige regneark [2ba9867a-59e5-4f17-b706-7bd180005f0c#rs1]. Vurderingen skal omfatte både anlægsteknologi og drift. Det gælder management, foder (fx fasefodring/fytase), staldindretning, vand- og energiforbrug samt opbevaring, behandling og udbringning af husdyrgødning [f0e030fa-ded3-4d9f-ad04-c572bee3aa51#rs1] [aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs1] [09096171-4ab4-47c4-ae06-a97150dce204#rs3]. En redegørelse, der kun berører enkelte forhold, er utilstrækkelig, fx kun foderoptimering [09096171-4ab4-47c4-ae06-a97150dce204#rs3] eller kun enkelte driftstiltag [cb783583-ee6a-4336-ac8e-cd807d29b7e6#rs1]. Kommunen skal orientere sig i vejledninger, BAT-blade/byggeblade og EU's BREF-dokument [81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs1] [aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs1] [025550f2-403d-4985-adbe-a664e4abc125#rs2]. Den skal også forholde sig til de BAT-teknologier, der var kendte på godkendelsestidspunktet [cb783583-ee6a-4336-ac8e-cd807d29b7e6#rs1]. Kravet gælder ved udvidelser i eksisterende staldanlæg og omfatter de eksisterende stalde [a52f60da-d672-42db-bb8b-c9d16bb10d73#rs1] [309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs1] [121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs1] [e2c404c9-0291-455a-9cbf-773330abb285#rs1]. For eksisterende anlægsdele skal der dog gives en rimelig frist [e2c404c9-0291-455a-9cbf-773330abb285#rs1]. Kravet gælder også, når en eksisterende produktion godkendes første gang, fordi reglerne om godkendelsespligt er ændret [025550f2-403d-4985-adbe-a664e4abc125#rs2] [81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs1] [aa5c109a-9b8b-4ff2-9f63-fa61986b23b2#rs1] [afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs1]. At en stald allerede er opført i strid med vilkår, fritager ikke for BAT-indretning. Forholdet kan dog inddrages ved fastsættelsen af de endelige vilkår [92363e84-68be-4a75-89c0-9950f5f6e53a#rs2]. Afgørende for udfaldet er, om godkendelsen konkret har vurderet de relevante teknikker. Har den det, anses kravet for opfyldt [1f21fdfa-441c-4354-9a71-8b005fbb7fca#rs2] [3b62aa83-6e67-4fe4-b0b4-af2e06f015a1#rs4] [467ee650-0a96-40b1-b0be-5bf34193c7e5#rs1]. Mangler BAT-vurderingen, har nævnet typisk ikke ophævet godkendelsen. Nævnet har i stedet indsat vilkår om, at virksomheden skal udarbejde en BAT-redegørelse eller handlingsplan, hvorefter kommunen fastsætter endelige eller supplerende vilkår [a52f60da-d672-42db-bb8b-c9d16bb10d73#rs1] [cb783583-ee6a-4336-ac8e-cd807d29b7e6#rs1] [81f05a99-dfdc-4ef3-8fac-ab1b6d43688e#rs1] [af7d649a-9c1b-4d33-8748-f6c0e8c0846c#rs1] [75de1578-fe7f-4bd9-99f9-79768cdeb7c1#rs2] [09096171-4ab4-47c4-ae06-a97150dce204#rs3] [121d833f-a3ed-4d79-b623-b92eaf6a6e52#rs1]. Var godkendelsen så mangelfuld, at den ikke kunne repareres med vilkår, blev den ophævet og hjemvist [f0e030fa-ded3-4d9f-ad04-c572bee3aa51#rs1] [2ba9867a-59e5-4f17-b706-7bd180005f0c#rs1]. I én sag underkendte nævnet ikke godkendelsen trods manglende BAT-vurdering, fordi virksomheden i stedet skulle vurderes samlet ved en fremskyndet revurdering [71a382d5-af46-495e-91d4-ccff1c0b513d#rs3]. Praksis er omfattende og konsistent, men stammer fra 2009-2010 og angår godkendelser efter de dagældende regler."
+   },
+   "afloeser": "pl-39b671839d7eecfa23d1-1",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_02.md",
+   "id": "pl-0604712f36cf688c66af-8",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_styrke"
+   ],
+   "begrundelse": "De enkelte udsagn er korrekt gengivet. Fuldteksten til NMK-10-00403 (714ee881) bekræfter, at vilkåret om højst én årlig præstationskontrol fulgte standardvilkårene, og at kommunen ved overskridelser skal gribe ind. Fuldteksten til MKN-100-00329 (e9a78b05) bekræfter, at det manglende målested blev nævnt som en af flere mangler; godkendelsen blev ophævet af samlede grunde. Linjen samler dog ti afgørelser fra 2000-2012 om helt forskellige egenkontrolspørgsmål (flyveplads, husdyrbrug, støberi, slamanlæg, togværksted), og hver delregel bygger kun på én eller to sager. Som den tidligere kontrol påpegede, er fast_praksis derfor for stærkt. Styrken er sat til begyndende, og det er tilføjet, at delreglerne hver hviler på få afgørelser.",
+   "kontrolleret_i_fuldtekst": [
+    "714ee881-47e5-4131-aaba-efbe4e31c94f",
+    "e9a78b05-af6d-407a-9736-05eecbde86b8"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Egenkontrolvilkår skal gøre det muligt at kontrollere, at godkendelsens vilkår overholdes. De kan begrænses til, hvad der er tilstrækkeligt hertil. Overholdelse af produktionsniveauer i husdyrbrug kan dokumenteres via slagteriafregninger, gødningsregnskaber o.l. En daglig driftsjournal er derfor ikke nødvendig [e996303e-e020-4839-9beb-31ffdb2b386c#rs4] [5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs8]. Omvendt tilføjer nævnet egenkontrol, hvor der mangler kontrolmulighed. Det gælder fx indberetning af produktionsmængde og weekenddrift, når en revision muliggør udvidelse af produktionen [7cde84c4-b690-4dab-b12b-2479c528b6d0#rs7]. Det gælder også registrering af tilfælde, hvor aktiviteter undtagelsesvis foregår udendørs [d683a7a6-3ba0-46bb-87ba-31b24ac08e78#rs2]. Endelig har nævnet påpeget manglende krav om målested i skorstenen som en mangel [e9a78b05-af6d-407a-9736-05eecbde86b8#rs4]. Vilkår om eftersyn af filtre efter leverandørens anvisninger, driftsjournal, skriftlige procedurer og opbevaring af kvitteringer er i overensstemmelse med praksis [c082f2e9-69c5-4231-9389-a4787d28d2d8#rs6]. Sædvanlige krav om akkrediterede målefirmaer og laboratorier er tilstrækkelige, og der kræves ikke uvildig kontrol [7cde84c4-b690-4dab-b12b-2479c528b6d0#rs6]. Én årlig præstationskontrol efter standardvilkår er tilstrækkelig, idet kommunen ved overskridelser skal gribe ind og kan kræve yderligere kontrol [714ee881-47e5-4131-aaba-efbe4e31c94f#rs5]. Ved flyvepladser er kvartalsvise redegørelser med TDENL-beregninger og pligt til at redegøre for overskridelser tilstrækkelige [023c740c-64c9-4516-badd-86aefe7d0606#rs9]. Afgørende er, om tilsynsmyndigheden reelt kan kontrollere de konkrete vilkår. De enkelte delregler bygger hver på én eller to afgørelser om vidt forskellige virksomhedstyper.",
+    "styrke": "begyndende"
+   },
+   "afloeser": "pl-857b38c4ec94c053b487-14",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_03.md",
+   "id": "pl-0a54b9bd668177b08229-7",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Alle fire delregler er dækket af de anførte kilder. Fuldteksten til 26/09159 (5a313620) bekræfter ordret, at spørgsmålet om etablering i overensstemmelse med tilladelsen er et tilsynsspørgsmål uden for nævnets kompetence, og at klager over kommunernes tilsyn kan indgives til Ankestyrelsen. Fuldteksten til NMK-33-01678 m.fl. (3c6850fa) bekræfter, at klager over miljøvurdering/VVM-redegørelse før endelig planvedtagelse afvises i overensstemmelse med nævnets praksis, og 18/05551 (d463f655) bekræfter, at en endnu ikke meddelt udledningstilladelse kan påklages selvstændigt senere. Campingudsagnet (MKN-100-00296) er gengivet korrekt. Begyndende er en rimelig styrke for en samling af få afgørelser om forskellige delspørgsmål.",
+   "kontrolleret_i_fuldtekst": [
+    "5a313620-6b9c-40d8-ab9b-05d4aca9f18b",
+    "3c6850fa-6fc7-441c-897c-d89af357f66a",
+    "d463f655-2ab9-45f3-bbee-3cb060734683"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-a9a29335f7bdc0f13ff5-5",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_04.md",
+   "id": "pl-0ce6e87daa2c245b672a-8",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "manglende_nuance",
+    "overgeneralisering"
+   ],
+   "begrundelse": "Kernen (overholdte støjvilkår efter vejledningen giver ikke væsentlige gener) er dækket af flere afgørelser 2009-2013, så fast_praksis holder. Fuldteksten til MKN-100-00594 (e86c6ebb) viser dog, at nævnet samtidig supplerede vilkåret med skriftlig advisering af naboerne og efter fast praksis tilføjede et vilkår om støjmåling; linjen citerer sagen for, at der ikke er behov for mere, uden at nævne disse supplerende vilkår (det samme gælder MKN-104-00096, samme kyllingefarm). Fuldteksten til 18/05666 (d1cdf495) viser, at nævnet blot erklærede sig 'enigt' med kommunen i en tillægssag uden begrundelse; linjen gør det til en generel regel. 'Grænser ... skærpes ikke' bygger kun på én afgørelse (MKN-100-00101) og er omformuleret, og 'realistiske' har kun dækning i MKN-100-00207.",
+   "kontrolleret_i_fuldtekst": [
+    "e86c6ebb-7fce-4ff9-8e83-671357227e24",
+    "d1cdf495-beb4-43df-8f06-a617ce1dc5e8"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet lægger til grund, at en virksomhed ikke giver væsentlige støjgener, når vilkår fastsat efter støjvejledningen overholdes. Kommunen fører tilsyn med overholdelsen, og der er da som udgangspunkt ikke behov for yderligere støjdæmpende foranstaltninger [1214118d-17a8-4754-8d86-4c91b226f576#rs4] [309600ed-ddb2-4303-aa53-a1ce2d0efe93#rs3] [6bdef7c6-ffed-49f0-ab33-2793ba9c14cf#rs8] [e86c6ebb-7fce-4ff9-8e83-671357227e24#rs3] [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs3]. Det udelukker ikke supplerende vilkår. Hvor kommunen havde tilladt overskridelse af støjgrænserne ved nødvendige aktiviteter (indfangning og afhentning af kyllinger), krævede nævnet skriftlig advisering af de nærmeste naboer. Nævnet tilføjede også efter fast praksis et vilkår om støjmåling på kommunens anmodning, dog højst én gang årligt [e86c6ebb-7fce-4ff9-8e83-671357227e24#rs3] [60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs3]. Nævnet har ikke fundet grundlag for at ændre grænser, der er fastsat i overensstemmelse med vejledningen, eller for at regulere fordelingen mellem udendørs og indendørs støj, når der er en samlet grænse [7cde84c4-b690-4dab-b12b-2479c528b6d0#rs3]. I en sag om tillæg til en miljøgodkendelse tilsluttede nævnet sig uden nærmere begrundelse kommunens vurdering af, at en virksomhed, der kan overholde sine gældende støjgrænser, ikke kan pålægges støjdæmpende tiltag som støjafskærmning [d1cdf495-beb4-43df-8f06-a617ce1dc5e8#rs3]. Det påhviler virksomheden at overholde vilkårene og kommunen at føre tilsyn [f1fe4338-662e-44c9-a243-93db3aaed59d#rs3]. Nævnet har lagt vægt på, at grænserne er fastsat efter vejledningen [6bdef7c6-ffed-49f0-ab33-2793ba9c14cf#rs8] [128011c0-15b9-4d33-9e17-9e3774571c33#rs8] og er realistiske [6bdef7c6-ffed-49f0-ab33-2793ba9c14cf#rs8]."
+   },
+   "afloeser": "pl-22adde7e53c4f809d43a-8",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_05.md",
+   "id": "pl-1668954d5e17163c2a0f-3",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "fejlplacerede_udsagn"
+   ],
+   "begrundelse": "Målestokken og udviklingen (fra 18. september 2024 tilføjet, at risikoen ikke må kunne imødegås efter § 11, stk. 3) er korrekt og dækket af en lang række ensartede afgørelser 2017-2026; fast_praksis holder. Fuldteksterne til 22/06374 og 22/07143 bekræfter DMS-begrundelsen i Rudersdal-sagerne, og 24/05649 (dad64afe) bruger udtrykkeligt 'skal gives tilladelse'. Fuldteksten til 23/04590 (953d0d89) bruger derimod 'kan gives tilladelse', så den er fejlagtigt citeret for 'skal'-formuleringen (som den tidligere kontrol også påpegede). Sætningen er rettet til én afgørelse. 23/05770 (02c682c5) angår en stadfæstet tilladelse, men gengiver samme formel med § 11, stk. 3, og kan derfor bruges for formuleringen.",
+   "kontrolleret_i_fuldtekst": [
+    "953d0d89-97ac-47d5-95a0-3765762d046b",
+    "02c682c5-3d54-4555-bd27-f5fd9cc433b6",
+    "633ac513-ab44-4c25-aa81-b9bdc99afecd",
+    "6d21b047-afca-40cf-b3fc-76921c1eb3ce",
+    "dad64afe-c96f-4ad8-83bf-b9d0e13a7209"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Miljøbeskyttelseslovens § 19 sammenholdt med jordvarmebekendtgørelsen forstås sådan, at der som udgangspunkt kan gives tilladelse til jordvarmeanlæg, der opfylder bekendtgørelsens krav til placering og konstruktion. I én afgørelse er det formuleret som, at der skal gives tilladelse [dad64afe-c96f-4ad8-83bf-b9d0e13a7209#rs1]. Afslag kræver to ting. For det første en konkret vurdering af risikoen for forurening af jord eller grundvand på den aktuelle lokalitet. For det andet, at risikoen ikke kan imødegås ved skærpede afstandskrav eller vilkår om særlig indretning efter § 11, stk. 3 [2c1fff0d-fb3d-42cc-9eee-260abdcb8234#rs1] [c34649e5-6249-4d05-94cc-3130a5ada56a#rs1] [02c682c5-3d54-4555-bd27-f5fd9cc433b6#rs1]. En henvisning til en generel, mulig risiko er ikke nok. Det er en væsentlig retlig mangel, som fører til ophævelse og hjemvisning. Det gælder et afslag begrundet i, at terrænnære magasiner sandsynligvis var forurenet med DMS fra træbygninger, som anlægget eventuelt kunne sprede til dybere kalklag med drikkevandsindvinding [25038dec-40e4-421b-b1c1-778f06f21663#rs1] [5b1b9068-9c8f-4b7c-ab57-8c71ae58450a#rs1] [a48bbac6-e099-450a-bb2c-01acc234adaf#rs1] [633ac513-ab44-4c25-aa81-b9bdc99afecd#rs1] [6d21b047-afca-40cf-b3fc-76921c1eb3ce#rs1]. Det gælder også et afslag alene begrundet i områdets drikkevandsinteresser og en restrisiko [c8deefc3-b57c-4307-8206-143591dc0ad9#rs1]. Endelig gælder det et afslag begrundet i grundvandsmagasinets generelle sårbarhed og strømningsretning [953d0d89-97ac-47d5-95a0-3765762d046b#rs1] [c34649e5-6249-4d05-94cc-3130a5ada56a#rs1]. Afgørende er, om kommunen har vurderet forureningsrisikoen fra det ansøgte projekt på stedet og overvejet skærpede afstandskrav eller vilkår. En konkret, stedspecifik vurdering kan bære en skærpelse af afstandskravet efter § 11, stk. 3, og dermed et afslag. Kommunen skal overholde kravene om lovlighed, saglighed og proportionalitet. Det er sket, hvor der kunne opstå hydraulisk kontakt til det grundvandsmagasin, hvor en boringens indtag lå, fordi kun ca. 2,3 m beskyttende ler ville blive tilbage over grus og sten [dd76b4d1-32ae-4efc-ac23-078fbced43c8#rs1]."
+   },
+   "afloeser": "pl-493f24b5838383509e03-1",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_06.md",
+   "id": "pl-18411de28d186a29f30a-2",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_gengivelse"
+   ],
+   "begrundelse": "Udsagnene om koncentrationskrav, vandmængdevilkår og indretning efter bilag 2 er korrekt gengivet fra MKN-100-00181 (Lerkenfeld Dambrug), og fuldteksten bekræfter 300 l/s mod 331 l/s. Fuldteksten viser dog, at ophævelsen skyldtes, at betingelsen om målopfyldelse op- og nedstrøms i modeldambrugsbekendtgørelsens § 3, stk. 1, nr. 2, ikke var opfyldt, så der manglede hjemmel til at godkende som modeldambrug ('ophæve ... som ugyldig'). Vilkårsmanglerne blev nævnt som bemærkninger 'i øvrigt' til den fornyede behandling. Linjens påstand om, at 'manglerne førte til ophævelse', er derfor forkert og er rettet. Enkeltstaaende er rigtigt.",
+   "kontrolleret_i_fuldtekst": [
+    "33fc0898-9829-48a0-a8eb-6b4ea5723753"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet har lagt til grund, at der efter dambrugsbekendtgørelsens § 5, stk. 1, 1. pkt., ud over maksimale udledte mængder bør fastsættes maksimale koncentrationer af udledte stoffer [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs4]. En godkendelse skal desuden indeholde vilkår om den størst tilladte afledte vandmængde og den maksimale spildevandsmængde [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs4]. Ved modeldambrug skal der fastsættes vilkår om indretning og drift efter en af specifikationerne i bekendtgørelsens bilag 2, fordi dette er en forudsætning for den øgede fodertildeling [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs4].\n\nAfgørende fakta var:\n- amtet havde kun fastsat maksimale mængder,\n- der manglede vilkår om afledt vandmængde,\n- beregningerne forudsatte 300 l/s, mens den tilladte vandmængde var 331 l/s,\n- vilkårene om indretning og drift opfyldte ikke fuldt ud bilag 2.\n\nAfgørelsen blev ophævet og hjemvist, men af en anden grund: betingelsen om målopfyldelse i vandløbet efter modeldambrugsbekendtgørelsen var ikke opfyldt. Bemærkningerne om vilkår blev givet i øvrigt [33fc0898-9829-48a0-a8eb-6b4ea5723753#rs4]. Praksis bygger på én afgørelse fra 2008."
+   },
+   "afloeser": "pl-18411de28d186a29f30a-2",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_07.md",
+   "id": "pl-1982af7c4e29868240de-3",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Linjen gengiver præcist nævnets standpunkt. Fuldteksten til MKN-104-00192 (Vesterlund, 524932c6) henviser til Møbjerg-afgørelsen af 26. marts 2008 som principiel, og fuldteksten til MKN-104-00119 (Mosevang, 8ee03cca) citerer ordret Møbjerg-præmissen: laboratorieforsøg for hjælpestoffer sammenholdt med målinger på ét dambrug, medicin kun målt på ét dambrug, ingen generel anvendelse. Nævnet 'må fastholde' vurderingen. Fem parallelle påbudssager 2009-2010 bygger på Møbjerg, så fast_praksis kan bære. Forbeholdet om den daværende vidensstatus ('aktuelt') er korrekt fremhævet.",
+   "kontrolleret_i_fuldtekst": [
+    "524932c6-5595-42c0-b942-75a1ae1c4152",
+    "8ee03cca-f84f-46b2-beec-25229d2d4d8a"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-912ce9ac1ceec91843e7-4",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_08.md",
+   "id": "pl-1d3cd10094fa3d6dea15-1",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "manglende_nuance",
+    "forkert_styrke"
+   ],
+   "begrundelse": "Rettesætningen (bekendtgørelsen er mindstekrav og ikke udtømmende; krav om sandfang/olieudskiller ved forvaskeplads kan stilles ved miljømæssig begrundelse) er korrekt. Fuldteksterne til NMK-10-01016 (c8eb9a67), NMK-10-01014 (4e2d4d17), NMK-10-01025 (49de4ce3) og NMK-10-01021 (c1575a4f) viser dog, at nævnet konkret fandt sandfang miljømæssigt velbegrundet (suspenderet stof, tungmetaller, PAH), men ikke fandt miljømæssigt grundlag for olieudskiller og lod vilkåret udgå. Linjen siger, at udsagnene ikke oplyser, hvad ændringen gik ud på, og udelader dermed det afgørende udfald. Forvaskepladsreglen hviler på én serie parallelle Odense-sager med identisk tekst (c8eb9a67 er dateret 2016, men henviser til breve fra december 2016) samt NMK-10-00751 om et andet spørgsmål. Styrken er derfor sat til begyndende, som den tidligere kontrol også foreslog.",
+   "kontrolleret_i_fuldtekst": [
+    "c8eb9a67-8f31-4454-84d4-bb038cef7684",
+    "4e2d4d17-9735-418f-9300-bd16c8998e46",
+    "49de4ce3-1dce-4db0-a504-e737c1d800b3",
+    "c1575a4f-2471-43ff-881d-85c76fff7ccf"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet har i en række parallelle sager fastslået, at benzinstationsbekendtgørelsens krav til afløbssystemer er mindstekrav ved tilslutningstilladelser efter miljøbeskyttelseslovens § 28 og påbud efter § 30. Bekendtgørelsen er ikke en udtømmende regulering, og kravene kan skærpes, hvis det skønnes nødvendigt [c8eb9a67-8f31-4454-84d4-bb038cef7684#rs1] [49de4ce3-1dce-4db0-a504-e737c1d800b3#rs1] [4e2d4d17-9735-418f-9300-bd16c8998e46#rs1]. Selvom bekendtgørelsen kun kræver sandfang og olieudskiller ved afløb fra påfyldnings- og salgspladsen og intet regulerer om vaskehaller og forvaskepladser, er den ikke til hinder for, at kommunen stiller krav om sandfang og/eller olieudskiller for afløb fra en forvaskeplads [dbcef863-c6b5-4fdc-8715-341d313949f5#rs1] [a5fc4d28-1dff-4030-9894-0f4dcf03f971#rs2] [bc043131-7c38-41ed-b47b-f53c96885090#rs2] [c1575a4f-2471-43ff-881d-85c76fff7ccf#rs2] [fbd62be9-d50e-4a06-826a-daae923a1e0f#rs1] [fade7f61-c124-4b78-a7e4-8c861ef47da5#rs1]. Det afgørende er, at der foreligger en miljømæssig begrundelse for de skærpede krav. Kravene kan stilles både i en tilslutningstilladelse og i et påbud om ændring af en tilslutningstilladelse [4e2d4d17-9735-418f-9300-bd16c8998e46#rs1]. Princippet om, at bekendtgørelsen er mindstekrav, der kan skærpes, ses også i en tidligere sag om tømning og inspektion af en udskiller. Her fandt nævnet dog ikke grundlag for skærpelsen, fordi der var kontinuert overvågning med alarm [2c7e09fd-5193-48c8-b321-063775423733#rs2]. I forvaskepladssagerne fandt nævnet konkret, at et krav om sandfang var miljømæssigt velbegrundet på grund af indholdet af suspenderet stof og stoffer bundet hertil. Derimod fandt nævnet ikke miljømæssigt grundlag for at kræve olieudskiller, fordi forvaskevandets indhold af olie og fedt var lavt. Kommunens vilkår om olieudskiller blev derfor ændret eller udgik [c8eb9a67-8f31-4454-84d4-bb038cef7684#rs1] [4e2d4d17-9735-418f-9300-bd16c8998e46#rs1] [49de4ce3-1dce-4db0-a504-e737c1d800b3#rs1] [c1575a4f-2471-43ff-881d-85c76fff7ccf#rs2]. Forvaskepladssagerne er en serie parallelle sager fra Odense Kommune med enslydende begrundelse, afgjort omkring januar 2017.",
+    "styrke": "begyndende"
+   },
+   "afloeser": "pl-9c63eeb56f25e77a3d19-8",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_09.md",
+   "id": "pl-251dae2f0971de9b25f3-4",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Linjen gengiver de tre stadfæstelser fra september 2026 (25/03774, 25/10868, 25/09458) præcist. Fuldteksten bekræfter i alle tre, at der hverken efter ordlyd, forarbejder eller formål er holdepunkter for at kræve pesticidfund i boringen; i Køge-sagen om godkendte pesticider og i Lejre-sagen som svar på, at der ikke var fundet pesticider fra klagers dyrkning. Frivillig aftale var forsøgt, og der ydes fuld erstatning i alle sagerne. Lejre-afgørelsen bemærker også, at risikovurderingen skal vise et konkret behov, hvilket stemmer med linjens vægt på risikovurderingen. Tre ensartede, nye afgørelser gør begyndende rimelig.",
+   "kontrolleret_i_fuldtekst": [
+    "2ec63dcc-a643-4345-b3f7-70cd7aac54e6",
+    "bd8499ea-fcce-4ba0-a4c8-f6646dda517a",
+    "86065a32-d27b-4324-b8c4-b71a6ca8d933"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-251dae2f0971de9b25f3-3",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_10.md",
+   "id": "pl-28fab7a043991cbf0818-9",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "overgeneralisering",
+    "manglende_nuance",
+    "forkert_styrke"
+   ],
+   "begrundelse": "Den fejl, den tidligere kontrol rettede, er kommet igen: linjen opstiller overskridelser, lempede grænser og væsentlige ændringer som selvstændige alternativer ('eller'). Fuldteksten i NMK-10-00666 (aaa2754e) kræver begge forhold ('Da der tidligere er konstateret overskridelser …, og da de godkendte ændringer … forudsætter …'), og NMK-10-00651 kombinerer en beregnet overskridelse med væsentlige ændringer. Fuldteksten i 2009-afgørelsen (MKN-104-00012) formulerer reglen om egenkontrol for landbrugsvirksomhed ('Efter praksis bør der fastsættes vilkår om egenkontrol, hvorefter landbrugsvirksomheden …') og med forbeholdet 'medmindre særlige forhold' og kommunens konkrete vurdering. Linjen gengiver den som generel regel uden forbehold. Kun reglen om højst én måling årligt er beskrevet som praksis (2009 og 2013). De øvrige punkter bygger hver på én sag fra 2013-2016, så fast_praksis er for stærkt. Også målestations-udsagnet (NMK-10-00820) er gjort generelt, selv om det var en konkret vurdering 'på nuværende tidspunkt'.",
+   "kontrolleret_i_fuldtekst": [
+    "2175251a-8eaf-449c-af93-0e0fe1acccaf",
+    "aaa2754e-133b-406d-8763-adddb80c0956",
+    "a5413a7d-b229-4521-aa06-fad472533881"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Efter praksis bør der i en miljøgodkendelse af et husdyrbrug fastsættes vilkår om egenkontrol, hvorefter virksomheden ved måling eller beregning dokumenterer overholdelse af støjvilkårene. Målingerne kan højst kræves én gang årligt, medmindre særlige forhold gør sig gældende, og kommunen forudsættes konkret at vurdere, om målingen er påkrævet [2175251a-8eaf-449c-af93-0e0fe1acccaf#rs7]. Også mere generelt er udgiftskrævende målinger som led i det almindelige tilsyn efter praksis normalt begrænset til højest én gang årligt [a4b57019-9823-4dd8-8fae-74ed4cf7d287#rs7]. Nævnet har krævet opdateret støjkortlægning, hvor der tidligere var konstateret overskridelser, og de lempede grænser forudsatte dæmpning [aaa2754e-133b-406d-8763-adddb80c0956#rs1], og hvor beregninger viste en overskridelse, og virksomheden var ændret væsentligt; kortlægningen skulle udføres af et akkrediteret laboratorium [b67297d6-2f23-45ba-9fad-d762e41278e2#rs4]. Nævnet har også krævet en fornyet akkrediteret støjberegning, hvor der ikke forelå nyere akkrediteret dokumentation, og aktiviteterne havde ændret sig [a5413a7d-b229-4521-aa06-fad472533881#rs6]. Kontrolmålinger, der ikke er udført som Miljømåling-ekstern støj, og egenkontrolsystemer kan ikke sidestilles med akkrediterede målinger eller beregninger [aaa2754e-133b-406d-8763-adddb80c0956#rs1][a5413a7d-b229-4521-aa06-fad472533881#rs6]. Resultater fra et egenkontrolsystem kan ikke i sig selv begrunde påbud, men kan give anledning til at kræve en akkrediteret måling [a5413a7d-b229-4521-aa06-fad472533881#rs7]. Udgør et målesystem en betydende del af tilsynet, kan der stilles egenkontrolvilkår om kalibrering og journalføring [a5413a7d-b229-4521-aa06-fad472533881#rs8]. Det kan være tilstrækkeligt kun at udarbejde støjkort, hvor beregningerne viser overskridelser [f9988b54-6218-483e-b076-8209cd9dad09#rs1]. I en konkret sag var der ikke på daværende tidspunkt behov for en ekstra målestation, da beregningerne viste overholdelse med god margin [f9988b54-6218-483e-b076-8209cd9dad09#rs5].",
+    "styrke": "begyndende"
+   },
+   "afloeser": "pl-a01ddb65eed3f2891283-8",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_11.md",
+   "id": "pl-2abc7d0ee4abcb7efa12-1",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Den nye linje er afgrænset til screeningsafgørelser. Den tidligere fejl om, at også VVM-tilladelser kun prøves retligt, er dermed væk. Alle påstande er dækket af de anførte kilder. Fuldteksten i 20/12975 m.fl. (b94e7c95) bekræfter, at miljøvurderingsloven alene stiller krav til grundlag og procedurer, og at ejendomsværditab, alternativer og hensigtsmæssighed derfor ikke kan prøves. 19/00611 (053fa67d) bekræfter, at nævnet ikke i den konkrete prøvelse kan tage stilling til andre generelle spredningsberegninger end vejledningens. Fast_praksis er klart begrundet i over 25 ensartede afgørelser fra 2021-2026. At 73038768 og 877e18d5 er samme sag (20/06193), ændrer ikke styrken.",
+   "kontrolleret_i_fuldtekst": [
+    "b94e7c95-e714-4e01-9f75-63d13ae8c738",
+    "053fa67d-f033-41ad-a79c-24e71cfc8bbd"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-287ce7d95a2dcbcd735b-5",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_12.md",
+   "id": "pl-33a6501e3e9bf4f8e2d9-19",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "upraecis",
+    "overgeneralisering"
+   ],
+   "begrundelse": "Kernen holder. Fuldteksten i MKN-104-00059 (9f0e763a) bekræfter, at nærmeste nabo lå ca. 320 m væk ved en geneafstand på ca. 160 m, og at nævnet derfor ikke fandt grundlag for OML-beregninger eller lugtgrænseværdier. Fuldteksten i MKN-104-00042 (1a7a32cd) lægger imidlertid vægt på afstanden til nærmeste landsby (ca. 1350 m) og byzone (ca. 1950 m), ikke til 'nabo' som skrevet i linjen. Slutsætningen 'Afstanden til naboer er afgørende' står uden kilde og overdriver, for nævnet foretager en samlet vurdering. Halveringen af afstandskravet efter 13/161-14 gjaldt 'som udgangspunkt'. Begyndende er acceptabelt med fire afgørelser fra 2004-2010, der belyser hver sit aspekt.",
+   "kontrolleret_i_fuldtekst": [
+    "1a7a32cd-58fd-4365-904d-c4e292f1e36d",
+    "9f0e763a-5b08-44e6-bed8-569f97b09fc6"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet vurderer lugtgener samlet med vejledningernes geneafstande som målestok. Er alle FMK-geneafstande overholdt, og ligger nærmeste landsby og byzone langt væk, anses der ikke at være væsentlige gener [1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6]. Ligger nærmeste nabo væsentligt uden for geneafstanden, er der ikke grundlag for krav om OML-beregninger eller lugtgrænseværdier [9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs2]. Efter den ældre vejledning blev afstandskravet beregnet med de tidligere omregningsfaktorer og som udgangspunkt halveret for boliger i det åbne land [b7dcc398-d050-48cb-b404-96065c123b81#rs3]. Ligger husdyrbruget meget tæt på naboer, kan kommunen dog kræve lugtberegninger ud fra den værst tænkelige belastning [01924c86-3774-46ba-a2c0-77835d54a476#rs1]. Afstanden til naboer og samlet bebyggelse vejer tungt i den samlede vurdering [9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs2] [1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6] [01924c86-3774-46ba-a2c0-77835d54a476#rs1]."
+   },
+   "afloeser": "pl-b46dfda409fb3431fa4c-11",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_13.md",
+   "id": "pl-368aeabc5755c65809b1-1",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "fejlplacerede_udsagn",
+    "manglende_nuance"
+   ],
+   "begrundelse": "Kernen er korrekt og fast praksis. Fuldteksten i NMK-41-00078 (2c2ec7fa) bekræfter ophævelsen af den endelige vedtagelse og forbeholdet om, at der ikke er taget stilling til planloven i øvrigt. NMK-33-02174/NMK-41-00190 (5bd8eb97) bekræfter, at screeningsafgørelsen blev hjemvist, og at vedtagelsen alligevel blev ophævet. Udsagnet 'Det gør ingen forskel, om vedtagelsen er sket før eller under klagesagen' har dog ikke grundlag i de anførte kilder: i NMK-41-00078 blev klagen indgivet 19. oktober 2011 og planen vedtaget 2. juni 2012, og i NMK-41-00139 skete vedtagelsen også under klagesagen. Ingen af kilderne angår en vedtagelse før klagen. Desuden er alle afgørelser fra 2009-2016 efter den dagældende lov om miljøvurdering af planer og programmer. Linjen bør derfor markeres med usikker aktualitet, sådan som den tidligere kontrol også vurderede.",
+   "kontrolleret_i_fuldtekst": [
+    "2c2ec7fa-e6a0-45a4-9ad5-96f293e6416f",
+    "5bd8eb97-00c8-44b4-b7ab-fdcb9872292c"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Når nævnet ophæver en kommunes afgørelse om, at et planforslag ikke skal miljøvurderes, ophæver nævnet også den endelige vedtagelse af planen, hvis planen allerede er endeligt vedtaget. Det gælder lokalplaner og kommuneplantillæg [1df12b0c-921d-46d2-9289-69ba4a74508e#rs3] [2c2ec7fa-e6a0-45a4-9ad5-96f293e6416f#rs4] [468c8345-c802-4822-85bf-b9843bd2f5f4#rs3] [34c34e16-302e-490d-8e9c-a2db5a40f963#rs4] [8e2e473e-d733-4f74-b4f8-e3433fe3ed54#rs4] [52630c02-ef9f-4134-8e7f-c0b1232858db#rs2] [ffb6d856-ad69-4d33-9c43-57b71dd157a2#rs4] [8206eb34-09f0-46a6-8d37-c4be2c6f3237#rs4] [e361e7b4-8171-4316-a47f-2bb29b8df7f5#rs3]. Begrundelsen er, at miljøvurderingen efter § 6 skal udarbejdes inden den endelige vedtagelse. Desuden skal en afgørelse om ikke at miljøvurdere bekendtgøres før vedtagelsen [8e2e473e-d733-4f74-b4f8-e3433fe3ed54#rs4] [52630c02-ef9f-4134-8e7f-c0b1232858db#rs2]. Vil kommunen fortsat tilvejebringe planen, forudsætter det en miljøvurdering [e361e7b4-8171-4316-a47f-2bb29b8df7f5#rs3]. Samme konsekvens gælder, når screeningsafgørelsen hjemvises frem for at blive ophævet [5bd8eb97-00c8-44b4-b7ab-fdcb9872292c#rs3], og når selve miljøvurderingen af planforslaget ophæves [e7224eda-8d09-4710-a25c-8e426e57de86#rs6]. Det afgørende faktum er, at planen er endeligt vedtaget uden en gyldig screening eller miljøvurdering. Det gælder også, når planen er endeligt vedtaget under klagesagen [8e2e473e-d733-4f74-b4f8-e3433fe3ed54#rs4] [2c2ec7fa-e6a0-45a4-9ad5-96f293e6416f#rs4]. Nævnet tager i den forbindelse ikke stilling til, om planen i øvrigt overholder planloven [2c2ec7fa-e6a0-45a4-9ad5-96f293e6416f#rs4] [8206eb34-09f0-46a6-8d37-c4be2c6f3237#rs4]. Efter nævnets almindelige praksis er en manglende miljøvurdering af en plan eller et program en væsentlig retlig mangel, der medfører ugyldighed. Også afgørelser truffet på grundlag af planen, fx påbud, er ugyldige. Nævnet hjemviser ikke, når myndigheden ikke er forpligtet til at vedtage en plan [ac7bcb97-cbaa-425e-bcd0-2ea768e20209#rs4].",
+    "aktualitet": "usikker",
+    "aktualitet_begrundelse": "Alle afgørelser er fra 2009-2016 og truffet efter den dagældende lov om miljøvurdering af planer og programmer og dagældende klageregler. Det er usikkert, i hvilket omfang praksis kan overføres til de gældende regler."
+   },
+   "afloeser": "pl-0de399a9feebaea8b3b4-4",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_14.md",
+   "id": "pl-37ae494dd4e3a1bdd72a-5",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "fejlplacerede_udsagn",
+    "overgeneralisering"
+   ],
+   "begrundelse": "Afgrænsningen mellem § 28, stk. 1 og stk. 3 og de øvrige udsagn er dækket. Den fejl, den tidligere kontrol påpegede, er dog kommet igen: 'En tilladelse meddelt efter den forkerte bestemmelse ophæves og hjemvises' henvises bl.a. til 21/04468 (9d59838d). Ifølge fuldteksten bemærkede nævnet kun 'indledningsvis' den forkerte hjemmel. Ophævelsen beroede på, at der ikke forelå udledningstilladelse for regnvandsledningen (spildevandsbekendtgørelsens § 13, stk. 3). Fuldteksten i NMK-10-00497 (b7ba8af0) viser, at fejlen blev påpeget 'for en god ordens skyld' uden betydning for udfaldet. Kun NMK-10-00091 ophævede og hjemviste på grund af den forkerte hjemmel. Styrken fast_praksis er rimelig for selve afgrænsningen (2010-2026).",
+   "kontrolleret_i_fuldtekst": [
+    "9d59838d-2c90-44ec-99a5-b9008a1bb71b",
+    "b7ba8af0-a1a7-4697-bc79-d4216328a919"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Afledning til et anlæg, der tilhører et spildevandsforsyningsselskab, herunder en regnvandsledning, kræver tilslutningstilladelse efter § 28, stk. 3, og ikke udledningstilladelse efter stk. 1 [9d59838d-2c90-44ec-99a5-b9008a1bb71b#rs1] [6a162d12-d4a7-498f-8f47-b49d3a1dac00#rs1]. Nævnet har ophævet en udledningstilladelse og hjemvist sagen til behandling efter § 28, stk. 3, da afledningen skete til et kommunalt spildevands- og regnvandssystem [6a162d12-d4a7-498f-8f47-b49d3a1dac00#rs1]. Den forkerte hjemmel fører dog ikke i sig selv altid til ophævelse. Nævnet har også blot påpeget fejlen uden at tillægge den betydning for udfaldet [9d59838d-2c90-44ec-99a5-b9008a1bb71b#rs1] [b7ba8af0-a1a7-4697-bc79-d4216328a919#rs1]. Vilkår om sådan afledning hører heller ikke hjemme i en § 19-tilladelse og ophæves der [f3f4c6fa-4bdc-4caf-9804-1be14e7b46ec#rs1]. En tilslutningstilladelse angår kun tilførslen til det kommunale system. Udledningen fra renseanlæg og regnvandssystem sker efter en særskilt udledningstilladelse, som forsyningsselskabet har ansvaret for [22bfe735-73f2-4a25-9d20-6cccd3951593#rs1]. Tilslutning fra godkendelsespligtige virksomheder er en selvstændig afgørelse efter § 28, stk. 3, og ikke en del af miljøgodkendelsen [b7ba8af0-a1a7-4697-bc79-d4216328a919#rs1] [f44e8421-5ff2-4539-8d5d-03b1a999af2d#rs4]. De to afgørelser kan dog meddeles i ét dokument, når hver opfylder sin egen regulering [5cbffbee-1bba-42b9-9d89-aa074f79be39#rs1]. I en klage over miljøgodkendelsen tilsidesætter nævnet ikke godkendelsen på grund af spildevandsbelastning, når kommunen har tilkendegivet, at tilledningen kan holdes inden for tilslutnings- og udledningstilladelserne [0c6cb829-5a4b-476a-b16f-8254b9557911#rs3]."
+   },
+   "afloeser": "pl-5a8bb7f0050330236566-3",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_15.md",
+   "id": "pl-37b8db20106b3f52355e-4",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "manglende_nuance",
+    "upraecis"
+   ],
+   "begrundelse": "Kernen er dækket af fem ensartede afgørelser fra 2014-2021: rådgivere og bygherre må udarbejde materialet, men myndigheden bærer ansvaret. Fast_praksis er derfor rimelig. De fejl, den tidligere kontrol påpegede, er dog kommet igen. Linjen udelader nævnets bemærkning om, at bygherren efter den nuværende miljøvurderingslovs § 20 skal udarbejde miljøkonsekvensrapporten. Bemærkningen er bekræftet i fuldteksten af 19/03086 (73e1ea61) og 18/04723 m.fl. (ea1ce8a9). Den står i præsens, som om de dagældende regler stadig gælder. Udsagnet om ansvarsfraskrivelse (18/04735) er gengivet for kategorisk, for nævnet fandt, at den 'ikke i sig selv' medfører ugyldighed. 'Samfundsøkonomiske beregninger' er kun dækket af NMK-33-02848 m.fl. (1035fe77).",
+   "kontrolleret_i_fuldtekst": [
+    "73e1ea61-07e5-4303-a541-d5e483f3a9a1",
+    "ea1ce8a9-610d-4ebf-a778-dab1984bb955"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Efter de dagældende regler var hverken planloven eller VVM-reglerne til hinder for, at myndigheden lod eksterne rådgivere, bygherre eller dennes konsulent udarbejde det tekniske materiale [7eb61587-d273-458c-b321-2df63722a63e#rs5] [1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs10] [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs2] [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs4] [ea1ce8a9-610d-4ebf-a778-dab1984bb955#rs4]. Det gjaldt også samfundsøkonomiske beregninger [1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs10]. Nævnet har bemærket, at det efter den nuværende miljøvurderingslovs § 20 er bygherren, der skal udarbejde miljøkonsekvensrapporten (tidligere VVM-redegørelsen) [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs4] [ea1ce8a9-610d-4ebf-a778-dab1984bb955#rs4].\n\nMyndigheden er dog ansvarlig for det faglige indhold. Den skal selvstændigt tage stilling til materialets kvalitet og rigtighed og sikre, at redegørelsen er saglig og bygger på korrekte oplysninger [1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs10] [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs4].\n\nAfgørende er, om der er holdepunkter for, at myndigheden ikke selv har forholdt sig til materialet. Nævnet har lagt vægt på følgende:\n- at kommunen har været fagligt involveret og står inde for vurderingerne, fx i rapportens forord [1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs10] [d90a66eb-1b02-4e4e-9d4a-d9ab2f3efb1e#rs2];\n- at kommunen har indhentet kommentarer fra statslige myndigheder [7eb61587-d273-458c-b321-2df63722a63e#rs5].\n\nEn konsulents ansvarsfraskrivelse i bilag medfører ikke i sig selv, at redegørelsen er ugyldig. Myndigheden må under alle omstændigheder stå inde for indholdet, og klausulen regulerer kun det privatretlige forhold [6d70ee1b-e904-4ae7-ae00-d13081b7654b#rs3].",
+    "aktualitet": "usikker",
+    "aktualitet_begrundelse": "Afgørelserne (2014-2021) angår de dagældende VVM-regler. Efter miljøvurderingslovens § 20 er det nu bygherren, der skal udarbejde miljøkonsekvensrapporten [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs4] [ea1ce8a9-610d-4ebf-a778-dab1984bb955#rs4]. Spørgsmålet om, hvem der må udarbejde materialet, er derfor reguleret på ny, og kilderne angår ikke myndighedens ansvar under de gældende regler."
+   },
+   "afloeser": "pl-b3f5205361fd9249cdbc-6",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_16.md",
+   "id": "pl-38f31119aaa8d36d9f02-8",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Begge afgørelser er loyalt gengivet. Fuldteksten i NMK-10-00701 (2015) bekræfter, at vilkår 18 og 39 var videreført uændret og ikke kunne påklages, og at vilkår 15 blev anset for en del af tilsynet efter vilkår J1 fra 1999. Fuldteksten i MKN-100-00101 (2010) bekræfter, at alle dele af amtets revisionsafgørelse indgår i klagesagen, også beslutningen om at lade vilkår fortsætte uændret. Uklar_modstridende passer, og udviklingsfeltet konstruerer forsvarligt ikke en egentlig praksisændring ud fra to afgørelser.",
+   "kontrolleret_i_fuldtekst": [
+    "8d217cab-d540-4898-be83-2e5b17f06de9",
+    "7cde84c4-b690-4dab-b12b-2479c528b6d0"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-6345b7b98f0b3a597b98-8",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_17.md",
+   "id": "pl-397644e0f408a91c0bda-1",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_gengivelse",
+    "overgeneralisering"
+   ],
+   "begrundelse": "Kernen holder: fuldteksten i NMK-10-00440 (2011), 21/03592 (2025), 24/10169 (2026) og 23/14572 (2024) bekræfter, at nævnet ikke behandler klager over kommunens tilsyn. Sætningen 'Klager over kommunens tilsyn henvises til den kommunale tilsynsmyndighed' med henvisning til 23/14572 er forkert. Fuldteksten siger, at klage over kommunens tilsyn skal rettes til Ankestyrelsen, der fører tilsyn med kommunerne efter kommunestyrelsesloven. Kildens egentlige spørgsmål, kommunens interne delegation, nævnes ikke. Den sidste sætning om, at det 'alene' afgør, om klagepunktet angår tilsynet, og at indhold og sagstype er uden betydning, har ingen støtte i kilderne og er fjernet. NMK-10-00440 var en genoptagelsessag og ikke en klage over en godkendelse; det er tilføjet. Styrke fast_praksis (2001-2026) og udviklingen statsforvaltning -> Ankestyrelsen holder.",
+   "kontrolleret_i_fuldtekst": [
+    "65a62dca-04eb-4c66-b204-b2f57dce7179",
+    "ae080e69-6979-489e-a1fc-c5af790615f6",
+    "e11ca208-baf3-4e61-b653-de9e849c055b",
+    "024d52e5-3013-4fde-a188-1d82b2b4ce77"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet behandler ikke klagepunkter om myndighedens tilsyn, når det behandler en klage over en miljøgodkendelse, en screening eller miljøvurdering af en plan eller en § 25-tilladelse eller en anmodning om genoptagelse. Det gælder kritik af tilrettelæggelse, prioritering og kvalitet af tilsynet [1ed7f202-a50f-4983-8536-7314412b696a#rs2] [ae080e69-6979-489e-a1fc-c5af790615f6#rs2]. Det gælder også tilsyn med en nabovirksomhed og dens lugtgener [024d52e5-3013-4fde-a188-1d82b2b4ce77#rs13] og tilsyn med landzonetilladelse og lokalplan [9c463693-2189-4422-b94b-55fbfccb9dbf#rs4] [e11ca208-baf3-4e61-b653-de9e849c055b#rs5]. Påståede vilkårsovertrædelser i driften henvises til kommunen som tilsynsmyndighed og behandles ikke i klagesagen om godkendelsen [a9e983ba-0ddf-48ae-bc32-cb2229f70eab#rs3]. Klager over kommunens tilsyn kan i stedet indgives til Ankestyrelsen, der fører tilsyn med kommunerne efter kommunestyrelsesloven [65a62dca-04eb-4c66-b204-b2f57dce7179#rs1] [024d52e5-3013-4fde-a188-1d82b2b4ce77#rs13] [e11ca208-baf3-4e61-b653-de9e849c055b#rs5]. Klagepunkter om kommunens interne delegation af kompetence falder ligeledes uden for nævnets kompetence [65a62dca-04eb-4c66-b204-b2f57dce7179#rs1]."
+   },
+   "afloeser": "pl-ecf8646a3f7a55c91639-2",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_18.md",
+   "id": "pl-3dec48b087c958acd6bc-1",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "overgeneralisering",
+    "manglende_nuance"
+   ],
+   "begrundelse": "Kernen er korrekt og fast_praksis holder: NMK-10-00062 (2011) siger i fuldteksten, at overholdte støjvilkår efter områdetype 5 ikke giver væsentlige støjgener, og at overholdelse 'inden for usikkerheden' nu er dokumenteret. I 22/06417 (2025) påhviler tilsynet Miljøstyrelsen; linjen siger nu korrekt 'tilsynsmyndigheden', men henvisningen til NMK-10-00651, der bærer tilsynsudsagnet, manglede. Den tidligere fejl går igen: 'Der stilles ikke supplerende vilkår' er formuleret som en generel regel, selv om nævnet i MKN-100-00386 og NMK-100-00170 blot ikke fandt anledning hertil i de konkrete sager. 25/11805 (2026) generaliseres til 'kræves ikke yderligere'. Fuldteksten viser en genoptaget sag om en fragtterminal i en lufthavn, hvor der ikke kunne kræves støjberegninger, og hvor nævnet lagde vægt på, at intet tydede på væsentlige gener. Den sag passer ikke med den afsluttende sætning om støjdokumentation, så den sætning er gjort til et udgangspunkt.",
+   "kontrolleret_i_fuldtekst": [
+    "c59e3c1f-7342-4755-a77c-06aeeb05cdfb",
+    "dd81cff6-2460-486c-a229-4f677ff78894",
+    "026f4a76-b1d7-4bda-baae-6109350dc8b8"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet lægger til grund, at støjvilkår fastsat i overensstemmelse med de vejledende støjgrænser for den relevante områdetype ikke giver væsentlige støjgener, når de overholdes. Det gælder også, når en udvidelse potentielt øger støjen eller antallet af støjkilder [b67297d6-2f23-45ba-9fad-d762e41278e2#rs2] [026f4a76-b1d7-4bda-baae-6109350dc8b8#rs1] [a4e4a765-ca85-4543-b2c5-6196e7ed0bc4#rs1] [36f8cb92-c838-4e3c-845f-ae3158a11bfd#rs4]. Er vilkårene fastsat sådan, og viser støjdokumentationen overholdelse, tilsidesætter nævnet ikke myndighedens vurdering. Tilsynet med overholdelsen påhviler herefter tilsynsmyndigheden [b67297d6-2f23-45ba-9fad-d762e41278e2#rs2] [c59e3c1f-7342-4755-a77c-06aeeb05cdfb#rs3] [1df561fb-23d1-4cde-a57e-c1f132431abe#rs2] [d1cdf495-beb4-43df-8f06-a617ce1dc5e8#rs2] [9c2ec38e-beaa-4735-81dc-b11421a8ada1#rs2] [327a2f09-01dd-413f-bee5-91c0ec6ecfc7#rs4] [a7059ad2-3abf-4322-8867-248edb35523b#rs1]. En tidligere målt overskridelse førte ikke til, at godkendelsen blev tilsidesat, da overholdelse efterfølgende var dokumenteret [026f4a76-b1d7-4bda-baae-6109350dc8b8#rs1]. Enkelte aktiviteter, fx nedknusning eller intern håndtering, skal ligge inden for de samlede støjvilkår. Nævnet har i de konkrete sager ikke fundet anledning til supplerende vilkår herfor [7760ae47-226c-4913-9bc2-08b7175c01a5#rs4] [b05e402a-1471-436a-989b-f1306a62fbeb#rs4]. Driftstidsbegrænsninger kan indgå som støtte for, at grænserne kan overholdes [d66ed423-fb21-4f14-a882-a827d01ca11f#rs2] [1df561fb-23d1-4cde-a57e-c1f132431abe#rs2]. Nævnet har også godtaget, at overholdelse sandsynliggøres ved:\n- beregninger, der bygger på eksisterende støjbelastning og målinger fra lignende kilder [599a05e0-c0c0-4f4e-b5b6-2318d97d7567#rs3];\n- korrigerede orienterende målinger [8827a69a-d4fc-4882-a64f-fbbd26dc74f0#rs1].\nTilsvarende gælder for vejledninger om særlige anlægstyper, fx forlystelsesparker [066f0de6-69d8-45d7-a950-3421e357589f#rs2]. I en konkret sag om en fragtterminal ca. 1,5 km fra nærmeste beboelse tilsidesatte nævnet ikke kommunens vurdering af, at der ikke ville opstå væsentlige støjgener. Nævnet lagde vægt på, at intet i sagen tydede på væsentlige gener, på afstanden og på et vilkår mod væsentlige støjgener [dd81cff6-2460-486c-a229-4f677ff78894#rs1]. Afgørende er som udgangspunkt overensstemmelse med vejledningen og en støjdokumentation, der viser overholdelse."
+   },
+   "afloeser": "pl-1fd4cb432528a58f1571-1",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_19.md",
+   "id": "pl-3dec48b087c958acd6bc-2",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "fejlplacerede_udsagn",
+    "overgeneralisering",
+    "forkert_styrke"
+   ],
+   "begrundelse": "Udgangspunktet om ingen skærpelse uden særlige forhold (MKN-100-00386, NMK-10-00496) og kravet om særlige miljømæssige grunde i NMK-10-01072 (2017) er korrekt gengivet; det sidste er bekræftet i fuldteksten. Fuldteksten i NMK-10-00151 (2013) viser derimod, at nævnet tilsluttede sig en praksis om, at lavere grænser 'bør' anvendes, når de kan overholdes. Det trækker i modsat retning af 2017-udtalelsen. Udtalelsen henføres fejlagtigt også til MKN-100-00098 (2010), hvor nævnet blot fandt det 'rimeligt' at fastholde 60 dB i skel. I den sag var det en nabo og ikke virksomheden, der klagede over støjen, så 'klagen angik reelt kun præcedens' gælder kun 2013-sagen. Forklaringen om 'dokumenteret driftsbehov' er linjens egen konstruktion uden kildestøtte. De to generelle udtalelser peger i hver sin retning, så styrken bør være uklar_modstridende og ikke begyndende.",
+   "kontrolleret_i_fuldtekst": [
+    "53685314-1a13-44b8-a576-7657ff21ff84",
+    "544a6ae7-9178-4bc0-be09-3aaa5ad0446d",
+    "251e23a8-5f6a-4c08-9a37-0c793bb26c47"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet skærper som udgangspunkt ikke støjvilkår, der følger de vejledende grænser, når der ikke er oplyst særlige forhold [7760ae47-226c-4913-9bc2-08b7175c01a5#rs2] [a4e4a765-ca85-4543-b2c5-6196e7ed0bc4#rs1]. En driftstidsbegrænsning, der går videre end nødvendigt for at overholde de vejledende grænser, er en skærpelse. Den bør kun ske ved særlige miljømæssige grunde og kræver en konkret begrundelse [251e23a8-5f6a-4c08-9a37-0c793bb26c47#rs1]. Tilsvarende kunne en kommune ikke begrænse antallet af faldskærmsoperationer på en flyveplads, når dokumentationen viste klar overholdelse af flyvepladsvejledningens grænser, og kommunen ikke havde fremlagt oplysninger, der kunne begrunde begrænsningen [186355f9-1fa5-496a-ad15-a6c2e6d6c480#rs3]. Omvendt har nævnet godtaget lavere grænser end vejledningens, når virksomheden kunne overholde dem [544a6ae7-9178-4bc0-be09-3aaa5ad0446d#rs1] [53685314-1a13-44b8-a576-7657ff21ff84#rs1]. I 2013 tilsluttede nævnet sig en praksis om, at den lavere grænse bør anvendes, hvis den kan overholdes. Virksomheden klagede kun over, at skærpelsen kunne danne præcedens [544a6ae7-9178-4bc0-be09-3aaa5ad0446d#rs1]. I 2010 fandt nævnet det rimeligt at fastholde en skærpet grænse i skel, som virksomheden kunne overholde. Nævnet afviste samtidig en nabos krav om yderligere skærpelse, som naboen begrundede med strengere vilkår for andre anlæg i området [53685314-1a13-44b8-a576-7657ff21ff84#rs1]. Udtalelsen fra 2013 og kravet om særlige miljømæssige grunde fra 2017 peger i forskellige retninger, og afgrænsningen er ikke afklaret. Praksis er sparsom.",
+    "styrke": "uklar_modstridende"
+   },
+   "afloeser": "pl-1fd4cb432528a58f1571-3",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_20.md",
+   "id": "pl-3dec48b087c958acd6bc-9",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Fuldteksten i NMK-10-00333 (2013) og NMK-10-00865 m.fl. (2016) bekræfter ordret princippet fra supplementet til støjvejledningen. En udvidelse må ikke øge den samlede støj, og en udvidelse med flere driftstimer behandles som ny virksomhed og kan 'i princippet' kun godkendes på de to angivne betingelser. NMK-10-00282 (2013) bekræfter, at der på motorsportsbaner med lempede vilkår skal redegøres for mulighederne for støjreduktion, og at der bør foreligge aktuelle målinger. Godkendelsen blev ophævet. Eksemplerne på tiltrådte udvidelser (MKN-100-00363, NMK-10-00155, NMK-10-00344, NMK-10-00458, NMK-10-00068, 18/05666, NMK-10-00179) og sammenligningsgrundlaget i MKN-100-00239 er dækkende gengivet. Fast_praksis passer med de mange ensartede afgørelser fra 2007-2018.",
+   "kontrolleret_i_fuldtekst": [
+    "c8730cef-372f-42d7-8087-4750b8cfe5ac",
+    "c707a386-9ed9-402f-ab1f-7577b9874e74",
+    "50be89fd-50aa-4a04-8648-29b4f0b4415e"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-1fd4cb432528a58f1571-5",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_21.md",
+   "id": "pl-412c6897732d3ff83211-6",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "fejlplacerede_udsagn",
+    "forkert_gengivelse",
+    "overgeneralisering"
+   ],
+   "begrundelse": "Den tilbageholdende prøvelse er dækket af NMK-10-00534, NMK-10-00093/00260 og NMK-33-01676 m.fl. Den tidligere fejl går igen: klapningssagen NMK-20-00008 (2012) bruges som eksempel på, at nævnet ikke tilsidesætter myndighedens vurdering. Fuldteksten viser, at nævnet selv vurderede spredningssimuleringerne og kun tillod klapning af 65.000 m3 grovkornet materiale. Frihøjden over skovnaturtypen henføres også til NMK-33-02506 m.fl. (2014). Fuldteksten nævner ikke skov eller frihøjde; sagen er en afslået genoptagelse, hvor kommunen havde vurderet, at der ikke var væsentlig indvirkning på et område med damflagermus. De to afsluttende sætninger om, hvad der er 'afgørende', og om sager med mangler er konstruktioner uden kildestøtte, da alle sagerne fik samme udfald. Fast_praksis kan med fire ensartede afgørelser fra 2013-2014 accepteres.",
+   "kontrolleret_i_fuldtekst": [
+    "b822eead-4f6a-49bf-aec0-5aaa54ad7ab2",
+    "9da4de20-bddf-473d-a2fd-50aa77de4ffc"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Har myndigheden foretaget en reel og konkret væsentlighedsvurdering, tilsidesætter nævnet ikke den faglige vurdering uden særligt grundlag [45d577fc-cc4f-43cd-96b7-1aa6f8bc73b6#rs1] [e309c0da-53d0-4cf9-97c6-24983e209766#rs3] [fd3c5156-d176-496c-9294-330b8e07c98e#rs4]. Nævnet har bl.a. lagt vægt på, at vurderingen var understøttet af konkrete og konservative beregninger, der viste et ubetydeligt bidrag.\n\nEksempler:\n- Ved et affaldsforbrændingsanlæg kunne påvirkning udelukkes, fordi bidraget af kvælstof og tungmetaller var ubetydeligt i forhold til baggrundsniveau og tålegrænser, beregningerne var konservative, og den samlede udledning faldt [45d577fc-cc4f-43cd-96b7-1aa6f8bc73b6#rs1].\n- Ved støj fra udlejningsaktiviteter havde kommunen vurderet fuglenes følsomme perioder, fastsat vilkår og vurderet kumulativ støj [e309c0da-53d0-4cf9-97c6-24983e209766#rs3].\n- Ved vindmøller uden for området var frihøjden over skovnaturtypen tilstrækkelig [fd3c5156-d176-496c-9294-330b8e07c98e#rs4].\n- I en genoptagelsessag om vindmøller uden for et område med bl.a. damflagermus i udpegningsgrundlaget fandt nævnet ikke grundlag for genoptagelse, da kommunen i miljørapporten havde vurderet, at der ikke ville være væsentlig indvirkning [9da4de20-bddf-473d-a2fd-50aa77de4ffc#rs3].\n\nI en klapningssag foretog nævnet selv vurderingen. På grundlag af spredningssimuleringer for finkornet materiale fandt nævnet, at klapning af op til 65.000 m3 grovkornet materiale ikke kunne påvirke bevaringsmålsætningerne. Nævnet tillod kun denne del af den samlede tilladelse til klapning af 290.000 m3 [b822eead-4f6a-49bf-aec0-5aaa54ad7ab2#rs4]."
+   },
+   "afloeser": "pl-412c6897732d3ff83211-5",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_22.md",
+   "id": "pl-4182d8dd1baf6ad7cae6-7",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "andet",
+    "manglende_nuance"
+   ],
+   "begrundelse": "Fuldteksten i MKN-100-00267 (2009) bekræfter begrundelseskravet, og at nævnet 'allerede af den grund' ikke kunne stadfæste den del af afgørelsen. MKN-100-00333 (2009) bekræfter, at en fejlagtig oplysning om ikke-opsættende virkning ikke medfører ugyldighed. Sætningen om, at udsagnet fra 13/202-40 (2004) 'bygger på et ikke-verificeret citat og bør tillægges begrænset vægt', er forkert. Fuldteksten indeholder ordret udtalelsen om, at det er nærliggende at rejse spørgsmålet om ugyldighed efter forvaltningslovens §§ 22 og 24, og at Miljøstyrelsen burde have taget omgående stilling. Det bør desuden nævnes, at 2004-sagen angik et amts beslutning efter dagældende regler om bestående listevirksomheder. Styrken begyndende kan accepteres for to-tre ældre afgørelser.",
+   "kontrolleret_i_fuldtekst": [
+    "5e25a77a-86e3-4b33-896d-4716a30b5e77",
+    "fb67c31b-370a-4760-989a-b1b148fa3242",
+    "a2ff6045-5b44-452b-b905-dfd4b5fe5725"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "En kommunes bestemmelse om, at klage over et påbud ikke har opsættende virkning, forudsætter særlige forhold. Kommunen skal i afgørelsen begrunde, hvorfor sådanne forhold foreligger. Mangler denne redegørelse, kan den del af afgørelsen ikke stadfæstes [fb67c31b-370a-4760-989a-b1b148fa3242#rs2]. En ældre sag peger i samme retning. Et amts beslutning om ikke-opsættende virkning angav hverken hjemmel, særlige omstændigheder eller anden begrundelse. Det gjorde det efter nævnets opfattelse nærliggende at rejse spørgsmålet om ugyldighed efter forvaltningslovens §§ 22 og 24. Klagemyndigheden burde i den situation have taget omgående stilling, da realitetsbehandlingen trak ud. Sagen angik dagældende regler om bestående listevirksomheder [5e25a77a-86e3-4b33-896d-4716a30b5e77#rs5]. Omvendt medfører en myndigheds fejlagtige oplysning om, at klagen ikke har opsættende virkning, ikke i sig selv, at påbuddet er ugyldigt [a2ff6045-5b44-452b-b905-dfd4b5fe5725#rs1]. Praksis er sparsom."
+   },
+   "afloeser": "pl-6c1bdc86de523e99a3c7-4",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_23.md",
+   "id": "pl-44660ad1f9759b260b58-1",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Fuldteksten i Møbjerg-afgørelsen MKN-104-00120 (2008) bekræfter, at ureguleret og upåtalt brug anses for lovlig, indtil der fastlægges begrænsninger i påbud eller miljøgodkendelser. Den bekræfter også, at indgribende vilkår sidestilles med påbud efter § 9, stk. 3, i bekendtgørelse nr. 532/1992 og princippet i § 41 b, stk. 2, og at reguleringen 'rigtigst' sker gennem en § 39-godkendelse. Haltruplund-afgørelsen MKN-104-00121 bekræfter, at vilkårene om medicin var ophævet i 2002. 13/202-42 (2005) bekræfter den analoge anvendelse af § 95 og princippet om, at indgreb i lovligt bestående forhold sker ved påbud. Alle ca. 40 dambrugskilder fra 2008-2010 bruger samme standardformulering, og linjen siger selv, at der er tale om en sagsserie. Fast_praksis er forsvarlig.",
+   "kontrolleret_i_fuldtekst": [
+    "7de5f368-1ae9-430b-8e99-da8ec0f4b73f",
+    "724e74ed-c1de-4202-941d-bf0db3d82cf7",
+    "35112e57-7952-44e2-aa64-3b8029468a48"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-44660ad1f9759b260b58-1",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_24.md",
+   "id": "pl-4aa24fe92b35aeb00537-10",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Fuldteksten i 20/14042 (2021) bekræfter, at klagen var underskrevet af DN's lokalafdeling i Haderslev og blev afvist efter § 100, stk. 4, jf. stk. 2. 25/07972 (2026) bekræfter afvisningen af en klage fra DN's lokalafdeling Roskilde over en kunstgræsbane, fordi klageretten tilkommer hovedorganisationen. Den nye version har droppet hovedformålskravet fra 22/00918, som den tidligere kontrol påtalte, og påstår ikke længere, at afgørelsestypen er uden betydning. Opregningen af §§ 19, 28 og 33 svarer til kilderne. Fem ensartede afgørelser fra 2020-2026 begrunder fast_praksis.",
+   "kontrolleret_i_fuldtekst": [
+    "f4abcf9d-508d-4e51-b6f8-321a7d7be65e",
+    "e267c24c-19f8-4b29-a2e4-a70260949d1b"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-fc59028a89879239d611-3",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_25.md",
+   "id": "pl-5053f2923ba76c0020ba-1",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_udvikling",
+    "fejlplacerede_udsagn",
+    "upraecis"
+   ],
+   "begrundelse": "Genoptagelseskriterierne, eksemplerne på afslag og de fire genoptagelsestilfælde er dækket, og fast_praksis passer til ensartede afgørelser 2011-2025. Udviklingsfeltet er dog forkert. Fuldteksten i NMK-41-00102 (2012) nævner kun 'ikke uvæsentlige' sagsbehandlingsfejl og intet om ændret retsgrundlag med tilbagevirkende kraft. Fuldteksten i f13138d9 (2014) nævner allerede 'væsentlige nye retlige forhold' som selvstændigt grundlag. Det nye fra 2017 (0d2575e5, NMK-34-00575, NMK-34-00661) er eksemplet med domstolspraksis, som fuldteksterne bekræfter. 'I nogle sager kun summarisk begrundet' hviler på én afgørelse (NMK-34-00591), hvor fuldteksten bekræfter den summariske vurdering.",
+   "kontrolleret_i_fuldtekst": [
+    "9da4de20-bddf-473d-a2fd-50aa77de4ffc",
+    "0803440d-a6f5-492e-88df-792e3cf45775",
+    "f13138d9-ff33-4126-b301-ab9693d67a05",
+    "fd8db417-e6ab-4cdf-9001-db18d757515f",
+    "b36e7b19-ca41-48db-a6e2-ca6178aa4bdd",
+    "0d2575e5-0854-4471-b304-3dfce1a90051"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet anvender det forvaltningsretlige udgangspunkt for genoptagelse. Der er pligt til at genoptage, hvis der kommer nye faktiske oplysninger af så væsentlig betydning, at der er en vis sandsynlighed for et andet udfald. Pligt kan også følge af væsentlige (eller ikke uvæsentlige) sagsbehandlingsfejl og af væsentlige nye retlige forhold, fx hvis domstolene i en tilsvarende sag har underkendt nævnets fortolkning eller praksis [9da4de20-bddf-473d-a2fd-50aa77de4ffc#rs1] [b36e7b19-ca41-48db-a6e2-ca6178aa4bdd#rs1] [0803440d-a6f5-492e-88df-792e3cf45775#rs1] [f13138d9-ff33-4126-b301-ab9693d67a05#rs1] [fd8db417-e6ab-4cdf-9001-db18d757515f#rs1]. Det samme gælder retlige mangler som hjemmelsmangel eller manglende kompetence [016f3d77-b000-4ad5-bbed-b706f3573bd7#rs1]. Om nye oplysninger kan føre til genoptagelse, afhænger også af reglerne for den konkrete sagstype [f13138d9-ff33-4126-b301-ab9693d67a05#rs1]. Nævnet har pligt til at vurdere en parts anmodning [016f3d77-b000-4ad5-bbed-b706f3573bd7#rs1] [fd8db417-e6ab-4cdf-9001-db18d757515f#rs1]. Principperne gælder også afgørelser om opsættende virkning [d3661cfc-9113-4b65-a4d6-41ec73e59b29#rs1] og bruges ligeledes, når nævnet prøver en kommunes afslag på genoptagelse [17a4e5df-0e91-48e9-a0b3-49f6d38ded40#rs2].\n\nGenoptagelse afslås typisk, fordi de påberåbte oplysninger ikke er nye. Det gælder oplysninger, der allerede indgik i den tidligere behandling [9da4de20-bddf-473d-a2fd-50aa77de4ffc#rs1], henvisninger til argumenter fremført i en anden sag [0803440d-a6f5-492e-88df-792e3cf45775#rs1] og rapporter bygget på de samme registreringer som før [0d2575e5-0854-4471-b304-3dfce1a90051#rs1]. Afslag gives også, når nye oplysninger ikke er egnede til at ændre udfaldet, fx supplerende registreringer fra et nabområde [0d2575e5-0854-4471-b304-3dfce1a90051#rs1] eller en ældre rapport om et andet, fjerntliggende område [69f146c6-7d41-4eb1-8680-094b48dd4e67#rs1]. Det samme gælder, når ingen nye støjdata er fremkommet [17a4e5df-0e91-48e9-a0b3-49f6d38ded40#rs2], når anmodningen ikke ændrer risikovurderingen [d3661cfc-9113-4b65-a4d6-41ec73e59b29#rs1], og når en sag er bortfaldet efter tilbagekaldelse uden nye oplysninger [ae080e69-6979-489e-a1fc-c5af790615f6#rs1].\n\nGenoptagelse er sket i fire typer tilfælde:\n- Afgørelsen var en realitetsafgørelse på grundlag af klager fra ikke-klageberettigede, dvs. en retlig mangel [016f3d77-b000-4ad5-bbed-b706f3573bd7#rs1].\n- Det kunne ikke udelukkes, at klager manglede adgang til sagens dokumenter i klageportalen og dermed ikke kunne kommentere høringssvar. Det blev anset som en væsentlig sagsbehandlingsfejl [ede61fa4-63d9-4c9a-bf0b-a311269c89cf#rs1].\n- Nævnet havde fejlagtigt anset inhabilitet for at være uden for sin prøvelse. Her genoptog nævnet af egen drift [90bc9208-3a05-45b1-acc5-e39bc485707a#rs1].\n- Overvejelserne om kendte forhold fremgik ikke eksplicit af den tidligere afgørelse om opsættende virkning [fd8db417-e6ab-4cdf-9001-db18d757515f#rs1].\n\nAfgørende er altså, om oplysningerne reelt er nye og egnede til at ændre resultatet, eller om der foreligger en kvalificeret fejl eller retlig mangel. Vurderingen af, om nye oplysninger ville have ændret udfaldet, er i en sag kun summarisk begrundet [0d2575e5-0854-4471-b304-3dfce1a90051#rs1].",
+    "udvikling": "Kriterierne er i det væsentlige uændrede fra 2011 til 2025. Formuleringen har dog udviklet sig. I 2012 og 2014 henvises til 'ikke uvæsentlige' sagsbehandlingsfejl [0803440d-a6f5-492e-88df-792e3cf45775#rs1] [f13138d9-ff33-4126-b301-ab9693d67a05#rs1]. Allerede i 2014 nævnes 'væsentlige nye retlige forhold' som selvstændigt grundlag, forstået som en væsentlig ændring af retsgrundlaget med tilbagevirkende kraft [f13138d9-ff33-4126-b301-ab9693d67a05#rs1]. Fra 2017-2018 nævnes ny domstolspraksis udtrykkeligt som eksempel på væsentlige nye retlige forhold [0d2575e5-0854-4471-b304-3dfce1a90051#rs1] [fd8db417-e6ab-4cdf-9001-db18d757515f#rs1] [b36e7b19-ca41-48db-a6e2-ca6178aa4bdd#rs1]."
+   },
+   "afloeser": "pl-ecf8646a3f7a55c91639-1",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_26.md",
+   "id": "pl-520edc4b9e0d81b80017-4",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "overgeneralisering",
+    "manglende_nuance"
+   ],
+   "begrundelse": "Linjen bygger på én afgørelse (18/05568 og 18/05585, 2020), og vurderingskriterierne, de 26 årlige overskridelser, den manglende straksafhentning og kommunens 4-timers/5 %-kriterium er korrekt gengivet efter fuldteksten. Enkeltstaaende er korrekt. Fuldteksten siger dog, at det er 'den ekstra håndtering, som er forbundet med den midlertidige henstilling i den konkrete sag', der begrunder, at selv meget korte henstillinger omfattes. Linjen fremstiller det som en generel regel. Den tidligere kontrol pegede på samme fejl. Der er kun én kildeafgørelse at kontrollere.",
+   "kontrolleret_i_fuldtekst": [
+    "0e132103-6aa2-4e5f-9a23-dc39bae055f8"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Myndigheden skal konkret vurdere, om en transportvirksomhed er omfattet af bestemmelsen om arealer, der jævnligt anvendes til midlertidig henstilling af farlige stoffer. I vurderingen skal indgå:\n- tidsrummet og regelmæssigheden for henstillingen\n- risikoen for omgivelserne, herunder dominoeffekt\n- alle relevante farlige stoffer\n- omgivelsernes beskaffenhed\nMyndigheden skal i nødvendigt omfang rådføre sig med andre risikomyndigheder [0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2]. Gods, der ikke straksind- eller udskibes, anses for henstillet. Henstilling med en vis regelmæssighed, fx som fast tilbagevendende hændelser, er jævnlig. Kommunen havde lagt vægt på et kriterium om, at henstillingen både skulle vare over 4 timer og udgøre over 5 % af tiden i en måned; det blev ikke fulgt. Nævnet fandt, at den ekstra håndtering ved henstillingen i den konkrete sag betød, at selv meget korte henstillinger burde omfattes af sikkerhedshensyn. En havneterminal med 26 årlige overskridelser af tærskelværdierne og uden straksafhentning var derfor omfattet [0e132103-6aa2-4e5f-9a23-dc39bae055f8#rs2]. Praksis bygger på en enkelt afgørelse."
+   },
+   "afloeser": "pl-9a84cd1fe83ee58882db-6",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_27.md",
+   "id": "pl-5859b417e488c82b0189-12",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_gengivelse",
+    "fejlplacerede_udsagn"
+   ],
+   "begrundelse": "Pligten til at anvende standardvilkår og deres tilstrækkelighed er dækket af syv afgørelser 2010-2020, og fast_praksis er forsvarligt. Fuldteksten i NMK-10-00659 bekræfter pligten og at nævnet ikke tilsidesatte kommunens vurdering af metalstøv, og fuldteksten i 20/05186 bekræfter, at nævnet indsatte vilkår 30A. Men i NMK-10-00736 m.fl. (de3c8136) indsatte nævnet ikke oplagsvilkåret: Det bemærkede kun, at vilkåret manglede, og ophævede hele godkendelsen, fordi landzonespørgsmålet var uafklaret. NMK-10-00290 (578983b3) gælder en genbrugsplads med specifikke asbestvilkår og siger intet om, at virksomheden ikke må modtage asbest, eller om fejlleverancer.",
+   "kontrolleret_i_fuldtekst": [
+    "1d381b94-6f3a-4898-bb6a-58cce7c051e1",
+    "61e66c4e-1822-49cc-9ec0-5d15fb4c3011",
+    "de3c8136-7a69-4eb6-8f9c-07b5c4a91a99",
+    "578983b3-d249-4ad8-af8c-6e4c65357989"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Findes der standardvilkår for listepunktet, skal godkendelsesmyndigheden fastsætte vilkår i overensstemmelse hermed. Nævnet tilsidesætter ikke myndighedens faglige vurdering af, hvilket standardvilkår der finder anvendelse, fx at neddelt skrot kan afgive metalstøv [1d381b94-6f3a-4898-bb6a-58cce7c051e1#rs1]. Mangler et standardvilkår, indsætter nævnet det. Det er sket for det brede driftsvilkår mod støvgener uden for virksomhedens areal [61e66c4e-1822-49cc-9ec0-5d15fb4c3011#rs4]. Nævnet har også påpeget, at et vilkår om maksimalt oplag af miljøbehandlede og ikke-miljøbehandlede køretøjer manglede, selv om det efter standardvilkårene altid skal fastsættes. Her blev godkendelsen dog ophævet af andre grunde [de3c8136-7a69-4eb6-8f9c-07b5c4a91a99#rs3]. Omvendt anses standardvilkårene i almindelighed for tilstrækkelige. Nævnet skærper dem ikke, medmindre konkrete forhold taler for det. Det gælder asbest og farligt affald, når virksomheden ikke må modtage det, og standardvilkårene regulerer fejlleverancer eller håndteringen af asbestholdigt affald [67c99578-371a-4d12-929f-7744b9a35e63#rs4] [30f471fd-8c64-4a6e-acd3-bd5054a4779c#rs5]. Det gælder også støv fra asbestaffald på en genbrugsplads, når der er stillet specifikke asbestvilkår i overensstemmelse med standardvilkårene [578983b3-d249-4ad8-af8c-6e4c65357989#rs5]. Det gælder også luftbåren forurening fra affaldshåndtering, når intet støvende eller farligt affald opbevares udendørs [81371627-d00a-42d4-97cf-4402e2aa6155#rs6]."
+   },
+   "afloeser": "pl-0d99b0c6bc0922327be7-10",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_28.md",
+   "id": "pl-5e0e64b690765cdca248-1",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Kernen er dækket af ensartede afgørelser 2012-2023: Tilsynsspørgsmål kan ikke påklages til nævnet, og klager henvises til den kommunale tilsynsmyndighed. Fuldteksten i 23/06840 bekræfter, at påbuddet om frakobling er en tilsynsafgørelse efter § 69, stk. 1, som ikke kan påklages efter § 69, stk. 3, og at Ankestyrelsen selv beslutter efter § 48 a, om der skal rejses en tilsynssag. Fuldteksten i NMK-33-02104 (2014) bekræfter henvisningen til Statsforvaltningen. Dermed holder også skiftet i henvisningsadresse i udviklingsfeltet. Den tidligere fejl om 22/17012 er rettet: Henvisningen er nu beskrevet som en følgebemærkning til ophævelsen af vilkår som dobbeltregulering. fast_praksis passer.",
+   "kontrolleret_i_fuldtekst": [
+    "1a563eb2-d5f1-4a12-87e7-07a583bdb680",
+    "6a7d292f-af5e-4118-944f-e54d7d7cdb6e"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-5e0e64b690765cdca248-1",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_29.md",
+   "id": "pl-6715502fbe7ac427ec15-4",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Fuldteksten i MKN-104-00012 (2009) bekræfter, at revurderinger træffes som påbud efter § 41 uden ny retsbeskyttelsesperiode, at ejeren intet retskrav har på 10 år, og at nævnet fremskyndede næste revurdering til 2012. Fuldteksten i 13/066-1 (1998) bekræfter, at retsbeskyttelsen regnes fra klageinstansens stadfæstelse, og at forbeholdet kun gav adgang til at skærpe kravene ved nye oplysninger. Forbeholdet 'i den konkrete sag' er bevaret. De øvrige udsagn (NMK-10-00757, NMK-10-00666, 13/001-1, NMK-10-01095) svarer til kilderne. Begyndende er rimeligt, fordi hver delregel kun bygger på en eller to spredte afgørelser.",
+   "kontrolleret_i_fuldtekst": [
+    "2175251a-8eaf-449c-af93-0e0fe1acccaf",
+    "3886cdc1-dcee-4bb7-9345-9877dc57f448"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-ffb385871af1cf3843fc-4",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_30.md",
+   "id": "pl-6c1bdc86de523e99a3c7-1",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_styrke",
+    "upraecis"
+   ],
+   "begrundelse": "Indholdet er korrekt. Fuldteksterne i 25/08408, 25/07700 og 25/07703 bekræfter, at begrundelseskravet ikke var opfyldt, men at manglen ikke var konkret væsentlig. Det skyldtes, at afgørelsen i øvrigt var velbegrundet, at hverken forståelse eller resultat var påvirket, og at kommunen efterfølgende redegjorde for grundvandsdannelse, gradient og strømningsretning. Alle otte kilder er dog parallelle afgørelser om Syddjurs Kommunes enslydende forbud, truffet fra 28.9. til 30.10.2026. Det er ikke fast praksis over tid, og linjens egen tekst siger det samme. Styrken bør være begyndende, som den tidligere kontrol også fandt. Desuden står det ikke kun 'i fakta', at klager ikke havde påklaget risikovurderingen: Nævnet lægger det til grund i sine bemærkninger i alle tre kontrollerede fuldtekster.",
+   "kontrolleret_i_fuldtekst": [
+    "34f7ef19-bfab-48b2-a135-58b3e595d941",
+    "23e400b1-67ef-409c-a101-d212132664cb",
+    "38e73e11-b321-43a2-9a2e-5b7394882006"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet har i en række parallelle sager om pesticidforbud i boringsnære beskyttelsesområder (BNBO) fundet, at begrundelseskravet ikke er opfyldt, når kommunen alene henviser til grundvandsdannelse til boringen i nærområdet og magasinets sårbarhed uden at redegøre for de konkrete geologiske og hydrologiske forhold bag risikovurderingen [38e73e11-b321-43a2-9a2e-5b7394882006#rs2] [2bc6acf3-15fe-4cd6-92ec-c39ac57db833#rs3] [3635505c-6ef9-4828-834b-76618a6039f2#rs3] [af304e31-e18e-49f0-8385-e6e552abbddc#rs3]. En sådan begrundelse fremtræder ikke som en forklaring på forbuddets indhold [23e400b1-67ef-409c-a101-d212132664cb#rs3] [50bb766b-4b72-4f5f-949d-338a827c7031#rs2] [a5494b94-f1ab-48a2-83a8-4c0faa68bedc#rs3]. Manglen har dog i alle sagerne ikke ført til ugyldighed, fordi den ikke var konkret væsentlig. Afgørende for denne vurdering har været, at afgørelsen i øvrigt fremstod velbegrundet, at manglen ikke havde påvirket klagers forståelse eller afgørelsens resultat, og at kommunen efterfølgende havde redegjort for grundvandsdannelse, gradient og strømningsretning inden for BNBO [23e400b1-67ef-409c-a101-d212132664cb#rs3] [34f7ef19-bfab-48b2-a135-58b3e595d941#rs2] [a5494b94-f1ab-48a2-83a8-4c0faa68bedc#rs3]. Nævnet har i sagerne også lagt til grund, at klager ikke havde påklaget selve risikovurderingen [34f7ef19-bfab-48b2-a135-58b3e595d941#rs2] [50bb766b-4b72-4f5f-949d-338a827c7031#rs2]. Praksis er ensartet. Den hviler dog på en serie næsten enslydende afgørelser fra en kort periode i efteråret 2026 med det samme faktiske mønster. Det er derfor uafklaret, hvordan nævnet vil vurdere sager, hvor kommunen ikke efterfølgende har redegjort for grundlaget, eller hvor klager har anfægtet risikovurderingen.",
+    "styrke": "begyndende"
+   },
+   "afloeser": "pl-68e3dc045258972d1f4a-4",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_31.md",
+   "id": "pl-7254176378f9ac0b1a10-3",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "manglende_nuance",
+    "upraecis"
+   ],
+   "begrundelse": "Kravet om mindst 8 ugers indsigelsesfrist og offentlig bekendtgørelse og de manglende krav om direkte orientering, borgermøde, forudgående drøftelse og besigtigelse er dækket af ensartede afgørelser 2012-2016. Fuldteksterne i NMK-41-00120 og NMK-41-00154 bekræfter dette. Den tidligere fejl om VVM-redegørelser er rettet. Men det gennemgående udsagn om, at kommunen ikke har pligt til at imødekomme indsigelser, mangler stadig, selv om seks kilder siger det (bl.a. NMK-41-00012, NMK-41-00099, NMK-41-00260, NMK-41-00253, NMK-41-00241, NMK-41-00345). Fuldteksten i NMK-41-00154 viser desuden, at pligten til individuel underretning gælder ejere af ejendomme, der er omfattet af forslaget, ikke 'berørte ejere' generelt. Fast_praksis er rimeligt.",
+   "kontrolleret_i_fuldtekst": [
+    "1706b645-2a10-421a-b4e2-9a080535c92a",
+    "45293cd3-2f12-4b10-8360-29d15aec6e23"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Kernekravet efter § 24 er, at planforslaget offentliggøres med en indsigelsesfrist på mindst 8 uger, og at den endelige vedtagelse bekendtgøres offentligt [1706b645-2a10-421a-b4e2-9a080535c92a#rs3] [2d9a98fa-c786-4513-af53-d3a3b365fde6#rs4] [a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs2] [8bdc4ac2-ba97-4743-a915-5790d802e1d4#rs12]. Er fristerne overholdt, og beskriver informationsmaterialet planens hovedindhold og henviser til, hvor forslaget kan ses, får klager over offentlighedsproceduren ikke medhold [5fd9c128-3438-468c-a610-2c5d1bc353ce#rs3].\n\nPlanloven stiller ikke krav om:\n- direkte orientering af grundejere og naboer ved kommuneplantillæg [1706b645-2a10-421a-b4e2-9a080535c92a#rs3];\n- borgermøde [5fd9c128-3438-468c-a610-2c5d1bc353ce#rs3];\n- drøftelse med naboer forud for offentliggørelsen [d0a6c51d-784a-4b5c-b989-e551041262fe#rs3];\n- besigtigelse af omboendes ejendomme [03ecb36b-4ef6-4095-b1e1-dc4886f87b12#rs3];\n- at kommunen imødekommer indsigelser mod planforslaget [5fd9c128-3438-468c-a610-2c5d1bc353ce#rs3] [9fbf8edf-a460-4b86-afeb-02bf3eaef983#rs4] [03ecb36b-4ef6-4095-b1e1-dc4886f87b12#rs3] [fd3c5156-d176-496c-9294-330b8e07c98e#rs2] [2d9a98fa-c786-4513-af53-d3a3b365fde6#rs4] [a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs2].\n\nPlanloven er heller ikke til hinder for fremlæggelse i sommerperioden, når 8-ugersfristen overholdes [5896b73b-7081-456a-9c05-36e625267fa9#rs4].\n\nFor lokalplanforslag har nævnet lagt til grund, at ejere af ejendomme, der er omfattet af forslaget, skal underrettes individuelt. Kravet blev anset for opfyldt, da en nabo efter individuel underretning og senere fristforlængelse havde haft 8 uger [45293cd3-2f12-4b10-8360-29d15aec6e23#rs1]. Underretning af ejere uden for planområdet beror derimod på kommunens skøn over, om forslaget har væsentlig betydning for dem, og nævnet har ikke tilsidesat dette skøn [9e5ddfdd-ccda-4163-8be5-fcdac9fd2970#rs3] [9fbf8edf-a460-4b86-afeb-02bf3eaef983#rs4]. Nævnet kan prøve forslagets rette tilblivelse, herunder offentlighedsproceduren [9e5ddfdd-ccda-4163-8be5-fcdac9fd2970#rs3].\n\nMedvirkende momenter ved vurderingen har været offentliggørelse på kommunens hjemmeside eller høringsportal, henvisningsannonce i lokalavis og orientering af naboer pr. mail [9e5ddfdd-ccda-4163-8be5-fcdac9fd2970#rs3] [a2239efe-742b-4e1d-9d99-e97f528b6ab8#rs2]. Det samme gælder supplerende debatperiode og borgermøde [fd3c5156-d176-496c-9294-330b8e07c98e#rs2]. Udfaldet afhænger i praksis af, om minimumsfristen er overholdt. Praksis om underretning af ejere uden for planområdet bygger på få, konkrete skønsafgørelser."
+   },
+   "afloeser": "pl-7254176378f9ac0b1a10-3",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_32.md",
+   "id": "pl-73251fbe7c18b0498d1a-3",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Listen over relevante BAT-foranstaltninger svarer til de parallelle dambrugsafgørelser fra 2008-2009 (MKN-104-00120, -00200, -00123, -00121, -00171, -00178). Fuldteksten i MKN-104-00200 bekræfter, at dambrugets egne tiltag blev fundet relevante, og at revaccination, rensning af indløbsvand, immunstimulerende stoffer og begrænsning af foderspild og suspenderet stof 'bør indgå' i den fornyede behandling. Fuldteksten i MKN-104-00120 bekræfter iltmålere og iltning og hjemvisningen. Det er korrekt beskrevet, at udsagnene er anvisninger efter hjemvisning. Linjen gentager ikke længere den tidligere upræcise begrundelse for ophævelsen. Fast_praksis passer til seks ensartede afgørelser.",
+   "kontrolleret_i_fuldtekst": [
+    "2fae769c-dc47-453e-ae44-8013297ec8ed",
+    "7de5f368-1ae9-430b-8e99-da8ec0f4b73f"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-74eaa989f96e1358826f-1",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_33.md",
+   "id": "pl-766f1e153e273866752d-1",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_gengivelse"
+   ],
+   "begrundelse": "Kernen i linjen er dækket af 13/142-5 (1999): nævnet fandt, at løbende aktindsigt i sagens natur kun har mening før afgørelsen, og at der ikke var grundlag for genoptagelse, da Miljøstyrelsen efter afgørelsen havde givet aktindsigt og lejlighed til at udtale sig. Sætningen 'Sagen sagde dermed ikke-afvisning' er meningsløs og gengiver udfaldet forkert. Fuldteksten slutter med, at nævnet 'må derfor afvise Deres anmodning om genoptagelse af denne sag'. Sætningen er rettet til, at anmodningen blev afvist. Styrken enkeltstaaende er korrekt.",
+   "kontrolleret_i_fuldtekst": [
+    "5a59b51e-adb8-4ee2-89dd-b69b19e7b498"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet har lagt til grund, at en stillingtagen til adgang til løbende aktindsigt i en sags materiale i sagens natur kun har mening, inden der er truffet afgørelse i den sag, aktindsigten angår [5a59b51e-adb8-4ee2-89dd-b69b19e7b498#rs1]. Er hovedsagen afgjort, når genoptagelse af aktindsigtssagen begæres, er der ikke grundlag for at genoptage sagen om løbende aktindsigt. Det gælder i hvert fald, når myndigheden efter afgørelsen har rettet op på sin fejl ved at give klager aktindsigt i det nye materiale og en frist til at udtale sig med henblik på at overveje genoptagelse af hovedsagen [5a59b51e-adb8-4ee2-89dd-b69b19e7b498#rs1]. Afgørende i sagen var, at Miljøstyrelsen ved en fejl havde truffet afgørelse i godkendelsessagen uden at give den lovede samlede aktindsigt og høringsmulighed. Styrelsen beklagede efterfølgende, gav aktindsigt og en frist på 3 uger til bemærkninger, vurderede bemærkningerne og fandt ikke grundlag for at genoptage godkendelsessagen. Nævnet afviste derfor anmodningen om genoptagelse. Praksis er sparsom og bygger på én afgørelse fra 1999. Udsagnene belyser ikke, hvordan nævnet vil stille sig, hvis myndigheden ikke har rettet op efter afgørelsen."
+   },
+   "afloeser": "pl-766f1e153e273866752d-2",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_34.md",
+   "id": "pl-7f57f4b799105255ab51-3",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Fuldteksten til Naturklagenævnets afgørelse fra 1995 bekræfter tallene: udvidelse fra 249 til 429 dyreenheder og etageareal fra ca. 3.700 til ca. 5.900 m², heraf en gylletank på 3.000 m³. Den bekræfter også, at udvidelsen krævede regionplanretningslinjer efter VVM. MKN-104-00023 (2009) siger ordret, at EF-domstolens formålsfortolkning først kan få virkning for ansøgninger indgivet efter 8. september 2005, og at de danske regler hidtil alene var anvendt på nye anlæg og ændringer. I 13/181-3 (2005) er bemærkningen om nyanlæg et obiter i en kompetencesag, og linjen gengiver også kompetencespørgsmålet korrekt. Udviklingen og styrken begyndende er dækket.",
+   "kontrolleret_i_fuldtekst": [
+    "0a885d5f-7919-4efc-9732-7de3aca71326",
+    "87483227-d5f6-443e-b955-a46ce75444d8",
+    "3e2bc10a-99ac-492a-856a-96460ef0b03d"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-c901a75ac16850c48ac8-1",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_35.md",
+   "id": "pl-8271b11a4d4a862bf262-11",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "manglende_nuance"
+   ],
+   "begrundelse": "De tre konkrete udsagn er bekræftet i fuldteksten. I 25/08103 blev vilkår 29 ophævet som dobbeltregulering, fordi spildevand var reguleret ved særskilt tilladelse. I 18/05624 fandt nævnet spildevandsvilkårene tilstrækkelige, fordi vilkår 13 henviste til udledningstilladelsen, og befæstningsgraden ikke ændredes. I MKN-100-00184 blev vilkår 6.2 ophævet som ufornødent ved siden af de generelle regler om døde dyr. Den sammenfattende sætning om, at godkendelsen 'ikke bør gentage' regulering andetsteds, strider mod 18/05624, hvor et vilkår, der netop gentager kravet ved henvisning, blev godtaget. Sætningen er derfor nuanceret. Styrken begyndende er rimelig.",
+   "kontrolleret_i_fuldtekst": [
+    "304f39b0-92bc-401d-af2e-c7dbb126c3aa",
+    "12bd4423-06d6-4bdd-b2f8-4a22da63748c",
+    "04411eff-ba05-4c04-a958-ff2bb1933b9e"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Er spildevandshåndtering reguleret ved en særskilt tilladelse, er et vilkår herom i miljøgodkendelsen dobbeltregulering, og nævnet har ophævet det [304f39b0-92bc-401d-af2e-c7dbb126c3aa#rs6]. Nævnet har derimod accepteret spildevandsvilkår, der blot henviser til, at en eksisterende udledningstilladelse skal overholdes, når udvidelsen ikke ændrer befæstningsgraden [12bd4423-06d6-4bdd-b2f8-4a22da63748c#rs7]. Hvor generelle regler, fx om opbevaring af døde dyr, i sig selv sikrer hensynet til omgivelserne, har nævnet ophævet et særskilt vilkår som ufornødent [04411eff-ba05-4c04-a958-ff2bb1933b9e#rs7]. Det fælles træk er, at nævnet ikke har fundet grundlag for særskilte vilkår om forhold, der allerede er tilstrækkeligt reguleret andetsteds. Et vilkår, der blot henviser til, at en eksisterende tilladelse skal overholdes, er dog accepteret [12bd4423-06d6-4bdd-b2f8-4a22da63748c#rs7]. Praksis er dog sparsom, og vurderingen er konkret."
+   },
+   "afloeser": "pl-181a3704a7f80cb2fab6-10",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_36.md",
+   "id": "pl-845a5e2e66806251a067-2",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_gengivelse",
+    "fejlplacerede_udsagn",
+    "andet"
+   ],
+   "begrundelse": "Kernen er dækket af 19/04180 (2021): kommunen skal tage stilling til betingelserne i spildevandsbekendtgørelsens §§ 37, 38 og 40. Fuldteksten viser dog, at nævnet ophævede tilladelsen, fordi udledningen var meddelt efter miljøbeskyttelseslovens § 28, stk. 1, og ikke efter § 28, stk. 3. Bemærkningen om nedsivningsbetingelserne indledes med 'bemærker i øvrigt'. Linjens fremstilling, at tilladelsen blev ophævet for at få betingelserne vurderet, og at manglen var afgørende, er derfor forkert. Linjen indeholder også en intern note ('Input oplyser ikke ... den anden linje') og kalder den ledende afgørelse 'supplerende'. Begge dele er fjernet. Styrken enkeltstaaende er korrekt.",
+   "kontrolleret_i_fuldtekst": [
+    "d97769b8-4ba4-4cdb-8e75-46bc8f7f84e7"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "I en sag om tilladelse til nedsivning og udledning af drænvand fra en kunstgræsbane bemærkede nævnet, at en tilladelse til et nedsivningsanlæg efter spildevandsbekendtgørelsens § 36 kan meddeles, hvis betingelserne i §§ 37, 38 og 40 er opfyldt. Kommunen skal derfor tage stilling til de enkelte betingelser. Den meddelte tilladelse indeholdt ingen nærmere stillingtagen hertil, og det måtte kommunen sikre ved den fornyede behandling [d97769b8-4ba4-4cdb-8e75-46bc8f7f84e7#rs4]. Tilladelsen blev ophævet og hjemvist af en anden grund, nemlig at udledningstilladelsen var meddelt på forkert hjemmel (miljøbeskyttelseslovens § 28, stk. 1, i stedet for § 28, stk. 3). Bemærkningen om betingelserne for nedsivning er en bemærkning i øvrigt til brug for den fornyede behandling [d97769b8-4ba4-4cdb-8e75-46bc8f7f84e7#rs4]. Praksis beror på én afgørelse."
+   },
+   "afloeser": "pl-845a5e2e66806251a067-2",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_37.md",
+   "id": "pl-8a00a1b453fc0aed6d54-5",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Fuldteksten til NMK-510-00826/NMK-34-00538 (2017) bekræfter det hele. Væsentlige projektændringer forudsætter som udgangspunkt en ny dispensation, og der gælder et krav om klarhed og bestemthed. Det er en mangel, at afgørelsen ikke tager fyldestgørende stilling til projektet, men manglen fører efter en konkret vurdering ikke til ugyldighed. Nævnet lagde vægt på, at påvirkningen af beskyttet natur samlet set ikke ændredes væsentligt, og at klager var orienteret og kunne udtale sig. Nævnet prøvede derefter projektet med det ændrede indhold. Udsagnene om hydrauliske beregninger og om, at habitatsagen ikke var direkte sammenlignelig, er også dækket. At kalde de to momenter 'betingelser' er en let stramning, men den er afbødet af 'efter en konkret vurdering' og af, at linjen er enkeltstaaende.",
+   "kontrolleret_i_fuldtekst": [
+    "d4eb58d7-6635-4de6-aab7-0da11f278a82"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-8a00a1b453fc0aed6d54-5",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_38.md",
+   "id": "pl-8b64a081e94cf3ff0d5b-3",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Fuldteksten til NMK-10-01095 (2017) bekræfter to ting. Det er i overensstemmelse med motorsportsvejledningen ikke at fastsætte støjgrænser for motorløb. Med henvisning til Vestre Landsrets dom og proportionalitetsprincippet skal der heller ikke være støjgrænser for den forudgående træningsdag. I 22/02343 (2022) står ordret, at det ikke fremgår af dommen, at der ikke må afvikles flere arrangementer end fire. Begge sager angår samme bane i Syddjurs Kommune, så bemærkningen om to afgørelser om samme bane er korrekt. Styrken begyndende er passende.",
+   "kontrolleret_i_fuldtekst": [
+    "6b8bf3e9-beaf-4820-8fe9-5b135e5d3555",
+    "17f75412-02e2-4247-8210-45a272915c14"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-7fc11e7366ea2516702f-3",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_39.md",
+   "id": "pl-8c90d2c96ae2d8536b73-1",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "andet",
+    "forkert_udvikling"
+   ],
+   "begrundelse": "Hovedreglen og tallene holder. Fuldteksten til MKN-100-00113 bekræfter, at afslaget blev stadfæstet ved væsentlig forøgelse af lugtemissionen, flere naboer inden for geneafstanden og ingen mulige vilkår inden for det økonomisk og driftsmæssigt begrundede. Fejlen fra den tidligere kontrol er kommet igen: linjen siger, at udsagnet om MKN-104-00299(2) 'bygger på et ikke-verificeret citat'. Fuldteksten indeholder citatet ordret (konsekvensområdet øges alene fra 305 til 324 m, og geneafstandene øges med 13, 7 og 4 m), så bemærkningen er fjernet. Udviklingen henviser til b7dcc398#rs3 (2004), som ikke er blandt linjens kilder. Udsagnet om 2004-praksis er derfor udokumenteret, og uden det beskriver feltet ingen udvikling, så det er sat til null. fast_praksis er dækket af mange ensartede afgørelser fra 2009-2010.",
+   "kontrolleret_i_fuldtekst": [
+    "e996303e-e020-4839-9beb-31ffdb2b386c",
+    "297f6877-267e-444d-ad3b-9cc84d5ee048"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet bruger de lugtgeneafstande, der er beregnet efter FMK-metoden, som den centrale målestok for, om et husdyrbrug giver væsentlige lugtgener. Metoden har usikkerheder, men beregningerne er egnede til at indgå i vurderingen [a1ebc4dd-22dc-4567-b465-07d1f60b6923#rs2]. Ligger nærmeste nabobolig uden for den beregnede geneafstand, finder nævnet som regel ikke, at der opstår væsentlige lugtgener. Det gælder fx ved 100 m mod 22 m [2e9bed20-dc4a-4f43-8cf8-9f569fb69b1e#rs2], ved 177 m mod 135 m [2db9b843-d420-4332-908b-857fee925a5c#rs3] og ved 320 m mod 160 m [9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs2]. Det samme gælder, når alle geneafstande (GK I-III) er overholdt med stor afstand til landsby og byzone [1a7a32cd-58fd-4365-904d-c4e292f1e36d#rs6]. Er nærmeste nabo væsentligt uden for geneafstanden, er der ikke grundlag for yderligere krav om OML-beregninger eller lugtgrænseværdier [9f0e763a-5b08-44e6-bed8-569f97b09fc6#rs2]. Ligger flere naboer inden for geneafstanden, og øges emissionen væsentligt, kan et afslag stadfæstes. Det forudsætter, at genen ikke kan begrænses tilstrækkeligt med vilkår inden for det økonomisk og driftsmæssigt begrundede [297f6877-267e-444d-ad3b-9cc84d5ee048#rs3]. Kommunen sætter ikke skøn under regel ved at lægge afgørende vægt på FMK-geneafstandene, når den konkret har vurderet ansøgers lugtreducerende forslag [5a4728fa-4d20-4cf7-8283-3141b9adda8e#rs4]. Vurderingen er dog samlet og konkret. Der er også lagt vægt på den fremherskende vindretning, på at lugtcentrum flyttes væk fra boliger og på, at ingen naboer har klaget [ebe7d3c8-b580-4403-8372-877a312ccd7c#rs2]. I én sag blev en udvidelse godkendt, selv om geneafstandene ikke var overholdt. Begrundelsen var, at konsekvensområde og geneafstande kun øgedes beskedent, og at der var skærpede vilkår og adgang til at kræve yderligere tiltag [e996303e-e020-4839-9beb-31ffdb2b386c#rs2]. Om beskyttelsesobjektet gælder to ting. Genekriteriet over for enkeltboliger skal overholdes ved selve bebyggelsen og ikke i haven [afe3561c-a4c1-48dd-bf71-d73ebd06abdf#rs7]. Rekreative områder som en golfbane, hvor brugerne kun opholder sig nogle timer ad gangen, kan som udgangspunkt ikke opnå bedre beskyttelse end boliger i landzone [2db9b843-d420-4332-908b-857fee925a5c#rs4]. Afgørende fakta er afstanden fra lugtcentrum til nabobebyggelsen sammenholdt med den beregnede geneafstand for den relevante genekategori.",
+    "udvikling": null
+   },
+   "afloeser": "pl-d003d85396de56d01876-2",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_40.md",
+   "id": "pl-8cbf14c441a57c1881eb-4",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "upraecis",
+    "andet"
+   ],
+   "begrundelse": "Hovedreglen er bekræftet i fuldteksten. I 20/08982 og 19/04133 gengiver nævnet støjvejledningens princip om indgreb ved 95 % sandsynlighed, så måleværdien minus usikkerheden skal være større end grænsen. I 24/02921 er 45 dB(A) med 3,2 dB usikkerhed ikke en signifikant overskridelse. fast_praksis er dækket af fem ensartede afgørelser fra 2018-2026. Sidste afsnit har ingen kildehenvisninger og henviser til 'linjen om målegrundlag'. Det fremstiller desuden 'plus ubestemtheden' som et krav, nævnet anvender ved ikke-påbud. I 24/02921 gengiver nævnet kun Orientering nr. 38 om, hvornår en Miljømåling kan udelades, og anvender selv minus-reglen på en orienterende måling af tilsvarende kvalitet. Afsnittet er omskrevet med kilder.",
+   "kontrolleret_i_fuldtekst": [
+    "943a0cc5-8ae9-48f6-971c-25c4c498357b",
+    "ac841410-b29f-4baa-bd79-1ecfee5e4d71",
+    "46daa17f-8dec-439d-95c9-9382a383f4b0"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet griber kun ind, hvis det med 95 % sandsynlighed er dokumenteret, at grænsen er overskredet. Det vil sige, at måle- eller beregningsresultatet minus usikkerheden skal være større end grænsen [46daa17f-8dec-439d-95c9-9382a383f4b0#rs2] [90f7f1ab-dd7e-428d-ad36-ddcd546868ff#rs3] [943a0cc5-8ae9-48f6-971c-25c4c498357b#rs3] [ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs3]. En beregnet overskridelse, der er mindre end usikkerheden, er ikke signifikant, og væsentlig støjgene er da ikke dokumenteret [1b6b6166-cd4f-4e67-a67b-14a33952eac1#rs2] [ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs3]. En ældre måling kan lægges til grund, når der ikke er oplysninger om ændrede forhold [46daa17f-8dec-439d-95c9-9382a383f4b0#rs2].\n\nReglen er anvendt, når grundlaget var en støjrapport udført som miljømåling [46daa17f-8dec-439d-95c9-9382a383f4b0#rs2] [943a0cc5-8ae9-48f6-971c-25c4c498357b#rs3], og når en orienterende støjmåling med beregning efter nævnets vurdering havde samme kvalitet som en \"Miljømåling – ekstern støj\" [ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs3]. Nævnet har i den forbindelse gengivet Miljøstyrelsens Orientering nr. 38, hvorefter en \"Miljømåling – ekstern støj\" kan udelades, hvis resultatet af en orienterende måling plus måleusikkerheden ligger under støjgrænsen [ac841410-b29f-4baa-bd79-1ecfee5e4d71#rs3]."
+   },
+   "afloeser": "pl-9cdde41c697e936858cd-2",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_41.md",
+   "id": "pl-90d7af430f0b2a9b7946-1",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "upraecis",
+    "overgeneralisering"
+   ],
+   "begrundelse": "Kravene er loyalt gengivet: fuldteksten i adbcf5df (19/00745 m.fl.) bekræfter den ufuldstændige begrundelse for 250 m-zonen og at kumulation navnlig var relevant for sangsvane med PBR tæt på kritisk niveau; 0f9bd2e1 (21/13196 m.fl.) bekræfter ORNIS-/2 %-begrundelsen; 73e1ea61 (19/03086) bekræfter responsafstand og to møller; a67d4756 (23/10651) og 8a5ac069 (25/05710) bekræfter PBR/kumulation og undvigelsesrate 99,0 %. Den afsluttende sætning om hjemvisning var uden kildehenvisning og antydede, at kollisionsniveauet var grunden til hjemvisningen i Bogø-sagen; fuldteksten viser, at grunden var, at 2 %-grænsen ikke var begrundet. 'Omvendt tilsidesætter nævnet ikke vurderinger ...' generaliserer fra én afgørelse (a67d4756) og er omskrevet til datid. fast_praksis kan bevares for det overordnede krav om konkret, dokumenteret vurdering (seks afgørelser 2021-2025), selv om flere delregler hviler på én afgørelse.",
+   "kontrolleret_i_fuldtekst": [
+    "0f9bd2e1-339a-4551-ad3e-59b063ee0378",
+    "adbcf5df-36f0-4d0c-a3dc-fe5467eedadb",
+    "73e1ea61-07e5-4303-a541-d5e483f3a9a1",
+    "a67d4756-ff66-472f-b0dc-ae0dc62130d1",
+    "8a5ac069-ddbb-40f2-9e88-3bb4000fca99"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Efter habitatdirektivets art. 6, stk. 3, må tilladelse kun gives, når konsekvensvurderingen ud fra et videnskabeligt synspunkt og uden rimelig tvivl kan fastslå, at projektet ikke skader områdets integritet. Det gælder også ved tilladelser efter miljøvurderingslovens § 25 [0f9bd2e1-339a-4551-ad3e-59b063ee0378#rs2]. Art. 6, stk. 2 og 3, fortolkes samlet. Fortrængning af udpegningsfugle fra raste- og fourageringsarealer, hvor arealet ikke påvirkes fysisk og arterne forventes at tilpasse sig, anses som en forstyrrelse og ikke som en forringelse af levestedet. Forstyrrelsen skal derfor vurderes ud fra, om den har betydelige konsekvenser [adbcf5df-36f0-4d0c-a3dc-fe5467eedadb#rs2]. Ved den vurdering indgår intensitet, hyppighed og varighed og forskelle mellem arterne. Mortalitet skal vurderes i kumulation med andre projekter. Forudsætninger om forstyrrelseszonens størrelse og om tilvænning skal være understøttet af det anvendte grundlag [adbcf5df-36f0-4d0c-a3dc-fe5467eedadb#rs3]. Data om responsafstand fra mindre møller kan ikke umiddelbart overføres til større møller. Levesteder uden for Natura 2000-området skal medtages, hvis de er nødvendige for bevaringen af arterne [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs7]. Generelle kriterier for acceptabel overdødelighed uanset art, fx en 2 %-grænse, skal begrundes konkret og kan ikke bygge på ORNIS-kriteriet eller kilder om rasteområders vigtighed [0f9bd2e1-339a-4551-ad3e-59b063ee0378#rs2]. Vurderingen skal omfatte projektets fulde påvirkning og ikke kun merpåvirkningen i forhold til møller, der nedtages. En korrektion for undvigerespons er dog ikke principielt udelukket, hvis den begrundes [0f9bd2e1-339a-4551-ad3e-59b063ee0378#rs3]. Fokusarter skal vurderes konkret, og det skal begrundes, hvorfor andre arter udelades. Afværgeforanstaltningers effekt og forstyrrelseszonens omfang og varighed skal belyses konkret. Generelle litteraturangivelser er ikke nok [0f9bd2e1-339a-4551-ad3e-59b063ee0378#rs4]. Omvendt har nævnet ikke tilsidesat en vurdering, der byggede på feltundersøgelser, på en forstyrrelseszone baseret på eksisterende erfaring og på kollisionsberegninger efter Band-modellen sammenholdt med PBR, også kumulativt [a67d4756-ff66-472f-b0dc-ae0dc62130d1#rs3]. Det samme gælder konservative kollisionsberegninger med worst case-scenarie. Fund af en død fugl ved møllerne underkender ikke en vurdering, der accepterer enkelte kollisioner [3d8c0396-122a-4721-9703-8f08a23586af#rs10]. En forsigtig undvigelsesrate kombineret med vilkår om afværgeforanstaltninger er også fundet tilstrækkelig [8a5ac069-ddbb-40f2-9e88-3bb4000fca99#rs7]. Vurderingen skal bygge på det ansøgte projekt, og konklusioner fra andre projekter ændrer ikke en konkret, begrundet vurdering [3d8c0396-122a-4721-9703-8f08a23586af#rs13]. Mangler i grundlaget fører ikke nødvendigvis til ophævelse. Det gælder, hvis konkrete forhold alligevel udelukker væsentlig påvirkning, fx holdepunkter for tilvænning, rigelige alternative fourageringsområder og få møller [73e1ea61-07e5-4303-a541-d5e483f3a9a1#rs7]. Udfaldet afhænger især af tre forhold: om der er konkret, artsspecifik dokumentation, om metodens forudsætninger (zonestørrelse, tilvænning, tålegrænser) er begrundet, og om kumulation er belyst. Hjemvisning er sket, hvor mortalitet i kumulation ikke var belyst for en art med PBR tæt på det kritiske niveau (sangsvane) [adbcf5df-36f0-4d0c-a3dc-fe5467eedadb#rs3], og hvor grænsen for acceptable kollisioner ikke var begrundet, mens de beregnede kollisioner lå tæt på eller over grænsen [0f9bd2e1-339a-4551-ad3e-59b063ee0378#rs2]."
+   },
+   "afloeser": "pl-64678b7f476bf4274406-3",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_42.md",
+   "id": "pl-92047dcac98b47c0be34-2",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Fuldteksten i 0a8f7431 (22/00492 og 22/00493) bekræfter, at miljøvurderingslovens § 51, stk. 1, kun omfatter klager efter § 49, stk. 1, at spørgsmålet afgøres efter naturbeskyttelseslovens § 40, jf. § 43, at § 43, stk. 3, alene henviser til § 87, stk. 1, og at fravigelse kræver ganske særlige omstændigheder. Anmodningen blev afslået. Fuldteksten viser i øvrigt, at nævnet lagde vægt på, at klager ikke havde sandsynliggjort en væsentlig overtrædelse og uoprettelig skade; linjens forbehold om, at udsagnene ikke belyser kriterierne nærmere, er derfor lidt forsigtigt, men ikke forkert. enkeltstaaende er korrekt.",
+   "kontrolleret_i_fuldtekst": [
+    "0a8f7431-731e-4456-81cd-b0ab3ba5888b"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-e8801843120e8c66a139-2",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_43.md",
+   "id": "pl-97f394841f37542319fe-7",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Fuldteksten i 3eb0f2ef (18/05386) bekræfter, at erstatningskrav for skader og tab ved oversvømmelser må rejses ved domstolene; ff647500 (12-29) bekræfter, at nævnet ikke har beføjelse til at tage stilling til kompensation (uden henvisning til domstolene, men den samlede henvisning dækker). cabe45d8 (26/03374) bekræfter, at placeringsindsigelser er et tema i en efterfølgende ekspropriationssag, og at nævnet 'allerede af den grund' ikke kunne behandle dem, da der ikke var truffet ekspropriationsafgørelse. Taksationsmyndighedernes kompetence støttes af 215f55ae (18/05622) og ad0bc518 (23/01693). fast_praksis er dækket af seks ensartede afgørelser 2006-2026.",
+   "kontrolleret_i_fuldtekst": [
+    "3eb0f2ef-00a1-4f41-be83-8425aee09bec",
+    "ff647500-53aa-4403-8ebb-a11d70d8c46a",
+    "cabe45d8-950c-4cbb-83da-b39ce0bbcaf1"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-97f394841f37542319fe-6",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_44.md",
+   "id": "pl-990e817ea5f812bbd19b-9",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_styrke",
+    "manglende_nuance"
+   ],
+   "begrundelse": "Kernen holder: fuldteksten i 2a169f9b (22/03729 og 22/04003) og 1410f44d (13/186-8) bekræfter, at nævnet ikke behandler klager over Miljøstyrelsens sagsbehandlingstid; 1410f44d henviste til departementet. I 2a169f9b faldt bemærkningen i forbindelse med regelvalget, hvor nævnet fandt, at retsgrundlaget på afgørelsestidspunktet skulle anvendes; det er tilføjet, så det ikke ser ud, som om regelvalget ikke blev prøvet. styrke 'begyndende' passer ikke: samme standpunkt er anvendt ensartet fra 2005 til 2025 i fire afgørelser (om end tre er parallelle havbrugssager), og der er intet tegn på, at praksis er ny eller usikker.",
+   "kontrolleret_i_fuldtekst": [
+    "2a169f9b-d018-497f-b573-712d171284ed",
+    "1410f44d-f00a-4cce-9c42-4767d818b378"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet har ikke kompetence til at behandle eller træffe afgørelse i klager over Miljøstyrelsens sagsbehandlingstid [2a169f9b-d018-497f-b573-712d171284ed#rs3] [3098d99e-dc6f-45fa-8b44-af120f065f96#rs3] [d5d648f5-7eb2-4d83-9f38-52860f38562c#rs4]. Det gælder også, når klager gør gældende, at sagsbehandlingstiden har betydning for, hvilke regler der skal anvendes. Nævnet tog i den sag stilling til, at retsgrundlaget på afgørelsestidspunktet skulle anvendes, men ikke til sagsbehandlingstiden som sådan [2a169f9b-d018-497f-b573-712d171284ed#rs3]. Miljøklagenævnet afviste allerede i 2005 at tage stilling til sagsbehandlingstiden og henviste til Miljøministeriets departement [1410f44d-f00a-4cce-9c42-4767d818b378#rs2].",
+    "styrke": "fast_praksis"
+   },
+   "afloeser": "pl-7e6e15a6e9f18bba54df-8",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_45.md",
+   "id": "pl-9e74c8bb950d5b049c6d-6",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Fuldteksten i df1c4d15 (MKN-100-00335) og 0ab88181 (NMK-10-00437) bekræfter, at nævnet kun prøver godkendelsen og dens vilkår, og at klager over tilsyn blev henvist til Statsforvaltningen. b659adfb (26/02096) bekræfter henvisningen til Ankestyrelsen og at styrelsen selv beslutter, om der rejses tilsynssag. Udviklingsfeltet beskriver korrekt et skift af henvisningsmyndighed uden at ændre reglen. fast_praksis er dækket af seks afgørelser 2009-2026.",
+   "kontrolleret_i_fuldtekst": [
+    "df1c4d15-e5ce-472a-9ffc-57e572eb51fe",
+    "0ab88181-e2af-40a2-a95e-0b9edf9893ed",
+    "b659adfb-2781-4044-9805-fcec3b11b0c9"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-9e74c8bb950d5b049c6d-8",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_46.md",
+   "id": "pl-a7616b319561c38c1aa4-4",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_aktualitet"
+   ],
+   "begrundelse": "Gengivelsen er loyal: fuldteksten i 1261e3de (NMK-33-02412 m.fl.) bekræfter kriterierne om vid personkreds, afstandens afgørende betydning og ca. 3,5 km, og edc84ec4 (NMK-41-00115) bekræfter ca. 20 km og at ideel interesse ikke er nok. 17b30b71 (NMK-41-00145) dækker 6-7 km. Alle tre afgørelser er dog truffet af Natur- og Miljøklagenævnet i 2012-2015 efter planloven, og linjen siger intet om, at det er usikkert, om de udtrykker nævnets aktuelle praksis. Det var påpeget ved den tidligere kontrol og er ikke rettet. Aktualitet sættes derfor til usikker med begrundelse.",
+   "kontrolleret_i_fuldtekst": [
+    "1261e3de-903e-436c-82e4-9bf8e3cecc7f",
+    "edc84ec4-eb99-4a91-9ebd-9dad53512312"
+   ],
+   "rettelse": {
+    "aktualitet": "usikker",
+    "aktualitet_begrundelse": "Afgørelserne er fra 2012-2015 og truffet af Natur- og Miljøklagenævnet efter planloven. Der er ingen nyere afgørelser blandt kilderne."
+   },
+   "afloeser": "pl-3f1f08c28a083b4b95b2-6",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_47.md",
+   "id": "pl-b561b2d7d7d855481c5e-3",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "overgeneralisering"
+   ],
+   "begrundelse": "Fuldteksten i 2f364f20 (MKN-100-00053) bekræfter, at sagen efter §§ 104 og 109 i lov nr. 1572/2006 skulle behandles efter de før 1. januar 2007 gældende regler, og at (i)-mærket listepunkt I 101 d medførte optagelse uanset dagældende § 103, stk. 1, nr. 2. 06ac41d6 (MKN-100-00227) bekræfter anmeldelse før 1. marts 2007, jf. husdyrbruglovens § 104, stk. 4, og at afgørelser efter § 29 er endelige efter § 31, stk. 2. Linjens første sætning formulerer dog en generel regel om, at påbegyndte sager behandles efter hidtil gældende regler; det følger kun af de konkrete overgangsregler, ikke af et almindeligt princip. Linjen angiver heller ikke, at praksis kun er af historisk interesse. Begge dele er rettet; styrke begyndende kan bevares.",
+   "kontrolleret_i_fuldtekst": [
+    "2f364f20-67a2-46a3-adf2-026be34ee889",
+    "06ac41d6-5758-4f0e-a375-2e8cb3b6832d"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Efter overgangsreglerne i husdyrbrugloven fra 2006 (lov nr. 1572 af 20. december 2006) og den tilhørende bekendtgørelse behandles visse sager, der var påbegyndt før de nye reglers ikrafttræden, efter de hidtil gældende regler. Det har betydning for, om nævnet har kompetence. En verserende klagesag om godkendelse af et husdyrbrug, der var påbegyndt før 1. januar 2007, behandles efter miljøbeskyttelsesloven og godkendelsesbekendtgørelsen. Er listepunktet (i)-mærket, optages sagen til behandling i nævnet uanset den dagældende § 103, stk. 1, nr. 2 [2f364f20-67a2-46a3-adf2-026be34ee889#rs1]. Anmeldelser efter husdyrgødningsbekendtgørelsens § 29, som er indgivet før 1. marts 2007, behandles efter husdyrgødningsbekendtgørelsen. Kommunens afgørelser er efter bekendtgørelsens § 31, stk. 2, endelige, og klager over dem afvises derfor [06ac41d6-5758-4f0e-a375-2e8cb3b6832d#rs1]. Afgørende er, hvornår sagen eller anmeldelsen blev indledt, og hvilket regelsæt den dermed henhører under efter overgangsreglerne. Afgørelserne er fra 2007-2008 og har kun betydning for sager indledt før 2007. Praksis er sparsom: hvert delspørgsmål er kun belyst af én afgørelse."
+   },
+   "afloeser": "pl-0998f65619823dcd8a98-2",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_48.md",
+   "id": "pl-b57197c314094c2fe0f0-8",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_gengivelse",
+    "upraecis"
+   ],
+   "begrundelse": "Kernen holder: fuldteksten i 9a14791c (22/17231) og f700cb6d (NMK-10-00837 m.fl.) bekræfter, at påbud skal rettes til den, der driver den forurenende aktivitet, jf. § 4, stk. 3, og 2ded4104 (NMK-10-00486) dækker entreprenørpladsen. Begrundelsen for fedtudskillersagen er dog gengivet forkert: fuldteksten nævner kravet om retlig rådeevne som en almindelig grundsætning, hvorefter påbud om foranstaltninger på fast ejendom kan rettes til 'ejeren eller brugeren'; det var ikke grunden til, at ejeren ikke var rette adressat. Nævnet lagde vægt på § 4, stk. 3, at caféen blev drevet af en lejer, og at påbuddet regulerer en bestemt produktion. 'ikke til ejeren af arealet' er præciseret, da ejeren kan være adressat, hvis ejeren selv driver aktiviteten (havnen var adressat for egne havneaktiviteter i f700cb6d).",
+   "kontrolleret_i_fuldtekst": [
+    "9a14791c-f9bc-4e87-9e9e-6c6f5ba3d848",
+    "f700cb6d-0dfd-48bd-9ef5-d525252eb1ae"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Med udgangspunkt i princippet om, at den forurenende virksomhed skal træffe og betale de nødvendige foranstaltninger, skal påbud rettes til den, der ejer eller driver den forurenende aktivitet (driftsherren), og ikke til ejeren af arealet, når ejeren ikke selv driver aktiviteten. Et støjpåbud rettet til ejerne af en entreprenørplads udlejet til 8-12 virksomheder kunne ikke stadfæstes [2ded4104-ec7b-4a34-b826-8b83fcda942c#rs1]. En havn er ikke driftsherre for aktiviteter, som eksterne aktører udøver på havnens areal, og kan ikke ved aftale påtage sig et ansvar, den ikke kan pålægges [f700cb6d-0dfd-48bd-9ef5-d525252eb1ae#rs1]. Et påbud om fedtudskiller vedrørende en lejers spildevandsafledning kunne ikke rettes til ejendommens ejer. Nævnet lagde vægt på, at caféen, der afledte spildevandet, blev drevet af en lejer, og at et påbud regulerer en bestemt produktion på en bestemt lokalitet [9a14791c-f9bc-4e87-9e9e-6c6f5ba3d848#rs1]. Afgørende er, hvem der faktisk driver aktiviteten."
+   },
+   "afloeser": "pl-b57197c314094c2fe0f0-7",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_49.md",
+   "id": "pl-b7e611a5a80ebabff849-4",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "upraecis"
+   ],
+   "begrundelse": "Kernen er dækket: før 1. juni 2012 afhang pligten af standardvilkårene på førsteinstansens afgørelsestidspunkt (MKN-100-00450 bekræfter K 212/K 206-skillet i fuldteksten), og efter 1. juni 2012 anvendte nævnet de ændrede standardvilkår. Fuldteksten i NMK-10-00403 bekræfter ophævelsen af vilkår 3.3.6 (differenstrykmåler), og NMK-10-00199 bekræfter det nye ophørsvilkår efter § 57, stk. 2, i bek. 1454/2012. 'I dag gælder overgangsbestemmelsen i godkendelsesbekendtgørelsen fra 2012' er misvisende: kilderne slutter i 2013, og 2012-bekendtgørelserne er senere afløst. I NMK-10-00258 var der sket mindre ændringer, men vilkårene sikrede overholdelse af de nugældende standardvilkår, så den kilde svarer ikke til 'ingen relevante ændringer'. 'Frem til 2011' har ingen kilde (de ældre kilder er fra 2008-2010). Styrke fast_praksis holder.",
+   "kontrolleret_i_fuldtekst": [
+    "30f471fd-8c64-4a6e-acd3-bd5054a4779c",
+    "714ee881-47e5-4131-aaba-efbe4e31c94f",
+    "90a91426-50d3-449c-b602-bfd1d996b5ce",
+    "49db9dbd-44e3-41a8-a64b-afbc0579a9ad",
+    "38d14b21-0765-4200-933e-ba766744a10f"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Hovedreglen før 1. juni 2012 var, at pligten til at anvende standardvilkår afhang af, om listepunktet var omfattet af standardvilkår på tidspunktet for førsteinstansens afgørelse og efter de dagældende overgangsbestemmelser [30f471fd-8c64-4a6e-acd3-bd5054a4779c#rs1] [327a2f09-01dd-413f-bee5-91c0ec6ecfc7#rs1] [7a5a985d-84c4-42e3-8820-a3c1003b9fbf#rs6] [e0ce2066-39fe-4c14-9500-7d17a8c8ca33#rs1]. Standardvilkår, der var trådt i kraft efter kommunens afgørelse, var ikke bindende og blev ikke inddraget i nævnets prøvelse [7760ae47-226c-4913-9bc2-08b7175c01a5#rs5] [77effcd0-90b2-4b00-a74e-6db6c1b03d5f#rs3].\n\nVed hjemvisning anbefalede nævnet i 2009, at senere standardvilkår i vidt omfang anvendes [38d14b21-0765-4200-933e-ba766744a10f#rs5]. I 2010 udtalte nævnet, at der ved den fornyede behandling bør fastsættes standardvilkår efter de nugældende regler [3194537e-b5d5-4645-b419-91d1f552792d#rs3].\n\nFra 1. juni 2012 gjaldt overgangsbestemmelsen i den nye godkendelsesbekendtgørelse. Nævnet færdigbehandlede herefter verserende sager efter den gældende bekendtgørelse og anså sig forpligtet til at anvende de gældende standardvilkår, hvis relevante standardvilkår er ændret [46d6f8ed-c193-44dd-9206-9ae003c0a39e#rs1] [714ee881-47e5-4131-aaba-efbe4e31c94f#rs1] [d180015d-acc5-47f6-83b4-21e6a31c586a#rs1] [6c57c24d-0725-4732-bb5f-4d365b429170#rs1] [244356bb-7912-40f1-8056-d3dfc4e81257#rs1].\n\nI praksis har det især ført til, at nævnet tilføjer det nye generelle vilkår om foranstaltninger ved driftsophør [4682acd3-74a0-4050-9e6a-d3b6ff0c5aeb#rs3] [faf49335-ebcb-464b-ae72-c7d8f918383b#rs1] [7ef11634-acbc-4ee1-9a51-33c9ec7bb45b#rs1] [90a91426-50d3-449c-b602-bfd1d996b5ce#rs1] [f1fe4338-662e-44c9-a243-93db3aaed59d#rs5]. Det har også ført til, at vilkår, der ikke længere indgår i standardvilkårene, ophæves [714ee881-47e5-4131-aaba-efbe4e31c94f#rs1]. Er der ingen relevante ændringer, stadfæstes vilkår, der svarer til standardvilkårene [d180015d-acc5-47f6-83b4-21e6a31c586a#rs1] [244356bb-7912-40f1-8056-d3dfc4e81257#rs1] [5a458a9a-844c-4c26-a5ce-dce73ba9f23c#rs1] [7cb01a58-b10e-4ea9-ada2-669d360831de#rs1]. Det gælder også, når der kun er sket mindre ændringer, og vilkårene sikrer overholdelse af de nugældende standardvilkår [49db9dbd-44e3-41a8-a64b-afbc0579a9ad#rs1].",
+    "udvikling": "I 2008-2010 prøvede nævnet godkendelser efter de standardvilkår, der gjaldt ved førsteinstansens afgørelse. Senere standardvilkår var ikke bindende [327a2f09-01dd-413f-bee5-91c0ec6ecfc7#rs1] [30f471fd-8c64-4a6e-acd3-bd5054a4779c#rs1] [7760ae47-226c-4913-9bc2-08b7175c01a5#rs5].\n\nMed den nye godkendelsesbekendtgørelse, der trådte i kraft 1. juni 2012, og dens overgangsbestemmelse ændrede nævnet tilgang. Fra august 2012 anvender nævnet de gældende standardvilkår i verserende sager og supplerer godkendelser med nye krav, navnlig om driftsophør [46d6f8ed-c193-44dd-9206-9ae003c0a39e#rs1] [714ee881-47e5-4131-aaba-efbe4e31c94f#rs1]. Dette er bekræftet løbende frem til slutningen af 2013 [90a91426-50d3-449c-b602-bfd1d996b5ce#rs1] [f1fe4338-662e-44c9-a243-93db3aaed59d#rs5]."
+   },
+   "afloeser": "pl-927a21373e0265036ee6-13",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_50.md",
+   "id": "pl-b8af466fa331c44f2900-1",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_gengivelse",
+    "manglende_nuance"
+   ],
+   "begrundelse": "Afgrænsningen af tilsyn, vilkårsoverholdelse og sagsbehandling er godt dækket, og udviklingen i henvisningsinstans (Miljøstyrelsen/kommunale tilsynsmyndigheder 1999, tilsynsråd/statsamtmand, statsforvaltning, Ankestyrelsen) er korrekt. Fuldteksten i 13/021-1 (1999) bekræfter henvisningen til 'Miljøstyrelsen og de kommunale tilsynsmyndigheder'. Men slutsætningen er forkert: fuldteksten i 24/12227 viser, at det er Ankestyrelsen, der fører tilsyn med kommunerne efter kommunestyrelsesloven og selv beslutter, om der skal rejses en tilsynssag – ikke 'den kommunale tilsynsmyndighed'. Desuden blev inhabilitetsspørgsmålet i 13/185-38 kun nævnt, fordi klagen i øvrigt blev afvist, og nævnet henviste til Tilsynsrådet; det bør fremgå. Styrke fast_praksis holder.",
+   "kontrolleret_i_fuldtekst": [
+    "6b99cc8b-b7d0-46f1-b54e-cd9e099b57dc",
+    "e42b4690-fa89-4501-9614-64bdee2f0138"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet behandler ikke klagepunkter om tilsynsmyndighedens tilsyn. Det gælder også spørgsmål om, hvorvidt en virksomhed overholder vilkår eller de driftsforudsætninger, der er lagt til grund i fx støjrapporter, og om forhold forudsat i en tidligere afgørelse faktisk er gennemført [dc69de14-98c3-49bc-8a52-c13969e7dbb7#rs1] [ee8ed82a-d92a-4ee5-997f-ad4110e096fb#rs7] [3571b85e-1bbe-456a-beba-fb9dd03b5869#rs5] [1b6b6166-cd4f-4e67-a67b-14a33952eac1#rs5] [888a7b0d-914e-4e3d-b907-61d7d85308e7#rs9]. Sådanne klagepunkter afskæres, selv om de rejses i en klagesag over en miljøgodkendelse, et tillæg, et påbud eller en § 25-tilladelse. Nævnet tager i disse sager alene stilling til afgørelsens indhold og vilkår [026f4a76-b1d7-4bda-baae-6109350dc8b8#rs2] [27448a08-fae1-4a6d-acd8-d1a5f27d9b37#rs8] [6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs8] [e619c536-b09a-40da-b0dc-f583700d069c#rs2] [4263a4ce-fd74-42d1-9810-9c6b68118554#rs4] [ccfc8235-85f5-4c7f-847f-82b626d5b0f5#rs3] [e11ca208-baf3-4e61-b653-de9e849c055b#rs5]. Afgrænsningen omfatter:\n- påstande om, at den faktiske drift afviger fra ansøgningsmaterialet (åbne porte, natkørsel, antal lastbiler) [026f4a76-b1d7-4bda-baae-6109350dc8b8#rs2];\n- kritik af, at tilsynet er fejlbehæftet eller utilstrækkeligt [ae080e69-6979-489e-a1fc-c5af790615f6#rs2] [0ffa9abf-4580-44c5-88ce-c8c620ef393b#rs4] [a63cf180-3e51-4ada-a79a-5101b6956ae9#rs7];\n- måden, hvorpå støjmålinger er foretaget under tilsyn [58c0e6cb-b481-4516-aaba-fce20aac73b6#rs2];\n- kontrolstøjmålinger, herunder en måling udført under syn og skøn [f323cb2c-8d7d-4e66-acc4-23c36bc58e59#rs3];\n- kommunens beslutning om ikke at kræve yderligere støjdokumentation som led i tilsynet [6b99cc8b-b7d0-46f1-b54e-cd9e099b57dc#rs2].\nTilsvarende behandler nævnet ikke klager over kommunens generelle sagsbehandling, herunder sagsbehandlingstid [ee5e77c2-2b03-4116-a27e-7b7ecc7a48fb#rs3] [f2491331-6a95-494b-a0b4-b1549e5e00f2#rs3] [9ca1ca7a-1faa-446a-a297-ed00363370ac#rs2]. Det samme gælder klager over Miljøstyrelsens sagsbehandlingstid [1410f44d-f00a-4cce-9c42-4767d818b378#rs2]. I en sag, hvor klagen i øvrigt blev afvist, bemærkede nævnet, at et spørgsmål om inhabilitet hos et kommunalt udvalgsmedlem kunne rejses over for det kommunale tilsyn [7758a95e-9171-4105-b527-4d29fff441c0#rs2]. Allerede tidligt fastslog nævnet, at tilsynsspørgsmål ligger uden for dets beføjelser som klagemyndighed [e42b4690-fa89-4501-9614-64bdee2f0138#rs12] [1b5a3d9b-9e7c-4319-967e-03a0c0136aed#rs2]. Afgørende er alene, om klagepunktet angår tilsyn og håndhævelse efter godkendelsestidspunktet eller myndighedens sagsbehandling som sådan. Nævnet henviser klager over kommunens tilsyn og sagsbehandling til den statslige myndighed, der fører tilsyn med kommunerne, i dag Ankestyrelsen. Det er Ankestyrelsen selv, der beslutter, om der skal rejses en tilsynssag [6b99cc8b-b7d0-46f1-b54e-cd9e099b57dc#rs2] [9ca1ca7a-1faa-446a-a297-ed00363370ac#rs2]."
+   },
+   "afloeser": "pl-54701879b67ebc1435e0-1",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_51.md",
+   "id": "pl-b8af466fa331c44f2900-4",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Udsagnene er dækket af kilderne. Fuldteksten i 19/03086 bekræfter, at nævnet ikke har kompetence i planlovsforhold og ikke videresendte klagen, fordi klager selv havde klaget til Planklagenævnet; selve oversendelsen er desuden belagt i 24/04218 og 25/02688, som linjen også henviser til. Fuldteksten i NMK-10-00695 bekræfter, at en fejlagtig klagevejledning ikke giver kompetence efter byggeloven, og at kommunen skulle videresende klagen til Statsforvaltningen. 1999-afgørelsen om samlet planlægningsgrundlag og byggesagen 20/02682 er korrekt gengivet. Fast_praksis er rimelig med ensartede afgørelser fra 1999 til 2026.",
+   "kontrolleret_i_fuldtekst": [
+    "73e1ea61-07e5-4303-a541-d5e483f3a9a1",
+    "15e86dd2-9d3a-423c-a1dc-c534b7188e47"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-54701879b67ebc1435e0-5",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_52.md",
+   "id": "pl-bb4524f0c5494254036c-5",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "De enkelte udsagn er dækket. Fuldteksten i NMK-10-00337 (2011) bekræfter, at det er uden betydning, hvor stor risikoen er, når en væsentlig påvirkning ikke kan udelukkes, og at depositionen fra alle kilder 'bør' inddrages i habitatvurderingen. 'Skal' er en lille skærpelse, men forpligtelsen følger efter nævnet af habitatdirektivet. Forbeholdet for et ikke tidligere godkendt anlæg i NMK-10-00406 er nu med. Fuldteksten i 22/02461 bekræfter, at en isoleret bestand af ikke-mobile vindelsnegle uden for habitatområdet ikke er omfattet af habitatbeskyttelsen. f138099c og 96c4b134 er samme afgørelse, men det ændrer ikke indholdet. Fast_praksis kan accepteres for det overordnede krav om, at vurderingen skal omfatte alle påvirkningsveje og kumulation.",
+   "kontrolleret_i_fuldtekst": [
+    "f138099c-2cf9-4161-bcff-7740bf0ab2f7",
+    "bc4708b3-1fd6-4d50-87a0-0b1d1df3f520"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-ce22201b40059ade6f05-7",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_53.md",
+   "id": "pl-bb4524f0c5494254036c-7",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "manglende_nuance",
+    "upraecis"
+   ],
+   "begrundelse": "Standarden og de konkrete momenter er dækket, og den tidligere fejl om vilkår om klapmetode er væk. Fuldteksten i 19/03134 viser dog, at nævnet ikke blot tilsidesatte vurderingen, men stadfæstede med ændring: klapningen blev begrænset til den vestlige halvdel af klappladsen, hvorved en væsentlig påvirkning kunne udelukkes. Det udfald mangler og er vigtigt for forståelsen. Fuldteksten i 21/00155 viser, at klappladsen ligger i naturtypen bugter og vige op til sandbanker med ålegræs, og at tilladelsen blev ophævet og hjemvist; 'bugt med ålegræs i nærheden' er upræcist. I 24/04963, 25/01086 og 22/06219 fandt nævnet kun ikke grundlag for at tilsidesætte vurderingen, hvilket bør fremgå i stedet for 'opretholdt'. Styrke begyndende er rimelig (fem afgørelser 2021-2025).",
+   "kontrolleret_i_fuldtekst": [
+    "88c5b3f3-83f8-4c38-a940-4ffa90d57430",
+    "107b2e81-e3f7-4141-9d95-c14a23632b0c"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Ved klapning skal det ud fra objektive kriterier og forsigtighedsprincippet kunne udelukkes, at sedimentspredning påvirker udpegningsgrundlaget væsentligt [107b2e81-e3f7-4141-9d95-c14a23632b0c#rs1][f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs1]. Udfaldet afhænger af, om spredningsvejene er belyst. Vurderingen er tilsidesat i to typer tilfælde. Det ene er, når der ikke foreligger oplysninger om klapmetode, meteorologiske forhold og strømforhold for en klapplads i naturtypen bugter og vige, der grænser op til sandbanker med ålegræs. Tilladelsen blev ophævet og hjemvist [107b2e81-e3f7-4141-9d95-c14a23632b0c#rs1]. Det andet er, når en ikke ubetydelig strømretning mod området ikke indgik i spredningsberegningen. Her ophævede nævnet ikke tilladelsen, men begrænsede klapningen til den vestlige halvdel af klappladsen, så en væsentlig påvirkning kunne udelukkes [88c5b3f3-83f8-4c38-a940-4ffa90d57430#rs2]. Nævnet har ikke fundet grundlag for at tilsidesætte vurderingen, når viden om arternes levesteder og fødesøgning, strømforhold og sedimentfaner var inddraget, klapningen var tidsbegrænset uden varige forandringer, og området i forvejen var forstyrret af skibstrafik [3b073e51-e8bb-450a-89c9-9e1835f56e1c#rs6][dfd8fa3f-0f10-422f-ab18-ddb728a75117#rs6]. Det samme gælder, når skibsstøjens frekvens ikke rammer marsvins hørefølsomhed, og klapning ikke er nævnt som trussel i basisanalysen [f3067d32-5a28-4d7e-a10b-8df7d10c0a98#rs1]."
+   },
+   "afloeser": "pl-ce22201b40059ade6f05-11",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_54.md",
+   "id": "pl-bd713294ccaaab33e18d-5",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "upraecis",
+    "overgeneralisering"
+   ],
+   "begrundelse": "Væsentlighedstesten og eksemplerne er i hovedsagen dækket; fuldteksten i Naturklagenævnet orienterer nr. 39 (1994) bekræfter flertallets samlede vurdering med vægt på anlægsloven fra 1969. De tidligere fejl (427e19db#rs5 og 8206eb34) er ikke længere i linjen. Fuldteksten i NMK-33-01732 viser imidlertid, at det var kommunen, der oplyste, at rettelserne efter høringen var begrænsede; nævnet fastslog ikke en regel om 'begrænsede rettelser', men afviste klagerens påstand om manipulation og konstaterede, at de lovpligtige procedurer var gennemført. Desuden er ophævelsen af tilladelser til et VVM-pligtigt projekt med udskudt virkning (NMK-10-00123 m.fl.) en enkelt afgørelse, der er formuleret som en generel regel. Styrke fast_praksis kan accepteres for selve væsentlighedstesten.",
+   "kontrolleret_i_fuldtekst": [
+    "aea57ec8-2baa-4aa3-80b5-e47f9be8747c",
+    "e7377c8c-727b-4885-bac1-52078d050497"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Om mangler ved VVM-redegørelsen eller VVM-proceduren fører til ugyldighed, afgøres efter en samlet vurdering af manglernes væsentlighed [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs10]. Ved annullation kræves en retlig mangel, at manglen er væsentlig, og at tertiære momenter ikke afgørende taler imod ugyldighed [fa97ba10-cf7a-4651-bf81-f398597f77a3#rs1].\n\nNævnet har fundet manglerne væsentlige i disse tilfælde:\n- når en væsentligt udbygget VVM-redegørelse blev vedtaget uden ny offentlig høring, sammen med fejlberegninger og ukommenterede uoverensstemmelser, fordi borgermedvirken er centralt [1fce358f-add8-4746-90db-6a62488a2ad7#rs2];\n- når høring af berørte myndigheder, sammenfattende redegørelse og overvågningsprogram efter miljøvurderingsloven manglede [427e19db-67cf-4fc1-bb62-5178abc095fd#rs2];\n- når en garantiforskrift som habilitetsreglerne var overtrådt, og inhabiliteten havde haft indflydelse på udfaldet [fa97ba10-cf7a-4651-bf81-f398597f77a3#rs1].\n\nManglerne er derimod ikke anset for ugyldighedsgrundende i disse tilfælde:\n- når anlægget var besluttet ved anlægslov og delvist gennemført [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs10];\n- når et alternativ manglede, men der forelå en fagmyndigheds udtalelse og en politisk tilkendegivelse [aea57ec8-2baa-4aa3-80b5-e47f9be8747c#rs3];\n- ved en upræcis oplysning i den sammenfattende redegørelse [fbd27fe0-fad4-4898-9dab-857a5c421987#rs9];\n- når en manglende VVM-screening angik en omlægning uden øgede miljøgener [f14379f3-648f-4c70-8d03-dcdca0641522#rs4].\n\nNævnet har afvist et krav om at gentage offentlighedsfasen, hvor der var indkaldt idéer og forslag, gennemført 8 ugers høring og udarbejdet en sammenfattende redegørelse. Nævnet fandt ikke grundlag for at konstatere manipulation med tallene, og kommunen havde oplyst, at rettelserne efter høringen var begrænsede [e7377c8c-727b-4885-bac1-52078d050497#rs3]. I en sag, hvor de samlede aktiviteter var VVM-pligtige uden gennemført procedure, ophævede nævnet tilladelserne. Ophævelsen fik dog udskudt virkning, så driften kunne fortsætte i en overgangsperiode [0313fc9d-f51d-4714-bf43-dade5053b3e6#rs3]. Udfaldet afhænger i høj grad af de konkrete forhold, navnlig om manglen har påvirket offentlighedens medvirken eller afgørelsens indhold."
+   },
+   "afloeser": "pl-4953f866e0cff47eb109-5",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_55.md",
+   "id": "pl-c43fac9f5da48322537a-1",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "manglende_nuance"
+   ],
+   "begrundelse": "Kernen (økologisk funktionalitet, ledelinjer er ikke selv yngle- og rasteområder, men forstyrrelse af dem kan påvirke sådanne områder) og udviklingen fra 2015 til december 2020 er velunderbygget, og fast_praksis holder. Fuldteksten i 20/04068 bekræfter, at nævnet lagde vægt på knap 150 m åben mark mellem haven og vandløbet. Den tidligere påpegede fejl om 24/04218 består dog: fuldteksten viser, at der efter forsigtighedsprincippet var driftsstop på alle tre møller, og at de over 100 m til ledelinjer indgik i vurderingen af vilkårets udformning. At nævnet 'godtog' projektet på grund af afstanden, er derfor misvisende uden dette forbehold.",
+   "kontrolleret_i_fuldtekst": [
+    "4263a4ce-fd74-42d1-9810-9c6b68118554",
+    "ad0c5ead-843e-427e-9522-471a2fbe2e9e"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Ved vurderingen af, om et projekt beskadiger eller ødelægger yngle- eller rasteområder for flagermus, er det afgørende, om netværkets økologiske funktionalitet kan opretholdes på mindst samme niveau som hidtil [ad0c5ead-843e-427e-9522-471a2fbe2e9e#rs2] [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs3] [1e236b57-a908-4f73-b36a-c318e2f42cfe#rs1]. I nyere praksis fastholder nævnet konsekvent, at ledelinjer ikke selv er yngle- eller rasteområder. Forstyrrelse af tilknyttede ledelinjer kan dog påvirke yngle- og rasteområder negativt [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs5] [47e775a3-6055-4739-b3e0-a0c322397a39#rs9] [ea1ce8a9-610d-4ebf-a778-dab1984bb955#rs11] [21367075-0081-4d1a-b88f-6942f0995ffb#rs12] [3d8c0396-122a-4721-9703-8f08a23586af#rs14] [0f3815ed-e6b7-4cfd-922d-fb0f32245c96#rs12] [4263a4ce-fd74-42d1-9810-9c6b68118554#rs3] [7db67338-63fa-4a45-8a10-3b04e0c25770#rs5] [8e9eee53-d2ac-4c3c-a1bb-a5c5b5b1086d#rs5] [85571f49-6e8c-4517-87d5-d545434e198f#rs1] [f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs3]. Yngleområdebegrebet omfatter med henvisning til EU-Domstolens praksis også de omgivelser, der er nødvendige for, at arten kan yngle med succes [3f8c6883-42e8-4bb1-b7d3-d5576ec332b5#rs12] [ad0c5ead-843e-427e-9522-471a2fbe2e9e#rs2]. Drab af enkeltindivider ved kollision kan påvirke funktionaliteten af nærliggende yngle- og rasteområder. Det gælder navnlig, hvor en væsentlig ledelinje fører fra et rasteområde til en mølle, og det skal da belyses i vurderingen [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs5] [47e775a3-6055-4739-b3e0-a0c322397a39#rs9]. Udfaldet afhænger af konkrete fakta: Nævnet har lagt vægt mod projektet på møller tæt ved læhegn, vandløb, skov, søer eller bygninger med kolonier. Det har også tillagt det betydning, at en mølle lå få hundrede meter fra et rasteområde forbundet via en ledelinje [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs5], og at en mølle lå ca. 40 m fra et læhegn [0f3815ed-e6b7-4cfd-922d-fb0f32245c96#rs12]. Omvendt har nævnet godtaget et projekt, hvor møllerne stod på åben mark over 100 m fra ledelinjer. Her var der dog fastsat driftsstop på alle tre møller efter forvaltningsplanen, og afstanden indgik i vurderingen af vilkårets udformning [4263a4ce-fd74-42d1-9810-9c6b68118554#rs3]. Nævnet har også godtaget et projekt, hvor der var knap 150 m åben mark mellem et potentielt yngleområde og ledelinjen [ad0c5ead-843e-427e-9522-471a2fbe2e9e#rs2]. Det samme gælder, hvor et fjernet hegn ikke var en væsentlig ledelinje [1e236b57-a908-4f73-b36a-c318e2f42cfe#rs1]. Ved solcelleanlæg tillægges det vægt, at ledelinjer og fourageringsmuligheder bevares eller findes i det omgivende landskab [85571f49-6e8c-4517-87d5-d545434e198f#rs1] [f3bb1678-7bdb-4acd-aa1e-cde491440afc#rs3]."
+   },
+   "afloeser": "pl-6bd20b6b076dfff15ed9-3",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_56.md",
+   "id": "pl-c43fac9f5da48322537a-3",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "upraecis",
+    "fejlplacerede_udsagn"
+   ],
+   "begrundelse": "Nævnets egne driftsstopvilkår fra december 2020, udvidelsen i 2021 og 2022 og kravet om begrundelse i 22/06745 er korrekt gengivet, og fast_praksis holder. Sætningen om, at vilkår 'i overensstemmelse med forvaltningsplanen' er 'en væsentlig begrundelse for at stadfæste tilladelser', passer ikke på alle syv kilder. Fuldteksten i 22/02601 viser, at § 25-tilladelsen blev ophævet og hjemvist (af andre grunde). I 25/08146 blev stoppet efter fuldteksten sat til 8 m/s ud fra forsigtighedsprincippet og den opdaterede håndbog, altså strengere end forvaltningsplanen; 26/00430 har ligeledes stop under 8 m/s efter miljøkonsekvensrapporten. Fuldteksten i 2016-afgørelsen NMK-33-03235 viser, at nævnet lagde særlig vægt på de konkrete undersøgelser, mens 6 m/s-stoppet for mølle 10 var et vilkår i tilladelsen. Udviklingsteksten om 'driftsstop efter forvaltningsplanen' som standard er rettet tilsvarende.",
+   "kontrolleret_i_fuldtekst": [
+    "98db8a4d-03cd-4b23-b9b6-8938c3ca2526",
+    "7db67338-63fa-4a45-8a10-3b04e0c25770",
+    "8bdc4ac2-ba97-4743-a915-5790d802e1d4",
+    "3e526024-858a-4e2c-8462-01079af3defd"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet anser driftsstop ved lave vindhastigheder (ca. 5-6 m/s) fra solnedgang til solopgang i perioden ca. 15. juli-15. oktober for den eneste sikre metode til at undgå drab. Nævnet støtter sig her på forvaltningsplanen for flagermus og EU's bevaringsplan [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs6] [47e775a3-6055-4739-b3e0-a0c322397a39#rs10] [ea1ce8a9-610d-4ebf-a778-dab1984bb955#rs12] [3f8c6883-42e8-4bb1-b7d3-d5576ec332b5#rs12]. Ved fuld prøvelse afhjælper nævnet ofte en utilstrækkelig vurdering ved selv at fastsætte et sådant vilkår i stedet for at ophæve tilladelsen [2778f914-56ae-4fcc-bbca-0a06eff30c14#rs6] [47e775a3-6055-4739-b3e0-a0c322397a39#rs10] [ea1ce8a9-610d-4ebf-a778-dab1984bb955#rs12] [3d8c0396-122a-4721-9703-8f08a23586af#rs15]. Nævnet har også udvidet vilkåret til flere møller eller skærpet det [0f3815ed-e6b7-4cfd-922d-fb0f32245c96#rs12] [3f8c6883-42e8-4bb1-b7d3-d5576ec332b5#rs12]. Rydning af læhegn ud til 50 m med monitering var ikke tilstrækkelig [3f8c6883-42e8-4bb1-b7d3-d5576ec332b5#rs12]. Risikoen for drab skal afværges, medmindre og indtil konkrete undersøgelser godtgør, at der ikke er risiko for væsentlig påvirkning. Vilkåret kan derfor gøres ubetinget med mulighed for bortfald efter tilsynsmyndighedens bestemmelse [21367075-0081-4d1a-b88f-6942f0995ffb#rs12] [47e775a3-6055-4739-b3e0-a0c322397a39#rs10]. Afværgevilkår skal være klare og håndhævelige. At nævnet finder driftsstop tilstrækkeligt, afhænger af konkrete forhold som møllernes antal og størrelse, og om påvirkningen er begrænset til kollisionsrisiko [3d8c0396-122a-4721-9703-8f08a23586af#rs15] [0f3815ed-e6b7-4cfd-922d-fb0f32245c96#rs12]. Et vilkår om driftsstop indgår ofte i nævnets begrundelse for ikke at tilsidesætte myndighedens vurdering af flagermus [4263a4ce-fd74-42d1-9810-9c6b68118554#rs3] [70dbebf9-ec0d-4024-a2fa-f199f6d6cb9a#rs5] [a67d4756-ff66-472f-b0dc-ae0dc62130d1#rs4] [98db8a4d-03cd-4b23-b9b6-8938c3ca2526#rs1] [8e9eee53-d2ac-4c3c-a1bb-a5c5b5b1086d#rs5] [7db67338-63fa-4a45-8a10-3b04e0c25770#rs5]. I nyere sager er der godtaget stop ved op til 8 m/s, altså strengere end forvaltningsplanens ca. 5-6 m/s [98db8a4d-03cd-4b23-b9b6-8938c3ca2526#rs1] [8e9eee53-d2ac-4c3c-a1bb-a5c5b5b1086d#rs5]. Allerede i 2016 fandt nævnet belysningen tilstrækkelig, hvor kommunen havde undersøgt området efter forvaltningsplanen, og der var vilkår om stop under 6 m/s for den mest udsatte mølle [8bdc4ac2-ba97-4743-a915-5790d802e1d4#rs1]. Afviger kommunen fra forvaltningsplanen, fx ved et temperatur- og vindretningsbestemt driftsstop eller ved bortfald af et eksisterende stop, skal den redegøre for det videnskabelige grundlag [3049c50c-b6a4-4655-bb10-7f5af0b2d9b2#rs2].",
+    "udvikling": "I 2013 lod nævnet det være tilstrækkeligt, at kommunen er forpligtet til at gribe ind, hvis driften viser sig at påvirke flagermus ugunstigt [3e526024-858a-4e2c-8462-01079af3defd#rs10]. Fra december 2020 kræver nævnet i stedet forebyggende driftsstop. Nævnet ændrede således et vilkår, der kun krævede afværgeforanstaltninger ved senere konstateret påvirkning, til et ubetinget krav [21367075-0081-4d1a-b88f-6942f0995ffb#rs12]. Siden har forebyggende driftsstop været gennemgående i praksis frem til 2026, i nyere sager også ved højere vindhastigheder end forvaltningsplanens [98db8a4d-03cd-4b23-b9b6-8938c3ca2526#rs1] [8e9eee53-d2ac-4c3c-a1bb-a5c5b5b1086d#rs5]."
+   },
+   "afloeser": "pl-2a033c85d2b57ff4ee91-5",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_57.md",
+   "id": "pl-cb28ca4437c94b9c9ff8-4",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "andet"
+   ],
+   "begrundelse": "Kernen holder. Fuldteksten til MKN-104-00289 (add053ef) og MKN-104-00096 (60c3b5e8) gengiver ordret praksis om egenkontrol højst én gang årligt for virksomhedens regning, og MKN-104-00023 (87483227) og MKN-104-00096 viser, at nævnet selv tilføjede vilkåret (akkrediteret/certificeret måling på kommunens anmodning; 'efter fast praksis tilføjet'). Sætningen 'Det sidste udsagn bygger på et ikke-verificeret citat' er en intern note, der ikke hører hjemme i linjen, og den er desuden forkert, da fuldteksten bekræfter udsagnet. Den fjernes. MKN-103-00039 (ee6e4e72, vilkår 15) og den afvigende MKN-104-00295 (eea28eed, vilkår 8.1 udgår pga. omkostninger og krav om sandsynliggjort naboklage) er korrekt gengivet. fast_praksis kan accepteres for egenkontrolreglen, idet den afvigende afgørelse er nævnt.",
+   "kontrolleret_i_fuldtekst": [
+    "add053ef-ad42-4bc2-b30c-08e4ae111dad",
+    "87483227-d5f6-443e-b955-a46ce75444d8",
+    "60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c",
+    "eea28eed-a886-481d-aadf-cd0b48e28c9c",
+    "ee6e4e72-f0fe-41a9-b6de-8c903eff036f"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Efter praksis bør en godkendelse indeholde vilkår om egenkontrol, dvs. akkrediteret eller certificeret måling eller beregning på tilsynsmyndighedens anmodning. Den kan højst forlanges én gang årligt, medmindre særlige forhold gør sig gældende, og afholdes af virksomheden. Nævnet tilføjer selv et sådant vilkår, hvis det mangler [add053ef-ad42-4bc2-b30c-08e4ae111dad#rs5][87483227-d5f6-443e-b955-a46ce75444d8#rs3][60c3b5e8-74cc-48a9-b96c-f7cd0d9ce10c#rs3]. Giver godkendelsen allerede adgang til at kræve dokumentation, tilføjes ikke yderligere vilkår. Det gælder vilkår om særskilte målinger [ee6e4e72-f0fe-41a9-b6de-8c903eff036f#rs6], om dokumentation inden en fast frist [364ec574-9ee8-4424-9fdf-c77c27b59562#rs3], om måling ved ibrugtagning af anlæg med meget begrænset aktivitet [f44e8421-5ff2-4539-8d5d-03b1a999af2d#rs3] og om dokumentation efter en etape uden nye støjkilder [c707a386-9ed9-402f-ab1f-7577b9874e74#rs10]. Kontrolvilkår, der svarer til branchevejledningens egenkontrol, eller som foreskriver kontinuerte målere med datalagring og indberetning, er tilstrækkelige [09f705d1-a617-4b23-97c1-c1457ede018c#rs5][4fe49420-c6a4-4330-bace-4ec468ef9d45#rs7]. I én lokaliseringsgodkendelse til et husdyrbrug lod nævnet et vilkår om årlig måling udgå. Begrundelsen var omkostningerne, og at måling først bliver aktuel, når en naboklage er sandsynliggjort [eea28eed-a886-481d-aadf-cd0b48e28c9c#rs6]."
+   },
+   "afloeser": "pl-86a1a4b59bfd5cc4fce1-4",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_58.md",
+   "id": "pl-d1c958cf8477b11c4812-1",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "overgeneralisering"
+   ],
+   "begrundelse": "Linjen er i det væsentlige korrekt. Fuldteksten til 22/17165 (8e91b255) bekræfter både erstatningsreglen, kravet om supplering efter § 36, stk. 1, 3. pkt., undtagelsesreglen i § 36, stk. 3, og bemærkningen om, at der ikke findes anerkendte grænseværdier og målemetoder for diffust støv. Fuldteksten til 21/13073 (366af208) bekræfter OML-beregningen (7 LE/m3 for den ikke-beregnede adresse) og at der ikke var oplysninger, der konkret begrundede yderligere vilkår. Formuleringen 'lugt fra biogasanlæg og andre anlæg' er dog en overgeneralisering: begge lugtkilder (21/11895 og 21/13073) angår biogasanlæg, og ingen kilde angår lugt fra 'andre anlæg'. Det rettes. Bemærk i øvrigt, at nævnet i 22/17165 tilføjede manglende standardvilkår og et supplerende vilkår om notering af harpningstidspunkter, men det ligger uden for rs7 og er ikke medtaget. fast_praksis (fire ensartede afgørelser 2022-2024) er rimelig.",
+   "kontrolleret_i_fuldtekst": [
+    "8e91b255-2129-437d-87ce-e30ba043c4e4",
+    "366af208-89cc-4bd9-8396-9f6b8fc3a1f9"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet lægger fast til grund, at standardvilkårene for en virksomhed omfattet af standardvilkårsbekendtgørelsen erstatter kravene om bl.a. luftforurening, støv og lugt (godkendelsesbekendtgørelsens § 22, stk. 1, nr. 1 og 4-12). Ændrede eller yderligere vilkår kan kun fastsættes undtagelsesvis, når oplysninger i sagen konkret begrunder det [17f75412-02e2-4247-8210-45a272915c14#rs3] [75651d1d-8746-45c1-b935-0e847ea76497#rs4] [ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs5] [366af208-89cc-4bd9-8396-9f6b8fc3a1f9#rs10] [8e91b255-2129-437d-87ce-e30ba043c4e4#rs7]. Der skal dog suppleres, hvis virksomheden giver anledning til forurening, som standardvilkårene ikke regulerer [17f75412-02e2-4247-8210-45a272915c14#rs3] [75651d1d-8746-45c1-b935-0e847ea76497#rs4]. Når vilkårene svarer til standardvilkårene (evt. med relevante tilpasninger), og der ikke foreligger konkrete oplysninger om behov for mere, anser nævnet vilkårene for tilstrækkelige – det gælder for støv og lugt fra en motorsportsbane [17f75412-02e2-4247-8210-45a272915c14#rs3], lugt fra biogasanlæg, hvor OML-beregning viser overholdelse af de vejledende lugtgrænseværdier, også selv om en enkelt naboadresse ikke er beregnet, når den ligger i samme afstand som beregnede boliger [ce0db2d6-3bbd-49f9-a407-bd6a3584e888#rs5] [366af208-89cc-4bd9-8396-9f6b8fc3a1f9#rs10], emissioner til luft fra afkast ved et pulvermaleanlæg [75651d1d-8746-45c1-b935-0e847ea76497#rs5] og diffust støv fra en tilføjet jordharpningsaktivitet, hvor nævnet også lagde vægt på, at der ikke findes anerkendte grænseværdier og målemetoder for diffust støv i omgivelserne [8e91b255-2129-437d-87ce-e30ba043c4e4#rs7]. Er et miljøforhold (fx lugt) ikke nævnt som væsentligt for virksomhedstypen i bekendtgørelsen, og har tilsynet ikke kunnet konstatere gener, kræves hverken yderligere vurdering eller lugtvilkår [75651d1d-8746-45c1-b935-0e847ea76497#rs4]. Tvivl om, hvorvidt virksomheden i praksis overholder mængder eller om filtre virker, henvises til tilsynet [75651d1d-8746-45c1-b935-0e847ea76497#rs5]. Afgørende er således, om vilkårene følger standardvilkårene, om eventuelle beregninger sandsynliggør overholdelse, og om der er konkrete oplysninger om forurening uden for standardvilkårenes regulering."
+   },
+   "afloeser": "pl-d1c958cf8477b11c4812-1",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_59.md",
+   "id": "pl-e243a1cf2a6b58d94ec5-8",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "upraecis",
+    "forkert_styrke",
+    "andet"
+   ],
+   "begrundelse": "Kernen holder: klager over miljøvurdering af lokalplaner og kommuneplantillæg hører under Planklagenævnet, og nævnet afviser. Fuldteksten viser dog, at hjemlen er upræcis: i 26/08892 (7a36aca3) angik klagen en § 10-screeningsafgørelse, der påklages efter § 48, stk. 1, mens 22/08688 (07624b39) og 19/04397 henviser til § 48, stk. 2, for afgørelser efter § 8, stk. 1. Linjen henfører alt til § 48, stk. 1. Sætningen 'Om en afgørelse efter § 21 ville kunne føre til et andet resultat, er ikke afprøvet i udsagnene' er en intern note uden kilde og fjernes. Styrken bør være fast_praksis: reglen er anvendt ensartet i tre uafhængige afgørelser (19/04397, 22/08688, 26/08892) over syv år; de to 2019-henvisninger er samme sag, hvilket fortsat nævnes.",
+   "kontrolleret_i_fuldtekst": [
+    "7a36aca3-8d23-49f6-b857-81c56cb76ba2",
+    "07624b39-9c26-460d-83c5-57c6ae8680f2"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Afgørelser efter miljøvurderingslovens § 10 om ikke at miljøvurdere en plan påklages efter § 48, stk. 1, og afgørelser efter § 8, stk. 1, om miljøvurdering af planer påklages efter § 48, stk. 2. I begge tilfælde gælder klagereglerne i den lovgivning, planen er udarbejdet efter. For lokalplaner og kommuneplantillæg efter planloven er Planklagenævnet klagemyndighed, og Miljø- og Fødevareklagenævnet afviser klagen [7a36aca3-8d23-49f6-b857-81c56cb76ba2#rs1] [07624b39-9c26-460d-83c5-57c6ae8680f2#rs1]. I en sag fra 2019 lagde nævnet vægt på, at der ikke var truffet nogen direkte eller indirekte afgørelse efter miljøvurderingslovens § 21 om et konkret projekt. Det gjaldt også, når klager anså aktiviteter for en ændring af lokalplanen omfattet af § 8 [17625840-4d62-4ca4-b722-e9645775a6a6#rs1] [24f4c763-a809-4608-8f99-f882b04f72d2#rs1]. De to henvisninger fra 2019 angår samme sag (19/04397).",
+    "styrke": "fast_praksis"
+   },
+   "afloeser": "pl-a6c9c8db716ca5b73357-3",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_60.md",
+   "id": "pl-e408e4e833c3c0ee86e1-3",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Alle udsagn er dækket af kilderne. Fuldteksten til 23/02037 (702c1221) bekræfter, at § 30, stk. 4, afskærer klage over § 30, stk. 1-påbud for anlæg på 30 PE eller derunder, og at endelighedsbestemmelsen ikke afskærer det kommunale tilsyn (kommunestyrelseslovens § 48). Fuldteksten til 26/06821 (1cfdbe64) bekræfter ordret formodningen for under 30 PE ved én ejendom, uklarheden om hjemlen (§ 30, stk. 1, stk. 2 og/eller § 28, stk. 4) og afvisningen, da påbuddet under alle omstændigheder er unddraget klage. Afslaget på aflysning (26/10247) og fejltilslutningssagen (26/06506) er korrekt gengivet. Fem ensartede afgørelser fra 2023-2026 begrunder fast_praksis.",
+   "kontrolleret_i_fuldtekst": [
+    "702c1221-f190-4cf3-9cba-b9ac6f72df80",
+    "1cfdbe64-226f-4250-9e07-aeaa326399c8"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-a103e25a16b4c6aaf1bf-7",
+   "tidligere_kontrol": "korrekt"
+  },
+  {
+   "fil": "linje_61.md",
+   "id": "pl-e837b251ec91ce66a1db-2",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "manglende_nuance",
+    "andet"
+   ],
+   "begrundelse": "Kernen holder: fuldteksten til 22/02922 (44de32fe) og 25/07504 (f7594c80) viser, at nævnet ophævede § 19-tilladelsen, fordi reinjiceringen var en integreret del af forbindelsesvejen, og henviste til Kommissionens fortolkningsnote. Fuldteksten til 21/00504 (da2f033e) viser derimod, at udledningstilladelsen angik selve det samlede projekt, som § 25-tilladelsen dækkede; ordet 'integreret' bruges ikke. Den gamle fejl består altså: reglen er fortsat formuleret, som om den kun gælder integrerede delaktiviteter. Det er korrekt, at tre af fire afgørelser angår samme vejprojekt i Horsens (ophævelser 23.2.2023 og 23.6.2026). Den afsluttende sætning om 'praksis om afledte tilladelser ved ophævede screeningsafgørelser' har ingen kilde og fjernes. begyndende kan accepteres på grund af det smalle grundlag.",
+   "kontrolleret_i_fuldtekst": [
+    "da2f033e-0ce5-4a1d-b4b6-b43f542066b8",
+    "44de32fe-a745-41c7-92bc-f733c0cab7dd",
+    "f7594c80-7238-4a78-8b4f-381fe55ef763"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Udgør en aktivitet, der kræver tilladelse efter anden lovgivning, en integreret del af et projekt med § 25-tilladelse efter miljøvurderingsloven, forudsætter delaktivitetens tilladelse en gyldig stillingtagen efter miljøvurderingsreglerne. Det gælder fx udledning efter miljøbeskyttelseslovens § 28 og reinjicering af grundvand efter § 19. Det samme gælder en udledningstilladelse til et projekt, som § 25-tilladelsen omfatter som en del af det samlede projekt. Ophæves § 25-tilladelsen på grund af en væsentlig retlig mangel, lider den afledte tilladelse selv af en væsentlig retlig mangel og ophæves og hjemvises [44de32fe-a745-41c7-92bc-f733c0cab7dd#rs1][da2f033e-0ce5-4a1d-b4b6-b43f542066b8#rs1][f7594c80-7238-4a78-8b4f-381fe55ef763#rs1][07824e14-74b2-4232-806f-4b293373873e#rs1].\n\nNævnet har lagt vægt på tre forhold:\n- Miljøhensyn skal inddrages på så tidligt et stadie som muligt.\n- § 25-tilladelsen indeholder rammerne for vurderingen af og vilkårene for den afledte tilladelse.\n- Tilknyttede anlægsarbejder må efter Kommissionens fortolkningsnote først godkendes efter en miljøvurderingsproces for det samlede projekt, også selv om de ikke i sig selv er omfattet af reglerne [44de32fe-a745-41c7-92bc-f733c0cab7dd#rs1][f7594c80-7238-4a78-8b4f-381fe55ef763#rs1].\n\nAfgørende fakta er, at delaktiviteten er en integreret del af hovedprojektet, og at § 25-tilladelsen er ophævet. En ny tilladelse skal afvente en eventuel ny § 25-tilladelse [da2f033e-0ce5-4a1d-b4b6-b43f542066b8#rs1][07824e14-74b2-4232-806f-4b293373873e#rs1].\n\nPraksis er konsistent, men grundlaget er smalt. Tre af de fire afgørelser angår vejprojektet med en ny forbindelsesvej. To af dem bygger på samme ophævelse af § 25-tilladelsen af 23. juni 2026 [f7594c80-7238-4a78-8b4f-381fe55ef763#rs1][07824e14-74b2-4232-806f-4b293373873e#rs1]."
+   },
+   "afloeser": "pl-7ddab862acd83d3129f0-3",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_62.md",
+   "id": "pl-f1707e3377b9567aa290-12",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Linjen er nu korrekt. Fuldteksten til 21/05337 og 21/05338 (begge versioner, 64948565 og 4f7bacbd) bekræfter, at nævnet som rekursinstans skal medvirke til en materielt rigtig afgørelse og i almindelighed kan inddrage nova, og at nævnet lagde vægt på fuld prøvelseskompetence og på, at de supplerende oplysninger alene underbyggede konklusionen og ikke ændrede væsentlighedsvurderingens karakter. Den tidligere fejl (vægtningsmomenter gjort til betingelser) er rettet: linjen skriver nu 'I den konkrete sag lagde nævnet vægt på' og angiver, at grænsen er uafklaret. enkeltstaaende er korrekt, da begge kilder er samme afgørelse.",
+   "kontrolleret_i_fuldtekst": [
+    "64948565-2460-40e3-9547-459d194c91ad",
+    "4f7bacbd-9cbf-4b03-bec3-5709be636d1c"
+   ],
+   "rettelse": null,
+   "afloeser": "pl-f1707e3377b9567aa290-15",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_63.md",
+   "id": "pl-f1be23e70df5978ff182-13",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "manglende_nuance",
+    "upraecis",
+    "andet"
+   ],
+   "begrundelse": "Henvisningerne er forkortede ([c153418c#rs2] osv.) og skal være fulde [uuid#rsN]. Fuldteksten til 13/162-32 (c153418c) viser, at nævnet 'især' lagde vægt på fire særlige omstændigheder, herunder at der ikke på forhånd var taget stilling til permanent produktion, som linjen udelader. Linjen udelader også undtagelsen 'bortset fra eventuelle skærpede vilkår med hensyn til udledning eller egenkontrol' for sædvanlig, permanent produktion, som den tidligere kontrol påpegede. Fuldteksten til MKN-100-00252 (dab6a08c) viser, at nævnet forlængede tidsbegrænsningen fra 1 til 2 år; linjen formulerer sagen som en generel regel ('kan tillades ... men bør') uden at nævne udfaldet. Fuldteksten til NMK-10-01088 (b3237df2) bekræfter, at nævnet ikke tilsidesatte kommunens vurdering af et særligt tilfælde og ikke fandt berettigede forventninger. begyndende kan accepteres.",
+   "kontrolleret_i_fuldtekst": [
+    "c153418c-2d49-4e67-b3dd-dcedf98bdf8b",
+    "dab6a08c-6e7a-45a0-b00d-e27c3e579228",
+    "b3237df2-09c4-4bfb-8111-a90006a03e33"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Forsøgsprojekter kan i tilfælde, hvor helt særlige hensyn gør sig gældende, vurderes lempeligere med hensyn til de oplysninger, der skal foreligge. Nævnet lagde især vægt på et erkendt forskningsbehov, offentlige forskningsinstitutioners medvirken, en tidsbegrænsning til to år og på, at der ikke på forhånd var taget stilling til en permanent godkendelse. For sædvanlig, permanent produktion er der ikke grundlag for en lempeligere vurdering, bortset fra eventuelle skærpede vilkår om udledning eller egenkontrol [c153418c-2d49-4e67-b3dd-dcedf98bdf8b#rs2]. En godkendelse kan i særlige tilfælde tidsbegrænses igen, når målingerne kun dokumenterer overholdelse ved lavere kapacitet og visse råvarer. Virksomheden havde i sagen ikke berettigede forventninger om permanent godkendelse [b3237df2-09c4-4bfb-8111-a90006a03e33#rs4]. I en sag om udvidede driftstider for en lugtbelastende virksomhed fastholdt nævnet tilladelsen på uændrede lugtvilkår, men fandt, at godkendelsen burde tidsbegrænses med henblik på evaluering. Nævnet forlængede tidsbegrænsningen fra 1 til 2 år [dab6a08c-6e7a-45a0-b00d-e27c3e579228#rs1]. Praksis er sparsom og meget konkret."
+   },
+   "afloeser": "pl-2ce0fd6bfe635447cf86-12",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_64.md",
+   "id": "pl-f6b3c56052d40b13a1f2-1",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "fejlplacerede_udsagn"
+   ],
+   "begrundelse": "Kernen og styrken holder: alle seks afgørelser fra 2026 bruger samme formulering om manglende hjemmel, almindelig forvaltningsretlig praksis og restriktiv praksis, også ved én dags overskridelse (bekræftet i fuldteksten til 24/11303, 5f58f8b3, og 25/04398, 40da083c). Den tidligere fejl om intervallet er rettet. Sætningen om, at overskridelserne lå mellem godt tre måneder og over to år, henviser dog kun til fire kilder med 7 måneder til over to år; de tre måneder stammer fra 24/11303 (5f58f8b3), og over to år også fra 26/05604 (61318d8a), som ikke er henvist. Desuden bemærkede nævnet også i 26/05604, at klager ikke havde anført særlige forhold. Henvisningerne fordeles korrekt.",
+   "kontrolleret_i_fuldtekst": [
+    "5f58f8b3-3f95-4711-97ba-9ead5271fe1c",
+    "40da083c-a622-4961-9634-e69f399d082c"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Miljøvurderingsloven giver ikke hjemmel til at se bort fra overskridelser af klagefristen. Efter almindelig forvaltningsretlig praksis kan nævnet dog i særlige tilfælde realitetsbehandle en for sent indgivet klage. Nævnet kan her bl.a. lægge vægt på overskridelsens længde, undskyldelige omstændigheder, herunder om der er givet korrekt klagevejledning, og hensynet til parter med modstående interesser [40da083c-a622-4961-9634-e69f399d082c#rs2] [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs2] [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2] [61318d8a-8efa-46e5-943a-7bbabf50d388#rs2] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2]. Praksis er restriktiv, og en for sent indgivet klage afvises som udgangspunkt, også når fristen kun er overskredet med én dag [40da083c-a622-4961-9634-e69f399d082c#rs2] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2]. I alle sagerne blev klagen afvist. Overskridelserne lå mellem over tre måneder og over to år [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2] [40da083c-a622-4961-9634-e69f399d082c#rs2] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2] [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs2] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2] [61318d8a-8efa-46e5-943a-7bbabf50d388#rs2]. I fem af sagerne bemærkede nævnet, at klager ikke havde anført særlige forhold [40da083c-a622-4961-9634-e69f399d082c#rs2] [5e7f9ce8-fa57-41df-a5e7-2eea99b132d9#rs2] [914cecb3-2642-4bb4-ac99-d70d6d9beb5e#rs2] [c5c8e17c-5f4d-44f7-95c0-97bfa3f6ccd5#rs2] [61318d8a-8efa-46e5-943a-7bbabf50d388#rs2]. Det har ikke betydning, at klager først senere er blevet bekendt med, at myndigheden havde taget stilling til projektet [61318d8a-8efa-46e5-943a-7bbabf50d388#rs2]. Er vedtagelsen af en plan offentliggjort på myndighedens hjemmeside, taler det imod at se bort fra overskridelsen [5f58f8b3-3f95-4711-97ba-9ead5271fe1c#rs2]. Udsagnene viser ingen sager, hvor nævnet har fundet særlige forhold, der begrundede at se bort fra en overskridelse. Hvad der konkret skal til, er derfor ikke belyst."
+   },
+   "afloeser": "pl-f6b3c56052d40b13a1f2-1",
+   "tidligere_kontrol": "delvist"
+  },
+  {
+   "fil": "linje_65.md",
+   "id": "pl-27ac3abaf441593fe53c-8",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Fuldteksten i 25/06311 (Gribskov) bekræfter ordret, at miljøvurderingsreglerne ikke stiller krav om bestemt beskyttelse, grænseværdier eller beregningsmetoder, at oplyste usikkerheder ikke i sig selv er en mangel, og at nævnet lagde vægt på vilkår om støjgrænser og målinger senest seks måneder efter etablering. I 25/06094 (Bornholm) bekræfter fuldteksten vægten på, at transformerstationen fortsat ligger uden for BNBO, spildbakke og alarm samt tilstrækkelige konkrete vilkår. I 19/06805 (Baltic Pipe) fandt nævnet overslagsberegningerne for underboring og beregningerne for de mest støjende arbejder tilstrækkelige, selv om sagen samlet blev hjemvist af andre grunde. 25/07469 (Horsens) bekræfter vægten på DOF-basen, naturbasen, vibe som fokusart og erstatningsnatur. Den deferente prøvelse er anvendt ensartet i fem afgørelser, så fast_praksis kan forsvares.",
+   "kontrolleret_i_fuldtekst": [
+    "85571f49-6e8c-4517-87d5-d545434e198f",
+    "1e236b57-a908-4f73-b36a-c318e2f42cfe",
+    "8027f331-6db4-4b88-9876-e7e4767c19e9",
+    "b650aeb0-ca3e-4f84-8d23-dd8bc3485c65"
+   ],
+   "rettelse": null,
+   "afloeser": null,
+   "tidligere_kontrol": null
+  },
+  {
+   "fil": "linje_66.md",
+   "id": "pl-42be4bdfd90096429f68-5",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "upraecis"
+   ],
+   "begrundelse": "Kernen holder. Fuldteksten i 20/09579 bekræfter, at klagepunktet om BR18 ikke er et retligt spørgsmål efter miljøvurderingsloven, og at klagepunktet om dræn er privatretligt og ligger uden for nævnets kompetence. I 25/04766 bekræfter fuldteksten, at nævnet ikke kunne tage stilling til lokalplanpligt (oversendt til Planklagenævnet 20. august 2025) eller byggetilladelser. Linjen siger dog, at nævnet har afvist 'fem typer klagepunkter', men opremser bygningsreglement, dræn, varmeplan, hegnslov, planlov/lokalplan, lokalplanpligt og byggetilladelser samt § 3-tilsyn. Tallet passer ikke og er rettet til 'en række'. Styrken fast_praksis kan forsvares med fem ensartede afgørelser.",
+   "kontrolleret_i_fuldtekst": [
+    "22661a23-5aa1-4044-ac1d-ba67877fe56f",
+    "f4dabfd6-0c2c-43d7-b513-5cc49edd7f0e"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Nævnet kan i en sag efter miljøvurderingsloven kun behandle retlige spørgsmål, som loven regulerer. Nævnet har derfor afvist at tage stilling til en række klagepunkter. Det drejer sig om bygningsreglementet og privatretlige forhold som påvirkning af naboers dræn [22661a23-5aa1-4044-ac1d-ba67877fe56f#rs3] og om forholdet til kommunens varmeplan [34714364-05e9-48ec-b288-c80f2565ae43#rs5]. Det drejer sig også om hegnsloven, der hører under hegnsynet, og om planloven og lokalplaner, der hører under Planklagenævnet [eac9864b-2143-4708-aa26-009eceb9edd5#rs3]. Endelig gælder det lokalplanpligt og byggetilladelser [f4dabfd6-0c2c-43d7-b513-5cc49edd7f0e#rs3]. Påvirkning af § 3-beskyttede områder uden for projektområdet er anset som et tilsynsspørgsmål, der ikke kan prøves under klagen over screeningsafgørelsen [a31be082-3a60-47f0-bfef-b9b9da959cdb#rs2]. Planklagepunkter videresendes til Planklagenævnet."
+   },
+   "afloeser": null,
+   "tidligere_kontrol": null
+  },
+  {
+   "fil": "linje_67.md",
+   "id": "pl-49312de5c0c548a52a56-3",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Fuldteksten i MKN-100-00483 bekræfter, at trafikgener uden for virksomhedens eget område som udgangspunkt ikke er omfattet af miljøbeskyttelseslovgivningen, men reguleres af vej- og færdselslovgivningen og håndhæves af politiet, og at klagen blev afvist. I NMK-10-00909 bekræfter fuldteksten, at en godkendelse kun kan indeholde vilkår om bestemte ind- og udkørsler eller tidspunkter for til- og frakørsel, og at denne del af klagen blev afvist. De øvrige kilder (MKN-104-00289, NMK-10-00750, 18/05020 og NMK-10-00692) støtter de øvrige anvendelser. Seks ensartede afgørelser fra 2009 til 2020 bærer fast_praksis.",
+   "kontrolleret_i_fuldtekst": [
+    "b4560d70-da46-42dd-aed3-7c602a4700ad",
+    "35630ec0-3fd6-48e8-93b4-e08db98b4239"
+   ],
+   "rettelse": null,
+   "afloeser": null,
+   "tidligere_kontrol": null
+  },
+  {
+   "fil": "linje_68.md",
+   "id": "pl-54c6e5cd63b87e3d8f90-1",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Fuldteksten i NMK-34-00061 (Anholt-ilandføring) bekræfter, at klager indbragt før 1. januar 2011 skulle færdigbehandles efter bekendtgørelse nr. 1335/2006. Den bekræfter også, at transport af elektricitet (bilag 2, pkt. 3 c) ikke var optaget i den tidligere bekendtgørelse, så afgørelser truffet før datoen ikke krævede VVM-behandling. I NMK-33-02507 (Hjørring) bekræfter fuldteksten, at sagen blev behandlet efter bekendtgørelse nr. 1510/2010, fordi anmeldelsen var indgivet før 1. januar 2014. De øvrige kilder angiver afgørelsesdatoer i 2012 og 2013 og anvender den samme overgangsregel. Det understøtter fast_praksis.",
+   "kontrolleret_i_fuldtekst": [
+    "cb9d3e45-b276-4e6c-9cdf-97c62fd210d2",
+    "930f40a8-5574-4094-bda8-b17e3743c0b0"
+   ],
+   "rettelse": null,
+   "afloeser": null,
+   "tidligere_kontrol": null
+  },
+  {
+   "fil": "linje_69.md",
+   "id": "pl-873c5ba816f435363a05-10",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "manglende_nuance"
+   ],
+   "begrundelse": "Indholdet er dækket af kilderne. Fuldteksten i NMK-33-01520 bekræfter, at indkaldelsen kun skal beskrive hovedspørgsmål og hovedtræk, og at ændringer i den videre planproces er forudsat. I NMK-33-02599 (Frederikshavn) lagde nævnet kommunens sagsoplysning og udsendelsesliste til grund og nævnte uden indvendinger, at for-offentligheden var kombineret med scopingen. I ingen af sagerne fik klager medhold i disse punkter. NMK-33-01037 fandt dog en retlig mangel i afstandskravet, men ikke ugyldighed. Linjen omtaler imidlertid § 11 g i nutid som gældende ret. Alle afgørelser (2013-2015) angår den dagældende planlovs § 11 g, som ikke længere regulerer VVM. Det er tilføjet.",
+   "kontrolleret_i_fuldtekst": [
+    "a3677c0d-12ca-4387-b87f-38fb511c5f64",
+    "7eb61587-d273-458c-b321-2df63722a63e"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Den dagældende planlovs § 11 g og planlovens § 23 c fastsatte ingen minimumsfrist for indkaldelse af idéer og forslag. Fire uger plus yderligere to uger ved en projektudvidelse var tilstrækkeligt [3e526024-858a-4e2c-8462-01079af3defd#rs1]. Indkaldelsen skal kun kort beskrive hovedspørgsmål og hovedtræk, og senere ændringer i planforslaget, fx terrænregulering og flere etager, gør den ikke mangelfuld [a3677c0d-12ca-4387-b87f-38fb511c5f64#rs12]. Kommunen har ikke pligt til at imødekomme indsigelser. Det er tilstrækkeligt, at de er gengivet og inddraget i behandlingen [1035fe77-b6c5-4c79-b9e9-84522b7b4013#rs1] [9fbf8edf-a460-4b86-afeb-02bf3eaef983#rs4]. Skriftlig underretning af ejere uden for planområdet beror på kommunens skøn [9fbf8edf-a460-4b86-afeb-02bf3eaef983#rs4]. Behandling af indsigelser i stående udvalg er lovlig, når den er sagligt funderet, og kommunalbestyrelsen træffer den endelige beslutning [99bd7872-f5fc-4469-b91a-9418c2a7c37e#rs1]. Bestrides modtagelse af en indkaldelse, kan kommunens dokumenterede udsendelsesliste lægges til grund, og for-offentlighed og scoping kan kombineres [7eb61587-d273-458c-b321-2df63722a63e#rs1]. Klagerne har ikke fået medhold i nogen af sagerne."
+   },
+   "afloeser": null,
+   "tidligere_kontrol": null
+  },
+  {
+   "fil": "linje_70.md",
+   "id": "pl-915e26f128ba767112f2-1",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Fuldteksten i NMK-33-02338 (Randers) bekræfter, at vedtagelsen er et politisk skøn inden for en retlig ramme, at nævnet ikke kan efterprøve valget af område frem for et forkastet alternativ, og at kommunen havde godtgjort en planlægningsmæssig begrundelse. Nævnet lagde vægt på større afstand til støjfølsomme boliger og nærheden til motorvej og jernbane. I NMK-33-01676 (Kalundborg) bekræfter fuldteksten, at nævnet ikke tager stilling til hensigtsmæssighed eller rimelighed over for omboende og ikke kan påbyde en planlægning med andet indhold. Kilderne om VVM-screening (NMK-34-00619) og råstofplan (25/01078) er korrekt gengivet som paralleller. Styrken fast_praksis er rimelig.",
+   "kontrolleret_i_fuldtekst": [
+    "94864768-99b8-4f8a-b145-1d1843825a6a",
+    "fd3c5156-d176-496c-9294-330b8e07c98e"
+   ],
+   "rettelse": null,
+   "afloeser": null,
+   "tidligere_kontrol": null
+  },
+  {
+   "fil": "linje_71.md",
+   "id": "pl-1ca0e71dbab91581aa5a-14",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "manglende_nuance",
+    "overgeneralisering"
+   ],
+   "begrundelse": "Kernen holder. Fuldteksten i 18/04735 (Tønder) bekræfter, at VVM-reglerne alene kræver et oplysningsgrundlag til en skønsmæssig vurdering, og at grænseværdier følger af særlovgivningen. I 22/01788 m.fl. (Region Hovedstaden) bekræfter fuldteksten, at regionen kan udtage et graveområde på grund af trafik, men ikke kan udlægge graveområder med særlige forudsætninger, der varetager trafikale hensyn. Sætningen om, at støj, der reguleres og miljøvurderes særskilt, 'ikke behøver vurderes igen', er dog for generel. I 19/07994 viser fuldteksten, at nævnet blot ikke tilsidesatte Erhvervsstyrelsens afgrænsning. Nævnet lagde vægt på, at bekendtgørelsen ikke selv regulerede støj, at støjbekendtgørelsens grænseværdier er ufravigelige og selvstændigt miljøvurderet i 2018, og at der ikke var væsentlig ny viden. Disse forbehold er indsat.",
+   "kontrolleret_i_fuldtekst": [
+    "6d70ee1b-e904-4ae7-ae00-d13081b7654b",
+    "47e62265-07a7-41e6-8775-7beae353bf72",
+    "016e6490-8f61-4059-945f-a6b8774c2abd"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Reglerne kræver alene et oplysningsgrundlag, der muliggør en skønsmæssig vurdering af miljøpåvirkningerne. De fastsætter ikke grænseværdier eller bestemte beregningsmetoder; grænseværdier følger af særlovgivningen [6d70ee1b-e904-4ae7-ae00-d13081b7654b#rs5] [5e6df6ca-59d6-4079-bb65-c5033cccb469#rs6].\n\nNævnet har fundet støj- og trafikbelysningen tilstrækkelig, når den byggede på worst case-beregninger, inddrog eksisterende og kendte planlagte projekter og anvendte vejledninger eller en kommunal trafikmodel [6d70ee1b-e904-4ae7-ae00-d13081b7654b#rs5] [5e6df6ca-59d6-4079-bb65-c5033cccb469#rs5]. Det samme gælder, når rapporten redegjorde for trafikberegninger og 0-alternativet [daf86e34-683f-4438-a875-4cf445c6ec64#rs2] [5896b73b-7081-456a-9c05-36e625267fa9#rs5]. Klagepunkter, der bygger på en ikke-godtgjort fejlberegning, giver ikke medhold [daf86e34-683f-4438-a875-4cf445c6ec64#rs2].\n\nVed råstofplaner skal støj, støv og trafik indgå efter omstændighederne, afpasset efter planens trin. Den endelige vurdering sker ved konkret ansøgning [4467c1bc-39e9-4720-890e-2f1acff8a1e4#rs3]. Trafikale påvirkninger kan begrunde, at et graveområde ikke udlægges. Regionen kan derimod ikke udlægge graveområder med særlige forudsætninger, der varetager trafikale hensyn [016e6490-8f61-4059-945f-a6b8774c2abd#rs4].\n\nEmissioner, som der ikke er dokumenteret grundlag for at forvente, behøver ikke vurderes. Det gælder vibrationer fra vindmøller på blød bund [6d70ee1b-e904-4ae7-ae00-d13081b7654b#rs6] og vindturbulens ved bygninger på 35 m blandt lignende bebyggelse [5e6df6ca-59d6-4079-bb65-c5033cccb469#rs9]. Ved en miljørapport for en bekendtgørelse, der ikke selv regulerer støj, har nævnet accepteret, at støj ikke blev vurderet særskilt. Støjen var reguleret af en anden bekendtgørelse med ufravigelige grænseværdier, den var selvstændigt miljøvurderet, og der var ikke kommet væsentlig ny viden [47e62265-07a7-41e6-8775-7beae353bf72#rs2]. En kortvarig grundvandssænkning, der ikke vurderes at påvirke besigtigede naturarealer, gjorde ikke redegørelsen mangelfuld [1a050ad5-7bf8-4fbb-a4d4-2af6cfa40c2f#rs7].\n\nFlere udsagn vedrører de tidligere VVM-regler, men tilgangen svarer til den, der anvendes for miljørapporter."
+   },
+   "afloeser": null,
+   "tidligere_kontrol": null
+  },
+  {
+   "fil": "linje_72.md",
+   "id": "pl-261872961d74f8084235-1",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Fuldteksten i 20/02834 m.fl. (Vejen) bekræfter henvisningen til VVM-direktivets præambel, Delena Wells-dommen (C-201/02) og Kommissionens note fra 2012 om tilknyttede anlægsarbejder samt følgen for vandindvindingstilladelsen. I 21/09504 (Rudbæk) bekræfter fuldteksten, at screeningen var foretaget på et ændret projekt og ikke på ansøgningen, og at tilladelsen derfor var ugyldig. I 26/01596 (Ringkøbing-Skjern) taler nævnet ordret kun om 'en retlig mangel' ved screeningsafgørelsen, som linjen angiver. De særlige forhold i 21/07780 og 21/08903 er korrekt gengivet. Ni ensartede afgørelser fra 2023 til 2026 bærer fast_praksis.",
+   "kontrolleret_i_fuldtekst": [
+    "5e3520dc-61ff-48e1-be16-f8056136c945",
+    "102c4bcc-3e6a-43ee-8817-4bfa0168806d",
+    "70de5eee-077d-401c-b456-35a94ad22115"
+   ],
+   "rettelse": null,
+   "afloeser": null,
+   "tidligere_kontrol": null
+  },
+  {
+   "fil": "linje_73.md",
+   "id": "pl-3c5cd977439d3c585883-9",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "upraecis"
+   ],
+   "begrundelse": "Kernen holder: fuldteksten i NMK-10-00865 m.fl. (c707a386), 25/11805 (dd81cff6) og NMK-10-00929 (81371627) indeholder alle standardformuleringen om vurdering af til- og frakørsel, afslag i yderste konsekvens og politiets regulering af offentlig vej; 81371627 bruger den snævrere formulering om færdsel inden for virksomhedens område, som linjen korrekt nævner. Sætningen om, at nævnet 'i alle sagerne' fandt 'kommunens vurdering tilstrækkelig', er dog upræcis: i NMK-10-00865 var det Miljøstyrelsens (og Vejle Kommunes som vejmyndighed) vurdering, nævnet ikke tilsidesatte, og i NMK-10-00929 foretog nævnet selv vurderingen af den begrænsede transport (ca. 10 lastvogne/dag). Sætningen omformuleres til det, alle sagerne faktisk viser. Styrken fast_praksis er dækket af 8 ensartede afgørelser.",
+   "kontrolleret_i_fuldtekst": [
+    "c707a386-9ed9-402f-ab1f-7577b9874e74",
+    "81371627-d00a-42d4-97cf-4402e2aa6155",
+    "dd81cff6-2460-486c-a229-4f677ff78894"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Det skal vurderes, om til- og frakørsel kan ske uden væsentlige miljømæssige gener for omboende. Godkendelse kan i yderste konsekvens nægtes, hvis virksomheden medfører væsentligt øgede trafikale og miljømæssige gener, som ikke kan afhjælpes ved alternative adgangsforhold [dd81cff6-2460-486c-a229-4f677ff78894#rs2] [c707a386-9ed9-402f-ab1f-7577b9874e74#rs11] [0c973d27-5c27-47d6-95be-1dae65a664f7#rs2] [61e66c4e-1822-49cc-9ec0-5d15fb4c3011#rs3] [81371627-d00a-42d4-97cf-4402e2aa6155#rs4].\n\nFærdsel på offentlig vej reguleres af politiet efter færdselsloven. Godkendelsen kan derfor kun indeholde vilkår om bestemte adgangsveje eller tidspunkter for til- og frakørsel [dd81cff6-2460-486c-a229-4f677ff78894#rs2] [4c3c47f9-168f-4236-a077-f6f69376e0dd#rs5] [c707a386-9ed9-402f-ab1f-7577b9874e74#rs11]. I én afgørelse er dette formuleret snævrere: vilkår kan kun stilles om færdsel inden for virksomhedens område [81371627-d00a-42d4-97cf-4402e2aa6155#rs4].\n\nStøjberegningen omfatter kørsel på eget område, men ikke almindelig trafik på offentlig vej [c707a386-9ed9-402f-ab1f-7577b9874e74#rs11].\n\nNævnet har i ingen af sagerne fundet, at trafikken medførte væsentligt øgede gener. Der blev lagt vægt på:\n- uændret trafik [0c973d27-5c27-47d6-95be-1dae65a664f7#rs2] [61e66c4e-1822-49cc-9ec0-5d15fb4c3011#rs3]\n- kun mindre forøgelse [994b12ef-d51d-466c-9142-98ba4d325caf#rs2]\n- få transporter i normal arbejdstid [4c3c47f9-168f-4236-a077-f6f69376e0dd#rs5]\n- en stigning, der var lille i forhold til den samlede trafik og fordelt over døgnet [dd81cff6-2460-486c-a229-4f677ff78894#rs2]\n- fordeling på flere indfaldsveje og vilkår om transporttider [f3e39180-b506-4347-b7ce-68e250422939#rs7].\n\nDer foreligger ingen afgørelser i udvalget, hvor trafikken har ført til afslag."
+   },
+   "afloeser": null,
+   "tidligere_kontrol": null
+  },
+  {
+   "fil": "linje_74.md",
+   "id": "pl-40d666dd7b4657a558f2-5",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "fejlplacerede_udsagn",
+    "manglende_nuance"
+   ],
+   "begrundelse": "De to kerneudsagn er dækket: fuldteksten i 21/03645 (f4d4db30), 25/04755 (2e9808be), 22/04872 (224b626e), 25/06281 (5334b4c7) og de øvrige kilder indeholder standardforbeholdet om, at nævnets adgang til at ændre/ophæve ikke begrænses, og at udnyttelse sker på egen regning og risiko. Sidste afsnit er derimod uden kildehenvisning og upræcist: ingen af kilderne angår en § 25-tilladelse som sådan (6fe0c9d5 angår en indirekte afgørelse om en ændring af et biogasanlæg), mens det udelades, at forbeholdet også bruges ved planer, hvor nævnet mangler kompetence (224b626e, 5334b4c7). Påstanden om, at forbeholdet 'understøtter nævnets vægtning af fysisk lovliggørelse', er en udokumenteret slutning; kun 21/03645 nævner, at fysisk lovliggørelse fortsat er mulig. 'Bygherren' passer ikke på plansagerne (fx forskrift om koncertstøj i 25/06281). Styrken fast_praksis er korrekt.",
+   "kontrolleret_i_fuldtekst": [
+    "f4d4db30-64d9-4b77-8259-3195dd719889",
+    "2e9808be-c458-4c42-9558-337ec43eb49f",
+    "224b626e-aeab-4d9c-8016-4072e8ed1c50",
+    "5334b4c7-aa42-4c68-86cd-b013bcc1240a",
+    "6fe0c9d5-3fe9-413e-83a0-d106648420f3",
+    "6c925d9c-cd52-46f4-8c5f-6f229f7ae6d5"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Et afslag på opsættende virkning, eller manglende kompetence til at tillægge det, begrænser ikke nævnets adgang til senere at ændre eller ophæve den påklagede afgørelse [f4d4db30-64d9-4b77-8259-3195dd719889#rs3] [2e9808be-c458-4c42-9558-337ec43eb49f#rs2] [224b626e-aeab-4d9c-8016-4072e8ed1c50#rs3] [5bdce6d2-cd22-49b0-a23d-252184d28b66#rs2].\n\nUdnyttes afgørelsen inden nævnets endelige afgørelse, sker det på egen regning og risiko [f3dde208-5464-4b1b-abf2-d9bc4713ebdd#rs2] [8e799d2f-d1a0-42e1-959d-9e3c888dcb1b#rs2] [6fe0c9d5-3fe9-413e-83a0-d106648420f3#rs2] [5334b4c7-aa42-4c68-86cd-b013bcc1240a#rs2].\n\nForbeholdet tages både i sager om projekter, dvs. screeningsafgørelser og indirekte afgørelser om, at et projekt ikke er omfattet af miljøvurderingsloven [f4d4db30-64d9-4b77-8259-3195dd719889#rs3] [6c925d9c-cd52-46f4-8c5f-6f229f7ae6d5#rs2] [ad72a80f-07c7-4094-a4f6-54f8d9eb55e6#rs2] [8e799d2f-d1a0-42e1-959d-9e3c888dcb1b#rs2], og i sager om miljøvurdering af planer, hvor nævnet ikke har kompetence til at tillægge klagen opsættende virkning [224b626e-aeab-4d9c-8016-4072e8ed1c50#rs3] [5334b4c7-aa42-4c68-86cd-b013bcc1240a#rs2]. I én afgørelse bemærkede nævnet desuden, at en eventuel fysisk lovliggørelse fortsat ville være mulig, hvis klager senere fik medhold [f4d4db30-64d9-4b77-8259-3195dd719889#rs3]."
+   },
+   "afloeser": null,
+   "tidligere_kontrol": null
+  },
+  {
+   "fil": "linje_75.md",
+   "id": "pl-fae67b1dff1f5ecd4de9-7",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "fejlplacerede_udsagn",
+    "manglende_nuance"
+   ],
+   "begrundelse": "Hovedreglen holder: fuldteksten i 19/05868 (f77450af) siger, at beregning ud fra målte kildestyrker med dokumentation i flere referencepunkter giver et retvisende billede, så målinger ved klager ikke er nødvendige, og 13/002-4 (4812ca62) siger, at beregninger efter vejledningerne generelt er tilstrækkelige, uanset at laboratoriet er rekvireret af virksomheden; klagen dér angik netop manglende måling ved klagers ejendom. NMK-10-01072 (251e23a8) er derimod fejlplaceret ved udsagnet om manglende måling ved klagers ejendom: der var målt i de 5 nærmeste punkter, og sagen angik en driftsbegrænsning, ikke målestedet. NMK-10-01131 (6a9e85f5) er begrænset til listepunkt K212 og K206, hvilket udelades. MKN-100-00382 (acd876d8) bekræfter udsagnet om akkrediteret måling og proportionalitetshensynet. Styrken fast_praksis kan fastholdes.",
+   "kontrolleret_i_fuldtekst": [
+    "4812ca62-b8fb-433a-b5fa-30d16c5108b9",
+    "f77450af-7335-41cd-99e9-0eb60e046a7e",
+    "251e23a8-5f6a-4c08-9a37-0c793bb26c47",
+    "6a9e85f5-dbb4-41f8-8bb7-352e0840e370",
+    "acd876d8-23e7-412f-bc2c-bf032e8acef0"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Måling af kildestyrken for hver støjkilde med efterfølgende beregning af støjbelastningen i omgivelserne er i overensstemmelse med »Miljømåling – ekstern støj« [90a91426-50d3-449c-b602-bfd1d996b5ce#rs4]. Beregnings- og målemetoden er tilpasset hinanden. Når kildestyrkerne er målt efter vejledningen, og støjen er dokumenteret i flere referencepunkter, giver beregningen et retvisende billede, og faktiske målinger ved naboen er ikke nødvendige [f77450af-7335-41cd-99e9-0eb60e046a7e#rs6]. Beregninger efter Miljøstyrelsens vejledninger anses generelt for et tilstrækkeligt grundlag, også når laboratoriet er rekvireret af virksomheden, og selv om der ikke er målt ved klagers ejendom [4812ca62-b8fb-433a-b5fa-30d16c5108b9#rs2]. Nævnet har også fundet støjbelastningen tilstrækkeligt belyst ved beregninger udført efter støjvejledningens anvisninger [251e23a8-5f6a-4c08-9a37-0c793bb26c47#rs3]. En kortvarig måling kan række, når kildestyrkerne er lagt ind i en anerkendt beregningsmodel med god overensstemmelse mellem målte og beregnede værdier [54e682b4-85f5-4669-b541-48309f44f6bc#rs5]. Ved ansøgning kan en orienterende beregning sandsynliggøre overholdelse [fc6fce41-f1d2-4f11-8083-79a1b444e154#rs2]. For virksomheder under listepunkt K212 og K206 er der ved ansøgning ikke krav om forudgående dokumentation som »Miljømåling – ekstern støj«, og nævnet lagde en orienterende beregning til grund [6a9e85f5-dbb4-41f8-8bb7-352e0840e370#rs2]. Støjrapporter efter vejledningerne og kvalitetsbekendtgørelsen anses for retvisende [6b8bf3e9-beaf-4820-8fe9-5b135e5d3555#rs3]. Ligger støjen tæt på grænseværdien, vil der sædvanligvis blive foretaget en akkrediteret måling. Nævnet har dog accepteret at undlade det ud fra et proportionalitetshensyn, hvor problemet var begrænset til kortvarige fløjtesignaler [acd876d8-23e7-412f-bc2c-bf032e8acef0#rs5]."
+   },
+   "afloeser": null,
+   "tidligere_kontrol": null
+  },
+  {
+   "fil": "linje_76.md",
+   "id": "pl-251dae2f0971de9b25f3-2",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Linjen gengiver kilderne korrekt. Fuldteksten i 25/07040 (17a7046a) bekræfter vægten på nødvendighed, fuld erstatning, forgæves aftaleforsøg samt jordfordeling/jordbytte; 26/02424 m.fl. (25b445a9) bekræfter drikkevandsinteressernes betydning, geografisk afgrænsning, at kontrol af boringen/ændret indvindingsstrategi ikke fjerner risikoen fra terræn, og at transport på offentlig vej og andre kilder ikke gør forbuddene uegnede; afgørelsen gengiver også forarbejdernes krav om forudgående aftaleforsøg. 25/05184 (a39974fb) er korrekt angivet som flertalsafgørelse. 25/03748 (86fe5eac) blev delvist ophævet og hjemvist for én boring, men på grund af utilstrækkelig risikovurdering, ikke proportionalitet, så udsagnet om, at intet forbud er underkendt som uproportionalt, holder. Styrken fast_praksis er dækket af 18 ensartede afgørelser.",
+   "kontrolleret_i_fuldtekst": [
+    "17a7046a-5b9f-44bf-a932-81d21c7250e4",
+    "25b445a9-72ff-47a8-bebd-23438dfcf294",
+    "86fe5eac-2ea3-491e-8eb4-bf488b5506f9",
+    "a39974fb-d39e-43e9-a315-ed7c810b7a5f"
+   ],
+   "rettelse": null,
+   "afloeser": null,
+   "tidligere_kontrol": null
+  },
+  {
+   "fil": "linje_77.md",
+   "id": "pl-4cca55d6a2731d6fd951-4",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "forkert_udvikling"
+   ],
+   "begrundelse": "Gældende praksis er korrekt gengivet: fuldteksten i NMK-10-00699 (b1c838d7) og MKN-100-00752 (1fe58240) indeholder formuleringen om, at godkendelse ikke bør meddeles før landzoneafgørelsen, og 22/16369 (b31975db) og 18/05536 (507668d8) bekræfter § 4-begrundelsen og ophævelse ved manglende afklaret plangrundlag. Udviklingsafsnittet er dog upræcist: det angiver, at kravet først fra 2020–2021 forankres udtrykkeligt i § 4, men fuldteksten i NMK-10-00859 (87a753ce) fra 2015 ophæver allerede godkendelsen 'jf. miljøbeskyttelseslovens § 4, stk. 2'. Afgørelserne fra 2010 og 2014 nævner ikke § 4, men henviser til planloven. Udviklingen rettes, så den passer til kilderne. Styrken fast_praksis er korrekt.",
+   "kontrolleret_i_fuldtekst": [
+    "b1c838d7-a32a-4234-b0f9-9870bb6db098",
+    "1fe58240-f64b-419a-b963-595bbae127fc",
+    "87a753ce-8428-4cbb-a8ef-b2ab402faeae",
+    "cae4a0ff-3e90-4cc4-9487-e84b8e3d196d"
+   ],
+   "rettelse": {
+    "udvikling": "Kravet er formuleret som en planmæssig forudsætning i 2010 og 2014 [1fe58240-f64b-419a-b963-595bbae127fc#rs1] [b1c838d7-a32a-4234-b0f9-9870bb6db098#rs1]. Allerede i 2015 henviste nævnet til § 4, stk. 2, da en godkendelse blev ophævet, fordi udvidelsen ikke var dækket af landzonetilladelsen [87a753ce-8428-4cbb-a8ef-b2ab402faeae#rs1]. Fra 2020–2021 begrundes kravet fast med miljøbeskyttelseslovens § 4 [22cf1e70-7874-4ef7-86ec-dff57b28687b#rs5] [507668d8-bcf6-4756-91e8-bb2024d11b6f#rs1]. Det er senest bekræftet i 2024–2025 [92f94cc6-ae28-47ce-8690-e907710be82b#rs1] [b31975db-1342-4252-9f5f-5dba4c04d0fb#rs1]."
+   },
+   "afloeser": null,
+   "tidligere_kontrol": null
+  },
+  {
+   "fil": "linje_78.md",
+   "id": "pl-88204e83c51e972ec43d-3",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Linjen er dækket af kilderne. Fuldteksten i NMK-10-00830 (92da75ff) bekræfter, at nævnet alene kan tage stilling til de trufne afgørelser og ikke til, om der burde være givet standsningspåbud; 22/17165 (8e91b255) bekræfter, at klagepunkter om partshøring ved tidligere afgørelser (2018 og 2020) falder uden for sagen; NMK-10-00173 (54e682b4) bekræfter, at det alene er tilsynsmyndigheden, der vurderer, om der skal kræves dokumentation efter vilkårene. De øvrige punkter (senere udvidelser, midlertidige aktiviteter, smittefare, aktivstof, partsstatus, fortolkning af vilkår) svarer til kildernes indhold. Styrken fast_praksis er rimelig med ensartet praksis fra 1999 til 2026.",
+   "kontrolleret_i_fuldtekst": [
+    "92da75ff-ee16-427e-84f3-bdc38087f7c3",
+    "8e91b255-2129-437d-87ce-e30ba043c4e4",
+    "54e682b4-85f5-4669-b541-48309f44f6bc"
+   ],
+   "rettelse": null,
+   "afloeser": null,
+   "tidligere_kontrol": null
+  },
+  {
+   "fil": "linje_79.md",
+   "id": "pl-ca8187b2e683d9921968-1",
+   "vurdering": "delvist",
+   "fejltyper": [
+    "manglende_nuance"
+   ],
+   "begrundelse": "Kernen holder: fuldteksten i NMK-41-00021 (33fa4359) og NMK-34-00472 (c262348b) bekræfter, at det er et retligt spørgsmål, om der burde være miljøvurderet, mens nævnet ikke tager stilling til planens hensigtsmæssighed, og nævnet tilsidesatte ikke kommunens faglige vurdering. Linjen udelader dog to forbehold af betydning: alle kilderne (2006–2015) er truffet efter den dagældende lov om miljøvurdering af planer og programmer, så paragrafhenvisningen ikke uden videre svarer til gældende lov, og flere kilder (25f0bed9, 299c266a, b720174f) angår ikke § 3, stk. 1, nr. 3, men bilag 4-planer for små områder efter § 3, stk. 2. Fuldteksten i NMK-41-00078 (2c2ec7fa) viser, at tilsidesættelsen netop angik en bilag 4-plan (pkt. 11a) vurderet efter § 3, stk. 2, på grundlag af den samlede aktivitet. Styrken fast_praksis er dækket.",
+   "kontrolleret_i_fuldtekst": [
+    "33fa4359-9915-47af-8f8d-20568e9cbc2d",
+    "c262348b-8c0c-4a21-9f76-84216982274d",
+    "2c2ec7fa-e6a0-45a4-9ad5-96f293e6416f"
+   ],
+   "rettelse": {
+    "gaeldende_praksis": "Lokalplaner, der fastlægger rammer for fremtidige anlægstilladelser og ikke er omfattet af bilag 3 og 4, skal screenes efter § 3, stk. 1, nr. 3, under hensyn til kriterierne i bilag 2 [59ad595c-25ef-4028-abcc-170ef94e4247#rs3] [70d9d6ad-f70d-4c17-a4aa-f4cf72def634#rs2] [aea00e0f-fe2b-40af-b143-68dfb9918dbd#rs2]. Afgørelserne er truffet efter den dagældende lov om miljøvurdering af planer og programmer. Om der burde være udarbejdet en miljøvurdering, er et retligt spørgsmål [0d14d39a-2ea5-485c-8418-4a15d6f3e2a0#rs1] [28620774-ee67-42e6-9feb-bb6b8209c3a3#rs2] [45293cd3-2f12-4b10-8360-29d15aec6e23#rs3]. Nævnet tager derimod ikke stilling til, om planens indhold er hensigtsmæssigt [33fa4359-9915-47af-8f8d-20568e9cbc2d#rs3] [c262348b-8c0c-4a21-9f76-84216982274d#rs3]. Når kommunen har foretaget en faglig vurdering af planens miljøkonsekvenser på stedet, er nævnet tilbageholdende. Formuleringen er næsten altid, at der 'ikke er grundlag for at tilsidesætte kommunens faglige vurdering' af, at påvirkningen ikke er så væsentlig, at der er pligt til miljøvurdering. Nævnets afgørelse beror ofte på en samlet vurdering af sagens oplysninger [25f0bed9-6ec8-4be4-a283-4320e5978323#rs5] [91bbdea0-2c3b-4c8c-9b38-7a165821d73c#rs2]. Samme tilbageholdenhed ses ved planer omfattet af bilag 4, der kun fastlægger anvendelsen af et mindre område på lokalt plan (§ 3, stk. 2) [25f0bed9-6ec8-4be4-a283-4320e5978323#rs5] [299c266a-0b3e-41c1-9060-690ba210eaee#rs1] [b720174f-81eb-444c-9de1-f9ba4afb0a77#rs3]. Afgørende fakta er typisk: planområdets begrænsede størrelse, bebyggelsens begrænsede omfang og højde, at området i forvejen er bebygget eller planlagt til tilsvarende anvendelse, og beliggenheden i tilknytning til eksisterende bebyggelse. Samme tilgang findes allerede i Naturklagenævnets praksis [6391cf29-4a23-49cc-86fe-19a69b2629a7#rs6] [b720174f-81eb-444c-9de1-f9ba4afb0a77#rs3]. I enkelte sager begrunder nævnet ikke nærmere ud over henvisningen til kommunens faglige vurdering [b4c95488-3be0-4be2-b42d-4110221c063d#rs2]. Nævnet har kun tilsidesat vurderingen, hvor kommunen ved en bilag 4-plan for et ikke tidligere miljøvurderet anlæg ikke havde vurderet den samlede aktivitet [2c2ec7fa-e6a0-45a4-9ad5-96f293e6416f#rs3]. Det samme gælder, hvor realiseringen forudsatte foranstaltninger mod betydelige grundvandsrelaterede skader [ffb6d856-ad69-4d33-9c43-57b71dd157a2#rs2]."
+   },
+   "afloeser": null,
+   "tidligere_kontrol": null
+  },
+  {
+   "fil": "linje_80.md",
+   "id": "pl-dac7ef4f2b1de3e4ef4c-3",
+   "vurdering": "korrekt",
+   "fejltyper": [],
+   "begrundelse": "Linjen er dækket af kilderne. Fuldteksten i 19/03706 m.fl. (080349c3) bekræfter, at referencevandstanden ikke må medregne eksisterende og planlagte udledninger og ikke må bygge på en konkret regnhændelse (juli 2008) i stedet for medianmaksimumvandføringen, og at manglen førte til hjemvisning; samme reference-krav går igen i 2023–2025-afgørelserne (acf0dd9b, 28eaa00a, ac2d235b, c37b0093). Fuldteksten i sag 12-29 (ff647500) bekræfter kritikken af CDS-regn af én times varighed, og sag 12-32 (757d5244) kræver repræsentative historiske regnserier og kendte vandløbsdimensioner, hvilket dækker den samlede henvisning. Udviklingsafsnittet og styrken fast_praksis er korrekte.",
+   "kontrolleret_i_fuldtekst": [
+    "080349c3-b1e3-4250-bc86-87743762c1e3",
+    "757d5244-9c01-4181-91ca-140e92596abe",
+    "ff647500-53aa-4403-8ebb-a11d70d8c46a"
+   ],
+   "rettelse": null,
+   "afloeser": null,
+   "tidligere_kontrol": null
+  }
+ ]
+}

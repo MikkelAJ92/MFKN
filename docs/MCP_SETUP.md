@@ -169,7 +169,7 @@ Første gang spørger Claude om lov til at bruge værktøjerne – vælg **Allow
 | `vokabular` | Gyldige filterværdier (emner, udfald, lovområder …) |
 | `om_datagrundlag` | Hvor ny databasen er, og hvor meget der er analyseret og kontrolleret |
 
-Praksislinjer, analyser og principiel-markering er **lavet af en sprogmodel**. 64 praksislinjer er kontrolleret manuelt;
+Praksislinjer, analyser og principiel-markering er **lavet af en sprogmodel**. 80 praksislinjer er kontrolleret manuelt;
 de har feltet `kontrol` (`kontrolleret_korrekt`, `kontrolleret_og_rettet` eller `kontrolleret_fejl_ikke_rettet`).
 Claude er instrueret i at læse nævnets egen begrundelse, før det konkluderer, og at nævne datagrundlagets dato.
 
