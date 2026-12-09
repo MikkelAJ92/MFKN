@@ -235,7 +235,7 @@ RETURN a.id AS fra, elementId(c) AS cid, c.raw AS raw, c.uddrag AS uddrag, b:Afg
   coalesce(b.id, b.key) AS til, b.jnr AS bjnr, b.dato AS bdato, b.udsteder AS budsteder
 """
 _RS = """
-MATCH (r:Retsspoergsmaal)-[:HENVISER_TIL]->(b:Afgoerelse), (r)-[:I_AFGOERELSE]->(a:Afgoerelse)
+MATCH (r:Retsspoergsmaal)-[:CITERER_AFGOERELSE|HENVISER_TIL]->(b:Afgoerelse), (r)-[:I_AFGOERELSE]->(a:Afgoerelse)
 WHERE a <> b
 RETURN a.id AS fra, b.id AS til, r.spoergsmaal AS spoergsmaal
 """
