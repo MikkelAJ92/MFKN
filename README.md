@@ -109,6 +109,35 @@ mfkn-graph load-praksis                    # → Neo4j (ingen API-kald); nye MCP
 
 Detaljer, omkostninger og gennemgangsprocessen: [docs/PRAKSIS_KOERSEL.md](docs/PRAKSIS_KOERSEL.md).
 
+**Datagrundlaget (december 2026).**
+
+| | |
+|---|---|
+| Afgørelser | 3.813, fra 11.4.1994 til 1.12.2026, alle analyseret |
+| Retsspørgsmål | 12.458 |
+| Praksislinjer | 4.302 i 741 grupper: 1.559 fast praksis, 2.041 begyndende, 693 enkeltstående og 9 uklare/modstridende |
+| Kontrollerede praksislinjer | 80 (29 korrekte, 51 rettet), se *Kvalitetskontrol og rettelser* |
+| Dubletter | 796 linjer er dubletter af 569 hovedlinjer; 1.904 par overlapper (se *Overlap og dubletter*) |
+| Principielle afgørelser | 74 principielle, 93 sandsynlige og 266 mulige |
+| Klagertype | ukendt for 63 afgørelser (1,7 %) |
+
+Tallene kan tjekkes med MCP-værktøjet `om_datagrundlag` eller med Cypher i Neo4j Browser.
+
+**Overlap og dubletter.** Trin 2 kører gruppe for gruppe (pr. bestemmelse eller emne), så den samme regel kan blive
+skrevet flere gange: fx kumulation under vvm-bekendtgørelsens § 3, bilag 2 og bilag 3, eller "Genoptagelse af
+afsluttede klagesager" under mange bestemmelser. Efterbehandlingen (`praksis/efterbehandling.py`, ingen API-kald)
+sammenligner linjernes embeddings (cosinus) og deres afgørelser:
+
+- **Overlap** (`OVERLAPPER_MED`): cosinus ≥ 0,93, eller ≥ 0,90 med fælles retsspørgsmål eller mindst halvdelen af den
+  mindste linjes afgørelser til fælles.
+- **Dublet** (`dublet_af`) – samme regel, når en af disse gælder:
+  - cosinus ≥ 0,95, eller ≥ 0,94 med fælles grundlag som ovenfor;
+  - cosinus ≥ 0,88, mindst 2 fælles afgørelser og mindst 80 % af den mindste linjes afgørelser til fælles;
+  - samme titel (uden hensyn til store/små bogstaver og tegnsætning) og cosinus ≥ 0,85.
+- Dubletterne samles om den stærkeste linje (styrke, så antal afgørelser) som en stjerne uden kædning, så to
+  forskellige regler ikke smelter sammen via en tredje. Dubletter slettes ikke: `praksislinjer` folder dem ind under
+  hovedlinjen ("overlappende" med `dublet: true`), og vieweren mærker dem "Dublet" og kan skjule dem.
+
 **Nye afgørelser og stabile grupper.** Når trin 2 køres igen (uden `--force`), beholder retsspørgsmålene deres
 klynge fra sidste kørsel, og nye retsspørgsmål lægges i den nærmeste klynge (`praksis/run.py`, `TOLERANCE`). Kun
 grupper, hvis input har ændret sig (ny `input_hash`), sendes til Claude igen; resten genbruges uændret.
@@ -144,7 +173,7 @@ hele grafen; kør derefter `load-praksis`, `principielle` og `embed` igen.
 
 ## Viewer (uden Neo4j)
 
-`mfkn-graph viewer` eksporterer grafen til en statisk side i `data/viewer/` (ca. 47 MB) og åbner den på
+`mfkn-graph viewer` eksporterer grafen til en statisk side i `data/viewer/` (ca. 62 MB) og åbner den på
 http://127.0.0.1:8765/. Siden kræver hverken Neo4j, Python eller internet: den kan også åbnes direkte ved at
 dobbeltklikke på `index.html`, så kolleger kan få en zip (`mfkn-graph viewer --zip`) eller et delt link.
 
@@ -152,7 +181,10 @@ dobbeltklikke på `index.html`, så kolleger kan få en zip (`mfkn-graph viewer 
   farvet efter sammenhæng), principiel-markering, resumé, retsspørgsmål med citater, praksislinjer og bestemmelser.
 - **Praksislinje:** gældende praksis med henvisninger til afgørelserne, tidslinje over ledende/støttende/afvigende
   afgørelser med lovskift, aktualitet og advarsler, overlappende linjer.
-- **Bestemmelse:** afgørelser pr. år med lovskift, praksislinjer og afgørelser.
+- **Bestemmelse:** afgørelser pr. år med lovskift, praksislinjer og afgørelser. En afgørelse tæller med, hvis den har
+  bestemmelsen som hjemmel, henviser til den, eller har et retsspørgsmål, der angår den. Det sidste er nødvendigt
+  for bilag og kapitler (fx miljøvurderingsloven bilag 6: 202 afgørelser), som afgørelsernes egne henvisninger ikke
+  peger på. Vieweren har 1.262 bestemmelser (mindst to afgørelser eller én praksislinje).
 - Søgning på journalnummer, titel, praksislinje og bestemmelse (forkortelser som `mbl § 42` virker). Skriver man et
   helt spørgsmål, eller giver de præcise ord få træf, viser søgningen også de bedste match fra fuldtekstindekset
   (BM25) og en knap, der sender spørgsmålet videre til Spørg-siden.
