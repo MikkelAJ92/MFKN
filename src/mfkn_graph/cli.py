@@ -1,4 +1,4 @@
-"""Kommandolinje: mfkn-graph {scrape,extract,load,embed,analyse,praksislinjer,load-praksis,gennemgang,export-csv,stats,all}."""
+"""Kommandolinje: mfkn-graph {scrape,extract,load,embed,analyse,praksislinjer,load-praksis,gennemgang,export-csv,stats,lovomraader,all}."""
 from __future__ import annotations
 
 import argparse
@@ -38,6 +38,10 @@ def main(argv: list[str] | None = None) -> int:
 
     sub.add_parser("extract", help="data/raw → data/extracted")
     sub.add_parser("stats", help="dækningsrapport for data/extracted")
+
+    lo = sub.add_parser("lovomraader", help="alle portalens lovområder: antal afgørelser og overlap med scope")
+    lo.add_argument("--uden-overlap", action="store_true", help="spring overlap-søgningerne over (31 kald i stedet for ca. 140)")
+    lo.add_argument("--json", default=str(config.DATA_DIR / "lovomraader.json"), help="gem rækkerne som JSON her")
 
     ld = sub.add_parser("load", help="data/extracted → Neo4j")
     _neo4j_args(ld)
@@ -137,6 +141,13 @@ def main(argv: list[str] | None = None) -> int:
         from .graph.export_csv import export_csv
         from .graph.load_neo4j import iter_extracted
         print(export_csv(iter_extracted(), a.out))
+    if a.cmd == "lovomraader":
+        from pathlib import Path
+
+        from .lovomraader import format_oversigt, gem, oversigt
+        rows = oversigt(overlap=not a.uden_overlap)
+        print(format_oversigt(rows))
+        print("Gemt:", gem(rows, Path(a.json)))
     if a.cmd == "stats":
         from .report import format_stats, stats
         print(format_stats(stats()))

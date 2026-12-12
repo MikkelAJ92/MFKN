@@ -39,6 +39,7 @@ macOS/Linux: samme trin, men `source .venv/bin/activate`.
 | `mfkn-graph extract` | `data/raw/` → `data/extracted/` (udtræk efter datakontrakten i `models.py`) |
 | `mfkn-graph stats` | Dækningsrapport: hvor stor en andel fik hjemmel, udfald, myndighed … |
 | `mfkn-graph load [--reset]` | Loader i Neo4j (idempotent `MERGE`, bevarer embeddings og praksislag; `--reset` sletter alt først) |
+| `mfkn-graph lovomraader` | Alle portalens lovområder med antal afgørelser og overlap med scope (til udvidelse, se [docs/UDVIDELSE.md](docs/UDVIDELSE.md)) |
 | `mfkn-graph export-csv` | CSV-filer til `neo4j-admin database import` |
 | `mfkn-graph all [--full]` | scrape + extract + load + embed |
 
