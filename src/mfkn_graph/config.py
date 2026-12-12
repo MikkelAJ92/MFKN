@@ -9,13 +9,23 @@ API_URL = BASE_URL + "/api"
 RULING_URL = BASE_URL + "/afgoerelse/{id}"
 USER_AGENT = "mfkn-graph/0.1 (+https://github.com/MikkelAJ92/MFKN)"
 
-# De fire lovområder i scope (portal-id -> portalens navn)
+# Lovområder i scope (portal-id -> portalens navn). Udvidelser i bølger: se docs/UDVIDELSE.md.
 LOVOMRAADER: dict[str, str] = {
     "87a6b34d-e6de-4ab9-b787-7884b4ccbd4d": "Havmiljøloven",
     "b87c174f-b78f-4a71-8344-f9049566f3fb": "Miljøbeskyttelsesloven",
     "36c77223-f646-4aee-823a-095f84e979d6": "Miljøvurdering af konkrete projekter",
     "8aff4a0d-edca-4ec5-848a-50b5ca224938": "Miljøvurdering af planer og programmer",
+    # bølge 1 (2026-12)
+    "15439758-bad4-442a-8b00-dfc9a94f62e3": "Jordforureningsloven",
+    "5082bcee-b3ce-4a75-b615-0b76c7dc4bed": "Vandforsyningsloven",
+    "65a6d80e-f89c-4575-9147-4aa8f50344be": "NBL - beskyttede naturtyper",
+    "462d19b0-c662-44ab-ae52-5826e3cc7b7b": "Miljømålsloven og vandplanlægningsloven",
 }
+#: Lovområder tilføjet i seneste bølge (bruges til målrettet pilot: analyse --pilot N --lovomraade ...)
+BOELGE_1: tuple[str, ...] = (
+    "Jordforureningsloven", "Vandforsyningsloven", "NBL - beskyttede naturtyper",
+    "Miljømålsloven og vandplanlægningsloven",
+)
 
 DATA_DIR = Path(os.environ.get("MFKN_DATA_DIR", Path(__file__).resolve().parents[2] / "data"))
 RAW_DIR = DATA_DIR / "raw"

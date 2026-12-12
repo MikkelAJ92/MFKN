@@ -3,7 +3,9 @@
 Grafdatabase (Neo4j) over Miljø- og Fødevareklagenævnets afgørelser fra
 <https://mfkn.naevneneshus.dk> inden for **Havmiljøloven**, **Miljøbeskyttelsesloven**,
 **Miljøvurdering af konkrete projekter** og **Miljøvurdering af planer og programmer**
-(ca. 3.800 afgørelser, 1994 → i dag).
+(ca. 3.800 afgørelser, 1994 → i dag) samt, fra bølge 1 (dec. 2026), **Jordforureningsloven**,
+**Vandforsyningsloven**, **NBL – beskyttede naturtyper** og **Miljømålsloven og vandplanlægningsloven**.
+Udvidelsesplan og køreplan: [docs/UDVIDELSE.md](docs/UDVIDELSE.md).
 
 Design og datamodel: [docs/DESIGN.md](docs/DESIGN.md).
 
@@ -98,6 +100,7 @@ syntetiserede praksislinjer (se [docs/PRAKSIS_DESIGN.md](docs/PRAKSIS_DESIGN.md)
 
 ```
 mfkn-graph analyse --pilot 40 [--yes]     # trin 1 (Message Batches); uden --yes kun estimat
+mfkn-graph analyse --pilot 40 --lovomraade boelge-1   # pilot kun på de nye lovområder
 mfkn-graph gennemgang                      # HTML-ark til fagperson: data/llm/gennemgang.html
 mfkn-graph analyse --alle --yes            # fuld kørsel
 mfkn-graph praksislinjer --yes             # trin 2

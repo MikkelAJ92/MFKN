@@ -1,6 +1,6 @@
 # Udvidelse: hvilke lovområder skal ind næste gang?
 
-Status: anbefaling · Dato: 2026-12-12 · Bygger på [DESIGN.md](DESIGN.md), [PRAKSIS_DESIGN.md](PRAKSIS_DESIGN.md)
+Status: bølge 1 implementeret i koden, afventer kørsel · Dato: 2026-12-12 · Bygger på [DESIGN.md](DESIGN.md), [PRAKSIS_DESIGN.md](PRAKSIS_DESIGN.md)
 
 ## 1. Konklusion
 
@@ -126,3 +126,41 @@ Tabellen viser for hvert lovområde: antal afgørelser, dato for nyeste afgørel
 betyder, at området allerede er delvist i grafen og vil koble godt. Lavt overlap og højt antal
 betyder mange nye, selvstændige afgørelser, som koster mere og skal have egne emner.
 Prisoverslag for trin 1: antal nye afgørelser × ca. $0,033 (Opus 5.5, batch).
+
+## 6. Kørsel af bølge 1
+
+Kodeændringerne er lavet (2026-12-12):
+
+- `config.LOVOMRAADER` har de fire nye id'er; `config.BOELGE_1` lister dem.
+- Nye emner i `extract/vocab.py`: "§ 8-tilladelse", "kortlægning (V1/V2)", "vandindvindingstilladelse",
+  "§ 3-beskyttelse (registrering/tilstandsændring)" og "vandområdeplan/miljømål". De 13 fixtures får
+  uændrede emner.
+- `load` sletter nu en afgørelses gamle regex-relationer, før de genskabes. Ellers ville emner,
+  som en ny udtræksversion ikke længere finder, blive hængende på de eksisterende afgørelser.
+  Praksislagets relationer (`KLAGET_AF`, `Retsspoergsmaal` …) røres ikke.
+- `analyse --lovomraade NAVN …` (eller `boelge-1`) afgrænser pilot og `--alle` til bestemte lovområder.
+- MCP-filtret `lovomraade` forstår `jfl`, `vfl`, `§ 3` og `vandplan`.
+- `scripts/cloud_setup.sh` scraper igen, hvis et lovområde i config mangler i grafen.
+
+Kør på en maskine, der kan nå portalen (cloud-sessioner afvises af `mfkn.naevneneshus.dk`):
+
+```
+git pull
+mfkn-graph lovomraader --uden-overlap   # 1. antal pr. lovområde (sanity check, valgfri)
+mfkn-graph scrape                       # 2. henter kun nye; eksisterende afgørelser får nye lovområde-id'er flettet ind
+mfkn-graph extract                      # 3. alle afgørelser (nye emner også på de gamle)
+mfkn-graph stats                        # 4. tjek dækning af hjemmel, udfald, myndighed og emne pr. lovområde
+mfkn-graph load                         # 5. idempotent; bevarer embeddings og praksislag
+mfkn-graph embed                        # 6. kun afgørelser uden Tekstafsnit
+mfkn-graph analyse --pilot 40 --lovomraade boelge-1            # 7. estimat
+mfkn-graph analyse --pilot 40 --lovomraade boelge-1 --yes      #    pilot
+mfkn-graph gennemgang                                           #    fagperson gennemgår data/llm/gennemgang.html
+mfkn-graph analyse --alle --lovomraade boelge-1 [--yes]         # 8. resten af bølge 1
+mfkn-graph klagertyper
+mfkn-graph praksislinjer [--yes]        # 9. trin 2 på tværs, så eksisterende linjer får de nye afgørelser med
+mfkn-graph load-praksis
+```
+
+Stop efter trin 4, hvis dækningen for de nye lovområder er markant lavere end for de gamle (fx udfald
+under 90 % for afgørelser fra 2016 og frem). Så skal mønstrene i `extract/` udvides med eksempler fra
+de nye områder, før der loades og betales for LLM-analyse.

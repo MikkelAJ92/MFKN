@@ -145,6 +145,12 @@ _LOV_ALIAS = {
     "mbl": ["Miljøbeskyttelsesloven"],
     "hml": ["Havmiljøloven"],
     "nbl": ["NBL - øvrige", "NBL - beskyttede naturtyper"],
+    "§ 3": ["NBL - beskyttede naturtyper"],
+    "§3": ["NBL - beskyttede naturtyper"],
+    "jfl": ["Jordforureningsloven"],
+    "vfl": ["Vandforsyningsloven"],
+    "vandplan": ["Miljømålsloven og vandplanlægningsloven"],
+    "vandområdeplan": ["Miljømålsloven og vandplanlægningsloven"],
 }
 _UDFALD_MEDHOLD = {"medhold for klager", "medhold til klager", "klager fik medhold", "klagers medhold",
                    "medhold_for_klager", "medhold til klagerne"}

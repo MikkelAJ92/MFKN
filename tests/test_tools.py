@@ -729,3 +729,14 @@ class TestLignende:
         assert "ikke tilgængelig" not in (r.get("bemaerkning") or "")
         assert r["sorteret_efter"] == "semantisk lighed"
         assert r["resultater"][0]["uddrag"] and "score" in r["resultater"][0]
+
+
+def test_lovomraade_aliaser_boelge_1():
+    kand = ["Miljøbeskyttelsesloven", "Jordforureningsloven", "Vandforsyningsloven", "NBL - beskyttede naturtyper",
+            "Miljømålsloven og vandplanlægningsloven"]
+    m = lambda v: q._match_vaerdi(v, kand, "lovområde", "lovomraader", q._LOV_ALIAS)  # noqa: E731
+    assert m("jfl") == ["Jordforureningsloven"]
+    assert m("vfl") == ["Vandforsyningsloven"]
+    assert m("§ 3") == ["NBL - beskyttede naturtyper"]
+    assert m("vandplan") == ["Miljømålsloven og vandplanlægningsloven"]
+    assert m("jordforurening") == ["Jordforureningsloven"]

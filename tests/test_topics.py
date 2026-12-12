@@ -147,3 +147,27 @@ def test_gammel_orienterer_titel_ignoreres(sample_rulings):
 
 def test_tom_doc_og_titel():
     assert extract_emner(ParsedDoc(), "") == []
+
+
+@pytest.mark.parametrize("titel,forventet", [
+    ("Stadfæstelse af afgørelse om § 8-tilladelse til boliger på kortlagt grund", "§ 8-tilladelse"),
+    ("Ikke medhold i klage over tilladelse efter jordforureningslovens § 8 til byggeri", "§ 8-tilladelse"),
+    ("Ophævelse af afgørelse om kortlægning på vidensniveau 2", "kortlægning (V1/V2)"),
+    ("Stadfæstelse af V2-kortlægning af ejendom i Vejle", "kortlægning (V1/V2)"),
+    ("Hjemvisning af vandindvindingstilladelse til markvanding", "vandindvindingstilladelse"),
+    ("Ikke medhold i klage over tilladelse til indvinding af grundvand", "vandindvindingstilladelse"),
+    ("Stadfæstelse af afgørelse om, at arealet er omfattet af naturbeskyttelseslovens § 3", "§ 3-beskyttelse (registrering/tilstandsændring)"),
+    ("Afslag på dispensation til tilstandsændring af mose", "§ 3-beskyttelse (registrering/tilstandsændring)"),
+    ("Afvisning af klage over vandområdeplan og indsatsprogram", "vandområdeplan/miljømål"),
+])
+def test_boelge1_emner(titel, forventet):
+    assert forventet in by_name(extract_emner(mkdoc(INTRO), titel))
+
+
+@pytest.mark.parametrize("titel,ikke", [
+    ("Påbud efter miljøbeskyttelseslovens § 33 om støj", "§ 3-beskyttelse (registrering/tilstandsændring)"),
+    ("Stadfæstelse af § 25-tilladelse til biogasanlæg", "§ 8-tilladelse"),
+    ("Påbud om undersøgelse af forurening på 18 matrikler", "§ 8-tilladelse"),
+])
+def test_boelge1_emner_ikke_falske(titel, ikke):
+    assert ikke not in by_name(extract_emner(mkdoc(INTRO), titel))

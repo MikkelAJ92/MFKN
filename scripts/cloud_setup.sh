@@ -45,22 +45,24 @@ fi
 source .venv/bin/activate
 
 # 3. Data + graf
-n=$(python - <<'EOF'
+mangler=$(python - <<'EOF'
 from neo4j import GraphDatabase
 import os
+from mfkn_graph import config
 d = GraphDatabase.driver(os.environ["NEO4J_URI"], auth=(os.environ["NEO4J_USER"], os.environ["NEO4J_PASSWORD"]))
 with d.session(database=os.environ["NEO4J_DATABASE"]) as s:
-    print(s.run("MATCH (a:Afgoerelse) RETURN count(a) AS n").single()["n"])
+    har = {r["navn"] for r in s.run("MATCH (l:Lovomraade)<-[:I_LOVOMRAADE]-() RETURN DISTINCT l.navn AS navn")}
 d.close()
+print(len([n for n in config.LOVOMRAADER.values() if n not in har]))
 EOF
 )
-if [ "$n" -lt 3000 ]; then
-  echo "== scrape → extract → load (grafen har $n afgørelser)"
+if [ "$mangler" -gt 0 ]; then
+  echo "== scrape → extract → load ($mangler lovområde(r) i config mangler i grafen)"
   mfkn-graph scrape
   mfkn-graph extract
   mfkn-graph load
 else
-  echo "== Grafen har allerede $n afgørelser – springer load over"
+  echo "== Alle lovområder i config findes i grafen – springer load over"
 fi
 
 # 4. Tekstafsnit + embeddings (inkrementelt: kun afgørelser uden Tekstafsnit)

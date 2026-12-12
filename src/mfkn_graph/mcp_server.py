@@ -109,7 +109,8 @@ def soeg_afgoerelser(
     tekst: søgeord eller "frase i citationstegn"; AND/OR/NOT (store bogstaver) virker. Flere ord kræves alle (AND);
       giver det ingen hits, søges med OR. Bøjninger rammes, men ikke sammensætninger: skriv 'solcelle*' for
       solcelleanlæg/solcelleparker. Eksempel: tekst='"opsættende virkning" støj'.
-    lovomraade: fx 'havmiljø', 'miljøbeskyttelsesloven', 'VVM' (= miljøvurdering af konkrete projekter), 'planer'.
+    lovomraade: fx 'havmiljø', 'miljøbeskyttelsesloven', 'VVM' (= miljøvurdering af konkrete projekter), 'planer',
+      'jordforurening', 'vandforsyning', '§ 3' (= NBL - beskyttede naturtyper), 'vandplan' (= miljømål/vandplanlægning).
     emne: fx 'støj', 'solcelle', 'klapning', 'screening', 'lugt', 'vindmøller' (se vokabular('emner')).
     udfald: fx 'ophævelse', 'stadfæstelse', 'hjemvisning', 'afvisning' eller 'medhold for klager' (samler alle
       udfald hvor klager fik medhold).

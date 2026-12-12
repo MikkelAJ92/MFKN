@@ -64,6 +64,8 @@ def main(argv: list[str] | None = None) -> int:
     g.add_argument("--alle", action="store_true", help="alle afgørelser (springer gyldige analyser over)")
     _llm_args(an)
     an.add_argument("--force", action="store_true", help="kør også afgørelser der allerede har gyldig analyse")
+    an.add_argument("--lovomraade", nargs="+", metavar="NAVN",
+                    help="kun afgørelser i disse lovområder (portalens navne; 'boelge-1' = de fire nye fra bølge 1)")
     an.add_argument("--max-tokens", type=int)
 
     pl = sub.add_parser("praksislinjer", help="trin 2: syntese af praksislinjer fra de gemte analyser. Uden --yes: kun estimat")
@@ -122,7 +124,7 @@ def main(argv: list[str] | None = None) -> int:
             ap.error("analyse: angiv --pilot N, --ids …, --alle eller --resume BATCH")
         analyse(ids=a.ids, pilot=a.pilot, alle=a.alle, model=a.model, mode="direkte" if a.direkte else "batch",
                 yes=a.yes, resume=a.resume, force=a.force, lokalt=True if a.lokalt_estimat else None,
-                max_tokens=a.max_tokens)
+                max_tokens=a.max_tokens, lovomraader=a.lovomraade)
     if a.cmd == "praksislinjer":
         from .praksis.run import praksislinjer
         praksislinjer(min_udsagn=a.min_udsagn, model=a.model, mode="direkte" if a.direkte else "batch", yes=a.yes,

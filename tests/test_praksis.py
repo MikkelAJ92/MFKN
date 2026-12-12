@@ -911,3 +911,30 @@ class TestLoad:
         assert an["retsspoergsmaal"][0].get("dokumenteret_i") == ["naevnets_vurdering"]
         assert "citat" not in q._analyse_for("test-afg-1", slim=True)["retsspoergsmaal"][0]
         assert q._analyse_for("test-afg-2", slim=False) is None
+
+
+class TestLovomraadeFilter:
+    def _afg(self):
+        lov = ["Miljøbeskyttelsesloven", "Jordforureningsloven", "Vandforsyningsloven", "NBL - beskyttede naturtyper"]
+        return [{"id": f"id{i:03d}", "jnr": [f"22/{i:05d}"], "dato": "2022-01-01", "lovomraader": [lov[i % 4]],
+                 "udfald": ["Stadfæstelse"], "tegn": 5000} for i in range(80)]
+
+    def test_udvid_boelge(self):
+        assert run.udvid_lovomraader(["boelge-1"]) == list(config.BOELGE_1)
+        assert run.udvid_lovomraader(["Havmiljøloven"]) == ["Havmiljøloven"]
+        assert run.udvid_lovomraader(None) is None
+
+    def test_pilot_kun_valgte_lovomraader(self, monkeypatch):
+        afg = self._afg()
+        monkeypatch.setattr(run, "alle_afgoerelser", lambda: afg)
+        lov = {a["id"]: a["lovomraader"][0] for a in afg}
+        valgt = run._vaelg_ids(None, 12, False, ["boelge-1"])
+        assert len(valgt) == 12 and "Miljøbeskyttelsesloven" not in {lov[i] for i in valgt}
+        assert {lov[i] for i in valgt} == {"Jordforureningsloven", "Vandforsyningsloven", "NBL - beskyttede naturtyper"}
+        alle = run._vaelg_ids(None, None, True, ["Jordforureningsloven"])
+        assert len(alle) == 20
+
+    def test_ukendt_lovomraade_fejler(self, monkeypatch):
+        monkeypatch.setattr(run, "alle_afgoerelser", self._afg)
+        with pytest.raises(ValueError, match="Ukendte lovområder"):
+            run._vaelg_ids(None, 5, False, ["Miljømålsloven og vandplanlægningsloven"])

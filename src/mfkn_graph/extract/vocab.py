@@ -341,6 +341,23 @@ EMNER: tuple[EmneDef, ...] = (
     EmneDef("lovliggørelse", "afgoerelsestype", (r"lovliggør", r"ulovlig\w*", r"retlig\s+lovliggørelse")),
     EmneDef("aktindsigt", "afgoerelsestype", (r"aktindsigt", r"offentlighedslov", r"miljøoplysning")),
     EmneDef("tilslutning/forsyningspligt", "afgoerelsestype", (r"tilslutningspligt", r"tilslutning\s+til", r"forsyningspligt")),
+    # bølge 1: jordforurening, vandforsyning, NBL § 3, miljømål/vandplanlægning
+    EmneDef("§ 8-tilladelse", "afgoerelsestype", (
+        r"§\s*8[-\s]*tilladelse", r"tilladelse\s+efter\s+(?:jordforureningslovens|jfl\.?)\s+§\s*8\b",
+        r"jordforureningslovens\s+§\s*8\b",
+    )),
+    EmneDef("kortlægning (V1/V2)", "afgoerelsestype", (
+        r"kortlæg\w*\s+(?:på\s+)?vidensniveau", r"vidensniveau\s*[12]\b", r"\bV[12][-\s]?kortlæg", r"\bkortlægning(?:en)?\s+af\s+(?:ejendommen|arealet|grunden)",
+        r"udtag\w*\s+af\s+kortlægning", r"(?:op|for)hold\w*\s+kortlægning", r"ophævelse\s+af\s+kortlægning",
+    )),
+    EmneDef("vandindvindingstilladelse", "afgoerelsestype", (
+        r"(?:vand)?indvindingstilladelse", r"tilladelse\s+til\s+(?:at\s+)?(?:\w+\s+){0,2}(?:vand)?indvin",
+        r"vandforsyningslovens\s+§\s*(?:20|26)\b", r"fornyelse\s+af\s+(?:indvindings|vandindvindings)",
+    )),
+    EmneDef("§ 3-beskyttelse (registrering/tilstandsændring)", "afgoerelsestype", (
+        r"(?:er|var|blev)\s+(?:\w+\s+)?omfattet\s+af\s+(?:naturbeskyttelseslovens\s+)?§\s*3\b", r"§\s*3[-\s]?(?:registrering|beskyttelse|status)",
+        r"tilstandsændring", r"beskyttet\s+efter\s+(?:naturbeskyttelseslovens\s+)?§\s*3\b", r"vejledende\s+registrering",
+    )),
     # --- aktivitet / projekt ---
     EmneDef("klapning/havbundsmateriale", "aktivitet", (
         r"klap", r"havbundsmateriale", r"oprensningsmateriale", r"uddybning", r"søkabel", r"havbund",
@@ -410,6 +427,11 @@ EMNER: tuple[EmneDef, ...] = (
     EmneDef("fredning", "aktivitet", (r"fredning", r"fredningsforslag", r"fredningsnævn", r"fredede?\b", r"fredningsbestemmelser", r"fredningskendelse")),
     EmneDef("vandløb/søer", "aktivitet", (r"vandløb", r"vandløbs", r"\bsøer?\b", r"\bbæk\b", r"vandstand", r"\bådal", r"dræn\b", r"oversvømm", r"opstemning", r"fiskepas", r"regulering\s+af\s+vandløb")),
     EmneDef("akvakultur", "aktivitet", (r"dambrug", r"havbrug", r"akvakultur", r"fiskeopdræt", r"fiskeri", r"muslinge", r"fiskefarm", r"fiskeopdræt", r"recirkuleringsanlæg", r"ørred")),
+    EmneDef("vandområdeplan/miljømål", "aktivitet", (
+        r"vandområdeplan", r"indsatsprogram", r"\bvandplan(?:en|er|erne)?\b", r"miljømålsloven", r"vandplanlægningsloven",
+        r"forringelsesforbud", r"forringelse\s+af\s+(?:\w+\s+)?(?:tilstand|økologisk)", r"\bWeser", r"god\s+(?:økologisk|kemisk)\s+tilstand",
+        r"miljøkvalitetskrav",
+    )),
     EmneDef("energianlæg", "aktivitet", (
         r"varmeværk", r"kraftvarme", r"fjernvarme", r"energianlæg", r"elnet", r"højspænding", r"transformerstation", r"\bkabel", r"gasledning", r"\bbrint",
         r"\bPtX", r"\bCCS\b", r"CO2[-\s]?fangst", r"energiprojekt", r"\bbiomasse", r"transmissionsanlæg", r"elforsyning", r"\bgasanlæg", r"ledningsanlæg",

@@ -329,3 +329,24 @@ def test_query_results_sane(driver, loaded):
     text = (QUERIES / "09_kommuner_med_flest_ophaevelser.cypher").read_text(encoding="utf-8")
     rows = q(driver, _strip(text).split(";")[0])
     assert rows[0]["kommune"] == "Slagelse" and rows[0]["ophaevelser"] == 1
+
+
+@pytest.mark.neo4j
+def test_reload_fjerner_foraeldede_regex_relationer(driver, loaded):
+    """Et emne, som udtrækket ikke længere finder, forsvinder ved genindlæsning; praksislagets KLAGET_AF bevares."""
+    q(driver, "MATCH (a:Afgoerelse {id: 'id-a'}) MERGE (k:KlagerType {navn: 'nabo'}) "
+              "MERGE (a)-[:KLAGET_AF {metode: 'llm/test'}]->(k)")
+    exts = make_extractions()
+    foer = {r["e"] for r in q(driver, "MATCH (:Afgoerelse {id: 'id-a'})-[:HAR_EMNE]->(e) RETURN e.navn AS e")}
+    assert foer
+    exts[0].emner = [EmneRef(navn="støj", kilde="titel")]
+    try:
+        ln.load(exts)
+        efter = {r["e"] for r in q(driver, "MATCH (:Afgoerelse {id: 'id-a'})-[:HAR_EMNE]->(e) RETURN e.navn AS e")}
+        assert efter == {"støj"}
+        assert q(driver, "MATCH (:Afgoerelse {id: 'id-a'})-[r:KLAGET_AF]->() RETURN count(r) AS n")[0]["n"] == 1
+        # citationer (inkl. opløste jnr-referencer) er genskabt
+        assert q(driver, "MATCH ()-[r:CITERER_AFGOERELSE]->() RETURN count(r) AS n")[0]["n"] == 2
+    finally:
+        q(driver, "MATCH (k:KlagerType {navn: 'nabo'}) DETACH DELETE k")
+        ln.load(make_extractions())

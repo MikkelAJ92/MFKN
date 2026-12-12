@@ -164,8 +164,27 @@ def behandl_svar_trin1(inp: AnalyseInput, svar: llm.Svar, *, model: str, prompt_
     return rec
 
 
-def _vaelg_ids(ids, pilot, alle) -> list[str]:
+def udvid_lovomraader(navne: list[str] | None) -> list[str] | None:
+    """'boelge-1' -> config.BOELGE_1; øvrige navne uændret. None/[] -> None (ingen afgrænsning)."""
+    if not navne:
+        return None
+    ud: list[str] = []
+    for n in navne:
+        ud += list(config.BOELGE_1) if n.strip().lower() in ("boelge-1", "bølge-1") else [n]
+    return ud
+
+
+def _vaelg_ids(ids, pilot, alle, lovomraader: list[str] | None = None) -> list[str]:
     afg = alle_afgoerelser()
+    lovomraader = udvid_lovomraader(lovomraader)
+    if lovomraader:
+        kendte = {l for a in afg for l in (a.get("lovomraader") or [])}
+        ukendte = [l for l in lovomraader if l not in kendte]
+        if len(ukendte) == len(lovomraader):
+            raise ValueError(f"Ukendte lovområder (eller ingen afgørelser loadet): {ukendte}")
+        if ukendte:
+            log.warning("Ingen afgørelser i grafen for %s – springes over", ukendte)
+        afg = [a for a in afg if set(a.get("lovomraader") or []) & set(lovomraader)]
     if ids:
         return _opsl_ids(list(ids), afg)
     if pilot:
@@ -178,6 +197,7 @@ def _vaelg_ids(ids, pilot, alle) -> list[str]:
 def analyse(ids: list[str] | None = None, pilot: int | None = None, alle: bool = False, model: str | None = None,
             mode: str = "batch", yes: bool = False, client=None, resume: str | None = None, force: bool = False,
             lokalt: bool | None = None, max_tokens: int | None = None, graf_opslag: bool = True,
+            lovomraader: list[str] | None = None,
             sleep: Callable[[float], None] = time.sleep, maks_ventetid: float | None = None,
             out: Callable[[str], None] = print) -> dict[str, Any]:
     """Trin 1. Uden yes=True: print estimat og stop (intet API-kald ud over evt. count_tokens)."""
@@ -195,7 +215,7 @@ def analyse(ids: list[str] | None = None, pilot: int | None = None, alle: bool =
         inputs = byg_inputs(rec["custom_ids"])
         return _saml_trin1(client, [resume], inputs, rec["model"], rec["prompt_version"], graf_opslag, out)
 
-    valgt = _vaelg_ids(ids, pilot, alle)
+    valgt = _vaelg_ids(ids, pilot, alle, lovomraader)
     todo = valgt
     if not force:
         todo = [i for i in valgt if not er_gyldig(llm.laes_json(analyse_fil(i)), model)]

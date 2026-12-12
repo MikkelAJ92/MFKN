@@ -5,7 +5,9 @@ Status: v1 (godkendt til byg) · Dato: 2026-12-04
 ## 1. Formål
 
 Opbyg en grafdatabase over Miljø- og Fødevareklagenævnets (MFKN) publicerede afgørelser
-fra <https://mfkn.naevneneshus.dk> inden for fire lovområder:
+fra <https://mfkn.naevneneshus.dk>. Oprindeligt fire lovområder (tabellen); bølge 1 (dec. 2026) tilføjer
+Jordforureningsloven, Vandforsyningsloven, NBL – beskyttede naturtyper og Miljømålsloven og
+vandplanlægningsloven, se [UDVIDELSE.md](UDVIDELSE.md). Scope styres af `config.LOVOMRAADER`.
 
 | Lovområde (portalens navn)               | Portal-id                              | Antal (dec. 2026) |
 |------------------------------------------|----------------------------------------|------------------:|

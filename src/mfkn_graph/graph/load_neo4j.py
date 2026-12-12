@@ -464,6 +464,19 @@ def _rel_query(typ: str, a_label: str, b_label: str) -> str:
     return q
 
 
+#: Relationstyper fra Afgoerelse som load selv producerer (KLAGET_AF m.fl. fra praksislaget er ikke med)
+AFG_REL_TYPER: tuple[str, ...] = tuple(sorted({t for t, a, _ in REL_PROPS if a == "Afgoerelse"}))
+_SLET_REGEX_Q = (
+    "UNWIND $rows AS id MATCH (a:Afgoerelse {id: id})-[r]->() "
+    "WHERE type(r) IN $typer AND r.metode STARTS WITH 'regex/' DELETE r"
+)
+
+
+def _slet_regex_relationer(session, afg_ids: list[str], batch_size: int) -> None:
+    for chunk in _chunks(afg_ids, batch_size):
+        session.execute_write(lambda tx, c=chunk: tx.run(_SLET_REGEX_Q, rows=c, typer=list(AFG_REL_TYPER)).consume())
+
+
 def _run_batches(session, query: str, rows: list, batch_size: int) -> None:
     for chunk in _chunks(rows, batch_size):
         session.execute_write(lambda tx, c=chunk: tx.run(query, rows=c).consume())
@@ -520,6 +533,9 @@ def load(
                 rows = list(g.nodes.get(label, {}).values())
                 if rows:
                     _run_batches(session, _node_query(label), rows, batch_size)
+            # Forældede regex-relationer: afgørelser der loades igen, får deres udtrukne relationer genskabt,
+            # så fx et emne, som en ny udtræksversion ikke længere finder, ikke bliver hængende.
+            _slet_regex_relationer(session, list(g.nodes.get("Afgoerelse", {})), batch_size)
             for (typ, al, bl), d in g.rels.items():
                 rows = [{"a": a, "b": b, "p": p} for (a, b), p in d.items()]
                 if rows:
